@@ -1,9 +1,9 @@
 <a id="case-690"></a>
-### Case 690: [Turn a Small Business Product Photo into Studio Shots](https://evolink.ai/nano-banana-3-prompts) (by [@gasatrya](https://x.com/gasatrya))
+### Case 690: [Turn a Small Business Product Photo into Studio Shots](https://evolink.ai/nano-banana-3-prompts) (by [@heygasatrya](https://x.com/heygasatrya))
 
 [Back to Gallery](../README.md#case-690)
 
-[Original post](https://x.com/gasatrya/status/2131375324751610072)
+[Original post](https://x.com/heygasatrya/status/2131375324751610072)
 
 **The creator shares product-photography variants generated from an ordinary product image.**
 
