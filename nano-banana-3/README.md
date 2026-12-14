@@ -130,10 +130,10 @@
 Paste this command into your coding agent to install the skill. Then give it your brief and ask it to use `nano-banana-parallax` to build a scroll-driven 2.5D website.
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
-Image generation uses `EVOLINK_API_KEY` or a connected EvoLink MCP server. [Agent setup guide](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) or an [API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) stored in `EVOLINK_API_KEY`. [Setup guide](../llms-install.md)
 
 </details>
 

@@ -36,42 +36,42 @@ Cinco skills para agentes que convierten Nano Banana 3 en un resultado terminado
 **🌐 Web con parallax**: a partir de un brief o una imagen, una web 2.5D en 4K que se mueve con el scroll.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Personaje estilo Live2D**: a partir de una imagen o una frase, un personaje web interactivo que sigue el ratón, parpadea y mueve los labios.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ Póster animado 2.5D**: una imagen se separa en capas transparentes y se convierte en un vídeo de paralaje 2.5D, con las capas incluidas. Si le das un producto o un eslogan, también crea un póster de texto 3D con el titular detrás del sujeto.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ Set de imágenes para e-commerce**: un producto se convierte en un set completo para tu tienda. Nano Banana 3 crea la foto principal, la separa en capas editables, coloca el producto en fondos nuevos con sombras reales y edita variantes sobre la misma foto; después la skill monta 12 páginas de detalle y 10 variantes de anuncio (3:4 / 1:1 / 9:16) con textos y precios editables.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 Reiluminación interactiva**: una escena nocturna (una foto o una frase) se convierte en una página donde cada lámpara se apaga y se enciende. Haz clic en una lámpara de la imagen, cambia el color de cualquier luz, arrastra un orbe de luz por la escena con sombras y reflejos en el suelo mojado, y añade lluvia iluminada por las lámparas o niebla con halos. Se entrega como un único archivo HTML con su panel de control, más un vídeo de demostración de la página en uso.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 Todos con un solo comando:
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 Después pide, por ejemplo: `Usa nano-banana-parallax para crear una web con parallax para una casa de té en la montaña` o `Usa nano-banana-live2d para convertir esta imagen de personaje en un avatar estilo Live2D`.
 
-Las imágenes las genera Nano Banana 3 a través de EvoLink: [crea una API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) y guárdala como `EVOLINK_API_KEY`; el skill de parallax también funciona con un servidor EvoLink MCP conectado. Guía de instalación para agentes: [llms-install.md](llms-install.md)
+Las cinco habilidades admiten [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) o una [clave de API](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) guardada en `EVOLINK_API_KEY`. [Guía de instalación](llms-install.md)
 
 <a id="menu"></a>
 
@@ -215,7 +215,7 @@ Las imágenes las genera Nano Banana 3 a través de EvoLink: [crea una API key](
 Pega este comando en tu agente de programación para instalar la skill. Después, dale tu idea y pídele que use `nano-banana-parallax` para crear un sitio web 2.5D con paralaje al desplazarse.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 Para generar imágenes, usa `EVOLINK_API_KEY` o una conexión a EvoLink MCP. [Guía de instalación para agentes](llms-install.md)

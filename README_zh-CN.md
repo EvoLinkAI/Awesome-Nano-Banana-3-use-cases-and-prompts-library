@@ -36,42 +36,42 @@
 **🌐 视差网站**：给一段需求或一张图，做出能随滚动变化的 4K 2.5D 视差网站。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Live2D 风格角色**：给一张图或一句话，做出会跟随鼠标、眨眼、动嘴的网页互动角色。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ 2.5D 动态海报**：一张图拆成透明图层，做成 2.5D 视差视频，并附上图层素材；给了产品或文案，还会做一支文字藏在主体后面的 3D 文字海报。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ 电商整套图**：给一个产品，出一整套店铺素材。Nano Banana 3 生成主图，把主图拆成可编辑图层，把产品连同真实阴影放进新背景，在同一张图上改出变体；再排成 12 张详情页和 10 张投流图（3:4 / 1:1 / 9:16），文案和价格都能改。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 交互式光影**：给一张夜景照片或一句话，做出每盏灯都能开关的网页。点画面里的灯就能开关，每盏灯都能改颜色；拖动光球照亮场景，有影子和湿地面倒影；还能加被灯照亮的雨和带光晕的雾。交付一个带操作面板的 HTML 文件，外加一支操作演示视频。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 一条命令装全部：
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 然后这样说，例如：`用 nano-banana-parallax 给一家山间茶馆做一个视差网站`，或 `用 nano-banana-live2d 把这张角色图做成 Live2D 风格形象`。
 
-图片由 Nano Banana 3 通过 EvoLink 生成：[创建 API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key)，设为 `EVOLINK_API_KEY`；视差 Skill 也可以用已连接的 EvoLink MCP。给 Agent 的安装指南：[llms-install.md](llms-install.md)
+5 个 Skill 都支持两种方式。选择 [连接 EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) 并在浏览器授权，或 [获取 API Key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) 并在本地设置 `EVOLINK_API_KEY`。[安装指南](llms-install.md)
 
 <a id="menu"></a>
 
@@ -215,7 +215,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 把下面的命令复制给你的编程 Agent 安装 Skill，再把你的需求交给它，请它用 `nano-banana-parallax` 搭一个随滚动变化的 2.5D 视差网页。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 生成图片需要 `EVOLINK_API_KEY`，也可以使用已连接的 EvoLink MCP。 [Agent 安装指南](llms-install.md)

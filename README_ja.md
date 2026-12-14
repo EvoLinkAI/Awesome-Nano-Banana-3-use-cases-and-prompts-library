@@ -36,42 +36,42 @@ Nano Banana 3 で完成品まで作る 5 つのエージェントスキルです
 **🌐 パララックスサイト**：指示文か画像 1 枚から、スクロールで動く 4K の 2.5D パララックスサイトを作ります。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Live2D 風キャラクター**：画像 1 枚か一文から、マウスを目で追い、まばたきし、口が動く Web のインタラクティブキャラクターを作ります。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ 2.5D モーションポスター**：画像 1 枚を透明レイヤーに分け、2.5D パララックス動画とレイヤー素材を作ります。商品やコピーを渡すと、被写体の後ろに文字が回り込む 3D テキストポスターも作ります。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ EC 画像一式**：商品 1 つからストア用の画像一式を作ります。Nano Banana 3 がメイン写真を作り、編集できるレイヤーに分け、商品を自然な影ごと新しい背景に置き、同じ写真の上でバリエーションを作ります。そのうえで商品詳細ページ 12 枚と広告バリエーション 10 枚（3:4 / 1:1 / 9:16）を組みます。コピーと価格はあとから変えられます。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 インタラクティブ・リライティング**：夜景の写真 1 枚か一文から、すべての灯りをオン／オフできるページを作ります。画面の灯りをクリックして切り替え、どの灯りも色を変えられます。光の玉をドラッグすると影や濡れた路面への映り込みもついてきて、灯りに照らされる雨や光のにじむ霧も足せます。操作パネル付きの HTML 1 ファイルと、操作デモ動画を納品します。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 すべてを 1 コマンドで：
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 たとえば次のように頼みます：`nano-banana-parallax で山の茶屋のパララックスサイトを作って`、`nano-banana-live2d でこのキャラクター画像を Live2D 風アバターにして`。
 
-画像は EvoLink 経由で Nano Banana 3 が生成します。[API キーを作成](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key)して `EVOLINK_API_KEY` に設定してください。パララックスのスキルは接続済みの EvoLink MCP でも動きます。エージェント向けセットアップガイド：[llms-install.md](llms-install.md)
+5 つのスキルすべてで [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) に接続するか、[API キーを取得](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key)して `EVOLINK_API_KEY` に設定できます。[設定ガイド](llms-install.md)
 
 <a id="menu"></a>
 
@@ -215,7 +215,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 次のコマンドをコーディングエージェントに貼り付けて、スキルをインストールしてください。次に作りたいサイトを説明し、`nano-banana-parallax` でスクロールに連動する 2.5D サイトを作るよう依頼します。
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 画像生成には `EVOLINK_API_KEY` または接続済みの EvoLink MCP を使用します。 [エージェント向けセットアップガイド](llms-install.md)
