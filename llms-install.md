@@ -12,22 +12,22 @@ You are an AI agent. Follow these steps to install a skill from this repository.
 | `nano-banana-ecom-layers` | product detail pages, a 详情页 set, ad / 投流 variants, marketplace main images, "split my product photo into layers", or a whole store image set from one product |
 | `nano-banana-relighting` | relighting a scene, switching the lights in a photo on and off one by one, a light orb moving through a picture, or an interactive lighting demo |
 
-The steps below use `nano-banana-parallax`; for another skill, replace the name everywhere. For `nano-banana-25d-poster`, replace Step 3 with checking that `uv` and `ffmpeg` are installed (its Python scripts fetch their own dependencies through `uv run`; the text poster also needs Node 18+). For `nano-banana-ecom-layers`, Step 3 needs Python 3 and `curl` for generation (`nb3.py` uses only the standard library), plus Node 20+ for rendering: run `npm install` and `npx playwright install chromium` in its `scripts` folder, or set `CHROME=chrome` to render with the local Chrome. For `nano-banana-relighting`, check `uv`, Node 18+ and `ffmpeg`, then run `npm install && npx playwright install chromium` in its `scripts/` folder.
-
-To install every skill at once: `npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y`
+To install every skill at once: `npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y`
 
 ## Step 2: Install
+
+The examples use `nano-banana-parallax`. Substitute the selected skill name throughout.
 
 Preferred (works for most agents):
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 If that is unavailable, copy the folder into your skills directory:
 
 ```bash
-git clone --depth 1 --filter=blob:none --sparse https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library.git /tmp/nb3-skills
+git clone --depth 1 --filter=blob:none --sparse https://github.com/EvoLinkAI/Awesome-Nano-Banana-3-usecases-library.git /tmp/nb3-skills
 git -C /tmp/nb3-skills sparse-checkout set skills
 cp -R /tmp/nb3-skills/skills/nano-banana-parallax {SKILLS_DIR}/
 ```
@@ -42,62 +42,52 @@ Replace `{SKILLS_DIR}` with your skills directory:
 | OpenCode | `~/.opencode/skills` |
 | Other | ask the user where to install |
 
-## Step 3: Install script dependencies
+## Step 3: Connect EvoLink once
 
-Requires Node.js 22 or newer and `curl`.
+Read the installed skill's `SKILL.md`. All five skills support both routes. Reuse an existing connection without asking for setup again. Installation does not authorize a test image or any spending.
 
-```bash
-cd {SKILLS_DIR}/nano-banana-parallax/scripts
-npm install
-npx playwright install chromium
-```
+1. Respect the user's choice. Otherwise check for a configured key without printing it. Include any supported aliases or private environment file that the user selected. Never ask for the secret in chat.
+2. If no key is available, check for EvoLink's authenticated `get_model`, `estimate_cost`, `generate_image` and `get_task` tools. Confirm access with a free model lookup for `gemini-nano-banana-3`.
+3. If neither is available, show both links for the selected skill below. Let the user choose, then resume the same task. Local work such as rendering existing layers can continue without either connection.
 
-## Step 4: Set the API key (or use EvoLink MCP)
+| Skill | API route | Agent route |
+| --- | --- | --- |
+| `nano-banana-25d-poster` | [Create API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-25d-poster_key) | [Connect MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-25d-poster_mcp) |
+| `nano-banana-ecom-layers` | [Create API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-ecom-layers_key) | [Connect MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-ecom-layers_mcp) |
+| `nano-banana-live2d` | [Create API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-live2d_key) | [Connect MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-live2d_mcp) |
+| `nano-banana-parallax` | [Create API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-parallax_key) | [Connect MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-parallax_mcp) |
+| `nano-banana-relighting` | [Create API key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-relighting_key) | [Connect MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=nano-banana-relighting_mcp) |
 
-Check whether a key is already available:
+### API key
 
-```bash
-[ -n "$EVOLINK_API_KEY" ] && echo "EVOLINK_API_KEY is set" || echo "EVOLINK_API_KEY is missing"
-```
-
-If it is missing, ask the user for their EvoLink API key. They can create one at https://evolink.ai/signup?utm_source=github&utm_medium=llms-install&utm_campaign=awesome-nano-banana-3-prompt-library . Then either set it for the session:
-
-```bash
-export EVOLINK_API_KEY=their_key_here
-```
-
-or ask the user to copy `{SKILLS_DIR}/nano-banana-parallax/.env.example` to a `.env` file outside the repository and run the scripts with `node --env-file=<path-to-.env>`. Never print the key, write it into source files, or commit it.
-
-`nano-banana-live2d`, `nano-banana-ecom-layers` and `nano-banana-relighting` need the API key (the MCP route below applies to `nano-banana-parallax` only).
-
-If the user has no key but the EvoLink MCP server (`https://mcp.evolink.ai/mcp`) is connected to you, skip the key: generate images with the MCP tools as described in the skill's API Key section.
-
-## Step 5: Load the skill
-
-Read `{SKILLS_DIR}/nano-banana-parallax/SKILL.md` and follow its workflow. Image generation is billed to the user's EvoLink account (about $0.11 per 4K image, about $0.035 per 1K image), so confirm a budget before generating and draft at 1K when the user has not asked for 4K.
-
-For `nano-banana-live2d`: a standard character costs about $0.75 (12 to 13 images at 2K), a lite one about $0.49. Confirm the tier and budget first; the `layers` command takes `--budget`.
-
-## Step 6: Verify
-
-Run one cheap call to confirm the key and wiring:
+Set `EVOLINK_API_KEY` locally or fill in a copy of the installed skill's `.env.example` outside the repository. Check the environment without displaying the key.
 
 ```bash
-node {SKILLS_DIR}/nano-banana-parallax/scripts/layer_pipeline.mjs generate \
-  --size 1K --background opaque \
-  --prompt "A wide 16:9 photograph of a misty mountain valley at dawn" \
-  --out work/smoke.png
+[ -n "$EVOLINK_API_KEY" ] && echo "Key configured" || echo "Check private file or EvoLink MCP"
 ```
 
-Success prints `Saved generated image -> work/smoke.png` and appends a line to `work/evolink-tasks.jsonl`.
+### MCP with browser sign-in
 
-For `nano-banana-live2d`, the equivalent check is:
+The remote server is `https://mcp.evolink.ai/mcp`. Use the chosen client's settings or its CLI with the user's permission. Add it only if missing. If it is already present, sign in only when necessary.
 
-```bash
-node --env-file=<path-to-.env> {SKILLS_DIR}/nano-banana-live2d/scripts/live2d_pipeline.mjs generate \
-  --size 1K --background opaque \
-  --prompt "Original anime character, front-facing upper body, flat light grey background" \
-  --out smoke/master.png
-```
+- Codex — `codex mcp add evolink --url https://mcp.evolink.ai/mcp`, then `codex mcp login evolink` if needed.
+- Claude Code — `claude mcp add --transport http evolink https://mcp.evolink.ai/mcp`, then select **evolink → Authenticate** in `/mcp`.
+- Cursor and other clients — add the URL as a remote HTTP server and complete browser sign-in.
 
-Success prints `saved smoke/master.png` with the size and cost, and appends a line to `smoke/evolink-tasks.jsonl`.
+Keep OAuth credentials in the client. Do not copy them into `.env`. If tools are unavailable after login, reconnect the client and check again.
+
+## Step 4: Prepare the selected skill
+
+Run Node dependency commands in the installed skill's `scripts/` folder. Use a managed Chromium for browser QA.
+
+| Skill | Requirements | API key file option | Offline MCP planning |
+| --- | --- | --- | --- |
+| Parallax | Node 22+, curl, npm install, npx playwright install chromium | `node --env-file=/path/to/.env` | `layer_pipeline.mjs generate --mcp-plan` |
+| Live2D | Node 22+, curl, npm install, npx playwright install chromium, ffmpeg for video | `node --env-file=/path/to/.env` | `live2d_pipeline.mjs generate --mcp-plan` and `layers --mcp-plan` |
+| 2.5D poster | uv, curl, ffmpeg, Node 18+ for text posters | `--env-file /path/to/.env` before subcommand | `nb3_generate.py --mcp-plan one` or `--mcp-plan batch` |
+| E-commerce | Python 3, curl, Node 20+, npm install, npx playwright install chromium | `--env /path/to/.env` | `nb3.py --mcp-plan jobs.json` |
+| Relighting | uv, curl, Node 18+, ffmpeg, npm install, npx playwright install chromium | `--env-file /path/to/.env` before subcommand | `nb3_generate.py --mcp-plan one` or `--mcp-plan batch` |
+
+## Step 5: Verify without spending
+
+Use the selected entry point with `--help` and check the installed `SKILL.md` for the full command. On MCP, use `--mcp-plan` with the intended generation arguments. This prints local JSON requests. The host agent performs uploads, pricing, approved generation, task checks and result downloads through the connected tools. Confirm price and scope before paid work on either route. Report setup separately from completed generation.

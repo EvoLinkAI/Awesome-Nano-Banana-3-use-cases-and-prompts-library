@@ -130,10 +130,10 @@
 把下面的命令复制给你的编程 Agent 安装 Skill，再把你的需求交给它，请它用 `nano-banana-parallax` 搭一个随滚动变化的 2.5D 视差网页。
 
 ```bash
-npx skills add cheercheung/nano-banana-3-skills-for-production --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
-生成图片需要 `EVOLINK_API_KEY`，也可以使用已连接的 EvoLink MCP。 [Agent 安装指南](https://github.com/cheercheung/nano-banana-3-skills-for-production/blob/main/llms-install.md)
+5 个 Skill 都支持两种方式。选择 [连接 EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) 并在浏览器授权，或 [获取 API Key](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) 并在本地设置 `EVOLINK_API_KEY`。[安装指南](../llms-install.md)
 
 </details>
 

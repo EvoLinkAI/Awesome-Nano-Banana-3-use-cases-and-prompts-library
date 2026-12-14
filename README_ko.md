@@ -36,42 +36,42 @@ Nano Banana 3로 완성본까지 만들어 주는 에이전트 스킬 5개입니
 **🌐 패럴랙스 웹사이트**: 요청 문장이나 이미지 한 장으로 스크롤에 반응하는 4K 2.5D 패럴랙스 웹사이트를 만듭니다.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Live2D 스타일 캐릭터**: 이미지 한 장이나 문장 하나로 마우스를 따라보고, 눈을 깜빡이고, 입을 움직이는 웹 인터랙티브 캐릭터를 만듭니다.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ 2.5D 모션 포스터**: 이미지 한 장을 투명 레이어로 나눠 2.5D 패럴랙스 영상과 레이어 소스를 만듭니다. 제품이나 카피를 주면 글자가 피사체 뒤로 들어가는 3D 텍스트 포스터도 만듭니다.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ 이커머스 이미지 세트**: 제품 하나로 스토어용 이미지 한 세트를 만듭니다. Nano Banana 3가 메인 사진을 만들고, 편집 가능한 레이어로 나누고, 제품을 실제 그림자와 함께 새 배경에 배치하고, 같은 사진에서 변형을 만듭니다. 그다음 상세페이지 12장과 광고 변형 10장(3:4 / 1:1 / 9:16)을 구성하며, 문구와 가격은 수정할 수 있습니다.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 인터랙티브 리라이팅**: 야경 사진 한 장이나 문장 하나로 모든 조명을 켜고 끌 수 있는 페이지를 만듭니다. 화면 속 조명을 클릭해 켜고 끄고, 어떤 조명이든 색을 바꿀 수 있습니다. 빛 구슬을 드래그하면 그림자와 젖은 바닥의 반사가 따라오고, 조명에 비치는 비와 빛 번짐이 있는 안개도 더할 수 있습니다. 조작 패널이 있는 HTML 파일 하나와 조작 데모 영상을 함께 제공합니다.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 한 번에 모두 설치:
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 예를 들어 이렇게 요청하세요: `nano-banana-parallax로 산속 찻집 패럴랙스 사이트를 만들어 줘`, `nano-banana-live2d로 이 캐릭터 이미지를 Live2D 스타일 아바타로 만들어 줘`.
 
-이미지는 EvoLink를 통해 Nano Banana 3가 생성합니다. [API 키를 만들고](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) `EVOLINK_API_KEY`로 설정하세요. 패럴랙스 스킬은 연결된 EvoLink MCP로도 작동합니다. 에이전트용 설치 가이드: [llms-install.md](llms-install.md)
+다섯 스킬 모두 [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp)에 연결하거나 [API 키](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key)를 발급받아 `EVOLINK_API_KEY`에 설정할 수 있습니다. [설치 안내](llms-install.md)
 
 <a id="menu"></a>
 
@@ -215,7 +215,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 아래 명령을 코딩 에이전트에 붙여 넣어 스킬을 설치하세요. 그런 다음 만들고 싶은 사이트를 설명하고 `nano-banana-parallax`로 스크롤에 반응하는 2.5D 웹사이트를 만들어 달라고 요청하세요.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 이미지를 생성하려면 `EVOLINK_API_KEY` 또는 연결된 EvoLink MCP가 필요합니다. [에이전트 설치 가이드](llms-install.md)

@@ -36,42 +36,42 @@ Nano Banana 3 ile bitmiş iş çıkaran beş ajan becerisi. Bir komutu Claude Co
 **🌐 Parallax web sitesi**: bir brief veya tek bir görselden, kaydırdıkça hareket eden 4K 2.5D parallax web sitesi.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Live2D tarzı karakter**: tek bir görsel veya tek bir cümleden, fareyi takip eden, göz kırpan ve dudaklarını oynatan etkileşimli bir web karakteri.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ 2.5D hareketli poster**: tek bir görsel şeffaf katmanlara ayrılır ve 2.5D paralaks videoya dönüşür; katmanlar da verilir. Ürün veya slogan verirseniz, yazının öznenin arkasından geçtiği bir 3D metin posteri de hazırlar.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ E-ticaret görsel seti**: tek bir üründen eksiksiz bir mağaza seti çıkar. Nano Banana 3 ana fotoğrafı üretir, düzenlenebilir katmanlara ayırır, ürünü gerçek gölgeleriyle yeni arka planlara yerleştirir ve varyantları aynı fotoğraf üzerinde düzenler; ardından beceri 12 ürün detay sayfası ve 10 reklam varyantı (3:4 / 1:1 / 9:16) hazırlar, metinler ve fiyatlar düzenlenebilir.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 Etkileşimli yeniden aydınlatma**: tek bir gece sahnesinden (bir fotoğraf veya bir cümle) her lambanın açılıp kapanabildiği bir sayfa çıkar. Görseldeki bir lambaya tıklayın, herhangi bir ışığın rengini değiştirin, gölgeleri ve ıslak zemindeki yansımalarıyla bir ışık küresini sahnede gezdirin, lambaların aydınlattığı yağmur ya da haleli sis ekleyin. Kontrol paneliyle birlikte tek bir HTML dosyası ve sayfanın kullanımını gösteren bir demo videosu olarak teslim edilir.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 Hepsini tek komutla:
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 Sonra örneğin şöyle isteyin: `nano-banana-parallax ile dağdaki bir çay evi için parallax web sitesi yap` veya `nano-banana-live2d ile bu karakter görselini Live2D tarzı bir avatara dönüştür`.
 
-Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluşturun](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) ve `EVOLINK_API_KEY` olarak ayarlayın; parallax becerisi bağlı bir EvoLink MCP sunucusuyla da çalışır. Ajanlar için kurulum kılavuzu: [llms-install.md](llms-install.md)
+Beş becerinin tümü [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) veya `EVOLINK_API_KEY` olarak ayarlanan bir [API anahtarı](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) ile çalışır. [Kurulum](llms-install.md)
 
 <a id="menu"></a>
 
@@ -215,7 +215,7 @@ Görselleri EvoLink üzerinden Nano Banana 3 üretir: [bir API anahtarı oluştu
 Beceriyi yüklemek için bu komutu kodlama ajanına yapıştırın. Ardından projenizi anlatın ve `nano-banana-parallax` ile kaydırmaya tepki veren bir 2,5D web sitesi oluşturmasını isteyin.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu gerekir. [Ajan kurulum kılavuzu](llms-install.md)

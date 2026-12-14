@@ -36,42 +36,42 @@
 **🌐 Сайт с параллаксом**: из описания или одного изображения получается 4K-сайт в 2.5D с параллаксом при прокрутке.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 **🎭 Персонаж в стиле Live2D**: из одного изображения или одной фразы получается интерактивный веб-персонаж, который следит за курсором, моргает и двигает губами.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-live2d
 ```
 
 **🎞️ 2.5D-постер**: одно изображение раскладывается на прозрачные слои и превращается в 2.5D-видео с параллаксом, слои прилагаются. Если дать товар или слоган, получится ещё и 3D-постер с текстом за объектом.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-25d-poster
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-25d-poster
 ```
 
 **🛍️ Набор изображений для магазина**: из одного товара получается полный набор для магазина. Nano Banana 3 делает главное фото, раскладывает его на редактируемые слои, ставит товар на новые фоны с настоящими тенями и меняет варианты прямо на том же фото; затем навык собирает 12 страниц товара и 10 рекламных вариантов (3:4 / 1:1 / 9:16) с редактируемыми текстами и ценами.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-ecom-layers
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-ecom-layers
 ```
 
 **💡 Интерактивное освещение**: из ночной сцены (фото или одной фразы) получается страница, где каждый фонарь можно выключить и включить. Щёлкните по фонарю на картинке, смените цвет любого света, проведите по сцене световой шар с тенями и отражениями на мокрой мостовой, добавьте дождь, подсвеченный фонарями, или туман с ореолами. Результат: один HTML-файл с панелью управления и демо-видео работы со страницей.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-relighting
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-relighting
 ```
 
 Все сразу одной командой:
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -y
 ```
 
 Затем попросите, например: `Сделай с помощью nano-banana-parallax сайт с параллаксом для горного чайного домика` или `Сделай с помощью nano-banana-live2d аватар в стиле Live2D из этого изображения персонажа`.
 
-Изображения генерирует Nano Banana 3 через EvoLink: [создайте API-ключ](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) и задайте его в `EVOLINK_API_KEY`; навык параллакса работает и с подключённым сервером EvoLink MCP. Руководство по установке для агентов: [llms-install.md](llms-install.md)
+Для всех пяти навыков подключите [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_mcp) или задайте [ключ API](https://evolink.ai/dashboard/keys?utm_source=github&utm_medium=readme&utm_campaign=awesome-nano-banana-3-prompt-library&utm_content=skills_key) в `EVOLINK_API_KEY`. [Инструкция](llms-install.md)
 
 <a id="menu"></a>
 
@@ -217,7 +217,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill '*' -g -y
 Вставьте эту команду в агента для программирования, чтобы установить навык. Затем опишите проект и попросите агента создать с помощью `nano-banana-parallax` сайт с 2,5D-параллаксом при прокрутке.
 
 ```bash
-npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-parallax
+npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-banana-parallax
 ```
 
 Для генерации изображений нужен `EVOLINK_API_KEY` или подключённый EvoLink MCP. [Руководство по установке для агентов](llms-install.md)
