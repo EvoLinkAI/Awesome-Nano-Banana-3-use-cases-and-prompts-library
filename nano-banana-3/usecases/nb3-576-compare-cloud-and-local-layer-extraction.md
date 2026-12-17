@@ -1,9 +1,9 @@
 <a id="case-576"></a>
-### Case 576: [Compare Cloud and Local Layer Extraction](https://evolink.ai/nano-banana-3-prompts) (by [@aiemon_creator](https://x.com/aiemon_creator))
+### Case 576: [Compare Cloud and Local Layer Extraction](https://evolink.ai/nano-banana-3-prompts) (by [@kawasaki_aic](https://x.com/kawasaki_aic))
 
 [Back to Gallery](../README.md#case-576)
 
-[Original post](https://x.com/aiemon_creator/status/2131249775844765740)
+[Original post](https://x.com/kawasaki_aic/status/2131249775844765740)
 
 **The same image is split by Nano Banana 3 in Flow and local LayerGen. The creator reports results from a 16 GB RTX 4070 Ti SUPER.**
 
