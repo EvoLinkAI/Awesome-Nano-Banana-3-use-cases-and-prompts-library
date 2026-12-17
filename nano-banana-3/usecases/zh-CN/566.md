@@ -1,9 +1,9 @@
 <a id="case-566"></a>
-### 案例 566: [做一个 R34 改装零件交互图鉴](https://evolink.ai/nano-banana-3-prompts) (作者 [@aiemon_creator](https://x.com/aiemon_creator))
+### 案例 566: [做一个 R34 改装零件交互图鉴](https://evolink.ai/nano-banana-3-prompts) (作者 [@kawasaki_aic](https://x.com/kawasaki_aic))
 
 [返回案例画廊](../../README_zh-CN.md#case-566)
 
-[查看原帖](https://x.com/aiemon_creator/status/2131365891505856821)
+[查看原帖](https://x.com/kawasaki_aic/status/2131365891505856821)
 
 **Antigravity 和 Gemini API 把 Nano Banana 3 结果组装成交互车库，可以查看 R34 的改装件。**
 
