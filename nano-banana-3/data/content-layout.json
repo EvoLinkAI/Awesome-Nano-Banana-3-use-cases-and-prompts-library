@@ -31792,29 +31792,8 @@
     },
     {
       "number": 1568,
-      "category": "web",
-      "slug": "nb3-1568",
-      "source": "https://x.com/nameleesAi/status/2133911975490933227",
-      "author": "https://x.com/nameleesAi",
-      "handle": "nameleesAi",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e06a9800.gif",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-19/2133911975490933227/gallery.gif",
-      "videos": [
-        {
-          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-19/2133911975490933227/poster-1.jpg",
-          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-19/2133911975490933227/video-1.mp4"
-        }
-      ],
-      "images": [],
-      "type": "Demo",
-      "date": "2026-12-18",
-      "prompt_sha256": null,
-      "subcategory": "web-interactive"
-    },
-    {
-      "number": 1569,
       "category": "3d-texture-blender",
-      "slug": "nb3-1569",
+      "slug": "nb3-1568",
       "source": "https://x.com/fxmqs/status/2133934383845548454",
       "author": "https://x.com/fxmqs",
       "handle": "fxmqs",
@@ -31832,9 +31811,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1570,
+      "number": 1569,
       "category": "3d-texture-blender",
-      "slug": "nb3-1570",
+      "slug": "nb3-1569",
       "source": "https://x.com/daniil_barash/status/2133961657751687181",
       "author": "https://x.com/daniil_barash",
       "handle": "daniil_barash",
@@ -31852,9 +31831,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1571,
+      "number": 1570,
       "category": "3d-texture-blender",
-      "slug": "nb3-1571",
+      "slug": "nb3-1570",
       "source": "https://x.com/fe_yukichi/status/2133831782940528727",
       "author": "https://x.com/fe_yukichi",
       "handle": "fe_yukichi",
@@ -31872,9 +31851,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1572,
+      "number": 1571,
       "category": "3d-texture-blender",
-      "slug": "nb3-1572",
+      "slug": "nb3-1571",
       "source": "https://x.com/asuka__create/status/2133867047956402192",
       "author": "https://x.com/asuka__create",
       "handle": "asuka__create",
@@ -31892,9 +31871,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1573,
+      "number": 1572,
       "category": "3d-texture-blender",
-      "slug": "nb3-1573",
+      "slug": "nb3-1572",
       "source": "https://x.com/nightmare313646/status/2133936290835947792",
       "author": "https://x.com/nightmare313646",
       "handle": "nightmare313646",
@@ -31911,9 +31890,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1574,
+      "number": 1573,
       "category": "3d-texture-blender",
-      "slug": "nb3-1574",
+      "slug": "nb3-1573",
       "source": "https://github.com/stevenke1981/blender-character-decision-loop",
       "author": "https://github.com/stevenke1981",
       "handle": "stevenke1981",
@@ -31938,9 +31917,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1575,
+      "number": 1574,
       "category": "3d-texture-blender",
-      "slug": "nb3-1575",
+      "slug": "nb3-1574",
       "source": "https://github.com/Fausting777/echo-9",
       "author": "https://github.com/Fausting777",
       "handle": "Fausting777",
@@ -31956,9 +31935,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1576,
+      "number": 1575,
       "category": "3d-texture-blender",
-      "slug": "nb3-1576",
+      "slug": "nb3-1575",
       "source": "https://x.com/sunset_evm/status/2133849121031393780",
       "author": "https://x.com/sunset_evm",
       "handle": "sunset_evm",
@@ -31988,9 +31967,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1577,
+      "number": 1576,
       "category": "3d-texture-blender",
-      "slug": "nb3-1577",
+      "slug": "nb3-1576",
       "source": "https://x.com/sunset_evm/status/2133840958303207740",
       "author": "https://x.com/sunset_evm",
       "handle": "sunset_evm",
@@ -32008,9 +31987,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1578,
+      "number": 1577,
       "category": "3d-texture-blender",
-      "slug": "nb3-1578",
+      "slug": "nb3-1577",
       "source": "https://x.com/evanpunk2077/status/2133852874312737072",
       "author": "https://x.com/evanpunk2077",
       "handle": "evanpunk2077",
@@ -32028,9 +32007,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1579,
+      "number": 1578,
       "category": "capabilities",
-      "slug": "nb3-1579",
+      "slug": "nb3-1578",
       "source": "https://x.com/mimiyori_kobo/status/2133815918623171057",
       "author": "https://x.com/mimiyori_kobo",
       "handle": "mimiyori_kobo",
@@ -32046,9 +32025,9 @@
       "subcategory": "layers"
     },
     {
-      "number": 1580,
+      "number": 1579,
       "category": "capabilities",
-      "slug": "nb3-1580",
+      "slug": "nb3-1579",
       "source": "https://x.com/Hirabayashi_Lab/status/2133869213114945918",
       "author": "https://x.com/Hirabayashi_Lab",
       "handle": "Hirabayashi_Lab",
@@ -32064,9 +32043,9 @@
       "subcategory": "layers"
     },
     {
-      "number": 1581,
+      "number": 1580,
       "category": "capabilities",
-      "slug": "nb3-1581",
+      "slug": "nb3-1580",
       "source": "https://github.com/weimenet/AIPhotoEditing",
       "author": "https://github.com/suifei",
       "handle": "suifei",
@@ -32082,9 +32061,9 @@
       "subcategory": "layers"
     },
     {
-      "number": 1582,
+      "number": 1581,
       "category": "capabilities",
-      "slug": "nb3-1582",
+      "slug": "nb3-1581",
       "source": "https://x.com/tailwind_8/status/2133808279935709590",
       "author": "https://x.com/tailwind_8",
       "handle": "tailwind_8",
@@ -32103,9 +32082,9 @@
       "subcategory": "layers"
     },
     {
-      "number": 1583,
+      "number": 1582,
       "category": "capabilities",
-      "slug": "nb3-1583",
+      "slug": "nb3-1582",
       "source": "https://x.com/tailwind_8/status/2133865765162066327",
       "author": "https://x.com/tailwind_8",
       "handle": "tailwind_8",
@@ -32124,9 +32103,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1584,
+      "number": 1583,
       "category": "design",
-      "slug": "nb3-1584",
+      "slug": "nb3-1583",
       "source": "https://github.com/ChordRacer/kpop-mv-director-skills",
       "author": "https://github.com/ChordRacer",
       "handle": "ChordRacer",
@@ -32142,9 +32121,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1585,
+      "number": 1584,
       "category": "design",
-      "slug": "nb3-1585",
+      "slug": "nb3-1584",
       "source": "https://github.com/lucasscognamiglio9/sirag-v2",
       "author": "https://github.com/lucasscognamiglio9",
       "handle": "lucasscognamiglio9",
@@ -32163,9 +32142,9 @@
       "subcategory": "data-viz"
     },
     {
-      "number": 1586,
+      "number": 1585,
       "category": "design",
-      "slug": "nb3-1586",
+      "slug": "nb3-1585",
       "source": "https://x.com/hii_studio_jp/status/2134051103071494603",
       "author": "https://x.com/hii_studio_jp",
       "handle": "hii_studio_jp",
@@ -32184,9 +32163,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1587,
+      "number": 1586,
       "category": "web",
-      "slug": "nb3-1587",
+      "slug": "nb3-1586",
       "source": "https://x.com/Greg_GL_87/status/2134010694064644225",
       "author": "https://x.com/Greg_GL_87",
       "handle": "Greg_GL_87",
@@ -32205,9 +32184,9 @@
       "subcategory": "web-interactive"
     },
     {
-      "number": 1588,
+      "number": 1587,
       "category": "design",
-      "slug": "nb3-1588",
+      "slug": "nb3-1587",
       "source": "https://x.com/itsLilyexe/status/2133974385627406505",
       "author": "https://x.com/itsLilyexe",
       "handle": "itsLilyexe",
@@ -32226,9 +32205,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1589,
+      "number": 1588,
       "category": "web",
-      "slug": "nb3-1589",
+      "slug": "nb3-1588",
       "source": "https://x.com/thtbee_/status/2134001205936590962",
       "author": "https://x.com/thtbee_",
       "handle": "thtbee_",
@@ -32247,9 +32226,9 @@
       "subcategory": "web-interactive"
     },
     {
-      "number": 1590,
+      "number": 1589,
       "category": "comparisons",
-      "slug": "nb3-1590",
+      "slug": "nb3-1589",
       "source": "https://x.com/biznissmon/status/2133906374514094490",
       "author": "https://x.com/biznissmon",
       "handle": "biznissmon",
@@ -32267,9 +32246,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1591,
+      "number": 1590,
       "category": "web",
-      "slug": "nb3-1591",
+      "slug": "nb3-1590",
       "source": "https://x.com/AdityaKTech/status/2133999017399095554",
       "author": "https://x.com/AdityaKTech",
       "handle": "AdityaKTech",
@@ -32288,9 +32267,9 @@
       "subcategory": "web-interactive"
     },
     {
-      "number": 1592,
+      "number": 1591,
       "category": "game-assets",
-      "slug": "nb3-1592",
+      "slug": "nb3-1591",
       "source": "https://x.com/geniusendy/status/2133938439724667065",
       "author": "https://x.com/geniusendy",
       "handle": "geniusendy",
@@ -32309,9 +32288,9 @@
       "subcategory": "game-playable"
     },
     {
-      "number": 1593,
+      "number": 1592,
       "category": "design",
-      "slug": "nb3-1593",
+      "slug": "nb3-1592",
       "source": "https://x.com/LoganWorkmanArt/status/2133742620740379035",
       "author": "https://x.com/LoganWorkmanArt",
       "handle": "LoganWorkmanArt",
@@ -32327,9 +32306,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1594,
+      "number": 1593,
       "category": "comparisons",
-      "slug": "nb3-1594",
+      "slug": "nb3-1593",
       "source": "https://x.com/Hyunsuk/status/2133720706395537649",
       "author": "https://x.com/Hyunsuk",
       "handle": "Hyunsuk",
@@ -32346,9 +32325,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1595,
+      "number": 1594,
       "category": "design",
-      "slug": "nb3-1595",
+      "slug": "nb3-1594",
       "source": "https://x.com/yuzheng132323/status/2133699007729811888",
       "author": "https://x.com/yuzheng132323",
       "handle": "yuzheng132323",
@@ -32366,9 +32345,9 @@
       "subcategory": "architecture"
     },
     {
-      "number": 1596,
+      "number": 1595,
       "category": "design",
-      "slug": "nb3-1596",
+      "slug": "nb3-1595",
       "source": "https://x.com/abacusai/status/2133970558836674770",
       "author": "https://x.com/abacusai",
       "handle": "abacusai",
@@ -32387,9 +32366,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1597,
+      "number": 1596,
       "category": "design",
-      "slug": "nb3-1597",
+      "slug": "nb3-1596",
       "source": "https://x.com/AdventureGenAI/status/2133964412159754422",
       "author": "https://x.com/AdventureGenAI",
       "handle": "AdventureGenAI",
@@ -32405,9 +32384,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1598,
+      "number": 1597,
       "category": "capabilities",
-      "slug": "nb3-1598",
+      "slug": "nb3-1597",
       "source": "https://x.com/Fujimoto_hina/status/2133955760401104997",
       "author": "https://x.com/Fujimoto_hina",
       "handle": "Fujimoto_hina",
@@ -32426,9 +32405,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1599,
+      "number": 1598,
       "category": "design",
-      "slug": "nb3-1599",
+      "slug": "nb3-1598",
       "source": "https://x.com/RBLabQ/status/2133939596107104432",
       "author": "https://x.com/RBLabQ",
       "handle": "RBLabQ",
@@ -32447,9 +32426,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1600,
+      "number": 1599,
       "category": "design",
-      "slug": "nb3-1600",
+      "slug": "nb3-1599",
       "source": "https://x.com/Alaryn_Heart/status/2133928016560734330",
       "author": "https://x.com/Alaryn_Heart",
       "handle": "Alaryn_Heart",
@@ -32466,9 +32445,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1601,
+      "number": 1600,
       "category": "design",
-      "slug": "nb3-1601",
+      "slug": "nb3-1600",
       "source": "https://x.com/gensoFX/status/2133913791901634861",
       "author": "https://x.com/gensoFX",
       "handle": "gensoFX",
@@ -32484,9 +32463,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1602,
+      "number": 1601,
       "category": "design",
-      "slug": "nb3-1602",
+      "slug": "nb3-1601",
       "source": "https://x.com/createwithabs/status/2133912795267625193",
       "author": "https://x.com/createwithabs",
       "handle": "createwithabs",
@@ -32502,9 +32481,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1603,
+      "number": 1602,
       "category": "design",
-      "slug": "nb3-1603",
+      "slug": "nb3-1602",
       "source": "https://x.com/Baizhou_AI/status/2133911079793414414",
       "author": "https://x.com/Baizhou_AI",
       "handle": "Baizhou_AI",
@@ -32531,9 +32510,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1604,
+      "number": 1603,
       "category": "comics",
-      "slug": "nb3-1604",
+      "slug": "nb3-1603",
       "source": "https://x.com/SATAHGO_NOGO/status/2133785382059958418",
       "author": "https://x.com/SATAHGO_NOGO",
       "handle": "SATAHGO_NOGO",
@@ -32551,9 +32530,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1605,
+      "number": 1604,
       "category": "design",
-      "slug": "nb3-1605",
+      "slug": "nb3-1604",
       "source": "https://x.com/iamsoulAI/status/2133782839925800975",
       "author": "https://x.com/iamsoulAI",
       "handle": "iamsoulAI",
@@ -32569,9 +32548,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1606,
+      "number": 1605,
       "category": "design",
-      "slug": "nb3-1606",
+      "slug": "nb3-1605",
       "source": "https://x.com/socialwithaayan/status/2133780745726595306",
       "author": "https://x.com/socialwithaayan",
       "handle": "socialwithaayan",
@@ -32590,9 +32569,9 @@
       "subcategory": "ecommerce"
     },
     {
-      "number": 1607,
+      "number": 1606,
       "category": "comparisons",
-      "slug": "nb3-1607",
+      "slug": "nb3-1606",
       "source": "https://x.com/KeoKeoZ/status/2133766623756751188",
       "author": "https://x.com/KeoKeoZ",
       "handle": "KeoKeoZ",
@@ -32610,9 +32589,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1608,
+      "number": 1607,
       "category": "design",
-      "slug": "nb3-1608",
+      "slug": "nb3-1607",
       "source": "https://x.com/katsumoto_ukyou/status/2133751750687662423",
       "author": "https://x.com/katsumoto_ukyou",
       "handle": "katsumoto_ukyou",
@@ -32629,9 +32608,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1609,
+      "number": 1608,
       "category": "design",
-      "slug": "nb3-1609",
+      "slug": "nb3-1608",
       "source": "https://x.com/Suba_X1/status/2133748017962561750",
       "author": "https://x.com/Suba_X1",
       "handle": "Suba_X1",
@@ -32647,9 +32626,9 @@
       "subcategory": "data-viz"
     },
     {
-      "number": 1610,
+      "number": 1609,
       "category": "comparisons",
-      "slug": "nb3-1610",
+      "slug": "nb3-1609",
       "source": "https://x.com/iwashima202508/status/2133747670900744643",
       "author": "https://x.com/iwashima202508",
       "handle": "iwashima202508",
@@ -32666,9 +32645,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1611,
+      "number": 1610,
       "category": "design",
-      "slug": "nb3-1611",
+      "slug": "nb3-1610",
       "source": "https://x.com/7iJ7t7EpWD53057/status/2133746044169310540",
       "author": "https://x.com/7iJ7t7EpWD53057",
       "handle": "7iJ7t7EpWD53057",
@@ -32696,9 +32675,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1612,
+      "number": 1611,
       "category": "design",
-      "slug": "nb3-1612",
+      "slug": "nb3-1611",
       "source": "https://x.com/yuto01403093/status/2133997279577337931",
       "author": "https://x.com/yuto01403093",
       "handle": "yuto01403093",
@@ -32714,9 +32693,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1613,
+      "number": 1612,
       "category": "design",
-      "slug": "nb3-1613",
+      "slug": "nb3-1612",
       "source": "https://x.com/iamsoulAI/status/2133982443141251157",
       "author": "https://x.com/iamsoulAI",
       "handle": "iamsoulAI",
@@ -32732,9 +32711,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1614,
+      "number": 1613,
       "category": "design",
-      "slug": "nb3-1614",
+      "slug": "nb3-1613",
       "source": "https://x.com/nansolooo/status/2133973366168322365",
       "author": "https://x.com/nansolooo",
       "handle": "nansolooo",
@@ -32750,9 +32729,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1615,
+      "number": 1614,
       "category": "game-assets",
-      "slug": "nb3-1615",
+      "slug": "nb3-1614",
       "source": "https://x.com/indrazm/status/2133972002797166859",
       "author": "https://x.com/indrazm",
       "handle": "indrazm",
@@ -32771,9 +32750,9 @@
       "subcategory": "game-playable"
     },
     {
-      "number": 1616,
+      "number": 1615,
       "category": "comparisons",
-      "slug": "nb3-1616",
+      "slug": "nb3-1615",
       "source": "https://x.com/mentuur_x/status/2133834652964040763",
       "author": "https://x.com/mentuur_x",
       "handle": "mentuur_x",
@@ -32789,9 +32768,9 @@
       "prompt_sha256": "7cb3936a08ccad0d196badc04f0935c7e5b65489d0c6cdb36ab82d556c9649cc"
     },
     {
-      "number": 1617,
+      "number": 1616,
       "category": "design",
-      "slug": "nb3-1617",
+      "slug": "nb3-1616",
       "source": "https://x.com/googlejapan/status/2133804456743420173",
       "author": "https://x.com/googlejapan",
       "handle": "googlejapan",
@@ -32810,9 +32789,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1618,
+      "number": 1617,
       "category": "comparisons",
-      "slug": "nb3-1618",
+      "slug": "nb3-1617",
       "source": "https://x.com/Katze_lover/status/2133802749271969911",
       "author": "https://x.com/Katze_lover",
       "handle": "Katze_lover",
@@ -32829,9 +32808,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1619,
+      "number": 1618,
       "category": "3d-texture-blender",
-      "slug": "nb3-1619",
+      "slug": "nb3-1618",
       "source": "https://x.com/purohatsu/status/2133802205346226587",
       "author": "https://x.com/purohatsu",
       "handle": "purohatsu",
@@ -32851,9 +32830,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1620,
+      "number": 1619,
       "category": "design",
-      "slug": "nb3-1620",
+      "slug": "nb3-1619",
       "source": "https://x.com/tisch_eins/status/2133800677440999572",
       "author": "https://x.com/tisch_eins",
       "handle": "tisch_eins",
@@ -32870,9 +32849,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1621,
+      "number": 1620,
       "category": "capabilities",
-      "slug": "nb3-1621",
+      "slug": "nb3-1620",
       "source": "https://x.com/RoiAzari/status/2133799890794733919",
       "author": "https://x.com/RoiAzari",
       "handle": "RoiAzari",
@@ -32890,9 +32869,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1622,
+      "number": 1621,
       "category": "design",
-      "slug": "nb3-1622",
+      "slug": "nb3-1621",
       "source": "https://x.com/UserJourneys/status/2133867274209468597",
       "author": "https://x.com/UserJourneys",
       "handle": "UserJourneys",
@@ -32911,9 +32890,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1623,
+      "number": 1622,
       "category": "comparisons",
-      "slug": "nb3-1623",
+      "slug": "nb3-1622",
       "source": "https://x.com/KentVigilante/status/2133866665863504179",
       "author": "https://x.com/KentVigilante",
       "handle": "KentVigilante",
@@ -32928,9 +32907,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1624,
+      "number": 1623,
       "category": "design",
-      "slug": "nb3-1624",
+      "slug": "nb3-1623",
       "source": "https://x.com/Ozayrr_irl/status/2133865041342710183",
       "author": "https://x.com/Ozayrr_irl",
       "handle": "Ozayrr_irl",
@@ -32946,9 +32925,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1625,
+      "number": 1624,
       "category": "design",
-      "slug": "nb3-1625",
+      "slug": "nb3-1624",
       "source": "https://x.com/Rakel076/status/2133864918738723196",
       "author": "https://x.com/Rakel076",
       "handle": "Rakel076",
@@ -32965,9 +32944,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1626,
+      "number": 1625,
       "category": "comparisons",
-      "slug": "nb3-1626",
+      "slug": "nb3-1625",
       "source": "https://x.com/CandyTravelight/status/2133864860664381790",
       "author": "https://x.com/CandyTravelight",
       "handle": "CandyTravelight",
@@ -32985,9 +32964,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1627,
+      "number": 1626,
       "category": "design",
-      "slug": "nb3-1627",
+      "slug": "nb3-1626",
       "source": "https://x.com/7iJ7t7EpWD53057/status/2133863737786511739",
       "author": "https://x.com/7iJ7t7EpWD53057",
       "handle": "7iJ7t7EpWD53057",
@@ -33006,9 +32985,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1628,
+      "number": 1627,
       "category": "3d-texture-blender",
-      "slug": "nb3-1628",
+      "slug": "nb3-1627",
       "source": "https://x.com/rollacode/status/2133860528413978658",
       "author": "https://x.com/rollacode",
       "handle": "rollacode",
@@ -33026,9 +33005,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1629,
+      "number": 1628,
       "category": "comparisons",
-      "slug": "nb3-1629",
+      "slug": "nb3-1628",
       "source": "https://x.com/fratoko/status/2133845975764721827",
       "author": "https://x.com/fratoko",
       "handle": "fratoko",
@@ -33047,9 +33026,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1630,
+      "number": 1629,
       "category": "comparisons",
-      "slug": "nb3-1630",
+      "slug": "nb3-1629",
       "source": "https://x.com/okagedog7/status/2133842598775406933",
       "author": "https://x.com/okagedog7",
       "handle": "okagedog7",
@@ -33065,9 +33044,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1631,
+      "number": 1630,
       "category": "design",
-      "slug": "nb3-1631",
+      "slug": "nb3-1630",
       "source": "https://x.com/pictsbyai/status/2133839181575291290",
       "author": "https://x.com/pictsbyai",
       "handle": "pictsbyai",
@@ -33083,9 +33062,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1632,
+      "number": 1631,
       "category": "design",
-      "slug": "nb3-1632",
+      "slug": "nb3-1631",
       "source": "https://x.com/RickDT/status/2134058894100197801",
       "author": "https://x.com/RickDT",
       "handle": "RickDT",
@@ -33104,9 +33083,9 @@
       "subcategory": "architecture"
     },
     {
-      "number": 1633,
+      "number": 1632,
       "category": "3d-texture-blender",
-      "slug": "nb3-1633",
+      "slug": "nb3-1632",
       "source": "https://x.com/SpenserFX/status/2134053496060342579",
       "author": "https://x.com/SpenserFX",
       "handle": "SpenserFX",
@@ -33126,9 +33105,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1634,
+      "number": 1633,
       "category": "comparisons",
-      "slug": "nb3-1634",
+      "slug": "nb3-1633",
       "source": "https://x.com/24recommend/status/2134038477004263907",
       "author": "https://x.com/24recommend",
       "handle": "24recommend",
@@ -33143,9 +33122,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1635,
+      "number": 1634,
       "category": "design",
-      "slug": "nb3-1635",
+      "slug": "nb3-1634",
       "source": "https://x.com/trezalabs/status/2134034348987088944",
       "author": "https://x.com/trezalabs",
       "handle": "trezalabs",
@@ -33164,9 +33143,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1636,
+      "number": 1635,
       "category": "design",
-      "slug": "nb3-1636",
+      "slug": "nb3-1635",
       "source": "https://x.com/denart_ai/status/2134034117775790325",
       "author": "https://x.com/denart_ai",
       "handle": "denart_ai",
@@ -33185,9 +33164,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1637,
+      "number": 1636,
       "category": "capabilities",
-      "slug": "nb3-1637",
+      "slug": "nb3-1636",
       "source": "https://x.com/Jackdicksonx/status/2134024680541503920",
       "author": "https://x.com/Jackdicksonx",
       "handle": "Jackdicksonx",
@@ -33206,9 +33185,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1638,
+      "number": 1637,
       "category": "comparisons",
-      "slug": "nb3-1638",
+      "slug": "nb3-1637",
       "source": "https://x.com/Waver22Happy/status/2133919831342907544",
       "author": "https://x.com/Waver22Happy",
       "handle": "Waver22Happy",
@@ -33223,9 +33202,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1639,
+      "number": 1638,
       "category": "comparisons",
-      "slug": "nb3-1639",
+      "slug": "nb3-1638",
       "source": "https://x.com/Sprcube/status/2133910152466010166",
       "author": "https://x.com/Sprcube",
       "handle": "Sprcube",
@@ -33241,9 +33220,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1640,
+      "number": 1639,
       "category": "3d-texture-blender",
-      "slug": "nb3-1640",
+      "slug": "nb3-1639",
       "source": "https://x.com/UFO2002616/status/2133908857105600559",
       "author": "https://x.com/UFO2002616",
       "handle": "UFO2002616",
@@ -33261,9 +33240,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1641,
+      "number": 1640,
       "category": "comparisons",
-      "slug": "nb3-1641",
+      "slug": "nb3-1640",
       "source": "https://x.com/asheem01/status/2133904973305905217",
       "author": "https://x.com/asheem01",
       "handle": "asheem01",
@@ -33279,9 +33258,9 @@
       "prompt_sha256": "f7ff003bb2e21e05f71be9e7926c70e81f5b5c54a76a077347b33f90e95c86eb"
     },
     {
-      "number": 1642,
+      "number": 1641,
       "category": "capabilities",
-      "slug": "nb3-1642",
+      "slug": "nb3-1641",
       "source": "https://x.com/husky__create/status/2133902673615421620",
       "author": "https://x.com/husky__create",
       "handle": "husky__create",
@@ -33300,9 +33279,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1643,
+      "number": 1642,
       "category": "design",
-      "slug": "nb3-1643",
+      "slug": "nb3-1642",
       "source": "https://x.com/FiniYang/status/2133900852079591888",
       "author": "https://x.com/FiniYang",
       "handle": "FiniYang",
@@ -33321,9 +33300,9 @@
       "subcategory": "poster-25d"
     },
     {
-      "number": 1644,
+      "number": 1643,
       "category": "3d-texture-blender",
-      "slug": "nb3-1644",
+      "slug": "nb3-1643",
       "source": "https://x.com/andrewsun74/status/2133889164676603974",
       "author": "https://x.com/andrewsun74",
       "handle": "andrewsun74",
@@ -33341,9 +33320,9 @@
       "prompt_sha256": null
     },
     {
-      "number": 1645,
+      "number": 1644,
       "category": "capabilities",
-      "slug": "nb3-1645",
+      "slug": "nb3-1644",
       "source": "https://x.com/KsunnyWazowski/status/2133887182540796197",
       "author": "https://x.com/KsunnyWazowski",
       "handle": "KsunnyWazowski",
@@ -33361,9 +33340,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1646,
+      "number": 1645,
       "category": "design",
-      "slug": "nb3-1646",
+      "slug": "nb3-1645",
       "source": "https://x.com/iamsoulAI/status/2133885634943291635",
       "author": "https://x.com/iamsoulAI",
       "handle": "iamsoulAI",
@@ -33379,9 +33358,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1647,
+      "number": 1646,
       "category": "design",
-      "slug": "nb3-1647",
+      "slug": "nb3-1646",
       "source": "https://x.com/churvikv/status/2133880209501806894",
       "author": "https://x.com/churvikv",
       "handle": "churvikv",
@@ -33403,9 +33382,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1648,
+      "number": 1647,
       "category": "comparisons",
-      "slug": "nb3-1648",
+      "slug": "nb3-1647",
       "source": "https://x.com/Live_life_style/status/2133927633041924427",
       "author": "https://x.com/Live_life_style",
       "handle": "Live_life_style",
@@ -33423,9 +33402,9 @@
       "prompt_sha256": "97269e6342407fe861aea1e525b2072beeab0d2cfd6036eebda66af628087f7d"
     },
     {
-      "number": 1649,
+      "number": 1648,
       "category": "design",
-      "slug": "nb3-1649",
+      "slug": "nb3-1648",
       "source": "https://x.com/DamienService/status/2133797683341164868",
       "author": "https://x.com/DamienService",
       "handle": "DamienService",
@@ -33441,9 +33420,9 @@
       "subcategory": "posters"
     },
     {
-      "number": 1650,
+      "number": 1649,
       "category": "design",
-      "slug": "nb3-1650",
+      "slug": "nb3-1649",
       "source": "https://x.com/Alex_TCTR/status/2133988449447542982",
       "author": "https://x.com/Alex_TCTR",
       "handle": "Alex_TCTR",
@@ -33462,9 +33441,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1651,
+      "number": 1650,
       "category": "game-assets",
-      "slug": "nb3-1651",
+      "slug": "nb3-1650",
       "source": "https://x.com/realBreezyBee/status/2133734317499224362",
       "author": "https://x.com/realBreezyBee",
       "handle": "realBreezyBee",
@@ -33483,9 +33462,9 @@
       "subcategory": "game-sprites"
     },
     {
-      "number": 1652,
+      "number": 1651,
       "category": "design",
-      "slug": "nb3-1652",
+      "slug": "nb3-1651",
       "source": "https://x.com/Just_sharon7/status/2133967006575853684",
       "author": "https://x.com/Just_sharon7",
       "handle": "Just_sharon7",
@@ -33503,9 +33482,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1653,
+      "number": 1652,
       "category": "design",
-      "slug": "nb3-1653",
+      "slug": "nb3-1652",
       "source": "https://x.com/Just_sharon7/status/2133918086462083287",
       "author": "https://x.com/Just_sharon7",
       "handle": "Just_sharon7",
@@ -33524,9 +33503,9 @@
       "subcategory": "photography"
     },
     {
-      "number": 1654,
+      "number": 1653,
       "category": "design",
-      "slug": "nb3-1654",
+      "slug": "nb3-1653",
       "source": "https://x.com/RockGrokAI/status/2133940766506463654",
       "author": "https://x.com/RockGrokAI",
       "handle": "RockGrokAI",
@@ -33542,9 +33521,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1655,
+      "number": 1654,
       "category": "capabilities",
-      "slug": "nb3-1655",
+      "slug": "nb3-1654",
       "source": "https://x.com/Felix_sgll/status/2133877541492649992",
       "author": "https://x.com/Felix_sgll",
       "handle": "Felix_sgll",
@@ -33561,9 +33540,9 @@
       "subcategory": "editing"
     },
     {
-      "number": 1656,
+      "number": 1655,
       "category": "design",
-      "slug": "nb3-1656",
+      "slug": "nb3-1655",
       "source": "https://x.com/blackbear_room/status/2133899702143988160",
       "author": "https://x.com/blackbear_room",
       "handle": "blackbear_room",
@@ -33582,9 +33561,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1657,
+      "number": 1656,
       "category": "design",
-      "slug": "nb3-1657",
+      "slug": "nb3-1656",
       "source": "https://x.com/Adele_AI_Studio/status/2134015893403287756",
       "author": "https://x.com/Adele_AI_Studio",
       "handle": "Adele_AI_Studio",
@@ -33603,9 +33582,9 @@
       "subcategory": "storyboards"
     },
     {
-      "number": 1658,
+      "number": 1657,
       "category": "design",
-      "slug": "nb3-1658",
+      "slug": "nb3-1657",
       "source": "https://x.com/0xMrWzrd/status/2133980053247541495",
       "author": "https://x.com/0xMrWzrd",
       "handle": "0xMrWzrd",
@@ -33621,9 +33600,9 @@
       "subcategory": "illustration"
     },
     {
-      "number": 1659,
+      "number": 1658,
       "category": "design",
-      "slug": "nb3-1659",
+      "slug": "nb3-1658",
       "source": "https://x.com/SaulPuican/status/2133725142983561388",
       "author": "https://x.com/SaulPuican",
       "handle": "SaulPuican",
@@ -33642,9 +33621,9 @@
       "subcategory": "ecommerce"
     },
     {
-      "number": 1660,
+      "number": 1659,
       "category": "comparisons",
-      "slug": "nb3-1660",
+      "slug": "nb3-1659",
       "source": "https://x.com/punkhuri1/status/2133964568628265024",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33661,9 +33640,9 @@
       "prompt_sha256": "f66cd9e0be2b56aca6c22e97c86246bc0ab7b2e5b9c76ce14511d8d314ecefea"
     },
     {
-      "number": 1661,
+      "number": 1660,
       "category": "comparisons",
-      "slug": "nb3-1661",
+      "slug": "nb3-1660",
       "source": "https://x.com/punkhuri1/status/2133959499556020462",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33681,9 +33660,9 @@
       "prompt_sha256": "2b9f6b5fa271bee1db370ebc6d3d8750530f23a17ed4b50c876353d03a490633"
     },
     {
-      "number": 1662,
+      "number": 1661,
       "category": "comparisons",
-      "slug": "nb3-1662",
+      "slug": "nb3-1661",
       "source": "https://x.com/punkhuri1/status/2133952725155225723",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33701,9 +33680,9 @@
       "prompt_sha256": "c67a5c6cf7f92e878cf6d9a74fb3ea51e2bbf295fe66d8bb8372094dd54755f1"
     },
     {
-      "number": 1663,
+      "number": 1662,
       "category": "comparisons",
-      "slug": "nb3-1663",
+      "slug": "nb3-1662",
       "source": "https://x.com/punkhuri1/status/2133949951571025983",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33720,9 +33699,9 @@
       "prompt_sha256": "e681fcd3871e40601ed2485d2d626670d5afc8569c0cc9fce84b2cb027b22c58"
     },
     {
-      "number": 1664,
+      "number": 1663,
       "category": "comparisons",
-      "slug": "nb3-1664",
+      "slug": "nb3-1663",
       "source": "https://x.com/punkhuri1/status/2133947999294517289",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33740,9 +33719,9 @@
       "prompt_sha256": "de5b5e3a7a771acfda5566f95eac97a858ffff18b26c31ca624555763275e4d1"
     },
     {
-      "number": 1665,
+      "number": 1664,
       "category": "comparisons",
-      "slug": "nb3-1665",
+      "slug": "nb3-1664",
       "source": "https://x.com/punkhuri1/status/2133976080075866472",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",
@@ -33760,9 +33739,9 @@
       "prompt_sha256": "d0401735abac931af888baa34abe58417a8ce1fce3c5cfa4cb0b58ff49be9e4f"
     },
     {
-      "number": 1666,
+      "number": 1665,
       "category": "comparisons",
-      "slug": "nb3-1666",
+      "slug": "nb3-1665",
       "source": "https://x.com/punkhuri1/status/2133973599451267549",
       "author": "https://x.com/punkhuri1",
       "handle": "punkhuri1",

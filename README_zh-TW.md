@@ -79,11 +79,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 目錄</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (1652)
+- [🎬 Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (1651)
   - [🎭 Live2D · 可互動的 2D](#live2d) (165)
-  - [🌐 網頁設計](#web) (155)
+  - [🌐 網頁設計](#web) (154)
     - [視差網頁](#web-parallax) (34)
-    - [互動式網頁](#web-interactive) (121)
+    - [互動式網頁](#web-interactive) (120)
   - [🎮 遊戲開發](#game-assets) (176)
     - [精靈圖與圖集](#game-sprites) (64)
     - [可玩遊戲](#game-playable) (58)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 案例圖庫
 
-共 1652 個案例，其中 294 個附有原始提示詞。 詳細解說以簡體中文提供。
+共 1651 個案例，其中 294 個附有原始提示詞。 詳細解說以簡體中文提供。
 
 點選 @作者名稱 查看案例詳情與原始來源。
 
@@ -874,7 +874,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ### 🌐 網頁設計
 
-[視差網頁](#web-parallax) (34) · [互動式網頁](#web-interactive) (121)
+[視差網頁](#web-parallax) (34) · [互動式網頁](#web-interactive) (120)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="社群網站案例（30 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ 社群網站案例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="視差 Skill（34 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ 視差 Skill（34 秒）</a></sub></td></tr>
@@ -1068,24 +1068,20 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>][g]<br>[同一房間日夜切換][g]<br>[@Eidosss](nano-banana-3/usecases/zh-CN/nb3-1560.md)
 
 </td></tr>
-<tr><td id=case-1568>
+<tr><td id=case-1586>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e06a9800.gif width=276>][g]<br>[逐燈重打光][g]<br>[@nameleesAi](nano-banana-3/usecases/zh-CN/nb3-1568.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[波蘭夜路][g]<br>[@Greg&#95;GL&#95;87](nano-banana-3/usecases/zh-CN/nb3-1586.md)
 
-</td><td id=case-1587>
+</td><td id=case-1588>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[波蘭夜路][g]<br>[@Greg&#95;GL&#95;87](nano-banana-3/usecases/zh-CN/nb3-1587.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[變形蛇][g]<br>[@thtbee&#95;](nano-banana-3/usecases/zh-CN/nb3-1588.md)
 
-</td><td id=case-1589>
+</td><td id=case-1590>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[變形蛇][g]<br>[@thtbee&#95;](nano-banana-3/usecases/zh-CN/nb3-1589.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[赤足鞋商品頁][g]<br>[@AdityaKTech](nano-banana-3/usecases/zh-CN/nb3-1590.md)
 
 </td></tr>
-<tr><td id=case-1591>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[赤足鞋商品頁][g]<br>[@AdityaKTech](nano-banana-3/usecases/zh-CN/nb3-1591.md)
-
-</td><td id=case-1440>
+<tr><td id=case-1440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>][g]<br>[殖民時代網站美術][g]<br>[@adriancs2](nano-banana-3/usecases/zh-CN/nb3-1440.md)
 
@@ -1093,12 +1089,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]<br>[游標聚光燈][g]<br>[@gcduncombe](nano-banana-3/usecases/zh-CN/nb3-1471.md)
 
-</td></tr>
-<tr><td id=case-1472>
+</td><td id=case-1472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]<br>[黑色安全帽首頁][g]<br>[@ZarlaAI](nano-banana-3/usecases/zh-CN/nb3-1472.md)
 
-</td><td id=case-1331>
+</td></tr>
+<tr><td id=case-1331>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]<br>[九種表情七套衣服][g]<br>[@AI&#95;swwww](nano-banana-3/usecases/zh-CN/nb3-1331.md)
 
@@ -1106,12 +1102,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>][g]<br>[作品集的三種讀法][g]<br>[@HatoSei03](nano-banana-3/usecases/zh-CN/nb3-1333.md)
 
-</td></tr>
-<tr><td id=case-1336>
+</td><td id=case-1336>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>][g]<br>[隨節拍變化的灰樹林][g]<br>[@AljGe](nano-banana-3/usecases/zh-CN/nb3-1336.md)
 
-</td><td id=case-1343>
+</td></tr>
+<tr><td id=case-1343>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]<br>[旋轉錄影帶架][g]<br>[@BuildMotions](nano-banana-3/usecases/zh-CN/nb3-1343.md)
 
@@ -1119,12 +1115,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]<br>[植物作品集的葉片游標][g]<br>[@vamsibatchuk](nano-banana-3/usecases/zh-CN/nb3-1346.md)
 
-</td></tr>
-<tr><td id=case-1347>
+</td><td id=case-1347>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]<br>[袋裝商品立體預覽][g]<br>[@Nomandsign](nano-banana-3/usecases/zh-CN/nb3-1347.md)
 
-</td><td id=case-1218>
+</td></tr>
+<tr><td id=case-1218>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]<br>[節日貓咪相簿][g]<br>[@SKYEVAL&#95;AI](nano-banana-3/usecases/zh-CN/nb3-1218.md)
 
@@ -1132,12 +1128,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]<br>[Loopkin 角色網頁][g]<br>[@BuildMotions](nano-banana-3/usecases/zh-CN/nb3-1219.md)
 
-</td></tr>
-<tr><td id=case-1220>
+</td><td id=case-1220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]<br>[彈跳換球衣][g]<br>[@SsamGpt](nano-banana-3/usecases/zh-CN/nb3-1220.md)
 
-</td><td id=case-1221>
+</td></tr>
+<tr><td id=case-1221>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]<br>[能演奏的鼓機照片][g]<br>[@gcduncombe](nano-banana-3/usecases/zh-CN/nb3-1221.md)
 
@@ -1145,12 +1141,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]<br>[異世界字元相機][g]<br>[@uzuki&#95;aoba](nano-banana-3/usecases/zh-CN/nb3-1222.md)
 
-</td></tr>
-<tr><td id=case-1223>
+</td><td id=case-1223>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]<br>[1995 年的時代廣場][g]<br>[@DarkFactorr](nano-banana-3/usecases/zh-CN/nb3-1223.md)
 
-</td><td id=case-1287>
+</td></tr>
+<tr><td id=case-1287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>][g]<br>[作品集首屏插畫][g]<br>[@ululbiasaajaa](nano-banana-3/usecases/zh-CN/nb3-1287.md)
 
@@ -1158,12 +1154,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]<br>[髮絲鋼網頁背景][g]<br>[@scorpioboyznex](nano-banana-3/usecases/zh-CN/nb3-1288.md)
 
-</td></tr>
-<tr><td id=case-1109>
+</td><td id=case-1109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]<br>[81 種家居搭配][g]<br>[@shota7180](nano-banana-3/usecases/zh-CN/nb3-1109.md)
 
-</td><td id=case-1110>
+</td></tr>
+<tr><td id=case-1110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]<br>[傾斜手機看錶盤][g]<br>[@pootlepress](nano-banana-3/usecases/zh-CN/nb3-1110.md)
 
@@ -1171,12 +1167,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]<br>[小貓九向追視][g]<br>[@YouArtStudio](nano-banana-3/usecases/zh-CN/nb3-1111.md)
 
-</td></tr>
-<tr><td id=case-1112>
+</td><td id=case-1112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]<br>[四層虛擬試衣間][g]<br>[@Stellakjbk](nano-banana-3/usecases/zh-CN/nb3-1112.md)
 
-</td><td id=case-1113>
+</td></tr>
+<tr><td id=case-1113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]<br>[WebGL 宇宙漫遊][g]<br>[@Pulsar&#95;K&#95;AI](nano-banana-3/usecases/zh-CN/nb3-1113.md)
 
@@ -1184,12 +1180,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]<br>[機器人選配商店][g]<br>[@ai&#95;for&#95;success](nano-banana-3/usecases/zh-CN/nb3-1115.md)
 
-</td></tr>
-<tr><td id=case-1116>
+</td><td id=case-1116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]<br>[八個網頁互動實驗][g]<br>[@dao&#95;npc](nano-banana-3/usecases/zh-CN/nb3-1116.md)
 
-</td><td id=case-1188>
+</td></tr>
+<tr><td id=case-1188>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>][g]<br>[七盞街燈獨立調光][g]<br>[@spinorama](nano-banana-3/usecases/zh-CN/nb3-1188.md)
 
@@ -1197,12 +1193,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]<br>[手飾疊戴試穿][g]<br>[@jasondu](nano-banana-3/usecases/zh-CN/nb3-1189.md)
 
-</td></tr>
-<tr><td id=case-1197>
+</td><td id=case-1197>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>][g]<br>[珠寶展廳晝夜切換][g]<br>[@luchoia](nano-banana-3/usecases/zh-CN/nb3-1197.md)
 
-</td><td id=case-1097>
+</td></tr>
+<tr><td id=case-1097>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>][g]<br>[滑鼠替五層人像打光][g]<br>[@Druchiii](nano-banana-3/usecases/zh-CN/nb3-1097.md)
 
@@ -1210,12 +1206,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]<br>[京都雨巷逐燈控制][g]<br>[@Jonathan360](usecases/zh-CN/nb3-988.md)
 
-</td></tr>
-<tr><td id=case-989>
+</td><td id=case-989>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>][g]<br>[六張圖模擬磁帶][g]<br>[@Pulsar&#95;K&#95;AI](usecases/zh-CN/nb3-989.md)
 
-</td><td id=case-990>
+</td></tr>
+<tr><td id=case-990>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]<br>[分層珠寶試戴][g]<br>[@ai&#95;for&#95;success](usecases/zh-CN/nb3-990.md)
 
@@ -1223,12 +1219,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]<br>[絹上水墨][g]<br>[@DerekNee](usecases/zh-CN/nb3-991.md)
 
-</td></tr>
-<tr><td id=case-992>
+</td><td id=case-992>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]<br>[設計稿轉網頁][g]<br>[@c0tanpoTesh1ta](usecases/zh-CN/nb3-992.md)
 
-</td><td id=case-993>
+</td></tr>
+<tr><td id=case-993>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]<br>[皮卡改裝預覽][g]<br>[@ClearWindUS](usecases/zh-CN/nb3-993.md)
 
@@ -1236,12 +1232,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]<br>[圖層搭配器][g]<br>[@PhotoGarrido](usecases/zh-CN/nb3-994.md)
 
-</td></tr>
-<tr><td id=case-995>
+</td><td id=case-995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]<br>[單圖改裝 F40][g]<br>[@OrmosBen](usecases/zh-CN/nb3-995.md)
 
-</td><td id=case-1059>
+</td></tr>
+<tr><td id=case-1059>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>][g]<br>[Muse 聊天角色][g]<br>[@star&#95;rinrinrin](usecases/zh-CN/nb3-1059.md)
 
@@ -1249,12 +1245,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]<br>[互動式珠寶試戴][g]<br>[@SuiHuiJi](usecases/zh-CN/nb3-856.md)
 
-</td></tr>
-<tr><td id=case-859>
+</td><td id=case-859>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]<br>[櫥窗換裝][g]<br>[@pootlepress](usecases/zh-CN/nb3-859.md)
 
-</td><td id=case-860>
+</td></tr>
+<tr><td id=case-860>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]<br>[抓娃娃機六路燈光][g]<br>[@Astronaut&#95;1216](usecases/zh-CN/nb3-860.md)
 
@@ -1262,12 +1258,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]<br>[攝影棚預搭建][g]<br>[@trillsapp](usecases/zh-CN/nb3-861.md)
 
-</td></tr>
-<tr><td id=case-862>
+</td><td id=case-862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]<br>[商品透視滑塊][g]<br>[@RonRauwerda](usecases/zh-CN/nb3-862.md)
 
-</td><td id=case-863>
+</td></tr>
+<tr><td id=case-863>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]<br>[觸控插畫][g]<br>[@ueueueda2002](usecases/zh-CN/nb3-863.md)
 
@@ -1275,12 +1271,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]<br>[滑鼠操控玩偶屋][g]<br>[@sanzi&#95;sannzi](usecases/zh-CN/nb3-864.md)
 
-</td></tr>
-<tr><td id=case-865>
+</td><td id=case-865>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]<br>[Three.js 圖層瀏覽器][g]<br>[@micchan8&#95;](usecases/zh-CN/nb3-865.md)
 
-</td><td id=case-866>
+</td></tr>
+<tr><td id=case-866>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]<br>[在 MV 中移動鏡頭][g]<br>[@egebese](usecases/zh-CN/nb3-866.md)
 
@@ -1288,12 +1284,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]<br>[物件爆炸圖瀏覽器][g]<br>[@jiangding01](usecases/zh-CN/nb3-867.md)
 
-</td></tr>
-<tr><td id=case-868>
+</td><td id=case-868>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]<br>[城市畫面轉程式碼][g]<br>[@tidyowl](usecases/zh-CN/nb3-868.md)
 
-</td><td id=case-828>
+</td></tr>
+<tr><td id=case-828>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]<br>[捲動切換服裝][g]<br>[@Scenario&#95;gg](usecases/zh-CN/nb3-828.md)
 
@@ -1301,12 +1297,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]<br>[福州雨夜四盞燈][g]<br>[@ahajigu](usecases/zh-CN/nb3-795.md)
 
-</td></tr>
-<tr><td id=case-808>
+</td><td id=case-808>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]<br>[拖曳物件與陰影][g]<br>[@danywach](usecases/zh-CN/nb3-808.md)
 
-</td><td id=case-820>
+</td></tr>
+<tr><td id=case-820>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]<br>[燭光裝置網頁][g]<br>[@MatoToushi](usecases/zh-CN/nb3-820.md)
 
@@ -1314,12 +1310,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]<br>[從設計稿到網頁][g]<br>[@0xGoldTooth](usecases/zh-CN/nb3-811.md)
 
-</td></tr>
-<tr><td id=case-801>
+</td><td id=case-801>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>][g]<br>[儀表板主題切換][g]<br>[@rowans&#95;planet](usecases/zh-CN/nb3-801.md)
 
-</td><td id=case-780>
+</td></tr>
+<tr><td id=case-780>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]<br>[捲動瀏覽製茶流程][g]<br>[@Felixlmjz](usecases/zh-CN/nb3-780.md)
 
@@ -1327,12 +1323,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]<br>[Three.js 互動場景][g]<br>[@nitishhdesai](usecases/zh-CN/nb3-745.md)
 
-</td></tr>
-<tr><td id=case-732>
+</td><td id=case-732>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]<br>[固定機位商品布光][g]<br>[@KenTheRogers](usecases/zh-CN/nb3-732.md)
 
-</td><td id=case-726>
+</td></tr>
+<tr><td id=case-726>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]<br>[WebGL 雪景][g]<br>[@currypurin](usecases/zh-CN/nb3-726.md)
 
@@ -1340,12 +1336,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]<br>[捲動食譜][g]<br>[@PixVerse](usecases/zh-CN/nb3-719.md)
 
-</td></tr>
-<tr><td id=case-697>
+</td><td id=case-697>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]<br>[網頁全息卡編輯器][g]<br>[@YiErin](usecases/zh-CN/nb3-697.md)
 
-</td><td id=case-683>
+</td></tr>
+<tr><td id=case-683>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]<br>[把賽博龐克場景圖做成網頁應用程式][g]<br>[@sigmode21](usecases/zh-CN/683.md)
 
@@ -1353,12 +1349,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]<br>[用透明素材製作瀏覽器皮影戲台][g]<br>[@FiniYang](usecases/zh-CN/680.md)
 
-</td></tr>
-<tr><td id=case-650>
+</td><td id=case-650>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]<br>[用 Monty 和 Three.js 重現 NASA 照片][g]<br>[@MattGGGG](usecases/zh-CN/650.md)
 
-</td><td id=case-622>
+</td></tr>
+<tr><td id=case-622>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]<br>[在第二個房間加入互動式照明控制][g]<br>[@rafiroutes](usecases/zh-CN/622.md)
 
@@ -1366,12 +1362,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]<br>[用 Three.js 探索微縮賽博古鎮][g]<br>[@0xTanlang](usecases/zh-CN/621.md)
 
-</td></tr>
-<tr><td id=case-620>
+</td><td id=case-620>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]<br>[用 Codex 製作六個互動素材示範][g]<br>[@Caoy86683](usecases/zh-CN/620.md)
 
-</td><td id=case-619>
+</td></tr>
+<tr><td id=case-619>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]<br>[製作復古街機風的登陸頁][g]<br>[@colerepo](usecases/zh-CN/619.md)
 
@@ -1379,12 +1375,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]<br>[把畫作變成可探索的謎題場景][g]<br>[@xiaolongc226](usecases/zh-CN/568.md)
 
-</td></tr>
-<tr><td id=case-567>
+</td><td id=case-567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]<br>[用透明商品貼圖搭建動態店鋪][g]<br>[@stanmikolajczyk](usecases/zh-CN/567.md)
 
-</td><td id=case-566>
+</td></tr>
+<tr><td id=case-566>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]<br>[製作 R34 改裝零件互動型錄][g]<br>[@kawasaki&#95;aic](usecases/zh-CN/566.md)
 
@@ -1392,12 +1388,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]<br>[依座位和時段預覽餐廳窗景][g]<br>[@fsm&#95;shimizu](usecases/zh-CN/565.md)
 
-</td></tr>
-<tr><td id=case-564>
+</td><td id=case-564>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]<br>[製作室內間接照明模擬器][g]<br>[@fsm&#95;shimizu](usecases/zh-CN/564.md)
 
-</td><td id=case-563>
+</td></tr>
+<tr><td id=case-563>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]<br>[替可購物的商品場景加上對焦環][g]<br>[@stanmikolajczyk](usecases/zh-CN/563.md)
 
@@ -1405,12 +1401,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]<br>[用捲動同步影格驅動 Canvas 網頁][g]<br>[@dawei38](usecases/zh-CN/561.md)
 
-</td></tr>
-<tr><td id=case-560>
+</td><td id=case-560>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>][g]<br>[製作可公開造訪的巧克力商品捲動頁][g]<br>[@viktoroddy](usecases/zh-CN/560.md)
 
-</td><td id=case-559>
+</td></tr>
+<tr><td id=case-559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]<br>[把透明素材接入捲動網站 Skill][g]<br>[@himanshubuildss](usecases/zh-CN/559.md)
 
@@ -1418,12 +1414,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]<br>[讓十個 SVG 部件在等角網頁裡動起來][g]<br>[@husky&#95;&#95;create](usecases/zh-CN/555.md)
 
-</td></tr>
-<tr><td id=case-474>
+</td><td id=case-474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]<br>[把可頌捲動網頁改成山西油潑臊子麵版][g]<br>[@Tao100086](usecases/zh-CN/474.md)
 
-</td><td id=case-417>
+</td></tr>
+<tr><td id=case-417>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]<br>[用透明素材製作互動賀卡][g]<br>[@DDJCXX](usecases/zh-CN/417.md)
 
@@ -1431,12 +1427,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]<br>[為八個可操作的音訊工具製作面板][g]<br>[@sunset&#95;evm](usecases/zh-CN/366.md)
 
-</td></tr>
-<tr><td id=case-347>
+</td><td id=case-347>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>][g]<br>[用透明圖示素材重做網頁][g]<br>[@LucianoMattica](usecases/zh-CN/347.md)
 
-</td><td id=case-345>
+</td></tr>
+<tr><td id=case-345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]<br>[讓薑餅屋隨網頁捲動逐步烘焙][g]<br>[@MiraOnCode](usecases/zh-CN/345.md)
 
@@ -1444,12 +1440,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]<br>[搭建可用的開源畫布編輯器][g]<br>[@codyschneider](usecases/zh-CN/328.md)
 
-</td></tr>
-<tr><td id=case-287>
+</td><td id=case-287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]<br>[為 lo-rain 製作互動桌布][g]<br>[@LockerzLBR](usecases/zh-CN/287.md)
 
-</td><td id=case-282>
+</td></tr>
+<tr><td id=case-282>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]<br>[用生成的透明底物件製作包包內容清單網頁][g]<br>[@chanelluuh](usecases/zh-CN/282.md)
 
@@ -1457,12 +1453,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]<br>[用生成的參考圖和貼圖搭建設計場景][g]<br>[@exitcode0dev](usecases/zh-CN/271.md)
 
-</td></tr>
-<tr><td id=case-266>
+</td><td id=case-266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]<br>[用兩張生成影像打造 3D 品牌工具][g]<br>[@zazzygfx](usecases/zh-CN/266.md)
 
-</td><td id=case-264>
+</td></tr>
+<tr><td id=case-264>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]<br>[將 AI 商品圖用於捲動式網頁][g]<br>[@brunosolenne](usecases/zh-CN/264.md)
 
@@ -1470,12 +1466,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]<br>[用照片構建三種網頁互動實驗][g]<br>[@Infoxicador](usecases/zh-CN/245.md)
 
-</td></tr>
-<tr><td id=case-209>
+</td><td id=case-209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]<br>[用生成式影像素材製作三個互動原型][g]<br>[@dhruvalgolakiya](usecases/zh-CN/209.md)
 
-</td><td id=case-207>
+</td></tr>
+<tr><td id=case-207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]<br>[用生成的材質圖給互動畫布打光][g]<br>[@jie&#95;taka25956](usecases/zh-CN/207.md)
 
@@ -1483,12 +1479,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[用生成素材製作可玩的地下城網頁遊戲][g]<br>[@akokoi1](usecases/zh-CN/182.md)
 
-</td></tr>
-<tr><td id=case-181>
+</td><td id=case-181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]<br>[Nano Banana 3 搭配 Gemini 4 Neon 的網頁示範][g]<br>[@guanmo&#95;ai](usecases/zh-CN/181.md)
 
-</td><td id=case-179>
+</td></tr>
+<tr><td id=case-179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]<br>[讓 Claude 把視覺稿做成可操作的網站][g]<br>[@amananimates](usecases/zh-CN/179.md)
 
@@ -1496,12 +1492,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[用深度圖和法線圖做出可互動的 2.5D 場景][g]<br>[@yixiang6688](usecases/zh-CN/178.md)
 
-</td></tr>
-<tr><td id=case-177>
+</td><td id=case-177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[用五層景深調整華盛頓廣場拱門的光線][g]<br>[@koraykv](usecases/zh-CN/177.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[用 WebGL 驅動拆層後的角色插畫][g]<br>[@kumi0708](usecases/zh-CN/173.md)
 
@@ -1509,12 +1505,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[用 KomaRig 把單張插畫做成互動角色][g]<br>[@iamai&#95;omni](usecases/zh-CN/171.md)
 
-</td></tr>
-<tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[把 DeepSeek 鯨魚做成可互動的 Live2D 角色][g]<br>[@evanpunk2077](usecases/zh-CN/170.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[把角色拆成 47 個部件並接上臉部追蹤][g]<br>[@misakagogogo](usecases/zh-CN/169.md)
 
@@ -1522,12 +1518,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]<br>[製作互動降臨曆][g]<br>[@fofrAI](usecases/zh-CN/116.md)
 
-</td></tr>
-<tr><td id=case-113>
+</td><td id=case-113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]<br>[在 Antigravity 中反覆調整網頁][g]<br>[@thtbee&#95;](usecases/zh-CN/113.md)
 
-</td><td id=case-112>
+</td></tr>
+<tr><td id=case-112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]<br>[將平面圖片做成互動室內場景][g]<br>[@Angaisb&#95;](usecases/zh-CN/112.md)
 
@@ -1535,12 +1531,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]<br>[將酥皮點心插畫做成互動網頁][g]<br>[@viktoroddy](usecases/zh-CN/109.md)
 
-</td></tr>
-<tr><td id=case-106>
+</td><td id=case-106>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>][g]<br>[透過代理程式實作生成的網頁概念][g]<br>[@Voxyz&#95;ai](usecases/zh-CN/106.md)
 
-</td><td id=case-104>
+</td></tr>
+<tr><td id=case-104>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[在瀏覽器中觀看生成的全景圖][g]<br>[@Angaisb&#95;](usecases/zh-CN/104.md)
 
@@ -1548,12 +1544,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[用生成的貼圖即時重新打光][g]<br>[@sunset&#95;evm](usecases/zh-CN/101.md)
 
-</td></tr>
-<tr><td id=case-99>
+</td><td id=case-99>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]<br>[以 Three.js 製作瀏覽器場景動畫][g]<br>[@SnooptyX](usecases/zh-CN/99.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[以原生 HTML 與 JavaScript 綁定生成素材][g]<br>[@dextune](usecases/zh-CN/98.md)
 
@@ -1561,12 +1557,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[建立 12 個互動網頁場景][g]<br>[@boringmarketer](usecases/zh-CN/97.md)
 
-</td></tr>
-<tr><td id=case-95>
+</td><td id=case-95>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]<br>[將瀏覽器概念圖做成互動網站][g]<br>[@Layton&#95;Gott](usecases/zh-CN/95.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[用參考圖開發透明背景的遊戲精靈圖工具][g]<br>[@fofrAI](usecases/zh-CN/88.md)
 
@@ -1574,12 +1570,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[在瀏覽器中為單張圖片重新打光][g]<br>[@xikhar](usecases/zh-CN/87.md)
 
-</td></tr>
-<tr><td id=case-23>
+</td><td id=case-23>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]<br>[用四種生成貼圖重打東京爵士酒吧的燈光][g]<br>[@m4lkxx](usecases/zh-CN/23.md)
 
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -1606,9 +1601,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[槍手與年獸戰鬥素材][g]<br>[@luyuan-cpp](nano-banana-3/usecases/zh-CN/nb3-1562.md)
 
-</td><td id=case-1651 width=33%>
+</td><td id=case-1650 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[海盜船多角度設定][g]<br>[@realBreezyBee](nano-banana-3/usecases/zh-CN/nb3-1651.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[海盜船多角度設定][g]<br>[@realBreezyBee](nano-banana-3/usecases/zh-CN/nb3-1650.md)
 
 </td></tr>
 <tr><td id=case-1433>
@@ -1896,13 +1891,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>][g]<br>[火山競技場對決][g]<br>[@Py14aK](nano-banana-3/usecases/zh-CN/nb3-1567.md)
 
 </td></tr>
-<tr><td id=case-1592>
+<tr><td id=case-1591>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[復古手遊原型][g]<br>[@geniusendy](nano-banana-3/usecases/zh-CN/nb3-1592.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[復古手遊原型][g]<br>[@geniusendy](nano-banana-3/usecases/zh-CN/nb3-1591.md)
 
-</td><td id=case-1615>
+</td><td id=case-1614>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[Godot 小鎮 PlopTown][g]<br>[@indrazm](nano-banana-3/usecases/zh-CN/nb3-1615.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[Godot 小鎮 PlopTown][g]<br>[@indrazm](nano-banana-3/usecases/zh-CN/nb3-1614.md)
 
 </td><td id=case-1435>
 
@@ -2383,69 +2378,69 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 🧊 3D 貼圖與 Blender
 
 <table><tbody valign=top>
-<tr><td id=case-1569 width=33%>
+<tr><td id=case-1568 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[宋燈的兩種網格][g]<br>[@fxmqs](nano-banana-3/usecases/zh-CN/nb3-1569.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[宋燈的兩種網格][g]<br>[@fxmqs](nano-banana-3/usecases/zh-CN/nb3-1568.md)
+
+</td><td id=case-1569 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[十種 PBR 材質實算][g]<br>[@daniil&#95;barash](nano-banana-3/usecases/zh-CN/nb3-1569.md)
 
 </td><td id=case-1570 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[十種 PBR 材質實算][g]<br>[@daniil&#95;barash](nano-banana-3/usecases/zh-CN/nb3-1570.md)
-
-</td><td id=case-1571 width=33%>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[同一素體多種髮型][g]<br>[@fe&#95;yukichi](nano-banana-3/usecases/zh-CN/nb3-1571.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[同一素體多種髮型][g]<br>[@fe&#95;yukichi](nano-banana-3/usecases/zh-CN/nb3-1570.md)
 
 </td></tr>
-<tr><td id=case-1572>
+<tr><td id=case-1571>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[參考圖驅動程序化素體][g]<br>[@asuka&#95;&#95;create](nano-banana-3/usecases/zh-CN/nb3-1572.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[參考圖驅動程序化素體][g]<br>[@asuka&#95;&#95;create](nano-banana-3/usecases/zh-CN/nb3-1571.md)
+
+</td><td id=case-1572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[轉頭時的造型偏移][g]<br>[@nightmare313646](nano-banana-3/usecases/zh-CN/nb3-1572.md)
 
 </td><td id=case-1573>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[轉頭時的造型偏移][g]<br>[@nightmare313646](nano-banana-3/usecases/zh-CN/nb3-1573.md)
-
-</td><td id=case-1574>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[用正視圖校準轉台][g]<br>[@stevenke1981](nano-banana-3/usecases/zh-CN/nb3-1574.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[用正視圖校準轉台][g]<br>[@stevenke1981](nano-banana-3/usecases/zh-CN/nb3-1573.md)
 
 </td></tr>
-<tr><td id=case-1575>
+<tr><td id=case-1574>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[ECHO-9 走廊組件][g]<br>[@Fausting777](nano-banana-3/usecases/zh-CN/nb3-1575.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[ECHO-9 走廊組件][g]<br>[@Fausting777](nano-banana-3/usecases/zh-CN/nb3-1574.md)
+
+</td><td id=case-1575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[微縮場景與乾淨底圖][g]<br>[@sunset&#95;evm](nano-banana-3/usecases/zh-CN/nb3-1575.md)
 
 </td><td id=case-1576>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[微縮場景與乾淨底圖][g]<br>[@sunset&#95;evm](nano-banana-3/usecases/zh-CN/nb3-1576.md)
-
-</td><td id=case-1577>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[高斯潑濺微縮景][g]<br>[@sunset&#95;evm](nano-banana-3/usecases/zh-CN/nb3-1577.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[高斯潑濺微縮景][g]<br>[@sunset&#95;evm](nano-banana-3/usecases/zh-CN/nb3-1576.md)
 
 </td></tr>
-<tr><td id=case-1578>
+<tr><td id=case-1577>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[櫻花池石材貼圖][g]<br>[@evanpunk2077](nano-banana-3/usecases/zh-CN/nb3-1578.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[櫻花池石材貼圖][g]<br>[@evanpunk2077](nano-banana-3/usecases/zh-CN/nb3-1577.md)
 
-</td><td id=case-1619>
+</td><td id=case-1618>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[不用 Tripo 做遊戲角色][g]<br>[@purohatsu](nano-banana-3/usecases/zh-CN/nb3-1619.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[不用 Tripo 做遊戲角色][g]<br>[@purohatsu](nano-banana-3/usecases/zh-CN/nb3-1618.md)
 
-</td><td id=case-1628>
+</td><td id=case-1627>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[風格化虛幻場景][g]<br>[@rollacode](nano-banana-3/usecases/zh-CN/nb3-1628.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[風格化虛幻場景][g]<br>[@rollacode](nano-banana-3/usecases/zh-CN/nb3-1627.md)
 
 </td></tr>
-<tr><td id=case-1633>
+<tr><td id=case-1632>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[十二枚棋子][g]<br>[@SpenserFX](nano-banana-3/usecases/zh-CN/nb3-1633.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[十二枚棋子][g]<br>[@SpenserFX](nano-banana-3/usecases/zh-CN/nb3-1632.md)
 
-</td><td id=case-1640>
+</td><td id=case-1639>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[舞蹈背景深度圖][g]<br>[@UFO2002616](nano-banana-3/usecases/zh-CN/nb3-1640.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[舞蹈背景深度圖][g]<br>[@UFO2002616](nano-banana-3/usecases/zh-CN/nb3-1639.md)
 
-</td><td id=case-1644>
+</td><td id=case-1643>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[浦東機場三維場景][g]<br>[@andrewsun74](nano-banana-3/usecases/zh-CN/nb3-1644.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[浦東機場三維場景][g]<br>[@andrewsun74](nano-banana-3/usecases/zh-CN/nb3-1643.md)
 
 </td></tr>
 <tr><td id=case-1463>
@@ -2984,13 +2979,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 電商與產品模型
 
 <table><tbody valign=top>
-<tr><td id=case-1606 width=33%>
+<tr><td id=case-1605 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[同一水瓶四版廣告][g]<br>[@socialwithaayan](nano-banana-3/usecases/zh-CN/nb3-1606.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[同一水瓶四版廣告][g]<br>[@socialwithaayan](nano-banana-3/usecases/zh-CN/nb3-1605.md)
 
-</td><td id=case-1659 width=33%>
+</td><td id=case-1658 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[雜亂實拍變廣告][g]<br>[@SaulPuican](nano-banana-3/usecases/zh-CN/nb3-1659.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[雜亂實拍變廣告][g]<br>[@SaulPuican](nano-banana-3/usecases/zh-CN/nb3-1658.md)
 
 </td><td id=case-1488 width=33%>
 
@@ -3165,9 +3160,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 海報與平面設計
 
 <table><tbody valign=top>
-<tr><td id=case-1649 width=33%>
+<tr><td id=case-1648 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid 海報排字][g]<br>[@DamienService](nano-banana-3/usecases/zh-CN/nb3-1649.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid 海報排字][g]<br>[@DamienService](nano-banana-3/usecases/zh-CN/nb3-1648.md)
 
 </td><td id=case-1446 width=33%>
 
@@ -3363,9 +3358,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 2.5D 立體海報與卡片
 
 <table><tbody valign=top>
-<tr><td id=case-1643 width=33%>
+<tr><td id=case-1642 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[機器人衝出畫框][g]<br>[@FiniYang](nano-banana-3/usecases/zh-CN/nb3-1643.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[機器人衝出畫框][g]<br>[@FiniYang](nano-banana-3/usecases/zh-CN/nb3-1642.md)
 
 </td><td id=case-1441 width=33%>
 
@@ -3539,52 +3534,52 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 角色與插畫
 
 <table><tbody valign=top>
-<tr><td id=case-1593 width=33%>
+<tr><td id=case-1592 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[冰屋混合拼貼][g]<br>[@LoganWorkmanArt](nano-banana-3/usecases/zh-CN/nb3-1593.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[冰屋混合拼貼][g]<br>[@LoganWorkmanArt](nano-banana-3/usecases/zh-CN/nb3-1592.md)
 
-</td><td id=case-1600 width=33%>
+</td><td id=case-1599 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[外星外交官][g]<br>[@Alaryn&#95;Heart](nano-banana-3/usecases/zh-CN/nb3-1600.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[外星外交官][g]<br>[@Alaryn&#95;Heart](nano-banana-3/usecases/zh-CN/nb3-1599.md)
 
-</td><td id=case-1608 width=33%>
+</td><td id=case-1607 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[KiHa 185 列車][g]<br>[@katsumoto&#95;ukyou](nano-banana-3/usecases/zh-CN/nb3-1608.md)
-
-</td></tr>
-<tr><td id=case-1611>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[賽博擬人形象][g]<br>[@7iJ7t7EpWD53057](nano-banana-3/usecases/zh-CN/nb3-1611.md)
-
-</td><td id=case-1612>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[海邊群像][g]<br>[@yuto01403093](nano-banana-3/usecases/zh-CN/nb3-1612.md)
-
-</td><td id=case-1617>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[寵物動態貼圖][g]<br>[@googlejapan](nano-banana-3/usecases/zh-CN/nb3-1617.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[KiHa 185 列車][g]<br>[@katsumoto&#95;ukyou](nano-banana-3/usecases/zh-CN/nb3-1607.md)
 
 </td></tr>
-<tr><td id=case-1620>
+<tr><td id=case-1610>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[格倫三視圖][g]<br>[@tisch&#95;eins](nano-banana-3/usecases/zh-CN/nb3-1620.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[賽博擬人形象][g]<br>[@7iJ7t7EpWD53057](nano-banana-3/usecases/zh-CN/nb3-1610.md)
 
-</td><td id=case-1627>
+</td><td id=case-1611>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[小角色細節漂移][g]<br>[@7iJ7t7EpWD53057](nano-banana-3/usecases/zh-CN/nb3-1627.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[海邊群像][g]<br>[@yuto01403093](nano-banana-3/usecases/zh-CN/nb3-1611.md)
 
-</td><td id=case-1647>
+</td><td id=case-1616>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[裂紋石膏上的金箔][g]<br>[@churvikv](nano-banana-3/usecases/zh-CN/nb3-1647.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[寵物動態貼圖][g]<br>[@googlejapan](nano-banana-3/usecases/zh-CN/nb3-1616.md)
 
 </td></tr>
-<tr><td id=case-1654>
+<tr><td id=case-1619>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[低溫無人機概念圖][g]<br>[@RockGrokAI](nano-banana-3/usecases/zh-CN/nb3-1654.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[格倫三視圖][g]<br>[@tisch&#95;eins](nano-banana-3/usecases/zh-CN/nb3-1619.md)
 
-</td><td id=case-1658>
+</td><td id=case-1626>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[由紀角色配色表][g]<br>[@0xMrWzrd](nano-banana-3/usecases/zh-CN/nb3-1658.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[小角色細節漂移][g]<br>[@7iJ7t7EpWD53057](nano-banana-3/usecases/zh-CN/nb3-1626.md)
+
+</td><td id=case-1646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[裂紋石膏上的金箔][g]<br>[@churvikv](nano-banana-3/usecases/zh-CN/nb3-1646.md)
+
+</td></tr>
+<tr><td id=case-1653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[低溫無人機概念圖][g]<br>[@RockGrokAI](nano-banana-3/usecases/zh-CN/nb3-1653.md)
+
+</td><td id=case-1657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[由紀角色配色表][g]<br>[@0xMrWzrd](nano-banana-3/usecases/zh-CN/nb3-1657.md)
 
 </td><td id=case-1442>
 
@@ -3954,56 +3949,56 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 攝影與精修
 
 <table><tbody valign=top>
-<tr><td id=case-1584 width=33%>
+<tr><td id=case-1583 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[泳池邊的正片][g]<br>[@ChordRacer](nano-banana-3/usecases/zh-CN/nb3-1584.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[泳池邊的正片][g]<br>[@ChordRacer](nano-banana-3/usecases/zh-CN/nb3-1583.md)
+
+</td><td id=case-1601 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[大理石拱門下的橘色西裝][g]<br>[@createwithabs](nano-banana-3/usecases/zh-CN/nb3-1601.md)
 
 </td><td id=case-1602 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[大理石拱門下的橘色西裝][g]<br>[@createwithabs](nano-banana-3/usecases/zh-CN/nb3-1602.md)
-
-</td><td id=case-1603 width=33%>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[晨光下的真絲][g]<br>[@Baizhou&#95;AI](nano-banana-3/usecases/zh-CN/nb3-1603.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[晨光下的真絲][g]<br>[@Baizhou&#95;AI](nano-banana-3/usecases/zh-CN/nb3-1602.md)
 
 </td></tr>
-<tr><td id=case-1605>
+<tr><td id=case-1604>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[炭黑背景肖像][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1605.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[炭黑背景肖像][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1604.md)
+
+</td><td id=case-1612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[皇家紫時裝照][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1612.md)
 
 </td><td id=case-1613>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[皇家紫時裝照][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1613.md)
-
-</td><td id=case-1614>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[提琴工坊的兩種窗光][g]<br>[@nansolooo](nano-banana-3/usecases/zh-CN/nb3-1614.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[提琴工坊的兩種窗光][g]<br>[@nansolooo](nano-banana-3/usecases/zh-CN/nb3-1613.md)
 
 </td></tr>
-<tr><td id=case-1624>
+<tr><td id=case-1623>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[琥珀色棚燈][g]<br>[@Ozayrr&#95;irl](nano-banana-3/usecases/zh-CN/nb3-1624.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[琥珀色棚燈][g]<br>[@Ozayrr&#95;irl](nano-banana-3/usecases/zh-CN/nb3-1623.md)
 
-</td><td id=case-1625>
+</td><td id=case-1624>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[閃光燈下的美甲碎鑽][g]<br>[@Rakel076](nano-banana-3/usecases/zh-CN/nb3-1625.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[閃光燈下的美甲碎鑽][g]<br>[@Rakel076](nano-banana-3/usecases/zh-CN/nb3-1624.md)
 
-</td><td id=case-1631>
+</td><td id=case-1630>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[後仰 45 度][g]<br>[@pictsbyai](nano-banana-3/usecases/zh-CN/nb3-1631.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[後仰 45 度][g]<br>[@pictsbyai](nano-banana-3/usecases/zh-CN/nb3-1630.md)
 
 </td></tr>
-<tr><td id=case-1646>
+<tr><td id=case-1645>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[格柵牆邊人像][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1646.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[格柵牆邊人像][g]<br>[@iamsoulAI](nano-banana-3/usecases/zh-CN/nb3-1645.md)
+
+</td><td id=case-1651>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[粉色電競耳機][g]<br>[@Just&#95;sharon7](nano-banana-3/usecases/zh-CN/nb3-1651.md)
 
 </td><td id=case-1652>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[粉色電競耳機][g]<br>[@Just&#95;sharon7](nano-banana-3/usecases/zh-CN/nb3-1652.md)
-
-</td><td id=case-1653>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[海灘坐姿構圖][g]<br>[@Just&#95;sharon7](nano-banana-3/usecases/zh-CN/nb3-1653.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[海灘坐姿構圖][g]<br>[@Just&#95;sharon7](nano-banana-3/usecases/zh-CN/nb3-1652.md)
 
 </td></tr>
 <tr><td id=case-1505>
@@ -4438,56 +4433,56 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 分鏡與動態設計
 
 <table><tbody valign=top>
-<tr><td id=case-1586 width=33%>
+<tr><td id=case-1585 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[一格拉伸的鼓點][g]<br>[@hii&#95;studio&#95;jp](nano-banana-3/usecases/zh-CN/nb3-1586.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[一格拉伸的鼓點][g]<br>[@hii&#95;studio&#95;jp](nano-banana-3/usecases/zh-CN/nb3-1585.md)
 
-</td><td id=case-1588 width=33%>
+</td><td id=case-1587 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[水墨機器人三鏡頭][g]<br>[@itsLilyexe](nano-banana-3/usecases/zh-CN/nb3-1588.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[水墨機器人三鏡頭][g]<br>[@itsLilyexe](nano-banana-3/usecases/zh-CN/nb3-1587.md)
 
-</td><td id=case-1596 width=33%>
+</td><td id=case-1595 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[巨獸入城][g]<br>[@abacusai](nano-banana-3/usecases/zh-CN/nb3-1596.md)
-
-</td></tr>
-<tr><td id=case-1597>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[冰箱燈下的廚房][g]<br>[@AdventureGenAI](nano-banana-3/usecases/zh-CN/nb3-1597.md)
-
-</td><td id=case-1599>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[套娃式特效妝][g]<br>[@RBLabQ](nano-banana-3/usecases/zh-CN/nb3-1599.md)
-
-</td><td id=case-1601>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[空間與表情的取捨][g]<br>[@gensoFX](nano-banana-3/usecases/zh-CN/nb3-1601.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[巨獸入城][g]<br>[@abacusai](nano-banana-3/usecases/zh-CN/nb3-1595.md)
 
 </td></tr>
-<tr><td id=case-1622>
+<tr><td id=case-1596>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[用 Flow 製作首部短片][g]<br>[@UserJourneys](nano-banana-3/usecases/zh-CN/nb3-1622.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[冰箱燈下的廚房][g]<br>[@AdventureGenAI](nano-banana-3/usecases/zh-CN/nb3-1596.md)
+
+</td><td id=case-1598>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[套娃式特效妝][g]<br>[@RBLabQ](nano-banana-3/usecases/zh-CN/nb3-1598.md)
+
+</td><td id=case-1600>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[空間與表情的取捨][g]<br>[@gensoFX](nano-banana-3/usecases/zh-CN/nb3-1600.md)
+
+</td></tr>
+<tr><td id=case-1621>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[用 Flow 製作首部短片][g]<br>[@UserJourneys](nano-banana-3/usecases/zh-CN/nb3-1621.md)
+
+</td><td id=case-1634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[靜幀轉四鏡頭][g]<br>[@trezalabs](nano-banana-3/usecases/zh-CN/nb3-1634.md)
 
 </td><td id=case-1635>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[靜幀轉四鏡頭][g]<br>[@trezalabs](nano-banana-3/usecases/zh-CN/nb3-1635.md)
-
-</td><td id=case-1636>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[披薩盒不再變鞋盒][g]<br>[@denart&#95;ai](nano-banana-3/usecases/zh-CN/nb3-1636.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[披薩盒不再變鞋盒][g]<br>[@denart&#95;ai](nano-banana-3/usecases/zh-CN/nb3-1635.md)
 
 </td></tr>
-<tr><td id=case-1650>
+<tr><td id=case-1649>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[凱撒大帝三代片頭對照][g]<br>[@Alex&#95;TCTR](nano-banana-3/usecases/zh-CN/nb3-1650.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[凱撒大帝三代片頭對照][g]<br>[@Alex&#95;TCTR](nano-banana-3/usecases/zh-CN/nb3-1649.md)
+
+</td><td id=case-1655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[走出沙地的獅身人面像][g]<br>[@blackbear&#95;room](nano-banana-3/usecases/zh-CN/nb3-1655.md)
 
 </td><td id=case-1656>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[走出沙地的獅身人面像][g]<br>[@blackbear&#95;room](nano-banana-3/usecases/zh-CN/nb3-1656.md)
-
-</td><td id=case-1657>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[被丟棄的玩具兔][g]<br>[@Adele&#95;AI&#95;Studio](nano-banana-3/usecases/zh-CN/nb3-1657.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[被丟棄的玩具兔][g]<br>[@Adele&#95;AI&#95;Studio](nano-banana-3/usecases/zh-CN/nb3-1656.md)
 
 </td></tr>
 <tr><td id=case-1473>
@@ -4900,13 +4895,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 資訊視覺化
 
 <table><tbody valign=top>
-<tr><td id=case-1585 width=33%>
+<tr><td id=case-1584 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[牛隻秤重原理示範][g]<br>[@lucasscognamiglio9](nano-banana-3/usecases/zh-CN/nb3-1585.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[牛隻秤重原理示範][g]<br>[@lucasscognamiglio9](nano-banana-3/usecases/zh-CN/nb3-1584.md)
 
-</td><td id=case-1609 width=33%>
+</td><td id=case-1608 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[圖解後訓練][g]<br>[@Suba&#95;X1](nano-banana-3/usecases/zh-CN/nb3-1609.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[圖解後訓練][g]<br>[@Suba&#95;X1](nano-banana-3/usecases/zh-CN/nb3-1608.md)
 
 </td><td id=case-1447 width=33%>
 
@@ -5033,13 +5028,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 建築與室內設計
 
 <table><tbody valign=top>
-<tr><td id=case-1595 width=33%>
+<tr><td id=case-1594 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[毛胚樓梯試裝橡木板][g]<br>[@yuzheng132323](nano-banana-3/usecases/zh-CN/nb3-1595.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[毛胚樓梯試裝橡木板][g]<br>[@yuzheng132323](nano-banana-3/usecases/zh-CN/nb3-1594.md)
 
-</td><td id=case-1632 width=33%>
+</td><td id=case-1631 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[日常街景建築][g]<br>[@RickDT](nano-banana-3/usecases/zh-CN/nb3-1632.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[日常街景建築][g]<br>[@RickDT](nano-banana-3/usecases/zh-CN/nb3-1631.md)
 
 </td><td id=case-1481 width=33%>
 
@@ -5136,9 +5131,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 💬 漫畫
 
 <table><tbody valign=top>
-<tr><td id=case-1604 width=33%>
+<tr><td id=case-1603 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[用漫畫講 AI 加速][g]<br>[@SATAHGO&#95;NOGO](nano-banana-3/usecases/zh-CN/nb3-1604.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[用漫畫講 AI 加速][g]<br>[@SATAHGO&#95;NOGO](nano-banana-3/usecases/zh-CN/nb3-1603.md)
 
 </td><td id=case-1387 width=33%>
 
@@ -5781,22 +5776,22 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 圖層拆分
 
 <table><tbody valign=top>
-<tr><td id=case-1579 width=33%>
+<tr><td id=case-1578 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[擷取與拆件的差別][g]<br>[@mimiyori&#95;kobo](nano-banana-3/usecases/zh-CN/nb3-1579.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[擷取與拆件的差別][g]<br>[@mimiyori&#95;kobo](nano-banana-3/usecases/zh-CN/nb3-1578.md)
+
+</td><td id=case-1579 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[BananaSeg 彩色遮罩][g]<br>[@Hirabayashi&#95;Lab](nano-banana-3/usecases/zh-CN/nb3-1579.md)
 
 </td><td id=case-1580 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[BananaSeg 彩色遮罩][g]<br>[@Hirabayashi&#95;Lab](nano-banana-3/usecases/zh-CN/nb3-1580.md)
-
-</td><td id=case-1581 width=33%>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Tauri 圖層工作臺][g]<br>[@suifei](nano-banana-3/usecases/zh-CN/nb3-1581.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Tauri 圖層工作臺][g]<br>[@suifei](nano-banana-3/usecases/zh-CN/nb3-1580.md)
 
 </td></tr>
-<tr><td id=case-1582>
+<tr><td id=case-1581>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[咖啡海報拆六層][g]<br>[@tailwind&#95;8](nano-banana-3/usecases/zh-CN/nb3-1582.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[咖啡海報拆六層][g]<br>[@tailwind&#95;8](nano-banana-3/usecases/zh-CN/nb3-1581.md)
 
 </td><td id=case-1431>
 
@@ -6077,35 +6072,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 局部與多輪編輯
 
 <table><tbody valign=top>
-<tr><td id=case-1583 width=33%>
+<tr><td id=case-1582 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[移除杯子後補木紋][g]<br>[@tailwind&#95;8](nano-banana-3/usecases/zh-CN/nb3-1583.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[移除杯子後補木紋][g]<br>[@tailwind&#95;8](nano-banana-3/usecases/zh-CN/nb3-1582.md)
 
-</td><td id=case-1598 width=33%>
+</td><td id=case-1597 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[遮罩改尾格][g]<br>[@Fujimoto&#95;hina](nano-banana-3/usecases/zh-CN/nb3-1598.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[遮罩改尾格][g]<br>[@Fujimoto&#95;hina](nano-banana-3/usecases/zh-CN/nb3-1597.md)
 
-</td><td id=case-1621 width=33%>
+</td><td id=case-1620 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[雙圖合成頭像][g]<br>[@RoiAzari](nano-banana-3/usecases/zh-CN/nb3-1621.md)
-
-</td></tr>
-<tr><td id=case-1637>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[人犬保留但偏離指令][g]<br>[@Jackdicksonx](nano-banana-3/usecases/zh-CN/nb3-1637.md)
-
-</td><td id=case-1642>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[換裝後再轉影片][g]<br>[@husky&#95;&#95;create](nano-banana-3/usecases/zh-CN/nb3-1642.md)
-
-</td><td id=case-1645>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[保留構圖換臉][g]<br>[@KsunnyWazowski](nano-banana-3/usecases/zh-CN/nb3-1645.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[雙圖合成頭像][g]<br>[@RoiAzari](nano-banana-3/usecases/zh-CN/nb3-1620.md)
 
 </td></tr>
-<tr><td id=case-1655>
+<tr><td id=case-1636>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[海灘線稿轉照片][g]<br>[@Felix&#95;sgll](nano-banana-3/usecases/zh-CN/nb3-1655.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[人犬保留但偏離指令][g]<br>[@Jackdicksonx](nano-banana-3/usecases/zh-CN/nb3-1636.md)
+
+</td><td id=case-1641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[換裝後再轉影片][g]<br>[@husky&#95;&#95;create](nano-banana-3/usecases/zh-CN/nb3-1641.md)
+
+</td><td id=case-1644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[保留構圖換臉][g]<br>[@KsunnyWazowski](nano-banana-3/usecases/zh-CN/nb3-1644.md)
+
+</td></tr>
+<tr><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[海灘線稿轉照片][g]<br>[@Felix&#95;sgll](nano-banana-3/usecases/zh-CN/nb3-1654.md)
 
 </td><td id=case-1484>
 
@@ -6357,100 +6352,100 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 🧪 比較與限制
 
 <table><tbody valign=top>
-<tr><td id=case-1590 width=33%>
+<tr><td id=case-1589 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[霓虹倒影放大三倍][g]<br>[@biznissmon](nano-banana-3/usecases/zh-CN/nb3-1590.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[霓虹倒影放大三倍][g]<br>[@biznissmon](nano-banana-3/usecases/zh-CN/nb3-1589.md)
 
-</td><td id=case-1594 width=33%>
+</td><td id=case-1593 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[閃光燈下的飛貓][g]<br>[@Hyunsuk](nano-banana-3/usecases/zh-CN/nb3-1594.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[閃光燈下的飛貓][g]<br>[@Hyunsuk](nano-banana-3/usecases/zh-CN/nb3-1593.md)
 
-</td><td id=case-1607 width=33%>
+</td><td id=case-1606 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[同首格測 Flow 與 Muse][g]<br>[@KeoKeoZ](nano-banana-3/usecases/zh-CN/nb3-1607.md)
-
-</td></tr>
-<tr><td id=case-1610>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[三種動漫畫風][g]<br>[@iwashima202508](nano-banana-3/usecases/zh-CN/nb3-1610.md)
-
-</td><td id=case-1616>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[輕微側胯測試][g]<br>[@mentuur&#95;x](nano-banana-3/usecases/zh-CN/nb3-1616.md)
-
-</td><td id=case-1618>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[腳趾細節對照][g]<br>[@Katze&#95;lover](nano-banana-3/usecases/zh-CN/nb3-1618.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[同首格測 Flow 與 Muse][g]<br>[@KeoKeoZ](nano-banana-3/usecases/zh-CN/nb3-1606.md)
 
 </td></tr>
-<tr><td id=case-1623>
+<tr><td id=case-1609>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[兩代模型還原克雷多斯][g]<br>[@KentVigilante](nano-banana-3/usecases/zh-CN/nb3-1623.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[三種動漫畫風][g]<br>[@iwashima202508](nano-banana-3/usecases/zh-CN/nb3-1609.md)
 
-</td><td id=case-1626>
+</td><td id=case-1615>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[健身房光線對照][g]<br>[@CandyTravelight](nano-banana-3/usecases/zh-CN/nb3-1626.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[輕微側胯測試][g]<br>[@mentuur&#95;x](nano-banana-3/usecases/zh-CN/nb3-1615.md)
 
-</td><td id=case-1629>
+</td><td id=case-1617>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[Skyline 水箱護罩改裝][g]<br>[@fratoko](nano-banana-3/usecases/zh-CN/nb3-1629.md)
-
-</td></tr>
-<tr><td id=case-1630>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[柴犬山伏與貓巫女][g]<br>[@okagedog7](nano-banana-3/usecases/zh-CN/nb3-1630.md)
-
-</td><td id=case-1634>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[街景改冬夜][g]<br>[@24recommend](nano-banana-3/usecases/zh-CN/nb3-1634.md)
-
-</td><td id=case-1638>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[拼豆圖紙][g]<br>[@Waver22Happy](nano-banana-3/usecases/zh-CN/nb3-1638.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[腳趾細節對照][g]<br>[@Katze&#95;lover](nano-banana-3/usecases/zh-CN/nb3-1617.md)
 
 </td></tr>
-<tr><td id=case-1639>
+<tr><td id=case-1622>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[戒指與反光][g]<br>[@Sprcube](nano-banana-3/usecases/zh-CN/nb3-1639.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[兩代模型還原克雷多斯][g]<br>[@KentVigilante](nano-banana-3/usecases/zh-CN/nb3-1622.md)
 
-</td><td id=case-1641>
+</td><td id=case-1625>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[套裝正面站姿][g]<br>[@asheem01](nano-banana-3/usecases/zh-CN/nb3-1641.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[健身房光線對照][g]<br>[@CandyTravelight](nano-banana-3/usecases/zh-CN/nb3-1625.md)
 
-</td><td id=case-1648>
+</td><td id=case-1628>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[四版手機人像][g]<br>[@Live&#95;life&#95;style](nano-banana-3/usecases/zh-CN/nb3-1648.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[Skyline 水箱護罩改裝][g]<br>[@fratoko](nano-banana-3/usecases/zh-CN/nb3-1628.md)
 
 </td></tr>
-<tr><td id=case-1660>
+<tr><td id=case-1629>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[宮殿舞者][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1660.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[柴犬山伏與貓巫女][g]<br>[@okagedog7](nano-banana-3/usecases/zh-CN/nb3-1629.md)
+
+</td><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[街景改冬夜][g]<br>[@24recommend](nano-banana-3/usecases/zh-CN/nb3-1633.md)
+
+</td><td id=case-1637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[拼豆圖紙][g]<br>[@Waver22Happy](nano-banana-3/usecases/zh-CN/nb3-1637.md)
+
+</td></tr>
+<tr><td id=case-1638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[戒指與反光][g]<br>[@Sprcube](nano-banana-3/usecases/zh-CN/nb3-1638.md)
+
+</td><td id=case-1640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[套裝正面站姿][g]<br>[@asheem01](nano-banana-3/usecases/zh-CN/nb3-1640.md)
+
+</td><td id=case-1647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[四版手機人像][g]<br>[@Live&#95;life&#95;style](nano-banana-3/usecases/zh-CN/nb3-1647.md)
+
+</td></tr>
+<tr><td id=case-1659>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[宮殿舞者][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1659.md)
+
+</td><td id=case-1660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[聖誕雪街][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1660.md)
 
 </td><td id=case-1661>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[聖誕雪街][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1661.md)
-
-</td><td id=case-1662>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[暗影棚拍][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1662.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[暗影棚拍][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1661.md)
 
 </td></tr>
-<tr><td id=case-1663>
+<tr><td id=case-1662>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[藍調時刻的屋頂][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1663.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[藍調時刻的屋頂][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1662.md)
+
+</td><td id=case-1663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[日照下的象牙白寢具][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1663.md)
 
 </td><td id=case-1664>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[日照下的象牙白寢具][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1664.md)
-
-</td><td id=case-1665>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[燭光聖誕樹][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1665.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[燭光聖誕樹][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1664.md)
 
 </td></tr>
-<tr><td id=case-1666>
+<tr><td id=case-1665>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[別墅石牆人像][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1666.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[別墅石牆人像][g]<br>[@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-1665.md)
 
 </td><td id=case-1430>
 
@@ -7608,7 +7603,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 <details>
 <summary>✍️ 附原始提示詞的案例 (294)</summary>
 
-[1666](nano-banana-3/usecases/zh-CN/nb3-1666.md) [1665](nano-banana-3/usecases/zh-CN/nb3-1665.md) [1664](nano-banana-3/usecases/zh-CN/nb3-1664.md) [1663](nano-banana-3/usecases/zh-CN/nb3-1663.md) [1662](nano-banana-3/usecases/zh-CN/nb3-1662.md) [1661](nano-banana-3/usecases/zh-CN/nb3-1661.md) [1660](nano-banana-3/usecases/zh-CN/nb3-1660.md) [1653](nano-banana-3/usecases/zh-CN/nb3-1653.md) [1652](nano-banana-3/usecases/zh-CN/nb3-1652.md) [1648](nano-banana-3/usecases/zh-CN/nb3-1648.md) [1647](nano-banana-3/usecases/zh-CN/nb3-1647.md) [1646](nano-banana-3/usecases/zh-CN/nb3-1646.md) [1641](nano-banana-3/usecases/zh-CN/nb3-1641.md) [1631](nano-banana-3/usecases/zh-CN/nb3-1631.md) [1625](nano-banana-3/usecases/zh-CN/nb3-1625.md) [1624](nano-banana-3/usecases/zh-CN/nb3-1624.md) [1617](nano-banana-3/usecases/zh-CN/nb3-1617.md) [1616](nano-banana-3/usecases/zh-CN/nb3-1616.md) [1613](nano-banana-3/usecases/zh-CN/nb3-1613.md) [1605](nano-banana-3/usecases/zh-CN/nb3-1605.md) [1602](nano-banana-3/usecases/zh-CN/nb3-1602.md) [1600](nano-banana-3/usecases/zh-CN/nb3-1600.md) [1595](nano-banana-3/usecases/zh-CN/nb3-1595.md) [1584](nano-banana-3/usecases/zh-CN/nb3-1584.md) [1582](nano-banana-3/usecases/zh-CN/nb3-1582.md) [1552](nano-banana-3/usecases/zh-CN/nb3-1552.md) [1548](nano-banana-3/usecases/zh-CN/nb3-1548.md) [1547](nano-banana-3/usecases/zh-CN/nb3-1547.md) [1546](nano-banana-3/usecases/zh-CN/nb3-1546.md) [1545](nano-banana-3/usecases/zh-CN/nb3-1545.md) [1539](nano-banana-3/usecases/zh-CN/nb3-1539.md) [1533](nano-banana-3/usecases/zh-CN/nb3-1533.md) [1530](nano-banana-3/usecases/zh-CN/nb3-1530.md) [1529](nano-banana-3/usecases/zh-CN/nb3-1529.md) [1528](nano-banana-3/usecases/zh-CN/nb3-1528.md) [1526](nano-banana-3/usecases/zh-CN/nb3-1526.md) [1525](nano-banana-3/usecases/zh-CN/nb3-1525.md) [1524](nano-banana-3/usecases/zh-CN/nb3-1524.md) [1523](nano-banana-3/usecases/zh-CN/nb3-1523.md) [1522](nano-banana-3/usecases/zh-CN/nb3-1522.md) [1521](nano-banana-3/usecases/zh-CN/nb3-1521.md) [1520](nano-banana-3/usecases/zh-CN/nb3-1520.md) [1519](nano-banana-3/usecases/zh-CN/nb3-1519.md) [1518](nano-banana-3/usecases/zh-CN/nb3-1518.md) [1517](nano-banana-3/usecases/zh-CN/nb3-1517.md) [1516](nano-banana-3/usecases/zh-CN/nb3-1516.md) [1515](nano-banana-3/usecases/zh-CN/nb3-1515.md) [1514](nano-banana-3/usecases/zh-CN/nb3-1514.md) [1513](nano-banana-3/usecases/zh-CN/nb3-1513.md) [1512](nano-banana-3/usecases/zh-CN/nb3-1512.md) [1506](nano-banana-3/usecases/zh-CN/nb3-1506.md) [1505](nano-banana-3/usecases/zh-CN/nb3-1505.md) [1503](nano-banana-3/usecases/zh-CN/nb3-1503.md) [1495](nano-banana-3/usecases/zh-CN/nb3-1495.md) [1491](nano-banana-3/usecases/zh-CN/nb3-1491.md) [1482](nano-banana-3/usecases/zh-CN/nb3-1482.md) [1481](nano-banana-3/usecases/zh-CN/nb3-1481.md) [1479](nano-banana-3/usecases/zh-CN/nb3-1479.md) [1438](nano-banana-3/usecases/zh-CN/nb3-1438.md) [1433](nano-banana-3/usecases/zh-CN/nb3-1433.md) [1420](nano-banana-3/usecases/zh-CN/nb3-1420.md) [1419](nano-banana-3/usecases/zh-CN/nb3-1419.md) [1418](nano-banana-3/usecases/zh-CN/nb3-1418.md) [1417](nano-banana-3/usecases/zh-CN/nb3-1417.md) [1416](nano-banana-3/usecases/zh-CN/nb3-1416.md) [1415](nano-banana-3/usecases/zh-CN/nb3-1415.md) [1414](nano-banana-3/usecases/zh-CN/nb3-1414.md) [1413](nano-banana-3/usecases/zh-CN/nb3-1413.md) [1412](nano-banana-3/usecases/zh-CN/nb3-1412.md) [1411](nano-banana-3/usecases/zh-CN/nb3-1411.md) [1410](nano-banana-3/usecases/zh-CN/nb3-1410.md) [1403](nano-banana-3/usecases/zh-CN/nb3-1403.md) [1394](nano-banana-3/usecases/zh-CN/nb3-1394.md) [1393](nano-banana-3/usecases/zh-CN/nb3-1393.md) [1390](nano-banana-3/usecases/zh-CN/nb3-1390.md) [1389](nano-banana-3/usecases/zh-CN/nb3-1389.md) [1383](nano-banana-3/usecases/zh-CN/nb3-1383.md) [1382](nano-banana-3/usecases/zh-CN/nb3-1382.md) [1375](nano-banana-3/usecases/zh-CN/nb3-1375.md) [1361](nano-banana-3/usecases/zh-CN/nb3-1361.md) [1331](nano-banana-3/usecases/zh-CN/nb3-1331.md) [1323](nano-banana-3/usecases/zh-CN/nb3-1323.md) [1322](nano-banana-3/usecases/zh-CN/nb3-1322.md) [1321](nano-banana-3/usecases/zh-CN/nb3-1321.md) [1320](nano-banana-3/usecases/zh-CN/nb3-1320.md) [1319](nano-banana-3/usecases/zh-CN/nb3-1319.md) [1318](nano-banana-3/usecases/zh-CN/nb3-1318.md) [1317](nano-banana-3/usecases/zh-CN/nb3-1317.md) [1316](nano-banana-3/usecases/zh-CN/nb3-1316.md) [1315](nano-banana-3/usecases/zh-CN/nb3-1315.md) [1314](nano-banana-3/usecases/zh-CN/nb3-1314.md) [1313](nano-banana-3/usecases/zh-CN/nb3-1313.md) [1312](nano-banana-3/usecases/zh-CN/nb3-1312.md) [1311](nano-banana-3/usecases/zh-CN/nb3-1311.md) [1310](nano-banana-3/usecases/zh-CN/nb3-1310.md) [1309](nano-banana-3/usecases/zh-CN/nb3-1309.md) [1308](nano-banana-3/usecases/zh-CN/nb3-1308.md) [1307](nano-banana-3/usecases/zh-CN/nb3-1307.md) [1305](nano-banana-3/usecases/zh-CN/nb3-1305.md) [1301](nano-banana-3/usecases/zh-CN/nb3-1301.md) [1297](nano-banana-3/usecases/zh-CN/nb3-1297.md) [1296](nano-banana-3/usecases/zh-CN/nb3-1296.md) [1293](nano-banana-3/usecases/zh-CN/nb3-1293.md) [1292](nano-banana-3/usecases/zh-CN/nb3-1292.md) [1289](nano-banana-3/usecases/zh-CN/nb3-1289.md) [1285](nano-banana-3/usecases/zh-CN/nb3-1285.md) [1274](nano-banana-3/usecases/zh-CN/nb3-1274.md) [1264](nano-banana-3/usecases/zh-CN/nb3-1264.md) [1253](nano-banana-3/usecases/zh-CN/nb3-1253.md) [1230](nano-banana-3/usecases/zh-CN/nb3-1230.md) [1207](nano-banana-3/usecases/zh-CN/nb3-1207.md) [1168](nano-banana-3/usecases/zh-CN/nb3-1168.md) [1167](nano-banana-3/usecases/zh-CN/nb3-1167.md) [1166](nano-banana-3/usecases/zh-CN/nb3-1166.md) [1165](nano-banana-3/usecases/zh-CN/nb3-1165.md) [1162](nano-banana-3/usecases/zh-CN/nb3-1162.md) [1160](nano-banana-3/usecases/zh-CN/nb3-1160.md) [1159](nano-banana-3/usecases/zh-CN/nb3-1159.md) [1158](nano-banana-3/usecases/zh-CN/nb3-1158.md) [1157](nano-banana-3/usecases/zh-CN/nb3-1157.md) [1156](nano-banana-3/usecases/zh-CN/nb3-1156.md) [1155](nano-banana-3/usecases/zh-CN/nb3-1155.md) [1154](nano-banana-3/usecases/zh-CN/nb3-1154.md) [1153](nano-banana-3/usecases/zh-CN/nb3-1153.md) [1152](nano-banana-3/usecases/zh-CN/nb3-1152.md) [1151](nano-banana-3/usecases/zh-CN/nb3-1151.md) [1150](nano-banana-3/usecases/zh-CN/nb3-1150.md) [1146](nano-banana-3/usecases/zh-CN/nb3-1146.md) [1139](nano-banana-3/usecases/zh-CN/nb3-1139.md) [1131](nano-banana-3/usecases/zh-CN/nb3-1131.md) [1127](nano-banana-3/usecases/zh-CN/nb3-1127.md) [1104](nano-banana-3/usecases/zh-CN/nb3-1104.md) [1101](nano-banana-3/usecases/zh-CN/nb3-1101.md) [1097](nano-banana-3/usecases/zh-CN/nb3-1097.md) [1096](nano-banana-3/usecases/zh-CN/nb3-1096.md) [1095](nano-banana-3/usecases/zh-CN/nb3-1095.md) [1091](nano-banana-3/usecases/zh-CN/nb3-1091.md) [1089](nano-banana-3/usecases/zh-CN/nb3-1089.md) [1088](nano-banana-3/usecases/zh-CN/nb3-1088.md) [1087](nano-banana-3/usecases/zh-CN/nb3-1087.md) [1086](nano-banana-3/usecases/zh-CN/nb3-1086.md) [1085](nano-banana-3/usecases/zh-CN/nb3-1085.md) [1083](nano-banana-3/usecases/zh-CN/nb3-1083.md) [1082](nano-banana-3/usecases/zh-CN/nb3-1082.md) [1078](usecases/zh-CN/nb3-1078.md) [1076](usecases/zh-CN/nb3-1076.md) [1074](usecases/zh-CN/nb3-1074.md) [1071](usecases/zh-CN/nb3-1071.md) [1064](usecases/zh-CN/nb3-1064.md) [1060](usecases/zh-CN/nb3-1060.md) [1055](usecases/zh-CN/nb3-1055.md) [1054](usecases/zh-CN/nb3-1054.md) [1053](usecases/zh-CN/nb3-1053.md) [1052](usecases/zh-CN/nb3-1052.md) [1038](usecases/zh-CN/nb3-1038.md) [1036](usecases/zh-CN/nb3-1036.md) [1034](usecases/zh-CN/nb3-1034.md) [1023](usecases/zh-CN/nb3-1023.md) [1022](usecases/zh-CN/nb3-1022.md) [988](usecases/zh-CN/nb3-988.md) [960](usecases/zh-CN/nb3-960.md) [957](usecases/zh-CN/nb3-957.md) [950](usecases/zh-CN/nb3-950.md) [949](usecases/zh-CN/nb3-949.md) [947](usecases/zh-CN/nb3-947.md) [945](usecases/zh-CN/nb3-945.md) [944](usecases/zh-CN/nb3-944.md) [943](usecases/zh-CN/nb3-943.md) [940](usecases/zh-CN/nb3-940.md) [938](usecases/zh-CN/nb3-938.md) [934](usecases/zh-CN/nb3-934.md) [933](usecases/zh-CN/nb3-933.md) [932](usecases/zh-CN/nb3-932.md) [931](usecases/zh-CN/nb3-931.md) [930](usecases/zh-CN/nb3-930.md) [929](usecases/zh-CN/nb3-929.md) [928](usecases/zh-CN/nb3-928.md) [924](usecases/zh-CN/nb3-924.md) [923](usecases/zh-CN/nb3-923.md) [920](usecases/zh-CN/nb3-920.md) [913](usecases/zh-CN/nb3-913.md) [899](usecases/zh-CN/nb3-899.md) [874](usecases/zh-CN/nb3-874.md) [860](usecases/zh-CN/nb3-860.md) [856](usecases/zh-CN/nb3-856.md) [840](usecases/zh-CN/nb3-840.md) [838](usecases/zh-CN/nb3-838.md) [826](usecases/zh-CN/nb3-826.md) [825](usecases/zh-CN/nb3-825.md) [817](usecases/zh-CN/nb3-817.md) [810](usecases/zh-CN/nb3-810.md) [807](usecases/zh-CN/nb3-807.md) [800](usecases/zh-CN/nb3-800.md) [794](usecases/zh-CN/nb3-794.md) [793](usecases/zh-CN/nb3-793.md) [792](usecases/zh-CN/nb3-792.md) [784](usecases/zh-CN/nb3-784.md) [771](usecases/zh-CN/nb3-771.md) [768](usecases/zh-CN/nb3-768.md) [767](usecases/zh-CN/nb3-767.md) [757](usecases/zh-CN/nb3-757.md) [755](usecases/zh-CN/nb3-755.md) [753](usecases/zh-CN/nb3-753.md) [748](usecases/zh-CN/nb3-748.md) [742](usecases/zh-CN/nb3-742.md) [738](usecases/zh-CN/nb3-738.md) [733](usecases/zh-CN/nb3-733.md) [731](usecases/zh-CN/nb3-731.md) [729](usecases/zh-CN/nb3-729.md) [710](usecases/zh-CN/nb3-710.md) [696](usecases/zh-CN/nb3-696.md) [691](usecases/zh-CN/nb3-691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
+[1665](nano-banana-3/usecases/zh-CN/nb3-1665.md) [1664](nano-banana-3/usecases/zh-CN/nb3-1664.md) [1663](nano-banana-3/usecases/zh-CN/nb3-1663.md) [1662](nano-banana-3/usecases/zh-CN/nb3-1662.md) [1661](nano-banana-3/usecases/zh-CN/nb3-1661.md) [1660](nano-banana-3/usecases/zh-CN/nb3-1660.md) [1659](nano-banana-3/usecases/zh-CN/nb3-1659.md) [1652](nano-banana-3/usecases/zh-CN/nb3-1652.md) [1651](nano-banana-3/usecases/zh-CN/nb3-1651.md) [1647](nano-banana-3/usecases/zh-CN/nb3-1647.md) [1646](nano-banana-3/usecases/zh-CN/nb3-1646.md) [1645](nano-banana-3/usecases/zh-CN/nb3-1645.md) [1640](nano-banana-3/usecases/zh-CN/nb3-1640.md) [1630](nano-banana-3/usecases/zh-CN/nb3-1630.md) [1624](nano-banana-3/usecases/zh-CN/nb3-1624.md) [1623](nano-banana-3/usecases/zh-CN/nb3-1623.md) [1616](nano-banana-3/usecases/zh-CN/nb3-1616.md) [1615](nano-banana-3/usecases/zh-CN/nb3-1615.md) [1612](nano-banana-3/usecases/zh-CN/nb3-1612.md) [1604](nano-banana-3/usecases/zh-CN/nb3-1604.md) [1601](nano-banana-3/usecases/zh-CN/nb3-1601.md) [1599](nano-banana-3/usecases/zh-CN/nb3-1599.md) [1594](nano-banana-3/usecases/zh-CN/nb3-1594.md) [1583](nano-banana-3/usecases/zh-CN/nb3-1583.md) [1581](nano-banana-3/usecases/zh-CN/nb3-1581.md) [1552](nano-banana-3/usecases/zh-CN/nb3-1552.md) [1548](nano-banana-3/usecases/zh-CN/nb3-1548.md) [1547](nano-banana-3/usecases/zh-CN/nb3-1547.md) [1546](nano-banana-3/usecases/zh-CN/nb3-1546.md) [1545](nano-banana-3/usecases/zh-CN/nb3-1545.md) [1539](nano-banana-3/usecases/zh-CN/nb3-1539.md) [1533](nano-banana-3/usecases/zh-CN/nb3-1533.md) [1530](nano-banana-3/usecases/zh-CN/nb3-1530.md) [1529](nano-banana-3/usecases/zh-CN/nb3-1529.md) [1528](nano-banana-3/usecases/zh-CN/nb3-1528.md) [1526](nano-banana-3/usecases/zh-CN/nb3-1526.md) [1525](nano-banana-3/usecases/zh-CN/nb3-1525.md) [1524](nano-banana-3/usecases/zh-CN/nb3-1524.md) [1523](nano-banana-3/usecases/zh-CN/nb3-1523.md) [1522](nano-banana-3/usecases/zh-CN/nb3-1522.md) [1521](nano-banana-3/usecases/zh-CN/nb3-1521.md) [1520](nano-banana-3/usecases/zh-CN/nb3-1520.md) [1519](nano-banana-3/usecases/zh-CN/nb3-1519.md) [1518](nano-banana-3/usecases/zh-CN/nb3-1518.md) [1517](nano-banana-3/usecases/zh-CN/nb3-1517.md) [1516](nano-banana-3/usecases/zh-CN/nb3-1516.md) [1515](nano-banana-3/usecases/zh-CN/nb3-1515.md) [1514](nano-banana-3/usecases/zh-CN/nb3-1514.md) [1513](nano-banana-3/usecases/zh-CN/nb3-1513.md) [1512](nano-banana-3/usecases/zh-CN/nb3-1512.md) [1506](nano-banana-3/usecases/zh-CN/nb3-1506.md) [1505](nano-banana-3/usecases/zh-CN/nb3-1505.md) [1503](nano-banana-3/usecases/zh-CN/nb3-1503.md) [1495](nano-banana-3/usecases/zh-CN/nb3-1495.md) [1491](nano-banana-3/usecases/zh-CN/nb3-1491.md) [1482](nano-banana-3/usecases/zh-CN/nb3-1482.md) [1481](nano-banana-3/usecases/zh-CN/nb3-1481.md) [1479](nano-banana-3/usecases/zh-CN/nb3-1479.md) [1438](nano-banana-3/usecases/zh-CN/nb3-1438.md) [1433](nano-banana-3/usecases/zh-CN/nb3-1433.md) [1420](nano-banana-3/usecases/zh-CN/nb3-1420.md) [1419](nano-banana-3/usecases/zh-CN/nb3-1419.md) [1418](nano-banana-3/usecases/zh-CN/nb3-1418.md) [1417](nano-banana-3/usecases/zh-CN/nb3-1417.md) [1416](nano-banana-3/usecases/zh-CN/nb3-1416.md) [1415](nano-banana-3/usecases/zh-CN/nb3-1415.md) [1414](nano-banana-3/usecases/zh-CN/nb3-1414.md) [1413](nano-banana-3/usecases/zh-CN/nb3-1413.md) [1412](nano-banana-3/usecases/zh-CN/nb3-1412.md) [1411](nano-banana-3/usecases/zh-CN/nb3-1411.md) [1410](nano-banana-3/usecases/zh-CN/nb3-1410.md) [1403](nano-banana-3/usecases/zh-CN/nb3-1403.md) [1394](nano-banana-3/usecases/zh-CN/nb3-1394.md) [1393](nano-banana-3/usecases/zh-CN/nb3-1393.md) [1390](nano-banana-3/usecases/zh-CN/nb3-1390.md) [1389](nano-banana-3/usecases/zh-CN/nb3-1389.md) [1383](nano-banana-3/usecases/zh-CN/nb3-1383.md) [1382](nano-banana-3/usecases/zh-CN/nb3-1382.md) [1375](nano-banana-3/usecases/zh-CN/nb3-1375.md) [1361](nano-banana-3/usecases/zh-CN/nb3-1361.md) [1331](nano-banana-3/usecases/zh-CN/nb3-1331.md) [1323](nano-banana-3/usecases/zh-CN/nb3-1323.md) [1322](nano-banana-3/usecases/zh-CN/nb3-1322.md) [1321](nano-banana-3/usecases/zh-CN/nb3-1321.md) [1320](nano-banana-3/usecases/zh-CN/nb3-1320.md) [1319](nano-banana-3/usecases/zh-CN/nb3-1319.md) [1318](nano-banana-3/usecases/zh-CN/nb3-1318.md) [1317](nano-banana-3/usecases/zh-CN/nb3-1317.md) [1316](nano-banana-3/usecases/zh-CN/nb3-1316.md) [1315](nano-banana-3/usecases/zh-CN/nb3-1315.md) [1314](nano-banana-3/usecases/zh-CN/nb3-1314.md) [1313](nano-banana-3/usecases/zh-CN/nb3-1313.md) [1312](nano-banana-3/usecases/zh-CN/nb3-1312.md) [1311](nano-banana-3/usecases/zh-CN/nb3-1311.md) [1310](nano-banana-3/usecases/zh-CN/nb3-1310.md) [1309](nano-banana-3/usecases/zh-CN/nb3-1309.md) [1308](nano-banana-3/usecases/zh-CN/nb3-1308.md) [1307](nano-banana-3/usecases/zh-CN/nb3-1307.md) [1305](nano-banana-3/usecases/zh-CN/nb3-1305.md) [1301](nano-banana-3/usecases/zh-CN/nb3-1301.md) [1297](nano-banana-3/usecases/zh-CN/nb3-1297.md) [1296](nano-banana-3/usecases/zh-CN/nb3-1296.md) [1293](nano-banana-3/usecases/zh-CN/nb3-1293.md) [1292](nano-banana-3/usecases/zh-CN/nb3-1292.md) [1289](nano-banana-3/usecases/zh-CN/nb3-1289.md) [1285](nano-banana-3/usecases/zh-CN/nb3-1285.md) [1274](nano-banana-3/usecases/zh-CN/nb3-1274.md) [1264](nano-banana-3/usecases/zh-CN/nb3-1264.md) [1253](nano-banana-3/usecases/zh-CN/nb3-1253.md) [1230](nano-banana-3/usecases/zh-CN/nb3-1230.md) [1207](nano-banana-3/usecases/zh-CN/nb3-1207.md) [1168](nano-banana-3/usecases/zh-CN/nb3-1168.md) [1167](nano-banana-3/usecases/zh-CN/nb3-1167.md) [1166](nano-banana-3/usecases/zh-CN/nb3-1166.md) [1165](nano-banana-3/usecases/zh-CN/nb3-1165.md) [1162](nano-banana-3/usecases/zh-CN/nb3-1162.md) [1160](nano-banana-3/usecases/zh-CN/nb3-1160.md) [1159](nano-banana-3/usecases/zh-CN/nb3-1159.md) [1158](nano-banana-3/usecases/zh-CN/nb3-1158.md) [1157](nano-banana-3/usecases/zh-CN/nb3-1157.md) [1156](nano-banana-3/usecases/zh-CN/nb3-1156.md) [1155](nano-banana-3/usecases/zh-CN/nb3-1155.md) [1154](nano-banana-3/usecases/zh-CN/nb3-1154.md) [1153](nano-banana-3/usecases/zh-CN/nb3-1153.md) [1152](nano-banana-3/usecases/zh-CN/nb3-1152.md) [1151](nano-banana-3/usecases/zh-CN/nb3-1151.md) [1150](nano-banana-3/usecases/zh-CN/nb3-1150.md) [1146](nano-banana-3/usecases/zh-CN/nb3-1146.md) [1139](nano-banana-3/usecases/zh-CN/nb3-1139.md) [1131](nano-banana-3/usecases/zh-CN/nb3-1131.md) [1127](nano-banana-3/usecases/zh-CN/nb3-1127.md) [1104](nano-banana-3/usecases/zh-CN/nb3-1104.md) [1101](nano-banana-3/usecases/zh-CN/nb3-1101.md) [1097](nano-banana-3/usecases/zh-CN/nb3-1097.md) [1096](nano-banana-3/usecases/zh-CN/nb3-1096.md) [1095](nano-banana-3/usecases/zh-CN/nb3-1095.md) [1091](nano-banana-3/usecases/zh-CN/nb3-1091.md) [1089](nano-banana-3/usecases/zh-CN/nb3-1089.md) [1088](nano-banana-3/usecases/zh-CN/nb3-1088.md) [1087](nano-banana-3/usecases/zh-CN/nb3-1087.md) [1086](nano-banana-3/usecases/zh-CN/nb3-1086.md) [1085](nano-banana-3/usecases/zh-CN/nb3-1085.md) [1083](nano-banana-3/usecases/zh-CN/nb3-1083.md) [1082](nano-banana-3/usecases/zh-CN/nb3-1082.md) [1078](usecases/zh-CN/nb3-1078.md) [1076](usecases/zh-CN/nb3-1076.md) [1074](usecases/zh-CN/nb3-1074.md) [1071](usecases/zh-CN/nb3-1071.md) [1064](usecases/zh-CN/nb3-1064.md) [1060](usecases/zh-CN/nb3-1060.md) [1055](usecases/zh-CN/nb3-1055.md) [1054](usecases/zh-CN/nb3-1054.md) [1053](usecases/zh-CN/nb3-1053.md) [1052](usecases/zh-CN/nb3-1052.md) [1038](usecases/zh-CN/nb3-1038.md) [1036](usecases/zh-CN/nb3-1036.md) [1034](usecases/zh-CN/nb3-1034.md) [1023](usecases/zh-CN/nb3-1023.md) [1022](usecases/zh-CN/nb3-1022.md) [988](usecases/zh-CN/nb3-988.md) [960](usecases/zh-CN/nb3-960.md) [957](usecases/zh-CN/nb3-957.md) [950](usecases/zh-CN/nb3-950.md) [949](usecases/zh-CN/nb3-949.md) [947](usecases/zh-CN/nb3-947.md) [945](usecases/zh-CN/nb3-945.md) [944](usecases/zh-CN/nb3-944.md) [943](usecases/zh-CN/nb3-943.md) [940](usecases/zh-CN/nb3-940.md) [938](usecases/zh-CN/nb3-938.md) [934](usecases/zh-CN/nb3-934.md) [933](usecases/zh-CN/nb3-933.md) [932](usecases/zh-CN/nb3-932.md) [931](usecases/zh-CN/nb3-931.md) [930](usecases/zh-CN/nb3-930.md) [929](usecases/zh-CN/nb3-929.md) [928](usecases/zh-CN/nb3-928.md) [924](usecases/zh-CN/nb3-924.md) [923](usecases/zh-CN/nb3-923.md) [920](usecases/zh-CN/nb3-920.md) [913](usecases/zh-CN/nb3-913.md) [899](usecases/zh-CN/nb3-899.md) [874](usecases/zh-CN/nb3-874.md) [860](usecases/zh-CN/nb3-860.md) [856](usecases/zh-CN/nb3-856.md) [840](usecases/zh-CN/nb3-840.md) [838](usecases/zh-CN/nb3-838.md) [826](usecases/zh-CN/nb3-826.md) [825](usecases/zh-CN/nb3-825.md) [817](usecases/zh-CN/nb3-817.md) [810](usecases/zh-CN/nb3-810.md) [807](usecases/zh-CN/nb3-807.md) [800](usecases/zh-CN/nb3-800.md) [794](usecases/zh-CN/nb3-794.md) [793](usecases/zh-CN/nb3-793.md) [792](usecases/zh-CN/nb3-792.md) [784](usecases/zh-CN/nb3-784.md) [771](usecases/zh-CN/nb3-771.md) [768](usecases/zh-CN/nb3-768.md) [767](usecases/zh-CN/nb3-767.md) [757](usecases/zh-CN/nb3-757.md) [755](usecases/zh-CN/nb3-755.md) [753](usecases/zh-CN/nb3-753.md) [748](usecases/zh-CN/nb3-748.md) [742](usecases/zh-CN/nb3-742.md) [738](usecases/zh-CN/nb3-738.md) [733](usecases/zh-CN/nb3-733.md) [731](usecases/zh-CN/nb3-731.md) [729](usecases/zh-CN/nb3-729.md) [710](usecases/zh-CN/nb3-710.md) [696](usecases/zh-CN/nb3-696.md) [691](usecases/zh-CN/nb3-691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
 
 </details>
 
@@ -7682,13 +7677,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 **瀏覽 Nano Banana 3 的實際工作流程與原始提示詞。**
 
-[Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (1652) · [Nano Banana 2 提示詞畫廊](#nano-banana-2-gallery) (96)
+[Nano Banana 3 案例圖庫](#nano-banana-3-gallery) (1651) · [Nano Banana 2 提示詞畫廊](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 更新消息
 
-- **December 19, 2026:** Nano Banana 3 案例圖庫新增 116 個案例，其中 26 個附有原始提示詞。
+- **December 19, 2026:** Nano Banana 3 案例圖庫新增 115 個案例，其中 26 個附有原始提示詞。
 - **December 18, 2026:** Nano Banana 3 案例圖庫新增 129 個案例，其中 34 個附有原始提示詞。
 - **December 17, 2026:** Nano Banana 3 案例圖庫新增 97 個案例，其中 21 個附有原始提示詞。
 - **December 16, 2026:** Nano Banana 3 案例圖庫新增 118 個案例，其中 30 個附有原始提示詞。
