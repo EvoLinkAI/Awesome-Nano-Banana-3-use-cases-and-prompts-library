@@ -79,35 +79,35 @@ As cinco habilidades aceitam [EvoLink MCP](https://evolink.ai/mcp?utm_source=git
 <summary>📑 Índice</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Galeria do Nano Banana 3](#nano-banana-3-gallery) (1536)
-  - [🎭 Live2D · 2D interativo](#live2d) (159)
-  - [🌐 Design de sites](#web) (147)
-    - [Sites com efeito de paralaxe](#web-parallax) (33)
-    - [Sites interativos](#web-interactive) (114)
-  - [🎮 Desenvolvimento de jogos](#game-assets) (166)
-    - [Sprites e folhas de sprites](#game-sprites) (61)
-    - [Jogos que você pode jogar](#game-playable) (53)
-    - [Cenários e outros recursos de jogos](#game-scenes) (52)
-  - [🧊 Texturas 3D e Blender](#3d-texture-blender) (79)
-  - [🎨 Design profissional](#design) (479)
+- [🎬 Galeria do Nano Banana 3](#nano-banana-3-gallery) (1652)
+  - [🎭 Live2D · 2D interativo](#live2d) (165)
+  - [🌐 Design de sites](#web) (155)
+    - [Sites com efeito de paralaxe](#web-parallax) (34)
+    - [Sites interativos](#web-interactive) (121)
+  - [🎮 Desenvolvimento de jogos](#game-assets) (176)
+    - [Sprites e folhas de sprites](#game-sprites) (64)
+    - [Jogos que você pode jogar](#game-playable) (58)
+    - [Cenários e outros recursos de jogos](#game-scenes) (54)
+  - [🧊 Texturas 3D e Blender](#3d-texture-blender) (94)
+  - [🎨 Design profissional](#design) (522)
     - [Identidade de marca e publicidade](#branding) (39)
-    - [Comércio eletrônico e mockups](#ecommerce) (38)
-    - [Cartazes e design gráfico](#posters) (43)
-    - [Cartazes e cartões 2.5D](#poster-25d) (38)
-    - [Personagens e ilustração](#illustration) (83)
-    - [Fotografia e retoque](#photography) (98)
-    - [Storyboards e design de movimento](#storyboards) (93)
-    - [Infográficos](#data-viz) (27)
-    - [Arquitetura e interiores](#architecture) (20)
-  - [💬 Quadrinhos](#comics) (39)
+    - [Comércio eletrônico e mockups](#ecommerce) (40)
+    - [Cartazes e design gráfico](#posters) (44)
+    - [Cartazes e cartões 2.5D](#poster-25d) (39)
+    - [Personagens e ilustração](#illustration) (94)
+    - [Fotografia e retoque](#photography) (110)
+    - [Storyboards e design de movimento](#storyboards) (105)
+    - [Infográficos](#data-viz) (29)
+    - [Arquitetura e interiores](#architecture) (22)
+  - [💬 Quadrinhos](#comics) (40)
   - [🌍 Panoramas em 360° e realidade virtual](#panoramas) (18)
-  - [🛠️ Recursos principais](#capabilities) (201)
+  - [🛠️ Recursos principais](#capabilities) (212)
     - [Percepção visual](#perception) (84)
-    - [Separação de camadas](#layers) (46)
+    - [Separação de camadas](#layers) (50)
     - [SVG editável](#svg) (15)
-    - [Edição local e em várias etapas](#editing) (56)
-  - [🧪 Comparações e limitações](#comparisons) (265)
-  - [✍️ Casos com prompts originais](#prompts) (268)
+    - [Edição local e em várias etapas](#editing) (63)
+  - [🧪 Comparações e limitações](#comparisons) (287)
+  - [✍️ Casos com prompts originais](#prompts) (294)
 - [🍌 Galeria de prompts do Nano Banana 2](#nano-banana-2-gallery) (96)
   - [📸 Fotografia de produtos](#category-1) (2)
   - [👤 Fotorrealismo e retratos](#category-2) (8)
@@ -136,9 +136,11 @@ As cinco habilidades aceitam [EvoLink MCP](https://evolink.ai/mcp?utm_source=git
 
 ## 🎬 Galeria do Nano Banana 3
 
-1536 casos, dos quais 268 incluem os prompts originais. As páginas de detalhes estão em inglês.
+1652 casos, dos quais 294 incluem os prompts originais. As páginas de detalhes estão em inglês.
 
-Clique em **+** para ver o caso, o autor e a fonte.
+Clique no @nome para ver o caso e a fonte.
+
+[g]: https://evolink.ai/nano-banana-3-prompts
 
 <a id="live2d"></a>
 
@@ -151,66 +153,728 @@ Clique em **+** para ver o caso, o autor e a fonte.
 🎭 Crie o seu: [instale o skill de Live2D](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-1422 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Show no navegador</a><a href=usecases/nb3-1422.md>+</a></td><td id=case-1423 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Foto de aniversário da NOA</a><a href=usecases/nb3-1423.md>+</a></td><td id=case-1424 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oito partes em movimento</a><a href=usecases/nb3-1424.md>+</a></td></tr>
-<tr><td id=case-1425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Duas vistas para o rig</a><a href=usecases/nb3-1425.md>+</a></td><td id=case-1426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seis camadas e quatro expressões</a><a href=usecases/nb3-1426.md>+</a></td><td id=case-1427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276><br>Cinco avatares em chinês</a><a href=usecases/nb3-1427.md>+</a></td></tr>
-<tr><td id=case-1428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276><br>Quatro avatares dos EUA</a><a href=usecases/nb3-1428.md>+</a></td><td id=case-1429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276><br>Três bocas para Leo</a><a href=usecases/nb3-1429.md>+</a></td><td id=case-1432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276><br>Retrato para Muse</a><a href=usecases/nb3-1432.md>+</a></td></tr>
-<tr><td id=case-1449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>NOA em 2D e 3D</a><a href=usecases/nb3-1449.md>+</a></td><td id=case-1325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276><br>De 32 partes a 51 camadas</a><a href=usecases/nb3-1325.md>+</a></td><td id=case-1326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276><br>Alinhamento da rena</a><a href=usecases/nb3-1326.md>+</a></td></tr>
-<tr><td id=case-1327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276><br>Mahiro em quatro etapas</a><a href=usecases/nb3-1327.md>+</a></td><td id=case-1328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276><br>Marinheira em miniatura</a><a href=usecases/nb3-1328.md>+</a></td><td id=case-1329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276><br>Boina e trança de Qianwen</a><a href=usecases/nb3-1329.md>+</a></td></tr>
-<tr><td id=case-1330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276><br>Avatar de baleia em escala</a><a href=usecases/nb3-1330.md>+</a></td><td id=case-1207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>O olhar guia o giro</a><a href=usecases/nb3-1207.md>+</a></td><td id=case-1208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bochechas de raposa infladas</a><a href=usecases/nb3-1208.md>+</a></td></tr>
-<tr><td id=case-1209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Movimento atrasado da fita</a><a href=usecases/nb3-1209.md>+</a></td><td id=case-1210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beliscão e luz</a><a href=usecases/nb3-1210.md>+</a></td><td id=case-1211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profundidade em movimento</a><a href=usecases/nb3-1211.md>+</a></td></tr>
-<tr><td id=case-1212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276><br>Referências de expressão</a><a href=usecases/nb3-1212.md>+</a></td><td id=case-1213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276><br>Profundidade para iluminação</a><a href=usecases/nb3-1213.md>+</a></td><td id=case-1214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276><br>Jingjing em 48 camadas</a><a href=usecases/nb3-1214.md>+</a></td></tr>
-<tr><td id=case-1215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276><br>KKY em 50 peças</a><a href=usecases/nb3-1215.md>+</a></td><td id=case-1102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>43 camadas e 58 controles</a><a href=usecases/nb3-1102.md>+</a></td><td id=case-1103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sincronia labial de perfil</a><a href=usecases/nb3-1103.md>+</a></td></tr>
-<tr><td id=case-1104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piscar em oito segundos</a><a href=usecases/nb3-1104.md>+</a></td><td id=case-1105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Movimento das orelhas e da cauda</a><a href=usecases/nb3-1105.md>+</a></td><td id=case-1106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar na transmissão</a><a href=usecases/nb3-1106.md>+</a></td></tr>
-<tr><td id=case-1107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teatro de sombras</a><a href=usecases/nb3-1107.md>+</a></td><td id=case-1185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276><br>Lily em 38 camadas</a><a href=usecases/nb3-1185.md>+</a></td><td id=case-1186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Capuz e lanterna</a><a href=usecases/nb3-1186.md>+</a></td></tr>
-<tr><td id=case-1187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piscar em nove etapas</a><a href=usecases/nb3-1187.md>+</a></td><td id=case-966><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>77 partes no celular</a><a href=usecases/nb3-966.md>+</a></td><td id=case-967><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piscar no iPhone</a><a href=usecases/nb3-967.md>+</a></td></tr>
-<tr><td id=case-968><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>18 camadas animadas</a><a href=usecases/nb3-968.md>+</a></td><td id=case-969><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Modelo para VTube</a><a href=usecases/nb3-969.md>+</a></td><td id=case-970><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14 expressões no OBS</a><a href=usecases/nb3-970.md>+</a></td></tr>
-<tr><td id=case-971><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gestos pela câmera</a><a href=usecases/nb3-971.md>+</a></td><td id=case-972><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Painel com voz</a><a href=usecases/nb3-972.md>+</a></td><td id=case-973><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar refeito</a><a href=usecases/nb3-973.md>+</a></td></tr>
-<tr><td id=case-974><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>De PSD a WebGL2</a><a href=usecases/nb3-974.md>+</a></td><td id=case-975><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Automação no Cubism</a><a href=usecases/nb3-975.md>+</a></td><td id=case-976><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dois avatares web</a><a href=usecases/nb3-976.md>+</a></td></tr>
-<tr><td id=case-977><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276><br>Bocas em camadas</a><a href=usecases/nb3-977.md>+</a></td><td id=case-978><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ajuste labial</a><a href=usecases/nb3-978.md>+</a></td><td id=case-979><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Braço deformado</a><a href=usecases/nb3-979.md>+</a></td></tr>
-<tr><td id=case-980><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276><br>Recorte do rosto</a><a href=usecases/nb3-980.md>+</a></td><td id=case-981><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loop de 78 camadas</a><a href=usecases/nb3-981.md>+</a></td><td id=case-982><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz bilateral</a><a href=usecases/nb3-982.md>+</a></td></tr>
-<tr><td id=case-983><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz por normais</a><a href=usecases/nb3-983.md>+</a></td><td id=case-984><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sombra da franja</a><a href=usecases/nb3-984.md>+</a></td><td id=case-985><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mascote de tela</a><a href=usecases/nb3-985.md>+</a></td></tr>
-<tr><td id=case-986><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276><br>Peças faciais</a><a href=usecases/nb3-986.md>+</a></td><td id=case-841><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar de 22 partes</a><a href=usecases/nb3-841.md>+</a></td><td id=case-842><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar WebGL de 14 camadas</a><a href=usecases/nb3-842.md>+</a></td></tr>
-<tr><td id=case-843><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Das partes ao clipe</a><a href=usecases/nb3-843.md>+</a></td><td id=case-844><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Boca guiada pelo volume</a><a href=usecases/nb3-844.md>+</a></td><td id=case-845><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personagem em WebGL</a><a href=usecases/nb3-845.md>+</a></td></tr>
-<tr><td id=case-846><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cabelo e olhar</a><a href=usecases/nb3-846.md>+</a></td><td id=case-847><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recortes para Live2D</a><a href=usecases/nb3-847.md>+</a></td><td id=case-848><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar pelo celular</a><a href=usecases/nb3-848.md>+</a></td></tr>
-<tr><td id=case-849><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anfitriã virtual</a><a href=usecases/nb3-849.md>+</a></td><td id=case-850><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Companhia por voz em WebGL</a><a href=usecases/nb3-850.md>+</a></td><td id=case-851><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mascote de mesa</a><a href=usecases/nb3-851.md>+</a></td></tr>
-<tr><td id=case-852><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teste de VTuber</a><a href=usecases/nb3-852.md>+</a></td><td id=case-853><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personagem em loop</a><a href=usecases/nb3-853.md>+</a></td><td id=case-854><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar de uma ilustração</a><a href=usecases/nb3-854.md>+</a></td></tr>
-<tr><td id=case-855><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Limites do rig</a><a href=usecases/nb3-855.md>+</a></td><td id=case-819><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276><br>Reparar duas camadas</a><a href=usecases/nb3-819.md>+</a></td><td id=case-816><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Faltam expressões</a><a href=usecases/nb3-816.md>+</a></td></tr>
-<tr><td id=case-789><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>App de expressões 3D</a><a href=usecases/nb3-789.md>+</a></td><td id=case-785><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cabelo e gravidade</a><a href=usecases/nb3-785.md>+</a></td><td id=case-762><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Linha de expressões</a><a href=usecases/nb3-762.md>+</a></td></tr>
-<tr><td id=case-741><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personagem com voz</a><a href=usecases/nb3-741.md>+</a></td><td id=case-739><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recepcionista 3DGS</a><a href=usecases/nb3-739.md>+</a></td><td id=case-724><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276><br>Distorção do avatar</a><a href=usecases/nb3-724.md>+</a></td></tr>
-<tr><td id=case-723><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276><br>Quatro peças por vez</a><a href=usecases/nb3-723.md>+</a></td><td id=case-722><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loop com Astra</a><a href=usecases/nb3-722.md>+</a></td><td id=case-716><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ajuste dos fones</a><a href=usecases/nb3-716.md>+</a></td></tr>
-<tr><td id=case-715><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276><br>Diário do rig</a><a href=usecases/nb3-715.md>+</a></td><td id=case-714><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animação no Iki</a><a href=usecases/nb3-714.md>+</a></td><td id=case-713><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teste de avatar</a><a href=usecases/nb3-713.md>+</a></td></tr>
-<tr><td id=case-710><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loop de 12 segundos</a><a href=usecases/nb3-710.md>+</a></td><td id=case-709><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teste de Live2D</a><a href=usecases/nb3-709.md>+</a></td><td id=case-708><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Interpolação labial</a><a href=usecases/nb3-708.md>+</a></td></tr>
-<tr><td id=case-707><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animação com Claude Code</a><a href=usecases/nb3-707.md>+</a></td><td id=case-706><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Expressões ao toque</a><a href=usecases/nb3-706.md>+</a></td><td id=case-705><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rastreio facial em HTML</a><a href=usecases/nb3-705.md>+</a></td></tr>
-<tr><td id=case-702><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rig com uma imagem</a><a href=usecases/nb3-702.md>+</a></td><td id=case-701><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visual novel com vozes</a><a href=usecases/nb3-701.md>+</a></td><td id=case-694><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dois métodos de rig</a><a href=usecases/nb3-694.md>+</a></td></tr>
-<tr><td id=case-693><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz em 44 camadas</a><a href=usecases/nb3-693.md>+</a></td><td id=case-692><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Olhar em nove direções</a><a href=usecases/nb3-692.md>+</a></td><td id=case-691><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rastreamento facial em WebGL2</a><a href=usecases/nb3-691.md>+</a></td></tr>
-<tr><td id=case-665><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276><br>Preparar recursos para um avatar com rastreamento da cabeça</a><a href=usecases/665.md>+</a></td><td id=case-664><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um avatar VTuber para vídeos explicativos</a><a href=usecases/664.md>+</a></td><td id=case-663><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar uma ilustração em camadas em um visualizador criado com o Claude</a><a href=usecases/663.md>+</a></td></tr>
-<tr><td id=case-662><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montar um rig Live2D de 14 camadas no navegador</a><a href=usecases/662.md>+</a></td><td id=case-639><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um retrato com o Nano Banana e o Antigravity</a><a href=usecases/639.md>+</a></td><td id=case-638><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar um avatar com rastreamento facial em tempo real</a><a href=usecases/638.md>+</a></td></tr>
-<tr><td id=case-637><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Substituir olhos fechados e formatos de boca em um rig</a><a href=usecases/637.md>+</a></td><td id=case-636><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar Xi Weiyang, um avatar original de baleia</a><a href=usecases/636.md>+</a></td><td id=case-635><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um avatar interativo com a skill Live2D da EvoLink</a><a href=usecases/635.md>+</a></td></tr>
-<tr><td id=case-596><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um retrato em camadas em um avatar que pisca</a><a href=usecases/596.md>+</a></td><td id=case-595><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar peças de Live2D em pedidos separados ao Gemini</a><a href=usecases/595.md>+</a></td><td id=case-531><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma ilustração local para rastreamento facial em tempo real</a><a href=usecases/531.md>+</a></td></tr>
-<tr><td id=case-530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar recursos 2D com HTML e JavaScript puros</a><a href=usecases/530.md>+</a></td><td id=case-529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar um avatar virtual com Codex</a><a href=usecases/529.md>+</a></td><td id=case-528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276><br>Preparar as camadas do Live2D e finalizar o rig manualmente</a><a href=usecases/528.md>+</a></td></tr>
-<tr><td id=case-527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um avatar com quatro imagens em um único arquivo HTML</a><a href=usecases/527.md>+</a></td><td id=case-526><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar um personagem de jogo como avatar Live2D</a><a href=usecases/526.md>+</a></td><td id=case-525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um avatar com sincronia labial no Antigravity</a><a href=usecases/525.md>+</a></td></tr>
-<tr><td id=case-524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dar voz a um VTuber em camadas com ElevenLabs</a><a href=usecases/524.md>+</a></td><td id=case-523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um ateliê de avatares no navegador com exportação de figurinhas</a><a href=usecases/523.md>+</a></td><td id=case-522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fazer o focinho de um avatar de raposa girar</a><a href=usecases/522.md>+</a></td></tr>
-<tr><td id=case-521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renovar o mascote de desktop de um agente com arte em camadas</a><a href=usecases/521.md>+</a></td><td id=case-520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um avatar em 25 partes RGBA</a><a href=usecases/520.md>+</a></td><td id=case-519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar um avatar 4K com rastreamento por webcam</a><a href=usecases/519.md>+</a></td></tr>
-<tr><td id=case-518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recriar um estúdio Live2D para uma pose extrema</a><a href=usecases/518.md>+</a></td><td id=case-517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Controlar um avatar de 44 partes com uma webcam</a><a href=usecases/517.md>+</a></td><td id=case-516><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alinhar as camadas do Live2D às coordenadas do personagem</a><a href=usecases/516.md>+</a></td></tr>
-<tr><td id=case-509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um personagem Live2D em 34 partes por região</a><a href=usecases/509.md>+</a></td><td id=case-508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um personagem de anime retrô no Godot com 29 peças PNG</a><a href=usecases/508.md>+</a></td><td id=case-507><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Automatizar o planejamento e a separação de camadas do Live2D</a><a href=usecases/507.md>+</a></td></tr>
-<tr><td id=case-506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um avatar WebGL de 28 partes a partir de uma referência</a><a href=usecases/506.md>+</a></td><td id=case-502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar o recorte do personagem em poses difíceis</a><a href=usecases/502.md>+</a></td><td id=case-501><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Inspecionar 18 peças em um app para Live2D</a><a href=usecases/501.md>+</a></td></tr>
-<tr><td id=case-500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mover a boca SVG pelo volume do áudio</a><a href=usecases/500.md>+</a></td><td id=case-499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um personagem em camadas no WebGL</a><a href=usecases/499.md>+</a></td><td id=case-498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma apresentação falada com 14 camadas</a><a href=usecases/498.md>+</a></td></tr>
-<tr><td id=case-497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Riggar as camadas do personagem no Cubism Editor</a><a href=usecases/497.md>+</a></td><td id=case-496><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adicionar rastreamento por webcam ao avatar</a><a href=usecases/496.md>+</a></td><td id=case-463><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276><br>Criar um avatar para gravar tutoriais no OBS</a><a href=usecases/463.md>+</a></td></tr>
-<tr><td id=case-473><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um avatar a partir de mais de trinta camadas</a><a href=usecases/473.md>+</a></td><td id=case-450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montar um personagem interativo para um teatro de sombras</a><a href=usecases/450.md>+</a></td><td id=case-429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276><br>Preparar partes ocultas de um personagem para Live2D</a><a href=usecases/429.md>+</a></td></tr>
-<tr><td id=case-424><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparar um retrato animado para um jogo</a><a href=usecases/424.md>+</a></td><td id=case-399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma animação de repouso com camadas separadas</a><a href=usecases/399.md>+</a></td><td id=case-301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montar um rig de dez camadas para uma abelha-rainha cibernética</a><a href=usecases/301.md>+</a></td></tr>
-<tr><td id=case-290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276><br>Animação no estilo Live2D com física de pétalas</a><a href=usecases/290.md>+</a></td><td id=case-284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar uma rotação ampla da cabeça em um rig no navegador</a><a href=usecases/284.md>+</a></td><td id=case-215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276><br>Criar um avatar de mascote com quatro camadas em HTML</a><a href=usecases/215.md>+</a></td></tr>
-<tr><td id=case-169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rastreamento facial em um personagem dividido em 47 peças</a><a href=usecases/169.md>+</a></td><td id=case-170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar a baleia do DeepSeek como personagem Live2D interativo</a><a href=usecases/170.md>+</a></td><td id=case-171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>Criar um avatar interativo a partir de uma ilustração com KomaRig</a><a href=usecases/171.md>+</a></td></tr>
-<tr><td id=case-172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rigging automático de um personagem 2D com LivLiv-R3-NB</a><a href=usecases/172.md>+</a></td><td id=case-37><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparar uma ilustração como avatar no estilo Live2D</a><a href=usecases/37.md>+</a></td><td id=case-173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar no WebGL as camadas de uma ilustração</a><a href=usecases/173.md>+</a></td></tr>
-<tr><td id=case-98><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparar elementos gerados para animação só com HTML e JavaScript</a><a href=usecases/98.md>+</a></td><td id=case-41><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um avatar no Gemini Tasks</a><a href=usecases/41.md>+</a></td><td id=case-40><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma animação no estilo Live2D a partir da imagem de um personagem</a><a href=usecases/40.md>+</a></td></tr>
-<tr><td id=case-43><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um personagem com efeitos elétricos na roupa</a><a href=usecases/43.md>+</a></td><td id=case-174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar no Muse partes de personagem geradas separadamente</a><a href=usecases/174.md>+</a></td><td id=case-175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Conectar um avatar animado ao chat do Muse e à voz</a><a href=usecases/175.md>+</a></td></tr>
-<tr><td id=case-38><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Extrair 17 camadas de um personagem em duas solicitações</a><a href=usecases/38.md>+</a></td><td id=case-42><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276><br>Separar os efeitos de um personagem</a><a href=usecases/42.md>+</a></td><td id=case-47><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar as partes de um personagem em uma chamada à API</a><a href=usecases/47.md>+</a></td></tr>
+<tr><td id=case-1551 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]<br>[Garota baleia em 27 partes][g]<br>[@HermitST&#95;Art](usecases/nb3-1551.md)
+
+</td><td id=case-1552 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[Franja e íris de Fengling][g]<br>[@Suciko](usecases/nb3-1552.md)
+
+</td><td id=case-1553 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]<br>[Camadas Live2D em um clique][g]<br>[@mengmengair](usecases/nb3-1553.md)
+
+</td></tr>
+<tr><td id=case-1554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>][g]<br>[Bordas brancas nos brincos][g]<br>[@yamae&#95;rigger](usecases/nb3-1554.md)
+
+</td><td id=case-1555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>][g]<br>[Camadas para Rive][g]<br>[@KunoTheca](usecases/nb3-1555.md)
+
+</td><td id=case-1556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]<br>[Sincronia labial de Sakuya][g]<br>[@cryptoninjanime](usecases/nb3-1556.md)
+
+</td></tr>
+<tr><td id=case-1422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]<br>[Show no navegador][g]<br>[@gaogao&#95;1192](usecases/nb3-1422.md)
+
+</td><td id=case-1423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]<br>[Foto de aniversário da NOA][g]<br>[@SushiNFTart](usecases/nb3-1423.md)
+
+</td><td id=case-1424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]<br>[Oito partes em movimento][g]<br>[@onomatoai](usecases/nb3-1424.md)
+
+</td></tr>
+<tr><td id=case-1425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]<br>[Duas vistas para o rig][g]<br>[@SushiNFTart](usecases/nb3-1425.md)
+
+</td><td id=case-1426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]<br>[Seis camadas e quatro expressões][g]<br>[@VFXDESK](usecases/nb3-1426.md)
+
+</td><td id=case-1427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276>][g]<br>[Cinco avatares em chinês][g]<br>[@Sonata1015](usecases/nb3-1427.md)
+
+</td></tr>
+<tr><td id=case-1428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>][g]<br>[Quatro avatares dos EUA][g]<br>[@Sonata1015](usecases/nb3-1428.md)
+
+</td><td id=case-1429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276>][g]<br>[Três bocas para Leo][g]<br>[@qhgksdlrrj24-cyber](usecases/nb3-1429.md)
+
+</td><td id=case-1432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276>][g]<br>[Retrato para Muse][g]<br>[@riddi0908](usecases/nb3-1432.md)
+
+</td></tr>
+<tr><td id=case-1449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]<br>[NOA em 2D e 3D][g]<br>[@CANINGUM](usecases/nb3-1449.md)
+
+</td><td id=case-1325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276>][g]<br>[De 32 partes a 51 camadas][g]<br>[@Fenglin-Maple](usecases/nb3-1325.md)
+
+</td><td id=case-1326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276>][g]<br>[Alinhamento da rena][g]<br>[@deadking8](usecases/nb3-1326.md)
+
+</td></tr>
+<tr><td id=case-1327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276>][g]<br>[Mahiro em quatro etapas][g]<br>[@DarkTama](usecases/nb3-1327.md)
+
+</td><td id=case-1328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276>][g]<br>[Marinheira em miniatura][g]<br>[@guxixi278](usecases/nb3-1328.md)
+
+</td><td id=case-1329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276>][g]<br>[Boina e trança de Qianwen][g]<br>[@guxixi278](usecases/nb3-1329.md)
+
+</td></tr>
+<tr><td id=case-1330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276>][g]<br>[Avatar de baleia em escala][g]<br>[@guxixi278](usecases/nb3-1330.md)
+
+</td><td id=case-1207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]<br>[O olhar guia o giro][g]<br>[@TqMiracle18260](usecases/nb3-1207.md)
+
+</td><td id=case-1208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]<br>[Bochechas de raposa infladas][g]<br>[@Elyvsaya](usecases/nb3-1208.md)
+
+</td></tr>
+<tr><td id=case-1209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]<br>[Movimento atrasado da fita][g]<br>[@shinshin86](usecases/nb3-1209.md)
+
+</td><td id=case-1210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]<br>[Beliscão e luz][g]<br>[@AlexTanbz](usecases/nb3-1210.md)
+
+</td><td id=case-1211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]<br>[Profundidade em movimento][g]<br>[@PSueoka55133](usecases/nb3-1211.md)
+
+</td></tr>
+<tr><td id=case-1212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276>][g]<br>[Referências de expressão][g]<br>[@RUsaginee3](usecases/nb3-1212.md)
+
+</td><td id=case-1213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276>][g]<br>[Profundidade para iluminação][g]<br>[@duramirmagus](usecases/nb3-1213.md)
+
+</td><td id=case-1214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276>][g]<br>[Jingjing em 48 camadas][g]<br>[@Hidcote](usecases/nb3-1214.md)
+
+</td></tr>
+<tr><td id=case-1215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276>][g]<br>[KKY em 50 peças][g]<br>[@InaniPupp](usecases/nb3-1215.md)
+
+</td><td id=case-1102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]<br>[43 camadas e 58 controles][g]<br>[@DreamErislia](usecases/nb3-1102.md)
+
+</td><td id=case-1103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]<br>[Sincronia labial de perfil][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1103.md)
+
+</td></tr>
+<tr><td id=case-1104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]<br>[Piscar em oito segundos][g]<br>[@TqMiracle18260](usecases/nb3-1104.md)
+
+</td><td id=case-1105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]<br>[Movimento das orelhas e da cauda][g]<br>[@PSueoka55133](usecases/nb3-1105.md)
+
+</td><td id=case-1106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]<br>[Avatar na transmissão][g]<br>[@lolkain](usecases/nb3-1106.md)
+
+</td></tr>
+<tr><td id=case-1107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]<br>[Teatro de sombras][g]<br>[@yihui&#95;indie](usecases/nb3-1107.md)
+
+</td><td id=case-1185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276>][g]<br>[Lily em 38 camadas][g]<br>[@vivianhaydon](usecases/nb3-1185.md)
+
+</td><td id=case-1186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]<br>[Capuz e lanterna][g]<br>[@feezzz](usecases/nb3-1186.md)
+
+</td></tr>
+<tr><td id=case-1187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]<br>[Piscar em nove etapas][g]<br>[@HGNICK](usecases/nb3-1187.md)
+
+</td><td id=case-966>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]<br>[77 partes no celular][g]<br>[@hiyori&#95;oshilife](usecases/nb3-966.md)
+
+</td><td id=case-967>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]<br>[Piscar no iPhone][g]<br>[@parumezan6](usecases/nb3-967.md)
+
+</td></tr>
+<tr><td id=case-968>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]<br>[18 camadas animadas][g]<br>[@ryuyen316](usecases/nb3-968.md)
+
+</td><td id=case-969>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]<br>[Modelo para VTube][g]<br>[@shino&#95;ojisan](usecases/nb3-969.md)
+
+</td><td id=case-970>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]<br>[14 expressões no OBS][g]<br>[@Elyvsaya](usecases/nb3-970.md)
+
+</td></tr>
+<tr><td id=case-971>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]<br>[Gestos pela câmera][g]<br>[@jjjContinue](usecases/nb3-971.md)
+
+</td><td id=case-972>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]<br>[Painel com voz][g]<br>[@yuru&#95;Ai&#95;kun1](usecases/nb3-972.md)
+
+</td><td id=case-973>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]<br>[Avatar refeito][g]<br>[@michanelm](usecases/nb3-973.md)
+
+</td></tr>
+<tr><td id=case-974>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]<br>[De PSD a WebGL2][g]<br>[@TJJ&#95;Investing](usecases/nb3-974.md)
+
+</td><td id=case-975>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]<br>[Automação no Cubism][g]<br>[@lnkiai](usecases/nb3-975.md)
+
+</td><td id=case-976>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]<br>[Dois avatares web][g]<br>[@cyhhuan](usecases/nb3-976.md)
+
+</td></tr>
+<tr><td id=case-977>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276>][g]<br>[Bocas em camadas][g]<br>[@mitkusa](usecases/nb3-977.md)
+
+</td><td id=case-978>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]<br>[Ajuste labial][g]<br>[@violette&#95;lrn](usecases/nb3-978.md)
+
+</td><td id=case-979>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]<br>[Braço deformado][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-979.md)
+
+</td></tr>
+<tr><td id=case-980>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>][g]<br>[Recorte do rosto][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-980.md)
+
+</td><td id=case-981>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]<br>[Loop de 78 camadas][g]<br>[@Shin0Asta](usecases/nb3-981.md)
+
+</td><td id=case-982>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]<br>[Luz bilateral][g]<br>[@MAIOproject05](usecases/nb3-982.md)
+
+</td></tr>
+<tr><td id=case-983>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]<br>[Luz por normais][g]<br>[@MAIOproject05](usecases/nb3-983.md)
+
+</td><td id=case-984>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]<br>[Sombra da franja][g]<br>[@MAIOproject05](usecases/nb3-984.md)
+
+</td><td id=case-985>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]<br>[Mascote de tela][g]<br>[@hhxk233](usecases/nb3-985.md)
+
+</td></tr>
+<tr><td id=case-986>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276>][g]<br>[Peças faciais][g]<br>[@CatRick&#95;A](usecases/nb3-986.md)
+
+</td><td id=case-841>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]<br>[Avatar de 22 partes][g]<br>[@myuzezee](usecases/nb3-841.md)
+
+</td><td id=case-842>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]<br>[Avatar WebGL de 14 camadas][g]<br>[@Seiya900608](usecases/nb3-842.md)
+
+</td></tr>
+<tr><td id=case-843>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]<br>[Das partes ao clipe][g]<br>[@hxhsandy](usecases/nb3-843.md)
+
+</td><td id=case-844>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]<br>[Boca guiada pelo volume][g]<br>[@jjjContinue](usecases/nb3-844.md)
+
+</td><td id=case-845>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]<br>[Personagem em WebGL][g]<br>[@se&#95;akina](usecases/nb3-845.md)
+
+</td></tr>
+<tr><td id=case-846>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]<br>[Cabelo e olhar][g]<br>[@SushiNFTart](usecases/nb3-846.md)
+
+</td><td id=case-847>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]<br>[Recortes para Live2D][g]<br>[@noeffortx](usecases/nb3-847.md)
+
+</td><td id=case-848>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]<br>[Avatar pelo celular][g]<br>[@CelestialLunaC](usecases/nb3-848.md)
+
+</td></tr>
+<tr><td id=case-849>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]<br>[Anfitriã virtual][g]<br>[@uzumakichangam](usecases/nb3-849.md)
+
+</td><td id=case-850>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]<br>[Companhia por voz em WebGL][g]<br>[@RajanMCP](usecases/nb3-850.md)
+
+</td><td id=case-851>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]<br>[Mascote de mesa][g]<br>[@turtleabyss](usecases/nb3-851.md)
+
+</td></tr>
+<tr><td id=case-852>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]<br>[Teste de VTuber][g]<br>[@UNfukashigi](usecases/nb3-852.md)
+
+</td><td id=case-853>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]<br>[Personagem em loop][g]<br>[@anemoia0409](usecases/nb3-853.md)
+
+</td><td id=case-854>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]<br>[Avatar de uma ilustração][g]<br>[@sayhi2ai&#95;jp](usecases/nb3-854.md)
+
+</td></tr>
+<tr><td id=case-855>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]<br>[Limites do rig][g]<br>[@OKAI&#95;inin](usecases/nb3-855.md)
+
+</td><td id=case-819>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276>][g]<br>[Reparar duas camadas][g]<br>[@somiya&#95;621](usecases/nb3-819.md)
+
+</td><td id=case-816>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]<br>[Faltam expressões][g]<br>[@HypedotStudio](usecases/nb3-816.md)
+
+</td></tr>
+<tr><td id=case-789>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]<br>[App de expressões 3D][g]<br>[@DrawnDoDrama](usecases/nb3-789.md)
+
+</td><td id=case-785>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]<br>[Cabelo e gravidade][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-785.md)
+
+</td><td id=case-762>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]<br>[Linha de expressões][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-762.md)
+
+</td></tr>
+<tr><td id=case-741>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]<br>[Personagem com voz][g]<br>[@nanaisaaaan](usecases/nb3-741.md)
+
+</td><td id=case-739>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]<br>[Recepcionista 3DGS][g]<br>[@ogawakyo](usecases/nb3-739.md)
+
+</td><td id=case-724>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276>][g]<br>[Distorção do avatar][g]<br>[@serenamutsuki](usecases/nb3-724.md)
+
+</td></tr>
+<tr><td id=case-723>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276>][g]<br>[Quatro peças por vez][g]<br>[@EnigmA61060363](usecases/nb3-723.md)
+
+</td><td id=case-722>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]<br>[Loop com Astra][g]<br>[@kokushing](usecases/nb3-722.md)
+
+</td><td id=case-716>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]<br>[Ajuste dos fones][g]<br>[@similarmet26508](usecases/nb3-716.md)
+
+</td></tr>
+<tr><td id=case-715>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276>][g]<br>[Diário do rig][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-715.md)
+
+</td><td id=case-714>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]<br>[Animação no Iki][g]<br>[@ryoma&#95;dq](usecases/nb3-714.md)
+
+</td><td id=case-713>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]<br>[Teste de avatar][g]<br>[@miihi&#95;akizuki](usecases/nb3-713.md)
+
+</td></tr>
+<tr><td id=case-710>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]<br>[Loop de 12 segundos][g]<br>[@makeryinc](usecases/nb3-710.md)
+
+</td><td id=case-709>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]<br>[Teste de Live2D][g]<br>[@gongqing&#95;](usecases/nb3-709.md)
+
+</td><td id=case-708>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]<br>[Interpolação labial][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-708.md)
+
+</td></tr>
+<tr><td id=case-707>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]<br>[Animação com Claude Code][g]<br>[@Bianca&#95;AIart&#95;mu](usecases/nb3-707.md)
+
+</td><td id=case-706>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]<br>[Expressões ao toque][g]<br>[@piyoroppi](usecases/nb3-706.md)
+
+</td><td id=case-705>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]<br>[Rastreio facial em HTML][g]<br>[@masamunecode](usecases/nb3-705.md)
+
+</td></tr>
+<tr><td id=case-702>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]<br>[Rig com uma imagem][g]<br>[@coffeecake6124](usecases/nb3-702.md)
+
+</td><td id=case-701>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]<br>[Visual novel com vozes][g]<br>[@214Hh3](usecases/nb3-701.md)
+
+</td><td id=case-694>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]<br>[Dois métodos de rig][g]<br>[@vm3jp6u04](usecases/nb3-694.md)
+
+</td></tr>
+<tr><td id=case-693>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]<br>[Luz em 44 camadas][g]<br>[@pengx17](usecases/nb3-693.md)
+
+</td><td id=case-692>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]<br>[Olhar em nove direções][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-692.md)
+
+</td><td id=case-691>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]<br>[Rastreamento facial em WebGL2][g]<br>[@vonzoxo](usecases/nb3-691.md)
+
+</td></tr>
+<tr><td id=case-665>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276>][g]<br>[Preparar recursos para um avatar com rastreamento da cabeça][g]<br>[@ZziorizZz](usecases/665.md)
+
+</td><td id=case-664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]<br>[Criar um avatar VTuber para vídeos explicativos][g]<br>[@kyokoapplab](usecases/664.md)
+
+</td><td id=case-663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]<br>[Animar uma ilustração em camadas em um visualizador criado com o Claude][g]<br>[@tdk&#95;yori](usecases/663.md)
+
+</td></tr>
+<tr><td id=case-662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]<br>[Montar um rig Live2D de 14 camadas no navegador][g]<br>[@ZYmvh](usecases/662.md)
+
+</td><td id=case-639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]<br>[Animar um retrato com o Nano Banana e o Antigravity][g]<br>[@ShangW39731](usecases/639.md)
+
+</td><td id=case-638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]<br>[Testar um avatar com rastreamento facial em tempo real][g]<br>[@cheerselflin](usecases/638.md)
+
+</td></tr>
+<tr><td id=case-637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]<br>[Substituir olhos fechados e formatos de boca em um rig][g]<br>[@yukidaruma05329](usecases/637.md)
+
+</td><td id=case-636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]<br>[Riggar Xi Weiyang, um avatar original de baleia][g]<br>[@MarkBaii](usecases/636.md)
+
+</td><td id=case-635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]<br>[Criar um avatar interativo com a skill Live2D da EvoLink][g]<br>[@EvoLinkAi](usecases/635.md)
+
+</td></tr>
+<tr><td id=case-596>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]<br>[Transformar um retrato em camadas em um avatar que pisca][g]<br>[@ojigineko&#95;tips](usecases/596.md)
+
+</td><td id=case-595>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]<br>[Separar peças de Live2D em pedidos separados ao Gemini][g]<br>[@sep&#95;is&#95;heim](usecases/595.md)
+
+</td><td id=case-531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]<br>[Separar uma ilustração local para rastreamento facial em tempo real][g]<br>[@DiffFromhesh](usecases/531.md)
+
+</td></tr>
+<tr><td id=case-530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]<br>[Riggar recursos 2D com HTML e JavaScript puros][g]<br>[@21stSellout](usecases/530.md)
+
+</td><td id=case-529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]<br>[Riggar um avatar virtual com Codex][g]<br>[@koresukidayou](usecases/529.md)
+
+</td><td id=case-528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276>][g]<br>[Preparar as camadas do Live2D e finalizar o rig manualmente][g]<br>[@sylanko](usecases/528.md)
+
+</td></tr>
+<tr><td id=case-527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]<br>[Animar um avatar com quatro imagens em um único arquivo HTML][g]<br>[@nekomenboost](usecases/527.md)
+
+</td><td id=case-526>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]<br>[Riggar um personagem de jogo como avatar Live2D][g]<br>[@takashikiso](usecases/526.md)
+
+</td><td id=case-525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]<br>[Criar um avatar com sincronia labial no Antigravity][g]<br>[@shibaDoggs](usecases/525.md)
+
+</td></tr>
+<tr><td id=case-524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]<br>[Dar voz a um VTuber em camadas com ElevenLabs][g]<br>[@niramayo2096](usecases/524.md)
+
+</td><td id=case-523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]<br>[Criar um ateliê de avatares no navegador com exportação de figurinhas][g]<br>[@yunfei&#95;liu0216](usecases/523.md)
+
+</td><td id=case-522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]<br>[Fazer o focinho de um avatar de raposa girar][g]<br>[@Elyvsaya](usecases/522.md)
+
+</td></tr>
+<tr><td id=case-521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]<br>[Renovar o mascote de desktop de um agente com arte em camadas][g]<br>[@ai&#95;edisonZ](usecases/521.md)
+
+</td><td id=case-520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]<br>[Separar um avatar em 25 partes RGBA][g]<br>[@jiao&#95;jian71924](usecases/520.md)
+
+</td><td id=case-519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]<br>[Riggar um avatar 4K com rastreamento por webcam][g]<br>[@shokupan&#95;yu](usecases/519.md)
+
+</td></tr>
+<tr><td id=case-518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]<br>[Recriar um estúdio Live2D para uma pose extrema][g]<br>[@Felixlmjz](usecases/518.md)
+
+</td><td id=case-517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]<br>[Controlar um avatar de 44 partes com uma webcam][g]<br>[@jjjContinue](usecases/517.md)
+
+</td><td id=case-516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]<br>[Alinhar as camadas do Live2D às coordenadas do personagem][g]<br>[@Peter05704721](usecases/516.md)
+
+</td></tr>
+<tr><td id=case-509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]<br>[Separar um personagem Live2D em 34 partes por região][g]<br>[@videoai&#95;otaku](usecases/509.md)
+
+</td><td id=case-508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]<br>[Animar um personagem de anime retrô no Godot com 29 peças PNG][g]<br>[@KanaWorks&#95;AI](usecases/508.md)
+
+</td><td id=case-507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]<br>[Automatizar o planejamento e a separação de camadas do Live2D][g]<br>[@mingzi206](usecases/507.md)
+
+</td></tr>
+<tr><td id=case-506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]<br>[Criar um avatar WebGL de 28 partes a partir de uma referência][g]<br>[@Mulight](usecases/506.md)
+
+</td><td id=case-502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]<br>[Testar o recorte do personagem em poses difíceis][g]<br>[@AiQLee](usecases/502.md)
+
+</td><td id=case-501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]<br>[Inspecionar 18 peças em um app para Live2D][g]<br>[@pokomko127](usecases/501.md)
+
+</td></tr>
+<tr><td id=case-500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]<br>[Mover a boca SVG pelo volume do áudio][g]<br>[@piyoroppi](usecases/500.md)
+
+</td><td id=case-499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]<br>[Animar um personagem em camadas no WebGL][g]<br>[@haiz&#95;ai](usecases/499.md)
+
+</td><td id=case-498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]<br>[Criar uma apresentação falada com 14 camadas][g]<br>[@GeekCatX](usecases/498.md)
+
+</td></tr>
+<tr><td id=case-497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]<br>[Riggar as camadas do personagem no Cubism Editor][g]<br>[@naoyuki&#95;okada](usecases/497.md)
+
+</td><td id=case-496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]<br>[Adicionar rastreamento por webcam ao avatar][g]<br>[@de&#95;nier&#95;ai](usecases/496.md)
+
+</td><td id=case-463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>][g]<br>[Criar um avatar para gravar tutoriais no OBS][g]<br>[@Re7&#95;AI](usecases/463.md)
+
+</td></tr>
+<tr><td id=case-473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]<br>[Animar um avatar a partir de mais de trinta camadas][g]<br>[@AIiswonder](usecases/473.md)
+
+</td><td id=case-450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]<br>[Montar um personagem interativo para um teatro de sombras][g]<br>[@eliza&#95;huang](usecases/450.md)
+
+</td><td id=case-429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276>][g]<br>[Preparar partes ocultas de um personagem para Live2D][g]<br>[@sayaka&#95;aiart](usecases/429.md)
+
+</td></tr>
+<tr><td id=case-424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]<br>[Preparar um retrato animado para um jogo][g]<br>[@IHayato](usecases/424.md)
+
+</td><td id=case-399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]<br>[Criar uma animação de repouso com camadas separadas][g]<br>[@rororoAIrororo](usecases/399.md)
+
+</td><td id=case-301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]<br>[Montar um rig de dez camadas para uma abelha-rainha cibernética][g]<br>[@Pulsar&#95;K&#95;AI](usecases/301.md)
+
+</td></tr>
+<tr><td id=case-290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>][g]<br>[Animação no estilo Live2D com física de pétalas][g]<br>[@jorgecif](usecases/290.md)
+
+</td><td id=case-284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]<br>[Testar uma rotação ampla da cabeça em um rig no navegador][g]<br>[@snakeseas](usecases/284.md)
+
+</td><td id=case-215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276>][g]<br>[Criar um avatar de mascote com quatro camadas em HTML][g]<br>[@sotongshi](usecases/215.md)
+
+</td></tr>
+<tr><td id=case-169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[Rastreamento facial em um personagem dividido em 47 peças][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[Animar a baleia do DeepSeek como personagem Live2D interativo][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td><td id=case-171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[Criar um avatar interativo a partir de uma ilustração com KomaRig][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td></tr>
+<tr><td id=case-172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]<br>[Rigging automático de um personagem 2D com LivLiv-R3-NB][g]<br>[@yeko&#95;L](usecases/172.md)
+
+</td><td id=case-37>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]<br>[Preparar uma ilustração como avatar no estilo Live2D][g]<br>[@de&#95;nier&#95;ai](usecases/37.md)
+
+</td><td id=case-173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Animar no WebGL as camadas de uma ilustração][g]<br>[@kumi0708](usecases/173.md)
+
+</td></tr>
+<tr><td id=case-98>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Preparar elementos gerados para animação só com HTML e JavaScript][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-41>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]<br>[Criar um avatar no Gemini Tasks][g]<br>[@tetumemo](usecases/41.md)
+
+</td><td id=case-40>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]<br>[Criar uma animação no estilo Live2D a partir da imagem de um personagem][g]<br>[@Majin&#95;AppSheet](usecases/40.md)
+
+</td></tr>
+<tr><td id=case-43>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]<br>[Animar um personagem com efeitos elétricos na roupa][g]<br>[@nemumusitocha](usecases/43.md)
+
+</td><td id=case-174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]<br>[Animar no Muse partes de personagem geradas separadamente][g]<br>[@momotomo1](usecases/174.md)
+
+</td><td id=case-175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]<br>[Conectar um avatar animado ao chat do Muse e à voz][g]<br>[@memuringo7544](usecases/175.md)
+
+</td></tr>
+<tr><td id=case-38>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]<br>[Extrair 17 camadas de um personagem em duas solicitações][g]<br>[@rickye55](usecases/38.md)
+
+</td><td id=case-42>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276>][g]<br>[Separar os efeitos de um personagem][g]<br>[@GianMattya](usecases/42.md)
+
+</td><td id=case-47>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]<br>[Separar as partes de um personagem em uma chamada à API][g]<br>[@yugen&#95;matuni](usecases/47.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 Design de sites
 
-[Sites com efeito de paralaxe](#web-parallax) (33) · [Sites interativos](#web-interactive) (114)
+[Sites com efeito de paralaxe](#web-parallax) (34) · [Sites interativos](#web-interactive) (121)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="Sites da comunidade (30 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Sites da comunidade (30 s)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="O skill de parallax (34 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ O skill de parallax (34 s)</a></sub></td></tr>
@@ -236,17 +900,154 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-1439 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276><br>Café ao rolar a página</a><a href=usecases/nb3-1439.md>+</a></td><td id=case-1332 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276><br>Colheita de makhana ao rolar</a><a href=usecases/nb3-1332.md>+</a></td><td id=case-1342 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Título atrás da figura</a><a href=usecases/nb3-1342.md>+</a></td></tr>
-<tr><td id=case-1344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Imagem ao rolar</a><a href=usecases/nb3-1344.md>+</a></td><td id=case-1345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cristal em carga</a><a href=usecases/nb3-1345.md>+</a></td><td id=case-1216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaxe na rolagem</a><a href=usecases/nb3-1216.md>+</a></td></tr>
-<tr><td id=case-1108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Portfólio em camadas</a><a href=usecases/nb3-1108.md>+</a></td><td id=case-1114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Aquário de mesa</a><a href=usecases/nb3-1114.md>+</a></td><td id=case-987><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pergaminho à noite</a><a href=usecases/nb3-987.md>+</a></td></tr>
-<tr><td id=case-858><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Peças ao rolar</a><a href=usecases/nb3-858.md>+</a></td><td id=case-698><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Site com 15 planos</a><a href=usecases/nb3-698.md>+</a></td><td id=case-717><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texto atrás da modelo</a><a href=usecases/nb3-717.md>+</a></td></tr>
-<tr><td id=case-510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar rolagem em um mar de nuvens com seis camadas</a><a href=usecases/510.md>+</a></td><td id=case-718><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Site com rolagem</a><a href=usecases/nb3-718.md>+</a></td><td id=case-711><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturas na rolagem</a><a href=usecases/nb3-711.md>+</a></td></tr>
-<tr><td id=case-699><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Revelar uma janela</a><a href=usecases/nb3-699.md>+</a></td><td id=case-618><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um site de produto com profundidade interativa</a><a href=usecases/618.md>+</a></td><td id=case-562><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma página com paralaxe com uma única frase de comando</a><a href=usecases/562.md>+</a></td></tr>
-<tr><td id=case-558><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar sites animados na rolagem com uma skill aberta para agentes</a><a href=usecases/558.md>+</a></td><td id=case-557><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um site com paralaxe a partir de uma foto de casa</a><a href=usecases/557.md>+</a></td><td id=case-556><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma página interativa de iluminação com quatro camadas</a><a href=usecases/556.md>+</a></td></tr>
-<tr><td id=case-554><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fazer as camadas de uma foto reagirem à rolagem de uma landing page</a><a href=usecases/554.md>+</a></td><td id=case-553><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma seção de abertura em CSS com cinco camadas e animação na rolagem</a><a href=usecases/553.md>+</a></td><td id=case-511><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Colocar o título de uma landing page entre camadas de profundidade</a><a href=usecases/511.md>+</a></td></tr>
-<tr><td id=case-334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alternar entre dia e noite na abertura com paralaxe</a><a href=usecases/334.md>+</a></td><td id=case-316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Navegar por uma fotografia em camadas com a rolagem</a><a href=usecases/316.md>+</a></td><td id=case-312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Revelar as peças de um fone ao rolar a página</a><a href=usecases/312.md>+</a></td></tr>
-<tr><td id=case-265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Site com paralaxe sobre incenso da dinastia Song</a><a href=usecases/265.md>+</a></td><td id=case-211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um site com rolagem cinematográfica e camadas transparentes</a><a href=usecases/211.md>+</a></td><td id=case-176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar paralaxe na rolagem com camadas transparentes</a><a href=usecases/176.md>+</a></td></tr>
-<tr><td id=case-115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma página animada pela rolagem com a ferramenta de paralaxe</a><a href=usecases/115.md>+</a></td><td id=case-96><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar paralaxe ao rolar a página com elementos transparentes</a><a href=usecases/96.md>+</a></td><td id=case-94><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma foto para criar paralaxe ao rolar a página</a><a href=usecases/94.md>+</a></td></tr>
+<tr><td id=case-1557 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>][g]<br>[Galeria que acompanha o olhar][g]<br>[@Wesley-D5](usecases/nb3-1557.md)
+
+</td><td id=case-1439 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>][g]<br>[Café ao rolar a página][g]<br>[@eshaan-eshaan](usecases/nb3-1439.md)
+
+</td><td id=case-1332 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>][g]<br>[Colheita de makhana ao rolar][g]<br>[@ashlex21](usecases/nb3-1332.md)
+
+</td></tr>
+<tr><td id=case-1342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]<br>[Título atrás da figura][g]<br>[@JonMacBiz](usecases/nb3-1342.md)
+
+</td><td id=case-1344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]<br>[Imagem ao rolar][g]<br>[@taiyaki&#95;ai3](usecases/nb3-1344.md)
+
+</td><td id=case-1345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]<br>[Cristal em carga][g]<br>[@aibiceps](usecases/nb3-1345.md)
+
+</td></tr>
+<tr><td id=case-1216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]<br>[Paralaxe na rolagem][g]<br>[@adrien&#95;ninet](usecases/nb3-1216.md)
+
+</td><td id=case-1108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]<br>[Portfólio em camadas][g]<br>[@thebrandonmbest](usecases/nb3-1108.md)
+
+</td><td id=case-1114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]<br>[Aquário de mesa][g]<br>[@FiniYang](usecases/nb3-1114.md)
+
+</td></tr>
+<tr><td id=case-987>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]<br>[Pergaminho à noite][g]<br>[@jiangding01](usecases/nb3-987.md)
+
+</td><td id=case-858>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]<br>[Peças ao rolar][g]<br>[@husky&#95;&#95;create](usecases/nb3-858.md)
+
+</td><td id=case-698>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]<br>[Site com 15 planos][g]<br>[@sunset&#95;evm](usecases/nb3-698.md)
+
+</td></tr>
+<tr><td id=case-717>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]<br>[Texto atrás da modelo][g]<br>[@lucass0x](usecases/nb3-717.md)
+
+</td><td id=case-510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]<br>[Criar rolagem em um mar de nuvens com seis camadas][g]<br>[@wad0427](usecases/510.md)
+
+</td><td id=case-718>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]<br>[Site com rolagem][g]<br>[@himanshubuildss](usecases/nb3-718.md)
+
+</td></tr>
+<tr><td id=case-711>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]<br>[Texturas na rolagem][g]<br>[@is&#95;doro](usecases/nb3-711.md)
+
+</td><td id=case-699>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]<br>[Revelar uma janela][g]<br>[@CodeQuest&#95;work](usecases/nb3-699.md)
+
+</td><td id=case-618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]<br>[Criar um site de produto com profundidade interativa][g]<br>[@WANGLIAO256442](usecases/618.md)
+
+</td></tr>
+<tr><td id=case-562>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]<br>[Criar uma página com paralaxe com uma única frase de comando][g]<br>[@cohnen](usecases/562.md)
+
+</td><td id=case-558>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]<br>[Criar sites animados na rolagem com uma skill aberta para agentes][g]<br>[@amananimates](usecases/558.md)
+
+</td><td id=case-557>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]<br>[Criar um site com paralaxe a partir de uma foto de casa][g]<br>[@mandy&#95;mandex](usecases/557.md)
+
+</td></tr>
+<tr><td id=case-556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]<br>[Criar uma página interativa de iluminação com quatro camadas][g]<br>[@SRB0096](usecases/556.md)
+
+</td><td id=case-554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]<br>[Fazer as camadas de uma foto reagirem à rolagem de uma landing page][g]<br>[@tobiadonadon&#95;](usecases/554.md)
+
+</td><td id=case-553>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]<br>[Criar uma seção de abertura em CSS com cinco camadas e animação na rolagem][g]<br>[@Moblacksoil](usecases/553.md)
+
+</td></tr>
+<tr><td id=case-511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]<br>[Colocar o título de uma landing page entre camadas de profundidade][g]<br>[@ClaudeCode&#95;UT](usecases/511.md)
+
+</td><td id=case-334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]<br>[Alternar entre dia e noite na abertura com paralaxe][g]<br>[@morion4000](usecases/334.md)
+
+</td><td id=case-316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]<br>[Navegar por uma fotografia em camadas com a rolagem][g]<br>[@AlenS0910](usecases/316.md)
+
+</td></tr>
+<tr><td id=case-312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]<br>[Revelar as peças de um fone ao rolar a página][g]<br>[@a&#95;chmerev](usecases/312.md)
+
+</td><td id=case-265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]<br>[Site com paralaxe sobre incenso da dinastia Song][g]<br>[@BojklL8928](usecases/265.md)
+
+</td><td id=case-211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]<br>[Criar um site com rolagem cinematográfica e camadas transparentes][g]<br>[@viktoroddy](usecases/211.md)
+
+</td></tr>
+<tr><td id=case-176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]<br>[Criar paralaxe na rolagem com camadas transparentes][g]<br>[@awe0&#95;io](usecases/176.md)
+
+</td><td id=case-115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]<br>[Criar uma página animada pela rolagem com a ferramenta de paralaxe][g]<br>[@woleswoosh](usecases/115.md)
+
+</td><td id=case-96>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]<br>[Criar paralaxe ao rolar a página com elementos transparentes][g]<br>[@genevieve&#95;&#95;h](usecases/96.md)
+
+</td></tr>
+<tr><td id=case-94>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]<br>[Separar uma foto para criar paralaxe ao rolar a página][g]<br>[@nateherk](usecases/94.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -254,44 +1055,531 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Sites interativos
 
 <table><tbody valign=top>
-<tr><td id=case-1440 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276><br>Arte do site Age of Colonials</a><a href=usecases/nb3-1440.md>+</a></td><td id=case-1471 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz do cursor</a><a href=usecases/nb3-1471.md>+</a></td><td id=case-1472 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Página do capacete preto</a><a href=usecases/nb3-1472.md>+</a></td></tr>
-<tr><td id=case-1331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nove expressões e sete roupas</a><a href=usecases/nb3-1331.md>+</a></td><td id=case-1333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276><br>Três percursos pelo portfólio</a><a href=usecases/nb3-1333.md>+</a></td><td id=case-1336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276><br>Bosque ao ritmo do som</a><a href=usecases/nb3-1336.md>+</a></td></tr>
-<tr><td id=case-1343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Estante giratória de VHS</a><a href=usecases/nb3-1343.md>+</a></td><td id=case-1346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cursor de folha</a><a href=usecases/nb3-1346.md>+</a></td><td id=case-1347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visualizador de produtos embalados</a><a href=usecases/nb3-1347.md>+</a></td></tr>
-<tr><td id=case-1218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Álbum festivo do gatinho</a><a href=usecases/nb3-1218.md>+</a></td><td id=case-1219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personagens de Loopkin</a><a href=usecases/nb3-1219.md>+</a></td><td id=case-1220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Troca de camisa</a><a href=usecases/nb3-1220.md>+</a></td></tr>
-<tr><td id=case-1221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Foto de bateria eletrônica</a><a href=usecases/nb3-1221.md>+</a></td><td id=case-1222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Câmera ASCII fantástica</a><a href=usecases/nb3-1222.md>+</a></td><td id=case-1223><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Times Square em 1995</a><a href=usecases/nb3-1223.md>+</a></td></tr>
-<tr><td id=case-1287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276><br>Capa do portfólio</a><a href=usecases/nb3-1287.md>+</a></td><td id=case-1288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fundo de aço escovado</a><a href=usecases/nb3-1288.md>+</a></td><td id=case-1109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>81 combinações de móveis</a><a href=usecases/nb3-1109.md>+</a></td></tr>
-<tr><td id=case-1110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Relógio ao inclinar o celular</a><a href=usecases/nb3-1110.md>+</a></td><td id=case-1111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nove olhares de gato</a><a href=usecases/nb3-1111.md>+</a></td><td id=case-1112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Provador virtual</a><a href=usecases/nb3-1112.md>+</a></td></tr>
-<tr><td id=case-1113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Universo em WebGL</a><a href=usecases/nb3-1113.md>+</a></td><td id=case-1115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loja de robôs</a><a href=usecases/nb3-1115.md>+</a></td><td id=case-1116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oito demos na web</a><a href=usecases/nb3-1116.md>+</a></td></tr>
-<tr><td id=case-1188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276><br>Sete luzes reguláveis</a><a href=usecases/nb3-1188.md>+</a></td><td id=case-1189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prova de joias</a><a href=usecases/nb3-1189.md>+</a></td><td id=case-1197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276><br>Joias de dia e à noite</a><a href=usecases/nb3-1197.md>+</a></td></tr>
-<tr><td id=case-1097><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276><br>Ilumine um retrato com o cursor</a><a href=usecases/nb3-1097.md>+</a></td><td id=case-988><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luzes de Quioto</a><a href=usecases/nb3-988.md>+</a></td><td id=case-989><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276><br>MiniDV em seis fotos</a><a href=usecases/nb3-989.md>+</a></td></tr>
-<tr><td id=case-990><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Joias em camadas</a><a href=usecases/nb3-990.md>+</a></td><td id=case-991><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tinta na seda</a><a href=usecases/nb3-991.md>+</a></td><td id=case-992><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Do esboço ao site</a><a href=usecases/nb3-992.md>+</a></td></tr>
-<tr><td id=case-993><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personalizar picape</a><a href=usecases/nb3-993.md>+</a></td><td id=case-994><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Combinar camadas</a><a href=usecases/nb3-994.md>+</a></td><td id=case-995><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>F40 de uma foto</a><a href=usecases/nb3-995.md>+</a></td></tr>
-<tr><td id=case-1059><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276><br>Personagem no Muse</a><a href=usecases/nb3-1059.md>+</a></td><td id=case-856><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prova de joias</a><a href=usecases/nb3-856.md>+</a></td><td id=case-859><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Vista a vitrine</a><a href=usecases/nb3-859.md>+</a></td></tr>
-<tr><td id=case-860><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seis luzes da máquina</a><a href=usecases/nb3-860.md>+</a></td><td id=case-861><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Estúdio virtual</a><a href=usecases/nb3-861.md>+</a></td><td id=case-862><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visor de produto</a><a href=usecases/nb3-862.md>+</a></td></tr>
-<tr><td id=case-863><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arte por toque</a><a href=usecases/nb3-863.md>+</a></td><td id=case-864><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Casa de bonecas</a><a href=usecases/nb3-864.md>+</a></td><td id=case-865><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visor de camadas</a><a href=usecases/nb3-865.md>+</a></td></tr>
-<tr><td id=case-866><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explore o clipe</a><a href=usecases/nb3-866.md>+</a></td><td id=case-867><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Vista explodida</a><a href=usecases/nb3-867.md>+</a></td><td id=case-868><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cidade em código</a><a href=usecases/nb3-868.md>+</a></td></tr>
-<tr><td id=case-828><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Moda na rolagem</a><a href=usecases/nb3-828.md>+</a></td><td id=case-795><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quatro lanternas</a><a href=usecases/nb3-795.md>+</a></td><td id=case-808><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sombras ao arrastar</a><a href=usecases/nb3-808.md>+</a></td></tr>
-<tr><td id=case-820><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Instalação com velas</a><a href=usecases/nb3-820.md>+</a></td><td id=case-811><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Do design ao site</a><a href=usecases/nb3-811.md>+</a></td><td id=case-801><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276><br>Painel com dois temas</a><a href=usecases/nb3-801.md>+</a></td></tr>
-<tr><td id=case-780><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparo do chá</a><a href=usecases/nb3-780.md>+</a></td><td id=case-745><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cena Three.js</a><a href=usecases/nb3-745.md>+</a></td><td id=case-732><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz com quadro fixo</a><a href=usecases/nb3-732.md>+</a></td></tr>
-<tr><td id=case-726><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Neve em WebGL</a><a href=usecases/nb3-726.md>+</a></td><td id=case-719><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Receita animada</a><a href=usecases/nb3-719.md>+</a></td><td id=case-697><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editor de cartões 3D</a><a href=usecases/nb3-697.md>+</a></td></tr>
-<tr><td id=case-683><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma vista cyberpunk em um aplicativo web</a><a href=usecases/683.md>+</a></td><td id=case-680><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um palco de sombras no navegador</a><a href=usecases/680.md>+</a></td><td id=case-650><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reconstruir uma foto da NASA no Three.js com Monty</a><a href=usecases/650.md>+</a></td></tr>
-<tr><td id=case-622><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adicionar controles interativos de luz a um segundo cômodo</a><a href=usecases/622.md>+</a></td><td id=case-621><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar uma cidade cibernética em miniatura com Three.js</a><a href=usecases/621.md>+</a></td><td id=case-620><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar seis demonstrações interativas de recursos visuais com o Codex</a><a href=usecases/620.md>+</a></td></tr>
-<tr><td id=case-619><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma landing page com estética de arcade retrô</a><a href=usecases/619.md>+</a></td><td id=case-568><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma pintura em uma cena interativa de enigmas</a><a href=usecases/568.md>+</a></td><td id=case-567><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma loja animada com figurinhas de produto transparentes</a><a href=usecases/567.md>+</a></td></tr>
-<tr><td id=case-566><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um catálogo interativo de peças para o R34</a><a href=usecases/566.md>+</a></td><td id=case-565><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visualizar as vistas de um restaurante por assento e horário</a><a href=usecases/565.md>+</a></td><td id=case-564><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um simulador de iluminação interna</a><a href=usecases/564.md>+</a></td></tr>
-<tr><td id=case-563><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adicionar um anel de foco a uma cena de compras</a><a href=usecases/563.md>+</a></td><td id=case-561><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sincronizar uma página Canvas quadro a quadro com a rolagem</a><a href=usecases/561.md>+</a></td><td id=case-560><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276><br>Criar um site funcional de chocolates animado na rolagem</a><a href=usecases/560.md>+</a></td></tr>
-<tr><td id=case-559><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Combinar gráficos transparentes com uma skill para sites animados na rolagem</a><a href=usecases/559.md>+</a></td><td id=case-555><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar dez elementos SVG em um site isométrico</a><a href=usecases/555.md>+</a></td><td id=case-474><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adaptar um site de croissants para mostrar macarrão de Shanxi</a><a href=usecases/474.md>+</a></td></tr>
-<tr><td id=case-417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar cartões interativos com elementos transparentes</a><a href=usecases/417.md>+</a></td><td id=case-366><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar interfaces gráficas para oito instrumentos interativos</a><a href=usecases/366.md>+</a></td><td id=case-347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276><br>Gerar ícones transparentes para reformular um site</a><a href=usecases/347.md>+</a></td></tr>
-<tr><td id=case-345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Assar uma casa de gengibre ao rolar a página</a><a href=usecases/345.md>+</a></td><td id=case-328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um editor de tela de código aberto</a><a href=usecases/328.md>+</a></td><td id=case-287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Papéis de parede interativos para lo-rain</a><a href=usecases/287.md>+</a></td></tr>
-<tr><td id=case-282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um site com objetos transparentes de dentro de bolsas</a><a href=usecases/282.md>+</a></td><td id=case-271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montar uma cena com referências e texturas geradas</a><a href=usecases/271.md>+</a></td><td id=case-266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma ferramenta de marca em 3D com duas imagens</a><a href=usecases/266.md>+</a></td></tr>
-<tr><td id=case-264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Imagens de produto para uma página com rolagem</a><a href=usecases/264.md>+</a></td><td id=case-245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar três demos interativas com fotografias</a><a href=usecases/245.md>+</a></td><td id=case-209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar três demos interativas com imagens geradas</a><a href=usecases/209.md>+</a></td></tr>
-<tr><td id=case-207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar uma tela interativa com mapas de materiais gerados</a><a href=usecases/207.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de masmorras para navegador com gráficos gerados</a><a href=usecases/182.md>+</a></td><td id=case-181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Demonstração web com Nano Banana 3 e Gemini 4 Neon</a><a href=usecases/181.md>+</a></td></tr>
-<tr><td id=case-179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um layout em um site funcional com Claude</a><a href=usecases/179.md>+</a></td><td id=case-178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma cena 2,5D interativa com mapas de profundidade e normais</a><a href=usecases/178.md>+</a></td><td id=case-177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar o arco de Washington Square com cinco camadas de profundidade</a><a href=usecases/177.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar no WebGL as camadas de uma ilustração</a><a href=usecases/173.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>Criar um avatar interativo a partir de uma ilustração com KomaRig</a><a href=usecases/171.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar a baleia do DeepSeek como personagem Live2D interativo</a><a href=usecases/170.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rastreamento facial em um personagem dividido em 47 peças</a><a href=usecases/169.md>+</a></td><td id=case-116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um calendário do Advento interativo</a><a href=usecases/116.md>+</a></td><td id=case-113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refinar uma página web no Antigravity</a><a href=usecases/113.md>+</a></td></tr>
-<tr><td id=case-112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um interior interativo a partir de uma imagem plana</a><a href=usecases/112.md>+</a></td><td id=case-109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma ilustração de confeitaria em uma página interativa</a><a href=usecases/109.md>+</a></td><td id=case-106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276><br>Usar um agente para implementar um conceito gerado de página web</a><a href=usecases/106.md>+</a></td></tr>
-<tr><td id=case-104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ver uma panorâmica gerada no navegador</a><a href=usecases/104.md>+</a></td><td id=case-101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar mapas gerados para mudar a iluminação em tempo real</a><a href=usecases/101.md>+</a></td><td id=case-99><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar uma cena no navegador com Three.js</a><a href=usecases/99.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparar elementos gerados para animação só com HTML e JavaScript</a><a href=usecases/98.md>+</a></td><td id=case-97><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar doze cenas web interativas</a><a href=usecases/97.md>+</a></td><td id=case-95><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um site interativo a partir de um conceito de navegador</a><a href=usecases/95.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma ferramenta de sprites transparentes com uma imagem de referência</a><a href=usecases/88.md>+</a></td><td id=case-87><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refazer no navegador a iluminação de uma cena a partir de uma imagem</a><a href=usecases/87.md>+</a></td><td id=case-23><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refazer a iluminação de um bar de jazz em Tóquio com quatro mapas</a><a href=usecases/23.md>+</a></td></tr>
+<tr><td id=case-1558 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]<br>[Areia ao redor da personagem][g]<br>[@parabell&#95;life](usecases/nb3-1558.md)
+
+</td><td id=case-1559 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]<br>[Luz controlada por AirPods][g]<br>[@lahiru](usecases/nb3-1559.md)
+
+</td><td id=case-1560 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>][g]<br>[Quarto de dia e à noite][g]<br>[@Eidosss](usecases/nb3-1560.md)
+
+</td></tr>
+<tr><td id=case-1568>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e06a9800.gif width=276>][g]<br>[Luzes individuais numa foto][g]<br>[@nameleesAi](usecases/nb3-1568.md)
+
+</td><td id=case-1587>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[Noite na Polônia][g]<br>[@Greg&#95;GL&#95;87](usecases/nb3-1587.md)
+
+</td><td id=case-1589>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[Cobra mutante][g]<br>[@thtbee&#95;](usecases/nb3-1589.md)
+
+</td></tr>
+<tr><td id=case-1591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[Loja de calçados minimalistas][g]<br>[@AdityaKTech](usecases/nb3-1591.md)
+
+</td><td id=case-1440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>][g]<br>[Arte do site Age of Colonials][g]<br>[@adriancs2](usecases/nb3-1440.md)
+
+</td><td id=case-1471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]<br>[Luz do cursor][g]<br>[@gcduncombe](usecases/nb3-1471.md)
+
+</td></tr>
+<tr><td id=case-1472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]<br>[Página do capacete preto][g]<br>[@ZarlaAI](usecases/nb3-1472.md)
+
+</td><td id=case-1331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]<br>[Nove expressões e sete roupas][g]<br>[@AI&#95;swwww](usecases/nb3-1331.md)
+
+</td><td id=case-1333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>][g]<br>[Três percursos pelo portfólio][g]<br>[@HatoSei03](usecases/nb3-1333.md)
+
+</td></tr>
+<tr><td id=case-1336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>][g]<br>[Bosque ao ritmo do som][g]<br>[@AljGe](usecases/nb3-1336.md)
+
+</td><td id=case-1343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]<br>[Estante giratória de VHS][g]<br>[@BuildMotions](usecases/nb3-1343.md)
+
+</td><td id=case-1346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]<br>[Cursor de folha][g]<br>[@vamsibatchuk](usecases/nb3-1346.md)
+
+</td></tr>
+<tr><td id=case-1347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]<br>[Visualizador de produtos embalados][g]<br>[@Nomandsign](usecases/nb3-1347.md)
+
+</td><td id=case-1218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]<br>[Álbum festivo do gatinho][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1218.md)
+
+</td><td id=case-1219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]<br>[Personagens de Loopkin][g]<br>[@BuildMotions](usecases/nb3-1219.md)
+
+</td></tr>
+<tr><td id=case-1220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]<br>[Troca de camisa][g]<br>[@SsamGpt](usecases/nb3-1220.md)
+
+</td><td id=case-1221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]<br>[Foto de bateria eletrônica][g]<br>[@gcduncombe](usecases/nb3-1221.md)
+
+</td><td id=case-1222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]<br>[Câmera ASCII fantástica][g]<br>[@uzuki&#95;aoba](usecases/nb3-1222.md)
+
+</td></tr>
+<tr><td id=case-1223>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]<br>[Times Square em 1995][g]<br>[@DarkFactorr](usecases/nb3-1223.md)
+
+</td><td id=case-1287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>][g]<br>[Capa do portfólio][g]<br>[@ululbiasaajaa](usecases/nb3-1287.md)
+
+</td><td id=case-1288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]<br>[Fundo de aço escovado][g]<br>[@scorpioboyznex](usecases/nb3-1288.md)
+
+</td></tr>
+<tr><td id=case-1109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]<br>[81 combinações de móveis][g]<br>[@shota7180](usecases/nb3-1109.md)
+
+</td><td id=case-1110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]<br>[Relógio ao inclinar o celular][g]<br>[@pootlepress](usecases/nb3-1110.md)
+
+</td><td id=case-1111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]<br>[Nove olhares de gato][g]<br>[@YouArtStudio](usecases/nb3-1111.md)
+
+</td></tr>
+<tr><td id=case-1112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]<br>[Provador virtual][g]<br>[@Stellakjbk](usecases/nb3-1112.md)
+
+</td><td id=case-1113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]<br>[Universo em WebGL][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1113.md)
+
+</td><td id=case-1115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]<br>[Loja de robôs][g]<br>[@ai&#95;for&#95;success](usecases/nb3-1115.md)
+
+</td></tr>
+<tr><td id=case-1116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]<br>[Oito demos na web][g]<br>[@dao&#95;npc](usecases/nb3-1116.md)
+
+</td><td id=case-1188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>][g]<br>[Sete luzes reguláveis][g]<br>[@spinorama](usecases/nb3-1188.md)
+
+</td><td id=case-1189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]<br>[Prova de joias][g]<br>[@jasondu](usecases/nb3-1189.md)
+
+</td></tr>
+<tr><td id=case-1197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>][g]<br>[Joias de dia e à noite][g]<br>[@luchoia](usecases/nb3-1197.md)
+
+</td><td id=case-1097>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>][g]<br>[Ilumine um retrato com o cursor][g]<br>[@Druchiii](usecases/nb3-1097.md)
+
+</td><td id=case-988>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]<br>[Luzes de Quioto][g]<br>[@Jonathan360](usecases/nb3-988.md)
+
+</td></tr>
+<tr><td id=case-989>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>][g]<br>[MiniDV em seis fotos][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-989.md)
+
+</td><td id=case-990>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]<br>[Joias em camadas][g]<br>[@ai&#95;for&#95;success](usecases/nb3-990.md)
+
+</td><td id=case-991>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]<br>[Tinta na seda][g]<br>[@DerekNee](usecases/nb3-991.md)
+
+</td></tr>
+<tr><td id=case-992>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]<br>[Do esboço ao site][g]<br>[@c0tanpoTesh1ta](usecases/nb3-992.md)
+
+</td><td id=case-993>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]<br>[Personalizar picape][g]<br>[@ClearWindUS](usecases/nb3-993.md)
+
+</td><td id=case-994>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]<br>[Combinar camadas][g]<br>[@PhotoGarrido](usecases/nb3-994.md)
+
+</td></tr>
+<tr><td id=case-995>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]<br>[F40 de uma foto][g]<br>[@OrmosBen](usecases/nb3-995.md)
+
+</td><td id=case-1059>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>][g]<br>[Personagem no Muse][g]<br>[@star&#95;rinrinrin](usecases/nb3-1059.md)
+
+</td><td id=case-856>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]<br>[Prova de joias][g]<br>[@SuiHuiJi](usecases/nb3-856.md)
+
+</td></tr>
+<tr><td id=case-859>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]<br>[Vista a vitrine][g]<br>[@pootlepress](usecases/nb3-859.md)
+
+</td><td id=case-860>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]<br>[Seis luzes da máquina][g]<br>[@Astronaut&#95;1216](usecases/nb3-860.md)
+
+</td><td id=case-861>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]<br>[Estúdio virtual][g]<br>[@trillsapp](usecases/nb3-861.md)
+
+</td></tr>
+<tr><td id=case-862>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]<br>[Visor de produto][g]<br>[@RonRauwerda](usecases/nb3-862.md)
+
+</td><td id=case-863>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]<br>[Arte por toque][g]<br>[@ueueueda2002](usecases/nb3-863.md)
+
+</td><td id=case-864>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]<br>[Casa de bonecas][g]<br>[@sanzi&#95;sannzi](usecases/nb3-864.md)
+
+</td></tr>
+<tr><td id=case-865>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]<br>[Visor de camadas][g]<br>[@micchan8&#95;](usecases/nb3-865.md)
+
+</td><td id=case-866>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]<br>[Explore o clipe][g]<br>[@egebese](usecases/nb3-866.md)
+
+</td><td id=case-867>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]<br>[Vista explodida][g]<br>[@jiangding01](usecases/nb3-867.md)
+
+</td></tr>
+<tr><td id=case-868>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]<br>[Cidade em código][g]<br>[@tidyowl](usecases/nb3-868.md)
+
+</td><td id=case-828>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]<br>[Moda na rolagem][g]<br>[@Scenario&#95;gg](usecases/nb3-828.md)
+
+</td><td id=case-795>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]<br>[Quatro lanternas][g]<br>[@ahajigu](usecases/nb3-795.md)
+
+</td></tr>
+<tr><td id=case-808>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]<br>[Sombras ao arrastar][g]<br>[@danywach](usecases/nb3-808.md)
+
+</td><td id=case-820>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]<br>[Instalação com velas][g]<br>[@MatoToushi](usecases/nb3-820.md)
+
+</td><td id=case-811>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]<br>[Do design ao site][g]<br>[@0xGoldTooth](usecases/nb3-811.md)
+
+</td></tr>
+<tr><td id=case-801>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>][g]<br>[Painel com dois temas][g]<br>[@rowans&#95;planet](usecases/nb3-801.md)
+
+</td><td id=case-780>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]<br>[Preparo do chá][g]<br>[@Felixlmjz](usecases/nb3-780.md)
+
+</td><td id=case-745>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]<br>[Cena Three.js][g]<br>[@nitishhdesai](usecases/nb3-745.md)
+
+</td></tr>
+<tr><td id=case-732>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]<br>[Luz com quadro fixo][g]<br>[@KenTheRogers](usecases/nb3-732.md)
+
+</td><td id=case-726>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]<br>[Neve em WebGL][g]<br>[@currypurin](usecases/nb3-726.md)
+
+</td><td id=case-719>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]<br>[Receita animada][g]<br>[@PixVerse](usecases/nb3-719.md)
+
+</td></tr>
+<tr><td id=case-697>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]<br>[Editor de cartões 3D][g]<br>[@YiErin](usecases/nb3-697.md)
+
+</td><td id=case-683>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]<br>[Transformar uma vista cyberpunk em um aplicativo web][g]<br>[@sigmode21](usecases/683.md)
+
+</td><td id=case-680>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]<br>[Criar um palco de sombras no navegador][g]<br>[@FiniYang](usecases/680.md)
+
+</td></tr>
+<tr><td id=case-650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]<br>[Reconstruir uma foto da NASA no Three.js com Monty][g]<br>[@MattGGGG](usecases/650.md)
+
+</td><td id=case-622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]<br>[Adicionar controles interativos de luz a um segundo cômodo][g]<br>[@rafiroutes](usecases/622.md)
+
+</td><td id=case-621>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]<br>[Explorar uma cidade cibernética em miniatura com Three.js][g]<br>[@0xTanlang](usecases/621.md)
+
+</td></tr>
+<tr><td id=case-620>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]<br>[Criar seis demonstrações interativas de recursos visuais com o Codex][g]<br>[@Caoy86683](usecases/620.md)
+
+</td><td id=case-619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]<br>[Criar uma landing page com estética de arcade retrô][g]<br>[@colerepo](usecases/619.md)
+
+</td><td id=case-568>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]<br>[Transformar uma pintura em uma cena interativa de enigmas][g]<br>[@xiaolongc226](usecases/568.md)
+
+</td></tr>
+<tr><td id=case-567>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]<br>[Criar uma loja animada com figurinhas de produto transparentes][g]<br>[@stanmikolajczyk](usecases/567.md)
+
+</td><td id=case-566>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]<br>[Criar um catálogo interativo de peças para o R34][g]<br>[@kawasaki&#95;aic](usecases/566.md)
+
+</td><td id=case-565>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]<br>[Visualizar as vistas de um restaurante por assento e horário][g]<br>[@fsm&#95;shimizu](usecases/565.md)
+
+</td></tr>
+<tr><td id=case-564>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]<br>[Criar um simulador de iluminação interna][g]<br>[@fsm&#95;shimizu](usecases/564.md)
+
+</td><td id=case-563>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]<br>[Adicionar um anel de foco a uma cena de compras][g]<br>[@stanmikolajczyk](usecases/563.md)
+
+</td><td id=case-561>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]<br>[Sincronizar uma página Canvas quadro a quadro com a rolagem][g]<br>[@dawei38](usecases/561.md)
+
+</td></tr>
+<tr><td id=case-560>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>][g]<br>[Criar um site funcional de chocolates animado na rolagem][g]<br>[@viktoroddy](usecases/560.md)
+
+</td><td id=case-559>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]<br>[Combinar gráficos transparentes com uma skill para sites animados na rolagem][g]<br>[@himanshubuildss](usecases/559.md)
+
+</td><td id=case-555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]<br>[Animar dez elementos SVG em um site isométrico][g]<br>[@husky&#95;&#95;create](usecases/555.md)
+
+</td></tr>
+<tr><td id=case-474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]<br>[Adaptar um site de croissants para mostrar macarrão de Shanxi][g]<br>[@Tao100086](usecases/474.md)
+
+</td><td id=case-417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]<br>[Criar cartões interativos com elementos transparentes][g]<br>[@DDJCXX](usecases/417.md)
+
+</td><td id=case-366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]<br>[Criar interfaces gráficas para oito instrumentos interativos][g]<br>[@sunset&#95;evm](usecases/366.md)
+
+</td></tr>
+<tr><td id=case-347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>][g]<br>[Gerar ícones transparentes para reformular um site][g]<br>[@LucianoMattica](usecases/347.md)
+
+</td><td id=case-345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]<br>[Assar uma casa de gengibre ao rolar a página][g]<br>[@MiraOnCode](usecases/345.md)
+
+</td><td id=case-328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]<br>[Criar um editor de tela de código aberto][g]<br>[@codyschneider](usecases/328.md)
+
+</td></tr>
+<tr><td id=case-287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]<br>[Papéis de parede interativos para lo-rain][g]<br>[@LockerzLBR](usecases/287.md)
+
+</td><td id=case-282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]<br>[Criar um site com objetos transparentes de dentro de bolsas][g]<br>[@chanelluuh](usecases/282.md)
+
+</td><td id=case-271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]<br>[Montar uma cena com referências e texturas geradas][g]<br>[@exitcode0dev](usecases/271.md)
+
+</td></tr>
+<tr><td id=case-266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]<br>[Criar uma ferramenta de marca em 3D com duas imagens][g]<br>[@zazzygfx](usecases/266.md)
+
+</td><td id=case-264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]<br>[Imagens de produto para uma página com rolagem][g]<br>[@brunosolenne](usecases/264.md)
+
+</td><td id=case-245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]<br>[Criar três demos interativas com fotografias][g]<br>[@Infoxicador](usecases/245.md)
+
+</td></tr>
+<tr><td id=case-209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]<br>[Prototipar três demos interativas com imagens geradas][g]<br>[@dhruvalgolakiya](usecases/209.md)
+
+</td><td id=case-207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]<br>[Reiluminar uma tela interativa com mapas de materiais gerados][g]<br>[@jie&#95;taka25956](usecases/207.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Criar um jogo de masmorras para navegador com gráficos gerados][g]<br>[@akokoi1](usecases/182.md)
+
+</td></tr>
+<tr><td id=case-181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]<br>[Demonstração web com Nano Banana 3 e Gemini 4 Neon][g]<br>[@guanmo&#95;ai](usecases/181.md)
+
+</td><td id=case-179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]<br>[Transformar um layout em um site funcional com Claude][g]<br>[@amananimates](usecases/179.md)
+
+</td><td id=case-178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[Criar uma cena 2,5D interativa com mapas de profundidade e normais][g]<br>[@yixiang6688](usecases/178.md)
+
+</td></tr>
+<tr><td id=case-177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[Reiluminar o arco de Washington Square com cinco camadas de profundidade][g]<br>[@koraykv](usecases/177.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Animar no WebGL as camadas de uma ilustração][g]<br>[@kumi0708](usecases/173.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[Criar um avatar interativo a partir de uma ilustração com KomaRig][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[Animar a baleia do DeepSeek como personagem Live2D interativo][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[Rastreamento facial em um personagem dividido em 47 peças][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]<br>[Criar um calendário do Advento interativo][g]<br>[@fofrAI](usecases/116.md)
+
+</td></tr>
+<tr><td id=case-113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]<br>[Refinar uma página web no Antigravity][g]<br>[@thtbee&#95;](usecases/113.md)
+
+</td><td id=case-112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]<br>[Criar um interior interativo a partir de uma imagem plana][g]<br>[@Angaisb&#95;](usecases/112.md)
+
+</td><td id=case-109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]<br>[Transformar uma ilustração de confeitaria em uma página interativa][g]<br>[@viktoroddy](usecases/109.md)
+
+</td></tr>
+<tr><td id=case-106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>][g]<br>[Usar um agente para implementar um conceito gerado de página web][g]<br>[@Voxyz&#95;ai](usecases/106.md)
+
+</td><td id=case-104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[Ver uma panorâmica gerada no navegador][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[Usar mapas gerados para mudar a iluminação em tempo real][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td></tr>
+<tr><td id=case-99>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]<br>[Animar uma cena no navegador com Three.js][g]<br>[@SnooptyX](usecases/99.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Preparar elementos gerados para animação só com HTML e JavaScript][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-97>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[Criar doze cenas web interativas][g]<br>[@boringmarketer](usecases/97.md)
+
+</td></tr>
+<tr><td id=case-95>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]<br>[Criar um site interativo a partir de um conceito de navegador][g]<br>[@Layton&#95;Gott](usecases/95.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[Criar uma ferramenta de sprites transparentes com uma imagem de referência][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td id=case-87>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[Refazer no navegador a iluminação de uma cena a partir de uma imagem][g]<br>[@xikhar](usecases/87.md)
+
+</td></tr>
+<tr><td id=case-23>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]<br>[Refazer a iluminação de um bar de jazz em Tóquio com quatro mapas][g]<br>[@m4lkxx](usecases/23.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -299,7 +1587,7 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 
 ### 🎮 Desenvolvimento de jogos
 
-[Sprites e folhas de sprites](#game-sprites) (61) · [Jogos que você pode jogar](#game-playable) (53) · [Cenários e outros recursos de jogos](#game-scenes) (52)
+[Sprites e folhas de sprites](#game-sprites) (64) · [Jogos que você pode jogar](#game-playable) (58) · [Cenários e outros recursos de jogos](#game-scenes) (54)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="Jogos da comunidade (28 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Jogos da comunidade (28 s)</a></sub></td></tr>
@@ -310,27 +1598,284 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Sprites e folhas de sprites
 
 <table><tbody valign=top>
-<tr><td id=case-1433 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kit de loja submarina</a><a href=usecases/nb3-1433.md>+</a></td><td id=case-1434 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276><br>Armas e retratos de Lletrabonk</a><a href=usecases/nb3-1434.md>+</a></td><td id=case-1438 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Insetos do planeta dos jogos</a><a href=usecases/nb3-1438.md>+</a></td></tr>
-<tr><td id=case-1450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dois ângulos do tiranossauro</a><a href=usecases/nb3-1450.md>+</a></td><td id=case-1452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadros de impacto</a><a href=usecases/nb3-1452.md>+</a></td><td id=case-1455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Restauração dos sprites de Zeus</a><a href=usecases/nb3-1455.md>+</a></td></tr>
-<tr><td id=case-1456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Peças do jogo de combinar</a><a href=usecases/nb3-1456.md>+</a></td><td id=case-1457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Biblioteca de pixels empilhados</a><a href=usecases/nb3-1457.md>+</a></td><td id=case-1459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar de pixels em ação</a><a href=usecases/nb3-1459.md>+</a></td></tr>
-<tr><td id=case-1461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276><br>Grade de batalha</a><a href=usecases/nb3-1461.md>+</a></td><td id=case-1348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276><br>Mãos em movimento no Godot</a><a href=usecases/nb3-1348.md>+</a></td><td id=case-1349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276><br>Retratos de Bloomless</a><a href=usecases/nb3-1349.md>+</a></td></tr>
-<tr><td id=case-1351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadros da espadachim</a><a href=usecases/nb3-1351.md>+</a></td><td id=case-1352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprites de tropas</a><a href=usecases/nb3-1352.md>+</a></td><td id=case-1355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Navios para o tabuleiro</a><a href=usecases/nb3-1355.md>+</a></td></tr>
-<tr><td id=case-1224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blocos de penhasco</a><a href=usecases/nb3-1224.md>+</a></td><td id=case-1225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276><br>Alinhamento de pixels</a><a href=usecases/nb3-1225.md>+</a></td><td id=case-1227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276><br>Oito ângulos</a><a href=usecases/nb3-1227.md>+</a></td></tr>
-<tr><td id=case-1238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276><br>Poses de Richa</a><a href=usecases/nb3-1238.md>+</a></td><td id=case-1117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bonecos em quatro vistas</a><a href=usecases/nb3-1117.md>+</a></td><td id=case-1126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Restauração de sprites</a><a href=usecases/nb3-1126.md>+</a></td></tr>
-<tr><td id=case-1095><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Caminhada de um personagem cyberpunk</a><a href=usecases/nb3-1095.md>+</a></td><td id=case-1000><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276><br>Marcha de costas</a><a href=usecases/nb3-1000.md>+</a></td><td id=case-1001><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276><br>Transferir pose</a><a href=usecases/nb3-1001.md>+</a></td></tr>
-<tr><td id=case-1002><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Escala em 8 quadros</a><a href=usecases/nb3-1002.md>+</a></td><td id=case-1003><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Restaurar sprites</a><a href=usecases/nb3-1003.md>+</a></td><td id=case-879><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprites em oito direções</a><a href=usecases/nb3-879.md>+</a></td></tr>
-<tr><td id=case-880><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Falhas na corrida</a><a href=usecases/nb3-880.md>+</a></td><td id=case-881><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alinhamento no PolySprite</a><a href=usecases/nb3-881.md>+</a></td><td id=case-882><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Movimento do personagem</a><a href=usecases/nb3-882.md>+</a></td></tr>
-<tr><td id=case-883><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276><br>Retratos em pixels</a><a href=usecases/nb3-883.md>+</a></td><td id=case-700><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276><br>Lotes de sprites de NPC</a><a href=usecases/nb3-700.md>+</a></td><td id=case-536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alinhar os pés dos sprites e limpar as bordas alfa</a><a href=usecases/536.md>+</a></td></tr>
-<tr><td id=case-537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar o Nano Banana 3 com sprites de jogos</a><a href=usecases/537.md>+</a></td><td id=case-653><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276><br>Renderizar quatro sprites com guias de poses esqueléticas</a><a href=usecases/653.md>+</a></td><td id=case-646><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um bulldog francês com sprites natalinos</a><a href=usecases/646.md>+</a></td></tr>
-<tr><td id=case-645><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar quadros de animação com sprites do Gemini</a><a href=usecases/645.md>+</a></td><td id=case-598><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar uma pagoda em pixel art com um efeito de glitch em loop</a><a href=usecases/598.md>+</a></td><td id=case-541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma animação da evolução com folhas de sprites</a><a href=usecases/541.md>+</a></td></tr>
-<tr><td id=case-539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar o alinhamento de 20 quadros de pixel art</a><a href=usecases/539.md>+</a></td><td id=case-538><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sincronizar 16 quadros de sprites com o áudio</a><a href=usecases/538.md>+</a></td><td id=case-514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sincronizar nove quadros de sprites com um espectrograma</a><a href=usecases/514.md>+</a></td></tr>
-<tr><td id=case-512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mudar o visual de um ciclo de corrida em pixel art</a><a href=usecases/512.md>+</a></td><td id=case-341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um sprite com uma ferramenta própria</a><a href=usecases/341.md>+</a></td><td id=case-315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276><br>Ajustar arte gerada a uma grade de pixels limpa</a><a href=usecases/315.md>+</a></td></tr>
-<tr><td id=case-313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Decodificar efeitos sonoros a partir de sprites gerados</a><a href=usecases/313.md>+</a></td><td id=case-298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Girar recursos de pixel art gerados no Aseprite</a><a href=usecases/298.md>+</a></td><td id=case-261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar uma folha de sprites e som codificado juntos</a><a href=usecases/261.md>+</a></td></tr>
-<tr><td id=case-234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276><br>Recursos de pixel art para jogos</a><a href=usecases/234.md>+</a></td><td id=case-192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar pixel art alinhada à grade e mapas de normais</a><a href=usecases/192.md>+</a></td><td id=case-191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276><br>Gerar recursos gráficos para um jogo com Neon</a><a href=usecases/191.md>+</a></td></tr>
-<tr><td id=case-186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar pixel art em camadas e alinhar à grade</a><a href=usecases/186.md>+</a></td><td id=case-184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276><br>Criar animações em pixel art em uma só geração</a><a href=usecases/184.md>+</a></td><td id=case-183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar sequências de movimento para cinco personagens com um único prompt</a><a href=usecases/183.md>+</a></td></tr>
-<tr><td id=case-153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276><br>Testar pixel art com a mesma grade de referência</a><a href=usecases/153.md>+</a></td><td id=case-149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276><br>Comparar a mesma tarefa de pixel art neon</a><a href=usecases/149.md>+</a></td><td id=case-108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar uma biblioteca pública de experimentos de arte para jogos</a><a href=usecases/108.md>+</a></td></tr>
-<tr><td id=case-107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar pixel art, quadros de animação e layouts de três vistas</a><a href=usecases/107.md>+</a></td><td id=case-102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276><br>Preencher uma grade com modelos de voxels</a><a href=usecases/102.md>+</a></td><td id=case-89><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Desenhar um gato em pixel art sobre um esqueleto de animação</a><a href=usecases/89.md>+</a></td></tr>
-<tr><td id=case-88><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma ferramenta de sprites transparentes com uma imagem de referência</a><a href=usecases/88.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1561 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27910679aa.gif width=276>][g]<br>[Oito vistas numa folha][g]<br>[@Cayden970207](usecases/nb3-1561.md)
+
+</td><td id=case-1562 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[Atirador contra Nian][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
+
+</td><td id=case-1651 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[Vistas de um navio pirata][g]<br>[@realBreezyBee](usecases/nb3-1651.md)
+
+</td></tr>
+<tr><td id=case-1433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276>][g]<br>[Kit de loja submarina][g]<br>[@ulgerang](usecases/nb3-1433.md)
+
+</td><td id=case-1434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276>][g]<br>[Armas e retratos de Lletrabonk][g]<br>[@Filojoan](usecases/nb3-1434.md)
+
+</td><td id=case-1438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276>][g]<br>[Insetos do planeta dos jogos][g]<br>[@keremkilic5-eng](usecases/nb3-1438.md)
+
+</td></tr>
+<tr><td id=case-1450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276>][g]<br>[Dois ângulos do tiranossauro][g]<br>[@theaivice](usecases/nb3-1450.md)
+
+</td><td id=case-1452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276>][g]<br>[Quadros de impacto][g]<br>[@kevin&#95;t&#95;ngo](usecases/nb3-1452.md)
+
+</td><td id=case-1455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276>][g]<br>[Restauração dos sprites de Zeus][g]<br>[@egormerkushev](usecases/nb3-1455.md)
+
+</td></tr>
+<tr><td id=case-1456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276>][g]<br>[Peças do jogo de combinar][g]<br>[@anvik&#95;design](usecases/nb3-1456.md)
+
+</td><td id=case-1457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276>][g]<br>[Biblioteca de pixels empilhados][g]<br>[@oliviermichon](usecases/nb3-1457.md)
+
+</td><td id=case-1459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276>][g]<br>[Avatar de pixels em ação][g]<br>[@lucianlamp](usecases/nb3-1459.md)
+
+</td></tr>
+<tr><td id=case-1461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276>][g]<br>[Grade de batalha][g]<br>[@Inugami&#95;jyun](usecases/nb3-1461.md)
+
+</td><td id=case-1348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276>][g]<br>[Mãos em movimento no Godot][g]<br>[@mr&#95;mods&#95;yg](usecases/nb3-1348.md)
+
+</td><td id=case-1349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276>][g]<br>[Retratos de Bloomless][g]<br>[@masiegames](usecases/nb3-1349.md)
+
+</td></tr>
+<tr><td id=case-1351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276>][g]<br>[Quadros da espadachim][g]<br>[@TanLuAI](usecases/nb3-1351.md)
+
+</td><td id=case-1352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276>][g]<br>[Sprites de tropas][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1352.md)
+
+</td><td id=case-1355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276>][g]<br>[Navios para o tabuleiro][g]<br>[@calvincbzhang](usecases/nb3-1355.md)
+
+</td></tr>
+<tr><td id=case-1224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276>][g]<br>[Blocos de penhasco][g]<br>[@Cayden970207](usecases/nb3-1224.md)
+
+</td><td id=case-1225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276>][g]<br>[Alinhamento de pixels][g]<br>[@the0ryu](usecases/nb3-1225.md)
+
+</td><td id=case-1227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276>][g]<br>[Oito ângulos][g]<br>[@Garyumaru](usecases/nb3-1227.md)
+
+</td></tr>
+<tr><td id=case-1238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276>][g]<br>[Poses de Richa][g]<br>[@Qualityinfo](usecases/nb3-1238.md)
+
+</td><td id=case-1117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276>][g]<br>[Bonecos em quatro vistas][g]<br>[@evanpunk2077](usecases/nb3-1117.md)
+
+</td><td id=case-1126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276>][g]<br>[Restauração de sprites][g]<br>[@egormerkushev](usecases/nb3-1126.md)
+
+</td></tr>
+<tr><td id=case-1095>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276>][g]<br>[Caminhada de um personagem cyberpunk][g]<br>[@cayden970207](usecases/nb3-1095.md)
+
+</td><td id=case-1000>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276>][g]<br>[Marcha de costas][g]<br>[@CmUWe6Ayha7pSC0](usecases/nb3-1000.md)
+
+</td><td id=case-1001>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276>][g]<br>[Transferir pose][g]<br>[@gt&#95;eros](usecases/nb3-1001.md)
+
+</td></tr>
+<tr><td id=case-1002>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276>][g]<br>[Escala em 8 quadros][g]<br>[@VexSta7](usecases/nb3-1002.md)
+
+</td><td id=case-1003>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276>][g]<br>[Restaurar sprites][g]<br>[@seledka&#95;vodka](usecases/nb3-1003.md)
+
+</td><td id=case-879>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276>][g]<br>[Sprites em oito direções][g]<br>[@Cayden970207](usecases/nb3-879.md)
+
+</td></tr>
+<tr><td id=case-880>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276>][g]<br>[Falhas na corrida][g]<br>[@boldbug&#95;dev](usecases/nb3-880.md)
+
+</td><td id=case-881>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276>][g]<br>[Alinhamento no PolySprite][g]<br>[@VexSta7](usecases/nb3-881.md)
+
+</td><td id=case-882>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276>][g]<br>[Movimento do personagem][g]<br>[@kabakabakaba](usecases/nb3-882.md)
+
+</td></tr>
+<tr><td id=case-883>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276>][g]<br>[Retratos em pixels][g]<br>[@dannywayli](usecases/nb3-883.md)
+
+</td><td id=case-700>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276>][g]<br>[Lotes de sprites de NPC][g]<br>[@Cayden970207](usecases/nb3-700.md)
+
+</td><td id=case-536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276>][g]<br>[Alinhar os pés dos sprites e limpar as bordas alfa][g]<br>[@kajianAI](usecases/536.md)
+
+</td></tr>
+<tr><td id=case-537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276>][g]<br>[Testar o Nano Banana 3 com sprites de jogos][g]<br>[@JackWoth98](usecases/537.md)
+
+</td><td id=case-653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276>][g]<br>[Renderizar quatro sprites com guias de poses esqueléticas][g]<br>[@akakuma0219](usecases/653.md)
+
+</td><td id=case-646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276>][g]<br>[Animar um bulldog francês com sprites natalinos][g]<br>[@guillaumesimon](usecases/646.md)
+
+</td></tr>
+<tr><td id=case-645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276>][g]<br>[Testar quadros de animação com sprites do Gemini][g]<br>[@YOUKANSOSIKI](usecases/645.md)
+
+</td><td id=case-598>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276>][g]<br>[Animar uma pagoda em pixel art com um efeito de glitch em loop][g]<br>[@richellie27](usecases/598.md)
+
+</td><td id=case-541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276>][g]<br>[Criar uma animação da evolução com folhas de sprites][g]<br>[@pure&#95;chartist](usecases/541.md)
+
+</td></tr>
+<tr><td id=case-539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276>][g]<br>[Testar o alinhamento de 20 quadros de pixel art][g]<br>[@ogdouble&#95;d](usecases/539.md)
+
+</td><td id=case-538>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276>][g]<br>[Sincronizar 16 quadros de sprites com o áudio][g]<br>[@rikard&#95;io](usecases/538.md)
+
+</td><td id=case-514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276>][g]<br>[Sincronizar nove quadros de sprites com um espectrograma][g]<br>[@tetumemo](usecases/514.md)
+
+</td></tr>
+<tr><td id=case-512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276>][g]<br>[Mudar o visual de um ciclo de corrida em pixel art][g]<br>[@GrilliotTodd](usecases/512.md)
+
+</td><td id=case-341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276>][g]<br>[Animar um sprite com uma ferramenta própria][g]<br>[@BrentLynch](usecases/341.md)
+
+</td><td id=case-315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276>][g]<br>[Ajustar arte gerada a uma grade de pixels limpa][g]<br>[@gamebert0](usecases/315.md)
+
+</td></tr>
+<tr><td id=case-313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276>][g]<br>[Decodificar efeitos sonoros a partir de sprites gerados][g]<br>[@alexmichael](usecases/313.md)
+
+</td><td id=case-298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276>][g]<br>[Girar recursos de pixel art gerados no Aseprite][g]<br>[@artlantiko](usecases/298.md)
+
+</td><td id=case-261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276>][g]<br>[Gerar uma folha de sprites e som codificado juntos][g]<br>[@fofrAI](usecases/261.md)
+
+</td></tr>
+<tr><td id=case-234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276>][g]<br>[Recursos de pixel art para jogos][g]<br>[@aramh4ck](usecases/234.md)
+
+</td><td id=case-192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[Gerar pixel art alinhada à grade e mapas de normais][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td id=case-191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276>][g]<br>[Gerar recursos gráficos para um jogo com Neon][g]<br>[@LyalinDotCom](usecases/191.md)
+
+</td></tr>
+<tr><td id=case-186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276>][g]<br>[Criar pixel art em camadas e alinhar à grade][g]<br>[@aiiii498](usecases/186.md)
+
+</td><td id=case-184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276>][g]<br>[Criar animações em pixel art em uma só geração][g]<br>[@MozeTech](usecases/184.md)
+
+</td><td id=case-183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276>][g]<br>[Gerar sequências de movimento para cinco personagens com um único prompt][g]<br>[@solotop999](usecases/183.md)
+
+</td></tr>
+<tr><td id=case-153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276>][g]<br>[Testar pixel art com a mesma grade de referência][g]<br>[@Angaisb&#95;](usecases/153.md)
+
+</td><td id=case-149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276>][g]<br>[Comparar a mesma tarefa de pixel art neon][g]<br>[@blueemi99](usecases/149.md)
+
+</td><td id=case-108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276>][g]<br>[Explorar uma biblioteca pública de experimentos de arte para jogos][g]<br>[@photonstorm](usecases/108.md)
+
+</td></tr>
+<tr><td id=case-107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276>][g]<br>[Testar pixel art, quadros de animação e layouts de três vistas][g]<br>[@nayuengin](usecases/107.md)
+
+</td><td id=case-102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276>][g]<br>[Preencher uma grade com modelos de voxels][g]<br>[@Angaisb&#95;](usecases/102.md)
+
+</td><td id=case-89>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]<br>[Desenhar um gato em pixel art sobre um esqueleto de animação][g]<br>[@gtanczyk](usecases/89.md)
+
+</td></tr>
+<tr><td id=case-88>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[Criar uma ferramenta de sprites transparentes com uma imagem de referência][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -338,24 +1883,258 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Jogos que você pode jogar
 
 <table><tbody valign=top>
-<tr><td id=case-1435 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276><br>Romance visual do sol oculto</a><a href=usecases/nb3-1435.md>+</a></td><td id=case-1436 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276><br>Resgate do repolho no Unity</a><a href=usecases/nb3-1436.md>+</a></td><td id=case-1451 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Guardiões da lanterna</a><a href=usecases/nb3-1451.md>+</a></td></tr>
-<tr><td id=case-1453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trenó sob o céu de 360°</a><a href=usecases/nb3-1453.md>+</a></td><td id=case-1460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Vila de pixels explorável</a><a href=usecases/nb3-1460.md>+</a></td><td id=case-1335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276><br>Enigmas de Natal no repositório</a><a href=usecases/nb3-1335.md>+</a></td></tr>
-<tr><td id=case-1353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Escritório pixelado explorável</a><a href=usecases/nb3-1353.md>+</a></td><td id=case-1228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Salto do robô</a><a href=usecases/nb3-1228.md>+</a></td><td id=case-1229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sombras com gestos</a><a href=usecases/nb3-1229.md>+</a></td></tr>
-<tr><td id=case-1230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>O corredor</a><a href=usecases/nb3-1230.md>+</a></td><td id=case-1231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passeio pelo ukiyo-e</a><a href=usecases/nb3-1231.md>+</a></td><td id=case-1232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Troca de estilo no ar</a><a href=usecases/nb3-1232.md>+</a></td></tr>
-<tr><td id=case-1233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passos de um shiba</a><a href=usecases/nb3-1233.md>+</a></td><td id=case-1234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mapas de Neon Order</a><a href=usecases/nb3-1234.md>+</a></td><td id=case-1239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276><br>Expressões na estalagem</a><a href=usecases/nb3-1239.md>+</a></td></tr>
-<tr><td id=case-1119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>MIU em duas telas</a><a href=usecases/nb3-1119.md>+</a></td><td id=case-1120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerador de jogos laterais</a><a href=usecases/nb3-1120.md>+</a></td><td id=case-1121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Novela visual de cálculo</a><a href=usecases/nb3-1121.md>+</a></td></tr>
-<tr><td id=case-1122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arena de pelicanos</a><a href=usecases/nb3-1122.md>+</a></td><td id=case-1125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Jogo 2D multiplataforma</a><a href=usecases/nb3-1125.md>+</a></td><td id=case-1096><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276><br>Avião de papel sobre os Andes</a><a href=usecases/nb3-1096.md>+</a></td></tr>
-<tr><td id=case-996><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mapa jogável</a><a href=usecases/nb3-996.md>+</a></td><td id=case-997><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luta lateral</a><a href=usecases/nb3-997.md>+</a></td><td id=case-884><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Exploração em 360°</a><a href=usecases/nb3-884.md>+</a></td></tr>
-<tr><td id=case-885><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276><br>Jogo de colorir</a><a href=usecases/nb3-885.md>+</a></td><td id=case-886><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Objetos escondidos</a><a href=usecases/nb3-886.md>+</a></td><td id=case-813><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passeio por Quioto</a><a href=usecases/nb3-813.md>+</a></td></tr>
-<tr><td id=case-696><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Jogo lateral em seis camadas</a><a href=usecases/nb3-696.md>+</a></td><td id=case-740><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seis jogos verticais</a><a href=usecases/nb3-740.md>+</a></td><td id=case-799><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fazenda jogável</a><a href=usecases/nb3-799.md>+</a></td></tr>
-<tr><td id=case-647><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de rolagem lateral com camadas de profundidade</a><a href=usecases/647.md>+</a></td><td id=case-615><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma cena gerada em recursos 3D</a><a href=usecases/615.md>+</a></td><td id=case-614><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar sete níveis jogáveis de estratégia no navegador</a><a href=usecases/614.md>+</a></td></tr>
-<tr><td id=case-545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um RPG 2D com arte gerada</a><a href=usecases/545.md>+</a></td><td id=case-544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma aventura de apontar e clicar com recursos de cena</a><a href=usecases/544.md>+</a></td><td id=case-543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma mesa em um campo jogável de minigolfe</a><a href=usecases/543.md>+</a></td></tr>
-<tr><td id=case-534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de ação em pixel art com o Google Flow</a><a href=usecases/534.md>+</a></td><td id=case-533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de arcade ambientado em um hospital com recursos gerados</a><a href=usecases/533.md>+</a></td><td id=case-513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um minijogo com uma folha de sprites do personagem</a><a href=usecases/513.md>+</a></td></tr>
-<tr><td id=case-503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de arena em pixel art a partir de imagens</a><a href=usecases/503.md>+</a></td><td id=case-410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar um metroidvania 2.5D com artes geradas</a><a href=usecases/410.md>+</a></td><td id=case-408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de skate com treze imagens geradas</a><a href=usecases/408.md>+</a></td></tr>
-<tr><td id=case-349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um protótipo de jogo de tiro com rolagem lateral em Paris</a><a href=usecases/349.md>+</a></td><td id=case-338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um RPG de navegador a partir de uma imagem conceitual</a><a href=usecases/338.md>+</a></td><td id=case-331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar a imagem de um mundo gerado em jogo jogável</a><a href=usecases/331.md>+</a></td></tr>
-<tr><td id=case-326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar um jogo retrô de estratégia em tempo real no deserto</a><a href=usecases/326.md>+</a></td><td id=case-295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar um combate jogável contra um chefe samurai</a><a href=usecases/295.md>+</a></td><td id=case-277><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Combinar Spawn e Nano Banana para criar um jogo indie</a><a href=usecases/277.md>+</a></td></tr>
-<tr><td id=case-270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma cena ilustrada em um protótipo 3D jogável</a><a href=usecases/270.md>+</a></td><td id=case-227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um protótipo jogável no Antigravity</a><a href=usecases/227.md>+</a></td><td id=case-182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um jogo de masmorras para navegador com gráficos gerados</a><a href=usecases/182.md>+</a></td></tr>
-<tr><td id=case-105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276><br>Criar o protótipo do jogo Cyber Steel</a><a href=usecases/105.md>+</a></td><td id=case-90><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar um jogo jogável a partir de uma imagem</a><a href=usecases/90.md>+</a></td><td></td></tr>
+<tr><td id=case-1565 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>][g]<br>[Diferenças na democracia][g]<br>[@mattsue1003](usecases/nb3-1565.md)
+
+</td><td id=case-1566 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e1912b7244.jpg width=276>][g]<br>[Quatro balões numa ilha grega][g]<br>[@detherionx](usecases/nb3-1566.md)
+
+</td><td id=case-1567 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>][g]<br>[Duelo na arena vulcânica][g]<br>[@Py14aK](usecases/nb3-1567.md)
+
+</td></tr>
+<tr><td id=case-1592>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[Protótipo de jogo retrô][g]<br>[@geniusendy](usecases/nb3-1592.md)
+
+</td><td id=case-1615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[PlopTown no Godot][g]<br>[@indrazm](usecases/nb3-1615.md)
+
+</td><td id=case-1435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276>][g]<br>[Romance visual do sol oculto][g]<br>[@anpesetskaya](usecases/nb3-1435.md)
+
+</td></tr>
+<tr><td id=case-1436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>][g]<br>[Resgate do repolho no Unity][g]<br>[@mariadatlova8-glitch](usecases/nb3-1436.md)
+
+</td><td id=case-1451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]<br>[Guardiões da lanterna][g]<br>[@zyinghai](usecases/nb3-1451.md)
+
+</td><td id=case-1453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]<br>[Trenó sob o céu de 360°][g]<br>[@Atlas3DAI](usecases/nb3-1453.md)
+
+</td></tr>
+<tr><td id=case-1460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]<br>[Vila de pixels explorável][g]<br>[@That1AiGuy](usecases/nb3-1460.md)
+
+</td><td id=case-1335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276>][g]<br>[Enigmas de Natal no repositório][g]<br>[@CharlyCastrejon](usecases/nb3-1335.md)
+
+</td><td id=case-1353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]<br>[Escritório pixelado explorável][g]<br>[@evanpunk2077](usecases/nb3-1353.md)
+
+</td></tr>
+<tr><td id=case-1228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]<br>[Salto do robô][g]<br>[@lnbnghng1827351](usecases/nb3-1228.md)
+
+</td><td id=case-1229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]<br>[Sombras com gestos][g]<br>[@soloplayer&#95;lee](usecases/nb3-1229.md)
+
+</td><td id=case-1230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]<br>[O corredor][g]<br>[@joeychilson](usecases/nb3-1230.md)
+
+</td></tr>
+<tr><td id=case-1231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]<br>[Passeio pelo ukiyo-e][g]<br>[@ohmygameai](usecases/nb3-1231.md)
+
+</td><td id=case-1232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]<br>[Troca de estilo no ar][g]<br>[@sunset&#95;evm](usecases/nb3-1232.md)
+
+</td><td id=case-1233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]<br>[Passos de um shiba][g]<br>[@NotInYourFeed](usecases/nb3-1233.md)
+
+</td></tr>
+<tr><td id=case-1234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]<br>[Mapas de Neon Order][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1234.md)
+
+</td><td id=case-1239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276>][g]<br>[Expressões na estalagem][g]<br>[@byronzen](usecases/nb3-1239.md)
+
+</td><td id=case-1119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]<br>[MIU em duas telas][g]<br>[@Delroy715](usecases/nb3-1119.md)
+
+</td></tr>
+<tr><td id=case-1120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]<br>[Gerador de jogos laterais][g]<br>[@KenTheRogers](usecases/nb3-1120.md)
+
+</td><td id=case-1121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]<br>[Novela visual de cálculo][g]<br>[@AlexTanbz](usecases/nb3-1121.md)
+
+</td><td id=case-1122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]<br>[Arena de pelicanos][g]<br>[@zhkepq](usecases/nb3-1122.md)
+
+</td></tr>
+<tr><td id=case-1125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]<br>[Jogo 2D multiplataforma][g]<br>[@Pumpnasterr](usecases/nb3-1125.md)
+
+</td><td id=case-1096>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276>][g]<br>[Avião de papel sobre os Andes][g]<br>[@dbanegasl](usecases/nb3-1096.md)
+
+</td><td id=case-996>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]<br>[Mapa jogável][g]<br>[@lucianlamp](usecases/nb3-996.md)
+
+</td></tr>
+<tr><td id=case-997>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]<br>[Luta lateral][g]<br>[@aiiii498](usecases/nb3-997.md)
+
+</td><td id=case-884>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]<br>[Exploração em 360°][g]<br>[@soyukke&#95;game](usecases/nb3-884.md)
+
+</td><td id=case-885>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276>][g]<br>[Jogo de colorir][g]<br>[@antonyaigc](usecases/nb3-885.md)
+
+</td></tr>
+<tr><td id=case-886>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]<br>[Objetos escondidos][g]<br>[@aollivier82](usecases/nb3-886.md)
+
+</td><td id=case-813>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]<br>[Passeio por Quioto][g]<br>[@adayer&#95;](usecases/nb3-813.md)
+
+</td><td id=case-696>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]<br>[Jogo lateral em seis camadas][g]<br>[@UT&#95;Codex](usecases/nb3-696.md)
+
+</td></tr>
+<tr><td id=case-740>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]<br>[Seis jogos verticais][g]<br>[@rckprtr](usecases/nb3-740.md)
+
+</td><td id=case-799>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]<br>[Fazenda jogável][g]<br>[@0xBakeer](usecases/nb3-799.md)
+
+</td><td id=case-647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]<br>[Criar um jogo de rolagem lateral com camadas de profundidade][g]<br>[@xiangjun666&#95;](usecases/647.md)
+
+</td></tr>
+<tr><td id=case-615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]<br>[Transformar uma cena gerada em recursos 3D][g]<br>[@kevin&#95;t&#95;ngo](usecases/615.md)
+
+</td><td id=case-614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]<br>[Criar sete níveis jogáveis de estratégia no navegador][g]<br>[@bofindsdaily](usecases/614.md)
+
+</td><td id=case-545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]<br>[Criar um RPG 2D com arte gerada][g]<br>[@21stSellout](usecases/545.md)
+
+</td></tr>
+<tr><td id=case-544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]<br>[Criar uma aventura de apontar e clicar com recursos de cena][g]<br>[@dangeislerjr](usecases/544.md)
+
+</td><td id=case-543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]<br>[Transformar uma mesa em um campo jogável de minigolfe][g]<br>[@ishuagra02](usecases/543.md)
+
+</td><td id=case-534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]<br>[Criar um jogo de ação em pixel art com o Google Flow][g]<br>[@arito&#95;si](usecases/534.md)
+
+</td></tr>
+<tr><td id=case-533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]<br>[Criar um jogo de arcade ambientado em um hospital com recursos gerados][g]<br>[@luccacerf](usecases/533.md)
+
+</td><td id=case-513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]<br>[Criar um minijogo com uma folha de sprites do personagem][g]<br>[@That1AiGuy](usecases/513.md)
+
+</td><td id=case-503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]<br>[Criar um jogo de arena em pixel art a partir de imagens][g]<br>[@kevin&#95;t&#95;ngo](usecases/503.md)
+
+</td></tr>
+<tr><td id=case-410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]<br>[Prototipar um metroidvania 2.5D com artes geradas][g]<br>[@OmniStormGaming](usecases/410.md)
+
+</td><td id=case-408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]<br>[Criar um jogo de skate com treze imagens geradas][g]<br>[@scottcents](usecases/408.md)
+
+</td><td id=case-349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]<br>[Criar um protótipo de jogo de tiro com rolagem lateral em Paris][g]<br>[@rnaud](usecases/349.md)
+
+</td></tr>
+<tr><td id=case-338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]<br>[Criar um RPG de navegador a partir de uma imagem conceitual][g]<br>[@NotInYourFeed](usecases/338.md)
+
+</td><td id=case-331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]<br>[Transformar a imagem de um mundo gerado em jogo jogável][g]<br>[@Aygramm&#95;](usecases/331.md)
+
+</td><td id=case-326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]<br>[Prototipar um jogo retrô de estratégia em tempo real no deserto][g]<br>[@akartit](usecases/326.md)
+
+</td></tr>
+<tr><td id=case-295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]<br>[Prototipar um combate jogável contra um chefe samurai][g]<br>[@21stSellout](usecases/295.md)
+
+</td><td id=case-277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]<br>[Combinar Spawn e Nano Banana para criar um jogo indie][g]<br>[@Pumpnasterr](usecases/277.md)
+
+</td><td id=case-270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]<br>[Transformar uma cena ilustrada em um protótipo 3D jogável][g]<br>[@&#95;yatharthg](usecases/270.md)
+
+</td></tr>
+<tr><td id=case-227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]<br>[Criar um protótipo jogável no Antigravity][g]<br>[@ai&#95;for&#95;success](usecases/227.md)
+
+</td><td id=case-182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Criar um jogo de masmorras para navegador com gráficos gerados][g]<br>[@akokoi1](usecases/182.md)
+
+</td><td id=case-105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>][g]<br>[Criar o protótipo do jogo Cyber Steel][g]<br>[@LyalinDotCom](usecases/105.md)
+
+</td></tr>
+<tr><td id=case-90>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]<br>[Prototipar um jogo jogável a partir de uma imagem][g]<br>[@henrik&#95;gombos](usecases/90.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -363,24 +2142,240 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Cenários e outros recursos de jogos
 
 <table><tbody valign=top>
-<tr><td id=case-1437 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276><br>Rua isométrica em nove blocos</a><a href=usecases/nb3-1437.md>+</a></td><td id=case-1454 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276><br>Conceito de mergulho</a><a href=usecases/nb3-1454.md>+</a></td><td id=case-1458 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Abertura do jogo de cartas</a><a href=usecases/nb3-1458.md>+</a></td></tr>
-<tr><td id=case-1462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rua de pixels mais nítida</a><a href=usecases/nb3-1462.md>+</a></td><td id=case-1350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trilha da raposa em quatro planos</a><a href=usecases/nb3-1350.md>+</a></td><td id=case-1354><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Interface e texturas de Oathrend</a><a href=usecases/nb3-1354.md>+</a></td></tr>
-<tr><td id=case-1226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bar de discos</a><a href=usecases/nb3-1226.md>+</a></td><td id=case-1235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cenários de terror</a><a href=usecases/nb3-1235.md>+</a></td><td id=case-1236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276><br>Referências realistas</a><a href=usecases/nb3-1236.md>+</a></td></tr>
-<tr><td id=case-1237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276><br>Três climas da vila</a><a href=usecases/nb3-1237.md>+</a></td><td id=case-1240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276><br>Selo de cera</a><a href=usecases/nb3-1240.md>+</a></td><td id=case-1118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276><br>Vila de 48 peças</a><a href=usecases/nb3-1118.md>+</a></td></tr>
-<tr><td id=case-1123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276><br>Pista de montanha</a><a href=usecases/nb3-1123.md>+</a></td><td id=case-1124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cenário de papel</a><a href=usecases/nb3-1124.md>+</a></td><td id=case-1177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Carro em quatro vistas</a><a href=usecases/nb3-1177.md>+</a></td></tr>
-<tr><td id=case-1190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276><br>Cenários de kart</a><a href=usecases/nb3-1190.md>+</a></td><td id=case-1196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276><br>Cenários de fortalezas</a><a href=usecases/nb3-1196.md>+</a></td><td id=case-1198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276><br>Redesenho da interface</a><a href=usecases/nb3-1198.md>+</a></td></tr>
-<tr><td id=case-1099><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276><br>Cenários e retrato de Embervale</a><a href=usecases/nb3-1099.md>+</a></td><td id=case-998><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Colisões em pixels</a><a href=usecases/nb3-998.md>+</a></td><td id=case-999><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Andar pela foto</a><a href=usecases/nb3-999.md>+</a></td></tr>
-<tr><td id=case-1004><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276><br>Retratos de líderes</a><a href=usecases/nb3-1004.md>+</a></td><td id=case-1005><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276><br>Arte conceitual</a><a href=usecases/nb3-1005.md>+</a></td><td id=case-1006><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276><br>Visual de beisebol</a><a href=usecases/nb3-1006.md>+</a></td></tr>
-<tr><td id=case-1007><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276><br>Cenários por texto</a><a href=usecases/nb3-1007.md>+</a></td><td id=case-887><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profundidade na batalha</a><a href=usecases/nb3-887.md>+</a></td><td id=case-888><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lanterna na sala</a><a href=usecases/nb3-888.md>+</a></td></tr>
-<tr><td id=case-889><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz atrás das colunas</a><a href=usecases/nb3-889.md>+</a></td><td id=case-890><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprites de fantasia</a><a href=usecases/nb3-890.md>+</a></td><td id=case-891><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Da arte ao 3D</a><a href=usecases/nb3-891.md>+</a></td></tr>
-<tr><td id=case-892><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276><br>Cabra para jogo</a><a href=usecases/nb3-892.md>+</a></td><td id=case-894><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cenário em camadas</a><a href=usecases/nb3-894.md>+</a></td><td id=case-754><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276><br>Mapas de pixels</a><a href=usecases/nb3-754.md>+</a></td></tr>
-<tr><td id=case-660><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Integrar NPCs animados a uma cena de jogo</a><a href=usecases/660.md>+</a></td><td id=case-376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Substituir o cenário provisório no Godot por camadas alinhadas</a><a href=usecases/376.md>+</a></td><td id=case-720><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Monstro no Spine</a><a href=usecases/nb3-720.md>+</a></td></tr>
-<tr><td id=case-649><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Converter marcadores de articulação pintados em poses no Roblox</a><a href=usecases/649.md>+</a></td><td id=case-540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276><br>Transformar uma ficha de personagem em recursos de jogo</a><a href=usecases/540.md>+</a></td><td id=case-535><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Desenhar a solução de um labirinto no mapa do jogo</a><a href=usecases/535.md>+</a></td></tr>
-<tr><td id=case-464><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renderizar cercas e vegetação procedurais</a><a href=usecases/464.md>+</a></td><td id=case-395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276><br>Criar um cenário para um jogo de aventura point and click</a><a href=usecases/395.md>+</a></td><td id=case-352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276><br>Separar uma tela de jogo em seis camadas</a><a href=usecases/352.md>+</a></td></tr>
-<tr><td id=case-333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma lagoa navegável a partir de arte conceitual</a><a href=usecases/333.md>+</a></td><td id=case-296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma ilustração em cenário de jogo em camadas</a><a href=usecases/296.md>+</a></td><td id=case-288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276><br>Gerar recursos de jogos e ajustar suas dimensões</a><a href=usecases/288.md>+</a></td></tr>
-<tr><td id=case-194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276><br>Preparar imagens para modelagem 3D no Tripo</a><a href=usecases/194.md>+</a></td><td id=case-188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276><br>Criar logotipos vetoriais e recursos 2D com Savi no Spawn</a><a href=usecases/188.md>+</a></td><td id=case-110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar recursos para jogos no Google Antigravity</a><a href=usecases/110.md>+</a></td></tr>
-<tr><td id=case-93><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Enviar quatro vistas de um personagem ao Tripo Multiview</a><a href=usecases/93.md>+</a></td><td id=case-92><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276><br>Converter desenhos gerados em três vistas em um modelo no Tripo</a><a href=usecases/92.md>+</a></td><td id=case-45><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276><br>Preservar o estilo da ilustração em uma ficha de três vistas</a><a href=usecases/45.md>+</a></td></tr>
-<tr><td id=case-6><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276><br>Transformar um marcador de mapa em um monumento isométrico</a><a href=usecases/6.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1563 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06ff9bf86c.jpg width=276>][g]<br>[Festa no mapa hexagonal][g]<br>[@luyuan-cpp](usecases/nb3-1563.md)
+
+</td><td id=case-1564 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e3c74e00d.jpg width=276>][g]<br>[Telas de carga de Steelwake][g]<br>[@fairy-pitta](usecases/nb3-1564.md)
+
+</td><td id=case-1437 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>][g]<br>[Rua isométrica em nove blocos][g]<br>[@cayden970207](usecases/nb3-1437.md)
+
+</td></tr>
+<tr><td id=case-1454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276>][g]<br>[Conceito de mergulho][g]<br>[@jasteinerman](usecases/nb3-1454.md)
+
+</td><td id=case-1458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]<br>[Abertura do jogo de cartas][g]<br>[@gf&#95;t97](usecases/nb3-1458.md)
+
+</td><td id=case-1462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]<br>[Rua de pixels mais nítida][g]<br>[@eliza&#95;huang](usecases/nb3-1462.md)
+
+</td></tr>
+<tr><td id=case-1350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]<br>[Trilha da raposa em quatro planos][g]<br>[@achabuild](usecases/nb3-1350.md)
+
+</td><td id=case-1354>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]<br>[Interface e texturas de Oathrend][g]<br>[@wlgns5388](usecases/nb3-1354.md)
+
+</td><td id=case-1226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]<br>[Bar de discos][g]<br>[@Cayden970207](usecases/nb3-1226.md)
+
+</td></tr>
+<tr><td id=case-1235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]<br>[Cenários de terror][g]<br>[@pepper0man](usecases/nb3-1235.md)
+
+</td><td id=case-1236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276>][g]<br>[Referências realistas][g]<br>[@adarshmotion](usecases/nb3-1236.md)
+
+</td><td id=case-1237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>][g]<br>[Três climas da vila][g]<br>[@littlelilis](usecases/nb3-1237.md)
+
+</td></tr>
+<tr><td id=case-1240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276>][g]<br>[Selo de cera][g]<br>[@sculptuscode](usecases/nb3-1240.md)
+
+</td><td id=case-1118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>][g]<br>[Vila de 48 peças][g]<br>[@littlelilis](usecases/nb3-1118.md)
+
+</td><td id=case-1123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>][g]<br>[Pista de montanha][g]<br>[@mertcobanov](usecases/nb3-1123.md)
+
+</td></tr>
+<tr><td id=case-1124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]<br>[Cenário de papel][g]<br>[@fsm&#95;shimizu](usecases/nb3-1124.md)
+
+</td><td id=case-1177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]<br>[Carro em quatro vistas][g]<br>[@agusegui](usecases/nb3-1177.md)
+
+</td><td id=case-1190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>][g]<br>[Cenários de kart][g]<br>[@rootsglasssupplyco](usecases/nb3-1190.md)
+
+</td></tr>
+<tr><td id=case-1196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>][g]<br>[Cenários de fortalezas][g]<br>[@JustinCarmony](usecases/nb3-1196.md)
+
+</td><td id=case-1198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276>][g]<br>[Redesenho da interface][g]<br>[@SoCal-AI-Labs](usecases/nb3-1198.md)
+
+</td><td id=case-1099>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276>][g]<br>[Cenários e retrato de Embervale][g]<br>[@amongusDoes](usecases/nb3-1099.md)
+
+</td></tr>
+<tr><td id=case-998>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]<br>[Colisões em pixels][g]<br>[@Cayden970207](usecases/nb3-998.md)
+
+</td><td id=case-999>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]<br>[Andar pela foto][g]<br>[@soidasoidakenvx](usecases/nb3-999.md)
+
+</td><td id=case-1004>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276>][g]<br>[Retratos de líderes][g]<br>[@NickEMoran](usecases/nb3-1004.md)
+
+</td></tr>
+<tr><td id=case-1005>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276>][g]<br>[Arte conceitual][g]<br>[@orcdev](usecases/nb3-1005.md)
+
+</td><td id=case-1006>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>][g]<br>[Visual de beisebol][g]<br>[@PinstripeDerek](usecases/nb3-1006.md)
+
+</td><td id=case-1007>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276>][g]<br>[Cenários por texto][g]<br>[@ShinChven](usecases/nb3-1007.md)
+
+</td></tr>
+<tr><td id=case-887>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]<br>[Profundidade na batalha][g]<br>[@DangoRin](usecases/nb3-887.md)
+
+</td><td id=case-888>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]<br>[Lanterna na sala][g]<br>[@ottershrine](usecases/nb3-888.md)
+
+</td><td id=case-889>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]<br>[Luz atrás das colunas][g]<br>[@ottershrine](usecases/nb3-889.md)
+
+</td></tr>
+<tr><td id=case-890>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]<br>[Sprites de fantasia][g]<br>[@Cayden970207](usecases/nb3-890.md)
+
+</td><td id=case-891>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]<br>[Da arte ao 3D][g]<br>[@szounft](usecases/nb3-891.md)
+
+</td><td id=case-892>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276>][g]<br>[Cabra para jogo][g]<br>[@gt&#95;eros](usecases/nb3-892.md)
+
+</td></tr>
+<tr><td id=case-894>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]<br>[Cenário em camadas][g]<br>[@artlantiko](usecases/nb3-894.md)
+
+</td><td id=case-754>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>][g]<br>[Mapas de pixels][g]<br>[@bhogames](usecases/nb3-754.md)
+
+</td><td id=case-660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]<br>[Integrar NPCs animados a uma cena de jogo][g]<br>[@Cayden970207](usecases/660.md)
+
+</td></tr>
+<tr><td id=case-376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]<br>[Substituir o cenário provisório no Godot por camadas alinhadas][g]<br>[@HospitalityMack](usecases/376.md)
+
+</td><td id=case-720>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]<br>[Monstro no Spine][g]<br>[@solvenode&#95;games](usecases/nb3-720.md)
+
+</td><td id=case-649>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]<br>[Converter marcadores de articulação pintados em poses no Roblox][g]<br>[@YorusDevs](usecases/649.md)
+
+</td></tr>
+<tr><td id=case-540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276>][g]<br>[Transformar uma ficha de personagem em recursos de jogo][g]<br>[@rhizanthemum](usecases/540.md)
+
+</td><td id=case-535>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]<br>[Desenhar a solução de um labirinto no mapa do jogo][g]<br>[@KanaWorks&#95;AI](usecases/535.md)
+
+</td><td id=case-464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]<br>[Renderizar cercas e vegetação procedurais][g]<br>[@JungleSilicon](usecases/464.md)
+
+</td></tr>
+<tr><td id=case-395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>][g]<br>[Criar um cenário para um jogo de aventura point and click][g]<br>[@javilopen](usecases/395.md)
+
+</td><td id=case-352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>][g]<br>[Separar uma tela de jogo em seis camadas][g]<br>[@t&#95;skjp](usecases/352.md)
+
+</td><td id=case-333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]<br>[Criar uma lagoa navegável a partir de arte conceitual][g]<br>[@morsenxxx](usecases/333.md)
+
+</td></tr>
+<tr><td id=case-296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]<br>[Transformar uma ilustração em cenário de jogo em camadas][g]<br>[@toorigin](usecases/296.md)
+
+</td><td id=case-288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276>][g]<br>[Gerar recursos de jogos e ajustar suas dimensões][g]<br>[@Fushimirio](usecases/288.md)
+
+</td><td id=case-194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276>][g]<br>[Preparar imagens para modelagem 3D no Tripo][g]<br>[@LidaMidorin](usecases/194.md)
+
+</td></tr>
+<tr><td id=case-188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>][g]<br>[Criar logotipos vetoriais e recursos 2D com Savi no Spawn][g]<br>[@spawn](usecases/188.md)
+
+</td><td id=case-110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]<br>[Criar recursos para jogos no Google Antigravity][g]<br>[@kevinhou22](usecases/110.md)
+
+</td><td id=case-93>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]<br>[Enviar quatro vistas de um personagem ao Tripo Multiview][g]<br>[@OdinLovis](usecases/93.md)
+
+</td></tr>
+<tr><td id=case-92>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276>][g]<br>[Converter desenhos gerados em três vistas em um modelo no Tripo][g]<br>[@de&#95;nier&#95;ai](usecases/92.md)
+
+</td><td id=case-45>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276>][g]<br>[Preservar o estilo da ilustração em uma ficha de três vistas][g]<br>[@npressoworks](usecases/45.md)
+
+</td><td id=case-6>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276>][g]<br>[Transformar um marcador de mapa em um monumento isométrico][g]<br>[@tetumemo](usecases/6.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -388,63 +2383,600 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 ### 🧊 Texturas 3D e Blender
 
 <table><tbody valign=top>
-<tr><td id=case-1463 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276><br>Superfícies PBR pintadas</a><a href=usecases/nb3-1463.md>+</a></td><td id=case-1464 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Textura na malha do Tripo</a><a href=usecases/nb3-1464.md>+</a></td><td id=case-1465 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dentro de Quioto com neve</a><a href=usecases/nb3-1465.md>+</a></td></tr>
-<tr><td id=case-1466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animação por passes de render</a><a href=usecases/nb3-1466.md>+</a></td><td id=case-1467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Do retrato ao modelo Tripo</a><a href=usecases/nb3-1467.md>+</a></td><td id=case-1468><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Do Blender ao primeiro quadro</a><a href=usecases/nb3-1468.md>+</a></td></tr>
-<tr><td id=case-1470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276><br>Reconstrução do escritório</a><a href=usecases/nb3-1470.md>+</a></td><td id=case-1356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Olhos para VRM</a><a href=usecases/nb3-1356.md>+</a></td><td id=case-1357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>De vistas ao Blender</a><a href=usecases/nb3-1357.md>+</a></td></tr>
-<tr><td id=case-1358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276><br>Prédios com cinco imagens</a><a href=usecases/nb3-1358.md>+</a></td><td id=case-1359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dos blocos à cidade</a><a href=usecases/nb3-1359.md>+</a></td><td id=case-1360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276><br>Quarto na Unreal</a><a href=usecases/nb3-1360.md>+</a></td></tr>
-<tr><td id=case-1361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Um penteado, três vistas</a><a href=usecases/nb3-1361.md>+</a></td><td id=case-1362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cabeça em tons de cinza</a><a href=usecases/nb3-1362.md>+</a></td><td id=case-1363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276><br>Vistas de carros para CAD</a><a href=usecases/nb3-1363.md>+</a></td></tr>
-<tr><td id=case-1364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276><br>Divisão de peças</a><a href=usecases/nb3-1364.md>+</a></td><td id=case-1367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Máscaras para Cryptomatte</a><a href=usecases/nb3-1367.md>+</a></td><td id=case-1241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276><br>Texturas no Blender</a><a href=usecases/nb3-1241.md>+</a></td></tr>
-<tr><td id=case-1242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276><br>Reconstrução com três fotos</a><a href=usecases/nb3-1242.md>+</a></td><td id=case-1243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cabeça de argila</a><a href=usecases/nb3-1243.md>+</a></td><td id=case-1244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276><br>Cozinha em WebXR</a><a href=usecases/nb3-1244.md>+</a></td></tr>
-<tr><td id=case-1245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276><br>Textura de bordo</a><a href=usecases/nb3-1245.md>+</a></td><td id=case-1127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturas em quatro vistas</a><a href=usecases/nb3-1127.md>+</a></td><td id=case-1128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaxe cósmica</a><a href=usecases/nb3-1128.md>+</a></td></tr>
-<tr><td id=case-1129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tela do Unreal</a><a href=usecases/nb3-1129.md>+</a></td><td id=case-1178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276><br>Mapas noturnos alinhados</a><a href=usecases/nb3-1178.md>+</a></td><td id=case-1191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276><br>Cabana de inverno em RV</a><a href=usecases/nb3-1191.md>+</a></td></tr>
-<tr><td id=case-1203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276><br>De quatro vistas ao rig</a><a href=usecases/nb3-1203.md>+</a></td><td id=case-1098><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276><br>Mapas de terracota para miniaturas no Blender</a><a href=usecases/nb3-1098.md>+</a></td><td id=case-1008><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Referência 3D</a><a href=usecases/nb3-1008.md>+</a></td></tr>
-<tr><td id=case-1009><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alinhar cabelo</a><a href=usecases/nb3-1009.md>+</a></td><td id=case-1010><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturas subaquáticas</a><a href=usecases/nb3-1010.md>+</a></td><td id=case-1011><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alsácia ao entardecer</a><a href=usecases/nb3-1011.md>+</a></td></tr>
-<tr><td id=case-1012><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pose T em três vistas</a><a href=usecases/nb3-1012.md>+</a></td><td id=case-1013><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beco no Blender</a><a href=usecases/nb3-1013.md>+</a></td><td id=case-1014><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mundo na mala</a><a href=usecases/nb3-1014.md>+</a></td></tr>
-<tr><td id=case-1016><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sala em seis fotos</a><a href=usecases/nb3-1016.md>+</a></td><td id=case-1017><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276><br>Materiais da floresta</a><a href=usecases/nb3-1017.md>+</a></td><td id=case-1018><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276><br>Da arte ao objeto</a><a href=usecases/nb3-1018.md>+</a></td></tr>
-<tr><td id=case-1019><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276><br>Completar outra vista</a><a href=usecases/nb3-1019.md>+</a></td><td id=case-857><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz antes do render</a><a href=usecases/nb3-857.md>+</a></td><td id=case-869><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Papel de parede pop-up</a><a href=usecases/nb3-869.md>+</a></td></tr>
-<tr><td id=case-870><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Três mapas de um desenho</a><a href=usecases/nb3-870.md>+</a></td><td id=case-871><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Projeção noturna</a><a href=usecases/nb3-871.md>+</a></td><td id=case-872><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Limites de profundidade</a><a href=usecases/nb3-872.md>+</a></td></tr>
-<tr><td id=case-873><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cinza ou normais</a><a href=usecases/nb3-873.md>+</a></td><td id=case-874><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passeio em Seul</a><a href=usecases/nb3-874.md>+</a></td><td id=case-875><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276><br>Mudar a cor do modelo</a><a href=usecases/nb3-875.md>+</a></td></tr>
-<tr><td id=case-876><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276><br>De sombras a normais</a><a href=usecases/nb3-876.md>+</a></td><td id=case-877><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cor e altura de 22 peças</a><a href=usecases/nb3-877.md>+</a></td><td id=case-878><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Material com cinco mapas</a><a href=usecases/nb3-878.md>+</a></td></tr>
-<tr><td id=case-743><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturas no Blender</a><a href=usecases/nb3-743.md>+</a></td><td id=case-756><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hospital abandonado</a><a href=usecases/nb3-756.md>+</a></td><td id=case-569><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturizar um modelo de médico da peste no Blender</a><a href=usecases/569.md>+</a></td></tr>
-<tr><td id=case-774><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturas do cenário</a><a href=usecases/nb3-774.md>+</a></td><td id=case-767><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cidade à beira-rio</a><a href=usecases/nb3-767.md>+</a></td><td id=case-744><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ilha flutuante</a><a href=usecases/nb3-744.md>+</a></td></tr>
-<tr><td id=case-686><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276><br>Criar texturas de chão de floresta e casca de árvore para um jogo</a><a href=usecases/686.md>+</a></td><td id=case-651><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276><br>Projetar a interface de um plugin musical com o Blender</a><a href=usecases/651.md>+</a></td><td id=case-642><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dar profundidade mecânica aparente a um plano no Blender</a><a href=usecases/642.md>+</a></td></tr>
-<tr><td id=case-617><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar edições de textura UV em um modelo de personagem</a><a href=usecases/617.md>+</a></td><td id=case-616><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar mapas de textura gerados para modelos de jogos</a><a href=usecases/616.md>+</a></td><td id=case-571><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276><br>Editar diretamente um mapa de textura UV existente</a><a href=usecases/571.md>+</a></td></tr>
-<tr><td id=case-570><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturizar uma impressão 3D sem abrir as UV</a><a href=usecases/570.md>+</a></td><td id=case-542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar decalques para jogos no Fabrika</a><a href=usecases/542.md>+</a></td><td id=case-532><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um MetaHuman riggado no Unreal a partir de um retrato</a><a href=usecases/532.md>+</a></td></tr>
-<tr><td id=case-477><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276><br>Gerar materiais de jogo e decalques transparentes em mosaico</a><a href=usecases/477.md>+</a></td><td id=case-461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um esboço em terreno 3D navegável</a><a href=usecases/461.md>+</a></td><td id=case-449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276><br>Transformar uma prévia do Blender em um storyboard fotorrealista</a><a href=usecases/449.md>+</a></td></tr>
-<tr><td id=case-369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturizar UVs planificadas diretamente com um prompt</a><a href=usecases/369.md>+</a></td><td id=case-339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturizar cogumelos procedurais com mapas UV gerados</a><a href=usecases/339.md>+</a></td><td id=case-306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma ilustração urbana em bairro no Blender</a><a href=usecases/306.md>+</a></td></tr>
-<tr><td id=case-278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar materiais com paralaxe no Blender a partir de um plano</a><a href=usecases/278.md>+</a></td><td id=case-226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refazer as texturas da cena YamiMart</a><a href=usecases/226.md>+</a></td><td id=case-195><a href=https://evolink.ai/nano-banana-3-prompts>Criar recursos transparentes e mapas PBR para jogos em Three.js</a><a href=usecases/195.md>+</a></td></tr>
-<tr><td id=case-193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texturizar rochas geradas proceduralmente</a><a href=usecases/193.md>+</a></td><td id=case-185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar quadros para uma textura animada de olho</a><a href=usecases/185.md>+</a></td><td id=case-119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar o esboço de uma luminária em um objeto impresso em 3D</a><a href=usecases/119.md>+</a></td></tr>
-<tr><td id=case-91><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prototipar um gerador de texturas PBR</a><a href=usecases/91.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1569 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[Duas malhas para uma lanterna Song][g]<br>[@fxmqs](usecases/nb3-1569.md)
+
+</td><td id=case-1570 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[Dez materiais PBR no Cycles][g]<br>[@daniil&#95;barash](usecases/nb3-1570.md)
+
+</td><td id=case-1571 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[Vários penteados na mesma malha][g]<br>[@fe&#95;yukichi](usecases/nb3-1571.md)
+
+</td></tr>
+<tr><td id=case-1572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[Corpo procedural por referência][g]<br>[@asuka&#95;&#95;create](usecases/nb3-1572.md)
+
+</td><td id=case-1573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[Rosto que muda ao girar][g]<br>[@nightmare313646](usecases/nb3-1573.md)
+
+</td><td id=case-1574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[Giro conferido pela vista frontal][g]<br>[@stevenke1981](usecases/nb3-1574.md)
+
+</td></tr>
+<tr><td id=case-1575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[Kit de corredor ECHO-9][g]<br>[@Fausting777](usecases/nb3-1575.md)
+
+</td><td id=case-1576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[Dioramas com fundos limpos][g]<br>[@sunset&#95;evm](usecases/nb3-1576.md)
+
+</td><td id=case-1577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[Miniatura com gaussianas][g]<br>[@sunset&#95;evm](usecases/nb3-1577.md)
+
+</td></tr>
+<tr><td id=case-1578>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[Pedras do lago das cerejeiras][g]<br>[@evanpunk2077](usecases/nb3-1578.md)
+
+</td><td id=case-1619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[Personagem sem Tripo][g]<br>[@purohatsu](usecases/nb3-1619.md)
+
+</td><td id=case-1628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[Cenário estilizado em Unreal][g]<br>[@rollacode](usecases/nb3-1628.md)
+
+</td></tr>
+<tr><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[Doze peças de xadrez][g]<br>[@SpenserFX](usecases/nb3-1633.md)
+
+</td><td id=case-1640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[Profundidade na dança][g]<br>[@UFO2002616](usecases/nb3-1640.md)
+
+</td><td id=case-1644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[Pudong em 3D][g]<br>[@andrewsun74](usecases/nb3-1644.md)
+
+</td></tr>
+<tr><td id=case-1463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>][g]<br>[Superfícies PBR pintadas][g]<br>[@layer&#95;ai](usecases/nb3-1463.md)
+
+</td><td id=case-1464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]<br>[Textura na malha do Tripo][g]<br>[@luccacerf](usecases/nb3-1464.md)
+
+</td><td id=case-1465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]<br>[Dentro de Quioto com neve][g]<br>[@mizugame&#95;22](usecases/nb3-1465.md)
+
+</td></tr>
+<tr><td id=case-1466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]<br>[Animação por passes de render][g]<br>[@YuLin807](usecases/nb3-1466.md)
+
+</td><td id=case-1467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]<br>[Do retrato ao modelo Tripo][g]<br>[@ikura&#95;no&#95;oyaji](usecases/nb3-1467.md)
+
+</td><td id=case-1468>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]<br>[Do Blender ao primeiro quadro][g]<br>[@AmirMushich](usecases/nb3-1468.md)
+
+</td></tr>
+<tr><td id=case-1470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>][g]<br>[Reconstrução do escritório][g]<br>[@lubos&#95;volkov](usecases/nb3-1470.md)
+
+</td><td id=case-1356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]<br>[Olhos para VRM][g]<br>[@denobasedenoh](usecases/nb3-1356.md)
+
+</td><td id=case-1357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]<br>[De vistas ao Blender][g]<br>[@supertommy](usecases/nb3-1357.md)
+
+</td></tr>
+<tr><td id=case-1358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276>][g]<br>[Prédios com cinco imagens][g]<br>[@snaggyuk](usecases/nb3-1358.md)
+
+</td><td id=case-1359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]<br>[Dos blocos à cidade][g]<br>[@suemaruuuuuuX](usecases/nb3-1359.md)
+
+</td><td id=case-1360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276>][g]<br>[Quarto na Unreal][g]<br>[@jmtdev0](usecases/nb3-1360.md)
+
+</td></tr>
+<tr><td id=case-1361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]<br>[Um penteado, três vistas][g]<br>[@AlpaguYavuz](usecases/nb3-1361.md)
+
+</td><td id=case-1362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]<br>[Cabeça em tons de cinza][g]<br>[@slot&#95;asuna&#95;ai](usecases/nb3-1362.md)
+
+</td><td id=case-1363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276>][g]<br>[Vistas de carros para CAD][g]<br>[@hAru&#95;mAki&#95;ch](usecases/nb3-1363.md)
+
+</td></tr>
+<tr><td id=case-1364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276>][g]<br>[Divisão de peças][g]<br>[@KcMan74](usecases/nb3-1364.md)
+
+</td><td id=case-1367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]<br>[Máscaras para Cryptomatte][g]<br>[@slavoartist](usecases/nb3-1367.md)
+
+</td><td id=case-1241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276>][g]<br>[Texturas no Blender][g]<br>[@Mockapapella](usecases/nb3-1241.md)
+
+</td></tr>
+<tr><td id=case-1242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276>][g]<br>[Reconstrução com três fotos][g]<br>[@GaryWales](usecases/nb3-1242.md)
+
+</td><td id=case-1243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]<br>[Cabeça de argila][g]<br>[@YouMiurakKRF](usecases/nb3-1243.md)
+
+</td><td id=case-1244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276>][g]<br>[Cozinha em WebXR][g]<br>[@spinorama](usecases/nb3-1244.md)
+
+</td></tr>
+<tr><td id=case-1245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276>][g]<br>[Textura de bordo][g]<br>[@richardanaya](usecases/nb3-1245.md)
+
+</td><td id=case-1127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]<br>[Texturas em quatro vistas][g]<br>[@danikkk&#95;wqs](usecases/nb3-1127.md)
+
+</td><td id=case-1128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]<br>[Paralaxe cósmica][g]<br>[@rsensui](usecases/nb3-1128.md)
+
+</td></tr>
+<tr><td id=case-1129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]<br>[Tela do Unreal][g]<br>[@UnrealSensei](usecases/nb3-1129.md)
+
+</td><td id=case-1178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276>][g]<br>[Mapas noturnos alinhados][g]<br>[@a1254766624](usecases/nb3-1178.md)
+
+</td><td id=case-1191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>][g]<br>[Cabana de inverno em RV][g]<br>[@jmbherbert](usecases/nb3-1191.md)
+
+</td></tr>
+<tr><td id=case-1203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>][g]<br>[De quatro vistas ao rig][g]<br>[@byronzen](usecases/nb3-1203.md)
+
+</td><td id=case-1098>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276>][g]<br>[Mapas de terracota para miniaturas no Blender][g]<br>[@jonathanperis](usecases/nb3-1098.md)
+
+</td><td id=case-1008>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]<br>[Referência 3D][g]<br>[@studio&#95;yebisu](usecases/nb3-1008.md)
+
+</td></tr>
+<tr><td id=case-1009>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]<br>[Alinhar cabelo][g]<br>[@kabuco&#95;h](usecases/nb3-1009.md)
+
+</td><td id=case-1010>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]<br>[Texturas subaquáticas][g]<br>[@Split82](usecases/nb3-1010.md)
+
+</td><td id=case-1011>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]<br>[Alsácia ao entardecer][g]<br>[@KanaWorks&#95;AI](usecases/nb3-1011.md)
+
+</td></tr>
+<tr><td id=case-1012>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]<br>[Pose T em três vistas][g]<br>[@fe&#95;yukichi](usecases/nb3-1012.md)
+
+</td><td id=case-1013>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]<br>[Beco no Blender][g]<br>[@sankakuten91256](usecases/nb3-1013.md)
+
+</td><td id=case-1014>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]<br>[Mundo na mala][g]<br>[@goghisl](usecases/nb3-1014.md)
+
+</td></tr>
+<tr><td id=case-1016>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]<br>[Sala em seis fotos][g]<br>[@AndrewM&#95;Webb](usecases/nb3-1016.md)
+
+</td><td id=case-1017>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>][g]<br>[Materiais da floresta][g]<br>[@piyoroppi](usecases/nb3-1017.md)
+
+</td><td id=case-1018>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>][g]<br>[Da arte ao objeto][g]<br>[@Maoku](usecases/nb3-1018.md)
+
+</td></tr>
+<tr><td id=case-1019>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276>][g]<br>[Completar outra vista][g]<br>[@ippanorc](usecases/nb3-1019.md)
+
+</td><td id=case-857>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]<br>[Luz antes do render][g]<br>[@leozanee](usecases/nb3-857.md)
+
+</td><td id=case-869>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]<br>[Papel de parede pop-up][g]<br>[@Gogono&#95;Gocha](usecases/nb3-869.md)
+
+</td></tr>
+<tr><td id=case-870>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]<br>[Três mapas de um desenho][g]<br>[@AndreFrelicot](usecases/nb3-870.md)
+
+</td><td id=case-871>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]<br>[Projeção noturna][g]<br>[@aratamadao](usecases/nb3-871.md)
+
+</td><td id=case-872>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]<br>[Limites de profundidade][g]<br>[@supertask&#95;jp](usecases/nb3-872.md)
+
+</td></tr>
+<tr><td id=case-873>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]<br>[Cinza ou normais][g]<br>[@Dstudio&#95;ai](usecases/nb3-873.md)
+
+</td><td id=case-874>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]<br>[Passeio em Seul][g]<br>[@yesvanrein](usecases/nb3-874.md)
+
+</td><td id=case-875>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276>][g]<br>[Mudar a cor do modelo][g]<br>[@KcMan74](usecases/nb3-875.md)
+
+</td></tr>
+<tr><td id=case-876>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276>][g]<br>[De sombras a normais][g]<br>[@0x4149&#95;6f6e6c79](usecases/nb3-876.md)
+
+</td><td id=case-877>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]<br>[Cor e altura de 22 peças][g]<br>[@pipe&#95;render&#95;sub](usecases/nb3-877.md)
+
+</td><td id=case-878>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]<br>[Material com cinco mapas][g]<br>[@muvi&#95;ai](usecases/nb3-878.md)
+
+</td></tr>
+<tr><td id=case-743>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]<br>[Texturas no Blender][g]<br>[@Atomic0111](usecases/nb3-743.md)
+
+</td><td id=case-756>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]<br>[Hospital abandonado][g]<br>[@akakuma0219](usecases/nb3-756.md)
+
+</td><td id=case-569>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]<br>[Texturizar um modelo de médico da peste no Blender][g]<br>[@andreysuperior](usecases/569.md)
+
+</td></tr>
+<tr><td id=case-774>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]<br>[Texturas do cenário][g]<br>[@luta&#95;ai](usecases/nb3-774.md)
+
+</td><td id=case-767>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]<br>[Cidade à beira-rio][g]<br>[@parumezan6](usecases/nb3-767.md)
+
+</td><td id=case-744>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]<br>[Ilha flutuante][g]<br>[@YorusDevs](usecases/nb3-744.md)
+
+</td></tr>
+<tr><td id=case-686>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>][g]<br>[Criar texturas de chão de floresta e casca de árvore para um jogo][g]<br>[@arcwrightengine](usecases/686.md)
+
+</td><td id=case-651>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>][g]<br>[Projetar a interface de um plugin musical com o Blender][g]<br>[@BusyWorksBeats](usecases/651.md)
+
+</td><td id=case-642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]<br>[Dar profundidade mecânica aparente a um plano no Blender][g]<br>[@neviannn](usecases/642.md)
+
+</td></tr>
+<tr><td id=case-617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]<br>[Testar edições de textura UV em um modelo de personagem][g]<br>[@ivy432hz](usecases/617.md)
+
+</td><td id=case-616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]<br>[Comparar mapas de textura gerados para modelos de jogos][g]<br>[@YorusDevs](usecases/616.md)
+
+</td><td id=case-571>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276>][g]<br>[Editar diretamente um mapa de textura UV existente][g]<br>[@koguGameDev](usecases/571.md)
+
+</td></tr>
+<tr><td id=case-570>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]<br>[Texturizar uma impressão 3D sem abrir as UV][g]<br>[@ElectronDev](usecases/570.md)
+
+</td><td id=case-542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]<br>[Gerar decalques para jogos no Fabrika][g]<br>[@acroqube](usecases/542.md)
+
+</td><td id=case-532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]<br>[Criar um MetaHuman riggado no Unreal a partir de um retrato][g]<br>[@Stefan&#95;3D&#95;AI](usecases/532.md)
+
+</td></tr>
+<tr><td id=case-477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276>][g]<br>[Gerar materiais de jogo e decalques transparentes em mosaico][g]<br>[@ozmant](usecases/477.md)
+
+</td><td id=case-461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]<br>[Transformar um esboço em terreno 3D navegável][g]<br>[@xikhar](usecases/461.md)
+
+</td><td id=case-449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276>][g]<br>[Transformar uma prévia do Blender em um storyboard fotorrealista][g]<br>[@PhantysseyAI](usecases/449.md)
+
+</td></tr>
+<tr><td id=case-369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]<br>[Texturizar UVs planificadas diretamente com um prompt][g]<br>[@RealAstropulse](usecases/369.md)
+
+</td><td id=case-339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]<br>[Texturizar cogumelos procedurais com mapas UV gerados][g]<br>[@JungleSilicon](usecases/339.md)
+
+</td><td id=case-306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]<br>[Transformar uma ilustração urbana em bairro no Blender][g]<br>[@DarkFactorr](usecases/306.md)
+
+</td></tr>
+<tr><td id=case-278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]<br>[Criar materiais com paralaxe no Blender a partir de um plano][g]<br>[@Atomic0111](usecases/278.md)
+
+</td><td id=case-226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]<br>[Refazer as texturas da cena YamiMart][g]<br>[@JagTheHero](usecases/226.md)
+
+</td><td id=case-195>
+
+[Criar recursos transparentes e mapas PBR para jogos em Three.js][g]<br>[@majidmanzarpour](usecases/195.md)
+
+</td></tr>
+<tr><td id=case-193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]<br>[Texturizar rochas geradas proceduralmente][g]<br>[@JungleSilicon](usecases/193.md)
+
+</td><td id=case-185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]<br>[Gerar quadros para uma textura animada de olho][g]<br>[@JungleSilicon](usecases/185.md)
+
+</td><td id=case-119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]<br>[Transformar o esboço de uma luminária em um objeto impresso em 3D][g]<br>[@googledevs](usecases/119.md)
+
+</td></tr>
+<tr><td id=case-91>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]<br>[Prototipar um gerador de texturas PBR][g]<br>[@Ben&#95;&#95;Springer](usecases/91.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ### 🎨 Design profissional
 
-[Identidade de marca e publicidade](#branding) (39) · [Comércio eletrônico e mockups](#ecommerce) (38) · [Cartazes e design gráfico](#posters) (43)
+[Identidade de marca e publicidade](#branding) (39) · [Comércio eletrônico e mockups](#ecommerce) (40) · [Cartazes e design gráfico](#posters) (44)
 
-[Cartazes e cartões 2.5D](#poster-25d) (38) · [Personagens e ilustração](#illustration) (83) · [Fotografia e retoque](#photography) (98)
+[Cartazes e cartões 2.5D](#poster-25d) (39) · [Personagens e ilustração](#illustration) (94) · [Fotografia e retoque](#photography) (110)
 
-[Storyboards e design de movimento](#storyboards) (93) · [Infográficos](#data-viz) (27) · [Arquitetura e interiores](#architecture) (20)
+[Storyboards e design de movimento](#storyboards) (105) · [Infográficos](#data-viz) (29) · [Arquitetura e interiores](#architecture) (22)
 
 <a id="branding"></a>
 
 #### Identidade de marca e publicidade
 
 <table><tbody valign=top>
-<tr><td id=case-1443 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276><br>Logotipo do Mister Cleaner</a><a href=usecases/nb3-1443.md>+</a></td><td id=case-1444 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276><br>Cabeçalho do Hermes Studio</a><a href=usecases/nb3-1444.md>+</a></td><td id=case-1445 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276><br>Faixa do VibeBridge</a><a href=usecases/nb3-1445.md>+</a></td></tr>
-<tr><td id=case-1489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Identidade de um bistrô tcheco</a><a href=usecases/nb3-1489.md>+</a></td><td id=case-1499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sete posts da semana</a><a href=usecases/nb3-1499.md>+</a></td><td id=case-1540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276><br>Variações de avatar</a><a href=usecases/nb3-1540.md>+</a></td></tr>
-<tr><td id=case-1340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276><br>Capa de compacto de 1983</a><a href=usecases/nb3-1340.md>+</a></td><td id=case-1410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276><br>Macro de logotipo metalizado</a><a href=usecases/nb3-1410.md>+</a></td><td id=case-1282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276><br>Campanha de calçados</a><a href=usecases/nb3-1282.md>+</a></td></tr>
-<tr><td id=case-1283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276><br>Personagem de campanha</a><a href=usecases/nb3-1283.md>+</a></td><td id=case-1285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276><br>Quatro marcas fictícias</a><a href=usecases/nb3-1285.md>+</a></td><td id=case-1286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276><br>Imagens da Kayen</a><a href=usecases/nb3-1286.md>+</a></td></tr>
-<tr><td id=case-1204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276><br>Ícone adaptável</a><a href=usecases/nb3-1204.md>+</a></td><td id=case-1205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276><br>Logotipo e menu</a><a href=usecases/nb3-1205.md>+</a></td><td id=case-1038><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276><br>Quatro marcas</a><a href=usecases/nb3-1038.md>+</a></td></tr>
-<tr><td id=case-1057><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276><br>Conceito de carro</a><a href=usecases/nb3-1057.md>+</a></td><td id=case-1079><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276><br>Pintura personalizada</a><a href=usecases/nb3-1079.md>+</a></td><td id=case-1084><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276><br>Redesenho de toca-fitas</a><a href=usecases/nb3-1084.md>+</a></td></tr>
-<tr><td id=case-1092><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276><br>Campanha do portal</a><a href=usecases/nb3-1092.md>+</a></td><td id=case-914><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276><br>Anúncio de sobremesa</a><a href=usecases/nb3-914.md>+</a></td><td id=case-915><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anúncio esportivo</a><a href=usecases/nb3-915.md>+</a></td></tr>
-<tr><td id=case-471><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um curta vertical trocando o nome da marca</a><a href=usecases/471.md>+</a></td><td id=case-243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um logotipo plano em camadas editáveis</a><a href=usecases/243.md>+</a></td><td id=case-676><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um anúncio de perfume em cinco elementos</a><a href=usecases/676.md>+</a></td></tr>
-<tr><td id=case-771><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refazer um anúncio</a><a href=usecases/nb3-771.md>+</a></td><td id=case-765><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anúncio de suco</a><a href=usecases/nb3-765.md>+</a></td><td id=case-687><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276><br>Criar peças industriais detalhadas para um anúncio</a><a href=usecases/687.md>+</a></td></tr>
-<tr><td id=case-658><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276><br>Transformar um produto em roupas e acessórios de marca</a><a href=usecases/658.md>+</a></td><td id=case-437><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276><br>Criar duas paródias de maços de cigarro</a><a href=usecases/437.md>+</a></td><td id=case-414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar no Flow a imagem gerada de um lanche</a><a href=usecases/414.md>+</a></td></tr>
-<tr><td id=case-393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276><br>Explorar várias propostas de logotipo para Gemini</a><a href=usecases/393.md>+</a></td><td id=case-332><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276><br>Criar a identidade visual de uma marca de trilhas</a><a href=usecases/332.md>+</a></td><td id=case-308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276><br>Criar quatro variantes de anúncio com edições isoladas</a><a href=usecases/308.md>+</a></td></tr>
-<tr><td id=case-294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276><br>Criar um anúncio para uma marca de motorhomes</a><a href=usecases/294.md>+</a></td><td id=case-267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um anúncio plano em camadas editáveis</a><a href=usecases/267.md>+</a></td><td id=case-248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276><br>Fazer quatro edições de anúncio a partir de uma foto de produto</a><a href=usecases/248.md>+</a></td></tr>
-<tr><td id=case-235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276><br>Colagem Y2K de calçados a partir de fotos de referência</a><a href=usecases/235.md>+</a></td><td id=case-9><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276><br>Adicionar um código QR a um anúncio do metrô</a><a href=usecases/9.md>+</a></td><td id=case-1><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276><br>Dirigir uma foto macro de produto</a><a href=usecases/1.md>+</a></td></tr>
+<tr><td id=case-1443 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>][g]<br>[Logotipo do Mister Cleaner][g]<br>[@anefzaoui](usecases/nb3-1443.md)
+
+</td><td id=case-1444 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>][g]<br>[Cabeçalho do Hermes Studio][g]<br>[@AndrewMason7](usecases/nb3-1444.md)
+
+</td><td id=case-1445 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>][g]<br>[Faixa do VibeBridge][g]<br>[@buckster123](usecases/nb3-1445.md)
+
+</td></tr>
+<tr><td id=case-1489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]<br>[Identidade de um bistrô tcheco][g]<br>[@lukasersil](usecases/nb3-1489.md)
+
+</td><td id=case-1499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]<br>[Sete posts da semana][g]<br>[@nunes&#95;zee](usecases/nb3-1499.md)
+
+</td><td id=case-1540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>][g]<br>[Variações de avatar][g]<br>[@maxxu33](usecases/nb3-1540.md)
+
+</td></tr>
+<tr><td id=case-1340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276>][g]<br>[Capa de compacto de 1983][g]<br>[@Hitanorain](usecases/nb3-1340.md)
+
+</td><td id=case-1410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276>][g]<br>[Macro de logotipo metalizado][g]<br>[@AmirMushich](usecases/nb3-1410.md)
+
+</td><td id=case-1282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276>][g]<br>[Campanha de calçados][g]<br>[@Phatlines&#95;](usecases/nb3-1282.md)
+
+</td></tr>
+<tr><td id=case-1283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276>][g]<br>[Personagem de campanha][g]<br>[@OgarakuOny39593](usecases/nb3-1283.md)
+
+</td><td id=case-1285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276>][g]<br>[Quatro marcas fictícias][g]<br>[@AdventureGenAI](usecases/nb3-1285.md)
+
+</td><td id=case-1286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276>][g]<br>[Imagens da Kayen][g]<br>[@tahoorsiddiqui786](usecases/nb3-1286.md)
+
+</td></tr>
+<tr><td id=case-1204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276>][g]<br>[Ícone adaptável][g]<br>[@FachrulCH](usecases/nb3-1204.md)
+
+</td><td id=case-1205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276>][g]<br>[Logotipo e menu][g]<br>[@Nosperad](usecases/nb3-1205.md)
+
+</td><td id=case-1038>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>][g]<br>[Quatro marcas][g]<br>[@Gdgtify](usecases/nb3-1038.md)
+
+</td></tr>
+<tr><td id=case-1057>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276>][g]<br>[Conceito de carro][g]<br>[@maxescu](usecases/nb3-1057.md)
+
+</td><td id=case-1079>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276>][g]<br>[Pintura personalizada][g]<br>[@abhiness](usecases/nb3-1079.md)
+
+</td><td id=case-1084>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276>][g]<br>[Redesenho de toca-fitas][g]<br>[@amlinarev](usecases/nb3-1084.md)
+
+</td></tr>
+<tr><td id=case-1092>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276>][g]<br>[Campanha do portal][g]<br>[@rg5353070](usecases/nb3-1092.md)
+
+</td><td id=case-914>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276>][g]<br>[Anúncio de sobremesa][g]<br>[@heygasatrya](usecases/nb3-914.md)
+
+</td><td id=case-915>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]<br>[Anúncio esportivo][g]<br>[@jeremyrholst](usecases/nb3-915.md)
+
+</td></tr>
+<tr><td id=case-471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]<br>[Criar um curta vertical trocando o nome da marca][g]<br>[@AmirMushich](usecases/471.md)
+
+</td><td id=case-243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]<br>[Separar um logotipo plano em camadas editáveis][g]<br>[@SRKDAN](usecases/243.md)
+
+</td><td id=case-676>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]<br>[Separar um anúncio de perfume em cinco elementos][g]<br>[@okumuratakashix](usecases/676.md)
+
+</td></tr>
+<tr><td id=case-771>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]<br>[Refazer um anúncio][g]<br>[@nikopo545](usecases/nb3-771.md)
+
+</td><td id=case-765>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]<br>[Anúncio de suco][g]<br>[@su&#95;nagomi](usecases/nb3-765.md)
+
+</td><td id=case-687>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276>][g]<br>[Criar peças industriais detalhadas para um anúncio][g]<br>[@antonyaigc](usecases/687.md)
+
+</td></tr>
+<tr><td id=case-658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276>][g]<br>[Transformar um produto em roupas e acessórios de marca][g]<br>[@Gdgtify](usecases/658.md)
+
+</td><td id=case-437>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276>][g]<br>[Criar duas paródias de maços de cigarro][g]<br>[@xxxxxyy313](usecases/437.md)
+
+</td><td id=case-414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]<br>[Animar no Flow a imagem gerada de um lanche][g]<br>[@dmgerbino](usecases/414.md)
+
+</td></tr>
+<tr><td id=case-393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276>][g]<br>[Explorar várias propostas de logotipo para Gemini][g]<br>[@pyzoman1](usecases/393.md)
+
+</td><td id=case-332>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276>][g]<br>[Criar a identidade visual de uma marca de trilhas][g]<br>[@NouraAbraham](usecases/332.md)
+
+</td><td id=case-308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276>][g]<br>[Criar quatro variantes de anúncio com edições isoladas][g]<br>[@spect3ral](usecases/308.md)
+
+</td></tr>
+<tr><td id=case-294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276>][g]<br>[Criar um anúncio para uma marca de motorhomes][g]<br>[@tomidelu&#95;](usecases/294.md)
+
+</td><td id=case-267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]<br>[Separar um anúncio plano em camadas editáveis][g]<br>[@kairogen&#95;ai](usecases/267.md)
+
+</td><td id=case-248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276>][g]<br>[Fazer quatro edições de anúncio a partir de uma foto de produto][g]<br>[@HeyOz&#95;AI](usecases/248.md)
+
+</td></tr>
+<tr><td id=case-235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276>][g]<br>[Colagem Y2K de calçados a partir de fotos de referência][g]<br>[@ayaboch](usecases/235.md)
+
+</td><td id=case-9>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276>][g]<br>[Adicionar um código QR a um anúncio do metrô][g]<br>[@fofrAI](usecases/9.md)
+
+</td><td id=case-1>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276>][g]<br>[Dirigir uma foto macro de produto][g]<br>[@AmirMushich](usecases/1.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -452,19 +2984,180 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Comércio eletrônico e mockups
 
 <table><tbody valign=top>
-<tr><td id=case-1488 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Frasco branco de xampu</a><a href=usecases/nb3-1488.md>+</a></td><td id=case-1501 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Marca e letras pequenas</a><a href=usecases/nb3-1501.md>+</a></td><td id=case-1504 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Foto principal de luxo</a><a href=usecases/nb3-1504.md>+</a></td></tr>
-<tr><td id=case-1509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anúncio de cuidados da pele</a><a href=usecases/nb3-1509.md>+</a></td><td id=case-1527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276><br>Seis anúncios de petiscos</a><a href=usecases/nb3-1527.md>+</a></td><td id=case-1533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276><br>Hambúrguer em corte</a><a href=usecases/nb3-1533.md>+</a></td></tr>
-<tr><td id=case-1544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276><br>Carteira com tinta eletrônica</a><a href=usecases/nb3-1544.md>+</a></td><td id=case-1338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276><br>Cardápio móvel de hambúrgueres</a><a href=usecases/nb3-1338.md>+</a></td><td id=case-1341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276><br>Cartões de especiarias</a><a href=usecases/nb3-1341.md>+</a></td></tr>
-<tr><td id=case-1382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Protetor solar à luz da manhã</a><a href=usecases/nb3-1382.md>+</a></td><td id=case-1383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadro inicial do anúncio de velas</a><a href=usecases/nb3-1383.md>+</a></td><td id=case-1284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276><br>Quatro estilos de produto</a><a href=usecases/nb3-1284.md>+</a></td></tr>
-<tr><td id=case-1143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22 imagens de uma vela</a><a href=usecases/nb3-1143.md>+</a></td><td id=case-1144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276><br>Campanha de Natal</a><a href=usecases/nb3-1144.md>+</a></td><td id=case-1145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276><br>Carrossel de sobremesas</a><a href=usecases/nb3-1145.md>+</a></td></tr>
-<tr><td id=case-1146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276><br>Suéter flutuante</a><a href=usecases/nb3-1146.md>+</a></td><td id=case-1147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276><br>Nove fotos de produto</a><a href=usecases/nb3-1147.md>+</a></td><td id=case-1175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Do traje à loja</a><a href=usecases/nb3-1175.md>+</a></td></tr>
-<tr><td id=case-1101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276><br>Seletor de estofado com mapa de diferenças</a><a href=usecases/nb3-1101.md>+</a></td><td id=case-1040><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Produto em quatro vistas</a><a href=usecases/nb3-1040.md>+</a></td><td id=case-910><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>100 mockups</a><a href=usecases/nb3-910.md>+</a></td></tr>
-<tr><td id=case-911><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276><br>Recortes de roupas</a><a href=usecases/nb3-911.md>+</a></td><td id=case-912><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texto sobre dobras</a><a href=usecases/nb3-912.md>+</a></td><td id=case-913><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276><br>Boné visto de trás</a><a href=usecases/nb3-913.md>+</a></td></tr>
-<tr><td id=case-488><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um mockup de marca editável com uma pose e um celular 3D</a><a href=usecases/488.md>+</a></td><td id=case-690><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276><br>Transformar a foto de um produto de pequeno negócio em imagens de estúdio</a><a href=usecases/690.md>+</a></td><td id=case-370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar as mãos para um mockup de celular em camadas</a><a href=usecases/370.md>+</a></td></tr>
-<tr><td id=case-689><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276><br>Criar uma série de fotos para o lançamento de um produto</a><a href=usecases/689.md>+</a></td><td id=case-627><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar nove elementos de uma foto de produtos vista de cima</a><a href=usecases/627.md>+</a></td><td id=case-448><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276><br>Separar a foto de um pote em camadas e retocar detalhes</a><a href=usecases/448.md>+</a></td></tr>
-<tr><td id=case-416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Escolher PNG e SVG para futuras edições</a><a href=usecases/416.md>+</a></td><td id=case-307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Substituir o texto da embalagem por coreano</a><a href=usecases/307.md>+</a></td><td id=case-279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276><br>Testar edições ao redor de um produto sem redesenhá-lo</a><a href=usecases/279.md>+</a></td></tr>
-<tr><td id=case-262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276><br>Mudar a cor de uma caneca sem alterar o entorno</a><a href=usecases/262.md>+</a></td><td id=case-257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276><br>Fazer prova virtual de roupas a partir de fotos de produto</a><a href=usecases/257.md>+</a></td><td id=case-228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276><br>Aplicar uma instrução publicada a um design próprio</a><a href=usecases/228.md>+</a></td></tr>
-<tr><td id=case-70><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar o texto em um produto após a geração</a><a href=usecases/70.md>+</a></td><td id=case-5><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276><br>Gerar um cartão de autenticidade para uma marca</a><a href=usecases/5.md>+</a></td><td></td></tr>
+<tr><td id=case-1606 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[Uma garrafa, quatro anúncios][g]<br>[@socialwithaayan](usecases/nb3-1606.md)
+
+</td><td id=case-1659 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[Da bagunça ao anúncio][g]<br>[@SaulPuican](usecases/nb3-1659.md)
+
+</td><td id=case-1488 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]<br>[Frasco branco de xampu][g]<br>[@EntrepreneursAI](usecases/nb3-1488.md)
+
+</td></tr>
+<tr><td id=case-1501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]<br>[Marca e letras pequenas][g]<br>[@jbedu&#95;cg](usecases/nb3-1501.md)
+
+</td><td id=case-1504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]<br>[Foto principal de luxo][g]<br>[@Kanojiyaaakash1](usecases/nb3-1504.md)
+
+</td><td id=case-1509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]<br>[Anúncio de cuidados da pele][g]<br>[@DiamondAicreate](usecases/nb3-1509.md)
+
+</td></tr>
+<tr><td id=case-1527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>][g]<br>[Seis anúncios de petiscos][g]<br>[@asdhmagency](usecases/nb3-1527.md)
+
+</td><td id=case-1533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>][g]<br>[Hambúrguer em corte][g]<br>[@Rakel076](usecases/nb3-1533.md)
+
+</td><td id=case-1544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>][g]<br>[Carteira com tinta eletrônica][g]<br>[@amlinarev](usecases/nb3-1544.md)
+
+</td></tr>
+<tr><td id=case-1338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276>][g]<br>[Cardápio móvel de hambúrgueres][g]<br>[@sydhmwd031-sys](usecases/nb3-1338.md)
+
+</td><td id=case-1341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276>][g]<br>[Cartões de especiarias][g]<br>[@Akismo](usecases/nb3-1341.md)
+
+</td><td id=case-1382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]<br>[Protetor solar à luz da manhã][g]<br>[@tripleaforai](usecases/nb3-1382.md)
+
+</td></tr>
+<tr><td id=case-1383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]<br>[Quadro inicial do anúncio de velas][g]<br>[@AdventureGenAI](usecases/nb3-1383.md)
+
+</td><td id=case-1284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276>][g]<br>[Quatro estilos de produto][g]<br>[@heygasatrya](usecases/nb3-1284.md)
+
+</td><td id=case-1143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]<br>[22 imagens de uma vela][g]<br>[@EvoLinkAi](usecases/nb3-1143.md)
+
+</td></tr>
+<tr><td id=case-1144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276>][g]<br>[Campanha de Natal][g]<br>[@EvoLinkAi](usecases/nb3-1144.md)
+
+</td><td id=case-1145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276>][g]<br>[Carrossel de sobremesas][g]<br>[@heygasatrya](usecases/nb3-1145.md)
+
+</td><td id=case-1146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276>][g]<br>[Suéter flutuante][g]<br>[@Rakel076](usecases/nb3-1146.md)
+
+</td></tr>
+<tr><td id=case-1147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276>][g]<br>[Nove fotos de produto][g]<br>[@Vosikkk](usecases/nb3-1147.md)
+
+</td><td id=case-1175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]<br>[Do traje à loja][g]<br>[@figmaweave](usecases/nb3-1175.md)
+
+</td><td id=case-1101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276>][g]<br>[Seletor de estofado com mapa de diferenças][g]<br>[@Sam1983Aing](usecases/nb3-1101.md)
+
+</td></tr>
+<tr><td id=case-1040>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]<br>[Produto em quatro vistas][g]<br>[@adamuchigabriel](usecases/nb3-1040.md)
+
+</td><td id=case-910>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]<br>[100 mockups][g]<br>[@jacknonstop](usecases/nb3-910.md)
+
+</td><td id=case-911>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276>][g]<br>[Recortes de roupas][g]<br>[@Meacham2022](usecases/nb3-911.md)
+
+</td></tr>
+<tr><td id=case-912>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]<br>[Texto sobre dobras][g]<br>[@Hugh96Mh](usecases/nb3-912.md)
+
+</td><td id=case-913>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276>][g]<br>[Boné visto de trás][g]<br>[@heathergreen](usecases/nb3-913.md)
+
+</td><td id=case-488>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]<br>[Criar um mockup de marca editável com uma pose e um celular 3D][g]<br>[@rahulbhadoriiya](usecases/488.md)
+
+</td></tr>
+<tr><td id=case-690>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>][g]<br>[Transformar a foto de um produto de pequeno negócio em imagens de estúdio][g]<br>[@heygasatrya](usecases/690.md)
+
+</td><td id=case-370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]<br>[Separar as mãos para um mockup de celular em camadas][g]<br>[@nikosolenne](usecases/370.md)
+
+</td><td id=case-689>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276>][g]<br>[Criar uma série de fotos para o lançamento de um produto][g]<br>[@menrva33](usecases/689.md)
+
+</td></tr>
+<tr><td id=case-627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]<br>[Separar nove elementos de uma foto de produtos vista de cima][g]<br>[@CiJianchao](usecases/627.md)
+
+</td><td id=case-448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276>][g]<br>[Separar a foto de um pote em camadas e retocar detalhes][g]<br>[@zhangweigt4](usecases/448.md)
+
+</td><td id=case-416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]<br>[Escolher PNG e SVG para futuras edições][g]<br>[@FalconG&#95;J](usecases/416.md)
+
+</td></tr>
+<tr><td id=case-307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]<br>[Substituir o texto da embalagem por coreano][g]<br>[@Shtihmas11](usecases/307.md)
+
+</td><td id=case-279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276>][g]<br>[Testar edições ao redor de um produto sem redesenhá-lo][g]<br>[@mosegaard](usecases/279.md)
+
+</td><td id=case-262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276>][g]<br>[Mudar a cor de uma caneca sem alterar o entorno][g]<br>[@BrandonCoatesAI](usecases/262.md)
+
+</td></tr>
+<tr><td id=case-257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>][g]<br>[Fazer prova virtual de roupas a partir de fotos de produto][g]<br>[@chicageek](usecases/257.md)
+
+</td><td id=case-228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276>][g]<br>[Aplicar uma instrução publicada a um design próprio][g]<br>[@acream&#95;1](usecases/228.md)
+
+</td><td id=case-70>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]<br>[Trocar o texto em um produto após a geração][g]<br>[@alexmichael](usecases/70.md)
+
+</td></tr>
+<tr><td id=case-5>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276>][g]<br>[Gerar um cartão de autenticidade para uma marca][g]<br>[@AmirMushich](usecases/5.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -472,21 +3165,197 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Cartazes e design gráfico
 
 <table><tbody valign=top>
-<tr><td id=case-1446 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276><br>Vinte faixas de fim de ano</a><a href=usecases/nb3-1446.md>+</a></td><td id=case-1535 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276><br>Cartaz de cinco linhas</a><a href=usecases/nb3-1535.md>+</a></td><td id=case-1389 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276><br>Capa de cidade em miniatura</a><a href=usecases/nb3-1389.md>+</a></td></tr>
-<tr><td id=case-1308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276><br>Tipografia urbana</a><a href=usecases/nb3-1308.md>+</a></td><td id=case-1310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276><br>Grafismo televisivo dos anos 70</a><a href=usecases/nb3-1310.md>+</a></td><td id=case-1033><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276><br>Pôster de personagem</a><a href=usecases/nb3-1033.md>+</a></td></tr>
-<tr><td id=case-1035><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276><br>Cartaz no vidro</a><a href=usecases/nb3-1035.md>+</a></td><td id=case-1036><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276><br>Colagem de viagem</a><a href=usecases/nb3-1036.md>+</a></td><td id=case-1037><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Capa em camadas</a><a href=usecases/nb3-1037.md>+</a></td></tr>
-<tr><td id=case-1060><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276><br>Hierarquia da capa</a><a href=usecases/nb3-1060.md>+</a></td><td id=case-916><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Capa pela letra</a><a href=usecases/nb3-916.md>+</a></td><td id=case-917><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276><br>Cartaz escolar</a><a href=usecases/nb3-917.md>+</a></td></tr>
-<tr><td id=case-80><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recolorir uma moto, alterar uma manchete e separar camadas</a><a href=usecases/80.md>+</a></td><td id=case-386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um caderno de esboços físico em um caderno digital</a><a href=usecases/386.md>+</a></td><td id=case-74><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar tipografia japonesa em uma bolsa e uma capa de disco</a><a href=usecases/74.md>+</a></td></tr>
-<tr><td id=case-787><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276><br>Capas da Udemy</a><a href=usecases/nb3-787.md>+</a></td><td id=case-769><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276><br>Recortes de Quioto</a><a href=usecases/nb3-769.md>+</a></td><td id=case-630><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276><br>Esconder palavras legíveis em fotos</a><a href=usecases/630.md>+</a></td></tr>
-<tr><td id=case-629><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276><br>Adicionar iluminação preservando a diagramação do texto</a><a href=usecases/629.md>+</a></td><td id=case-626><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adaptar uma landing page a três formatos de banner</a><a href=usecases/626.md>+</a></td><td id=case-624><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Controlar o texto de uma imagem de divulgação de um site</a><a href=usecases/624.md>+</a></td></tr>
-<tr><td id=case-551><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar um pôster de cinema com quatro instruções</a><a href=usecases/551.md>+</a></td><td id=case-550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276><br>Diagramar uma cena de Hamlet em formato de pôster</a><a href=usecases/550.md>+</a></td><td id=case-495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276><br>Recriar o cartaz de uma família de espiões</a><a href=usecases/495.md>+</a></td></tr>
-<tr><td id=case-457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276><br>Melhorar a nitidez de um banner e retocar seu gato</a><a href=usecases/457.md>+</a></td><td id=case-433><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alterar a data de um show e editar o preço no SVG</a><a href=usecases/433.md>+</a></td><td id=case-422><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Substituir uma flor e o texto de um logotipo</a><a href=usecases/422.md>+</a></td></tr>
-<tr><td id=case-420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alterar só um preço no panfleto de um restaurante</a><a href=usecases/420.md>+</a></td><td id=case-397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276><br>Gerar uma página dupla de revista com texto em japonês</a><a href=usecases/397.md>+</a></td><td id=case-391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar panfletos de divulgação local para uma oficina</a><a href=usecases/391.md>+</a></td></tr>
-<tr><td id=case-390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276><br>Gerar lombadas verticais a partir de pôsteres de anime</a><a href=usecases/390.md>+</a></td><td id=case-383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Posicionar o título da capa atrás de figuras recortadas</a><a href=usecases/383.md>+</a></td><td id=case-381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276><br>Verificar tipografia japonesa densa em imagens geradas</a><a href=usecases/381.md>+</a></td></tr>
-<tr><td id=case-302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar o texto da capa de um livro em um SVG exportado</a><a href=usecases/302.md>+</a></td><td id=case-273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276><br>Separar um pôster de foguete em recursos transparentes</a><a href=usecases/273.md>+</a></td><td id=case-255><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ajustar um título de cinema com um painel interativo</a><a href=usecases/255.md>+</a></td></tr>
-<tr><td id=case-242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um letreiro de néon com camadas luminosas alinhadas</a><a href=usecases/242.md>+</a></td><td id=case-129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276><br>Testar letras pequenas, sinalização e elementos transparentes</a><a href=usecases/129.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar semitransparência e SVG editável no mesmo estúdio</a><a href=usecases/61.md>+</a></td></tr>
-<tr><td id=case-35><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276><br>Criar letras góticas com renda ornamental</a><a href=usecases/35.md>+</a></td><td id=case-31><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276><br>Gerar uma capa de disco recursiva</a><a href=usecases/31.md>+</a></td><td id=case-25><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276><br>Criar um panfleto prateado em estilo brutalista</a><a href=usecases/25.md>+</a></td></tr>
-<tr><td id=case-8><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276><br>Criar páginas de um livro de fotografia imaginário</a><a href=usecases/8.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1649 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Tipografia de Peace Aid][g]<br>[@DamienService](usecases/nb3-1649.md)
+
+</td><td id=case-1446 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276>][g]<br>[Vinte faixas de fim de ano][g]<br>[@suke9800](usecases/nb3-1446.md)
+
+</td><td id=case-1535 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276>][g]<br>[Cartaz de cinco linhas][g]<br>[@createwithabs](usecases/nb3-1535.md)
+
+</td></tr>
+<tr><td id=case-1389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276>][g]<br>[Capa de cidade em miniatura][g]<br>[@boss&#95;leo&#95;liu](usecases/nb3-1389.md)
+
+</td><td id=case-1308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276>][g]<br>[Tipografia urbana][g]<br>[@Gdgtify](usecases/nb3-1308.md)
+
+</td><td id=case-1310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276>][g]<br>[Grafismo televisivo dos anos 70][g]<br>[@Gdgtify](usecases/nb3-1310.md)
+
+</td></tr>
+<tr><td id=case-1033>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276>][g]<br>[Pôster de personagem][g]<br>[@watermoonstudio](usecases/nb3-1033.md)
+
+</td><td id=case-1035>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276>][g]<br>[Cartaz no vidro][g]<br>[@endangered&#95;ai](usecases/nb3-1035.md)
+
+</td><td id=case-1036>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276>][g]<br>[Colagem de viagem][g]<br>[@iamsoulAI](usecases/nb3-1036.md)
+
+</td></tr>
+<tr><td id=case-1037>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276>][g]<br>[Capa em camadas][g]<br>[@NEIGHBOR&#95;MONKEY](usecases/nb3-1037.md)
+
+</td><td id=case-1060>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276>][g]<br>[Hierarquia da capa][g]<br>[@antonyaigc](usecases/nb3-1060.md)
+
+</td><td id=case-916>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276>][g]<br>[Capa pela letra][g]<br>[@Ohki](usecases/nb3-916.md)
+
+</td></tr>
+<tr><td id=case-917>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276>][g]<br>[Cartaz escolar][g]<br>[@Shadowsync2070s](usecases/nb3-917.md)
+
+</td><td id=case-80>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276>][g]<br>[Recolorir uma moto, alterar uma manchete e separar camadas][g]<br>[@direkturcrypto](usecases/80.md)
+
+</td><td id=case-386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276>][g]<br>[Transformar um caderno de esboços físico em um caderno digital][g]<br>[@crtvTeknologist](usecases/386.md)
+
+</td></tr>
+<tr><td id=case-74>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276>][g]<br>[Testar tipografia japonesa em uma bolsa e uma capa de disco][g]<br>[@ctgptlb](usecases/74.md)
+
+</td><td id=case-787>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276>][g]<br>[Capas da Udemy][g]<br>[@bushdog](usecases/nb3-787.md)
+
+</td><td id=case-769>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276>][g]<br>[Recortes de Quioto][g]<br>[@tekitoo&#95;T&#95;cher](usecases/nb3-769.md)
+
+</td></tr>
+<tr><td id=case-630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276>][g]<br>[Esconder palavras legíveis em fotos][g]<br>[@nateherk](usecases/630.md)
+
+</td><td id=case-629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276>][g]<br>[Adicionar iluminação preservando a diagramação do texto][g]<br>[@iibu&#95;jp](usecases/629.md)
+
+</td><td id=case-626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276>][g]<br>[Adaptar uma landing page a três formatos de banner][g]<br>[@satomi112504](usecases/626.md)
+
+</td></tr>
+<tr><td id=case-624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276>][g]<br>[Controlar o texto de uma imagem de divulgação de um site][g]<br>[@isshy&#95;ai&#95;life](usecases/624.md)
+
+</td><td id=case-551>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276>][g]<br>[Editar um pôster de cinema com quatro instruções][g]<br>[@bhushanpawar&#95;ai](usecases/551.md)
+
+</td><td id=case-550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276>][g]<br>[Diagramar uma cena de Hamlet em formato de pôster][g]<br>[@emollick](usecases/550.md)
+
+</td></tr>
+<tr><td id=case-495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276>][g]<br>[Recriar o cartaz de uma família de espiões][g]<br>[@PotatoCrusaderV](usecases/495.md)
+
+</td><td id=case-457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276>][g]<br>[Melhorar a nitidez de um banner e retocar seu gato][g]<br>[@PleistosceneLyf](usecases/457.md)
+
+</td><td id=case-433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276>][g]<br>[Alterar a data de um show e editar o preço no SVG][g]<br>[@Bezalel&#95;X](usecases/433.md)
+
+</td></tr>
+<tr><td id=case-422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276>][g]<br>[Substituir uma flor e o texto de um logotipo][g]<br>[@konmari&#95;tweet](usecases/422.md)
+
+</td><td id=case-420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276>][g]<br>[Alterar só um preço no panfleto de um restaurante][g]<br>[@kicdcry](usecases/420.md)
+
+</td><td id=case-397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276>][g]<br>[Gerar uma página dupla de revista com texto em japonês][g]<br>[@toshikaz55](usecases/397.md)
+
+</td></tr>
+<tr><td id=case-391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276>][g]<br>[Criar panfletos de divulgação local para uma oficina][g]<br>[@TheValues](usecases/391.md)
+
+</td><td id=case-390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276>][g]<br>[Gerar lombadas verticais a partir de pôsteres de anime][g]<br>[@aimikoda](usecases/390.md)
+
+</td><td id=case-383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276>][g]<br>[Posicionar o título da capa atrás de figuras recortadas][g]<br>[@RBLabQ](usecases/383.md)
+
+</td></tr>
+<tr><td id=case-381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276>][g]<br>[Verificar tipografia japonesa densa em imagens geradas][g]<br>[@DaysHakuba](usecases/381.md)
+
+</td><td id=case-302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276>][g]<br>[Editar o texto da capa de um livro em um SVG exportado][g]<br>[@NirDiamantAI](usecases/302.md)
+
+</td><td id=case-273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276>][g]<br>[Separar um pôster de foguete em recursos transparentes][g]<br>[@dasfacc](usecases/273.md)
+
+</td></tr>
+<tr><td id=case-255>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276>][g]<br>[Ajustar um título de cinema com um painel interativo][g]<br>[@soumyadesign](usecases/255.md)
+
+</td><td id=case-242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276>][g]<br>[Animar um letreiro de néon com camadas luminosas alinhadas][g]<br>[@gcduncombe](usecases/242.md)
+
+</td><td id=case-129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276>][g]<br>[Testar letras pequenas, sinalização e elementos transparentes][g]<br>[@nayuengin](usecases/129.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[Testar semitransparência e SVG editável no mesmo estúdio][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-35>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276>][g]<br>[Criar letras góticas com renda ornamental][g]<br>[@nmatares](usecases/35.md)
+
+</td><td id=case-31>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276>][g]<br>[Gerar uma capa de disco recursiva][g]<br>[@fofrAI](usecases/31.md)
+
+</td></tr>
+<tr><td id=case-25>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276>][g]<br>[Criar um panfleto prateado em estilo brutalista][g]<br>[@blueemi99](usecases/25.md)
+
+</td><td id=case-8>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276>][g]<br>[Criar páginas de um livro de fotografia imaginário][g]<br>[@fofrAI](usecases/8.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="poster-25d"></a>
@@ -494,19 +3363,175 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Cartazes e cartões 2.5D
 
 <table><tbody valign=top>
-<tr><td id=case-1441 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bonde do porto em relevo</a><a href=usecases/nb3-1441.md>+</a></td><td id=case-1365 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cartão de papel em paralaxe</a><a href=usecases/nb3-1365.md>+</a></td><td id=case-1366 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Foto natalina em relevo</a><a href=usecases/nb3-1366.md>+</a></td></tr>
-<tr><td id=case-1247><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Alinhamento de camadas</a><a href=usecases/nb3-1247.md>+</a></td><td id=case-1130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276><br>Câmera entre camadas</a><a href=usecases/nb3-1130.md>+</a></td><td id=case-1039><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profundidade em camadas</a><a href=usecases/nb3-1039.md>+</a></td></tr>
-<tr><td id=case-906><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Garagem em 25 camadas</a><a href=usecases/nb3-906.md>+</a></td><td id=case-907><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaxe em três planos</a><a href=usecases/nb3-907.md>+</a></td><td id=case-908><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oceano no livro</a><a href=usecases/nb3-908.md>+</a></td></tr>
-<tr><td id=case-909><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaxe de produto</a><a href=usecases/nb3-909.md>+</a></td><td id=case-547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renderizar pôsteres de produto com paralaxe a 60 FPS</a><a href=usecases/547.md>+</a></td><td id=case-470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar cartas Pokémon com paralaxe 2.5D</a><a href=usecases/470.md>+</a></td></tr>
-<tr><td id=case-462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gravar uma cena com paralaxe em DVD</a><a href=usecases/462.md>+</a></td><td id=case-779><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pôster de Jimbocho</a><a href=usecases/nb3-779.md>+</a></td><td id=case-778><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ilustração de carta</a><a href=usecases/nb3-778.md>+</a></td></tr>
-<tr><td id=case-776><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>74 camadas interativas</a><a href=usecases/nb3-776.md>+</a></td><td id=case-761><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Holograma em camadas</a><a href=usecases/nb3-761.md>+</a></td><td id=case-760><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Carta imersiva</a><a href=usecases/nb3-760.md>+</a></td></tr>
-<tr><td id=case-750><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cartas de 18 camadas</a><a href=usecases/nb3-750.md>+</a></td><td id=case-725><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pôster 2.5D</a><a href=usecases/nb3-725.md>+</a></td><td id=case-712><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cartão Muse</a><a href=usecases/nb3-712.md>+</a></td></tr>
-<tr><td id=case-703><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cartas holográficas</a><a href=usecases/nb3-703.md>+</a></td><td id=case-695><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cartas lenticulares</a><a href=usecases/nb3-695.md>+</a></td><td id=case-673><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma paisagem pintada a guache em quinze camadas</a><a href=usecases/673.md>+</a></td></tr>
-<tr><td id=case-670><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Desdobrar uma foto em planos de profundidade</a><a href=usecases/670.md>+</a></td><td id=case-669><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um quadro luminoso de papel com oito camadas</a><a href=usecases/669.md>+</a></td><td id=case-644><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma cidade de ficção científica em seis planos de profundidade</a><a href=usecases/644.md>+</a></td></tr>
-<tr><td id=case-641><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renderizar uma malha de profundidade a partir de uma imagem plana</a><a href=usecases/641.md>+</a></td><td id=case-640><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reconstruir uma câmera multiplano em WebGL2</a><a href=usecases/640.md>+</a></td><td id=case-601><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar camadas próximas e distantes a velocidades diferentes</a><a href=usecases/601.md>+</a></td></tr>
-<tr><td id=case-600><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma cena subaquática de cinco camadas no Three.js</a><a href=usecases/600.md>+</a></td><td id=case-599><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renderizar um quadro em relevo animado com cinco camadas</a><a href=usecases/599.md>+</a></td><td id=case-552><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar uma carta holográfica com quatro mapas de imagem</a><a href=usecases/552.md>+</a></td></tr>
-<tr><td id=case-549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma imagem estática de uma estufa em quatro planos de profundidade</a><a href=usecases/549.md>+</a></td><td id=case-548><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma carta colecionável holográfica em WebGL</a><a href=usecases/548.md>+</a></td><td id=case-546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um estúdio de pôsteres 3D com efeito de relevo</a><a href=usecases/546.md>+</a></td></tr>
-<tr><td id=case-515><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adicionar paralaxe 2.5D a um pôster no Google Flow</a><a href=usecases/515.md>+</a></td><td id=case-505><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar loops de paralaxe com camadas transparentes</a><a href=usecases/505.md>+</a></td><td></td></tr>
+<tr><td id=case-1643 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[Robô fora do quadro][g]<br>[@FiniYang](usecases/nb3-1643.md)
+
+</td><td id=case-1441 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276>][g]<br>[Bonde do porto em relevo][g]<br>[@Toolsai](usecases/nb3-1441.md)
+
+</td><td id=case-1365 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276>][g]<br>[Cartão de papel em paralaxe][g]<br>[@elle&#95;elle&#95;e](usecases/nb3-1365.md)
+
+</td></tr>
+<tr><td id=case-1366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276>][g]<br>[Foto natalina em relevo][g]<br>[@agent&#95;veyrul](usecases/nb3-1366.md)
+
+</td><td id=case-1247>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276>][g]<br>[Alinhamento de camadas][g]<br>[@maobao&#95;ai](usecases/nb3-1247.md)
+
+</td><td id=case-1130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276>][g]<br>[Câmera entre camadas][g]<br>[@llz0072](usecases/nb3-1130.md)
+
+</td></tr>
+<tr><td id=case-1039>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276>][g]<br>[Profundidade em camadas][g]<br>[@AwajiAqua](usecases/nb3-1039.md)
+
+</td><td id=case-906>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276>][g]<br>[Garagem em 25 camadas][g]<br>[@kawasaki&#95;aic](usecases/nb3-906.md)
+
+</td><td id=case-907>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276>][g]<br>[Paralaxe em três planos][g]<br>[@AvantiDx](usecases/nb3-907.md)
+
+</td></tr>
+<tr><td id=case-908>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276>][g]<br>[Oceano no livro][g]<br>[@Mrzxy91](usecases/nb3-908.md)
+
+</td><td id=case-909>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276>][g]<br>[Paralaxe de produto][g]<br>[@HeyerSascha](usecases/nb3-909.md)
+
+</td><td id=case-547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276>][g]<br>[Renderizar pôsteres de produto com paralaxe a 60 FPS][g]<br>[@maobao&#95;ai](usecases/547.md)
+
+</td></tr>
+<tr><td id=case-470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276>][g]<br>[Animar cartas Pokémon com paralaxe 2.5D][g]<br>[@LerSentAI](usecases/470.md)
+
+</td><td id=case-462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276>][g]<br>[Gravar uma cena com paralaxe em DVD][g]<br>[@chiu&#95;hans](usecases/462.md)
+
+</td><td id=case-779>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276>][g]<br>[Pôster de Jimbocho][g]<br>[@sugimoto&#95;design](usecases/nb3-779.md)
+
+</td></tr>
+<tr><td id=case-778>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276>][g]<br>[Ilustração de carta][g]<br>[@reneromero08](usecases/nb3-778.md)
+
+</td><td id=case-776>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276>][g]<br>[74 camadas interativas][g]<br>[@TinaLearning](usecases/nb3-776.md)
+
+</td><td id=case-761>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276>][g]<br>[Holograma em camadas][g]<br>[@hinata877889737](usecases/nb3-761.md)
+
+</td></tr>
+<tr><td id=case-760>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276>][g]<br>[Carta imersiva][g]<br>[@hinata877889737](usecases/nb3-760.md)
+
+</td><td id=case-750>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276>][g]<br>[Cartas de 18 camadas][g]<br>[@badanmunut](usecases/nb3-750.md)
+
+</td><td id=case-725>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276>][g]<br>[Pôster 2.5D][g]<br>[@cheerselflin](usecases/nb3-725.md)
+
+</td></tr>
+<tr><td id=case-712>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276>][g]<br>[Cartão Muse][g]<br>[@abss884](usecases/nb3-712.md)
+
+</td><td id=case-703>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276>][g]<br>[Cartas holográficas][g]<br>[@Moblacksoil](usecases/nb3-703.md)
+
+</td><td id=case-695>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276>][g]<br>[Cartas lenticulares][g]<br>[@yrzhe&#95;top](usecases/nb3-695.md)
+
+</td></tr>
+<tr><td id=case-673>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276>][g]<br>[Separar uma paisagem pintada a guache em quinze camadas][g]<br>[@t&#95;h&#95;builds](usecases/673.md)
+
+</td><td id=case-670>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276>][g]<br>[Desdobrar uma foto em planos de profundidade][g]<br>[@tokufxug](usecases/670.md)
+
+</td><td id=case-669>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276>][g]<br>[Criar um quadro luminoso de papel com oito camadas][g]<br>[@CeceMakes](usecases/669.md)
+
+</td></tr>
+<tr><td id=case-644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276>][g]<br>[Separar uma cidade de ficção científica em seis planos de profundidade][g]<br>[@NotInYourFeed](usecases/644.md)
+
+</td><td id=case-641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276>][g]<br>[Renderizar uma malha de profundidade a partir de uma imagem plana][g]<br>[@KimTheara18](usecases/641.md)
+
+</td><td id=case-640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276>][g]<br>[Reconstruir uma câmera multiplano em WebGL2][g]<br>[@adayer&#95;](usecases/640.md)
+
+</td></tr>
+<tr><td id=case-601>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276>][g]<br>[Animar camadas próximas e distantes a velocidades diferentes][g]<br>[@ponzponz15](usecases/601.md)
+
+</td><td id=case-600>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276>][g]<br>[Criar uma cena subaquática de cinco camadas no Three.js][g]<br>[@ryma&#95;jp](usecases/600.md)
+
+</td><td id=case-599>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276>][g]<br>[Renderizar um quadro em relevo animado com cinco camadas][g]<br>[@dodoaiaikk](usecases/599.md)
+
+</td></tr>
+<tr><td id=case-552>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276>][g]<br>[Reiluminar uma carta holográfica com quatro mapas de imagem][g]<br>[@Moblacksoil](usecases/552.md)
+
+</td><td id=case-549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276>][g]<br>[Separar uma imagem estática de uma estufa em quatro planos de profundidade][g]<br>[@benlinbaofu](usecases/549.md)
+
+</td><td id=case-548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276>][g]<br>[Criar uma carta colecionável holográfica em WebGL][g]<br>[@Kedashu](usecases/548.md)
+
+</td></tr>
+<tr><td id=case-546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276>][g]<br>[Criar um estúdio de pôsteres 3D com efeito de relevo][g]<br>[@antigravity](usecases/546.md)
+
+</td><td id=case-515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276>][g]<br>[Adicionar paralaxe 2.5D a um pôster no Google Flow][g]<br>[@linlin454136](usecases/515.md)
+
+</td><td id=case-505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276>][g]<br>[Criar loops de paralaxe com camadas transparentes][g]<br>[@studio&#95;yebisu](usecases/505.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="illustration"></a>
@@ -514,34 +3539,414 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Personagens e ilustração
 
 <table><tbody valign=top>
-<tr><td id=case-1442 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276><br>Um papel de parede para duas telas</a><a href=usecases/nb3-1442.md>+</a></td><td id=case-1507 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276><br>De desenho a miniatura</a><a href=usecases/nb3-1507.md>+</a></td><td id=case-1511 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276><br>Mascote em carta de tarô</a><a href=usecases/nb3-1511.md>+</a></td></tr>
-<tr><td id=case-1514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276><br>Esboço de calçado</a><a href=usecases/nb3-1514.md>+</a></td><td id=case-1528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276><br>Preservar o traço</a><a href=usecases/nb3-1528.md>+</a></td><td id=case-1541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276><br>Referência de caleidoscópio</a><a href=usecases/nb3-1541.md>+</a></td></tr>
-<tr><td id=case-1550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276><br>Chuva de estrelas</a><a href=usecases/nb3-1550.md>+</a></td><td id=case-1339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276><br>Dez estilos em 2K</a><a href=usecases/nb3-1339.md>+</a></td><td id=case-1388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276><br>Criação de personagem em etapas</a><a href=usecases/nb3-1388.md>+</a></td></tr>
-<tr><td id=case-1390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276><br>Ficha de roupas anotada</a><a href=usecases/nb3-1390.md>+</a></td><td id=case-1409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276><br>Uma ilha próspera</a><a href=usecases/nb3-1409.md>+</a></td><td id=case-1273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276><br>Paletas japonesas antigas</a><a href=usecases/nb3-1273.md>+</a></td></tr>
-<tr><td id=case-1278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276><br>Fundo do Grand Canyon</a><a href=usecases/nb3-1278.md>+</a></td><td id=case-1279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276><br>Releitura de desenhos</a><a href=usecases/nb3-1279.md>+</a></td><td id=case-1280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276><br>Ficha de mascote</a><a href=usecases/nb3-1280.md>+</a></td></tr>
-<tr><td id=case-1281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276><br>Consistência de perfil</a><a href=usecases/nb3-1281.md>+</a></td><td id=case-1309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276><br>Encontros de filmes</a><a href=usecases/nb3-1309.md>+</a></td><td id=case-1317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276><br>Tacos de Natal</a><a href=usecases/nb3-1317.md>+</a></td></tr>
-<tr><td id=case-1150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276><br>Página para colorir</a><a href=usecases/nb3-1150.md>+</a></td><td id=case-1161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276><br>Proporções chibi</a><a href=usecases/nb3-1161.md>+</a></td><td id=case-1182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276><br>Criador de personagens</a><a href=usecases/nb3-1182.md>+</a></td></tr>
-<tr><td id=case-1202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276><br>Ilustrações de livro digital</a><a href=usecases/nb3-1202.md>+</a></td><td id=case-1052><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276><br>Abstrações</a><a href=usecases/nb3-1052.md>+</a></td><td id=case-1053><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276><br>Metáfora visual</a><a href=usecases/nb3-1053.md>+</a></td></tr>
-<tr><td id=case-1054><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276><br>Guaxinim maximalista</a><a href=usecases/nb3-1054.md>+</a></td><td id=case-1055><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Frase em GIF</a><a href=usecases/nb3-1055.md>+</a></td><td id=case-1056><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276><br>Retrato entre flores</a><a href=usecases/nb3-1056.md>+</a></td></tr>
-<tr><td id=case-1058><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276><br>Figurinhas de personagem</a><a href=usecases/nb3-1058.md>+</a></td><td id=case-1078><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276><br>Varanda isométrica</a><a href=usecases/nb3-1078.md>+</a></td><td id=case-1080><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276><br>Selos de Ano Novo</a><a href=usecases/nb3-1080.md>+</a></td></tr>
-<tr><td id=case-1083><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276><br>Foto e desenho</a><a href=usecases/nb3-1083.md>+</a></td><td id=case-1090><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276><br>Esboços urbanos</a><a href=usecases/nb3-1090.md>+</a></td><td id=case-918><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276><br>16 adesivos LINE</a><a href=usecases/nb3-918.md>+</a></td></tr>
-<tr><td id=case-919><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276><br>Frases para adesivos</a><a href=usecases/nb3-919.md>+</a></td><td id=case-920><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276><br>Pés do Curupira</a><a href=usecases/nb3-920.md>+</a></td><td id=case-921><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276><br>Fichas de personagens</a><a href=usecases/nb3-921.md>+</a></td></tr>
-<tr><td id=case-922><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276><br>Pixels com Weft</a><a href=usecases/nb3-922.md>+</a></td><td id=case-834><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ficha de fitness</a><a href=usecases/nb3-834.md>+</a></td><td id=case-53><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recuperar partes ocultas ao decompor uma ilustração</a><a href=usecases/53.md>+</a></td></tr>
-<tr><td id=case-2><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar um personagem e criar roupas alternativas</a><a href=usecases/2.md>+</a></td><td id=case-829><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276><br>Cena de lanche</a><a href=usecases/nb3-829.md>+</a></td><td id=case-827><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Levitação em pontos</a><a href=usecases/nb3-827.md>+</a></td></tr>
-<tr><td id=case-822><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276><br>Retrato alienígena</a><a href=usecases/nb3-822.md>+</a></td><td id=case-818><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276><br>Aula pré-histórica</a><a href=usecases/nb3-818.md>+</a></td><td id=case-817><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276><br>Seis adesivos</a><a href=usecases/nb3-817.md>+</a></td></tr>
-<tr><td id=case-804><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arte de caminhões</a><a href=usecases/nb3-804.md>+</a></td><td id=case-794><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276><br>Seis vistas</a><a href=usecases/nb3-794.md>+</a></td><td id=case-793><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276><br>Mensageiro de néon</a><a href=usecases/nb3-793.md>+</a></td></tr>
-<tr><td id=case-764><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276><br>Ficha de personagem</a><a href=usecases/nb3-764.md>+</a></td><td id=case-755><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276><br>Meme de quatro bots</a><a href=usecases/nb3-755.md>+</a></td><td id=case-746><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276><br>Trajes do canal</a><a href=usecases/nb3-746.md>+</a></td></tr>
-<tr><td id=case-738><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276><br>Troca de personagem</a><a href=usecases/nb3-738.md>+</a></td><td id=case-657><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276><br>Aplicar um estilo de ilustração salvo a uma imagem de fadas</a><a href=usecases/657.md>+</a></td><td id=case-628><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar a roupa de um personagem com camadas alinhadas</a><a href=usecases/628.md>+</a></td></tr>
-<tr><td id=case-491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276><br>Desenhar personagens com traços coloridos</a><a href=usecases/491.md>+</a></td><td id=case-451><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276><br>Aplicar um estilo de ilustração a uma cena com cavaleiros</a><a href=usecases/451.md>+</a></td><td id=case-436><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276><br>Transformar um autorretrato em um hamster hacker</a><a href=usecases/436.md>+</a></td></tr>
-<tr><td id=case-435><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276><br>Gerar ilustrações transparentes reutilizáveis</a><a href=usecases/435.md>+</a></td><td id=case-428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276><br>Explorar composições de arte contemporânea</a><a href=usecases/428.md>+</a></td><td id=case-405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276><br>Variar as poses e os ângulos de um personagem</a><a href=usecases/405.md>+</a></td></tr>
-<tr><td id=case-402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276><br>Criar artes de um mascote de inverno e um adesivo transparente</a><a href=usecases/402.md>+</a></td><td id=case-388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276><br>Dar um visual 3D a um avatar pessoal</a><a href=usecases/388.md>+</a></td><td id=case-384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276><br>Recriar Gravity Falls em desenho animado e live-action</a><a href=usecases/384.md>+</a></td></tr>
-<tr><td id=case-382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276><br>Ilustrar um evento com base no visual de quem o organiza</a><a href=usecases/382.md>+</a></td><td id=case-371><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276><br>Reproduzir a textura de adesivos em um exercício de oficina</a><a href=usecases/371.md>+</a></td><td id=case-340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276><br>Adicionar a cauda que falta a um personagem</a><a href=usecases/340.md>+</a></td></tr>
-<tr><td id=case-319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276><br>Personagem de outro jogo em uma arena de combate</a><a href=usecases/319.md>+</a></td><td id=case-310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276><br>Rã de vidro turquesa em fundo branco</a><a href=usecases/310.md>+</a></td><td id=case-222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reconstruir uma ilustração a partir de duas camadas</a><a href=usecases/222.md>+</a></td></tr>
-<tr><td id=case-218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276><br>Ilustração de borboleta a lápis de cor</a><a href=usecases/218.md>+</a></td><td id=case-216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276><br>Transformar uma imagem em ilustração dos anos 1930</a><a href=usecases/216.md>+</a></td><td id=case-206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276><br>Coleção de adesivos de personagens ilustrados</a><a href=usecases/206.md>+</a></td></tr>
-<tr><td id=case-130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276><br>Combinar vários desenhos em uma composição</a><a href=usecases/130.md>+</a></td><td id=case-124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276><br>Esconder um avatar em uma ilustração de procurar e achar</a><a href=usecases/124.md>+</a></td><td id=case-122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276><br>Manter a consistência de figurinhas do LINE entre edições</a><a href=usecases/122.md>+</a></td></tr>
-<tr><td id=case-73><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276><br>Transformar um resultado fotográfico em ilustração de anime</a><a href=usecases/73.md>+</a></td><td id=case-68><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276><br>Testar se o estilo da obra de referência é preservado</a><a href=usecases/68.md>+</a></td><td id=case-59><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar a decomposição em camadas</a><a href=usecases/59.md>+</a></td></tr>
-<tr><td id=case-50><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276><br>Reorganizar elementos de uma obra original</a><a href=usecases/50.md>+</a></td><td id=case-48><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276><br>Criar expressões após separar uma ilustração</a><a href=usecases/48.md>+</a></td><td id=case-46><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276><br>Examinar as bordas do cabelo e das orelhas após separar um personagem</a><a href=usecases/46.md>+</a></td></tr>
-<tr><td id=case-44><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Extrair camadas rasterizadas de um personagem com Claude Code</a><a href=usecases/44.md>+</a></td><td id=case-4><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276><br>Separar uma ilustração com uma instrução em japonês</a><a href=usecases/4.md>+</a></td><td></td></tr>
+<tr><td id=case-1593 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[Colagem de iglu][g]<br>[@LoganWorkmanArt](usecases/nb3-1593.md)
+
+</td><td id=case-1600 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[Diplomata alienígena][g]<br>[@Alaryn&#95;Heart](usecases/nb3-1600.md)
+
+</td><td id=case-1608 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[Trem KiHa 185][g]<br>[@katsumoto&#95;ukyou](usecases/nb3-1608.md)
+
+</td></tr>
+<tr><td id=case-1611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[Mascote cibernética][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1611.md)
+
+</td><td id=case-1612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[Grupo na praia][g]<br>[@yuto01403093](usecases/nb3-1612.md)
+
+</td><td id=case-1617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[Figurinhas animadas de pets][g]<br>[@googlejapan](usecases/nb3-1617.md)
+
+</td></tr>
+<tr><td id=case-1620>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[Três vistas de Glen][g]<br>[@tisch&#95;eins](usecases/nb3-1620.md)
+
+</td><td id=case-1627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[Falhas nas minifiguras][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1627.md)
+
+</td><td id=case-1647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[Ouro sobre gesso rachado][g]<br>[@churvikv](usecases/nb3-1647.md)
+
+</td></tr>
+<tr><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[Drone criogênico][g]<br>[@RockGrokAI](usecases/nb3-1654.md)
+
+</td><td id=case-1658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[Paleta de Yuki][g]<br>[@0xMrWzrd](usecases/nb3-1658.md)
+
+</td><td id=case-1442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>][g]<br>[Um papel de parede para duas telas][g]<br>[@1thomasalan](usecases/nb3-1442.md)
+
+</td></tr>
+<tr><td id=case-1507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>][g]<br>[De desenho a miniatura][g]<br>[@StarLibra07](usecases/nb3-1507.md)
+
+</td><td id=case-1511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>][g]<br>[Mascote em carta de tarô][g]<br>[@Rito15](usecases/nb3-1511.md)
+
+</td><td id=case-1514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>][g]<br>[Esboço de calçado][g]<br>[@Airijinpei](usecases/nb3-1514.md)
+
+</td></tr>
+<tr><td id=case-1528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>][g]<br>[Preservar o traço][g]<br>[@nobtan&#95;x25](usecases/nb3-1528.md)
+
+</td><td id=case-1541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>][g]<br>[Referência de caleidoscópio][g]<br>[@kaleido&#95;color](usecases/nb3-1541.md)
+
+</td><td id=case-1550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>][g]<br>[Chuva de estrelas][g]<br>[@createwithabs](usecases/nb3-1550.md)
+
+</td></tr>
+<tr><td id=case-1339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>][g]<br>[Dez estilos em 2K][g]<br>[@solplum](usecases/nb3-1339.md)
+
+</td><td id=case-1388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276>][g]<br>[Criação de personagem em etapas][g]<br>[@nobtan&#95;x25](usecases/nb3-1388.md)
+
+</td><td id=case-1390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276>][g]<br>[Ficha de roupas anotada][g]<br>[@Rakel076](usecases/nb3-1390.md)
+
+</td></tr>
+<tr><td id=case-1409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>][g]<br>[Uma ilha próspera][g]<br>[@im&#95;compounding](usecases/nb3-1409.md)
+
+</td><td id=case-1273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276>][g]<br>[Paletas japonesas antigas][g]<br>[@&#95;jaydeepkarale](usecases/nb3-1273.md)
+
+</td><td id=case-1278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276>][g]<br>[Fundo do Grand Canyon][g]<br>[@dai&#95;miyabi&#95;](usecases/nb3-1278.md)
+
+</td></tr>
+<tr><td id=case-1279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276>][g]<br>[Releitura de desenhos][g]<br>[@MenkyoAnimes](usecases/nb3-1279.md)
+
+</td><td id=case-1280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276>][g]<br>[Ficha de mascote][g]<br>[@supremeUAA](usecases/nb3-1280.md)
+
+</td><td id=case-1281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276>][g]<br>[Consistência de perfil][g]<br>[@aidaoboro](usecases/nb3-1281.md)
+
+</td></tr>
+<tr><td id=case-1309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>][g]<br>[Encontros de filmes][g]<br>[@Gdgtify](usecases/nb3-1309.md)
+
+</td><td id=case-1317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276>][g]<br>[Tacos de Natal][g]<br>[@JasonHeatony7](usecases/nb3-1317.md)
+
+</td><td id=case-1150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>][g]<br>[Página para colorir][g]<br>[@heathergreen](usecases/nb3-1150.md)
+
+</td></tr>
+<tr><td id=case-1161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276>][g]<br>[Proporções chibi][g]<br>[@nobtan&#95;x25](usecases/nb3-1161.md)
+
+</td><td id=case-1182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276>][g]<br>[Criador de personagens][g]<br>[@cyberprix&#95;x](usecases/nb3-1182.md)
+
+</td><td id=case-1202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276>][g]<br>[Ilustrações de livro digital][g]<br>[@Seong-Park](usecases/nb3-1202.md)
+
+</td></tr>
+<tr><td id=case-1052>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>][g]<br>[Abstrações][g]<br>[@hanaponodata](usecases/nb3-1052.md)
+
+</td><td id=case-1053>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>][g]<br>[Metáfora visual][g]<br>[@hanaponodata](usecases/nb3-1053.md)
+
+</td><td id=case-1054>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276>][g]<br>[Guaxinim maximalista][g]<br>[@hanaponodata](usecases/nb3-1054.md)
+
+</td></tr>
+<tr><td id=case-1055>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]<br>[Frase em GIF][g]<br>[@hanaponodata](usecases/nb3-1055.md)
+
+</td><td id=case-1056>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>][g]<br>[Retrato entre flores][g]<br>[@Poyom&#95;f](usecases/nb3-1056.md)
+
+</td><td id=case-1058>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276>][g]<br>[Figurinhas de personagem][g]<br>[@christchisato](usecases/nb3-1058.md)
+
+</td></tr>
+<tr><td id=case-1078>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276>][g]<br>[Varanda isométrica][g]<br>[@NekDenis](usecases/nb3-1078.md)
+
+</td><td id=case-1080>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276>][g]<br>[Selos de Ano Novo][g]<br>[@yuzuirocreate](usecases/nb3-1080.md)
+
+</td><td id=case-1083>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276>][g]<br>[Foto e desenho][g]<br>[@Goodmanprotocol](usecases/nb3-1083.md)
+
+</td></tr>
+<tr><td id=case-1090>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276>][g]<br>[Esboços urbanos][g]<br>[@nisha&#95;gowdaa](usecases/nb3-1090.md)
+
+</td><td id=case-918>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276>][g]<br>[16 adesivos LINE][g]<br>[@hukuly](usecases/nb3-918.md)
+
+</td><td id=case-919>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276>][g]<br>[Frases para adesivos][g]<br>[@hana&#95;diversity](usecases/nb3-919.md)
+
+</td></tr>
+<tr><td id=case-920>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276>][g]<br>[Pés do Curupira][g]<br>[@nardeli03](usecases/nb3-920.md)
+
+</td><td id=case-921>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276>][g]<br>[Fichas de personagens][g]<br>[@CreatedByTosin](usecases/nb3-921.md)
+
+</td><td id=case-922>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276>][g]<br>[Pixels com Weft][g]<br>[@ogdouble&#95;d](usecases/nb3-922.md)
+
+</td></tr>
+<tr><td id=case-834>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]<br>[Ficha de fitness][g]<br>[@ArmandasPuckus](usecases/nb3-834.md)
+
+</td><td id=case-53>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]<br>[Recuperar partes ocultas ao decompor uma ilustração][g]<br>[@midori&#95;tatsuta](usecases/53.md)
+
+</td><td id=case-2>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]<br>[Separar um personagem e criar roupas alternativas][g]<br>[@notoro&#95;ai](usecases/2.md)
+
+</td></tr>
+<tr><td id=case-829>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276>][g]<br>[Cena de lanche][g]<br>[@Canario19XX](usecases/nb3-829.md)
+
+</td><td id=case-827>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]<br>[Levitação em pontos][g]<br>[@Heyotter666](usecases/nb3-827.md)
+
+</td><td id=case-822>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276>][g]<br>[Retrato alienígena][g]<br>[@VilasMagare5](usecases/nb3-822.md)
+
+</td></tr>
+<tr><td id=case-818>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>][g]<br>[Aula pré-histórica][g]<br>[@kurou&#95;nekomaru](usecases/nb3-818.md)
+
+</td><td id=case-817>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276>][g]<br>[Seis adesivos][g]<br>[@officialvikinga](usecases/nb3-817.md)
+
+</td><td id=case-804>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]<br>[Arte de caminhões][g]<br>[@mat&#95;een](usecases/nb3-804.md)
+
+</td></tr>
+<tr><td id=case-794>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276>][g]<br>[Seis vistas][g]<br>[@brestho](usecases/nb3-794.md)
+
+</td><td id=case-793>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>][g]<br>[Mensageiro de néon][g]<br>[@RockGrokAI](usecases/nb3-793.md)
+
+</td><td id=case-764>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>][g]<br>[Ficha de personagem][g]<br>[@K9&#95;POLICE](usecases/nb3-764.md)
+
+</td></tr>
+<tr><td id=case-755>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>][g]<br>[Meme de quatro bots][g]<br>[@Kyujin&#95;d](usecases/nb3-755.md)
+
+</td><td id=case-746>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276>][g]<br>[Trajes do canal][g]<br>[@FriskJunky](usecases/nb3-746.md)
+
+</td><td id=case-738>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276>][g]<br>[Troca de personagem][g]<br>[@nullbytestack](usecases/nb3-738.md)
+
+</td></tr>
+<tr><td id=case-657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276>][g]<br>[Aplicar um estilo de ilustração salvo a uma imagem de fadas][g]<br>[@heathergreen](usecases/657.md)
+
+</td><td id=case-628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]<br>[Trocar a roupa de um personagem com camadas alinhadas][g]<br>[@AIGENTRA&#95;X](usecases/628.md)
+
+</td><td id=case-491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276>][g]<br>[Desenhar personagens com traços coloridos][g]<br>[@tkm&#95;hmng8](usecases/491.md)
+
+</td></tr>
+<tr><td id=case-451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276>][g]<br>[Aplicar um estilo de ilustração a uma cena com cavaleiros][g]<br>[@ttywisp](usecases/451.md)
+
+</td><td id=case-436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>][g]<br>[Transformar um autorretrato em um hamster hacker][g]<br>[@aprilwright](usecases/436.md)
+
+</td><td id=case-435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276>][g]<br>[Gerar ilustrações transparentes reutilizáveis][g]<br>[@rika&#95;&#95;illust](usecases/435.md)
+
+</td></tr>
+<tr><td id=case-428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276>][g]<br>[Explorar composições de arte contemporânea][g]<br>[@TenTenBoh](usecases/428.md)
+
+</td><td id=case-405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276>][g]<br>[Variar as poses e os ângulos de um personagem][g]<br>[@star&#95;flow&#95;ai](usecases/405.md)
+
+</td><td id=case-402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>][g]<br>[Criar artes de um mascote de inverno e um adesivo transparente][g]<br>[@hssyuu1500](usecases/402.md)
+
+</td></tr>
+<tr><td id=case-388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276>][g]<br>[Dar um visual 3D a um avatar pessoal][g]<br>[@u16tanaka](usecases/388.md)
+
+</td><td id=case-384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276>][g]<br>[Recriar Gravity Falls em desenho animado e live-action][g]<br>[@vovkasolovev](usecases/384.md)
+
+</td><td id=case-382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276>][g]<br>[Ilustrar um evento com base no visual de quem o organiza][g]<br>[@281haruka](usecases/382.md)
+
+</td></tr>
+<tr><td id=case-371>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276>][g]<br>[Reproduzir a textura de adesivos em um exercício de oficina][g]<br>[@youmecosme](usecases/371.md)
+
+</td><td id=case-340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276>][g]<br>[Adicionar a cauda que falta a um personagem][g]<br>[@ComikeMaster](usecases/340.md)
+
+</td><td id=case-319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>][g]<br>[Personagem de outro jogo em uma arena de combate][g]<br>[@chenmeng61](usecases/319.md)
+
+</td></tr>
+<tr><td id=case-310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276>][g]<br>[Rã de vidro turquesa em fundo branco][g]<br>[@DylanBishopX](usecases/310.md)
+
+</td><td id=case-222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]<br>[Reconstruir uma ilustração a partir de duas camadas][g]<br>[@HypedotStudio](usecases/222.md)
+
+</td><td id=case-218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276>][g]<br>[Ilustração de borboleta a lápis de cor][g]<br>[@boss&#95;leo&#95;liu](usecases/218.md)
+
+</td></tr>
+<tr><td id=case-216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276>][g]<br>[Transformar uma imagem em ilustração dos anos 1930][g]<br>[@MSalimDin](usecases/216.md)
+
+</td><td id=case-206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276>][g]<br>[Coleção de adesivos de personagens ilustrados][g]<br>[@798145343h](usecases/206.md)
+
+</td><td id=case-130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>][g]<br>[Combinar vários desenhos em uma composição][g]<br>[@mushi&#95;mushi&#95;ex](usecases/130.md)
+
+</td></tr>
+<tr><td id=case-124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>][g]<br>[Esconder um avatar em uma ilustração de procurar e achar][g]<br>[@alvarombt](usecases/124.md)
+
+</td><td id=case-122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276>][g]<br>[Manter a consistência de figurinhas do LINE entre edições][g]<br>[@tetumemo](usecases/122.md)
+
+</td><td id=case-73>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>][g]<br>[Transformar um resultado fotográfico em ilustração de anime][g]<br>[@iriomote&#95;ai](usecases/73.md)
+
+</td></tr>
+<tr><td id=case-68>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276>][g]<br>[Testar se o estilo da obra de referência é preservado][g]<br>[@studiomasakaki](usecases/68.md)
+
+</td><td id=case-59>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]<br>[Testar a decomposição em camadas][g]<br>[@AI&#95;masaou](usecases/59.md)
+
+</td><td id=case-50>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276>][g]<br>[Reorganizar elementos de uma obra original][g]<br>[@gizakdag](usecases/50.md)
+
+</td></tr>
+<tr><td id=case-48>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276>][g]<br>[Criar expressões após separar uma ilustração][g]<br>[@vexsrol](usecases/48.md)
+
+</td><td id=case-46>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276>][g]<br>[Examinar as bordas do cabelo e das orelhas após separar um personagem][g]<br>[@88probs](usecases/46.md)
+
+</td><td id=case-44>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]<br>[Extrair camadas rasterizadas de um personagem com Claude Code][g]<br>[@grmchn4ai](usecases/44.md)
+
+</td></tr>
+<tr><td id=case-4>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276>][g]<br>[Separar uma ilustração com uma instrução em japonês][g]<br>[@notoro&#95;ai](usecases/4.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -549,39 +3954,483 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Fotografia e retoque
 
 <table><tbody valign=top>
-<tr><td id=case-1505 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276><br>Oito retratos em tricô</a><a href=usecases/nb3-1505.md>+</a></td><td id=case-1515 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276><br>Branco à janela</a><a href=usecases/nb3-1515.md>+</a></td><td id=case-1516 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276><br>Vestido rosa ao ar livre</a><a href=usecases/nb3-1516.md>+</a></td></tr>
-<tr><td id=case-1517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276><br>Detalhe de tecido amarelo</a><a href=usecases/nb3-1517.md>+</a></td><td id=case-1519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276><br>Terno em preto e branco</a><a href=usecases/nb3-1519.md>+</a></td><td id=case-1520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276><br>Casaco azul entre colunas</a><a href=usecases/nb3-1520.md>+</a></td></tr>
-<tr><td id=case-1521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276><br>Retrato de cima</a><a href=usecases/nb3-1521.md>+</a></td><td id=case-1522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276><br>Tríptico de inverno</a><a href=usecases/nb3-1522.md>+</a></td><td id=case-1523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276><br>Editorial de golfe</a><a href=usecases/nb3-1523.md>+</a></td></tr>
-<tr><td id=case-1524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276><br>Ângulos de selfie no carro</a><a href=usecases/nb3-1524.md>+</a></td><td id=case-1525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276><br>Roupa escura e parede clara</a><a href=usecases/nb3-1525.md>+</a></td><td id=case-1546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276><br>Retrato junto aos tijolos</a><a href=usecases/nb3-1546.md>+</a></td></tr>
-<tr><td id=case-1411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276><br>Flash na escadaria</a><a href=usecases/nb3-1411.md>+</a></td><td id=case-1412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276><br>Retrato na estrada costeira</a><a href=usecases/nb3-1412.md>+</a></td><td id=case-1413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276><br>Guarda-chuva sob néon</a><a href=usecases/nb3-1413.md>+</a></td></tr>
-<tr><td id=case-1414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276><br>Diário de celular em quatro fotos</a><a href=usecases/nb3-1414.md>+</a></td><td id=case-1415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276><br>Retrato interno com desfoque</a><a href=usecases/nb3-1415.md>+</a></td><td id=case-1416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276><br>Moda de inverno</a><a href=usecases/nb3-1416.md>+</a></td></tr>
-<tr><td id=case-1417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276><br>Último trem em preto e branco</a><a href=usecases/nb3-1417.md>+</a></td><td id=case-1418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276><br>Material preto brilhante</a><a href=usecases/nb3-1418.md>+</a></td><td id=case-1419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276><br>Retrato rural em ângulo alto</a><a href=usecases/nb3-1419.md>+</a></td></tr>
-<tr><td id=case-1420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276><br>Névoa no banho de cedro</a><a href=usecases/nb3-1420.md>+</a></td><td id=case-1421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276><br>Retrato em café retrô</a><a href=usecases/nb3-1421.md>+</a></td><td id=case-1311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276><br>Fauna em macro</a><a href=usecases/nb3-1311.md>+</a></td></tr>
-<tr><td id=case-1312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276><br>Retrato em café italiano</a><a href=usecases/nb3-1312.md>+</a></td><td id=case-1313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276><br>Moda minimalista</a><a href=usecases/nb3-1313.md>+</a></td><td id=case-1314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276><br>Estúdio esmeralda</a><a href=usecases/nb3-1314.md>+</a></td></tr>
-<tr><td id=case-1315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276><br>Moda urbana em branco</a><a href=usecases/nb3-1315.md>+</a></td><td id=case-1316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276><br>Luz âmbar na estufa</a><a href=usecases/nb3-1316.md>+</a></td><td id=case-1318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276><br>Retrato de outono</a><a href=usecases/nb3-1318.md>+</a></td></tr>
-<tr><td id=case-1319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276><br>Selfie no carro</a><a href=usecases/nb3-1319.md>+</a></td><td id=case-1320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276><br>Enquadramento alto</a><a href=usecases/nb3-1320.md>+</a></td><td id=case-1321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276><br>Luz baixa no restaurante</a><a href=usecases/nb3-1321.md>+</a></td></tr>
-<tr><td id=case-1322><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276><br>Branco sobre estofado escuro</a><a href=usecases/nb3-1322.md>+</a></td><td id=case-1323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276><br>Grão de filme no café</a><a href=usecases/nb3-1323.md>+</a></td><td id=case-1324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276><br>Quatro retratos espontâneos</a><a href=usecases/nb3-1324.md>+</a></td></tr>
-<tr><td id=case-1151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276><br>Grade de levitação</a><a href=usecases/nb3-1151.md>+</a></td><td id=case-1152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276><br>Retrato ao vento</a><a href=usecases/nb3-1152.md>+</a></td><td id=case-1153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276><br>Selfie em luz quente</a><a href=usecases/nb3-1153.md>+</a></td></tr>
-<tr><td id=case-1154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276><br>Flash noturno</a><a href=usecases/nb3-1154.md>+</a></td><td id=case-1155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276><br>Retrato no café</a><a href=usecases/nb3-1155.md>+</a></td><td id=case-1156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276><br>Poses na cadeira</a><a href=usecases/nb3-1156.md>+</a></td></tr>
-<tr><td id=case-1157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276><br>Luz de escritório</a><a href=usecases/nb3-1157.md>+</a></td><td id=case-1158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276><br>Camisa carmesim</a><a href=usecases/nb3-1158.md>+</a></td><td id=case-1159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276><br>Moda em quatro quadros</a><a href=usecases/nb3-1159.md>+</a></td></tr>
-<tr><td id=case-1160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276><br>Retrato no jantar</a><a href=usecases/nb3-1160.md>+</a></td><td id=case-1184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276><br>Luz e materiais</a><a href=usecases/nb3-1184.md>+</a></td><td id=case-1193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Duas fotos editoriais</a><a href=usecases/nb3-1193.md>+</a></td></tr>
-<tr><td id=case-1034><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276><br>Modelo de retrato animal</a><a href=usecases/nb3-1034.md>+</a></td><td id=case-1081><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276><br>Colorização histórica</a><a href=usecases/nb3-1081.md>+</a></td><td id=case-1085><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276><br>Outono em quatro fotos</a><a href=usecases/nb3-1085.md>+</a></td></tr>
-<tr><td id=case-1088><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276><br>Rua em ângulo alto</a><a href=usecases/nb3-1088.md>+</a></td><td id=case-1089><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276><br>Retrato costeiro</a><a href=usecases/nb3-1089.md>+</a></td><td id=case-1091><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276><br>Esqui em olho de peixe</a><a href=usecases/nb3-1091.md>+</a></td></tr>
-<tr><td id=case-1093><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276><br>Uma roupa, quatro locais</a><a href=usecases/nb3-1093.md>+</a></td><td id=case-928><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276><br>Retrato com sardas</a><a href=usecases/nb3-928.md>+</a></td><td id=case-929><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276><br>Retrato no barco</a><a href=usecases/nb3-929.md>+</a></td></tr>
-<tr><td id=case-930><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276><br>Retrato com celular</a><a href=usecases/nb3-930.md>+</a></td><td id=case-931><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276><br>Colagem vertical</a><a href=usecases/nb3-931.md>+</a></td><td id=case-932><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276><br>Gotas na pele</a><a href=usecases/nb3-932.md>+</a></td></tr>
-<tr><td id=case-933><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276><br>Moda esmeralda</a><a href=usecases/nb3-933.md>+</a></td><td id=case-934><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276><br>Retrato noturno</a><a href=usecases/nb3-934.md>+</a></td><td id=case-935><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276><br>Agulha e vinil</a><a href=usecases/nb3-935.md>+</a></td></tr>
-<tr><td id=case-936><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276><br>Macro da íris</a><a href=usecases/nb3-936.md>+</a></td><td id=case-81><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Acompanhar o mesmo rosto em um tutorial de edição em espanhol</a><a href=usecases/81.md>+</a></td><td id=case-133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar controles criativos em uma imagem de moda</a><a href=usecases/133.md>+</a></td></tr>
-<tr><td id=case-54><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma foto antiga de futebol em camadas transparentes</a><a href=usecases/54.md>+</a></td><td id=case-838><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276><br>Retrato com máscara</a><a href=usecases/nb3-838.md>+</a></td><td id=case-835><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276><br>Foto fictícia</a><a href=usecases/nb3-835.md>+</a></td></tr>
-<tr><td id=case-831><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mover a luz</a><a href=usecases/nb3-831.md>+</a></td><td id=case-826><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276><br>Retrato de inverno</a><a href=usecases/nb3-826.md>+</a></td><td id=case-823><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276><br>Foto e bastidores</a><a href=usecases/nb3-823.md>+</a></td></tr>
-<tr><td id=case-783><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276><br>Trocar a figura</a><a href=usecases/nb3-783.md>+</a></td><td id=case-782><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276><br>Remover cadeiras</a><a href=usecases/nb3-782.md>+</a></td><td id=case-773><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Maquiagem e iluminação</a><a href=usecases/nb3-773.md>+</a></td></tr>
-<tr><td id=case-768><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276><br>Moda de inverno</a><a href=usecases/nb3-768.md>+</a></td><td id=case-766><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Maquiagem virtual</a><a href=usecases/nb3-766.md>+</a></td><td id=case-763><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276><br>Ajuste de avatar</a><a href=usecases/nb3-763.md>+</a></td></tr>
-<tr><td id=case-742><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276><br>Bastidores da foto</a><a href=usecases/nb3-742.md>+</a></td><td id=case-736><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cinco edições</a><a href=usecases/nb3-736.md>+</a></td><td id=case-727><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz seletiva</a><a href=usecases/nb3-727.md>+</a></td></tr>
-<tr><td id=case-677><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276><br>Recolorir a roupa em uma foto difícil contra a luz</a><a href=usecases/677.md>+</a></td><td id=case-485><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276><br>Testar um retrato de duas pessoas em ambiente interno</a><a href=usecases/485.md>+</a></td><td id=case-484><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276><br>Renovar o ensaio fotográfico de uma personagem virtual</a><a href=usecases/484.md>+</a></td></tr>
-<tr><td id=case-400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276><br>Restaurar uma captura de tela escura usando referências faciais</a><a href=usecases/400.md>+</a></td><td id=case-367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276><br>Recompor uma foto de quatro formas</a><a href=usecases/367.md>+</a></td><td id=case-330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Remover um balão e recompor o fundo de um lago vulcânico</a><a href=usecases/330.md>+</a></td></tr>
-<tr><td id=case-318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276><br>Dar a um retrato a expressão de Einstein mostrando a língua</a><a href=usecases/318.md>+</a></td><td id=case-293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ampliar um retrato retocando apenas a pele</a><a href=usecases/293.md>+</a></td><td id=case-283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276><br>Visual de filme 35 mm em três imagens</a><a href=usecases/283.md>+</a></td></tr>
-<tr><td id=case-281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276><br>Mudar a expressão preservando os traços do rosto</a><a href=usecases/281.md>+</a></td><td id=case-280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276><br>Figura fragmentada com iluminação fotográfica índigo</a><a href=usecases/280.md>+</a></td><td id=case-274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276><br>Transformar uma mulher em um homem no retrato</a><a href=usecases/274.md>+</a></td></tr>
-<tr><td id=case-263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276><br>Reenquadrar uma imagem do Seedream em catorze ângulos</a><a href=usecases/263.md>+</a></td><td id=case-126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276><br>Examinar a textura de tecido em 4K</a><a href=usecases/126.md>+</a></td><td id=case-125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276><br>Testar estilos de câmera e de filme fotográfico</a><a href=usecases/125.md>+</a></td></tr>
-<tr><td id=case-71><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276><br>Inverter a direção da luz em uma cena escura</a><a href=usecases/71.md>+</a></td><td id=case-67><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276><br>Acompanhar a identidade ao longo de quatro edições de uma foto</a><a href=usecases/67.md>+</a></td><td></td></tr>
+<tr><td id=case-1584 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[Filme de slide na piscina][g]<br>[@ChordRacer](usecases/nb3-1584.md)
+
+</td><td id=case-1602 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[Terno laranja sob mármore][g]<br>[@createwithabs](usecases/nb3-1602.md)
+
+</td><td id=case-1603 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[Seda à luz da manhã][g]<br>[@Baizhou&#95;AI](usecases/nb3-1603.md)
+
+</td></tr>
+<tr><td id=case-1605>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[Retrato em fundo carvão][g]<br>[@iamsoulAI](usecases/nb3-1605.md)
+
+</td><td id=case-1613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[Moda em púrpura real][g]<br>[@iamsoulAI](usecases/nb3-1613.md)
+
+</td><td id=case-1614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[Luz na oficina de violinos][g]<br>[@nansolooo](usecases/nb3-1614.md)
+
+</td></tr>
+<tr><td id=case-1624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[Luz âmbar de estúdio][g]<br>[@Ozayrr&#95;irl](usecases/nb3-1624.md)
+
+</td><td id=case-1625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[Brilhos nas unhas][g]<br>[@Rakel076](usecases/nb3-1625.md)
+
+</td><td id=case-1631>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[Inclinação de 45 graus][g]<br>[@pictsbyai](usecases/nb3-1631.md)
+
+</td></tr>
+<tr><td id=case-1646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[Retrato junto ao ripado][g]<br>[@iamsoulAI](usecases/nb3-1646.md)
+
+</td><td id=case-1652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[Fones cor-de-rosa][g]<br>[@Just&#95;sharon7](usecases/nb3-1652.md)
+
+</td><td id=case-1653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[Pose sentada na praia][g]<br>[@Just&#95;sharon7](usecases/nb3-1653.md)
+
+</td></tr>
+<tr><td id=case-1505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>][g]<br>[Oito retratos em tricô][g]<br>[@Baizhou&#95;AI](usecases/nb3-1505.md)
+
+</td><td id=case-1515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>][g]<br>[Branco à janela][g]<br>[@krovsax](usecases/nb3-1515.md)
+
+</td><td id=case-1516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>][g]<br>[Vestido rosa ao ar livre][g]<br>[@krovsax](usecases/nb3-1516.md)
+
+</td></tr>
+<tr><td id=case-1517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>][g]<br>[Detalhe de tecido amarelo][g]<br>[@krovsax](usecases/nb3-1517.md)
+
+</td><td id=case-1519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>][g]<br>[Terno em preto e branco][g]<br>[@iamsoulAI](usecases/nb3-1519.md)
+
+</td><td id=case-1520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>][g]<br>[Casaco azul entre colunas][g]<br>[@createwithabs](usecases/nb3-1520.md)
+
+</td></tr>
+<tr><td id=case-1521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>][g]<br>[Retrato de cima][g]<br>[@chrisonss](usecases/nb3-1521.md)
+
+</td><td id=case-1522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>][g]<br>[Tríptico de inverno][g]<br>[@Ziha&#95;ai](usecases/nb3-1522.md)
+
+</td><td id=case-1523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>][g]<br>[Editorial de golfe][g]<br>[@aniyaintel](usecases/nb3-1523.md)
+
+</td></tr>
+<tr><td id=case-1524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>][g]<br>[Ângulos de selfie no carro][g]<br>[@summertimeog](usecases/nb3-1524.md)
+
+</td><td id=case-1525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>][g]<br>[Roupa escura e parede clara][g]<br>[@krovsax](usecases/nb3-1525.md)
+
+</td><td id=case-1546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>][g]<br>[Retrato junto aos tijolos][g]<br>[@pictsbyai](usecases/nb3-1546.md)
+
+</td></tr>
+<tr><td id=case-1411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276>][g]<br>[Flash na escadaria][g]<br>[@filipugc](usecases/nb3-1411.md)
+
+</td><td id=case-1412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276>][g]<br>[Retrato na estrada costeira][g]<br>[@chrisonss](usecases/nb3-1412.md)
+
+</td><td id=case-1413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276>][g]<br>[Guarda-chuva sob néon][g]<br>[@createwithabs](usecases/nb3-1413.md)
+
+</td></tr>
+<tr><td id=case-1414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276>][g]<br>[Diário de celular em quatro fotos][g]<br>[@Naiknelofar788](usecases/nb3-1414.md)
+
+</td><td id=case-1415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276>][g]<br>[Retrato interno com desfoque][g]<br>[@krovsax](usecases/nb3-1415.md)
+
+</td><td id=case-1416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276>][g]<br>[Moda de inverno][g]<br>[@Ziha&#95;ai](usecases/nb3-1416.md)
+
+</td></tr>
+<tr><td id=case-1417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276>][g]<br>[Último trem em preto e branco][g]<br>[@cheoneusin](usecases/nb3-1417.md)
+
+</td><td id=case-1418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276>][g]<br>[Material preto brilhante][g]<br>[@krovsax](usecases/nb3-1418.md)
+
+</td><td id=case-1419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>][g]<br>[Retrato rural em ângulo alto][g]<br>[@krovsax](usecases/nb3-1419.md)
+
+</td></tr>
+<tr><td id=case-1420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276>][g]<br>[Névoa no banho de cedro][g]<br>[@nansolooo](usecases/nb3-1420.md)
+
+</td><td id=case-1421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>][g]<br>[Retrato em café retrô][g]<br>[@dannywayli](usecases/nb3-1421.md)
+
+</td><td id=case-1311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>][g]<br>[Fauna em macro][g]<br>[@Gdgtify](usecases/nb3-1311.md)
+
+</td></tr>
+<tr><td id=case-1312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276>][g]<br>[Retrato em café italiano][g]<br>[@Naiknelofar788](usecases/nb3-1312.md)
+
+</td><td id=case-1313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276>][g]<br>[Moda minimalista][g]<br>[@AaqibVx](usecases/nb3-1313.md)
+
+</td><td id=case-1314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276>][g]<br>[Estúdio esmeralda][g]<br>[@AaqibVx](usecases/nb3-1314.md)
+
+</td></tr>
+<tr><td id=case-1315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276>][g]<br>[Moda urbana em branco][g]<br>[@filipugc](usecases/nb3-1315.md)
+
+</td><td id=case-1316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276>][g]<br>[Luz âmbar na estufa][g]<br>[@createwithabs](usecases/nb3-1316.md)
+
+</td><td id=case-1318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276>][g]<br>[Retrato de outono][g]<br>[@leayaana](usecases/nb3-1318.md)
+
+</td></tr>
+<tr><td id=case-1319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276>][g]<br>[Selfie no carro][g]<br>[@chrisonss](usecases/nb3-1319.md)
+
+</td><td id=case-1320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276>][g]<br>[Enquadramento alto][g]<br>[@chrisonss](usecases/nb3-1320.md)
+
+</td><td id=case-1321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276>][g]<br>[Luz baixa no restaurante][g]<br>[@chrisonss](usecases/nb3-1321.md)
+
+</td></tr>
+<tr><td id=case-1322>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276>][g]<br>[Branco sobre estofado escuro][g]<br>[@filipugc](usecases/nb3-1322.md)
+
+</td><td id=case-1323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276>][g]<br>[Grão de filme no café][g]<br>[@Baizhou&#95;AI](usecases/nb3-1323.md)
+
+</td><td id=case-1324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276>][g]<br>[Quatro retratos espontâneos][g]<br>[@Jo&#95;Buu0](usecases/nb3-1324.md)
+
+</td></tr>
+<tr><td id=case-1151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>][g]<br>[Grade de levitação][g]<br>[@Gdgtify](usecases/nb3-1151.md)
+
+</td><td id=case-1152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276>][g]<br>[Retrato ao vento][g]<br>[@oye&#95;samia](usecases/nb3-1152.md)
+
+</td><td id=case-1153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276>][g]<br>[Selfie em luz quente][g]<br>[@krovsax](usecases/nb3-1153.md)
+
+</td></tr>
+<tr><td id=case-1154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276>][g]<br>[Flash noturno][g]<br>[@filipugc](usecases/nb3-1154.md)
+
+</td><td id=case-1155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276>][g]<br>[Retrato no café][g]<br>[@Ziha&#95;ai](usecases/nb3-1155.md)
+
+</td><td id=case-1156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276>][g]<br>[Poses na cadeira][g]<br>[@AaqibVx](usecases/nb3-1156.md)
+
+</td></tr>
+<tr><td id=case-1157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276>][g]<br>[Luz de escritório][g]<br>[@krovsax](usecases/nb3-1157.md)
+
+</td><td id=case-1158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276>][g]<br>[Camisa carmesim][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1158.md)
+
+</td><td id=case-1159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276>][g]<br>[Moda em quatro quadros][g]<br>[@Naiknelofar788](usecases/nb3-1159.md)
+
+</td></tr>
+<tr><td id=case-1160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276>][g]<br>[Retrato no jantar][g]<br>[@aniyaintel](usecases/nb3-1160.md)
+
+</td><td id=case-1184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276>][g]<br>[Luz e materiais][g]<br>[@TheCREAVIET](usecases/nb3-1184.md)
+
+</td><td id=case-1193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]<br>[Duas fotos editoriais][g]<br>[@ToXMon](usecases/nb3-1193.md)
+
+</td></tr>
+<tr><td id=case-1034>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>][g]<br>[Modelo de retrato animal][g]<br>[@Gdgtify](usecases/nb3-1034.md)
+
+</td><td id=case-1081>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>][g]<br>[Colorização histórica][g]<br>[@Stephwck](usecases/nb3-1081.md)
+
+</td><td id=case-1085>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276>][g]<br>[Outono em quatro fotos][g]<br>[@Naiknelofar788](usecases/nb3-1085.md)
+
+</td></tr>
+<tr><td id=case-1088>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276>][g]<br>[Rua em ângulo alto][g]<br>[@Aqsahere&#95;](usecases/nb3-1088.md)
+
+</td><td id=case-1089>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276>][g]<br>[Retrato costeiro][g]<br>[@Aqsahere&#95;](usecases/nb3-1089.md)
+
+</td><td id=case-1091>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276>][g]<br>[Esqui em olho de peixe][g]<br>[@Goodmanprotocol](usecases/nb3-1091.md)
+
+</td></tr>
+<tr><td id=case-1093>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276>][g]<br>[Uma roupa, quatro locais][g]<br>[@danielsomijie](usecases/nb3-1093.md)
+
+</td><td id=case-928>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276>][g]<br>[Retrato com sardas][g]<br>[@Goodmanprotocol](usecases/nb3-928.md)
+
+</td><td id=case-929>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276>][g]<br>[Retrato no barco][g]<br>[@Aqsahere&#95;](usecases/nb3-929.md)
+
+</td></tr>
+<tr><td id=case-930>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276>][g]<br>[Retrato com celular][g]<br>[@filipugc](usecases/nb3-930.md)
+
+</td><td id=case-931>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276>][g]<br>[Colagem vertical][g]<br>[@Naiknelofar788](usecases/nb3-931.md)
+
+</td><td id=case-932>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276>][g]<br>[Gotas na pele][g]<br>[@Ozayrr&#95;irl](usecases/nb3-932.md)
+
+</td></tr>
+<tr><td id=case-933>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276>][g]<br>[Moda esmeralda][g]<br>[@AaqibVx](usecases/nb3-933.md)
+
+</td><td id=case-934>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276>][g]<br>[Retrato noturno][g]<br>[@weiinberg](usecases/nb3-934.md)
+
+</td><td id=case-935>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276>][g]<br>[Agulha e vinil][g]<br>[@AlexYuts](usecases/nb3-935.md)
+
+</td></tr>
+<tr><td id=case-936>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276>][g]<br>[Macro da íris][g]<br>[@AlexYuts](usecases/nb3-936.md)
+
+</td><td id=case-81>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]<br>[Acompanhar o mesmo rosto em um tutorial de edição em espanhol][g]<br>[@jasp](usecases/81.md)
+
+</td><td id=case-133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]<br>[Testar controles criativos em uma imagem de moda][g]<br>[@thebuggeddev](usecases/133.md)
+
+</td></tr>
+<tr><td id=case-54>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]<br>[Separar uma foto antiga de futebol em camadas transparentes][g]<br>[@lloydhightower](usecases/54.md)
+
+</td><td id=case-838>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276>][g]<br>[Retrato com máscara][g]<br>[@Live&#95;life&#95;style](usecases/nb3-838.md)
+
+</td><td id=case-835>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276>][g]<br>[Foto fictícia][g]<br>[@lqiu03](usecases/nb3-835.md)
+
+</td></tr>
+<tr><td id=case-831>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]<br>[Mover a luz][g]<br>[@JaynitMakwana](usecases/nb3-831.md)
+
+</td><td id=case-826>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276>][g]<br>[Retrato de inverno][g]<br>[@nansolooo](usecases/nb3-826.md)
+
+</td><td id=case-823>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276>][g]<br>[Foto e bastidores][g]<br>[@NimEshed](usecases/nb3-823.md)
+
+</td></tr>
+<tr><td id=case-783>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276>][g]<br>[Trocar a figura][g]<br>[@nonbiri&#95;AI](usecases/nb3-783.md)
+
+</td><td id=case-782>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276>][g]<br>[Remover cadeiras][g]<br>[@coll70000](usecases/nb3-782.md)
+
+</td><td id=case-773>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]<br>[Maquiagem e iluminação][g]<br>[@fsm&#95;shimizu](usecases/nb3-773.md)
+
+</td></tr>
+<tr><td id=case-768>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276>][g]<br>[Moda de inverno][g]<br>[@Ziha&#95;ai](usecases/nb3-768.md)
+
+</td><td id=case-766>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]<br>[Maquiagem virtual][g]<br>[@fsm&#95;shimizu](usecases/nb3-766.md)
+
+</td><td id=case-763>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>][g]<br>[Ajuste de avatar][g]<br>[@hoshimiya&#95;shobo](usecases/nb3-763.md)
+
+</td></tr>
+<tr><td id=case-742>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276>][g]<br>[Bastidores da foto][g]<br>[@icreatelife](usecases/nb3-742.md)
+
+</td><td id=case-736>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]<br>[Cinco edições][g]<br>[@talakoubali](usecases/nb3-736.md)
+
+</td><td id=case-727>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]<br>[Luz seletiva][g]<br>[@XmarxM81831](usecases/nb3-727.md)
+
+</td></tr>
+<tr><td id=case-677>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276>][g]<br>[Recolorir a roupa em uma foto difícil contra a luz][g]<br>[@Lethobing&#95;](usecases/677.md)
+
+</td><td id=case-485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276>][g]<br>[Testar um retrato de duas pessoas em ambiente interno][g]<br>[@NotjustRen00](usecases/485.md)
+
+</td><td id=case-484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276>][g]<br>[Renovar o ensaio fotográfico de uma personagem virtual][g]<br>[@sumire&#95;hanamura](usecases/484.md)
+
+</td></tr>
+<tr><td id=case-400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276>][g]<br>[Restaurar uma captura de tela escura usando referências faciais][g]<br>[@inuta2013](usecases/400.md)
+
+</td><td id=case-367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276>][g]<br>[Recompor uma foto de quatro formas][g]<br>[@postzeebr](usecases/367.md)
+
+</td><td id=case-330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]<br>[Remover um balão e recompor o fundo de um lago vulcânico][g]<br>[@nicdunz](usecases/330.md)
+
+</td></tr>
+<tr><td id=case-318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276>][g]<br>[Dar a um retrato a expressão de Einstein mostrando a língua][g]<br>[@imzodev](usecases/318.md)
+
+</td><td id=case-293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]<br>[Ampliar um retrato retocando apenas a pele][g]<br>[@juan&#95;torralbo&#95;](usecases/293.md)
+
+</td><td id=case-283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276>][g]<br>[Visual de filme 35 mm em três imagens][g]<br>[@kaulabs](usecases/283.md)
+
+</td></tr>
+<tr><td id=case-281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276>][g]<br>[Mudar a expressão preservando os traços do rosto][g]<br>[@imzodev](usecases/281.md)
+
+</td><td id=case-280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276>][g]<br>[Figura fragmentada com iluminação fotográfica índigo][g]<br>[@RiiTiiTi](usecases/280.md)
+
+</td><td id=case-274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276>][g]<br>[Transformar uma mulher em um homem no retrato][g]<br>[@marotyan1005](usecases/274.md)
+
+</td></tr>
+<tr><td id=case-263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276>][g]<br>[Reenquadrar uma imagem do Seedream em catorze ângulos][g]<br>[@maxescu](usecases/263.md)
+
+</td><td id=case-126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276>][g]<br>[Examinar a textura de tecido em 4K][g]<br>[@ayaboch](usecases/126.md)
+
+</td><td id=case-125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276>][g]<br>[Testar estilos de câmera e de filme fotográfico][g]<br>[@azed&#95;ai](usecases/125.md)
+
+</td></tr>
+<tr><td id=case-71>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276>][g]<br>[Inverter a direção da luz em uma cena escura][g]<br>[@cfryant](usecases/71.md)
+
+</td><td id=case-67>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>][g]<br>[Acompanhar a identidade ao longo de quatro edições de uma foto][g]<br>[@DatBo0i&#95;](usecases/67.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -589,37 +4438,461 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Storyboards e design de movimento
 
 <table><tbody valign=top>
-<tr><td id=case-1473 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anúncio de cola com código</a><a href=usecases/nb3-1473.md>+</a></td><td id=case-1474 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sequência do Arc Film</a><a href=usecases/nb3-1474.md>+</a></td><td id=case-1478 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dos personagens ao curta</a><a href=usecases/nb3-1478.md>+</a></td></tr>
-<tr><td id=case-1490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Elenco para Kling</a><a href=usecases/nb3-1490.md>+</a></td><td id=case-1491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Corte de Natal surpresa</a><a href=usecases/nb3-1491.md>+</a></td><td id=case-1493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadros do videoclipe</a><a href=usecases/nb3-1493.md>+</a></td></tr>
-<tr><td id=case-1495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Elenco natalino com voz</a><a href=usecases/nb3-1495.md>+</a></td><td id=case-1497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Traje espacial em movimento</a><a href=usecases/nb3-1497.md>+</a></td><td id=case-1510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Diário de treino do cão</a><a href=usecases/nb3-1510.md>+</a></td></tr>
-<tr><td id=case-1512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nove vistas para anúncio vertical</a><a href=usecases/nb3-1512.md>+</a></td><td id=case-1377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oito estilos, um motor</a><a href=usecases/nb3-1377.md>+</a></td><td id=case-1378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276><br>Vistas para uma perseguição</a><a href=usecases/nb3-1378.md>+</a></td></tr>
-<tr><td id=case-1379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lágrimas a partir de uma imagem</a><a href=usecases/nb3-1379.md>+</a></td><td id=case-1380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ficha de animação de basquete</a><a href=usecases/nb3-1380.md>+</a></td><td id=case-1381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Imagens musicais de Shenzhen</a><a href=usecases/nb3-1381.md>+</a></td></tr>
-<tr><td id=case-1384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teste de canto em estúdio</a><a href=usecases/nb3-1384.md>+</a></td><td id=case-1385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sequência de trilhos alagados</a><a href=usecases/nb3-1385.md>+</a></td><td id=case-1386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oito poses de baterista</a><a href=usecases/nb3-1386.md>+</a></td></tr>
-<tr><td id=case-1265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dança no terraço</a><a href=usecases/nb3-1265.md>+</a></td><td id=case-1266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oito quadros da baleia</a><a href=usecases/nb3-1266.md>+</a></td><td id=case-1267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Uma criatura em três cenários</a><a href=usecases/nb3-1267.md>+</a></td></tr>
-<tr><td id=case-1268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Clipe de buganvílias</a><a href=usecases/nb3-1268.md>+</a></td><td id=case-1269><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Movimento dos quadrinhos</a><a href=usecases/nb3-1269.md>+</a></td><td id=case-1270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276><br>Storyboard épico</a><a href=usecases/nb3-1270.md>+</a></td></tr>
-<tr><td id=case-1271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Duas referências de canto</a><a href=usecases/nb3-1271.md>+</a></td><td id=case-1272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Camadas para um trailer</a><a href=usecases/nb3-1272.md>+</a></td><td id=case-1149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dois monstros</a><a href=usecases/nb3-1149.md>+</a></td></tr>
-<tr><td id=case-1195><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Duas técnicas de animação</a><a href=usecases/nb3-1195.md>+</a></td><td id=case-1199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anúncio com paralaxe</a><a href=usecases/nb3-1199.md>+</a></td><td id=case-1200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cena da Capadócia</a><a href=usecases/nb3-1200.md>+</a></td></tr>
-<tr><td id=case-1100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seis curtas de recortes com folhas de poses</a><a href=usecases/nb3-1100.md>+</a></td><td id=case-1042><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quatro quadros</a><a href=usecases/nb3-1042.md>+</a></td><td id=case-1043><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>36 peças de clipe</a><a href=usecases/nb3-1043.md>+</a></td></tr>
-<tr><td id=case-1044><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Storyboard 3D</a><a href=usecases/nb3-1044.md>+</a></td><td id=case-1045><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Corrigir quadros</a><a href=usecases/nb3-1045.md>+</a></td><td id=case-1046><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arte para letras</a><a href=usecases/nb3-1046.md>+</a></td></tr>
-<tr><td id=case-1047><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Só verde</a><a href=usecases/nb3-1047.md>+</a></td><td id=case-1048><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Clipe coletivo</a><a href=usecases/nb3-1048.md>+</a></td><td id=case-1049><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Natal de feltro</a><a href=usecases/nb3-1049.md>+</a></td></tr>
-<tr><td id=case-1050><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Chá de inverno</a><a href=usecases/nb3-1050.md>+</a></td><td id=case-1051><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar imagens</a><a href=usecases/nb3-1051.md>+</a></td><td id=case-897><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reflexos do sinal</a><a href=usecases/nb3-897.md>+</a></td></tr>
-<tr><td id=case-898><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Clipe em camadas</a><a href=usecases/nb3-898.md>+</a></td><td id=case-899><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sete cenas de uma imagem</a><a href=usecases/nb3-899.md>+</a></td><td id=case-900><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passeio por Kabukicho</a><a href=usecases/nb3-900.md>+</a></td></tr>
-<tr><td id=case-901><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Personagens para clipe</a><a href=usecases/nb3-901.md>+</a></td><td id=case-902><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276><br>Roteiro visual no AIReel</a><a href=usecases/nb3-902.md>+</a></td><td id=case-903><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Clipe promocional</a><a href=usecases/nb3-903.md>+</a></td></tr>
-<tr><td id=case-904><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Imagens para abertura</a><a href=usecases/nb3-904.md>+</a></td><td id=case-905><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quatro tomadas</a><a href=usecases/nb3-905.md>+</a></td><td id=case-923><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Salto do gato</a><a href=usecases/nb3-923.md>+</a></td></tr>
-<tr><td id=case-472><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar dois retratos de referência antes de recriar um curta</a><a href=usecases/472.md>+</a></td><td id=case-466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um curta realista com HappyWan</a><a href=usecases/466.md>+</a></td><td id=case-494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma cena de cinema com Nano Banana 3 e HappyWan</a><a href=usecases/494.md>+</a></td></tr>
-<tr><td id=case-839><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montagem musical</a><a href=usecases/nb3-839.md>+</a></td><td id=case-837><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criaturas fantásticas</a><a href=usecases/nb3-837.md>+</a></td><td id=case-833><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Conceito RoboHome</a><a href=usecases/nb3-833.md>+</a></td></tr>
-<tr><td id=case-830><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Poses de dança</a><a href=usecases/nb3-830.md>+</a></td><td id=case-821><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276><br>Três referências</a><a href=usecases/nb3-821.md>+</a></td><td id=case-806><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Storyboard de casamento</a><a href=usecases/nb3-806.md>+</a></td></tr>
-<tr><td id=case-802><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar imagem do GPT</a><a href=usecases/nb3-802.md>+</a></td><td id=case-796><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Barista de oito braços</a><a href=usecases/nb3-796.md>+</a></td><td id=case-791><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loop de dança</a><a href=usecases/nb3-791.md>+</a></td></tr>
-<tr><td id=case-772><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cena com física</a><a href=usecases/nb3-772.md>+</a></td><td id=case-759><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dotonbori animado</a><a href=usecases/nb3-759.md>+</a></td><td id=case-751><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>O dragão de telhas</a><a href=usecases/nb3-751.md>+</a></td></tr>
-<tr><td id=case-749><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cor editável</a><a href=usecases/nb3-749.md>+</a></td><td id=case-688><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Colocar um dragão com fundo transparente em uma cena no Unreal</a><a href=usecases/688.md>+</a></td><td id=case-625><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Juntar três GIFs gerados em uma história contínua</a><a href=usecases/625.md>+</a></td></tr>
-<tr><td id=case-597><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Encenar quadrinhos em espaços de anime em camadas</a><a href=usecases/597.md>+</a></td><td id=case-594><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar cinco cenários para um curta animado</a><a href=usecases/594.md>+</a></td><td id=case-593><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma animação autônoma em SVG</a><a href=usecases/593.md>+</a></td></tr>
-<tr><td id=case-493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma reviravolta com um bolo de aniversário</a><a href=usecases/493.md>+</a></td><td id=case-492><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar em GIF uma ilustração com dois personagens</a><a href=usecases/492.md>+</a></td><td id=case-487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Combinar imagens geradas com o Neon</a><a href=usecases/487.md>+</a></td></tr>
-<tr><td id=case-475><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um curta em que um guerreiro enfrenta um pesadelo</a><a href=usecases/475.md>+</a></td><td id=case-469><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma cena de ficção científica no CapCut</a><a href=usecases/469.md>+</a></td><td id=case-438><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Experimentar com uma animação de dança rápida</a><a href=usecases/438.md>+</a></td></tr>
-<tr><td id=case-430><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Montar uma obra com elementos gerados separadamente</a><a href=usecases/430.md>+</a></td><td id=case-423><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar apenas uma camada e recompor a cena</a><a href=usecases/423.md>+</a></td><td id=case-398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar uma luta de anime quadro a quadro</a><a href=usecases/398.md>+</a></td></tr>
-<tr><td id=case-394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um clipe com trilha sonora a partir de uma imagem em camadas</a><a href=usecases/394.md>+</a></td><td id=case-362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ilustrar o movimento de um gato com um GIF animado</a><a href=usecases/362.md>+</a></td><td id=case-359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar em GIF a ilustração de uma cowgirl de rodeio</a><a href=usecases/359.md>+</a></td></tr>
-<tr><td id=case-353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fazer a direção de arte de um anúncio sobre bananas em Miami Beach</a><a href=usecases/353.md>+</a></td><td id=case-335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar apenas a boca em uma animação tradicional</a><a href=usecases/335.md>+</a></td><td id=case-321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276><br>Testar outro ângulo de câmera a partir de um quadro</a><a href=usecases/321.md>+</a></td></tr>
-<tr><td id=case-275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar um quadro gerado com o HappyWan</a><a href=usecases/275.md>+</a></td><td id=case-272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sete quadros de storyboard para uma refilmagem</a><a href=usecases/272.md>+</a></td><td id=case-259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um curta de anime em camadas sem modelo de vídeo</a><a href=usecases/259.md>+</a></td></tr>
-<tr><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pranchas de referência de personagens para cenas de ação</a><a href=usecases/221.md>+</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dirigir uma sessão de fotos de Ano-Novo no Figma Weave</a><a href=usecases/120.md>+</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Examinar um GIF animado criado em um fluxo de imagens</a><a href=usecases/118.md>+</a></td></tr>
+<tr><td id=case-1586 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[Uma batida de tambor][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1586.md)
+
+</td><td id=case-1588 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[Robô a tinta em três planos][g]<br>[@itsLilyexe](usecases/nb3-1588.md)
+
+</td><td id=case-1596 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[Titãs na cidade][g]<br>[@abacusai](usecases/nb3-1596.md)
+
+</td></tr>
+<tr><td id=case-1597>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[Cozinha à luz da geladeira][g]<br>[@AdventureGenAI](usecases/nb3-1597.md)
+
+</td><td id=case-1599>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[Maquiagem em camadas][g]<br>[@RBLabQ](usecases/nb3-1599.md)
+
+</td><td id=case-1601>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[Espaços e expressões][g]<br>[@gensoFX](usecases/nb3-1601.md)
+
+</td></tr>
+<tr><td id=case-1622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[Primeiro curta no Flow][g]<br>[@UserJourneys](usecases/nb3-1622.md)
+
+</td><td id=case-1635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[Quatro planos de imagens fixas][g]<br>[@trezalabs](usecases/nb3-1635.md)
+
+</td><td id=case-1636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[Caixa de pizza sem deformação][g]<br>[@denart&#95;ai](usecases/nb3-1636.md)
+
+</td></tr>
+<tr><td id=case-1650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Abertura de Caesar III em comparação][g]<br>[@Alex&#95;TCTR](usecases/nb3-1650.md)
+
+</td><td id=case-1656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[A esfinge caminha][g]<br>[@blackbear&#95;room](usecases/nb3-1656.md)
+
+</td><td id=case-1657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[Coelho abandonado][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1657.md)
+
+</td></tr>
+<tr><td id=case-1473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]<br>[Anúncio de cola com código][g]<br>[@takeyou&#95;ai](usecases/nb3-1473.md)
+
+</td><td id=case-1474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]<br>[Sequência do Arc Film][g]<br>[@KeWai386772](usecases/nb3-1474.md)
+
+</td><td id=case-1478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]<br>[Dos personagens ao curta][g]<br>[@mikewty](usecases/nb3-1478.md)
+
+</td></tr>
+<tr><td id=case-1490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]<br>[Elenco para Kling][g]<br>[@sara&#95;nmt](usecases/nb3-1490.md)
+
+</td><td id=case-1491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]<br>[Corte de Natal surpresa][g]<br>[@AdventureGenAI](usecases/nb3-1491.md)
+
+</td><td id=case-1493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]<br>[Quadros do videoclipe][g]<br>[@shanghuang41971](usecases/nb3-1493.md)
+
+</td></tr>
+<tr><td id=case-1495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]<br>[Elenco natalino com voz][g]<br>[@AdventureGenAI](usecases/nb3-1495.md)
+
+</td><td id=case-1497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]<br>[Traje espacial em movimento][g]<br>[@Isam&#95;Abdullla](usecases/nb3-1497.md)
+
+</td><td id=case-1510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]<br>[Diário de treino do cão][g]<br>[@jongbeomi1](usecases/nb3-1510.md)
+
+</td></tr>
+<tr><td id=case-1512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]<br>[Nove vistas para anúncio vertical][g]<br>[@lufei130](usecases/nb3-1512.md)
+
+</td><td id=case-1377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]<br>[Oito estilos, um motor][g]<br>[@claudenciaga](usecases/nb3-1377.md)
+
+</td><td id=case-1378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276>][g]<br>[Vistas para uma perseguição][g]<br>[@EvaGlitchAI](usecases/nb3-1378.md)
+
+</td></tr>
+<tr><td id=case-1379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]<br>[Lágrimas a partir de uma imagem][g]<br>[@Aurexelle&#95;X](usecases/nb3-1379.md)
+
+</td><td id=case-1380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]<br>[Ficha de animação de basquete][g]<br>[@muku&#95;sns](usecases/nb3-1380.md)
+
+</td><td id=case-1381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]<br>[Imagens musicais de Shenzhen][g]<br>[@MannaAGI](usecases/nb3-1381.md)
+
+</td></tr>
+<tr><td id=case-1384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]<br>[Teste de canto em estúdio][g]<br>[@DalinHuang](usecases/nb3-1384.md)
+
+</td><td id=case-1385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]<br>[Sequência de trilhos alagados][g]<br>[@My&#95;dar4m](usecases/nb3-1385.md)
+
+</td><td id=case-1386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]<br>[Oito poses de baterista][g]<br>[@LumiStageGame](usecases/nb3-1386.md)
+
+</td></tr>
+<tr><td id=case-1265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]<br>[Dança no terraço][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1265.md)
+
+</td><td id=case-1266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]<br>[Oito quadros da baleia][g]<br>[@roughneckactual](usecases/nb3-1266.md)
+
+</td><td id=case-1267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]<br>[Uma criatura em três cenários][g]<br>[@trezalabs](usecases/nb3-1267.md)
+
+</td></tr>
+<tr><td id=case-1268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]<br>[Clipe de buganvílias][g]<br>[@kazema1208](usecases/nb3-1268.md)
+
+</td><td id=case-1269>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]<br>[Movimento dos quadrinhos][g]<br>[@DumbApe18](usecases/nb3-1269.md)
+
+</td><td id=case-1270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>][g]<br>[Storyboard épico][g]<br>[@mentuur&#95;x](usecases/nb3-1270.md)
+
+</td></tr>
+<tr><td id=case-1271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]<br>[Duas referências de canto][g]<br>[@DalinHuang](usecases/nb3-1271.md)
+
+</td><td id=case-1272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]<br>[Camadas para um trailer][g]<br>[@Rnouveau2020](usecases/nb3-1272.md)
+
+</td><td id=case-1149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]<br>[Dois monstros][g]<br>[@Cupang1997](usecases/nb3-1149.md)
+
+</td></tr>
+<tr><td id=case-1195>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]<br>[Duas técnicas de animação][g]<br>[@finkrishna](usecases/nb3-1195.md)
+
+</td><td id=case-1199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]<br>[Anúncio com paralaxe][g]<br>[@RNGLILO02](usecases/nb3-1199.md)
+
+</td><td id=case-1200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]<br>[Cena da Capadócia][g]<br>[@avenoxai](usecases/nb3-1200.md)
+
+</td></tr>
+<tr><td id=case-1100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]<br>[Seis curtas de recortes com folhas de poses][g]<br>[@oguzhan-yildirim](usecases/nb3-1100.md)
+
+</td><td id=case-1042>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]<br>[Quatro quadros][g]<br>[@fastgridtrader](usecases/nb3-1042.md)
+
+</td><td id=case-1043>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]<br>[36 peças de clipe][g]<br>[@k&#95;matsumaru](usecases/nb3-1043.md)
+
+</td></tr>
+<tr><td id=case-1044>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]<br>[Storyboard 3D][g]<br>[@ShinobuFujimoto](usecases/nb3-1044.md)
+
+</td><td id=case-1045>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]<br>[Corrigir quadros][g]<br>[@AIWarper](usecases/nb3-1045.md)
+
+</td><td id=case-1046>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]<br>[Arte para letras][g]<br>[@kabumaru555](usecases/nb3-1046.md)
+
+</td></tr>
+<tr><td id=case-1047>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]<br>[Só verde][g]<br>[@atsu&#95;mada](usecases/nb3-1047.md)
+
+</td><td id=case-1048>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]<br>[Clipe coletivo][g]<br>[@marulimoai](usecases/nb3-1048.md)
+
+</td><td id=case-1049>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]<br>[Natal de feltro][g]<br>[@neco1751662](usecases/nb3-1049.md)
+
+</td></tr>
+<tr><td id=case-1050>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]<br>[Chá de inverno][g]<br>[@rinko&#95;ai&#95;lab](usecases/nb3-1050.md)
+
+</td><td id=case-1051>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]<br>[Animar imagens][g]<br>[@opener&#95;ai](usecases/nb3-1051.md)
+
+</td><td id=case-897>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]<br>[Reflexos do sinal][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-897.md)
+
+</td></tr>
+<tr><td id=case-898>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]<br>[Clipe em camadas][g]<br>[@WBK&#95;SZ](usecases/nb3-898.md)
+
+</td><td id=case-899>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]<br>[Sete cenas de uma imagem][g]<br>[@nikopo545](usecases/nb3-899.md)
+
+</td><td id=case-900>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]<br>[Passeio por Kabukicho][g]<br>[@tetumemo](usecases/nb3-900.md)
+
+</td></tr>
+<tr><td id=case-901>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]<br>[Personagens para clipe][g]<br>[@Opi](usecases/nb3-901.md)
+
+</td><td id=case-902>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>][g]<br>[Roteiro visual no AIReel][g]<br>[@AIReelofficial](usecases/nb3-902.md)
+
+</td><td id=case-903>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]<br>[Clipe promocional][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-903.md)
+
+</td></tr>
+<tr><td id=case-904>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]<br>[Imagens para abertura][g]<br>[@Xi&#95;Xih6](usecases/nb3-904.md)
+
+</td><td id=case-905>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]<br>[Quatro tomadas][g]<br>[@Phatlines&#95;](usecases/nb3-905.md)
+
+</td><td id=case-923>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]<br>[Salto do gato][g]<br>[@megyo9](usecases/nb3-923.md)
+
+</td></tr>
+<tr><td id=case-472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]<br>[Comparar dois retratos de referência antes de recriar um curta][g]<br>[@leaf&#95;sanren](usecases/472.md)
+
+</td><td id=case-466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]<br>[Criar um curta realista com HappyWan][g]<br>[@D&#95;studioproject](usecases/466.md)
+
+</td><td id=case-494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]<br>[Criar uma cena de cinema com Nano Banana 3 e HappyWan][g]<br>[@YaseenK7212](usecases/494.md)
+
+</td></tr>
+<tr><td id=case-839>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]<br>[Montagem musical][g]<br>[@lukmanfebrianto](usecases/nb3-839.md)
+
+</td><td id=case-837>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]<br>[Criaturas fantásticas][g]<br>[@blackright0](usecases/nb3-837.md)
+
+</td><td id=case-833>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]<br>[Conceito RoboHome][g]<br>[@DustinRing](usecases/nb3-833.md)
+
+</td></tr>
+<tr><td id=case-830>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]<br>[Poses de dança][g]<br>[@khangnguyen&#95;ai](usecases/nb3-830.md)
+
+</td><td id=case-821>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276>][g]<br>[Três referências][g]<br>[@HosseinBit88](usecases/nb3-821.md)
+
+</td><td id=case-806>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]<br>[Storyboard de casamento][g]<br>[@nesaivideo](usecases/nb3-806.md)
+
+</td></tr>
+<tr><td id=case-802>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]<br>[Animar imagem do GPT][g]<br>[@1banana2546](usecases/nb3-802.md)
+
+</td><td id=case-796>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]<br>[Barista de oito braços][g]<br>[@VincentShipsIt](usecases/nb3-796.md)
+
+</td><td id=case-791>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]<br>[Loop de dança][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-791.md)
+
+</td></tr>
+<tr><td id=case-772>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]<br>[Cena com física][g]<br>[@ouyzme](usecases/nb3-772.md)
+
+</td><td id=case-759>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]<br>[Dotonbori animado][g]<br>[@HarutaGenAI](usecases/nb3-759.md)
+
+</td><td id=case-751>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]<br>[O dragão de telhas][g]<br>[@blackbear&#95;room](usecases/nb3-751.md)
+
+</td></tr>
+<tr><td id=case-749>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]<br>[Cor editável][g]<br>[@gcduncombe](usecases/nb3-749.md)
+
+</td><td id=case-688>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]<br>[Colocar um dragão com fundo transparente em uma cena no Unreal][g]<br>[@limingyanglove](usecases/688.md)
+
+</td><td id=case-625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]<br>[Juntar três GIFs gerados em uma história contínua][g]<br>[@Jiro&#95;Dev](usecases/625.md)
+
+</td></tr>
+<tr><td id=case-597>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]<br>[Encenar quadrinhos em espaços de anime em camadas][g]<br>[@G8k9jrh5T580304](usecases/597.md)
+
+</td><td id=case-594>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]<br>[Criar cinco cenários para um curta animado][g]<br>[@cryptoninjanime](usecases/594.md)
+
+</td><td id=case-593>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]<br>[Criar uma animação autônoma em SVG][g]<br>[@Toshi&#95;nyaruo&#95;AI](usecases/593.md)
+
+</td></tr>
+<tr><td id=case-493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]<br>[Criar uma reviravolta com um bolo de aniversário][g]<br>[@oggii&#95;0](usecases/493.md)
+
+</td><td id=case-492>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]<br>[Animar em GIF uma ilustração com dois personagens][g]<br>[@Luna11054](usecases/492.md)
+
+</td><td id=case-487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]<br>[Combinar imagens geradas com o Neon][g]<br>[@eliza&#95;huang](usecases/487.md)
+
+</td></tr>
+<tr><td id=case-475>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]<br>[Criar um curta em que um guerreiro enfrenta um pesadelo][g]<br>[@oggii&#95;0](usecases/475.md)
+
+</td><td id=case-469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]<br>[Criar uma cena de ficção científica no CapCut][g]<br>[@sophiaparkerr&#95;](usecases/469.md)
+
+</td><td id=case-438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]<br>[Experimentar com uma animação de dança rápida][g]<br>[@kodama&#95;aiojisan](usecases/438.md)
+
+</td></tr>
+<tr><td id=case-430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]<br>[Montar uma obra com elementos gerados separadamente][g]<br>[@keitowebai](usecases/430.md)
+
+</td><td id=case-423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]<br>[Animar apenas uma camada e recompor a cena][g]<br>[@nakazakifam](usecases/423.md)
+
+</td><td id=case-398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]<br>[Gerar uma luta de anime quadro a quadro][g]<br>[@akartit](usecases/398.md)
+
+</td></tr>
+<tr><td id=case-394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]<br>[Criar um clipe com trilha sonora a partir de uma imagem em camadas][g]<br>[@korodesign](usecases/394.md)
+
+</td><td id=case-362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]<br>[Ilustrar o movimento de um gato com um GIF animado][g]<br>[@megyo9](usecases/362.md)
+
+</td><td id=case-359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]<br>[Animar em GIF a ilustração de uma cowgirl de rodeio][g]<br>[@rodeojet](usecases/359.md)
+
+</td></tr>
+<tr><td id=case-353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]<br>[Fazer a direção de arte de um anúncio sobre bananas em Miami Beach][g]<br>[@bykyleford](usecases/353.md)
+
+</td><td id=case-335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]<br>[Trocar apenas a boca em uma animação tradicional][g]<br>[@hii&#95;studio&#95;jp](usecases/335.md)
+
+</td><td id=case-321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276>][g]<br>[Testar outro ângulo de câmera a partir de um quadro][g]<br>[@HBCoop&#95;](usecases/321.md)
+
+</td></tr>
+<tr><td id=case-275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]<br>[Animar um quadro gerado com o HappyWan][g]<br>[@KscYusuf](usecases/275.md)
+
+</td><td id=case-272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]<br>[Sete quadros de storyboard para uma refilmagem][g]<br>[@QloveDudu](usecases/272.md)
+
+</td><td id=case-259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]<br>[Criar um curta de anime em camadas sem modelo de vídeo][g]<br>[@a1254766624](usecases/259.md)
+
+</td></tr>
+<tr><td id=case-221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]<br>[Pranchas de referência de personagens para cenas de ação][g]<br>[@Saccc&#95;c](usecases/221.md)
+
+</td><td id=case-120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]<br>[Dirigir uma sessão de fotos de Ano-Novo no Figma Weave][g]<br>[@gizakdag](usecases/120.md)
+
+</td><td id=case-118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]<br>[Examinar um GIF animado criado em um fluxo de imagens][g]<br>[@nayuengin](usecases/118.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -627,15 +4900,132 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Infográficos
 
 <table><tbody valign=top>
-<tr><td id=case-1447 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276><br>Diagramas de avaliação</a><a href=usecases/nb3-1447.md>+</a></td><td id=case-1476 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276><br>Cartões de estudo de IA</a><a href=usecases/nb3-1476.md>+</a></td><td id=case-1548 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276><br>Quatro máquinas desmontadas</a><a href=usecases/nb3-1548.md>+</a></td></tr>
-<tr><td id=case-1334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276><br>Interface, API e armazenamento</a><a href=usecases/nb3-1334.md>+</a></td><td id=case-1408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276><br>Diagrama da conjectura de Beal</a><a href=usecases/nb3-1408.md>+</a></td><td id=case-1260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ilustrações de questões</a><a href=usecases/nb3-1260.md>+</a></td></tr>
-<tr><td id=case-1261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276><br>Guias de Go e Rust</a><a href=usecases/nb3-1261.md>+</a></td><td id=case-1148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276><br>Barra destacada por engano</a><a href=usecases/nb3-1148.md>+</a></td><td id=case-924><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276><br>Quatro diagramas</a><a href=usecases/nb3-924.md>+</a></td></tr>
-<tr><td id=case-925><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276><br>Uso do celular</a><a href=usecases/nb3-925.md>+</a></td><td id=case-926><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rota narrada</a><a href=usecases/nb3-926.md>+</a></td><td id=case-927><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Árvore genealógica</a><a href=usecases/nb3-927.md>+</a></td></tr>
-<tr><td id=case-380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar fotos de trilha em um caderno de naturalista</a><a href=usecases/380.md>+</a></td><td id=case-363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um diagrama científico em um exercício de preencher lacunas</a><a href=usecases/363.md>+</a></td><td id=case-602><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animar uma vista explodida com Python</a><a href=usecases/602.md>+</a></td></tr>
-<tr><td id=case-840><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276><br>Seis fichas de espécies</a><a href=usecases/nb3-840.md>+</a></td><td id=case-809><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Passeio pela armadura</a><a href=usecases/nb3-809.md>+</a></td><td id=case-807><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276><br>Diagrama em japonês</a><a href=usecases/nb3-807.md>+</a></td></tr>
-<tr><td id=case-731><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276><br>Prato em quatro quadros</a><a href=usecases/nb3-731.md>+</a></td><td id=case-659><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276><br>Testar prompts estruturados para infográficos</a><a href=usecases/659.md>+</a></td><td id=case-634><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ilustrar um castelo em corte, cômodo por cômodo</a><a href=usecases/634.md>+</a></td></tr>
-<tr><td id=case-419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276><br>Desenhar uma vista explodida com legendas em japonês</a><a href=usecases/419.md>+</a></td><td id=case-411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276><br>Ilustrar uma frase abstrata em inglês</a><a href=usecases/411.md>+</a></td><td id=case-309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276><br>Pedir ao modelo que crie uma ilustração de si mesmo</a><a href=usecases/309.md>+</a></td></tr>
-<tr><td id=case-136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276><br>Transformar o post de lançamento em um resumo visual</a><a href=usecases/136.md>+</a></td><td id=case-121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276><br>Testar tipografia densa em um gráfico explicativo</a><a href=usecases/121.md>+</a></td><td id=case-64><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276><br>Examinar uma alteração pontual em um gráfico</a><a href=usecases/64.md>+</a></td></tr>
+<tr><td id=case-1585 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[Como pesar o gado][g]<br>[@lucasscognamiglio9](usecases/nb3-1585.md)
+
+</td><td id=case-1609 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[Pós-treino ilustrado][g]<br>[@Suba&#95;X1](usecases/nb3-1609.md)
+
+</td><td id=case-1447 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276>][g]<br>[Diagramas de avaliação][g]<br>[@amphibians-o](usecases/nb3-1447.md)
+
+</td></tr>
+<tr><td id=case-1476>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276>][g]<br>[Cartões de estudo de IA][g]<br>[@Nivesh&#95;724](usecases/nb3-1476.md)
+
+</td><td id=case-1548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276>][g]<br>[Quatro máquinas desmontadas][g]<br>[@Gdgtify](usecases/nb3-1548.md)
+
+</td><td id=case-1334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276>][g]<br>[Interface, API e armazenamento][g]<br>[@Yurii201811](usecases/nb3-1334.md)
+
+</td></tr>
+<tr><td id=case-1408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276>][g]<br>[Diagrama da conjectura de Beal][g]<br>[@Lacoude](usecases/nb3-1408.md)
+
+</td><td id=case-1260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]<br>[Ilustrações de questões][g]<br>[@why42socratica](usecases/nb3-1260.md)
+
+</td><td id=case-1261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276>][g]<br>[Guias de Go e Rust][g]<br>[@neko3cs](usecases/nb3-1261.md)
+
+</td></tr>
+<tr><td id=case-1148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276>][g]<br>[Barra destacada por engano][g]<br>[@natsuken1](usecases/nb3-1148.md)
+
+</td><td id=case-924>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>][g]<br>[Quatro diagramas][g]<br>[@shota7180](usecases/nb3-924.md)
+
+</td><td id=case-925>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276>][g]<br>[Uso do celular][g]<br>[@hainare&#95;eng](usecases/nb3-925.md)
+
+</td></tr>
+<tr><td id=case-926>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]<br>[Rota narrada][g]<br>[@KALAgm3](usecases/nb3-926.md)
+
+</td><td id=case-927>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]<br>[Árvore genealógica][g]<br>[@KALAgm3](usecases/nb3-927.md)
+
+</td><td id=case-380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]<br>[Transformar fotos de trilha em um caderno de naturalista][g]<br>[@nickfromlater](usecases/380.md)
+
+</td></tr>
+<tr><td id=case-363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]<br>[Transformar um diagrama científico em um exercício de preencher lacunas][g]<br>[@nokkun&#95;teacher](usecases/363.md)
+
+</td><td id=case-602>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]<br>[Animar uma vista explodida com Python][g]<br>[@randy&#95;epiccat](usecases/602.md)
+
+</td><td id=case-840>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276>][g]<br>[Seis fichas de espécies][g]<br>[@DeepBlueX0](usecases/nb3-840.md)
+
+</td></tr>
+<tr><td id=case-809>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]<br>[Passeio pela armadura][g]<br>[@KALAgm3](usecases/nb3-809.md)
+
+</td><td id=case-807>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>][g]<br>[Diagrama em japonês][g]<br>[@tetumemo](usecases/nb3-807.md)
+
+</td><td id=case-731>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>][g]<br>[Prato em quatro quadros][g]<br>[@Gdgtify](usecases/nb3-731.md)
+
+</td></tr>
+<tr><td id=case-659>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>][g]<br>[Testar prompts estruturados para infográficos][g]<br>[@Gdgtify](usecases/659.md)
+
+</td><td id=case-634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]<br>[Ilustrar um castelo em corte, cômodo por cômodo][g]<br>[@KALAgm3](usecases/634.md)
+
+</td><td id=case-419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276>][g]<br>[Desenhar uma vista explodida com legendas em japonês][g]<br>[@billyfscd](usecases/419.md)
+
+</td></tr>
+<tr><td id=case-411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>][g]<br>[Ilustrar uma frase abstrata em inglês][g]<br>[@educate&#95;ko](usecases/411.md)
+
+</td><td id=case-309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276>][g]<br>[Pedir ao modelo que crie uma ilustração de si mesmo][g]<br>[@damiande](usecases/309.md)
+
+</td><td id=case-136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>][g]<br>[Transformar o post de lançamento em um resumo visual][g]<br>[@fofrAI](usecases/136.md)
+
+</td></tr>
+<tr><td id=case-121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>][g]<br>[Testar tipografia densa em um gráfico explicativo][g]<br>[@Majin&#95;AppSheet](usecases/121.md)
+
+</td><td id=case-64>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276>][g]<br>[Examinar uma alteração pontual em um gráfico][g]<br>[@AdamHoltererer](usecases/64.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -643,13 +5033,102 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Arquitetura e interiores
 
 <table><tbody valign=top>
-<tr><td id=case-1481 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276><br>Aparelhos como prédios</a><a href=usecases/nb3-1481.md>+</a></td><td id=case-1531 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276><br>Maquete de jogo</a><a href=usecases/nb3-1531.md>+</a></td><td id=case-1532 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276><br>Maquete de torre</a><a href=usecases/nb3-1532.md>+</a></td></tr>
-<tr><td id=case-1248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Móveis na planta</a><a href=usecases/nb3-1248.md>+</a></td><td id=case-1274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276><br>Do mapa à isometria</a><a href=usecases/nb3-1274.md>+</a></td><td id=case-1192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276><br>Complutum antiga</a><a href=usecases/nb3-1192.md>+</a></td></tr>
-<tr><td id=case-69><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mover uma luminária e examinar a iluminação do ambiente</a><a href=usecases/69.md>+</a></td><td id=case-481><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Isolar objetos de uma foto de interior e verificar a transparência</a><a href=usecases/481.md>+</a></td><td id=case-777><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Painel entalhado</a><a href=usecases/nb3-777.md>+</a></td></tr>
-<tr><td id=case-775><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Interiores no Flow</a><a href=usecases/nb3-775.md>+</a></td><td id=case-758><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prévia de móveis</a><a href=usecases/nb3-758.md>+</a></td><td id=case-671><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mudar a estação do ano mantendo a cabana alinhada</a><a href=usecases/671.md>+</a></td></tr>
-<tr><td id=case-412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar os objetos de uma sala em camadas transparentes</a><a href=usecases/412.md>+</a></td><td id=case-401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276><br>Manter o mesmo café parisiense em quatro condições climáticas</a><a href=usecases/401.md>+</a></td><td id=case-365><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276><br>Recriar um monumento em construção</a><a href=usecases/365.md>+</a></td></tr>
-<tr><td id=case-364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276><br>Gerar uma imagem da Torre Avala a partir de um link de mapa</a><a href=usecases/364.md>+</a></td><td id=case-337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mudar a estação e o ponto de vista de uma cabana</a><a href=usecases/337.md>+</a></td><td id=case-251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cinco edições na fachada de uma loja em Ancara</a><a href=usecases/251.md>+</a></td></tr>
-<tr><td id=case-214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276><br>Visualizar azulejos do banheiro a partir da planta da reforma</a><a href=usecases/214.md>+</a></td><td id=case-128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276><br>Projetar uma sede imaginária em Tóquio</a><a href=usecases/128.md>+</a></td><td></td></tr>
+<tr><td id=case-1595 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[Escada com painéis de carvalho][g]<br>[@yuzheng132323](usecases/nb3-1595.md)
+
+</td><td id=case-1632 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[Arquitetura cotidiana][g]<br>[@RickDT](usecases/nb3-1632.md)
+
+</td><td id=case-1481 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>][g]<br>[Aparelhos como prédios][g]<br>[@Gdgtify](usecases/nb3-1481.md)
+
+</td></tr>
+<tr><td id=case-1531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>][g]<br>[Maquete de jogo][g]<br>[@nobtan&#95;x25](usecases/nb3-1531.md)
+
+</td><td id=case-1532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>][g]<br>[Maquete de torre][g]<br>[@nobtan&#95;x25](usecases/nb3-1532.md)
+
+</td><td id=case-1248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]<br>[Móveis na planta][g]<br>[@FeFreitasIA](usecases/nb3-1248.md)
+
+</td></tr>
+<tr><td id=case-1274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276>][g]<br>[Do mapa à isometria][g]<br>[@laobaishare](usecases/nb3-1274.md)
+
+</td><td id=case-1192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>][g]<br>[Complutum antiga][g]<br>[@ozelopez](usecases/nb3-1192.md)
+
+</td><td id=case-69>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]<br>[Mover uma luminária e examinar a iluminação do ambiente][g]<br>[@alexmichael](usecases/69.md)
+
+</td></tr>
+<tr><td id=case-481>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]<br>[Isolar objetos de uma foto de interior e verificar a transparência][g]<br>[@ai&#95;for&#95;success](usecases/481.md)
+
+</td><td id=case-777>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]<br>[Painel entalhado][g]<br>[@KanaWorks&#95;AI](usecases/nb3-777.md)
+
+</td><td id=case-775>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]<br>[Interiores no Flow][g]<br>[@mezdez](usecases/nb3-775.md)
+
+</td></tr>
+<tr><td id=case-758>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]<br>[Prévia de móveis][g]<br>[@mascotfurniture](usecases/nb3-758.md)
+
+</td><td id=case-671>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]<br>[Mudar a estação do ano mantendo a cabana alinhada][g]<br>[@Mrzxy91](usecases/671.md)
+
+</td><td id=case-412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]<br>[Separar os objetos de uma sala em camadas transparentes][g]<br>[@statztl](usecases/412.md)
+
+</td></tr>
+<tr><td id=case-401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276>][g]<br>[Manter o mesmo café parisiense em quatro condições climáticas][g]<br>[@MachgenAI](usecases/401.md)
+
+</td><td id=case-365>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276>][g]<br>[Recriar um monumento em construção][g]<br>[@Preda2005](usecases/365.md)
+
+</td><td id=case-364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>][g]<br>[Gerar uma imagem da Torre Avala a partir de um link de mapa][g]<br>[@GoranMitic](usecases/364.md)
+
+</td></tr>
+<tr><td id=case-337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]<br>[Mudar a estação e o ponto de vista de uma cabana][g]<br>[@PolulinaP](usecases/337.md)
+
+</td><td id=case-251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]<br>[Cinco edições na fachada de uma loja em Ancara][g]<br>[@Frknsrdrgl](usecases/251.md)
+
+</td><td id=case-214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276>][g]<br>[Visualizar azulejos do banheiro a partir da planta da reforma][g]<br>[@naroh](usecases/214.md)
+
+</td></tr>
+<tr><td id=case-128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276>][g]<br>[Projetar uma sede imaginária em Tóquio][g]<br>[@AnikaCodes](usecases/128.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -657,19 +5136,180 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 ### 💬 Quadrinhos
 
 <table><tbody valign=top>
-<tr><td id=case-1387 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276><br>Mangá antes e depois</a><a href=usecases/nb3-1387.md>+</a></td><td id=case-1276 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276><br>História em quatro quadros</a><a href=usecases/nb3-1276.md>+</a></td><td id=case-1277 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276><br>Erros nos balões</a><a href=usecases/nb3-1277.md>+</a></td></tr>
-<tr><td id=case-1180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mangá interativo</a><a href=usecases/nb3-1180.md>+</a></td><td id=case-1062><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276><br>Editar balões</a><a href=usecases/nb3-1062.md>+</a></td><td id=case-1063><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276><br>Três estilos de HQ</a><a href=usecases/nb3-1063.md>+</a></td></tr>
-<tr><td id=case-937><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276><br>Do roteiro ao mangá</a><a href=usecases/nb3-937.md>+</a></td><td id=case-938><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276><br>Quatro quadrinhos</a><a href=usecases/nb3-938.md>+</a></td><td id=case-939><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276><br>Edição por quadro</a><a href=usecases/nb3-939.md>+</a></td></tr>
-<tr><td id=case-940><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276><br>Charge em grade</a><a href=usecases/nb3-940.md>+</a></td><td id=case-941><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276><br>Continuidade nos quadrinhos</a><a href=usecases/nb3-941.md>+</a></td><td id=case-824><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276><br>Esboço de capa</a><a href=usecases/nb3-824.md>+</a></td></tr>
-<tr><td id=case-790><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276><br>Colorir quadrinhos</a><a href=usecases/nb3-790.md>+</a></td><td id=case-784><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276><br>Tirinha histórica</a><a href=usecases/nb3-784.md>+</a></td><td id=case-757><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276><br>Troca de personagem</a><a href=usecases/nb3-757.md>+</a></td></tr>
-<tr><td id=case-684><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Atualizar um plugin de livros ilustrados com o Nano Banana 3</a><a href=usecases/684.md>+</a></td><td id=case-681><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adaptar um quadro de quadrinhos para animação vertical</a><a href=usecases/681.md>+</a></td><td id=case-582><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar a conversão de um white paper técnico em quadrinhos</a><a href=usecases/582.md>+</a></td></tr>
-<tr><td id=case-581><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276><br>Editar detalhes pontuais em uma HQ sobre Kochi</a><a href=usecases/581.md>+</a></td><td id=case-580><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276><br>Gerar quadrinhos a partir de uma referência desenhada à mão</a><a href=usecases/580.md>+</a></td><td id=case-579><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276><br>Transformar um artigo longo em páginas de quadrinhos ilustradas</a><a href=usecases/579.md>+</a></td></tr>
-<tr><td id=case-465><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar páginas de mangá em um curta de aparência realista</a><a href=usecases/465.md>+</a></td><td id=case-453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276><br>Criar uma HQ de quatro quadros sobre pães cozidos no vapor</a><a href=usecases/453.md>+</a></td><td id=case-442><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Preparar um storyboard de animação no estilo mangá a tinta</a><a href=usecases/442.md>+</a></td></tr>
-<tr><td id=case-406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276><br>Criar um mangá com fichas e esboços de personagens</a><a href=usecases/406.md>+</a></td><td id=case-396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276><br>Transformar anotações de prova em uma HQ de revisão</a><a href=usecases/396.md>+</a></td><td id=case-387><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276><br>Adaptar anotações de história para uma HQ de estudo</a><a href=usecases/387.md>+</a></td></tr>
-<tr><td id=case-300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276><br>Ajustar uma ficha de personagem para uma HQ diária</a><a href=usecases/300.md>+</a></td><td id=case-134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar anotações de caderno em quadros de HQ editáveis</a><a href=usecases/134.md>+</a></td><td id=case-123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276><br>Transformar um debate antigo em uma HQ de cinco quadros</a><a href=usecases/123.md>+</a></td></tr>
-<tr><td id=case-199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276><br>Refazer um quadrinho sem repetir ou omitir caracteres nas falas</a><a href=usecases/199.md>+</a></td><td id=case-200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276><br>Sequência de quadrinhos criada com Nano Banana 3</a><a href=usecases/200.md>+</a></td><td id=case-201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276><br>Criar e revisar um mangá com prompts extensos</a><a href=usecases/201.md>+</a></td></tr>
-<tr><td id=case-202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276><br>Comparar a assinatura antes e depois de editar uma ilustração</a><a href=usecases/202.md>+</a></td><td id=case-142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276><br>Comparar a colorização de um mangá com o desenho original</a><a href=usecases/142.md>+</a></td><td id=case-163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276><br>Repetir um teste de ilustração de página</a><a href=usecases/163.md>+</a></td></tr>
-<tr><td id=case-203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276><br>Redesenhar apenas os figurantes de uma cena em computação gráfica</a><a href=usecases/203.md>+</a></td><td id=case-204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276><br>Separar um quadro de mangá e completar as áreas ocultas</a><a href=usecases/204.md>+</a></td><td id=case-72><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276><br>Recriar uma cena de quadrinhos como um cenário de feltro</a><a href=usecases/72.md>+</a></td></tr>
+<tr><td id=case-1604 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[Avanço da IA em quadrinhos][g]<br>[@SATAHGO&#95;NOGO](usecases/nb3-1604.md)
+
+</td><td id=case-1387 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276>][g]<br>[Mangá antes e depois][g]<br>[@kei31](usecases/nb3-1387.md)
+
+</td><td id=case-1276 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276>][g]<br>[História em quatro quadros][g]<br>[@masaya&#95;chonan](usecases/nb3-1276.md)
+
+</td></tr>
+<tr><td id=case-1277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276>][g]<br>[Erros nos balões][g]<br>[@shimaji98521086](usecases/nb3-1277.md)
+
+</td><td id=case-1180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276>][g]<br>[Mangá interativo][g]<br>[@thebuggeddev](usecases/nb3-1180.md)
+
+</td><td id=case-1062>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276>][g]<br>[Editar balões][g]<br>[@carbo&#95;twt](usecases/nb3-1062.md)
+
+</td></tr>
+<tr><td id=case-1063>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276>][g]<br>[Três estilos de HQ][g]<br>[@komatoko&#95;app](usecases/nb3-1063.md)
+
+</td><td id=case-937>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276>][g]<br>[Do roteiro ao mangá][g]<br>[@ImageGardener](usecases/nb3-937.md)
+
+</td><td id=case-938>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276>][g]<br>[Quatro quadrinhos][g]<br>[@kawainao3](usecases/nb3-938.md)
+
+</td></tr>
+<tr><td id=case-939>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276>][g]<br>[Edição por quadro][g]<br>[@yuuri&#95;aimanga](usecases/nb3-939.md)
+
+</td><td id=case-940>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276>][g]<br>[Charge em grade][g]<br>[@Gdgtify](usecases/nb3-940.md)
+
+</td><td id=case-941>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276>][g]<br>[Continuidade nos quadrinhos][g]<br>[@quartzh](usecases/nb3-941.md)
+
+</td></tr>
+<tr><td id=case-824>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276>][g]<br>[Esboço de capa][g]<br>[@BeeatriceAI](usecases/nb3-824.md)
+
+</td><td id=case-790>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276>][g]<br>[Colorir quadrinhos][g]<br>[@miyatomopixiv](usecases/nb3-790.md)
+
+</td><td id=case-784>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276>][g]<br>[Tirinha histórica][g]<br>[@Yktknj](usecases/nb3-784.md)
+
+</td></tr>
+<tr><td id=case-757>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276>][g]<br>[Troca de personagem][g]<br>[@yukky&#95;lucky&#95;3](usecases/nb3-757.md)
+
+</td><td id=case-684>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276>][g]<br>[Atualizar um plugin de livros ilustrados com o Nano Banana 3][g]<br>[@Ali&#95;F&#95;Dev](usecases/684.md)
+
+</td><td id=case-681>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276>][g]<br>[Adaptar um quadro de quadrinhos para animação vertical][g]<br>[@hiromi&#95;sound](usecases/681.md)
+
+</td></tr>
+<tr><td id=case-582>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276>][g]<br>[Testar a conversão de um white paper técnico em quadrinhos][g]<br>[@moranweb3](usecases/582.md)
+
+</td><td id=case-581>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276>][g]<br>[Editar detalhes pontuais em uma HQ sobre Kochi][g]<br>[@hashimura55](usecases/581.md)
+
+</td><td id=case-580>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276>][g]<br>[Gerar quadrinhos a partir de uma referência desenhada à mão][g]<br>[@yoshiya&#95;448](usecases/580.md)
+
+</td></tr>
+<tr><td id=case-579>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276>][g]<br>[Transformar um artigo longo em páginas de quadrinhos ilustradas][g]<br>[@btcup99](usecases/579.md)
+
+</td><td id=case-465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276>][g]<br>[Transformar páginas de mangá em um curta de aparência realista][g]<br>[@adilinthewild](usecases/465.md)
+
+</td><td id=case-453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276>][g]<br>[Criar uma HQ de quatro quadros sobre pães cozidos no vapor][g]<br>[@zukkymm](usecases/453.md)
+
+</td></tr>
+<tr><td id=case-442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276>][g]<br>[Preparar um storyboard de animação no estilo mangá a tinta][g]<br>[@nanyuan0412](usecases/442.md)
+
+</td><td id=case-406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276>][g]<br>[Criar um mangá com fichas e esboços de personagens][g]<br>[@amjustadam](usecases/406.md)
+
+</td><td id=case-396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276>][g]<br>[Transformar anotações de prova em uma HQ de revisão][g]<br>[@SprytCrpt33](usecases/396.md)
+
+</td></tr>
+<tr><td id=case-387>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276>][g]<br>[Adaptar anotações de história para uma HQ de estudo][g]<br>[@cvamarosa](usecases/387.md)
+
+</td><td id=case-300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276>][g]<br>[Ajustar uma ficha de personagem para uma HQ diária][g]<br>[@jiro&#95;favorite](usecases/300.md)
+
+</td><td id=case-134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276>][g]<br>[Transformar anotações de caderno em quadros de HQ editáveis][g]<br>[@Gemini&#95;Notebook](usecases/134.md)
+
+</td></tr>
+<tr><td id=case-123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276>][g]<br>[Transformar um debate antigo em uma HQ de cinco quadros][g]<br>[@joshwoodward](usecases/123.md)
+
+</td><td id=case-199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276>][g]<br>[Refazer um quadrinho sem repetir ou omitir caracteres nas falas][g]<br>[@Akeiu6b3](usecases/199.md)
+
+</td><td id=case-200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276>][g]<br>[Sequência de quadrinhos criada com Nano Banana 3][g]<br>[@XMihura](usecases/200.md)
+
+</td></tr>
+<tr><td id=case-201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276>][g]<br>[Criar e revisar um mangá com prompts extensos][g]<br>[@hiyodorixxxx](usecases/201.md)
+
+</td><td id=case-202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276>][g]<br>[Comparar a assinatura antes e depois de editar uma ilustração][g]<br>[@Luna11054](usecases/202.md)
+
+</td><td id=case-142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276>][g]<br>[Comparar a colorização de um mangá com o desenho original][g]<br>[@amjustadam](usecases/142.md)
+
+</td></tr>
+<tr><td id=case-163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276>][g]<br>[Repetir um teste de ilustração de página][g]<br>[@daromeon](usecases/163.md)
+
+</td><td id=case-203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>][g]<br>[Redesenhar apenas os figurantes de uma cena em computação gráfica][g]<br>[@kyuukanba](usecases/203.md)
+
+</td><td id=case-204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276>][g]<br>[Separar um quadro de mangá e completar as áreas ocultas][g]<br>[@Luna11054](usecases/204.md)
+
+</td></tr>
+<tr><td id=case-72>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276>][g]<br>[Recriar uma cena de quadrinhos como um cenário de feltro][g]<br>[@kimmonismus](usecases/72.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="panoramas"></a>
@@ -677,55 +5317,463 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 ### 🌍 Panoramas em 360° e realidade virtual
 
 <table><tbody valign=top>
-<tr><td id=case-1492 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Enquadramento de 8 para 1</a><a href=usecases/nb3-1492.md>+</a></td><td id=case-1246 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276><br>Desvio no pátio</a><a href=usecases/nb3-1246.md>+</a></td><td id=case-1256 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276><br>Quatro vistas da sala</a><a href=usecases/nb3-1256.md>+</a></td></tr>
-<tr><td id=case-1142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profundidade panorâmica</a><a href=usecases/nb3-1142.md>+</a></td><td id=case-1041><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Suíte panorâmica</a><a href=usecases/nb3-1041.md>+</a></td><td id=case-895><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quarto no Quest</a><a href=usecases/nb3-895.md>+</a></td></tr>
-<tr><td id=case-896><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadros panorâmicos</a><a href=usecases/nb3-896.md>+</a></td><td id=case-752><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sala em 360°</a><a href=usecases/nb3-752.md>+</a></td><td id=case-668><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar imagens equiretangulares em um tour virtual imobiliário</a><a href=usecases/668.md>+</a></td></tr>
-<tr><td id=case-667><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um visualizador de panoramas no Muse</a><a href=usecases/667.md>+</a></td><td id=case-666><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Converter várias vistas geradas em uma nuvem de pontos</a><a href=usecases/666.md>+</a></td><td id=case-592><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Visualizar imagens 360° geradas em um visualizador</a><a href=usecases/592.md>+</a></td></tr>
-<tr><td id=case-591><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar as emendas de um panorama e reiluminar uma cena 360°</a><a href=usecases/591.md>+</a></td><td id=case-590><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar um panorama sem emendas para cenários de mangá</a><a href=usecases/590.md>+</a></td><td id=case-589><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar um conjunto reutilizável de passes para panoramas em 8K</a><a href=usecases/589.md>+</a></td></tr>
-<tr><td id=case-240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276><br>Comparar proporções de imagem ultralargas</a><a href=usecases/240.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ver uma panorâmica gerada no navegador</a><a href=usecases/104.md>+</a></td><td id=case-205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar um panorama 8K em uma vista estereoscópica para RV</a><a href=usecases/205.md>+</a></td></tr>
+<tr><td id=case-1492 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276>][g]<br>[Enquadramento de 8 para 1][g]<br>[@koh&#95;terai](usecases/nb3-1492.md)
+
+</td><td id=case-1246 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276>][g]<br>[Desvio no pátio][g]<br>[@Smallvillers](usecases/nb3-1246.md)
+
+</td><td id=case-1256 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276>][g]<br>[Quatro vistas da sala][g]<br>[@Raedchen&#95;](usecases/nb3-1256.md)
+
+</td></tr>
+<tr><td id=case-1142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276>][g]<br>[Profundidade panorâmica][g]<br>[@rainbowsazaki](usecases/nb3-1142.md)
+
+</td><td id=case-1041>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276>][g]<br>[Suíte panorâmica][g]<br>[@parumezan6](usecases/nb3-1041.md)
+
+</td><td id=case-895>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276>][g]<br>[Quarto no Quest][g]<br>[@Msfs2000J](usecases/nb3-895.md)
+
+</td></tr>
+<tr><td id=case-896>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276>][g]<br>[Quadros panorâmicos][g]<br>[@G8k9jrh5T580304](usecases/nb3-896.md)
+
+</td><td id=case-752>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276>][g]<br>[Sala em 360°][g]<br>[@x&#95;xShin](usecases/nb3-752.md)
+
+</td><td id=case-668>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276>][g]<br>[Usar imagens equiretangulares em um tour virtual imobiliário][g]<br>[@BlueStarOasis](usecases/668.md)
+
+</td></tr>
+<tr><td id=case-667>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276>][g]<br>[Criar um visualizador de panoramas no Muse][g]<br>[@kishiwadapeople](usecases/667.md)
+
+</td><td id=case-666>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276>][g]<br>[Converter várias vistas geradas em uma nuvem de pontos][g]<br>[@kanta13jp1](usecases/666.md)
+
+</td><td id=case-592>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276>][g]<br>[Visualizar imagens 360° geradas em um visualizador][g]<br>[@plane&#95;frontier](usecases/592.md)
+
+</td></tr>
+<tr><td id=case-591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276>][g]<br>[Testar as emendas de um panorama e reiluminar uma cena 360°][g]<br>[@kanta13jp1](usecases/591.md)
+
+</td><td id=case-590>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276>][g]<br>[Gerar um panorama sem emendas para cenários de mangá][g]<br>[@vcelab](usecases/590.md)
+
+</td><td id=case-589>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276>][g]<br>[Gerar um conjunto reutilizável de passes para panoramas em 8K][g]<br>[@RyanSael](usecases/589.md)
+
+</td></tr>
+<tr><td id=case-240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276>][g]<br>[Comparar proporções de imagem ultralargas][g]<br>[@kazu&#95;over4](usecases/240.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[Ver uma panorâmica gerada no navegador][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276>][g]<br>[Transformar um panorama 8K em uma vista estereoscópica para RV][g]<br>[@RyanSael](usecases/205.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="capabilities"></a>
 
 ### 🛠️ Recursos principais
 
-[Percepção visual](#perception) (84) · [Separação de camadas](#layers) (46)
+[Percepção visual](#perception) (84) · [Separação de camadas](#layers) (50)
 
-[SVG editável](#svg) (15) · [Edição local e em várias etapas](#editing) (56)
+[SVG editável](#svg) (15) · [Edição local e em várias etapas](#editing) (63)
 
 <a id="perception"></a>
 
 #### Percepção visual
 
 <table><tbody valign=top>
-<tr><td id=case-1526 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276><br>Sete rostos no escritório</a><a href=usecases/nb3-1526.md>+</a></td><td id=case-1371 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Normais do vidro</a><a href=usecases/nb3-1371.md>+</a></td><td id=case-1372 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pessoa ou bolsa?</a><a href=usecases/nb3-1372.md>+</a></td></tr>
-<tr><td id=case-1257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276><br>No teto de vidro</a><a href=usecases/nb3-1257.md>+</a></td><td id=case-1258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Para Elisa nos fios</a><a href=usecases/nb3-1258.md>+</a></td><td id=case-1259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Placas em urdu</a><a href=usecases/nb3-1259.md>+</a></td></tr>
-<tr><td id=case-1264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276><br>Avaliação de máscaras</a><a href=usecases/nb3-1264.md>+</a></td><td id=case-1132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cinco testes de máscaras</a><a href=usecases/nb3-1132.md>+</a></td><td id=case-1136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276><br>Novo ângulo de câmera</a><a href=usecases/nb3-1136.md>+</a></td></tr>
-<tr><td id=case-1201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276><br>Máscaras de deslizamentos</a><a href=usecases/nb3-1201.md>+</a></td><td id=case-1020><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276><br>Separar faixas</a><a href=usecases/nb3-1020.md>+</a></td><td id=case-1021><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Desenhar sons</a><a href=usecases/nb3-1021.md>+</a></td></tr>
-<tr><td id=case-1031><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276><br>Vista sob o vidro</a><a href=usecases/nb3-1031.md>+</a></td><td id=case-943><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276><br>Paris por coordenadas</a><a href=usecases/nb3-943.md>+</a></td><td id=case-944><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276><br>Chang’an por coordenadas</a><a href=usecases/nb3-944.md>+</a></td></tr>
-<tr><td id=case-945><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276><br>Salvador em 1926</a><a href=usecases/nb3-945.md>+</a></td><td id=case-946><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276><br>Kanji diferente</a><a href=usecases/nb3-946.md>+</a></td><td id=case-418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um vídeo com efeito de paralaxe a partir de uma imagem estática</a><a href=usecases/418.md>+</a></td></tr>
-<tr><td id=case-460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Apagar um a um os postes de luz em uma viela chuvosa</a><a href=usecases/460.md>+</a></td><td id=case-480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Transformar uma imagem em cena interativa com Open Scenes</a><a href=usecases/480.md>+</a></td><td id=case-815><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Espectrograma para WAV</a><a href=usecases/nb3-815.md>+</a></td></tr>
-<tr><td id=case-786><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Áudio a partir de imagem</a><a href=usecases/nb3-786.md>+</a></td><td id=case-748><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276><br>Local e data</a><a href=usecases/nb3-748.md>+</a></td><td id=case-747><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Decodificar máscaras</a><a href=usecases/nb3-747.md>+</a></td></tr>
-<tr><td id=case-733><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276><br>Cena do ano 626</a><a href=usecases/nb3-733.md>+</a></td><td id=case-730><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recorte por clique</a><a href=usecases/nb3-730.md>+</a></td><td id=case-728><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Máscaras do pote e da tampa</a><a href=usecases/nb3-728.md>+</a></td></tr>
-<tr><td id=case-704><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profundidade e normais</a><a href=usecases/nb3-704.md>+</a></td><td id=case-675><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Construir iluminação interativa a partir de uma cena em camadas</a><a href=usecases/675.md>+</a></td><td id=case-674><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar uma ilustração de cinco camadas</a><a href=usecases/674.md>+</a></td></tr>
-<tr><td id=case-661><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276><br>Testar mapas de profundidade e de normais para VFX</a><a href=usecases/661.md>+</a></td><td id=case-655><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reconstruir uma cena a partir da profundidade e das normais de uma imagem</a><a href=usecases/655.md>+</a></td><td id=case-632><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Controlar seis luzes em uma plataforma de estação sob chuva</a><a href=usecases/632.md>+</a></td></tr>
-<tr><td id=case-631><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar uma oficina de relógios antigos</a><a href=usecases/631.md>+</a></td><td id=case-588><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar um retrato com profundidade e normais geradas</a><a href=usecases/588.md>+</a></td><td id=case-587><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276><br>Obter máscaras alinhadas e um passe de profundidade</a><a href=usecases/587.md>+</a></td></tr>
-<tr><td id=case-586><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276><br>Isolar um moletom com pontos positivos e negativos</a><a href=usecases/586.md>+</a></td><td id=case-585><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rotular automaticamente máscaras de instância no Roboflow</a><a href=usecases/585.md>+</a></td><td id=case-584><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276><br>Testar segmentação e profundidade em quatro exemplos</a><a href=usecases/584.md>+</a></td></tr>
-<tr><td id=case-583><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Remover um tom de 3,4 kHz por meio de uma imagem STFT</a><a href=usecases/583.md>+</a></td><td id=case-479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Simular efeitos ópticos com camadas de vidro semitransparente</a><a href=usecases/479.md>+</a></td><td id=case-459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recriar Akihabara com fotos de treze anos atrás</a><a href=usecases/459.md>+</a></td></tr>
-<tr><td id=case-454><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276><br>Examinar um exemplo de segmentação obtido em teste</a><a href=usecases/454.md>+</a></td><td id=case-441><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar o alinhamento de pixels ao variar os materiais</a><a href=usecases/441.md>+</a></td><td id=case-427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Recriar uma cidade medieval a partir do relevo de satélite</a><a href=usecases/427.md>+</a></td></tr>
-<tr><td id=case-385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276><br>Solicitar quatro passes de renderização no PixVerse Canvas</a><a href=usecases/385.md>+</a></td><td id=case-378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Acender os postes de uma rua gerada com o cursor</a><a href=usecases/378.md>+</a></td><td id=case-375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar mapas de normais e profundidade em uma demonstração</a><a href=usecases/375.md>+</a></td></tr>
-<tr><td id=case-374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Desenhar espectrogramas para os sons de animais animados</a><a href=usecases/374.md>+</a></td><td id=case-361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar máscaras de segmentação em casos difíceis</a><a href=usecases/361.md>+</a></td><td id=case-360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Simular a queda de calda sobre um waffle gerado</a><a href=usecases/360.md>+</a></td></tr>
-<tr><td id=case-358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Simular o acúmulo e o derretimento da neve em uma foto</a><a href=usecases/358.md>+</a></td><td id=case-351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar a percepção visual guiada por prompt em quatro casos difíceis</a><a href=usecases/351.md>+</a></td><td id=case-327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um modelo 3D com mapas extraídos de imagens</a><a href=usecases/327.md>+</a></td></tr>
-<tr><td id=case-324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar a geometria de profundidade de uma imagem no navegador</a><a href=usecases/324.md>+</a></td><td id=case-323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276><br>Gerar mapas de profundidade e normais a partir de uma imagem</a><a href=usecases/323.md>+</a></td><td id=case-311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar interativamente uma rua chuvosa de Kyoto</a><a href=usecases/311.md>+</a></td></tr>
-<tr><td id=case-299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar um cofre fantasma a partir de uma imagem</a><a href=usecases/299.md>+</a></td><td id=case-297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Controlar o foco em uma varanda com mapas de profundidade</a><a href=usecases/297.md>+</a></td><td id=case-268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Controlar um efeito com mapas auxiliares gerados</a><a href=usecases/268.md>+</a></td></tr>
-<tr><td id=case-252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276><br>Cinco estações interativas de edição de imagens</a><a href=usecases/252.md>+</a></td><td id=case-250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276><br>Mapas de uma cabine espacial e reiluminação</a><a href=usecases/250.md>+</a></td><td id=case-237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276><br>Extrair segmentação, profundidade e normais com instruções</a><a href=usecases/237.md>+</a></td></tr>
-<tr><td id=case-220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Simular uma sala inundada com mapas de profundidade gerados</a><a href=usecases/220.md>+</a></td><td id=case-198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276><br>Guia de percepção visual compartilhado por um integrante do Google DeepMind</a><a href=usecases/198.md>+</a></td><td id=case-197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Solicitar tarefas de percepção visual em linguagem natural</a><a href=usecases/197.md>+</a></td></tr>
-<tr><td id=case-196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Extrair profundidade, normais e poses de uma foto de Shibuya</a><a href=usecases/196.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar pixel art alinhada à grade e mapas de normais</a><a href=usecases/192.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar uma cena 2,5D interativa com mapas de profundidade e normais</a><a href=usecases/178.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reiluminar o arco de Washington Square com cinco camadas de profundidade</a><a href=usecases/177.md>+</a></td><td id=case-140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276><br>Avaliar máscaras de segmentação em um teste de visão</a><a href=usecases/140.md>+</a></td><td id=case-127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276><br>Gerar diferentes ilusões de ótica</a><a href=usecases/127.md>+</a></td></tr>
-<tr><td id=case-117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Converter um mapa de profundidade métrica em uma nuvem de pontos</a><a href=usecases/117.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Abrir fluxos do Nano Banana 3 no ComfyUI</a><a href=usecases/114.md>+</a></td><td id=case-103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276><br>Estimar profundidade e normais a partir de uma foto</a><a href=usecases/103.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar mapas gerados para mudar a iluminação em tempo real</a><a href=usecases/101.md>+</a></td><td id=case-100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar mapas de profundidade, normais e brilho</a><a href=usecases/100.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar doze cenas web interativas</a><a href=usecases/97.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Refazer no navegador a iluminação de uma cena a partir de uma imagem</a><a href=usecases/87.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar fluxos documentados de criação, edição e exportação</a><a href=usecases/82.md>+</a></td><td id=case-75><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276><br>Converter uma ilustração de anime em imagem binária</a><a href=usecases/75.md>+</a></td></tr>
-<tr><td id=case-62><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar áudio indiretamente por meio de um espectrograma</a><a href=usecases/62.md>+</a></td><td id=case-7><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276><br>Criar uma paisagem com um mapa de profundidade invertido</a><a href=usecases/7.md>+</a></td><td id=case-3><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276><br>Extrair pose, profundidade, roupas e fundo</a><a href=usecases/3.md>+</a></td></tr>
+<tr><td id=case-1526 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>][g]<br>[Sete rostos no escritório][g]<br>[@Poyom&#95;f](usecases/nb3-1526.md)
+
+</td><td id=case-1371 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]<br>[Normais do vidro][g]<br>[@vgabeur](usecases/nb3-1371.md)
+
+</td><td id=case-1372 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]<br>[Pessoa ou bolsa?][g]<br>[@LearnOpenCV](usecases/nb3-1372.md)
+
+</td></tr>
+<tr><td id=case-1257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276>][g]<br>[No teto de vidro][g]<br>[@nobtan&#95;x25](usecases/nb3-1257.md)
+
+</td><td id=case-1258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]<br>[Para Elisa nos fios][g]<br>[@gcduncombe](usecases/nb3-1258.md)
+
+</td><td id=case-1259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]<br>[Placas em urdu][g]<br>[@mat&#95;een](usecases/nb3-1259.md)
+
+</td></tr>
+<tr><td id=case-1264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276>][g]<br>[Avaliação de máscaras][g]<br>[@nagabu](usecases/nb3-1264.md)
+
+</td><td id=case-1132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]<br>[Cinco testes de máscaras][g]<br>[@LearnOpenCV](usecases/nb3-1132.md)
+
+</td><td id=case-1136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276>][g]<br>[Novo ângulo de câmera][g]<br>[@ippanorc](usecases/nb3-1136.md)
+
+</td></tr>
+<tr><td id=case-1201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276>][g]<br>[Máscaras de deslizamentos][g]<br>[@CristinaMarsh](usecases/nb3-1201.md)
+
+</td><td id=case-1020>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276>][g]<br>[Separar faixas][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1020.md)
+
+</td><td id=case-1021>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]<br>[Desenhar sons][g]<br>[@realtornikeo](usecases/nb3-1021.md)
+
+</td></tr>
+<tr><td id=case-1031>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276>][g]<br>[Vista sob o vidro][g]<br>[@nobtan&#95;x25](usecases/nb3-1031.md)
+
+</td><td id=case-943>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>][g]<br>[Paris por coordenadas][g]<br>[@asd03521822](usecases/nb3-943.md)
+
+</td><td id=case-944>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>][g]<br>[Chang’an por coordenadas][g]<br>[@Kkvsb6](usecases/nb3-944.md)
+
+</td></tr>
+<tr><td id=case-945>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276>][g]<br>[Salvador em 1926][g]<br>[@everaldoSRN](usecases/nb3-945.md)
+
+</td><td id=case-946>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>][g]<br>[Kanji diferente][g]<br>[@Romsord](usecases/nb3-946.md)
+
+</td><td id=case-418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]<br>[Criar um vídeo com efeito de paralaxe a partir de uma imagem estática][g]<br>[@maobao&#95;ai](usecases/418.md)
+
+</td></tr>
+<tr><td id=case-460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]<br>[Apagar um a um os postes de luz em uma viela chuvosa][g]<br>[@KanaWorks&#95;AI](usecases/460.md)
+
+</td><td id=case-480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]<br>[Transformar uma imagem em cena interativa com Open Scenes][g]<br>[@egeozin](usecases/480.md)
+
+</td><td id=case-815>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]<br>[Espectrograma para WAV][g]<br>[@ChiuChildren](usecases/nb3-815.md)
+
+</td></tr>
+<tr><td id=case-786>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]<br>[Áudio a partir de imagem][g]<br>[@gojiteji](usecases/nb3-786.md)
+
+</td><td id=case-748>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>][g]<br>[Local e data][g]<br>[@xerias&#95;x](usecases/nb3-748.md)
+
+</td><td id=case-747>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]<br>[Decodificar máscaras][g]<br>[@skalskip92](usecases/nb3-747.md)
+
+</td></tr>
+<tr><td id=case-733>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>][g]<br>[Cena do ano 626][g]<br>[@jimzhang7](usecases/nb3-733.md)
+
+</td><td id=case-730>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]<br>[Recorte por clique][g]<br>[@BowieHole](usecases/nb3-730.md)
+
+</td><td id=case-728>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]<br>[Máscaras do pote e da tampa][g]<br>[@vgabeur](usecases/nb3-728.md)
+
+</td></tr>
+<tr><td id=case-704>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]<br>[Profundidade e normais][g]<br>[@LidaMidorin](usecases/nb3-704.md)
+
+</td><td id=case-675>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]<br>[Construir iluminação interativa a partir de uma cena em camadas][g]<br>[@AurelienSacaze](usecases/675.md)
+
+</td><td id=case-674>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]<br>[Reiluminar uma ilustração de cinco camadas][g]<br>[@Tojimarumarun](usecases/674.md)
+
+</td></tr>
+<tr><td id=case-661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276>][g]<br>[Testar mapas de profundidade e de normais para VFX][g]<br>[@studio&#95;veco](usecases/661.md)
+
+</td><td id=case-655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]<br>[Reconstruir uma cena a partir da profundidade e das normais de uma imagem][g]<br>[@VizardAgent](usecases/655.md)
+
+</td><td id=case-632>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]<br>[Controlar seis luzes em uma plataforma de estação sob chuva][g]<br>[@kisenhz98](usecases/632.md)
+
+</td></tr>
+<tr><td id=case-631>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]<br>[Reiluminar uma oficina de relógios antigos][g]<br>[@maro&#95;ai&#95;note](usecases/631.md)
+
+</td><td id=case-588>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]<br>[Reiluminar um retrato com profundidade e normais geradas][g]<br>[@kcno2](usecases/588.md)
+
+</td><td id=case-587>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276>][g]<br>[Obter máscaras alinhadas e um passe de profundidade][g]<br>[@slavoartist](usecases/587.md)
+
+</td></tr>
+<tr><td id=case-586>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276>][g]<br>[Isolar um moletom com pontos positivos e negativos][g]<br>[@skalskip92](usecases/586.md)
+
+</td><td id=case-585>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]<br>[Rotular automaticamente máscaras de instância no Roboflow][g]<br>[@skalskip92](usecases/585.md)
+
+</td><td id=case-584>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>][g]<br>[Testar segmentação e profundidade em quatro exemplos][g]<br>[@atasrb](usecases/584.md)
+
+</td></tr>
+<tr><td id=case-583>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]<br>[Remover um tom de 3,4 kHz por meio de uma imagem STFT][g]<br>[@Pulsar&#95;K&#95;AI](usecases/583.md)
+
+</td><td id=case-479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]<br>[Simular efeitos ópticos com camadas de vidro semitransparente][g]<br>[@cobley&#95;ben](usecases/479.md)
+
+</td><td id=case-459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]<br>[Recriar Akihabara com fotos de treze anos atrás][g]<br>[@guanyuhan426](usecases/459.md)
+
+</td></tr>
+<tr><td id=case-454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276>][g]<br>[Examinar um exemplo de segmentação obtido em teste][g]<br>[@from&#95;host](usecases/454.md)
+
+</td><td id=case-441>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]<br>[Testar o alinhamento de pixels ao variar os materiais][g]<br>[@aertascom](usecases/441.md)
+
+</td><td id=case-427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]<br>[Recriar uma cidade medieval a partir do relevo de satélite][g]<br>[@MueangChiangMai](usecases/427.md)
+
+</td></tr>
+<tr><td id=case-385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276>][g]<br>[Solicitar quatro passes de renderização no PixVerse Canvas][g]<br>[@tea&#95;story&#95;hoshi](usecases/385.md)
+
+</td><td id=case-378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]<br>[Acender os postes de uma rua gerada com o cursor][g]<br>[@nameleesAi](usecases/378.md)
+
+</td><td id=case-375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]<br>[Usar mapas de normais e profundidade em uma demonstração][g]<br>[@snejink](usecases/375.md)
+
+</td></tr>
+<tr><td id=case-374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]<br>[Desenhar espectrogramas para os sons de animais animados][g]<br>[@quasa0](usecases/374.md)
+
+</td><td id=case-361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]<br>[Testar máscaras de segmentação em casos difíceis][g]<br>[@skalskip92](usecases/361.md)
+
+</td><td id=case-360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]<br>[Simular a queda de calda sobre um waffle gerado][g]<br>[@gcduncombe](usecases/360.md)
+
+</td></tr>
+<tr><td id=case-358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]<br>[Simular o acúmulo e o derretimento da neve em uma foto][g]<br>[@harslan&#95;ai](usecases/358.md)
+
+</td><td id=case-351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]<br>[Testar a percepção visual guiada por prompt em quatro casos difíceis][g]<br>[@gota&#95;bara](usecases/351.md)
+
+</td><td id=case-327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]<br>[Criar um modelo 3D com mapas extraídos de imagens][g]<br>[@OhChadol](usecases/327.md)
+
+</td></tr>
+<tr><td id=case-324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]<br>[Explorar a geometria de profundidade de uma imagem no navegador][g]<br>[@AmirMushich](usecases/324.md)
+
+</td><td id=case-323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>][g]<br>[Gerar mapas de profundidade e normais a partir de uma imagem][g]<br>[@NawafAi&#95;](usecases/323.md)
+
+</td><td id=case-311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]<br>[Reiluminar interativamente uma rua chuvosa de Kyoto][g]<br>[@neviannn](usecases/311.md)
+
+</td></tr>
+<tr><td id=case-299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]<br>[Reiluminar um cofre fantasma a partir de uma imagem][g]<br>[@manigupta630](usecases/299.md)
+
+</td><td id=case-297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]<br>[Controlar o foco em uma varanda com mapas de profundidade][g]<br>[@BrianCChao](usecases/297.md)
+
+</td><td id=case-268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]<br>[Controlar um efeito com mapas auxiliares gerados][g]<br>[@acroqube](usecases/268.md)
+
+</td></tr>
+<tr><td id=case-252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276>][g]<br>[Cinco estações interativas de edição de imagens][g]<br>[@dao&#95;npc](usecases/252.md)
+
+</td><td id=case-250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>][g]<br>[Mapas de uma cabine espacial e reiluminação][g]<br>[@ALSK&#95;ai](usecases/250.md)
+
+</td><td id=case-237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>][g]<br>[Extrair segmentação, profundidade e normais com instruções][g]<br>[@GoogleAIStudio](usecases/237.md)
+
+</td></tr>
+<tr><td id=case-220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]<br>[Simular uma sala inundada com mapas de profundidade gerados][g]<br>[@anthod0](usecases/220.md)
+
+</td><td id=case-198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276>][g]<br>[Guia de percepção visual compartilhado por um integrante do Google DeepMind][g]<br>[@fofrAI](usecases/198.md)
+
+</td><td id=case-197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]<br>[Solicitar tarefas de percepção visual em linguagem natural][g]<br>[@songyoupeng](usecases/197.md)
+
+</td></tr>
+<tr><td id=case-196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]<br>[Extrair profundidade, normais e poses de uma foto de Shibuya][g]<br>[@koltregaskes](usecases/196.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[Gerar pixel art alinhada à grade e mapas de normais][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[Criar uma cena 2,5D interativa com mapas de profundidade e normais][g]<br>[@yixiang6688](usecases/178.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[Reiluminar o arco de Washington Square com cinco camadas de profundidade][g]<br>[@koraykv](usecases/177.md)
+
+</td><td id=case-140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276>][g]<br>[Avaliar máscaras de segmentação em um teste de visão][g]<br>[@skalskip92](usecases/140.md)
+
+</td><td id=case-127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276>][g]<br>[Gerar diferentes ilusões de ótica][g]<br>[@dingchilling](usecases/127.md)
+
+</td></tr>
+<tr><td id=case-117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]<br>[Converter um mapa de profundidade métrica em uma nuvem de pontos][g]<br>[@vgabeur](usecases/117.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[Abrir fluxos do Nano Banana 3 no ComfyUI][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276>][g]<br>[Estimar profundidade e normais a partir de uma foto][g]<br>[@WrongNebula](usecases/103.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[Usar mapas gerados para mudar a iluminação em tempo real][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td><td id=case-100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]<br>[Gerar mapas de profundidade, normais e brilho][g]<br>[@NathanielRedmon](usecases/100.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[Criar doze cenas web interativas][g]<br>[@boringmarketer](usecases/97.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[Refazer no navegador a iluminação de uma cena a partir de uma imagem][g]<br>[@xikhar](usecases/87.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Explorar fluxos documentados de criação, edição e exportação][g]<br>[@crlaze](usecases/82.md)
+
+</td><td id=case-75>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>][g]<br>[Converter uma ilustração de anime em imagem binária][g]<br>[@GianMattya](usecases/75.md)
+
+</td></tr>
+<tr><td id=case-62>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]<br>[Editar áudio indiretamente por meio de um espectrograma][g]<br>[@rikard&#95;io](usecases/62.md)
+
+</td><td id=case-7>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>][g]<br>[Criar uma paisagem com um mapa de profundidade invertido][g]<br>[@fofrAI](usecases/7.md)
+
+</td><td id=case-3>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>][g]<br>[Extrair pose, profundidade, roupas e fundo][g]<br>[@riddi0908](usecases/3.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -733,22 +5781,223 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Separação de camadas
 
 <table><tbody valign=top>
-<tr><td id=case-1431 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Peças PSD para Spine</a><a href=usecases/nb3-1431.md>+</a></td><td id=case-1477 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Uma ilustração, várias edições</a><a href=usecases/nb3-1477.md>+</a></td><td id=case-1486 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Peças transparentes e cor</a><a href=usecases/nb3-1486.md>+</a></td></tr>
-<tr><td id=case-1368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276><br>Escrivaninha de inverno em quatro camadas</a><a href=usecases/nb3-1368.md>+</a></td><td id=case-1369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>A muralha atrás do cavaleiro</a><a href=usecases/nb3-1369.md>+</a></td><td id=case-1370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Túnel em 26 camadas</a><a href=usecases/nb3-1370.md>+</a></td></tr>
-<tr><td id=case-1405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Guia de troca de roupas</a><a href=usecases/nb3-1405.md>+</a></td><td id=case-1250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Camisa do Brasil</a><a href=usecases/nb3-1250.md>+</a></td><td id=case-1251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lagosta deslocada</a><a href=usecases/nb3-1251.md>+</a></td></tr>
-<tr><td id=case-1254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Camadas no ritmo</a><a href=usecases/nb3-1254.md>+</a></td><td id=case-1131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fachada em cinco camadas</a><a href=usecases/nb3-1131.md>+</a></td><td id=case-1133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276><br>Cabos deslocados</a><a href=usecases/nb3-1133.md>+</a></td></tr>
-<tr><td id=case-1134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Baleia sobre a rua</a><a href=usecases/nb3-1134.md>+</a></td><td id=case-1135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bancada de camadas</a><a href=usecases/nb3-1135.md>+</a></td><td id=case-1141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276><br>Ilustração em partes</a><a href=usecases/nb3-1141.md>+</a></td></tr>
-<tr><td id=case-1194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276><br>Livro de adesivos</a><a href=usecases/nb3-1194.md>+</a></td><td id=case-1206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276><br>Recorte de estúdio</a><a href=usecases/nb3-1206.md>+</a></td><td id=case-1022><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276><br>Garrafa e rótulo</a><a href=usecases/nb3-1022.md>+</a></td></tr>
-<tr><td id=case-1023><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pernas ocultas</a><a href=usecases/nb3-1023.md>+</a></td><td id=case-1024><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Acrílico transparente</a><a href=usecases/nb3-1024.md>+</a></td><td id=case-942><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teste de PNG</a><a href=usecases/nb3-942.md>+</a></td></tr>
-<tr><td id=case-953><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pintura por cor</a><a href=usecases/nb3-953.md>+</a></td><td id=case-954><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rostos após separar</a><a href=usecases/nb3-954.md>+</a></td><td id=case-955><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276><br>Recortes para slides</a><a href=usecases/nb3-955.md>+</a></td></tr>
-<tr><td id=case-49><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Decompor uma imagem em 16 camadas editáveis</a><a href=usecases/49.md>+</a></td><td id=case-57><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reorganizar camadas de imagem em um fluxo de design</a><a href=usecases/57.md>+</a></td><td id=case-51><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Isolar objetos em uma cena de rua gerada</a><a href=usecases/51.md>+</a></td></tr>
-<tr><td id=case-832><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276><br>Camadas e tipografia</a><a href=usecases/nb3-832.md>+</a></td><td id=case-643><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Extrair camadas editáveis de um JPG plano</a><a href=usecases/643.md>+</a></td><td id=case-603><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar um pôster plano no Lumenfix Layer Studio</a><a href=usecases/603.md>+</a></td></tr>
-<tr><td id=case-421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar a imagem original com a primeira separação em camadas</a><a href=usecases/421.md>+</a></td><td id=case-403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276><br>Extrair vapor translúcido como camada reutilizável</a><a href=usecases/403.md>+</a></td><td id=case-356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276><br>Adicionar saída em PNG transparente do Nano Banana ao Geno</a><a href=usecases/356.md>+</a></td></tr>
-<tr><td id=case-304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma imagem no editor Acrylic</a><a href=usecases/304.md>+</a></td><td id=case-244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276><br>Agrupar elementos de referência em camadas separadas da cena</a><a href=usecases/244.md>+</a></td><td id=case-230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276><br>Verificar a transparência real de um PNG gerado</a><a href=usecases/230.md>+</a></td></tr>
-<tr><td id=case-229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar expansão e separação RGBA em uma foto</a><a href=usecases/229.md>+</a></td><td id=case-217><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Camadas transparentes dos objetos sobre a mesa</a><a href=usecases/217.md>+</a></td><td id=case-190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276><br>Gerar imagens PNG com fundo transparente</a><a href=usecases/190.md>+</a></td></tr>
-<tr><td id=case-135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar uma tela de design em camadas no Figma Weave</a><a href=usecases/135.md>+</a></td><td id=case-111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276><br>Usar a transparência do Nano Banana 3 pelo AI SDK</a><a href=usecases/111.md>+</a></td><td id=case-60><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Examinar a separação em camadas após uma instrução curta</a><a href=usecases/60.md>+</a></td></tr>
-<tr><td id=case-58><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar camadas e rotação no Adobe Firefly</a><a href=usecases/58.md>+</a></td><td id=case-56><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar os controles de camadas de forma interativa</a><a href=usecases/56.md>+</a></td><td id=case-52><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Converter uma imagem gerada em camadas</a><a href=usecases/52.md>+</a></td></tr>
-<tr><td id=case-30><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar uma imagem de moda complexa em quatro camadas</a><a href=usecases/30.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1579 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[Extração ou separação][g]<br>[@mimiyori&#95;kobo](usecases/nb3-1579.md)
+
+</td><td id=case-1580 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[Máscaras coloridas BananaSeg][g]<br>[@Hirabayashi&#95;Lab](usecases/nb3-1580.md)
+
+</td><td id=case-1581 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Camadas editáveis no Tauri][g]<br>[@suifei](usecases/nb3-1581.md)
+
+</td></tr>
+<tr><td id=case-1582>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[Cartaz de café em seis camadas][g]<br>[@tailwind&#95;8](usecases/nb3-1582.md)
+
+</td><td id=case-1431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]<br>[Peças PSD para Spine][g]<br>[@SANYE37](usecases/nb3-1431.md)
+
+</td><td id=case-1477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]<br>[Uma ilustração, várias edições][g]<br>[@Synergy&#95;Cafe](usecases/nb3-1477.md)
+
+</td></tr>
+<tr><td id=case-1486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]<br>[Peças transparentes e cor][g]<br>[@Pjourney92](usecases/nb3-1486.md)
+
+</td><td id=case-1368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276>][g]<br>[Escrivaninha de inverno em quatro camadas][g]<br>[@coosyinc](usecases/nb3-1368.md)
+
+</td><td id=case-1369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]<br>[A muralha atrás do cavaleiro][g]<br>[@quadcode&#95;ai](usecases/nb3-1369.md)
+
+</td></tr>
+<tr><td id=case-1370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]<br>[Túnel em 26 camadas][g]<br>[@ciaoalfi](usecases/nb3-1370.md)
+
+</td><td id=case-1405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]<br>[Guia de troca de roupas][g]<br>[@fe&#95;yukichi](usecases/nb3-1405.md)
+
+</td><td id=case-1250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]<br>[Camisa do Brasil][g]<br>[@JoshMellor&#95;](usecases/nb3-1250.md)
+
+</td></tr>
+<tr><td id=case-1251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]<br>[Lagosta deslocada][g]<br>[@gucci0915](usecases/nb3-1251.md)
+
+</td><td id=case-1254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]<br>[Camadas no ritmo][g]<br>[@mint&#95;ai&#95;lab](usecases/nb3-1254.md)
+
+</td><td id=case-1131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]<br>[Fachada em cinco camadas][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1131.md)
+
+</td></tr>
+<tr><td id=case-1133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>][g]<br>[Cabos deslocados][g]<br>[@muvi&#95;ai](usecases/nb3-1133.md)
+
+</td><td id=case-1134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]<br>[Baleia sobre a rua][g]<br>[@rutinelabo](usecases/nb3-1134.md)
+
+</td><td id=case-1135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]<br>[Bancada de camadas][g]<br>[@aseemwangoo](usecases/nb3-1135.md)
+
+</td></tr>
+<tr><td id=case-1141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276>][g]<br>[Ilustração em partes][g]<br>[@ccc2024mad](usecases/nb3-1141.md)
+
+</td><td id=case-1194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276>][g]<br>[Livro de adesivos][g]<br>[@FeeChain](usecases/nb3-1194.md)
+
+</td><td id=case-1206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276>][g]<br>[Recorte de estúdio][g]<br>[@kker4m](usecases/nb3-1206.md)
+
+</td></tr>
+<tr><td id=case-1022>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276>][g]<br>[Garrafa e rótulo][g]<br>[@uyui&#95;ai](usecases/nb3-1022.md)
+
+</td><td id=case-1023>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]<br>[Pernas ocultas][g]<br>[@rickorphen](usecases/nb3-1023.md)
+
+</td><td id=case-1024>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]<br>[Acrílico transparente][g]<br>[@BP3GM17P03JXGxF](usecases/nb3-1024.md)
+
+</td></tr>
+<tr><td id=case-942>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]<br>[Teste de PNG][g]<br>[@AIProdInsights](usecases/nb3-942.md)
+
+</td><td id=case-953>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]<br>[Pintura por cor][g]<br>[@xuanzhengtwit](usecases/nb3-953.md)
+
+</td><td id=case-954>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]<br>[Rostos após separar][g]<br>[@LanLeaper](usecases/nb3-954.md)
+
+</td></tr>
+<tr><td id=case-955>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276>][g]<br>[Recortes para slides][g]<br>[@ATPzGYU](usecases/nb3-955.md)
+
+</td><td id=case-49>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]<br>[Decompor uma imagem em 16 camadas editáveis][g]<br>[@onofumi&#95;AI](usecases/49.md)
+
+</td><td id=case-57>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]<br>[Reorganizar camadas de imagem em um fluxo de design][g]<br>[@TheMattBerman](usecases/57.md)
+
+</td></tr>
+<tr><td id=case-51>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]<br>[Isolar objetos em uma cena de rua gerada][g]<br>[@nikhilbhima](usecases/51.md)
+
+</td><td id=case-832>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>][g]<br>[Camadas e tipografia][g]<br>[@ynakayu](usecases/nb3-832.md)
+
+</td><td id=case-643>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]<br>[Extrair camadas editáveis de um JPG plano][g]<br>[@sulfursz](usecases/643.md)
+
+</td></tr>
+<tr><td id=case-603>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]<br>[Editar um pôster plano no Lumenfix Layer Studio][g]<br>[@ios&#95;1261142602](usecases/603.md)
+
+</td><td id=case-421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]<br>[Comparar a imagem original com a primeira separação em camadas][g]<br>[@Nerumamoru](usecases/421.md)
+
+</td><td id=case-403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276>][g]<br>[Extrair vapor translúcido como camada reutilizável][g]<br>[@makoji&#95;poikatsu](usecases/403.md)
+
+</td></tr>
+<tr><td id=case-356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276>][g]<br>[Adicionar saída em PNG transparente do Nano Banana ao Geno][g]<br>[@GoranMitic](usecases/356.md)
+
+</td><td id=case-304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]<br>[Separar uma imagem no editor Acrylic][g]<br>[@acrylic&#95;so](usecases/304.md)
+
+</td><td id=case-244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276>][g]<br>[Agrupar elementos de referência em camadas separadas da cena][g]<br>[@doe&#95;naps](usecases/244.md)
+
+</td></tr>
+<tr><td id=case-230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>][g]<br>[Verificar a transparência real de um PNG gerado][g]<br>[@kassadin&#95;brad](usecases/230.md)
+
+</td><td id=case-229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]<br>[Testar expansão e separação RGBA em uma foto][g]<br>[@Jeffreyxysu](usecases/229.md)
+
+</td><td id=case-217>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]<br>[Camadas transparentes dos objetos sobre a mesa][g]<br>[@yrzhe&#95;top](usecases/217.md)
+
+</td></tr>
+<tr><td id=case-190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276>][g]<br>[Gerar imagens PNG com fundo transparente][g]<br>[@GUNNSMART](usecases/190.md)
+
+</td><td id=case-135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]<br>[Usar uma tela de design em camadas no Figma Weave][g]<br>[@figmaweave](usecases/135.md)
+
+</td><td id=case-111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276>][g]<br>[Usar a transparência do Nano Banana 3 pelo AI SDK][g]<br>[@aisdk](usecases/111.md)
+
+</td></tr>
+<tr><td id=case-60>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]<br>[Examinar a separação em camadas após uma instrução curta][g]<br>[@kazuya&#95;bros](usecases/60.md)
+
+</td><td id=case-58>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]<br>[Usar camadas e rotação no Adobe Firefly][g]<br>[@icreatelife](usecases/58.md)
+
+</td><td id=case-56>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]<br>[Testar os controles de camadas de forma interativa][g]<br>[@timourxyz](usecases/56.md)
+
+</td></tr>
+<tr><td id=case-52>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]<br>[Converter uma imagem gerada em camadas][g]<br>[@kristofcreative](usecases/52.md)
+
+</td><td id=case-30>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]<br>[Separar uma imagem de moda complexa em quatro camadas][g]<br>[@ximanuki](usecases/30.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -756,11 +6005,71 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### SVG editável
 
 <table><tbody valign=top>
-<tr><td id=case-1475 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>De figura a SVG</a><a href=usecases/nb3-1475.md>+</a></td><td id=case-1538 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276><br>Nome em camada SVG</a><a href=usecases/nb3-1538.md>+</a></td><td id=case-1255 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PNG transparente e SVG</a><a href=usecases/nb3-1255.md>+</a></td></tr>
-<tr><td id=case-1263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276><br>Texto curvo editável</a><a href=usecases/nb3-1263.md>+</a></td><td id=case-951><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Camadas SVG</a><a href=usecases/nb3-951.md>+</a></td><td id=case-952><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texto do slide</a><a href=usecases/nb3-952.md>+</a></td></tr>
-<tr><td id=case-39><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Exportar texto e efeitos em SVG editável</a><a href=nano-banana-3/usecases/39.md>+</a></td><td id=case-187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Separar camadas e extrair SVG no Google Flow</a><a href=usecases/187.md>+</a></td><td id=case-224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar rótulos vetoriais em um SVG gerado em camadas</a><a href=usecases/224.md>+</a></td></tr>
-<tr><td id=case-467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276><br>Separar uma imagem em camadas editáveis no Flow</a><a href=usecases/467.md>+</a></td><td id=case-348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276><br>Testar camadas e SVG editáveis pela API</a><a href=usecases/348.md>+</a></td><td id=case-344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276><br>Inspecionar objetos separados em um SVG nativo</a><a href=usecases/344.md>+</a></td></tr>
-<tr><td id=case-189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar SVG com texto editável</a><a href=usecases/189.md>+</a></td><td id=case-61><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar semitransparência e SVG editável no mesmo estúdio</a><a href=usecases/61.md>+</a></td><td id=case-55><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Examinar o resultado em SVG editável</a><a href=usecases/55.md>+</a></td></tr>
+<tr><td id=case-1475 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276>][g]<br>[De figura a SVG][g]<br>[@manishkumar&#95;dev](usecases/nb3-1475.md)
+
+</td><td id=case-1538 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276>][g]<br>[Nome em camada SVG][g]<br>[@mydesignsio](usecases/nb3-1538.md)
+
+</td><td id=case-1255 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276>][g]<br>[PNG transparente e SVG][g]<br>[@aibiceps](usecases/nb3-1255.md)
+
+</td></tr>
+<tr><td id=case-1263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276>][g]<br>[Texto curvo editável][g]<br>[@lahirumaramba](usecases/nb3-1263.md)
+
+</td><td id=case-951>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276>][g]<br>[Camadas SVG][g]<br>[@ghchinoy](usecases/nb3-951.md)
+
+</td><td id=case-952>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276>][g]<br>[Texto do slide][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-952.md)
+
+</td></tr>
+<tr><td id=case-39>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276>][g]<br>[Exportar texto e efeitos em SVG editável][g]<br>[@cobley&#95;ben](nano-banana-3/usecases/39.md)
+
+</td><td id=case-187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276>][g]<br>[Separar camadas e extrair SVG no Google Flow][g]<br>[@FlowbyGoogle](usecases/187.md)
+
+</td><td id=case-224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276>][g]<br>[Editar rótulos vetoriais em um SVG gerado em camadas][g]<br>[@GoogleDeepMind](usecases/224.md)
+
+</td></tr>
+<tr><td id=case-467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276>][g]<br>[Separar uma imagem em camadas editáveis no Flow][g]<br>[@linlin454136](usecases/467.md)
+
+</td><td id=case-348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276>][g]<br>[Testar camadas e SVG editáveis pela API][g]<br>[@deskrex](usecases/348.md)
+
+</td><td id=case-344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276>][g]<br>[Inspecionar objetos separados em um SVG nativo][g]<br>[@extrapolatorai](usecases/344.md)
+
+</td></tr>
+<tr><td id=case-189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276>][g]<br>[Gerar SVG com texto editável][g]<br>[@AngryTomtweets](usecases/189.md)
+
+</td><td id=case-61>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[Testar semitransparência e SVG editável no mesmo estúdio][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-55>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276>][g]<br>[Examinar o resultado em SVG editável][g]<br>[@ai&#95;for&#95;success](usecases/55.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="editing"></a>
@@ -768,25 +6077,279 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 #### Edição local e em várias etapas
 
 <table><tbody valign=top>
-<tr><td id=case-1484 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276><br>Remoção na cozinha</a><a href=usecases/nb3-1484.md>+</a></td><td id=case-1485 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texto da miniatura</a><a href=usecases/nb3-1485.md>+</a></td><td id=case-1496 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fundo atrás da pessoa</a><a href=usecases/nb3-1496.md>+</a></td></tr>
-<tr><td id=case-1498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocas de roupa do cão</a><a href=usecases/nb3-1498.md>+</a></td><td id=case-1502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>O erro que ficou</a><a href=usecases/nb3-1502.md>+</a></td><td id=case-1536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276><br>Rua de blocos</a><a href=usecases/nb3-1536.md>+</a></td></tr>
-<tr><td id=case-1537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276><br>Uma gôndola amarela</a><a href=usecases/nb3-1537.md>+</a></td><td id=case-1549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276><br>Edições de carro à noite</a><a href=usecases/nb3-1549.md>+</a></td><td id=case-1337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276><br>Restauração de fotos em lote</a><a href=usecases/nb3-1337.md>+</a></td></tr>
-<tr><td id=case-1373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Erro na capa do podcast</a><a href=usecases/nb3-1373.md>+</a></td><td id=case-1374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Caneca de vermelha a azul</a><a href=usecases/nb3-1374.md>+</a></td><td id=case-1375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Jaqueta de couro coral</a><a href=usecases/nb3-1375.md>+</a></td></tr>
-<tr><td id=case-1376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Panfleto de visita ao imóvel</a><a href=usecases/nb3-1376.md>+</a></td><td id=case-1407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quatro ajustes juntos</a><a href=usecases/nb3-1407.md>+</a></td><td id=case-1249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Luz interativa</a><a href=usecases/nb3-1249.md>+</a></td></tr>
-<tr><td id=case-1252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Edição por áreas</a><a href=usecases/nb3-1252.md>+</a></td><td id=case-1253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Apagar com uma palavra</a><a href=usecases/nb3-1253.md>+</a></td><td id=case-1262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Calçados e logotipo</a><a href=usecases/nb3-1262.md>+</a></td></tr>
-<tr><td id=case-1137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276><br>Erros nas letras miúdas</a><a href=usecases/nb3-1137.md>+</a></td><td id=case-1138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mudar a cor da xícara</a><a href=usecases/nb3-1138.md>+</a></td><td id=case-1139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276><br>Lenço azul</a><a href=usecases/nb3-1139.md>+</a></td></tr>
-<tr><td id=case-1140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocas na natureza-morta</a><a href=usecases/nb3-1140.md>+</a></td><td id=case-1176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276><br>Texto e cor da placa</a><a href=usecases/nb3-1176.md>+</a></td><td id=case-1183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276><br>Remoção de sardas</a><a href=usecases/nb3-1183.md>+</a></td></tr>
-<tr><td id=case-1025><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276><br>Retoques em série</a><a href=usecases/nb3-1025.md>+</a></td><td id=case-1026><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reflexos coerentes</a><a href=usecases/nb3-1026.md>+</a></td><td id=case-1027><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar a data</a><a href=usecases/nb3-1027.md>+</a></td></tr>
-<tr><td id=case-1028><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276><br>Três edições no café</a><a href=usecases/nb3-1028.md>+</a></td><td id=case-1029><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276><br>Edição do caranguejo</a><a href=usecases/nb3-1029.md>+</a></td><td id=case-1030><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276><br>Traduzir sem mover</a><a href=usecases/nb3-1030.md>+</a></td></tr>
-<tr><td id=case-1032><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276><br>Teste de impressão 8K</a><a href=usecases/nb3-1032.md>+</a></td><td id=case-947><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276><br>Vista frontal</a><a href=usecases/nb3-947.md>+</a></td><td id=case-948><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Texto selecionado</a><a href=usecases/nb3-948.md>+</a></td></tr>
-<tr><td id=case-949><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276><br>Mudar só a pose</a><a href=usecases/nb3-949.md>+</a></td><td id=case-950><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Apagar uma lanterna</a><a href=usecases/nb3-950.md>+</a></td><td id=case-84><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mover e recolorir elementos no Google Flow</a><a href=usecases/84.md>+</a></td></tr>
-<tr><td id=case-623><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar um editor de imagens no navegador com o Nano Banana 3</a><a href=usecases/623.md>+</a></td><td id=case-77><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Verificar o que se preserva fora de uma edição local</a><a href=usecases/77.md>+</a></td><td id=case-836><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Edição local</a><a href=usecases/nb3-836.md>+</a></td></tr>
-<tr><td id=case-803><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sete edições no gato</a><a href=usecases/nb3-803.md>+</a></td><td id=case-656><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reordenar quatro objetos sem substituí-los</a><a href=usecases/656.md>+</a></td><td id=case-578><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276><br>Editar a tampa parcialmente encoberta do cartucho de um Atari</a><a href=usecases/578.md>+</a></td></tr>
-<tr><td id=case-504><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar som alterando pixels do espectrograma</a><a href=usecases/504.md>+</a></td><td id=case-350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Editar com Nano Banana uma imagem gerada por GPT</a><a href=usecases/350.md>+</a></td><td id=case-329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mudar o estilo, selecionar e apagar no celular</a><a href=usecases/329.md>+</a></td></tr>
-<tr><td id=case-325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276><br>Três testes de edição localizada no Gemini</a><a href=usecases/325.md>+</a></td><td id=case-232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar a edição do Nano Banana 3 no Google Flow</a><a href=usecases/232.md>+</a></td><td id=case-208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar a edição de dois objetos por diferenças de pixels</a><a href=usecases/208.md>+</a></td></tr>
-<tr><td id=case-114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Abrir fluxos do Nano Banana 3 no ComfyUI</a><a href=usecases/114.md>+</a></td><td id=case-83><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276><br>Refinar a geração de imagens com um agente</a><a href=usecases/83.md>+</a></td><td id=case-79><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Usar o Nano Banana 3 em um fluxo do Intelligence</a><a href=usecases/79.md>+</a></td></tr>
-<tr><td id=case-78><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276><br>Verificar a preservação de detalhes em uma imagem editada</a><a href=usecases/78.md>+</a></td><td id=case-66><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276><br>Trocar pequenos detalhes e o fundo de uma foto</a><a href=usecases/66.md>+</a></td><td id=case-65><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Examinar o desvio após 20 edições consecutivas</a><a href=usecases/65.md>+</a></td></tr>
-<tr><td id=case-63><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar 50 edições consecutivas com o Nano Banana 2.1</a><a href=usecases/63.md>+</a></td><td id=case-11><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276><br>Inserir texto manuscrito em uma de três bananas coloridas</a><a href=usecases/11.md>+</a></td><td></td></tr>
+<tr><td id=case-1583 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[Veios sob a chávena][g]<br>[@tailwind&#95;8](usecases/nb3-1583.md)
+
+</td><td id=case-1598 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[Quadro final com máscara][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1598.md)
+
+</td><td id=case-1621 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[Duas fotos para um avatar][g]<br>[@RoiAzari](usecases/nb3-1621.md)
+
+</td></tr>
+<tr><td id=case-1637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[Rosto e cão preservados][g]<br>[@Jackdicksonx](usecases/nb3-1637.md)
+
+</td><td id=case-1642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[Troca de roupa antes da animação][g]<br>[@husky&#95;&#95;create](usecases/nb3-1642.md)
+
+</td><td id=case-1645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[Trocar rosto mantendo o quadro][g]<br>[@KsunnyWazowski](usecases/nb3-1645.md)
+
+</td></tr>
+<tr><td id=case-1655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[Do esboço à foto de praia][g]<br>[@Felix&#95;sgll](usecases/nb3-1655.md)
+
+</td><td id=case-1484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276>][g]<br>[Remoção na cozinha][g]<br>[@sattoga](usecases/nb3-1484.md)
+
+</td><td id=case-1485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]<br>[Texto da miniatura][g]<br>[@gucci0915](usecases/nb3-1485.md)
+
+</td></tr>
+<tr><td id=case-1496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]<br>[Fundo atrás da pessoa][g]<br>[@vincedsb](usecases/nb3-1496.md)
+
+</td><td id=case-1498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]<br>[Trocas de roupa do cão][g]<br>[@husky&#95;&#95;create](usecases/nb3-1498.md)
+
+</td><td id=case-1502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]<br>[O erro que ficou][g]<br>[@jbedu&#95;cg](usecases/nb3-1502.md)
+
+</td></tr>
+<tr><td id=case-1536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276>][g]<br>[Rua de blocos][g]<br>[@moconya](usecases/nb3-1536.md)
+
+</td><td id=case-1537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>][g]<br>[Uma gôndola amarela][g]<br>[@haru&#95;ai&#95;numa](usecases/nb3-1537.md)
+
+</td><td id=case-1549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276>][g]<br>[Edições de carro à noite][g]<br>[@omnyphil](usecases/nb3-1549.md)
+
+</td></tr>
+<tr><td id=case-1337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>][g]<br>[Restauração de fotos em lote][g]<br>[@jpfranca-br](usecases/nb3-1337.md)
+
+</td><td id=case-1373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]<br>[Erro na capa do podcast][g]<br>[@yigithanyaramis](usecases/nb3-1373.md)
+
+</td><td id=case-1374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]<br>[Caneca de vermelha a azul][g]<br>[@wntediluvian](usecases/nb3-1374.md)
+
+</td></tr>
+<tr><td id=case-1375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]<br>[Jaqueta de couro coral][g]<br>[@gucci0915](usecases/nb3-1375.md)
+
+</td><td id=case-1376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]<br>[Panfleto de visita ao imóvel][g]<br>[@sattoga](usecases/nb3-1376.md)
+
+</td><td id=case-1407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]<br>[Quatro ajustes juntos][g]<br>[@Rakutano&#95;App&#95;AI](usecases/nb3-1407.md)
+
+</td></tr>
+<tr><td id=case-1249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]<br>[Luz interativa][g]<br>[@OhadZa](usecases/nb3-1249.md)
+
+</td><td id=case-1252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]<br>[Edição por áreas][g]<br>[@vectary](usecases/nb3-1252.md)
+
+</td><td id=case-1253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]<br>[Apagar com uma palavra][g]<br>[@Jackdicksonx](usecases/nb3-1253.md)
+
+</td></tr>
+<tr><td id=case-1262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]<br>[Calçados e logotipo][g]<br>[@aibiceps](usecases/nb3-1262.md)
+
+</td><td id=case-1137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>][g]<br>[Erros nas letras miúdas][g]<br>[@Hugh96Mh](usecases/nb3-1137.md)
+
+</td><td id=case-1138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]<br>[Mudar a cor da xícara][g]<br>[@tailwind&#95;8](usecases/nb3-1138.md)
+
+</td></tr>
+<tr><td id=case-1139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276>][g]<br>[Lenço azul][g]<br>[@aidaoboro](usecases/nb3-1139.md)
+
+</td><td id=case-1140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]<br>[Trocas na natureza-morta][g]<br>[@YouArtStudio](usecases/nb3-1140.md)
+
+</td><td id=case-1176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>][g]<br>[Texto e cor da placa][g]<br>[@Appsclavitud](usecases/nb3-1176.md)
+
+</td></tr>
+<tr><td id=case-1183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276>][g]<br>[Remoção de sardas][g]<br>[@KsunnyWazowski](usecases/nb3-1183.md)
+
+</td><td id=case-1025>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276>][g]<br>[Retoques em série][g]<br>[@Ethan87859640](usecases/nb3-1025.md)
+
+</td><td id=case-1026>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]<br>[Reflexos coerentes][g]<br>[@PixVerse&#95;JP](usecases/nb3-1026.md)
+
+</td></tr>
+<tr><td id=case-1027>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]<br>[Trocar a data][g]<br>[@WEBMARKS2](usecases/nb3-1027.md)
+
+</td><td id=case-1028>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276>][g]<br>[Três edições no café][g]<br>[@ulprompts](usecases/nb3-1028.md)
+
+</td><td id=case-1029>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276>][g]<br>[Edição do caranguejo][g]<br>[@DiogoNunes9528](usecases/nb3-1029.md)
+
+</td></tr>
+<tr><td id=case-1030>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276>][g]<br>[Traduzir sem mover][g]<br>[@Hatzhuang](usecases/nb3-1030.md)
+
+</td><td id=case-1032>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276>][g]<br>[Teste de impressão 8K][g]<br>[@0Narasan](usecases/nb3-1032.md)
+
+</td><td id=case-947>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>][g]<br>[Vista frontal][g]<br>[@daikawan](usecases/nb3-947.md)
+
+</td></tr>
+<tr><td id=case-948>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]<br>[Texto selecionado][g]<br>[@isshy&#95;ai&#95;life](usecases/nb3-948.md)
+
+</td><td id=case-949>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276>][g]<br>[Mudar só a pose][g]<br>[@yuuu&#95;lazylife](usecases/nb3-949.md)
+
+</td><td id=case-950>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]<br>[Apagar uma lanterna][g]<br>[@AI&#95;bakuchi](usecases/nb3-950.md)
+
+</td></tr>
+<tr><td id=case-84>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]<br>[Mover e recolorir elementos no Google Flow][g]<br>[@FlowbyGoogle](usecases/84.md)
+
+</td><td id=case-623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]<br>[Criar um editor de imagens no navegador com o Nano Banana 3][g]<br>[@ai&#95;for&#95;success](usecases/623.md)
+
+</td><td id=case-77>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]<br>[Verificar o que se preserva fora de uma edição local][g]<br>[@juliencdt](usecases/77.md)
+
+</td></tr>
+<tr><td id=case-836>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]<br>[Edição local][g]<br>[@hs48games](usecases/nb3-836.md)
+
+</td><td id=case-803>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]<br>[Sete edições no gato][g]<br>[@EugenioFierro3](usecases/nb3-803.md)
+
+</td><td id=case-656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]<br>[Reordenar quatro objetos sem substituí-los][g]<br>[@nicdunz](usecases/656.md)
+
+</td></tr>
+<tr><td id=case-578>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276>][g]<br>[Editar a tampa parcialmente encoberta do cartucho de um Atari][g]<br>[@benjedwards](usecases/578.md)
+
+</td><td id=case-504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]<br>[Editar som alterando pixels do espectrograma][g]<br>[@KobinFlow](usecases/504.md)
+
+</td><td id=case-350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]<br>[Editar com Nano Banana uma imagem gerada por GPT][g]<br>[@tas&#95;buppan](usecases/350.md)
+
+</td></tr>
+<tr><td id=case-329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]<br>[Mudar o estilo, selecionar e apagar no celular][g]<br>[@mervbrnc](usecases/329.md)
+
+</td><td id=case-325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>][g]<br>[Três testes de edição localizada no Gemini][g]<br>[@Nianhog](usecases/325.md)
+
+</td><td id=case-232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]<br>[Testar a edição do Nano Banana 3 no Google Flow][g]<br>[@amjustadam](usecases/232.md)
+
+</td></tr>
+<tr><td id=case-208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]<br>[Testar a edição de dois objetos por diferenças de pixels][g]<br>[@HypedotStudio](usecases/208.md)
+
+</td><td id=case-114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[Abrir fluxos do Nano Banana 3 no ComfyUI][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-83>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276>][g]<br>[Refinar a geração de imagens com um agente][g]<br>[@thtbee&#95;](usecases/83.md)
+
+</td></tr>
+<tr><td id=case-79>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]<br>[Usar o Nano Banana 3 em um fluxo do Intelligence][g]<br>[@Intelligence&#95;ai](usecases/79.md)
+
+</td><td id=case-78>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276>][g]<br>[Verificar a preservação de detalhes em uma imagem editada][g]<br>[@egeberkina](usecases/78.md)
+
+</td><td id=case-66>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276>][g]<br>[Trocar pequenos detalhes e o fundo de uma foto][g]<br>[@guilippert&#95;v4](usecases/66.md)
+
+</td></tr>
+<tr><td id=case-65>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]<br>[Examinar o desvio após 20 edições consecutivas][g]<br>[@seiiiiiiiiiiru](usecases/65.md)
+
+</td><td id=case-63>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]<br>[Comparar 50 edições consecutivas com o Nano Banana 2.1][g]<br>[@alecwilcock](usecases/63.md)
+
+</td><td id=case-11>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276>][g]<br>[Inserir texto manuscrito em uma de três bananas coloridas][g]<br>[@fofrAI](usecases/11.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -794,103 +6357,1258 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 ### 🧪 Comparações e limitações
 
 <table><tbody valign=top>
-<tr><td id=case-1430 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276><br>Quatro rigs para Zou</a><a href=usecases/nb3-1430.md>+</a></td><td id=case-1448 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276><br>39 testes contra a versão 2.1</a><a href=usecases/nb3-1448.md>+</a></td><td id=case-1469 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>O verso ao girar</a><a href=usecases/nb3-1469.md>+</a></td></tr>
-<tr><td id=case-1479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276><br>Data e coordenadas</a><a href=usecases/nb3-1479.md>+</a></td><td id=case-1480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276><br>Votação de capas</a><a href=usecases/nb3-1480.md>+</a></td><td id=case-1482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276><br>Luz lateral ao pôr do sol</a><a href=usecases/nb3-1482.md>+</a></td></tr>
-<tr><td id=case-1483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276><br>Teste com Muse</a><a href=usecases/nb3-1483.md>+</a></td><td id=case-1487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mesmo comando no Timely</a><a href=usecases/nb3-1487.md>+</a></td><td id=case-1494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Duas versões da água-viva</a><a href=usecases/nb3-1494.md>+</a></td></tr>
-<tr><td id=case-1500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Letras miúdas no frasco</a><a href=usecases/nb3-1500.md>+</a></td><td id=case-1503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276><br>Retrato no restaurante</a><a href=usecases/nb3-1503.md>+</a></td><td id=case-1506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276><br>Selfie com o mesmo JSON</a><a href=usecases/nb3-1506.md>+</a></td></tr>
-<tr><td id=case-1508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276><br>Gato no café da manhã</a><a href=usecases/nb3-1508.md>+</a></td><td id=case-1513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276><br>Teste de lente embaçada</a><a href=usecases/nb3-1513.md>+</a></td><td id=case-1518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276><br>Balé em sala antiga</a><a href=usecases/nb3-1518.md>+</a></td></tr>
-<tr><td id=case-1529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276><br>Selfie na rua</a><a href=usecases/nb3-1529.md>+</a></td><td id=case-1530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276><br>Retrato no espelho</a><a href=usecases/nb3-1530.md>+</a></td><td id=case-1534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276><br>Teste cego de filme</a><a href=usecases/nb3-1534.md>+</a></td></tr>
-<tr><td id=case-1539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276><br>Volta pelo campo</a><a href=usecases/nb3-1539.md>+</a></td><td id=case-1542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276><br>Teste de rotação</a><a href=usecases/nb3-1542.md>+</a></td><td id=case-1543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276><br>Letreiro e preços do lámen</a><a href=usecases/nb3-1543.md>+</a></td></tr>
-<tr><td id=case-1545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276><br>Notícias como mascotes</a><a href=usecases/nb3-1545.md>+</a></td><td id=case-1547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276><br>Fênix só com texto</a><a href=usecases/nb3-1547.md>+</a></td><td id=case-1391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276><br>Marcas de pickleball</a><a href=usecases/nb3-1391.md>+</a></td></tr>
-<tr><td id=case-1392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276><br>Quatro primeiras tentativas</a><a href=usecases/nb3-1392.md>+</a></td><td id=case-1393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276><br>Teste de charges jornalísticas</a><a href=usecases/nb3-1393.md>+</a></td><td id=case-1394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276><br>Cinco retratos em cetim</a><a href=usecases/nb3-1394.md>+</a></td></tr>
-<tr><td id=case-1395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276><br>Retratos em teste cego</a><a href=usecases/nb3-1395.md>+</a></td><td id=case-1396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276><br>Nove edições de arquitetura</a><a href=usecases/nb3-1396.md>+</a></td><td id=case-1397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276><br>Duas cenas de grupo</a><a href=usecases/nb3-1397.md>+</a></td></tr>
-<tr><td id=case-1398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animações com arroz</a><a href=usecases/nb3-1398.md>+</a></td><td id=case-1399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276><br>Números e texto extra</a><a href=usecases/nb3-1399.md>+</a></td><td id=case-1400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276><br>Dois cartazes detalhados</a><a href=usecases/nb3-1400.md>+</a></td></tr>
-<tr><td id=case-1401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276><br>Instruções ilustradas</a><a href=usecases/nb3-1401.md>+</a></td><td id=case-1402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276><br>Um pedido em duas gerações</a><a href=usecases/nb3-1402.md>+</a></td><td id=case-1403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276><br>Cinco testes de pixel art</a><a href=usecases/nb3-1403.md>+</a></td></tr>
-<tr><td id=case-1404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276><br>Duas composições de cozinha</a><a href=usecases/nb3-1404.md>+</a></td><td id=case-1406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276><br>Do cartaz à ficha</a><a href=usecases/nb3-1406.md>+</a></td><td id=case-1275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276><br>Redesenho de personagem</a><a href=usecases/nb3-1275.md>+</a></td></tr>
-<tr><td id=case-1289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276><br>Cinco amostras de cor</a><a href=usecases/nb3-1289.md>+</a></td><td id=case-1290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276><br>Cartaz de aniversário</a><a href=usecases/nb3-1290.md>+</a></td><td id=case-1291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Proporção do cartaz</a><a href=usecases/nb3-1291.md>+</a></td></tr>
-<tr><td id=case-1292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276><br>Monumentos a cientistas</a><a href=usecases/nb3-1292.md>+</a></td><td id=case-1293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276><br>Granulação em Edo</a><a href=usecases/nb3-1293.md>+</a></td><td id=case-1294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276><br>Realismo em três modelos</a><a href=usecases/nb3-1294.md>+</a></td></tr>
-<tr><td id=case-1295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar apenas a xícara</a><a href=usecases/nb3-1295.md>+</a></td><td id=case-1296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276><br>Selfie natalina com gato</a><a href=usecases/nb3-1296.md>+</a></td><td id=case-1297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276><br>Qipao amarelo</a><a href=usecases/nb3-1297.md>+</a></td></tr>
-<tr><td id=case-1298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Três versões de Banana</a><a href=usecases/nb3-1298.md>+</a></td><td id=case-1299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276><br>Quadros de drama</a><a href=usecases/nb3-1299.md>+</a></td><td id=case-1300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276><br>Pinceladas de biscoitos</a><a href=usecases/nb3-1300.md>+</a></td></tr>
-<tr><td id=case-1301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paredes do labirinto</a><a href=usecases/nb3-1301.md>+</a></td><td id=case-1302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276><br>Uma foto, dois modelos</a><a href=usecases/nb3-1302.md>+</a></td><td id=case-1303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276><br>Textura em magenta</a><a href=usecases/nb3-1303.md>+</a></td></tr>
-<tr><td id=case-1304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276><br>RPG ou taverna neon</a><a href=usecases/nb3-1304.md>+</a></td><td id=case-1305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276><br>Brinde na taverna</a><a href=usecases/nb3-1305.md>+</a></td><td id=case-1306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276><br>Luz de retrato</a><a href=usecases/nb3-1306.md>+</a></td></tr>
-<tr><td id=case-1307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276><br>Campanha de cereais</a><a href=usecases/nb3-1307.md>+</a></td><td id=case-1162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276><br>Preços na chuva</a><a href=usecases/nb3-1162.md>+</a></td><td id=case-1163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276><br>Nove testes de API</a><a href=usecases/nb3-1163.md>+</a></td></tr>
-<tr><td id=case-1164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276><br>Teste de rótulos</a><a href=usecases/nb3-1164.md>+</a></td><td id=case-1165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276><br>Névoa de filme</a><a href=usecases/nb3-1165.md>+</a></td><td id=case-1166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276><br>Cartão de Natal retrô</a><a href=usecases/nb3-1166.md>+</a></td></tr>
-<tr><td id=case-1167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276><br>Cinco retratos com flash</a><a href=usecases/nb3-1167.md>+</a></td><td id=case-1168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276><br>Seis modelos de retrato</a><a href=usecases/nb3-1168.md>+</a></td><td id=case-1169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276><br>Teste das patas de gato</a><a href=usecases/nb3-1169.md>+</a></td></tr>
-<tr><td id=case-1170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276><br>Sombras dos sapatos</a><a href=usecases/nb3-1170.md>+</a></td><td id=case-1171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276><br>Rostos sem retoque</a><a href=usecases/nb3-1171.md>+</a></td><td id=case-1172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276><br>Suéteres de Natal</a><a href=usecases/nb3-1172.md>+</a></td></tr>
-<tr><td id=case-1173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276><br>Comparação com Recraft</a><a href=usecases/nb3-1173.md>+</a></td><td id=case-1174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276><br>Inspeção de camadas</a><a href=usecases/nb3-1174.md>+</a></td><td id=case-1179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quadrinhos e adesivos</a><a href=usecases/nb3-1179.md>+</a></td></tr>
-<tr><td id=case-1181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276><br>Realismo entre versões</a><a href=usecases/nb3-1181.md>+</a></td><td id=case-1061><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Segunda rodada</a><a href=usecases/nb3-1061.md>+</a></td><td id=case-1064><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276><br>Cinco retratos</a><a href=usecases/nb3-1064.md>+</a></td></tr>
-<tr><td id=case-1066><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276><br>Variação de tons</a><a href=usecases/nb3-1066.md>+</a></td><td id=case-1067><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276><br>Rosto após três edições</a><a href=usecases/nb3-1067.md>+</a></td><td id=case-1068><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276><br>Cabelo e tecido</a><a href=usecases/nb3-1068.md>+</a></td></tr>
-<tr><td id=case-1069><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276><br>Detalhe da pele</a><a href=usecases/nb3-1069.md>+</a></td><td id=case-1070><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276><br>Luz de duas cores</a><a href=usecases/nb3-1070.md>+</a></td><td id=case-1071><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276><br>Gato com flash</a><a href=usecases/nb3-1071.md>+</a></td></tr>
-<tr><td id=case-1072><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276><br>Restaurar o painel</a><a href=usecases/nb3-1072.md>+</a></td><td id=case-1073><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276><br>Flash na loja</a><a href=usecases/nb3-1073.md>+</a></td><td id=case-1074><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276><br>Foto centenária</a><a href=usecases/nb3-1074.md>+</a></td></tr>
-<tr><td id=case-1075><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276><br>Foto de biryani</a><a href=usecases/nb3-1075.md>+</a></td><td id=case-1076><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276><br>Prova virtual</a><a href=usecases/nb3-1076.md>+</a></td><td id=case-1077><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276><br>Comparar Ideogram</a><a href=usecases/nb3-1077.md>+</a></td></tr>
-<tr><td id=case-1082><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276><br>Textura de brinquedo</a><a href=usecases/nb3-1082.md>+</a></td><td id=case-1086><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276><br>Moda fantástica</a><a href=usecases/nb3-1086.md>+</a></td><td id=case-1087><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276><br>Moda artística</a><a href=usecases/nb3-1087.md>+</a></td></tr>
-<tr><td id=case-1094><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276><br>Teste de cartazes</a><a href=usecases/nb3-1094.md>+</a></td><td id=case-956><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276><br>Caminhar na parede</a><a href=usecases/nb3-956.md>+</a></td><td id=case-957><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276><br>Retratos urbanos</a><a href=usecases/nb3-957.md>+</a></td></tr>
-<tr><td id=case-958><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276><br>Luz e PixAI</a><a href=usecases/nb3-958.md>+</a></td><td id=case-959><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276><br>Textura do retrato</a><a href=usecases/nb3-959.md>+</a></td><td id=case-960><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276><br>Edição de inverno</a><a href=usecases/nb3-960.md>+</a></td></tr>
-<tr><td id=case-961><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276><br>Comparação GPT Image</a><a href=usecases/nb3-961.md>+</a></td><td id=case-962><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276><br>Lentes e Midjourney</a><a href=usecases/nb3-962.md>+</a></td><td id=case-963><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276><br>Dois pares com Muse</a><a href=usecases/nb3-963.md>+</a></td></tr>
-<tr><td id=case-964><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276><br>Comparação de cartas</a><a href=usecases/nb3-964.md>+</a></td><td id=case-965><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276><br>Retrato na ópera</a><a href=usecases/nb3-965.md>+</a></td><td id=case-825><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276><br>História e coordenadas</a><a href=usecases/nb3-825.md>+</a></td></tr>
-<tr><td id=case-814><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>A ponte continua vermelha</a><a href=usecases/nb3-814.md>+</a></td><td id=case-812><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Modelos lado a lado</a><a href=usecases/nb3-812.md>+</a></td><td id=case-810><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276><br>Quatro diagramas</a><a href=usecases/nb3-810.md>+</a></td></tr>
-<tr><td id=case-805><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Onze revisões</a><a href=usecases/nb3-805.md>+</a></td><td id=case-800><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276><br>Recriar um supercarro</a><a href=usecases/nb3-800.md>+</a></td><td id=case-797><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276><br>Continuidade das sobrancelhas</a><a href=usecases/nb3-797.md>+</a></td></tr>
-<tr><td id=case-792><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276><br>Vestidos de lantejoulas</a><a href=usecases/nb3-792.md>+</a></td><td id=case-788><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276><br>26 caracteres chineses</a><a href=usecases/nb3-788.md>+</a></td><td id=case-781><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dez retratos</a><a href=usecases/nb3-781.md>+</a></td></tr>
-<tr><td id=case-753><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276><br>Três calendários</a><a href=usecases/nb3-753.md>+</a></td><td id=case-737><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sete testes</a><a href=usecases/nb3-737.md>+</a></td><td id=case-735><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Três entradas musicais</a><a href=usecases/nb3-735.md>+</a></td></tr>
-<tr><td id=case-734><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276><br>Áreas sem edição</a><a href=usecases/nb3-734.md>+</a></td><td id=case-729><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276><br>Cartazes de viagem</a><a href=usecases/nb3-729.md>+</a></td><td id=case-721><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparação de letras</a><a href=usecases/nb3-721.md>+</a></td></tr>
-<tr><td id=case-682><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276><br>Testar os detalhes do rosto com mudanças difíceis de iluminação</a><a href=usecases/682.md>+</a></td><td id=case-679><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar dois modelos com os mesmos cinco prompts</a><a href=usecases/679.md>+</a></td><td id=case-678><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar oito edições sequenciais de um estúdio de filmagem</a><a href=usecases/678.md>+</a></td></tr>
-<tr><td id=case-654><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276><br>Comparar a continuidade do personagem entre quadros do storyboard</a><a href=usecases/654.md>+</a></td><td id=case-652><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276><br>Comparar cartas colecionáveis de fãs a partir de um personagem</a><a href=usecases/652.md>+</a></td><td id=case-633><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276><br>Testar 24 tarefas difíceis de imagem</a><a href=usecases/633.md>+</a></td></tr>
-<tr><td id=case-613><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276><br>Remover reflexos com perda de detalhes da renda</a><a href=usecases/613.md>+</a></td><td id=case-612><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar às cegas três modelos Nano Banana</a><a href=usecases/612.md>+</a></td><td id=case-611><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276><br>Comparar quatro modelos de imagem com o mesmo prompt</a><a href=usecases/611.md>+</a></td></tr>
-<tr><td id=case-610><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar quatro modelos em realismo e edição</a><a href=usecases/610.md>+</a></td><td id=case-609><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar dois modelos em uma cena animada de lámen</a><a href=usecases/609.md>+</a></td><td id=case-608><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276><br>Comparar a recoloração seletiva e a separação de camadas</a><a href=usecases/608.md>+</a></td></tr>
-<tr><td id=case-607><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276><br>Testar edições localizadas preservando o texto</a><a href=usecases/607.md>+</a></td><td id=case-606><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276><br>Comparar o Nano Banana 3 e o Pro em 2K</a><a href=usecases/606.md>+</a></td><td id=case-605><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar modelos de imagem com briefings de produção</a><a href=usecases/605.md>+</a></td></tr>
-<tr><td id=case-604><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar a separação de camadas em um pôster plano</a><a href=usecases/604.md>+</a></td><td id=case-577><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cronometrar três modelos de imagem em 2K</a><a href=usecases/577.md>+</a></td><td id=case-576><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276><br>Comparar a separação de camadas na nuvem e localmente</a><a href=usecases/576.md>+</a></td></tr>
-<tr><td id=case-575><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276><br>Comparar três modelos em seções de abertura de landing pages</a><a href=usecases/575.md>+</a></td><td id=case-574><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276><br>Comparar três modelos em tarefas de design em chinês</a><a href=usecases/574.md>+</a></td><td id=case-573><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar três modelos com 15 prompts de imagem</a><a href=usecases/573.md>+</a></td></tr>
-<tr><td id=case-572><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar 12 recortes difíceis com o SAM 3</a><a href=usecases/572.md>+</a></td><td id=case-478><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar o reflexo de um cubo mágico</a><a href=usecases/478.md>+</a></td><td id=case-489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276><br>Examinar ruído e textura da pele em close-ups</a><a href=usecases/489.md>+</a></td></tr>
-<tr><td id=case-490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276><br>Comparar dois modelos com seis testes sobre batatas</a><a href=usecases/490.md>+</a></td><td id=case-482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276><br>Comparar retratos em um restaurante com o mesmo prompt</a><a href=usecases/482.md>+</a></td><td id=case-483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276><br>Comparar os detalhes de retratos e alimentos</a><a href=usecases/483.md>+</a></td></tr>
-<tr><td id=case-458><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gerar um gato correndo com duas palavras</a><a href=usecases/458.md>+</a></td><td id=case-456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276><br>Comparar resultados para um prompt simples de ilustração de viagem</a><a href=usecases/456.md>+</a></td><td id=case-452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276><br>Comparar a remoção e a troca de texto em imagens de e-commerce</a><a href=usecases/452.md>+</a></td></tr>
-<tr><td id=case-447><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276><br>Comparar imagens de um feirante com um celular dobrável</a><a href=usecases/447.md>+</a></td><td id=case-445><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276><br>Comparar duas imagens de uma feira de rua</a><a href=usecases/445.md>+</a></td><td id=case-443><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276><br>Comparar Nano Banana Pro e Nano Banana 3</a><a href=usecases/443.md>+</a></td></tr>
-<tr><td id=case-440><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276><br>Comparar Grok Imagine com uma única tentativa do Nano Banana 3</a><a href=usecases/440.md>+</a></td><td id=case-439><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276><br>Comparar composições de baixo para cima em quatro modelos</a><a href=usecases/439.md>+</a></td><td id=case-434><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276><br>Comparar três modelos com o mesmo prompt</a><a href=usecases/434.md>+</a></td></tr>
-<tr><td id=case-432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276><br>Comparar imagens de Nano Banana 3 e GPT</a><a href=usecases/432.md>+</a></td><td id=case-431><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276><br>Comparar a fidelidade à referência em capas de artigos</a><a href=usecases/431.md>+</a></td><td id=case-426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar a precisão e o estilo de dois modelos de imagem</a><a href=usecases/426.md>+</a></td></tr>
-<tr><td id=case-425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar dois modelos em sete tarefas com imagens</a><a href=usecases/425.md>+</a></td><td id=case-415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276><br>Comparar fotos de moda ao ar livre de três modelos</a><a href=usecases/415.md>+</a></td><td id=case-413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276><br>Comparar imagens cinematográficas de Midjourney 9 e Nano Banana</a><a href=usecases/413.md>+</a></td></tr>
-<tr><td id=case-409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276><br>Comparar imagens de um sanduíche de presunto e café</a><a href=usecases/409.md>+</a></td><td id=case-407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276><br>Documentar limitações de acesso e exportação no Flow</a><a href=usecases/407.md>+</a></td><td id=case-404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276><br>Testar uma composição com vinte pessoas e saída transparente</a><a href=usecases/404.md>+</a></td></tr>
-<tr><td id=case-392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276><br>Nove testes de recursos para jogos e edição de imagens</a><a href=usecases/392.md>+</a></td><td id=case-389><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276><br>Comparar retratos espontâneos de Nano Banana e GPT</a><a href=usecases/389.md>+</a></td><td id=case-379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276><br>Comparar o mesmo prompt com e sem estilo personalizado</a><a href=usecases/379.md>+</a></td></tr>
-<tr><td id=case-377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276><br>Escolher um modelo para tatuagens comparando o mesmo prompt</a><a href=usecases/377.md>+</a></td><td id=case-373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276><br>Comparar quatro ícones 3D de tanque em 2K</a><a href=usecases/373.md>+</a></td><td id=case-372><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276><br>Comparar quatro miniaturas para histórias ferroviárias</a><a href=usecases/372.md>+</a></td></tr>
-<tr><td id=case-368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276><br>Comparar quatro versões de uma garota esqueleto</a><a href=usecases/368.md>+</a></td><td id=case-357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276><br>Comparar a tipografia e a edição de descontos em folhetos japoneses</a><a href=usecases/357.md>+</a></td><td id=case-355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276><br>Comparar Midjourney V9 e Nano Banana 3</a><a href=usecases/355.md>+</a></td></tr>
-<tr><td id=case-346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276><br>Comparar a estabilidade das cores após cinco edições sucessivas</a><a href=usecases/346.md>+</a></td><td id=case-343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276><br>Comparar imagens geradas para exemplos de litígios</a><a href=usecases/343.md>+</a></td><td id=case-342><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Consultar a classificação do Nano Banana 3 na Artificial Analysis</a><a href=usecases/342.md>+</a></td></tr>
-<tr><td id=case-336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276><br>Comparar as bordas transparentes do cabelo com fundo verde</a><a href=usecases/336.md>+</a></td><td id=case-320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar modelos com 26 edições consecutivas</a><a href=usecases/320.md>+</a></td><td id=case-317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276><br>Comparar retratos da primeira geração com a mesma instrução</a><a href=usecases/317.md>+</a></td></tr>
-<tr><td id=case-314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276><br>Comparar GPT Image, Nano Banana e Qwen</a><a href=usecases/314.md>+</a></td><td id=case-305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276><br>Comparar Nano Banana 3 e GPT com a mesma instrução</a><a href=usecases/305.md>+</a></td><td id=case-303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276><br>Separar personagens sobrepostos com uma única instrução</a><a href=usecases/303.md>+</a></td></tr>
-<tr><td id=case-291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276><br>Comparar pontos turísticos do Rio com ChatGPT e NB3</a><a href=usecases/291.md>+</a></td><td id=case-289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276><br>Comparar proporções de imagem com o GPT 2.5</a><a href=usecases/289.md>+</a></td><td id=case-286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276><br>Comparar retratos de armadura retrô à luz de néon</a><a href=usecases/286.md>+</a></td></tr>
-<tr><td id=case-285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Trocar objetos e separar camadas em uma cena de perfume</a><a href=usecases/285.md>+</a></td><td id=case-276><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276><br>Comparar imagens de Wan e Nano Banana 3</a><a href=usecases/276.md>+</a></td><td id=case-260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276><br>Recriar como fotografia uma cena antiga do Midjourney</a><a href=usecases/260.md>+</a></td></tr>
-<tr><td id=case-258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276><br>Comparar resultados de Sunburst e Nano Banana 3</a><a href=usecases/258.md>+</a></td><td id=case-256><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276><br>Explorar 42 testes com controles deslizantes de comparação</a><a href=usecases/256.md>+</a></td><td id=case-254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276><br>Testar quatro modelos com dois briefings fotográficos</a><a href=usecases/254.md>+</a></td></tr>
-<tr><td id=case-253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276><br>Comparar instruções idênticas no Gemini e no ChatGPT</a><a href=usecases/253.md>+</a></td><td id=case-249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276><br>Testar poses das mãos e reflexos em dois modelos</a><a href=usecases/249.md>+</a></td><td id=case-246><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276><br>Teste de estereograma com palavra oculta</a><a href=usecases/246.md>+</a></td></tr>
-<tr><td id=case-241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276><br>Repetir instruções conhecidas no Nano Banana 3</a><a href=usecases/241.md>+</a></td><td id=case-239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276><br>Comparar duas versões de uma imagem do McDonald’s</a><a href=usecases/239.md>+</a></td><td id=case-238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276><br>Comparar três formas de gerar imagens no Krea</a><a href=usecases/238.md>+</a></td></tr>
-<tr><td id=case-236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276><br>Comparar Nano Banana 3, 2 e Pro</a><a href=usecases/236.md>+</a></td><td id=case-233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar cinco fluxos práticos de trabalho com imagens</a><a href=usecases/233.md>+</a></td><td id=case-231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276><br>Comparar sete modelos de imagem com a mesma instrução</a><a href=usecases/231.md>+</a></td></tr>
-<tr><td id=case-225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276><br>Comparar três gerações do Nano Banana no Flow</a><a href=usecases/225.md>+</a></td><td id=case-219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276><br>Comparar a iluminação de um retrato em um café no inverno</a><a href=usecases/219.md>+</a></td><td id=case-213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar a preservação do fundo em uma edição localizada</a><a href=usecases/213.md>+</a></td></tr>
-<tr><td id=case-212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276><br>Comparar três modelos na criação de figurinhas do LINE</a><a href=usecases/212.md>+</a></td><td id=case-210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276><br>Comparar imagens de produto do Nano Banana 3 e do GPT</a><a href=usecases/210.md>+</a></td><td id=case-12><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276><br>Comparar seis modelos com o mesmo prompt de retrato</a><a href=usecases/12.md>+</a></td></tr>
-<tr><td id=case-13><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276><br>Recriar uma saída da escola na virada do século</a><a href=usecases/13.md>+</a></td><td id=case-14><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276><br>Comparar dois modelos em nove cenários visuais</a><a href=usecases/14.md>+</a></td><td id=case-15><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276><br>Comparar retratos ao anoitecer pelo custo por imagem informado</a><a href=usecases/15.md>+</a></td></tr>
-<tr><td id=case-16><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276><br>Comparar retratos em uma sala gamer entre duas versões</a><a href=usecases/16.md>+</a></td><td id=case-17><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276><br>Comparar o realismo de quatro modelos em retratos estilo UGC</a><a href=usecases/17.md>+</a></td><td id=case-18><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276><br>Examinar detalhes em uma captura gerada no estilo Minecraft</a><a href=usecases/18.md>+</a></td></tr>
-<tr><td id=case-19><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276><br>Contar sete xícaras de café turco e verificar suas posições</a><a href=usecases/19.md>+</a></td><td id=case-20><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276><br>Comparar quatro modelos com a mesma referência de identidade</a><a href=usecases/20.md>+</a></td><td id=case-21><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276><br>Verificar as mãos ao segurar duas xícaras e servir uma terceira</a><a href=usecases/21.md>+</a></td></tr>
-<tr><td id=case-22><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276><br>Comparar uma cena de relojoaria com 21 critérios</a><a href=usecases/22.md>+</a></td><td id=case-26><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276><br>Comparar fotos de cotidiano em um banco de parque</a><a href=usecases/26.md>+</a></td><td id=case-27><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276><br>Comparar imagens macro de um relógio vazado</a><a href=usecases/27.md>+</a></td></tr>
-<tr><td id=case-28><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276><br>Comparar selfies noturnas no banco traseiro</a><a href=usecases/28.md>+</a></td><td id=case-29><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276><br>Comparar um retrato noturno em um restaurante</a><a href=usecases/29.md>+</a></td><td id=case-32><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276><br>Comparar resultados de um prompt de selfie em ambiente interno</a><a href=usecases/32.md>+</a></td></tr>
-<tr><td id=case-33><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276><br>Comparar uma cidade em miniatura dentro de um relógio de bolso</a><a href=usecases/33.md>+</a></td><td id=case-34><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276><br>Preservar a identidade de um personagem em um retrato dos anos 1970</a><a href=usecases/34.md>+</a></td><td id=case-137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276><br>Verificar o reflexo de um cubo mágico</a><a href=usecases/137.md>+</a></td></tr>
-<tr><td id=case-138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276><br>Resolver o mesmo labirinto com dois modelos de imagem</a><a href=usecases/138.md>+</a></td><td id=case-139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276><br>Comparar detalhes de retratos em dois modelos de imagem</a><a href=usecases/139.md>+</a></td><td id=case-141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Comparar a edição iterativa com o GPT Image Sunburst</a><a href=usecases/141.md>+</a></td></tr>
-<tr><td id=case-143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276><br>Testar a preservação de estilo com uma referência SDXL</a><a href=usecases/143.md>+</a></td><td id=case-144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276><br>Dar a mesma ficha de personagem e instrução a dois modelos</a><a href=usecases/144.md>+</a></td><td id=case-145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276><br>Comparar duas versões do Nano Banana e o Grok</a><a href=usecases/145.md>+</a></td></tr>
-<tr><td id=case-146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276><br>Comparar Nano Banana 2 Lite, 2.1 e 3 com uma ilustração</a><a href=usecases/146.md>+</a></td><td id=case-147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276><br>Comparar a fidelidade ao estilo em três versões do Nano Banana</a><a href=usecases/147.md>+</a></td><td id=case-148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276><br>Repetir um prompt fixo na primeira e na terceira geração</a><a href=usecases/148.md>+</a></td></tr>
-<tr><td id=case-150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276><br>Comparar modelos de imagem com cinco prompts difíceis</a><a href=usecases/150.md>+</a></td><td id=case-151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276><br>Comparar dois modelos de imagem em 4K com raciocínio alto</a><a href=usecases/151.md>+</a></td><td id=case-152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ver uma comparação de modelos de imagem com cem prompts</a><a href=usecases/152.md>+</a></td></tr>
-<tr><td id=case-154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276><br>Dar o mesmo prompt a dois modelos de imagem</a><a href=usecases/154.md>+</a></td><td id=case-155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276><br>Comparar o resultado fotorrealista com a edição localizada</a><a href=usecases/155.md>+</a></td><td id=case-156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276><br>Comparar a textura percebida entre versões</a><a href=usecases/156.md>+</a></td></tr>
-<tr><td id=case-157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276><br>Examinar duas imagens geradas com o mesmo prompt</a><a href=usecases/157.md>+</a></td><td id=case-158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276><br>Comparar a interpretação visual do mesmo prompt</a><a href=usecases/158.md>+</a></td><td id=case-159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276><br>Testar rótulos de uma célula animal e raciocínio espacial</a><a href=usecases/159.md>+</a></td></tr>
-<tr><td id=case-160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276><br>Comparar realismo e dominante de cor</a><a href=usecases/160.md>+</a></td><td id=case-161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276><br>Examinar o fotorrealismo em uma comparação entre dois modelos</a><a href=usecases/161.md>+</a></td><td id=case-162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar contagem e escrita em turco em uma cena de Istambul</a><a href=usecases/162.md>+</a></td></tr>
-<tr><td id=case-164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276><br>Comparar preferências de realismo</a><a href=usecases/164.md>+</a></td><td id=case-165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276><br>Colocar o novo resultado ao lado de uma imagem anterior do 2.1</a><a href=usecases/165.md>+</a></td><td id=case-166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276><br>Comparar escolhas de estilo com um único prompt</a><a href=usecases/166.md>+</a></td></tr>
-<tr><td id=case-167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276><br>Comparar dois resultados em 4K com os rótulos do autor</a><a href=usecases/167.md>+</a></td><td id=case-168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276><br>Examinar uma ampliação para 8K ao lado do GPT Image Sunburst</a><a href=usecases/168.md>+</a></td><td id=case-798><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276><br>Quatro estilos do Gemini</a><a href=usecases/nb3-798.md>+</a></td></tr>
-<tr><td id=case-648><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar estilos salvos no design de um relógio de lâminas</a><a href=usecases/648.md>+</a></td><td id=case-486><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276><br>Testar temas variados durante o acesso antecipado</a><a href=usecases/486.md>+</a></td><td id=case-455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276><br>Gerar um parfait de banana com um prompt aberto</a><a href=usecases/455.md>+</a></td></tr>
-<tr><td id=case-446><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276><br>Gerar imagens variadas em lote com uma única instrução</a><a href=usecases/446.md>+</a></td><td id=case-444><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276><br>Gerar uma horta de repolhos com variações naturais</a><a href=usecases/444.md>+</a></td><td id=case-292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Criar seis cenas em uma tela editável</a><a href=usecases/292.md>+</a></td></tr>
-<tr><td id=case-180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276><br>Crítica a um layout de site gerado</a><a href=usecases/180.md>+</a></td><td id=case-132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276><br>Gerar amostras em três estilos</a><a href=usecases/132.md>+</a></td><td id=case-131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276><br>Examinar uma amostra em 8K criada no Magnific</a><a href=usecases/131.md>+</a></td></tr>
-<tr><td id=case-86><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276><br>Testar texto em japonês, ilustração e estilo de referência</a><a href=usecases/86.md>+</a></td><td id=case-85><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar máscaras, camadas, SVG e ampliação</a><a href=usecases/85.md>+</a></td><td id=case-82><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Explorar fluxos documentados de criação, edição e exportação</a><a href=usecases/82.md>+</a></td></tr>
-<tr><td id=case-76><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Testar tarefas cotidianas de geração de imagens</a><a href=usecases/76.md>+</a></td><td id=case-36><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276><br>Pedir realismo, variação de estilo e humor</a><a href=usecases/36.md>+</a></td><td id=case-24><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seguir cinco prompts em uma demonstração do Picsart Forge</a><a href=usecases/24.md>+</a></td></tr>
-<tr><td id=case-10><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276><br>Gerar uma tela fictícia de análise financeira</a><a href=usecases/10.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1590 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[Reflexos de neon a 3×][g]<br>[@biznissmon](usecases/nb3-1590.md)
+
+</td><td id=case-1594 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[Gato voador com flash][g]<br>[@Hyunsuk](usecases/nb3-1594.md)
+
+</td><td id=case-1607 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[Mesmo início no Flow e Muse][g]<br>[@KeoKeoZ](usecases/nb3-1607.md)
+
+</td></tr>
+<tr><td id=case-1610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[Três estilos de anime][g]<br>[@iwashima202508](usecases/nb3-1610.md)
+
+</td><td id=case-1616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[Leve inclinação do quadril][g]<br>[@mentuur&#95;x](usecases/nb3-1616.md)
+
+</td><td id=case-1618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[Dedos dos pés][g]<br>[@Katze&#95;lover](usecases/nb3-1618.md)
+
+</td></tr>
+<tr><td id=case-1623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[Kratos em duas gerações][g]<br>[@KentVigilante](usecases/nb3-1623.md)
+
+</td><td id=case-1626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[Iluminação de academia][g]<br>[@CandyTravelight](usecases/nb3-1626.md)
+
+</td><td id=case-1629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[Grades para o Skyline][g]<br>[@fratoko](usecases/nb3-1629.md)
+
+</td></tr>
+<tr><td id=case-1630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[Shiba e gata no santuário][g]<br>[@okagedog7](usecases/nb3-1630.md)
+
+</td><td id=case-1634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[Rua em noite de inverno][g]<br>[@24recommend](usecases/nb3-1634.md)
+
+</td><td id=case-1638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[Moldes de contas][g]<br>[@Waver22Happy](usecases/nb3-1638.md)
+
+</td></tr>
+<tr><td id=case-1639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[Anéis e reflexos][g]<br>[@Sprcube](usecases/nb3-1639.md)
+
+</td><td id=case-1641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[Pose frontal de tailleur][g]<br>[@asheem01](usecases/nb3-1641.md)
+
+</td><td id=case-1648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[Quatro retratos de celular][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1648.md)
+
+</td></tr>
+<tr><td id=case-1660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[Dançarina do palácio][g]<br>[@punkhuri1](usecases/nb3-1660.md)
+
+</td><td id=case-1661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[Rua natalina com neve][g]<br>[@punkhuri1](usecases/nb3-1661.md)
+
+</td><td id=case-1662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[Retrato na sombra][g]<br>[@punkhuri1](usecases/nb3-1662.md)
+
+</td></tr>
+<tr><td id=case-1663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[Terraço ao anoitecer][g]<br>[@punkhuri1](usecases/nb3-1663.md)
+
+</td><td id=case-1664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[Lençóis marfim ao sol][g]<br>[@punkhuri1](usecases/nb3-1664.md)
+
+</td><td id=case-1665>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[Árvore de Natal à luz de velas][g]<br>[@punkhuri1](usecases/nb3-1665.md)
+
+</td></tr>
+<tr><td id=case-1666>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[Parede de pedra da vila][g]<br>[@punkhuri1](usecases/nb3-1666.md)
+
+</td><td id=case-1430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Quatro rigs para Zou][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
+
+</td><td id=case-1448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[39 testes contra a versão 2.1][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
+
+</td></tr>
+<tr><td id=case-1469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[O verso ao girar][g]<br>[@Dain0x](usecases/nb3-1469.md)
+
+</td><td id=case-1479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[Data e coordenadas][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
+
+</td><td id=case-1480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[Votação de capas][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
+
+</td></tr>
+<tr><td id=case-1482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[Luz lateral ao pôr do sol][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
+
+</td><td id=case-1483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Teste com Muse][g]<br>[@ImageGardener](usecases/nb3-1483.md)
+
+</td><td id=case-1487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[Mesmo comando no Timely][g]<br>[@reallygood83](usecases/nb3-1487.md)
+
+</td></tr>
+<tr><td id=case-1494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[Duas versões da água-viva][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
+
+</td><td id=case-1500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[Letras miúdas no frasco][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
+
+</td><td id=case-1503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[Retrato no restaurante][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
+
+</td></tr>
+<tr><td id=case-1506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[Selfie com o mesmo JSON][g]<br>[@chrisonss](usecases/nb3-1506.md)
+
+</td><td id=case-1508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[Gato no café da manhã][g]<br>[@zzyran123](usecases/nb3-1508.md)
+
+</td><td id=case-1513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[Teste de lente embaçada][g]<br>[@asheem01](usecases/nb3-1513.md)
+
+</td></tr>
+<tr><td id=case-1518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[Balé em sala antiga][g]<br>[@asheem01](usecases/nb3-1518.md)
+
+</td><td id=case-1529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[Selfie na rua][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
+
+</td><td id=case-1530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[Retrato no espelho][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
+
+</td></tr>
+<tr><td id=case-1534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[Teste cego de filme][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
+
+</td><td id=case-1539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[Volta pelo campo][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
+
+</td><td id=case-1542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[Teste de rotação][g]<br>[@AetherWu](usecases/nb3-1542.md)
+
+</td></tr>
+<tr><td id=case-1543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[Letreiro e preços do lámen][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
+
+</td><td id=case-1545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[Notícias como mascotes][g]<br>[@Gdgtify](usecases/nb3-1545.md)
+
+</td><td id=case-1547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[Fênix só com texto][g]<br>[@chinagt1](usecases/nb3-1547.md)
+
+</td></tr>
+<tr><td id=case-1391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[Marcas de pickleball][g]<br>[@avebuilds](usecases/nb3-1391.md)
+
+</td><td id=case-1392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[Quatro primeiras tentativas][g]<br>[@gazspam55](usecases/nb3-1392.md)
+
+</td><td id=case-1393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[Teste de charges jornalísticas][g]<br>[@Gdgtify](usecases/nb3-1393.md)
+
+</td></tr>
+<tr><td id=case-1394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[Cinco retratos em cetim][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
+
+</td><td id=case-1395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[Retratos em teste cego][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
+
+</td><td id=case-1396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[Nove edições de arquitetura][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
+
+</td></tr>
+<tr><td id=case-1397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[Duas cenas de grupo][g]<br>[@sushantbnz](usecases/nb3-1397.md)
+
+</td><td id=case-1398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[Animações com arroz][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
+
+</td><td id=case-1399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[Números e texto extra][g]<br>[@pensercorp](usecases/nb3-1399.md)
+
+</td></tr>
+<tr><td id=case-1400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[Dois cartazes detalhados][g]<br>[@jasonyiji](usecases/nb3-1400.md)
+
+</td><td id=case-1401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[Instruções ilustradas][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
+
+</td><td id=case-1402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[Um pedido em duas gerações][g]<br>[@corre1310](usecases/nb3-1402.md)
+
+</td></tr>
+<tr><td id=case-1403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[Cinco testes de pixel art][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
+
+</td><td id=case-1404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[Duas composições de cozinha][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
+
+</td><td id=case-1406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[Do cartaz à ficha][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
+
+</td></tr>
+<tr><td id=case-1275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[Redesenho de personagem][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
+
+</td><td id=case-1289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[Cinco amostras de cor][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
+
+</td><td id=case-1290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[Cartaz de aniversário][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
+
+</td></tr>
+<tr><td id=case-1291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[Proporção do cartaz][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
+
+</td><td id=case-1292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[Monumentos a cientistas][g]<br>[@Gdgtify](usecases/nb3-1292.md)
+
+</td><td id=case-1293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[Granulação em Edo][g]<br>[@deweytn](usecases/nb3-1293.md)
+
+</td></tr>
+<tr><td id=case-1294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[Realismo em três modelos][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
+
+</td><td id=case-1295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[Trocar apenas a xícara][g]<br>[@aibiceps](usecases/nb3-1295.md)
+
+</td><td id=case-1296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[Selfie natalina com gato][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
+
+</td></tr>
+<tr><td id=case-1297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[Qipao amarelo][g]<br>[@tealdog2](usecases/nb3-1297.md)
+
+</td><td id=case-1298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[Três versões de Banana][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
+
+</td><td id=case-1299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[Quadros de drama][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
+
+</td></tr>
+<tr><td id=case-1300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[Pinceladas de biscoitos][g]<br>[@blueemi99](usecases/nb3-1300.md)
+
+</td><td id=case-1301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[Paredes do labirinto][g]<br>[@rutinelabo](usecases/nb3-1301.md)
+
+</td><td id=case-1302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[Uma foto, dois modelos][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
+
+</td></tr>
+<tr><td id=case-1303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[Textura em magenta][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
+
+</td><td id=case-1304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[RPG ou taverna neon][g]<br>[@WuBistro2](usecases/nb3-1304.md)
+
+</td><td id=case-1305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[Brinde na taverna][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
+
+</td></tr>
+<tr><td id=case-1306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[Luz de retrato][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
+
+</td><td id=case-1307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[Campanha de cereais][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
+
+</td><td id=case-1162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[Preços na chuva][g]<br>[@huemix777](usecases/nb3-1162.md)
+
+</td></tr>
+<tr><td id=case-1163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[Nove testes de API][g]<br>[@eric2000ai](usecases/nb3-1163.md)
+
+</td><td id=case-1164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[Teste de rótulos][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
+
+</td><td id=case-1165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[Névoa de filme][g]<br>[@Juntaohello](usecases/nb3-1165.md)
+
+</td></tr>
+<tr><td id=case-1166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[Cartão de Natal retrô][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
+
+</td><td id=case-1167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[Cinco retratos com flash][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
+
+</td><td id=case-1168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[Seis modelos de retrato][g]<br>[@franknolanX](usecases/nb3-1168.md)
+
+</td></tr>
+<tr><td id=case-1169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[Teste das patas de gato][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
+
+</td><td id=case-1170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[Sombras dos sapatos][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
+
+</td><td id=case-1171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[Rostos sem retoque][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
+
+</td></tr>
+<tr><td id=case-1172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[Suéteres de Natal][g]<br>[@BandProtocol](usecases/nb3-1172.md)
+
+</td><td id=case-1173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Comparação com Recraft][g]<br>[@recraftai](usecases/nb3-1173.md)
+
+</td><td id=case-1174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[Inspeção de camadas][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
+
+</td></tr>
+<tr><td id=case-1179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[Quadrinhos e adesivos][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
+
+</td><td id=case-1181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[Realismo entre versões][g]<br>[@Njasi3](usecases/nb3-1181.md)
+
+</td><td id=case-1061>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[Segunda rodada][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
+
+</td></tr>
+<tr><td id=case-1064>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[Cinco retratos][g]<br>[@claire44](usecases/nb3-1064.md)
+
+</td><td id=case-1066>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[Variação de tons][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
+
+</td><td id=case-1067>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[Rosto após três edições][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
+
+</td></tr>
+<tr><td id=case-1068>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[Cabelo e tecido][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
+
+</td><td id=case-1069>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[Detalhe da pele][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
+
+</td><td id=case-1070>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[Luz de duas cores][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
+
+</td></tr>
+<tr><td id=case-1071>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[Gato com flash][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
+
+</td><td id=case-1072>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[Restaurar o painel][g]<br>[@hamachamps](usecases/nb3-1072.md)
+
+</td><td id=case-1073>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[Flash na loja][g]<br>[@aCRRAV](usecases/nb3-1073.md)
+
+</td></tr>
+<tr><td id=case-1074>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[Foto centenária][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
+
+</td><td id=case-1075>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[Foto de biryani][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
+
+</td><td id=case-1076>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[Prova virtual][g]<br>[@chinagt1](usecases/nb3-1076.md)
+
+</td></tr>
+<tr><td id=case-1077>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Comparar Ideogram][g]<br>[@debugsenpai](usecases/nb3-1077.md)
+
+</td><td id=case-1082>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[Textura de brinquedo][g]<br>[@doodlestein](usecases/nb3-1082.md)
+
+</td><td id=case-1086>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[Moda fantástica][g]<br>[@punkhuri1](usecases/nb3-1086.md)
+
+</td></tr>
+<tr><td id=case-1087>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[Moda artística][g]<br>[@punkhuri1](usecases/nb3-1087.md)
+
+</td><td id=case-1094>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[Teste de cartazes][g]<br>[@KinoviAI](usecases/nb3-1094.md)
+
+</td><td id=case-956>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[Caminhar na parede][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
+
+</td></tr>
+<tr><td id=case-957>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[Retratos urbanos][g]<br>[@harboriis](usecases/nb3-957.md)
+
+</td><td id=case-958>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[Luz e PixAI][g]<br>[@Chillcy363725](usecases/nb3-958.md)
+
+</td><td id=case-959>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[Textura do retrato][g]<br>[@yang3izc](usecases/nb3-959.md)
+
+</td></tr>
+<tr><td id=case-960>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[Edição de inverno][g]<br>[@24recommend](usecases/nb3-960.md)
+
+</td><td id=case-961>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[Comparação GPT Image][g]<br>[@pyzoman1](usecases/nb3-961.md)
+
+</td><td id=case-962>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[Lentes e Midjourney][g]<br>[@deweytn](usecases/nb3-962.md)
+
+</td></tr>
+<tr><td id=case-963>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Dois pares com Muse][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
+
+</td><td id=case-964>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[Comparação de cartas][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
+
+</td><td id=case-965>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[Retrato na ópera][g]<br>[@nansolooo](usecases/nb3-965.md)
+
+</td></tr>
+<tr><td id=case-825>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[História e coordenadas][g]<br>[@albertocardenas](usecases/nb3-825.md)
+
+</td><td id=case-814>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[A ponte continua vermelha][g]<br>[@RayFernando1337](usecases/nb3-814.md)
+
+</td><td id=case-812>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[Modelos lado a lado][g]<br>[@linusscales](usecases/nb3-812.md)
+
+</td></tr>
+<tr><td id=case-810>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[Quatro diagramas][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
+
+</td><td id=case-805>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[Onze revisões][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
+
+</td><td id=case-800>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[Recriar um supercarro][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
+
+</td></tr>
+<tr><td id=case-797>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[Continuidade das sobrancelhas][g]<br>[@kimmonismus](usecases/nb3-797.md)
+
+</td><td id=case-792>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[Vestidos de lantejoulas][g]<br>[@asheem01](usecases/nb3-792.md)
+
+</td><td id=case-788>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[26 caracteres chineses][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
+
+</td></tr>
+<tr><td id=case-781>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[Dez retratos][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
+
+</td><td id=case-753>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[Três calendários][g]<br>[@MrDasCreates](usecases/nb3-753.md)
+
+</td><td id=case-737>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[Sete testes][g]<br>[@aibiceps](usecases/nb3-737.md)
+
+</td></tr>
+<tr><td id=case-735>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[Três entradas musicais][g]<br>[@itsurboyevan](usecases/nb3-735.md)
+
+</td><td id=case-734>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[Áreas sem edição][g]<br>[@MayorKingAI](usecases/nb3-734.md)
+
+</td><td id=case-729>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[Cartazes de viagem][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
+
+</td></tr>
+<tr><td id=case-721>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[Comparação de letras][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
+
+</td><td id=case-682>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[Testar os detalhes do rosto com mudanças difíceis de iluminação][g]<br>[@Dlife2026](usecases/682.md)
+
+</td><td id=case-679>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[Comparar dois modelos com os mesmos cinco prompts][g]<br>[@chatx&#95;ai](usecases/679.md)
+
+</td></tr>
+<tr><td id=case-678>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[Comparar oito edições sequenciais de um estúdio de filmagem][g]<br>[@HBCoop&#95;](usecases/678.md)
+
+</td><td id=case-654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[Comparar a continuidade do personagem entre quadros do storyboard][g]<br>[@keitaro&#95;aigc](usecases/654.md)
+
+</td><td id=case-652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[Comparar cartas colecionáveis de fãs a partir de um personagem][g]<br>[@PochikoAIWorks](usecases/652.md)
+
+</td></tr>
+<tr><td id=case-633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[Testar 24 tarefas difíceis de imagem][g]<br>[@padawanjoy](usecases/633.md)
+
+</td><td id=case-613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[Remover reflexos com perda de detalhes da renda][g]<br>[@tankaru](usecases/613.md)
+
+</td><td id=case-612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[Testar às cegas três modelos Nano Banana][g]<br>[@JonMacBiz](usecases/612.md)
+
+</td></tr>
+<tr><td id=case-611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[Comparar quatro modelos de imagem com o mesmo prompt][g]<br>[@architectburak](usecases/611.md)
+
+</td><td id=case-610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[Comparar quatro modelos em realismo e edição][g]<br>[@genel&#95;ai](usecases/610.md)
+
+</td><td id=case-609>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[Comparar dois modelos em uma cena animada de lámen][g]<br>[@HitPawJapan](usecases/609.md)
+
+</td></tr>
+<tr><td id=case-608>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[Comparar a recoloração seletiva e a separação de camadas][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
+
+</td><td id=case-607>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[Testar edições localizadas preservando o texto][g]<br>[@tetumemo](usecases/607.md)
+
+</td><td id=case-606>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Comparar o Nano Banana 3 e o Pro em 2K][g]<br>[@kreavo&#95;ai](usecases/606.md)
+
+</td></tr>
+<tr><td id=case-605>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[Testar modelos de imagem com briefings de produção][g]<br>[@vanchYe](usecases/605.md)
+
+</td><td id=case-604>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[Comparar a separação de camadas em um pôster plano][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
+
+</td><td id=case-577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[Cronometrar três modelos de imagem em 2K][g]<br>[@PixelDojoAI](usecases/577.md)
+
+</td></tr>
+<tr><td id=case-576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[Comparar a separação de camadas na nuvem e localmente][g]<br>[@kawasaki&#95;aic](usecases/576.md)
+
+</td><td id=case-575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[Comparar três modelos em seções de abertura de landing pages][g]<br>[@MengTo](usecases/575.md)
+
+</td><td id=case-574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[Comparar três modelos em tarefas de design em chinês][g]<br>[@lionman888888](usecases/574.md)
+
+</td></tr>
+<tr><td id=case-573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[Comparar três modelos com 15 prompts de imagem][g]<br>[@alin&#95;zone](usecases/573.md)
+
+</td><td id=case-572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[Comparar 12 recortes difíceis com o SAM 3][g]<br>[@LearnOpenCV](usecases/572.md)
+
+</td><td id=case-478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[Testar o reflexo de um cubo mágico][g]<br>[@TimJayas](usecases/478.md)
+
+</td></tr>
+<tr><td id=case-489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[Examinar ruído e textura da pele em close-ups][g]<br>[@levelsio](usecases/489.md)
+
+</td><td id=case-490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[Comparar dois modelos com seis testes sobre batatas][g]<br>[@argofowl](usecases/490.md)
+
+</td><td id=case-482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[Comparar retratos em um restaurante com o mesmo prompt][g]<br>[@maxxmalist](usecases/482.md)
+
+</td></tr>
+<tr><td id=case-483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[Comparar os detalhes de retratos e alimentos][g]<br>[@bidyut&#95;io](usecases/483.md)
+
+</td><td id=case-458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[Gerar um gato correndo com duas palavras][g]<br>[@R2Cdev&#95;](usecases/458.md)
+
+</td><td id=case-456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[Comparar resultados para um prompt simples de ilustração de viagem][g]<br>[@gabugabu127](usecases/456.md)
+
+</td></tr>
+<tr><td id=case-452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[Comparar a remoção e a troca de texto em imagens de e-commerce][g]<br>[@Peter05704721](usecases/452.md)
+
+</td><td id=case-447>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[Comparar imagens de um feirante com um celular dobrável][g]<br>[@Kom&#95;ccc](usecases/447.md)
+
+</td><td id=case-445>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[Comparar duas imagens de uma feira de rua][g]<br>[@Wangsj111924](usecases/445.md)
+
+</td></tr>
+<tr><td id=case-443>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Comparar Nano Banana Pro e Nano Banana 3][g]<br>[@AHSEUVOU15](usecases/443.md)
+
+</td><td id=case-440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Comparar Grok Imagine com uma única tentativa do Nano Banana 3][g]<br>[@brianisupercool](usecases/440.md)
+
+</td><td id=case-439>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[Comparar composições de baixo para cima em quatro modelos][g]<br>[@PICARIN3739](usecases/439.md)
+
+</td></tr>
+<tr><td id=case-434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[Comparar três modelos com o mesmo prompt][g]<br>[@BeyondVector](usecases/434.md)
+
+</td><td id=case-432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Comparar imagens de Nano Banana 3 e GPT][g]<br>[@aronhouyu](usecases/432.md)
+
+</td><td id=case-431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[Comparar a fidelidade à referência em capas de artigos][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
+
+</td></tr>
+<tr><td id=case-426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[Comparar a precisão e o estilo de dois modelos de imagem][g]<br>[@Gal&#95;Zajc](usecases/426.md)
+
+</td><td id=case-425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[Comparar dois modelos em sete tarefas com imagens][g]<br>[@masahirochaen](usecases/425.md)
+
+</td><td id=case-415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[Comparar fotos de moda ao ar livre de três modelos][g]<br>[@wheelchair&#95;jap](usecases/415.md)
+
+</td></tr>
+<tr><td id=case-413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Comparar imagens cinematográficas de Midjourney 9 e Nano Banana][g]<br>[@trbdrk](usecases/413.md)
+
+</td><td id=case-409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[Comparar imagens de um sanduíche de presunto e café][g]<br>[@n7wb1l](usecases/409.md)
+
+</td><td id=case-407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Documentar limitações de acesso e exportação no Flow][g]<br>[@yabaishimarisu](usecases/407.md)
+
+</td></tr>
+<tr><td id=case-404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[Testar uma composição com vinte pessoas e saída transparente][g]<br>[@tatsumoto2222](usecases/404.md)
+
+</td><td id=case-392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[Nove testes de recursos para jogos e edição de imagens][g]<br>[@qianshuixia2026](usecases/392.md)
+
+</td><td id=case-389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Comparar retratos espontâneos de Nano Banana e GPT][g]<br>[@AdventureGenAI](usecases/389.md)
+
+</td></tr>
+<tr><td id=case-379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[Comparar o mesmo prompt com e sem estilo personalizado][g]<br>[@ImageGardener](usecases/379.md)
+
+</td><td id=case-377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[Escolher um modelo para tatuagens comparando o mesmo prompt][g]<br>[@cesswhite&#95;](usecases/377.md)
+
+</td><td id=case-373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[Comparar quatro ícones 3D de tanque em 2K][g]<br>[@ahmetmertugrul](usecases/373.md)
+
+</td></tr>
+<tr><td id=case-372>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[Comparar quatro miniaturas para histórias ferroviárias][g]<br>[@AutoIntelliMode](usecases/372.md)
+
+</td><td id=case-368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[Comparar quatro versões de uma garota esqueleto][g]<br>[@hone&#95;sns](usecases/368.md)
+
+</td><td id=case-357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[Comparar a tipografia e a edição de descontos em folhetos japoneses][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
+
+</td></tr>
+<tr><td id=case-355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Comparar Midjourney V9 e Nano Banana 3][g]<br>[@ItsCuthulhu](usecases/355.md)
+
+</td><td id=case-346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[Comparar a estabilidade das cores após cinco edições sucessivas][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
+
+</td><td id=case-343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[Comparar imagens geradas para exemplos de litígios][g]<br>[@pdavisjones](usecases/343.md)
+
+</td></tr>
+<tr><td id=case-342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Consultar a classificação do Nano Banana 3 na Artificial Analysis][g]<br>[@ArtificialAnlys](usecases/342.md)
+
+</td><td id=case-336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[Comparar as bordas transparentes do cabelo com fundo verde][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
+
+</td><td id=case-320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[Comparar modelos com 26 edições consecutivas][g]<br>[@altryne](usecases/320.md)
+
+</td></tr>
+<tr><td id=case-317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[Comparar retratos da primeira geração com a mesma instrução][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
+
+</td><td id=case-314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[Comparar GPT Image, Nano Banana e Qwen][g]<br>[@Earth&#95;1729](usecases/314.md)
+
+</td><td id=case-305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Comparar Nano Banana 3 e GPT com a mesma instrução][g]<br>[@hijustsilvia](usecases/305.md)
+
+</td></tr>
+<tr><td id=case-303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[Separar personagens sobrepostos com uma única instrução][g]<br>[@xhannimx](usecases/303.md)
+
+</td><td id=case-291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[Comparar pontos turísticos do Rio com ChatGPT e NB3][g]<br>[@kairogen&#95;ai](usecases/291.md)
+
+</td><td id=case-289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[Comparar proporções de imagem com o GPT 2.5][g]<br>[@guidolac](usecases/289.md)
+
+</td></tr>
+<tr><td id=case-286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[Comparar retratos de armadura retrô à luz de néon][g]<br>[@jeff&#95;brito](usecases/286.md)
+
+</td><td id=case-285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[Trocar objetos e separar camadas em uma cena de perfume][g]<br>[@Whiskyxmph](usecases/285.md)
+
+</td><td id=case-276>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[Comparar imagens de Wan e Nano Banana 3][g]<br>[@BigAbdulWeb3](usecases/276.md)
+
+</td></tr>
+<tr><td id=case-260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[Recriar como fotografia uma cena antiga do Midjourney][g]<br>[@wartech&#95;ari](usecases/260.md)
+
+</td><td id=case-258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[Comparar resultados de Sunburst e Nano Banana 3][g]<br>[@cryptowithORO](usecases/258.md)
+
+</td><td id=case-256>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[Explorar 42 testes com controles deslizantes de comparação][g]<br>[@&#95;halshin](usecases/256.md)
+
+</td></tr>
+<tr><td id=case-254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[Testar quatro modelos com dois briefings fotográficos][g]<br>[@kalamimi27](usecases/254.md)
+
+</td><td id=case-253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[Comparar instruções idênticas no Gemini e no ChatGPT][g]<br>[@redataoualdzn](usecases/253.md)
+
+</td><td id=case-249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[Testar poses das mãos e reflexos em dois modelos][g]<br>[@Solivagant7777](usecases/249.md)
+
+</td></tr>
+<tr><td id=case-246>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[Teste de estereograma com palavra oculta][g]<br>[@UFO2002616](usecases/246.md)
+
+</td><td id=case-241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[Repetir instruções conhecidas no Nano Banana 3][g]<br>[@alicehan&#95;ai](usecases/241.md)
+
+</td><td id=case-239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[Comparar duas versões de uma imagem do McDonald’s][g]<br>[@ciaoalfi](usecases/239.md)
+
+</td></tr>
+<tr><td id=case-238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Comparar três formas de gerar imagens no Krea][g]<br>[@WolfRiccardo](usecases/238.md)
+
+</td><td id=case-236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Comparar Nano Banana 3, 2 e Pro][g]<br>[@heybrettbell](usecases/236.md)
+
+</td><td id=case-233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[Comparar cinco fluxos práticos de trabalho com imagens][g]<br>[@figmaweave](usecases/233.md)
+
+</td></tr>
+<tr><td id=case-231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[Comparar sete modelos de imagem com a mesma instrução][g]<br>[@TheOatmilkFan](usecases/231.md)
+
+</td><td id=case-225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[Comparar três gerações do Nano Banana no Flow][g]<br>[@sion41754400](usecases/225.md)
+
+</td><td id=case-219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[Comparar a iluminação de um retrato em um café no inverno][g]<br>[@liyue&#95;ai](usecases/219.md)
+
+</td></tr>
+<tr><td id=case-213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[Comparar a preservação do fundo em uma edição localizada][g]<br>[@softreviewed](usecases/213.md)
+
+</td><td id=case-212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[Comparar três modelos na criação de figurinhas do LINE][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
+
+</td><td id=case-210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Comparar imagens de produto do Nano Banana 3 e do GPT][g]<br>[@rrmdp](usecases/210.md)
+
+</td></tr>
+<tr><td id=case-12>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[Comparar seis modelos com o mesmo prompt de retrato][g]<br>[@xulijian1994](usecases/12.md)
+
+</td><td id=case-13>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[Recriar uma saída da escola na virada do século][g]<br>[@wanxubo](usecases/13.md)
+
+</td><td id=case-14>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[Comparar dois modelos em nove cenários visuais][g]<br>[@ZondarkAI](usecases/14.md)
+
+</td></tr>
+<tr><td id=case-15>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[Comparar retratos ao anoitecer pelo custo por imagem informado][g]<br>[@simonecanciello](usecases/15.md)
+
+</td><td id=case-16>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[Comparar retratos em uma sala gamer entre duas versões][g]<br>[@Just&#95;sharon7](usecases/16.md)
+
+</td><td id=case-17>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[Comparar o realismo de quatro modelos em retratos estilo UGC][g]<br>[@DavidRunsAds](usecases/17.md)
+
+</td></tr>
+<tr><td id=case-18>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[Examinar detalhes em uma captura gerada no estilo Minecraft][g]<br>[@Angaisb&#95;](usecases/18.md)
+
+</td><td id=case-19>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[Contar sete xícaras de café turco e verificar suas posições][g]<br>[@ozansihay](usecases/19.md)
+
+</td><td id=case-20>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[Comparar quatro modelos com a mesma referência de identidade][g]<br>[@ozansihay](usecases/20.md)
+
+</td></tr>
+<tr><td id=case-21>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[Verificar as mãos ao segurar duas xícaras e servir uma terceira][g]<br>[@ozansihay](usecases/21.md)
+
+</td><td id=case-22>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[Comparar uma cena de relojoaria com 21 critérios][g]<br>[@Inmerson](usecases/22.md)
+
+</td><td id=case-26>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[Comparar fotos de cotidiano em um banco de parque][g]<br>[@sulfursz](usecases/26.md)
+
+</td></tr>
+<tr><td id=case-27>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[Comparar imagens macro de um relógio vazado][g]<br>[@maxxmalist](usecases/27.md)
+
+</td><td id=case-28>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[Comparar selfies noturnas no banco traseiro][g]<br>[@Octoberry](usecases/28.md)
+
+</td><td id=case-29>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[Comparar um retrato noturno em um restaurante][g]<br>[@katedeyneka](usecases/29.md)
+
+</td></tr>
+<tr><td id=case-32>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[Comparar resultados de um prompt de selfie em ambiente interno][g]<br>[@Bhavani&#95;00007](usecases/32.md)
+
+</td><td id=case-33>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[Comparar uma cidade em miniatura dentro de um relógio de bolso][g]<br>[@RezAIT00](usecases/33.md)
+
+</td><td id=case-34>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[Preservar a identidade de um personagem em um retrato dos anos 1970][g]<br>[@SahilPanhotra](usecases/34.md)
+
+</td></tr>
+<tr><td id=case-137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[Verificar o reflexo de um cubo mágico][g]<br>[@AcerFur](usecases/137.md)
+
+</td><td id=case-138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[Resolver o mesmo labirinto com dois modelos de imagem][g]<br>[@ishuagra02](usecases/138.md)
+
+</td><td id=case-139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[Comparar detalhes de retratos em dois modelos de imagem][g]<br>[@masahirochaen](usecases/139.md)
+
+</td></tr>
+<tr><td id=case-141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[Comparar a edição iterativa com o GPT Image Sunburst][g]<br>[@relferreira](usecases/141.md)
+
+</td><td id=case-143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[Testar a preservação de estilo com uma referência SDXL][g]<br>[@funifuni365](usecases/143.md)
+
+</td><td id=case-144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[Dar a mesma ficha de personagem e instrução a dois modelos][g]<br>[@dokken92047824](usecases/144.md)
+
+</td></tr>
+<tr><td id=case-145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[Comparar duas versões do Nano Banana e o Grok][g]<br>[@rhedak1](usecases/145.md)
+
+</td><td id=case-146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Comparar Nano Banana 2 Lite, 2.1 e 3 com uma ilustração][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
+
+</td><td id=case-147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Comparar a fidelidade ao estilo em três versões do Nano Banana][g]<br>[@barz076](usecases/147.md)
+
+</td></tr>
+<tr><td id=case-148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[Repetir um prompt fixo na primeira e na terceira geração][g]<br>[@ObsceneSelene](usecases/148.md)
+
+</td><td id=case-150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[Comparar modelos de imagem com cinco prompts difíceis][g]<br>[@leploutos](usecases/150.md)
+
+</td><td id=case-151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[Comparar dois modelos de imagem em 4K com raciocínio alto][g]<br>[@notjazii](usecases/151.md)
+
+</td></tr>
+<tr><td id=case-152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[Ver uma comparação de modelos de imagem com cem prompts][g]<br>[@devdivygoyal](usecases/152.md)
+
+</td><td id=case-154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[Dar o mesmo prompt a dois modelos de imagem][g]<br>[@jasonugc](usecases/154.md)
+
+</td><td id=case-155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[Comparar o resultado fotorrealista com a edição localizada][g]<br>[@xiangning0](usecases/155.md)
+
+</td></tr>
+<tr><td id=case-156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[Comparar a textura percebida entre versões][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
+
+</td><td id=case-157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[Examinar duas imagens geradas com o mesmo prompt][g]<br>[@sab8a](usecases/157.md)
+
+</td><td id=case-158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[Comparar a interpretação visual do mesmo prompt][g]<br>[@gingerpreneur1](usecases/158.md)
+
+</td></tr>
+<tr><td id=case-159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[Testar rótulos de uma célula animal e raciocínio espacial][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
+
+</td><td id=case-160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[Comparar realismo e dominante de cor][g]<br>[@Octoberry](usecases/160.md)
+
+</td><td id=case-161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[Examinar o fotorrealismo em uma comparação entre dois modelos][g]<br>[@NovaXCode](usecases/161.md)
+
+</td></tr>
+<tr><td id=case-162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[Testar contagem e escrita em turco em uma cena de Istambul][g]<br>[@hakki&#95;alkan](usecases/162.md)
+
+</td><td id=case-164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[Comparar preferências de realismo][g]<br>[@ash&#95;twtz](usecases/164.md)
+
+</td><td id=case-165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[Colocar o novo resultado ao lado de uma imagem anterior do 2.1][g]<br>[@daveeyyy&#95;](usecases/165.md)
+
+</td></tr>
+<tr><td id=case-166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[Comparar escolhas de estilo com um único prompt][g]<br>[@LuminaBench](usecases/166.md)
+
+</td><td id=case-167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[Comparar dois resultados em 4K com os rótulos do autor][g]<br>[@Angaisb&#95;](usecases/167.md)
+
+</td><td id=case-168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[Examinar uma ampliação para 8K ao lado do GPT Image Sunburst][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
+
+</td></tr>
+<tr><td id=case-798>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Quatro estilos do Gemini][g]<br>[@sheriff377](usecases/nb3-798.md)
+
+</td><td id=case-648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[Testar estilos salvos no design de um relógio de lâminas][g]<br>[@yvchengshanren](usecases/648.md)
+
+</td><td id=case-486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[Testar temas variados durante o acesso antecipado][g]<br>[@IamEmily2050](usecases/486.md)
+
+</td></tr>
+<tr><td id=case-455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[Gerar um parfait de banana com um prompt aberto][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
+
+</td><td id=case-446>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[Gerar imagens variadas em lote com uma única instrução][g]<br>[@Suzukiphill](usecases/446.md)
+
+</td><td id=case-444>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[Gerar uma horta de repolhos com variações naturais][g]<br>[@ky0314](usecases/444.md)
+
+</td></tr>
+<tr><td id=case-292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[Criar seis cenas em uma tela editável][g]<br>[@FuzzbucketAI](usecases/292.md)
+
+</td><td id=case-180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[Crítica a um layout de site gerado][g]<br>[@AdamHoltererer](usecases/180.md)
+
+</td><td id=case-132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[Gerar amostras em três estilos][g]<br>[@orcdev](usecases/132.md)
+
+</td></tr>
+<tr><td id=case-131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Examinar uma amostra em 8K criada no Magnific][g]<br>[@jerrod&#95;lew](usecases/131.md)
+
+</td><td id=case-86>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[Testar texto em japonês, ilustração e estilo de referência][g]<br>[@studio&#95;yebisu](usecases/86.md)
+
+</td><td id=case-85>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[Explorar máscaras, camadas, SVG e ampliação][g]<br>[@rpnickson](usecases/85.md)
+
+</td></tr>
+<tr><td id=case-82>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Explorar fluxos documentados de criação, edição e exportação][g]<br>[@crlaze](usecases/82.md)
+
+</td><td id=case-76>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[Testar tarefas cotidianas de geração de imagens][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
+
+</td><td id=case-36>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[Pedir realismo, variação de estilo e humor][g]<br>[@chetaslua](usecases/36.md)
+
+</td></tr>
+<tr><td id=case-24>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Seguir cinco prompts em uma demonstração do Picsart Forge][g]<br>[@Picsart](usecases/24.md)
+
+</td><td id=case-10>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[Gerar uma tela fictícia de análise financeira][g]<br>[@venturetwins](usecases/10.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Casos com prompts originais (268)</summary>
+<summary>✍️ Casos com prompts originais (294)</summary>
 
-[1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1666](usecases/nb3-1666.md) [1665](usecases/nb3-1665.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1653](usecases/nb3-1653.md) [1652](usecases/nb3-1652.md) [1648](usecases/nb3-1648.md) [1647](usecases/nb3-1647.md) [1646](usecases/nb3-1646.md) [1641](usecases/nb3-1641.md) [1631](usecases/nb3-1631.md) [1625](usecases/nb3-1625.md) [1624](usecases/nb3-1624.md) [1617](usecases/nb3-1617.md) [1616](usecases/nb3-1616.md) [1613](usecases/nb3-1613.md) [1605](usecases/nb3-1605.md) [1602](usecases/nb3-1602.md) [1600](usecases/nb3-1600.md) [1595](usecases/nb3-1595.md) [1584](usecases/nb3-1584.md) [1582](usecases/nb3-1582.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -964,12 +7682,13 @@ Para gerar imagens, use `EVOLINK_API_KEY` ou uma conexão com o EvoLink MCP. [Gu
 
 **Explore fluxos de trabalho reais e prompts originais do Nano Banana 3.**
 
-[Galeria do Nano Banana 3](#nano-banana-3-gallery) (1536) · [Galeria de prompts do Nano Banana 2](#nano-banana-2-gallery) (96)
+[Galeria do Nano Banana 3](#nano-banana-3-gallery) (1652) · [Galeria de prompts do Nano Banana 2](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 Novidades
 
+- **December 19, 2026:** A galeria do Nano Banana 3 ganhou 116 novos casos, 26 com os prompts originais.
 - **December 18, 2026:** A galeria do Nano Banana 3 ganhou 129 novos casos, 34 com os prompts originais.
 - **December 17, 2026:** A galeria do Nano Banana 3 ganhou 97 novos casos, 21 com os prompts originais.
 - **December 16, 2026:** A galeria do Nano Banana 3 ganhou 118 novos casos, 30 com os prompts originais.

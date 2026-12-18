@@ -79,35 +79,35 @@ Beş becerinin tümü [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm
 <summary>📑 İçindekiler</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 galerisi](#nano-banana-3-gallery) (1536)
-  - [🎭 Live2D · Etkileşimli 2D](#live2d) (159)
-  - [🌐 Web tasarımı](#web) (147)
-    - [Paralaks efektli siteler](#web-parallax) (33)
-    - [Etkileşimli siteler](#web-interactive) (114)
-  - [🎮 Oyun geliştirme](#game-assets) (166)
-    - [Sprite ve sprite sayfaları](#game-sprites) (61)
-    - [Oynanabilir oyunlar](#game-playable) (53)
-    - [Sahneler ve diğer oyun varlıkları](#game-scenes) (52)
-  - [🧊 3B dokular ve Blender](#3d-texture-blender) (79)
-  - [🎨 Profesyonel tasarım](#design) (479)
+- [🎬 Nano Banana 3 galerisi](#nano-banana-3-gallery) (1652)
+  - [🎭 Live2D · Etkileşimli 2D](#live2d) (165)
+  - [🌐 Web tasarımı](#web) (155)
+    - [Paralaks efektli siteler](#web-parallax) (34)
+    - [Etkileşimli siteler](#web-interactive) (121)
+  - [🎮 Oyun geliştirme](#game-assets) (176)
+    - [Sprite ve sprite sayfaları](#game-sprites) (64)
+    - [Oynanabilir oyunlar](#game-playable) (58)
+    - [Sahneler ve diğer oyun varlıkları](#game-scenes) (54)
+  - [🧊 3B dokular ve Blender](#3d-texture-blender) (94)
+  - [🎨 Profesyonel tasarım](#design) (522)
     - [Marka kimliği ve reklam](#branding) (39)
-    - [E-ticaret ve ürün maketleri](#ecommerce) (38)
-    - [Afiş ve grafik tasarım](#posters) (43)
-    - [2,5D afişler ve kartlar](#poster-25d) (38)
-    - [Karakter tasarımı ve illüstrasyon](#illustration) (83)
-    - [Fotoğraf ve rötuş](#photography) (98)
-    - [Hikâye panoları ve hareketli grafikler](#storyboards) (93)
-    - [İnfografikler](#data-viz) (27)
-    - [Mimari ve iç mekân tasarımı](#architecture) (20)
-  - [💬 Çizgi romanlar](#comics) (39)
+    - [E-ticaret ve ürün maketleri](#ecommerce) (40)
+    - [Afiş ve grafik tasarım](#posters) (44)
+    - [2,5D afişler ve kartlar](#poster-25d) (39)
+    - [Karakter tasarımı ve illüstrasyon](#illustration) (94)
+    - [Fotoğraf ve rötuş](#photography) (110)
+    - [Hikâye panoları ve hareketli grafikler](#storyboards) (105)
+    - [İnfografikler](#data-viz) (29)
+    - [Mimari ve iç mekân tasarımı](#architecture) (22)
+  - [💬 Çizgi romanlar](#comics) (40)
   - [🌍 360° panorama ve sanal gerçeklik](#panoramas) (18)
-  - [🛠️ Temel özellikler](#capabilities) (201)
+  - [🛠️ Temel özellikler](#capabilities) (212)
     - [Görsel algı](#perception) (84)
-    - [Katmanları ayırma](#layers) (46)
+    - [Katmanları ayırma](#layers) (50)
     - [Düzenlenebilir SVG](#svg) (15)
-    - [Bölgesel ve çok aşamalı düzenleme](#editing) (56)
-  - [🧪 Karşılaştırmalar ve sınırlamalar](#comparisons) (265)
-  - [✍️ Özgün istemli örnekler](#prompts) (268)
+    - [Bölgesel ve çok aşamalı düzenleme](#editing) (63)
+  - [🧪 Karşılaştırmalar ve sınırlamalar](#comparisons) (287)
+  - [✍️ Özgün istemli örnekler](#prompts) (294)
 - [🍌 Nano Banana 2 İstem Galerisi](#nano-banana-2-gallery) (96)
   - [📸 Ürün Fotoğrafçılığı](#category-1) (2)
   - [👤 Fotogerçekçilik ve Portreler](#category-2) (8)
@@ -136,9 +136,11 @@ Beş becerinin tümü [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&utm
 
 ## 🎬 Nano Banana 3 galerisi
 
-1536 örneğin 268’ünde özgün istemler yer alır. Ayrıntılı açıklamalar İngilizcedir.
+1652 örneğin 294’ünde özgün istemler yer alır. Ayrıntılı açıklamalar İngilizcedir.
 
-Ayrıntılar, eser sahibi ve kaynak için **+** simgesine tıklayın.
+Ayrıntılar ve kaynak için @ada tıklayın.
+
+[g]: https://evolink.ai/nano-banana-3-prompts
 
 <a id="live2d"></a>
 
@@ -151,66 +153,728 @@ Ayrıntılar, eser sahibi ve kaynak için **+** simgesine tıklayın.
 🎭 Kendiniz yapın: [Live2D becerisini kurun](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-1422 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcıda konser</a><a href=usecases/nb3-1422.md>+</a></td><td id=case-1423 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>NOA yıl dönümü fotoğrafı</a><a href=usecases/nb3-1423.md>+</a></td><td id=case-1424 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz hareketli parça</a><a href=usecases/nb3-1424.md>+</a></td></tr>
-<tr><td id=case-1425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki görünümle rig</a><a href=usecases/nb3-1425.md>+</a></td><td id=case-1426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı katman, dört ifade</a><a href=usecases/nb3-1426.md>+</a></td><td id=case-1427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276><br>Beş Çince avatar</a><a href=usecases/nb3-1427.md>+</a></td></tr>
-<tr><td id=case-1428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276><br>Dört ABD avatarı</a><a href=usecases/nb3-1428.md>+</a></td><td id=case-1429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276><br>Leo için üç ağız şekli</a><a href=usecases/nb3-1429.md>+</a></td><td id=case-1432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276><br>Muse portresi</a><a href=usecases/nb3-1432.md>+</a></td></tr>
-<tr><td id=case-1449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2B ve 3B NOA</a><a href=usecases/nb3-1449.md>+</a></td><td id=case-1325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276><br>32 parçadan 51 katmana</a><a href=usecases/nb3-1325.md>+</a></td><td id=case-1326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276><br>Geyik parçalarını hizalama</a><a href=usecases/nb3-1326.md>+</a></td></tr>
-<tr><td id=case-1327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276><br>Dört aşamada Mahiro</a><a href=usecases/nb3-1327.md>+</a></td><td id=case-1328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276><br>Minik denizci</a><a href=usecases/nb3-1328.md>+</a></td><td id=case-1329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276><br>Qianwen’in beresi ve örgüsü</a><a href=usecases/nb3-1329.md>+</a></td></tr>
-<tr><td id=case-1330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276><br>Normal oranlı balina kızı</a><a href=usecases/nb3-1330.md>+</a></td><td id=case-1207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Önce bakış, sonra dönüş</a><a href=usecases/nb3-1207.md>+</a></td><td id=case-1208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yanaklarını şişiren tilki</a><a href=usecases/nb3-1208.md>+</a></td></tr>
-<tr><td id=case-1209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gecikmeli kurdele hareketi</a><a href=usecases/nb3-1209.md>+</a></td><td id=case-1210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yanak ve ışık</a><a href=usecases/nb3-1210.md>+</a></td><td id=case-1211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Harekette derinlik</a><a href=usecases/nb3-1211.md>+</a></td></tr>
-<tr><td id=case-1212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276><br>Mimik örnekleri</a><a href=usecases/nb3-1212.md>+</a></td><td id=case-1213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276><br>Işık için derinlik</a><a href=usecases/nb3-1213.md>+</a></td><td id=case-1214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276><br>48 katmanlı Jingjing</a><a href=usecases/nb3-1214.md>+</a></td></tr>
-<tr><td id=case-1215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276><br>50 parçalı KKY</a><a href=usecases/nb3-1215.md>+</a></td><td id=case-1102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>43 katman, 58 kontrol</a><a href=usecases/nb3-1102.md>+</a></td><td id=case-1103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Profilden dudak eşleme</a><a href=usecases/nb3-1103.md>+</a></td></tr>
-<tr><td id=case-1104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz saniyelik göz kırpma</a><a href=usecases/nb3-1104.md>+</a></td><td id=case-1105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kulak ve kuyruk hareketi</a><a href=usecases/nb3-1105.md>+</a></td><td id=case-1106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Canlı yayın avatarı</a><a href=usecases/nb3-1106.md>+</a></td></tr>
-<tr><td id=case-1107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gölge oyunu</a><a href=usecases/nb3-1107.md>+</a></td><td id=case-1185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276><br>38 katmanlı Lily</a><a href=usecases/nb3-1185.md>+</a></td><td id=case-1186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Başlık ve fener</a><a href=usecases/nb3-1186.md>+</a></td></tr>
-<tr><td id=case-1187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokuz aşamada göz kırpma</a><a href=usecases/nb3-1187.md>+</a></td><td id=case-966><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Telefonda 77 parça</a><a href=usecases/nb3-966.md>+</a></td><td id=case-967><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Göz kırpma takibi</a><a href=usecases/nb3-967.md>+</a></td></tr>
-<tr><td id=case-968><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>18 hareketli katman</a><a href=usecases/nb3-968.md>+</a></td><td id=case-969><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>VTube aktarımı</a><a href=usecases/nb3-969.md>+</a></td><td id=case-970><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>OBS’te 14 ifade</a><a href=usecases/nb3-970.md>+</a></td></tr>
-<tr><td id=case-971><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>El takibi</a><a href=usecases/nb3-971.md>+</a></td><td id=case-972><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sesli panel</a><a href=usecases/nb3-972.md>+</a></td><td id=case-973><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatarı yenileme</a><a href=usecases/nb3-973.md>+</a></td></tr>
-<tr><td id=case-974><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PSD’den WebGL2’ye</a><a href=usecases/nb3-974.md>+</a></td><td id=case-975><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cubism otomasyonu</a><a href=usecases/nb3-975.md>+</a></td><td id=case-976><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki web avatarı</a><a href=usecases/nb3-976.md>+</a></td></tr>
-<tr><td id=case-977><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276><br>Ağız katmanları</a><a href=usecases/nb3-977.md>+</a></td><td id=case-978><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dudak eşleme</a><a href=usecases/nb3-978.md>+</a></td><td id=case-979><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kol bozulması</a><a href=usecases/nb3-979.md>+</a></td></tr>
-<tr><td id=case-980><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276><br>Yüz kırpma testi</a><a href=usecases/nb3-980.md>+</a></td><td id=case-981><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>78 katmanlı döngü</a><a href=usecases/nb3-981.md>+</a></td><td id=case-982><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki yönlü ışık</a><a href=usecases/nb3-982.md>+</a></td></tr>
-<tr><td id=case-983><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Normal haritası</a><a href=usecases/nb3-983.md>+</a></td><td id=case-984><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kâkül gölgesi</a><a href=usecases/nb3-984.md>+</a></td><td id=case-985><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Masaüstü dostu</a><a href=usecases/nb3-985.md>+</a></td></tr>
-<tr><td id=case-986><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276><br>Yüz parçaları</a><a href=usecases/nb3-986.md>+</a></td><td id=case-841><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22 parçalı avatar</a><a href=usecases/nb3-841.md>+</a></td><td id=case-842><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14 katmanlı WebGL avatarı</a><a href=usecases/nb3-842.md>+</a></td></tr>
-<tr><td id=case-843><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Parçalardan müzik klibine</a><a href=usecases/nb3-843.md>+</a></td><td id=case-844><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ses düzeyiyle dudak hareketi</a><a href=usecases/nb3-844.md>+</a></td><td id=case-845><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL karakteri</a><a href=usecases/nb3-845.md>+</a></td></tr>
-<tr><td id=case-846><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Saç ve bakış</a><a href=usecases/nb3-846.md>+</a></td><td id=case-847><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D için parçalar</a><a href=usecases/nb3-847.md>+</a></td><td id=case-848><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Telefonda avatar</a><a href=usecases/nb3-848.md>+</a></td></tr>
-<tr><td id=case-849><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sanal sunucu</a><a href=usecases/nb3-849.md>+</a></td><td id=case-850><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Konuşan WebGL karakteri</a><a href=usecases/nb3-850.md>+</a></td><td id=case-851><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Masaüstü maskotu</a><a href=usecases/nb3-851.md>+</a></td></tr>
-<tr><td id=case-852><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>VTuber hareket testi</a><a href=usecases/nb3-852.md>+</a></td><td id=case-853><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Döngüsel karakter</a><a href=usecases/nb3-853.md>+</a></td><td id=case-854><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek çizimden avatar</a><a href=usecases/nb3-854.md>+</a></td></tr>
-<tr><td id=case-855><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İskeletin sınırları</a><a href=usecases/nb3-855.md>+</a></td><td id=case-819><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276><br>İki katmanı onarma</a><a href=usecases/nb3-819.md>+</a></td><td id=case-816><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eksik ifadeler</a><a href=usecases/nb3-816.md>+</a></td></tr>
-<tr><td id=case-789><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3B mimik uygulaması</a><a href=usecases/nb3-789.md>+</a></td><td id=case-785><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Saç ve yerçekimi</a><a href=usecases/nb3-785.md>+</a></td><td id=case-762><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mimik zaman çizgisi</a><a href=usecases/nb3-762.md>+</a></td></tr>
-<tr><td id=case-741><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sesli karakter</a><a href=usecases/nb3-741.md>+</a></td><td id=case-739><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3DGS resepsiyonu</a><a href=usecases/nb3-739.md>+</a></td><td id=case-724><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276><br>Avatar bozulması</a><a href=usecases/nb3-724.md>+</a></td></tr>
-<tr><td id=case-723><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276><br>Dörder parça</a><a href=usecases/nb3-723.md>+</a></td><td id=case-722><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Astra döngüsü</a><a href=usecases/nb3-722.md>+</a></td><td id=case-716><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kulaklık hizalama</a><a href=usecases/nb3-716.md>+</a></td></tr>
-<tr><td id=case-715><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276><br>Rig günlüğü</a><a href=usecases/nb3-715.md>+</a></td><td id=case-714><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Iki ile animasyon</a><a href=usecases/nb3-714.md>+</a></td><td id=case-713><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatar denemesi</a><a href=usecases/nb3-713.md>+</a></td></tr>
-<tr><td id=case-710><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>12 saniyelik döngü</a><a href=usecases/nb3-710.md>+</a></td><td id=case-709><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D denemesi</a><a href=usecases/nb3-709.md>+</a></td><td id=case-708><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ağız hareketi</a><a href=usecases/nb3-708.md>+</a></td></tr>
-<tr><td id=case-707><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claude Code ile animasyon</a><a href=usecases/nb3-707.md>+</a></td><td id=case-706><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokunarak mimik</a><a href=usecases/nb3-706.md>+</a></td><td id=case-705><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>HTML yüz takibi</a><a href=usecases/nb3-705.md>+</a></td></tr>
-<tr><td id=case-702><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek görselden rig</a><a href=usecases/nb3-702.md>+</a></td><td id=case-701><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sesli görsel roman</a><a href=usecases/nb3-701.md>+</a></td><td id=case-694><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki saç sistemi</a><a href=usecases/nb3-694.md>+</a></td></tr>
-<tr><td id=case-693><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>44 katmanda ışık</a><a href=usecases/nb3-693.md>+</a></td><td id=case-692><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokuz bakış yönü</a><a href=usecases/nb3-692.md>+</a></td><td id=case-691><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL2 yüz takibi</a><a href=usecases/nb3-691.md>+</a></td></tr>
-<tr><td id=case-665><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276><br>Baş takibi yapan avatar için görsel varlıklar hazırlama</a><a href=usecases/665.md>+</a></td><td id=case-664><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anlatım videoları için VTuber avatarı oluşturma</a><a href=usecases/664.md>+</a></td><td id=case-663><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı çizimi Claude ile yapılan görüntüleyicide canlandırma</a><a href=usecases/663.md>+</a></td></tr>
-<tr><td id=case-662><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcıda 14 katmanlı Live2D hareket iskeleti kurma</a><a href=usecases/662.md>+</a></td><td id=case-639><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana ve Antigravity ile portreyi canlandırma</a><a href=usecases/639.md>+</a></td><td id=case-638><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yüz takibi olan bir avatarı gerçek zamanlı deneme</a><a href=usecases/638.md>+</a></td></tr>
-<tr><td id=case-637><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rigde kapalı gözleri ve ağız şekillerini değiştirme</a><a href=usecases/637.md>+</a></td><td id=case-636><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Xi Weiyang adlı özgün balina avatarını hareketlendirme</a><a href=usecases/636.md>+</a></td><td id=case-635><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>EvoLink Live2D becerisiyle etkileşimli avatar oluşturma</a><a href=usecases/635.md>+</a></td></tr>
-<tr><td id=case-596><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Portre katmanlarından göz kırpan avatar oluşturma</a><a href=usecases/596.md>+</a></td><td id=case-595><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D parçalarını ayrı Gemini istekleriyle ayırma</a><a href=usecases/595.md>+</a></td><td id=case-531><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yerelde üretilen çizimi gerçek zamanlı yüz takibi için katmanlara ayırma</a><a href=usecases/531.md>+</a></td></tr>
-<tr><td id=case-530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2B görselleri sade HTML ve JavaScript ile hareketlendirme</a><a href=usecases/530.md>+</a></td><td id=case-529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Codex ile sanal avatarın hareket iskeletini kurma</a><a href=usecases/529.md>+</a></td><td id=case-528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276><br>Live2D katmanlarını hazırlayıp hareket iskeletini elle tamamlama</a><a href=usecases/528.md>+</a></td></tr>
-<tr><td id=case-527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört görsellik bir avatarı tek HTML dosyasında canlandırma</a><a href=usecases/527.md>+</a></td><td id=case-526><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyun karakterini Live2D avatarına dönüştürme</a><a href=usecases/526.md>+</a></td><td id=case-525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antigravity&#x27;de dudak senkronlu avatar oluşturma</a><a href=usecases/525.md>+</a></td></tr>
-<tr><td id=case-524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı VTuber avatarını ElevenLabs ile seslendirme</a><a href=usecases/524.md>+</a></td><td id=case-523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çıkartma dışa aktarabilen tarayıcı tabanlı avatar stüdyosu kurma</a><a href=usecases/523.md>+</a></td><td id=case-522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tilki avatarına dönebilen bir burun ekleme</a><a href=usecases/522.md>+</a></td></tr>
-<tr><td id=case-521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ajanın masaüstü maskotunu katmanlı çizimlerle yenileme</a><a href=usecases/521.md>+</a></td><td id=case-520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Avatarı 25 RGBA parçaya ayırma</a><a href=usecases/520.md>+</a></td><td id=case-519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4K avatara web kamerasıyla yüz takibi ekleme</a><a href=usecases/519.md>+</a></td></tr>
-<tr><td id=case-518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Zorlu bir poz için Live2D stüdyosunu yeniden kurma</a><a href=usecases/518.md>+</a></td><td id=case-517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>44 parçalı avatarı web kamerasıyla kontrol etme</a><a href=usecases/517.md>+</a></td><td id=case-516><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D katmanlarını karakter koordinatlarına sabitleme</a><a href=usecases/516.md>+</a></td></tr>
-<tr><td id=case-509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D karakterini bölgelere göre 34 parçaya ayırın</a><a href=usecases/509.md>+</a></td><td id=case-508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>29 PNG parçayla retro anime karakterini Godot’ta hareketlendirin</a><a href=usecases/508.md>+</a></td><td id=case-507><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D katmanlarını otomatik planlayıp ayırın</a><a href=usecases/507.md>+</a></td></tr>
-<tr><td id=case-506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek referanstan 28 parçalı WebGL kuklası yapın</a><a href=usecases/506.md>+</a></td><td id=case-502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Zor pozlarda karakter parçalamayı test etme</a><a href=usecases/502.md>+</a></td><td id=case-501><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D hazırlık aracında 18 parçayı inceleme</a><a href=usecases/501.md>+</a></td></tr>
-<tr><td id=case-500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ses düzeyiyle SVG ağız hareketlerini sürme</a><a href=usecases/500.md>+</a></td><td id=case-499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı oyun karakterini WebGL ile canlandırma</a><a href=usecases/499.md>+</a></td><td id=case-498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14 katmanlı konuşan karakter tanıtımı yapma</a><a href=usecases/498.md>+</a></td></tr>
-<tr><td id=case-497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakter katmanlarını Cubism Editor&#x27;da rigleme</a><a href=usecases/497.md>+</a></td><td id=case-496><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı avatara kamera takibi ekleme</a><a href=usecases/496.md>+</a></td><td id=case-463><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276><br>OBS’de sunum kaydetmek için avatar oluşturma</a><a href=usecases/463.md>+</a></td></tr>
-<tr><td id=case-473><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>30’dan fazla görsel katmandan bir avatarı hareketlendirme</a><a href=usecases/473.md>+</a></td><td id=case-450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli gölge kuklasını rig’leme</a><a href=usecases/450.md>+</a></td><td id=case-429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276><br>Live2D için gizli karakter parçalarını ayırma</a><a href=usecases/429.md>+</a></td></tr>
-<tr><td id=case-424><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyun için animasyonlu karakter portresi hazırlama</a><a href=usecases/424.md>+</a></td><td id=case-399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ayrılmış katmanlarla bekleme animasyonu hazırlama</a><a href=usecases/399.md>+</a></td><td id=case-301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On katmanlı siber kraliçe arıyı rig’leme</a><a href=usecases/301.md>+</a></td></tr>
-<tr><td id=case-290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276><br>Taç yaprak fiziğiyle Live2D tarzı animasyon</a><a href=usecases/290.md>+</a></td><td id=case-284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcı karakter rig’inde geniş baş hareketini sınama</a><a href=usecases/284.md>+</a></td><td id=case-215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276><br>HTML’de dört katmanlı maskot avatarı</a><a href=usecases/215.md>+</a></td></tr>
-<tr><td id=case-169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>47 parçaya ayrılan karakterde yüz takibi</a><a href=usecases/169.md>+</a></td><td id=case-170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>DeepSeek balinasını etkileşimli bir Live2D karakterine dönüştürme</a><a href=usecases/170.md>+</a></td><td id=case-171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>KomaRig ile tek çizimden etkileşimli avatar oluşturma</a><a href=usecases/171.md>+</a></td></tr>
-<tr><td id=case-172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>LivLiv-R3-NB ile 2D karaktere otomatik iskelet ekleme</a><a href=usecases/172.md>+</a></td><td id=case-37><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İllüstrasyonu Live2D tarzı avatar için rigleme</a><a href=usecases/37.md>+</a></td><td id=case-173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizimin katmanlarını WebGL ile canlandırma</a><a href=usecases/173.md>+</a></td></tr>
-<tr><td id=case-98><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen varlıkları yalın HTML ve JavaScript ile rigleme</a><a href=usecases/98.md>+</a></td><td id=case-41><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gemini Tasks&#x27;ta avatar oluşturma</a><a href=usecases/41.md>+</a></td><td id=case-40><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek karakter görselinden Live2D tarzı animasyon oluşturma</a><a href=usecases/40.md>+</a></td></tr>
-<tr><td id=case-43><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Elektrik efektli kostümle karakteri canlandırma</a><a href=usecases/43.md>+</a></td><td id=case-174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ayrı üretilen karakter parçalarını Muse ile canlandırma</a><a href=usecases/174.md>+</a></td><td id=case-175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli avatarı Muse sohbetine ve sese bağlama</a><a href=usecases/175.md>+</a></td></tr>
-<tr><td id=case-38><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki istekle 17 karakter katmanı çıkarma</a><a href=usecases/38.md>+</a></td><td id=case-42><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276><br>Efektleri karakterden ayırma</a><a href=usecases/42.md>+</a></td><td id=case-47><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek API çağrısıyla karakter parçalarını ayırma</a><a href=usecases/47.md>+</a></td></tr>
+<tr><td id=case-1551 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]<br>[27 parçalı balina kız][g]<br>[@HermitST&#95;Art](usecases/nb3-1551.md)
+
+</td><td id=case-1552 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[Fengling’in perçemi ve irisi][g]<br>[@Suciko](usecases/nb3-1552.md)
+
+</td><td id=case-1553 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]<br>[Tek tıkla Live2D katmanları][g]<br>[@mengmengair](usecases/nb3-1553.md)
+
+</td></tr>
+<tr><td id=case-1554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>][g]<br>[Küpelerde beyaz kenarlar][g]<br>[@yamae&#95;rigger](usecases/nb3-1554.md)
+
+</td><td id=case-1555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>][g]<br>[Rive için karakter katmanları][g]<br>[@KunoTheca](usecases/nb3-1555.md)
+
+</td><td id=case-1556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]<br>[Sakuya’nın dudak hareketleri][g]<br>[@cryptoninjanime](usecases/nb3-1556.md)
+
+</td></tr>
+<tr><td id=case-1422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]<br>[Tarayıcıda konser][g]<br>[@gaogao&#95;1192](usecases/nb3-1422.md)
+
+</td><td id=case-1423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]<br>[NOA yıl dönümü fotoğrafı][g]<br>[@SushiNFTart](usecases/nb3-1423.md)
+
+</td><td id=case-1424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]<br>[Sekiz hareketli parça][g]<br>[@onomatoai](usecases/nb3-1424.md)
+
+</td></tr>
+<tr><td id=case-1425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]<br>[İki görünümle rig][g]<br>[@SushiNFTart](usecases/nb3-1425.md)
+
+</td><td id=case-1426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]<br>[Altı katman, dört ifade][g]<br>[@VFXDESK](usecases/nb3-1426.md)
+
+</td><td id=case-1427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276>][g]<br>[Beş Çince avatar][g]<br>[@Sonata1015](usecases/nb3-1427.md)
+
+</td></tr>
+<tr><td id=case-1428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>][g]<br>[Dört ABD avatarı][g]<br>[@Sonata1015](usecases/nb3-1428.md)
+
+</td><td id=case-1429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276>][g]<br>[Leo için üç ağız şekli][g]<br>[@qhgksdlrrj24-cyber](usecases/nb3-1429.md)
+
+</td><td id=case-1432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276>][g]<br>[Muse portresi][g]<br>[@riddi0908](usecases/nb3-1432.md)
+
+</td></tr>
+<tr><td id=case-1449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]<br>[2B ve 3B NOA][g]<br>[@CANINGUM](usecases/nb3-1449.md)
+
+</td><td id=case-1325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276>][g]<br>[32 parçadan 51 katmana][g]<br>[@Fenglin-Maple](usecases/nb3-1325.md)
+
+</td><td id=case-1326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276>][g]<br>[Geyik parçalarını hizalama][g]<br>[@deadking8](usecases/nb3-1326.md)
+
+</td></tr>
+<tr><td id=case-1327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276>][g]<br>[Dört aşamada Mahiro][g]<br>[@DarkTama](usecases/nb3-1327.md)
+
+</td><td id=case-1328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276>][g]<br>[Minik denizci][g]<br>[@guxixi278](usecases/nb3-1328.md)
+
+</td><td id=case-1329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276>][g]<br>[Qianwen’in beresi ve örgüsü][g]<br>[@guxixi278](usecases/nb3-1329.md)
+
+</td></tr>
+<tr><td id=case-1330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276>][g]<br>[Normal oranlı balina kızı][g]<br>[@guxixi278](usecases/nb3-1330.md)
+
+</td><td id=case-1207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]<br>[Önce bakış, sonra dönüş][g]<br>[@TqMiracle18260](usecases/nb3-1207.md)
+
+</td><td id=case-1208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]<br>[Yanaklarını şişiren tilki][g]<br>[@Elyvsaya](usecases/nb3-1208.md)
+
+</td></tr>
+<tr><td id=case-1209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]<br>[Gecikmeli kurdele hareketi][g]<br>[@shinshin86](usecases/nb3-1209.md)
+
+</td><td id=case-1210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]<br>[Yanak ve ışık][g]<br>[@AlexTanbz](usecases/nb3-1210.md)
+
+</td><td id=case-1211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]<br>[Harekette derinlik][g]<br>[@PSueoka55133](usecases/nb3-1211.md)
+
+</td></tr>
+<tr><td id=case-1212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276>][g]<br>[Mimik örnekleri][g]<br>[@RUsaginee3](usecases/nb3-1212.md)
+
+</td><td id=case-1213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276>][g]<br>[Işık için derinlik][g]<br>[@duramirmagus](usecases/nb3-1213.md)
+
+</td><td id=case-1214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276>][g]<br>[48 katmanlı Jingjing][g]<br>[@Hidcote](usecases/nb3-1214.md)
+
+</td></tr>
+<tr><td id=case-1215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276>][g]<br>[50 parçalı KKY][g]<br>[@InaniPupp](usecases/nb3-1215.md)
+
+</td><td id=case-1102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]<br>[43 katman, 58 kontrol][g]<br>[@DreamErislia](usecases/nb3-1102.md)
+
+</td><td id=case-1103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]<br>[Profilden dudak eşleme][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1103.md)
+
+</td></tr>
+<tr><td id=case-1104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]<br>[Sekiz saniyelik göz kırpma][g]<br>[@TqMiracle18260](usecases/nb3-1104.md)
+
+</td><td id=case-1105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]<br>[Kulak ve kuyruk hareketi][g]<br>[@PSueoka55133](usecases/nb3-1105.md)
+
+</td><td id=case-1106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]<br>[Canlı yayın avatarı][g]<br>[@lolkain](usecases/nb3-1106.md)
+
+</td></tr>
+<tr><td id=case-1107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]<br>[Gölge oyunu][g]<br>[@yihui&#95;indie](usecases/nb3-1107.md)
+
+</td><td id=case-1185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276>][g]<br>[38 katmanlı Lily][g]<br>[@vivianhaydon](usecases/nb3-1185.md)
+
+</td><td id=case-1186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]<br>[Başlık ve fener][g]<br>[@feezzz](usecases/nb3-1186.md)
+
+</td></tr>
+<tr><td id=case-1187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]<br>[Dokuz aşamada göz kırpma][g]<br>[@HGNICK](usecases/nb3-1187.md)
+
+</td><td id=case-966>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]<br>[Telefonda 77 parça][g]<br>[@hiyori&#95;oshilife](usecases/nb3-966.md)
+
+</td><td id=case-967>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]<br>[Göz kırpma takibi][g]<br>[@parumezan6](usecases/nb3-967.md)
+
+</td></tr>
+<tr><td id=case-968>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]<br>[18 hareketli katman][g]<br>[@ryuyen316](usecases/nb3-968.md)
+
+</td><td id=case-969>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]<br>[VTube aktarımı][g]<br>[@shino&#95;ojisan](usecases/nb3-969.md)
+
+</td><td id=case-970>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]<br>[OBS’te 14 ifade][g]<br>[@Elyvsaya](usecases/nb3-970.md)
+
+</td></tr>
+<tr><td id=case-971>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]<br>[El takibi][g]<br>[@jjjContinue](usecases/nb3-971.md)
+
+</td><td id=case-972>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]<br>[Sesli panel][g]<br>[@yuru&#95;Ai&#95;kun1](usecases/nb3-972.md)
+
+</td><td id=case-973>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]<br>[Avatarı yenileme][g]<br>[@michanelm](usecases/nb3-973.md)
+
+</td></tr>
+<tr><td id=case-974>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]<br>[PSD’den WebGL2’ye][g]<br>[@TJJ&#95;Investing](usecases/nb3-974.md)
+
+</td><td id=case-975>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]<br>[Cubism otomasyonu][g]<br>[@lnkiai](usecases/nb3-975.md)
+
+</td><td id=case-976>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]<br>[İki web avatarı][g]<br>[@cyhhuan](usecases/nb3-976.md)
+
+</td></tr>
+<tr><td id=case-977>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276>][g]<br>[Ağız katmanları][g]<br>[@mitkusa](usecases/nb3-977.md)
+
+</td><td id=case-978>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]<br>[Dudak eşleme][g]<br>[@violette&#95;lrn](usecases/nb3-978.md)
+
+</td><td id=case-979>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]<br>[Kol bozulması][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-979.md)
+
+</td></tr>
+<tr><td id=case-980>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>][g]<br>[Yüz kırpma testi][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-980.md)
+
+</td><td id=case-981>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]<br>[78 katmanlı döngü][g]<br>[@Shin0Asta](usecases/nb3-981.md)
+
+</td><td id=case-982>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]<br>[İki yönlü ışık][g]<br>[@MAIOproject05](usecases/nb3-982.md)
+
+</td></tr>
+<tr><td id=case-983>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]<br>[Normal haritası][g]<br>[@MAIOproject05](usecases/nb3-983.md)
+
+</td><td id=case-984>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]<br>[Kâkül gölgesi][g]<br>[@MAIOproject05](usecases/nb3-984.md)
+
+</td><td id=case-985>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]<br>[Masaüstü dostu][g]<br>[@hhxk233](usecases/nb3-985.md)
+
+</td></tr>
+<tr><td id=case-986>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276>][g]<br>[Yüz parçaları][g]<br>[@CatRick&#95;A](usecases/nb3-986.md)
+
+</td><td id=case-841>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]<br>[22 parçalı avatar][g]<br>[@myuzezee](usecases/nb3-841.md)
+
+</td><td id=case-842>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]<br>[14 katmanlı WebGL avatarı][g]<br>[@Seiya900608](usecases/nb3-842.md)
+
+</td></tr>
+<tr><td id=case-843>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]<br>[Parçalardan müzik klibine][g]<br>[@hxhsandy](usecases/nb3-843.md)
+
+</td><td id=case-844>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]<br>[Ses düzeyiyle dudak hareketi][g]<br>[@jjjContinue](usecases/nb3-844.md)
+
+</td><td id=case-845>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]<br>[WebGL karakteri][g]<br>[@se&#95;akina](usecases/nb3-845.md)
+
+</td></tr>
+<tr><td id=case-846>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]<br>[Saç ve bakış][g]<br>[@SushiNFTart](usecases/nb3-846.md)
+
+</td><td id=case-847>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]<br>[Live2D için parçalar][g]<br>[@noeffortx](usecases/nb3-847.md)
+
+</td><td id=case-848>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]<br>[Telefonda avatar][g]<br>[@CelestialLunaC](usecases/nb3-848.md)
+
+</td></tr>
+<tr><td id=case-849>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]<br>[Sanal sunucu][g]<br>[@uzumakichangam](usecases/nb3-849.md)
+
+</td><td id=case-850>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]<br>[Konuşan WebGL karakteri][g]<br>[@RajanMCP](usecases/nb3-850.md)
+
+</td><td id=case-851>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]<br>[Masaüstü maskotu][g]<br>[@turtleabyss](usecases/nb3-851.md)
+
+</td></tr>
+<tr><td id=case-852>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]<br>[VTuber hareket testi][g]<br>[@UNfukashigi](usecases/nb3-852.md)
+
+</td><td id=case-853>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]<br>[Döngüsel karakter][g]<br>[@anemoia0409](usecases/nb3-853.md)
+
+</td><td id=case-854>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]<br>[Tek çizimden avatar][g]<br>[@sayhi2ai&#95;jp](usecases/nb3-854.md)
+
+</td></tr>
+<tr><td id=case-855>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]<br>[İskeletin sınırları][g]<br>[@OKAI&#95;inin](usecases/nb3-855.md)
+
+</td><td id=case-819>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276>][g]<br>[İki katmanı onarma][g]<br>[@somiya&#95;621](usecases/nb3-819.md)
+
+</td><td id=case-816>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]<br>[Eksik ifadeler][g]<br>[@HypedotStudio](usecases/nb3-816.md)
+
+</td></tr>
+<tr><td id=case-789>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]<br>[3B mimik uygulaması][g]<br>[@DrawnDoDrama](usecases/nb3-789.md)
+
+</td><td id=case-785>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]<br>[Saç ve yerçekimi][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-785.md)
+
+</td><td id=case-762>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]<br>[Mimik zaman çizgisi][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-762.md)
+
+</td></tr>
+<tr><td id=case-741>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]<br>[Sesli karakter][g]<br>[@nanaisaaaan](usecases/nb3-741.md)
+
+</td><td id=case-739>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]<br>[3DGS resepsiyonu][g]<br>[@ogawakyo](usecases/nb3-739.md)
+
+</td><td id=case-724>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276>][g]<br>[Avatar bozulması][g]<br>[@serenamutsuki](usecases/nb3-724.md)
+
+</td></tr>
+<tr><td id=case-723>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276>][g]<br>[Dörder parça][g]<br>[@EnigmA61060363](usecases/nb3-723.md)
+
+</td><td id=case-722>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]<br>[Astra döngüsü][g]<br>[@kokushing](usecases/nb3-722.md)
+
+</td><td id=case-716>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]<br>[Kulaklık hizalama][g]<br>[@similarmet26508](usecases/nb3-716.md)
+
+</td></tr>
+<tr><td id=case-715>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276>][g]<br>[Rig günlüğü][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-715.md)
+
+</td><td id=case-714>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]<br>[Iki ile animasyon][g]<br>[@ryoma&#95;dq](usecases/nb3-714.md)
+
+</td><td id=case-713>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]<br>[Avatar denemesi][g]<br>[@miihi&#95;akizuki](usecases/nb3-713.md)
+
+</td></tr>
+<tr><td id=case-710>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]<br>[12 saniyelik döngü][g]<br>[@makeryinc](usecases/nb3-710.md)
+
+</td><td id=case-709>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]<br>[Live2D denemesi][g]<br>[@gongqing&#95;](usecases/nb3-709.md)
+
+</td><td id=case-708>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]<br>[Ağız hareketi][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-708.md)
+
+</td></tr>
+<tr><td id=case-707>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]<br>[Claude Code ile animasyon][g]<br>[@Bianca&#95;AIart&#95;mu](usecases/nb3-707.md)
+
+</td><td id=case-706>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]<br>[Dokunarak mimik][g]<br>[@piyoroppi](usecases/nb3-706.md)
+
+</td><td id=case-705>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]<br>[HTML yüz takibi][g]<br>[@masamunecode](usecases/nb3-705.md)
+
+</td></tr>
+<tr><td id=case-702>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]<br>[Tek görselden rig][g]<br>[@coffeecake6124](usecases/nb3-702.md)
+
+</td><td id=case-701>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]<br>[Sesli görsel roman][g]<br>[@214Hh3](usecases/nb3-701.md)
+
+</td><td id=case-694>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]<br>[İki saç sistemi][g]<br>[@vm3jp6u04](usecases/nb3-694.md)
+
+</td></tr>
+<tr><td id=case-693>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]<br>[44 katmanda ışık][g]<br>[@pengx17](usecases/nb3-693.md)
+
+</td><td id=case-692>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]<br>[Dokuz bakış yönü][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-692.md)
+
+</td><td id=case-691>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]<br>[WebGL2 yüz takibi][g]<br>[@vonzoxo](usecases/nb3-691.md)
+
+</td></tr>
+<tr><td id=case-665>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276>][g]<br>[Baş takibi yapan avatar için görsel varlıklar hazırlama][g]<br>[@ZziorizZz](usecases/665.md)
+
+</td><td id=case-664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]<br>[Anlatım videoları için VTuber avatarı oluşturma][g]<br>[@kyokoapplab](usecases/664.md)
+
+</td><td id=case-663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]<br>[Katmanlı çizimi Claude ile yapılan görüntüleyicide canlandırma][g]<br>[@tdk&#95;yori](usecases/663.md)
+
+</td></tr>
+<tr><td id=case-662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]<br>[Tarayıcıda 14 katmanlı Live2D hareket iskeleti kurma][g]<br>[@ZYmvh](usecases/662.md)
+
+</td><td id=case-639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]<br>[Nano Banana ve Antigravity ile portreyi canlandırma][g]<br>[@ShangW39731](usecases/639.md)
+
+</td><td id=case-638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]<br>[Yüz takibi olan bir avatarı gerçek zamanlı deneme][g]<br>[@cheerselflin](usecases/638.md)
+
+</td></tr>
+<tr><td id=case-637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]<br>[Rigde kapalı gözleri ve ağız şekillerini değiştirme][g]<br>[@yukidaruma05329](usecases/637.md)
+
+</td><td id=case-636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]<br>[Xi Weiyang adlı özgün balina avatarını hareketlendirme][g]<br>[@MarkBaii](usecases/636.md)
+
+</td><td id=case-635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]<br>[EvoLink Live2D becerisiyle etkileşimli avatar oluşturma][g]<br>[@EvoLinkAi](usecases/635.md)
+
+</td></tr>
+<tr><td id=case-596>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]<br>[Portre katmanlarından göz kırpan avatar oluşturma][g]<br>[@ojigineko&#95;tips](usecases/596.md)
+
+</td><td id=case-595>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]<br>[Live2D parçalarını ayrı Gemini istekleriyle ayırma][g]<br>[@sep&#95;is&#95;heim](usecases/595.md)
+
+</td><td id=case-531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]<br>[Yerelde üretilen çizimi gerçek zamanlı yüz takibi için katmanlara ayırma][g]<br>[@DiffFromhesh](usecases/531.md)
+
+</td></tr>
+<tr><td id=case-530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]<br>[2B görselleri sade HTML ve JavaScript ile hareketlendirme][g]<br>[@21stSellout](usecases/530.md)
+
+</td><td id=case-529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]<br>[Codex ile sanal avatarın hareket iskeletini kurma][g]<br>[@koresukidayou](usecases/529.md)
+
+</td><td id=case-528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276>][g]<br>[Live2D katmanlarını hazırlayıp hareket iskeletini elle tamamlama][g]<br>[@sylanko](usecases/528.md)
+
+</td></tr>
+<tr><td id=case-527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]<br>[Dört görsellik bir avatarı tek HTML dosyasında canlandırma][g]<br>[@nekomenboost](usecases/527.md)
+
+</td><td id=case-526>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]<br>[Oyun karakterini Live2D avatarına dönüştürme][g]<br>[@takashikiso](usecases/526.md)
+
+</td><td id=case-525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]<br>[Antigravity'de dudak senkronlu avatar oluşturma][g]<br>[@shibaDoggs](usecases/525.md)
+
+</td></tr>
+<tr><td id=case-524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]<br>[Katmanlı VTuber avatarını ElevenLabs ile seslendirme][g]<br>[@niramayo2096](usecases/524.md)
+
+</td><td id=case-523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]<br>[Çıkartma dışa aktarabilen tarayıcı tabanlı avatar stüdyosu kurma][g]<br>[@yunfei&#95;liu0216](usecases/523.md)
+
+</td><td id=case-522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]<br>[Tilki avatarına dönebilen bir burun ekleme][g]<br>[@Elyvsaya](usecases/522.md)
+
+</td></tr>
+<tr><td id=case-521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]<br>[Ajanın masaüstü maskotunu katmanlı çizimlerle yenileme][g]<br>[@ai&#95;edisonZ](usecases/521.md)
+
+</td><td id=case-520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]<br>[Avatarı 25 RGBA parçaya ayırma][g]<br>[@jiao&#95;jian71924](usecases/520.md)
+
+</td><td id=case-519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]<br>[4K avatara web kamerasıyla yüz takibi ekleme][g]<br>[@shokupan&#95;yu](usecases/519.md)
+
+</td></tr>
+<tr><td id=case-518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]<br>[Zorlu bir poz için Live2D stüdyosunu yeniden kurma][g]<br>[@Felixlmjz](usecases/518.md)
+
+</td><td id=case-517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]<br>[44 parçalı avatarı web kamerasıyla kontrol etme][g]<br>[@jjjContinue](usecases/517.md)
+
+</td><td id=case-516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]<br>[Live2D katmanlarını karakter koordinatlarına sabitleme][g]<br>[@Peter05704721](usecases/516.md)
+
+</td></tr>
+<tr><td id=case-509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]<br>[Live2D karakterini bölgelere göre 34 parçaya ayırın][g]<br>[@videoai&#95;otaku](usecases/509.md)
+
+</td><td id=case-508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]<br>[29 PNG parçayla retro anime karakterini Godot’ta hareketlendirin][g]<br>[@KanaWorks&#95;AI](usecases/508.md)
+
+</td><td id=case-507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]<br>[Live2D katmanlarını otomatik planlayıp ayırın][g]<br>[@mingzi206](usecases/507.md)
+
+</td></tr>
+<tr><td id=case-506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]<br>[Tek referanstan 28 parçalı WebGL kuklası yapın][g]<br>[@Mulight](usecases/506.md)
+
+</td><td id=case-502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]<br>[Zor pozlarda karakter parçalamayı test etme][g]<br>[@AiQLee](usecases/502.md)
+
+</td><td id=case-501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]<br>[Live2D hazırlık aracında 18 parçayı inceleme][g]<br>[@pokomko127](usecases/501.md)
+
+</td></tr>
+<tr><td id=case-500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]<br>[Ses düzeyiyle SVG ağız hareketlerini sürme][g]<br>[@piyoroppi](usecases/500.md)
+
+</td><td id=case-499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]<br>[Katmanlı oyun karakterini WebGL ile canlandırma][g]<br>[@haiz&#95;ai](usecases/499.md)
+
+</td><td id=case-498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]<br>[14 katmanlı konuşan karakter tanıtımı yapma][g]<br>[@GeekCatX](usecases/498.md)
+
+</td></tr>
+<tr><td id=case-497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]<br>[Karakter katmanlarını Cubism Editor'da rigleme][g]<br>[@naoyuki&#95;okada](usecases/497.md)
+
+</td><td id=case-496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]<br>[Katmanlı avatara kamera takibi ekleme][g]<br>[@de&#95;nier&#95;ai](usecases/496.md)
+
+</td><td id=case-463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>][g]<br>[OBS’de sunum kaydetmek için avatar oluşturma][g]<br>[@Re7&#95;AI](usecases/463.md)
+
+</td></tr>
+<tr><td id=case-473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]<br>[30’dan fazla görsel katmandan bir avatarı hareketlendirme][g]<br>[@AIiswonder](usecases/473.md)
+
+</td><td id=case-450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]<br>[Etkileşimli gölge kuklasını rig’leme][g]<br>[@eliza&#95;huang](usecases/450.md)
+
+</td><td id=case-429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276>][g]<br>[Live2D için gizli karakter parçalarını ayırma][g]<br>[@sayaka&#95;aiart](usecases/429.md)
+
+</td></tr>
+<tr><td id=case-424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]<br>[Oyun için animasyonlu karakter portresi hazırlama][g]<br>[@IHayato](usecases/424.md)
+
+</td><td id=case-399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]<br>[Ayrılmış katmanlarla bekleme animasyonu hazırlama][g]<br>[@rororoAIrororo](usecases/399.md)
+
+</td><td id=case-301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]<br>[On katmanlı siber kraliçe arıyı rig’leme][g]<br>[@Pulsar&#95;K&#95;AI](usecases/301.md)
+
+</td></tr>
+<tr><td id=case-290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>][g]<br>[Taç yaprak fiziğiyle Live2D tarzı animasyon][g]<br>[@jorgecif](usecases/290.md)
+
+</td><td id=case-284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]<br>[Tarayıcı karakter rig’inde geniş baş hareketini sınama][g]<br>[@snakeseas](usecases/284.md)
+
+</td><td id=case-215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276>][g]<br>[HTML’de dört katmanlı maskot avatarı][g]<br>[@sotongshi](usecases/215.md)
+
+</td></tr>
+<tr><td id=case-169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[47 parçaya ayrılan karakterde yüz takibi][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[DeepSeek balinasını etkileşimli bir Live2D karakterine dönüştürme][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td><td id=case-171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[KomaRig ile tek çizimden etkileşimli avatar oluşturma][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td></tr>
+<tr><td id=case-172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]<br>[LivLiv-R3-NB ile 2D karaktere otomatik iskelet ekleme][g]<br>[@yeko&#95;L](usecases/172.md)
+
+</td><td id=case-37>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]<br>[İllüstrasyonu Live2D tarzı avatar için rigleme][g]<br>[@de&#95;nier&#95;ai](usecases/37.md)
+
+</td><td id=case-173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Çizimin katmanlarını WebGL ile canlandırma][g]<br>[@kumi0708](usecases/173.md)
+
+</td></tr>
+<tr><td id=case-98>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Üretilen varlıkları yalın HTML ve JavaScript ile rigleme][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-41>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]<br>[Gemini Tasks'ta avatar oluşturma][g]<br>[@tetumemo](usecases/41.md)
+
+</td><td id=case-40>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]<br>[Tek karakter görselinden Live2D tarzı animasyon oluşturma][g]<br>[@Majin&#95;AppSheet](usecases/40.md)
+
+</td></tr>
+<tr><td id=case-43>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]<br>[Elektrik efektli kostümle karakteri canlandırma][g]<br>[@nemumusitocha](usecases/43.md)
+
+</td><td id=case-174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]<br>[Ayrı üretilen karakter parçalarını Muse ile canlandırma][g]<br>[@momotomo1](usecases/174.md)
+
+</td><td id=case-175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]<br>[Hareketli avatarı Muse sohbetine ve sese bağlama][g]<br>[@memuringo7544](usecases/175.md)
+
+</td></tr>
+<tr><td id=case-38>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]<br>[İki istekle 17 karakter katmanı çıkarma][g]<br>[@rickye55](usecases/38.md)
+
+</td><td id=case-42>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276>][g]<br>[Efektleri karakterden ayırma][g]<br>[@GianMattya](usecases/42.md)
+
+</td><td id=case-47>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]<br>[Tek API çağrısıyla karakter parçalarını ayırma][g]<br>[@yugen&#95;matuni](usecases/47.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 Web tasarımı
 
-[Paralaks efektli siteler](#web-parallax) (33) · [Etkileşimli siteler](#web-interactive) (114)
+[Paralaks efektli siteler](#web-parallax) (34) · [Etkileşimli siteler](#web-interactive) (121)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="Topluluktan web siteleri (30 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Topluluktan web siteleri (30 sn)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="Parallax becerisi (34 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ Parallax becerisi (34 sn)</a></sub></td></tr>
@@ -236,17 +900,154 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-1439 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276><br>Kaydırmalı kahve sayfası</a><a href=usecases/nb3-1439.md>+</a></td><td id=case-1332 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276><br>Kaydırarak makhana hasadı</a><a href=usecases/nb3-1332.md>+</a></td><td id=case-1342 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nesnenin arkasındaki başlık</a><a href=usecases/nb3-1342.md>+</a></td></tr>
-<tr><td id=case-1344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırmayla hareket eden görsel</a><a href=usecases/nb3-1344.md>+</a></td><td id=case-1345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Enerji toplayan kristal</a><a href=usecases/nb3-1345.md>+</a></td><td id=case-1216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırma paralaksı</a><a href=usecases/nb3-1216.md>+</a></td></tr>
-<tr><td id=case-1108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı portfolyo</a><a href=usecases/nb3-1108.md>+</a></td><td id=case-1114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Masaüstü akvaryumu</a><a href=usecases/nb3-1114.md>+</a></td><td id=case-987><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gece parşömeni</a><a href=usecases/nb3-987.md>+</a></td></tr>
-<tr><td id=case-858><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırmalı patlatma</a><a href=usecases/nb3-858.md>+</a></td><td id=case-698><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>15 katmanlı site</a><a href=usecases/nb3-698.md>+</a></td><td id=case-717><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Modelin arkasında başlık</a><a href=usecases/nb3-717.md>+</a></td></tr>
-<tr><td id=case-510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı katmanla bulut denizi kaydırması yapın</a><a href=usecases/510.md>+</a></td><td id=case-718><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırmalı site</a><a href=usecases/nb3-718.md>+</a></td><td id=case-711><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırma ve doku</a><a href=usecases/nb3-711.md>+</a></td></tr>
-<tr><td id=case-699><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gizli pencere</a><a href=usecases/nb3-699.md>+</a></td><td id=case-618><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinliği etkileşimli bir ürün sitesi oluşturma</a><a href=usecases/618.md>+</a></td><td id=case-562><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek cümlelik istemle paralakslı sayfa oluşturma</a><a href=usecases/562.md>+</a></td></tr>
-<tr><td id=case-558><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açık kaynaklı ajan becerisiyle kaydırmalı siteler oluşturma</a><a href=usecases/558.md>+</a></td><td id=case-557><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir ev fotoğrafından paralakslı web sitesi oluşturma</a><a href=usecases/557.md>+</a></td><td id=case-556><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört katmanlı etkileşimli aydınlatma sayfası oluşturma</a><a href=usecases/556.md>+</a></td></tr>
-<tr><td id=case-554><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fotoğraf katmanlarını açılış sayfasında kaydırmaya bağlama</a><a href=usecases/554.md>+</a></td><td id=case-553><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş katmanlı, kaydırmalı CSS giriş bölümü oluşturma</a><a href=usecases/553.md>+</a></td><td id=case-511><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açılış sayfası başlığını derinlik katmanları arasına yerleştirin</a><a href=usecases/511.md>+</a></td></tr>
-<tr><td id=case-334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaks giriş sahnesini gündüz ve gece arasında değiştirme</a><a href=usecases/334.md>+</a></td><td id=case-316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlara ayrılmış fotoğrafta kaydırma</a><a href=usecases/316.md>+</a></td><td id=case-312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırırken kulaklık katmanlarını gösterme</a><a href=usecases/312.md>+</a></td></tr>
-<tr><td id=case-265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Song Hanedanı tütsüsü için paralaks site</a><a href=usecases/265.md>+</a></td><td id=case-211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf katmanlardan sinematik kaydırmalı site</a><a href=usecases/211.md>+</a></td><td id=case-176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Saydam katmanlarla kaydırmalı paralaks oluşturma</a><a href=usecases/176.md>+</a></td></tr>
-<tr><td id=case-115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaks becerisiyle kaydırmalı sayfa oluşturma</a><a href=usecases/115.md>+</a></td><td id=case-96><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Saydam ögelerden kaydırmalı paralaks oluşturma</a><a href=usecases/96.md>+</a></td><td id=case-94><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırmalı paralaks için fotoğrafı katmanlara ayırma</a><a href=usecases/94.md>+</a></td></tr>
+<tr><td id=case-1557 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>][g]<br>[Bakışa duyarlı galeri][g]<br>[@Wesley-D5](usecases/nb3-1557.md)
+
+</td><td id=case-1439 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>][g]<br>[Kaydırmalı kahve sayfası][g]<br>[@eshaan-eshaan](usecases/nb3-1439.md)
+
+</td><td id=case-1332 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>][g]<br>[Kaydırarak makhana hasadı][g]<br>[@ashlex21](usecases/nb3-1332.md)
+
+</td></tr>
+<tr><td id=case-1342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]<br>[Nesnenin arkasındaki başlık][g]<br>[@JonMacBiz](usecases/nb3-1342.md)
+
+</td><td id=case-1344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]<br>[Kaydırmayla hareket eden görsel][g]<br>[@taiyaki&#95;ai3](usecases/nb3-1344.md)
+
+</td><td id=case-1345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]<br>[Enerji toplayan kristal][g]<br>[@aibiceps](usecases/nb3-1345.md)
+
+</td></tr>
+<tr><td id=case-1216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]<br>[Kaydırma paralaksı][g]<br>[@adrien&#95;ninet](usecases/nb3-1216.md)
+
+</td><td id=case-1108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]<br>[Katmanlı portfolyo][g]<br>[@thebrandonmbest](usecases/nb3-1108.md)
+
+</td><td id=case-1114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]<br>[Masaüstü akvaryumu][g]<br>[@FiniYang](usecases/nb3-1114.md)
+
+</td></tr>
+<tr><td id=case-987>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]<br>[Gece parşömeni][g]<br>[@jiangding01](usecases/nb3-987.md)
+
+</td><td id=case-858>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]<br>[Kaydırmalı patlatma][g]<br>[@husky&#95;&#95;create](usecases/nb3-858.md)
+
+</td><td id=case-698>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]<br>[15 katmanlı site][g]<br>[@sunset&#95;evm](usecases/nb3-698.md)
+
+</td></tr>
+<tr><td id=case-717>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]<br>[Modelin arkasında başlık][g]<br>[@lucass0x](usecases/nb3-717.md)
+
+</td><td id=case-510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]<br>[Altı katmanla bulut denizi kaydırması yapın][g]<br>[@wad0427](usecases/510.md)
+
+</td><td id=case-718>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]<br>[Kaydırmalı site][g]<br>[@himanshubuildss](usecases/nb3-718.md)
+
+</td></tr>
+<tr><td id=case-711>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]<br>[Kaydırma ve doku][g]<br>[@is&#95;doro](usecases/nb3-711.md)
+
+</td><td id=case-699>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]<br>[Gizli pencere][g]<br>[@CodeQuest&#95;work](usecases/nb3-699.md)
+
+</td><td id=case-618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]<br>[Derinliği etkileşimli bir ürün sitesi oluşturma][g]<br>[@WANGLIAO256442](usecases/618.md)
+
+</td></tr>
+<tr><td id=case-562>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]<br>[Tek cümlelik istemle paralakslı sayfa oluşturma][g]<br>[@cohnen](usecases/562.md)
+
+</td><td id=case-558>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]<br>[Açık kaynaklı ajan becerisiyle kaydırmalı siteler oluşturma][g]<br>[@amananimates](usecases/558.md)
+
+</td><td id=case-557>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]<br>[Bir ev fotoğrafından paralakslı web sitesi oluşturma][g]<br>[@mandy&#95;mandex](usecases/557.md)
+
+</td></tr>
+<tr><td id=case-556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]<br>[Dört katmanlı etkileşimli aydınlatma sayfası oluşturma][g]<br>[@SRB0096](usecases/556.md)
+
+</td><td id=case-554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]<br>[Fotoğraf katmanlarını açılış sayfasında kaydırmaya bağlama][g]<br>[@tobiadonadon&#95;](usecases/554.md)
+
+</td><td id=case-553>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]<br>[Beş katmanlı, kaydırmalı CSS giriş bölümü oluşturma][g]<br>[@Moblacksoil](usecases/553.md)
+
+</td></tr>
+<tr><td id=case-511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]<br>[Açılış sayfası başlığını derinlik katmanları arasına yerleştirin][g]<br>[@ClaudeCode&#95;UT](usecases/511.md)
+
+</td><td id=case-334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]<br>[Paralaks giriş sahnesini gündüz ve gece arasında değiştirme][g]<br>[@morion4000](usecases/334.md)
+
+</td><td id=case-316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]<br>[Katmanlara ayrılmış fotoğrafta kaydırma][g]<br>[@AlenS0910](usecases/316.md)
+
+</td></tr>
+<tr><td id=case-312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]<br>[Kaydırırken kulaklık katmanlarını gösterme][g]<br>[@a&#95;chmerev](usecases/312.md)
+
+</td><td id=case-265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]<br>[Song Hanedanı tütsüsü için paralaks site][g]<br>[@BojklL8928](usecases/265.md)
+
+</td><td id=case-211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]<br>[Şeffaf katmanlardan sinematik kaydırmalı site][g]<br>[@viktoroddy](usecases/211.md)
+
+</td></tr>
+<tr><td id=case-176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]<br>[Saydam katmanlarla kaydırmalı paralaks oluşturma][g]<br>[@awe0&#95;io](usecases/176.md)
+
+</td><td id=case-115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]<br>[Paralaks becerisiyle kaydırmalı sayfa oluşturma][g]<br>[@woleswoosh](usecases/115.md)
+
+</td><td id=case-96>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]<br>[Saydam ögelerden kaydırmalı paralaks oluşturma][g]<br>[@genevieve&#95;&#95;h](usecases/96.md)
+
+</td></tr>
+<tr><td id=case-94>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]<br>[Kaydırmalı paralaks için fotoğrafı katmanlara ayırma][g]<br>[@nateherk](usecases/94.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -254,44 +1055,531 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Etkileşimli siteler
 
 <table><tbody valign=top>
-<tr><td id=case-1440 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276><br>Age of Colonials site görselleri</a><a href=usecases/nb3-1440.md>+</a></td><td id=case-1471 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İmleç spotu</a><a href=usecases/nb3-1471.md>+</a></td><td id=case-1472 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Siyah kask sayfası</a><a href=usecases/nb3-1472.md>+</a></td></tr>
-<tr><td id=case-1331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokuz ifade, yedi kıyafet</a><a href=usecases/nb3-1331.md>+</a></td><td id=case-1333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276><br>Portfolyoda üç rota</a><a href=usecases/nb3-1333.md>+</a></td><td id=case-1336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276><br>Sese duyarlı orman</a><a href=usecases/nb3-1336.md>+</a></td></tr>
-<tr><td id=case-1343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dönen VHS rafı</a><a href=usecases/nb3-1343.md>+</a></td><td id=case-1346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yaprak imleci</a><a href=usecases/nb3-1346.md>+</a></td><td id=case-1347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paketli ürün önizlemesi</a><a href=usecases/nb3-1347.md>+</a></td></tr>
-<tr><td id=case-1218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yavru kedinin bayram albümü</a><a href=usecases/nb3-1218.md>+</a></td><td id=case-1219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loopkin karakterleri</a><a href=usecases/nb3-1219.md>+</a></td><td id=case-1220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Forma değişimi</a><a href=usecases/nb3-1220.md>+</a></td></tr>
-<tr><td id=case-1221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çalınabilir ritim makinesi fotoğrafı</a><a href=usecases/nb3-1221.md>+</a></td><td id=case-1222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fantastik ASCII kamera</a><a href=usecases/nb3-1222.md>+</a></td><td id=case-1223><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1995’te Times Square</a><a href=usecases/nb3-1223.md>+</a></td></tr>
-<tr><td id=case-1287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276><br>Portföy kapağı</a><a href=usecases/nb3-1287.md>+</a></td><td id=case-1288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fırçalanmış çelik fon</a><a href=usecases/nb3-1288.md>+</a></td><td id=case-1109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>81 oda düzeni</a><a href=usecases/nb3-1109.md>+</a></td></tr>
-<tr><td id=case-1110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eğimle parlayan saat</a><a href=usecases/nb3-1110.md>+</a></td><td id=case-1111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kedinin dokuz bakışı</a><a href=usecases/nb3-1111.md>+</a></td><td id=case-1112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sanal kabin</a><a href=usecases/nb3-1112.md>+</a></td></tr>
-<tr><td id=case-1113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL ile evren</a><a href=usecases/nb3-1113.md>+</a></td><td id=case-1115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Robot mağazası</a><a href=usecases/nb3-1115.md>+</a></td><td id=case-1116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz tarayıcı demosu</a><a href=usecases/nb3-1116.md>+</a></td></tr>
-<tr><td id=case-1188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276><br>Yedi ayarlı sokak lambası</a><a href=usecases/nb3-1188.md>+</a></td><td id=case-1189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Takı deneme</a><a href=usecases/nb3-1189.md>+</a></td><td id=case-1197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276><br>Gece ve gündüz takılar</a><a href=usecases/nb3-1197.md>+</a></td></tr>
-<tr><td id=case-1097><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276><br>İmleçle portreyi aydınlatma</a><a href=usecases/nb3-1097.md>+</a></td><td id=case-988><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kyoto ışıkları</a><a href=usecases/nb3-988.md>+</a></td><td id=case-989><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276><br>Altı kare MiniDV</a><a href=usecases/nb3-989.md>+</a></td></tr>
-<tr><td id=case-990><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Takı katmanları</a><a href=usecases/nb3-990.md>+</a></td><td id=case-991><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İpekte mürekkep</a><a href=usecases/nb3-991.md>+</a></td><td id=case-992><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tasarımdan siteye</a><a href=usecases/nb3-992.md>+</a></td></tr>
-<tr><td id=case-993><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kamyonet tasarımı</a><a href=usecases/nb3-993.md>+</a></td><td id=case-994><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman seçimi</a><a href=usecases/nb3-994.md>+</a></td><td id=case-995><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek fotoğraftan F40</a><a href=usecases/nb3-995.md>+</a></td></tr>
-<tr><td id=case-1059><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276><br>Muse karakteri</a><a href=usecases/nb3-1059.md>+</a></td><td id=case-856><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Takı deneme</a><a href=usecases/nb3-856.md>+</a></td><td id=case-859><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Vitrini giydir</a><a href=usecases/nb3-859.md>+</a></td></tr>
-<tr><td id=case-860><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı ışıklı oyuncak makinesi</a><a href=usecases/nb3-860.md>+</a></td><td id=case-861><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sanal stüdyo</a><a href=usecases/nb3-861.md>+</a></td><td id=case-862><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ürün iç görünümü</a><a href=usecases/nb3-862.md>+</a></td></tr>
-<tr><td id=case-863><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokunmatik çizim</a><a href=usecases/nb3-863.md>+</a></td><td id=case-864><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bebek evi</a><a href=usecases/nb3-864.md>+</a></td><td id=case-865><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman görüntüleyici</a><a href=usecases/nb3-865.md>+</a></td></tr>
-<tr><td id=case-866><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Klibi keşfet</a><a href=usecases/nb3-866.md>+</a></td><td id=case-867><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Patlatılmış görünüm</a><a href=usecases/nb3-867.md>+</a></td><td id=case-868><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kodla şehir</a><a href=usecases/nb3-868.md>+</a></td></tr>
-<tr><td id=case-828><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırarak kıyafet değişimi</a><a href=usecases/nb3-828.md>+</a></td><td id=case-795><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört fener</a><a href=usecases/nb3-795.md>+</a></td><td id=case-808><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli gölgeler</a><a href=usecases/nb3-808.md>+</a></td></tr>
-<tr><td id=case-820><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mum enstalasyonu</a><a href=usecases/nb3-820.md>+</a></td><td id=case-811><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tasarımdan siteye</a><a href=usecases/nb3-811.md>+</a></td><td id=case-801><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276><br>Tema değiştirme</a><a href=usecases/nb3-801.md>+</a></td></tr>
-<tr><td id=case-780><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çay yapımı</a><a href=usecases/nb3-780.md>+</a></td><td id=case-745><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.js sahnesi</a><a href=usecases/nb3-745.md>+</a></td><td id=case-732><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sabit ürün kadrajı</a><a href=usecases/nb3-732.md>+</a></td></tr>
-<tr><td id=case-726><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL kar efekti</a><a href=usecases/nb3-726.md>+</a></td><td id=case-719><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kayan tarif</a><a href=usecases/nb3-719.md>+</a></td><td id=case-697><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3B kart editörü</a><a href=usecases/nb3-697.md>+</a></td></tr>
-<tr><td id=case-683><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Siberpunk manzarasını web uygulamasına dönüştürme</a><a href=usecases/683.md>+</a></td><td id=case-680><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcı tabanlı gölge oyunu sahnesi kurma</a><a href=usecases/680.md>+</a></td><td id=case-650><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>NASA fotoğrafını Monty ve Three.js ile yeniden oluşturma</a><a href=usecases/650.md>+</a></td></tr>
-<tr><td id=case-622><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İkinci odaya etkileşimli ışık kontrolü ekleme</a><a href=usecases/622.md>+</a></td><td id=case-621><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.js&#x27;de minyatür bir siber kenti keşfetme</a><a href=usecases/621.md>+</a></td><td id=case-620><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Codex ile altı etkileşimli görsel demo oluşturma</a><a href=usecases/620.md>+</a></td></tr>
-<tr><td id=case-619><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Retro arcade tarzında açılış sayfası oluşturma</a><a href=usecases/619.md>+</a></td><td id=case-568><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir tabloyu etkileşimli bilmece sahnesine dönüştürme</a><a href=usecases/568.md>+</a></td><td id=case-567><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf ürün çıkartmalarından animasyonlu mağaza yapma</a><a href=usecases/567.md>+</a></td></tr>
-<tr><td id=case-566><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli R34 parça kataloğu oluşturma</a><a href=usecases/566.md>+</a></td><td id=case-565><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Restoran manzarasını oturma yeri ve saate göre önizleme</a><a href=usecases/565.md>+</a></td><td id=case-564><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İç mekân dolaylı aydınlatma simülatörü oluşturma</a><a href=usecases/564.md>+</a></td></tr>
-<tr><td id=case-563><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Satın alınabilir ürün sahnesine odak halkası ekleme</a><a href=usecases/563.md>+</a></td><td id=case-561><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Canvas sayfasındaki kareleri kaydırmayla eşzamanlama</a><a href=usecases/561.md>+</a></td><td id=case-560><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276><br>Kaydırma animasyonlu çikolata ürün sayfası oluşturma</a><a href=usecases/560.md>+</a></td></tr>
-<tr><td id=case-559><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf görselleri kaydırmalı site becerisiyle birleştirme</a><a href=usecases/559.md>+</a></td><td id=case-555><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İzometrik bir sitede on SVG parçasını canlandırma</a><a href=usecases/555.md>+</a></td><td id=case-474><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kruvasanlı kaydırma animasyonunu Şansi eriştesine uyarlama</a><a href=usecases/474.md>+</a></td></tr>
-<tr><td id=case-417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf öğelerle etkileşimli kartlar</a><a href=usecases/417.md>+</a></td><td id=case-366><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz çalınabilir enstrüman için üretilen arayüzler</a><a href=usecases/366.md>+</a></td><td id=case-347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276><br>Web sitesi tasarımı için şeffaf simgeler</a><a href=usecases/347.md>+</a></td></tr>
-<tr><td id=case-345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırırken zencefilli kurabiye evini pişirme</a><a href=usecases/345.md>+</a></td><td id=case-328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açık kaynak tuval düzenleyicisi geliştirme</a><a href=usecases/328.md>+</a></td><td id=case-287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>lo-rain için etkileşimli duvar kâğıtları</a><a href=usecases/287.md>+</a></td></tr>
-<tr><td id=case-282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf çanta içi nesneleriyle web sitesi yapma</a><a href=usecases/282.md>+</a></td><td id=case-271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen referans ve dokularla sahne kurma</a><a href=usecases/271.md>+</a></td><td id=case-266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki görselden 3B marka aracı oluşturma</a><a href=usecases/266.md>+</a></td></tr>
-<tr><td id=case-264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kaydırmalı açılış sayfası için ürün görselleri</a><a href=usecases/264.md>+</a></td><td id=case-245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fotoğraflardan üç etkileşimli demo yapma</a><a href=usecases/245.md>+</a></td><td id=case-209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle üç etkileşimli demo geliştirme</a><a href=usecases/209.md>+</a></td></tr>
-<tr><td id=case-207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen malzeme haritalarıyla etkileşimli tuvali yeniden aydınlatma</a><a href=usecases/207.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle tarayıcıda oynanabilen zindan oyunu yapma</a><a href=usecases/182.md>+</a></td><td id=case-181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3 ve Gemini 4 Neon ile web demosu</a><a href=usecases/181.md>+</a></td></tr>
-<tr><td id=case-179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claude ile görsel tasarımı çalışan bir siteye dönüştürme</a><a href=usecases/179.md>+</a></td><td id=case-178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik ve normal haritalarıyla etkileşimli 2,5D sahne oluşturma</a><a href=usecases/178.md>+</a></td><td id=case-177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Washington Square Kemeri’ni beş derinlik katmanıyla yeniden aydınlatma</a><a href=usecases/177.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizimin katmanlarını WebGL ile canlandırma</a><a href=usecases/173.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>KomaRig ile tek çizimden etkileşimli avatar oluşturma</a><a href=usecases/171.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>DeepSeek balinasını etkileşimli bir Live2D karakterine dönüştürme</a><a href=usecases/170.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>47 parçaya ayrılan karakterde yüz takibi</a><a href=usecases/169.md>+</a></td><td id=case-116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli Advent takvimi oluşturma</a><a href=usecases/116.md>+</a></td><td id=case-113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antigravity&#x27;de web sayfasını yinelemeli geliştirme</a><a href=usecases/113.md>+</a></td></tr>
-<tr><td id=case-112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düz görselden etkileşimli iç mekân oluşturma</a><a href=usecases/112.md>+</a></td><td id=case-109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hamur işi illüstrasyonunu etkileşimli web sayfasına dönüştürme</a><a href=usecases/109.md>+</a></td><td id=case-106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276><br>Üretilen web sayfası konseptini aracıyla uygulama</a><a href=usecases/106.md>+</a></td></tr>
-<tr><td id=case-104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen panoramayı tarayıcıda görüntüleme</a><a href=usecases/104.md>+</a></td><td id=case-101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen haritalarla gerçek zamanlı yeniden aydınlatma</a><a href=usecases/101.md>+</a></td><td id=case-99><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.js ile tarayıcı sahnesini canlandırma</a><a href=usecases/99.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen varlıkları yalın HTML ve JavaScript ile rigleme</a><a href=usecases/98.md>+</a></td><td id=case-97><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On iki etkileşimli web sahnesi oluşturma</a><a href=usecases/97.md>+</a></td><td id=case-95><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcı konseptinden etkileşimli site oluşturma</a><a href=usecases/95.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Referans görselden saydam sprite aracı oluşturma</a><a href=usecases/88.md>+</a></td><td id=case-87><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek görsellik sahneyi tarayıcıda yeniden aydınlatma</a><a href=usecases/87.md>+</a></td><td id=case-23><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tokyo caz barını dört haritayla yeniden aydınlatma</a><a href=usecases/23.md>+</a></td></tr>
+<tr><td id=case-1558 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]<br>[Karakterin çevresinde kum][g]<br>[@parabell&#95;life](usecases/nb3-1558.md)
+
+</td><td id=case-1559 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]<br>[AirPods ile ışık kontrolü][g]<br>[@lahiru](usecases/nb3-1559.md)
+
+</td><td id=case-1560 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>][g]<br>[Aynı odada gece gündüz][g]<br>[@Eidosss](usecases/nb3-1560.md)
+
+</td></tr>
+<tr><td id=case-1568>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e06a9800.gif width=276>][g]<br>[Fotoğrafta tek tek ışık ayarı][g]<br>[@nameleesAi](usecases/nb3-1568.md)
+
+</td><td id=case-1587>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[Polonya’da gece][g]<br>[@Greg&#95;GL&#95;87](usecases/nb3-1587.md)
+
+</td><td id=case-1589>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[Şekil değiştiren yılan][g]<br>[@thtbee&#95;](usecases/nb3-1589.md)
+
+</td></tr>
+<tr><td id=case-1591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[Yalınayak ayakkabı mağazası][g]<br>[@AdityaKTech](usecases/nb3-1591.md)
+
+</td><td id=case-1440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>][g]<br>[Age of Colonials site görselleri][g]<br>[@adriancs2](usecases/nb3-1440.md)
+
+</td><td id=case-1471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]<br>[İmleç spotu][g]<br>[@gcduncombe](usecases/nb3-1471.md)
+
+</td></tr>
+<tr><td id=case-1472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]<br>[Siyah kask sayfası][g]<br>[@ZarlaAI](usecases/nb3-1472.md)
+
+</td><td id=case-1331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]<br>[Dokuz ifade, yedi kıyafet][g]<br>[@AI&#95;swwww](usecases/nb3-1331.md)
+
+</td><td id=case-1333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>][g]<br>[Portfolyoda üç rota][g]<br>[@HatoSei03](usecases/nb3-1333.md)
+
+</td></tr>
+<tr><td id=case-1336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>][g]<br>[Sese duyarlı orman][g]<br>[@AljGe](usecases/nb3-1336.md)
+
+</td><td id=case-1343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]<br>[Dönen VHS rafı][g]<br>[@BuildMotions](usecases/nb3-1343.md)
+
+</td><td id=case-1346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]<br>[Yaprak imleci][g]<br>[@vamsibatchuk](usecases/nb3-1346.md)
+
+</td></tr>
+<tr><td id=case-1347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]<br>[Paketli ürün önizlemesi][g]<br>[@Nomandsign](usecases/nb3-1347.md)
+
+</td><td id=case-1218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]<br>[Yavru kedinin bayram albümü][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1218.md)
+
+</td><td id=case-1219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]<br>[Loopkin karakterleri][g]<br>[@BuildMotions](usecases/nb3-1219.md)
+
+</td></tr>
+<tr><td id=case-1220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]<br>[Forma değişimi][g]<br>[@SsamGpt](usecases/nb3-1220.md)
+
+</td><td id=case-1221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]<br>[Çalınabilir ritim makinesi fotoğrafı][g]<br>[@gcduncombe](usecases/nb3-1221.md)
+
+</td><td id=case-1222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]<br>[Fantastik ASCII kamera][g]<br>[@uzuki&#95;aoba](usecases/nb3-1222.md)
+
+</td></tr>
+<tr><td id=case-1223>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]<br>[1995’te Times Square][g]<br>[@DarkFactorr](usecases/nb3-1223.md)
+
+</td><td id=case-1287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>][g]<br>[Portföy kapağı][g]<br>[@ululbiasaajaa](usecases/nb3-1287.md)
+
+</td><td id=case-1288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]<br>[Fırçalanmış çelik fon][g]<br>[@scorpioboyznex](usecases/nb3-1288.md)
+
+</td></tr>
+<tr><td id=case-1109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]<br>[81 oda düzeni][g]<br>[@shota7180](usecases/nb3-1109.md)
+
+</td><td id=case-1110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]<br>[Eğimle parlayan saat][g]<br>[@pootlepress](usecases/nb3-1110.md)
+
+</td><td id=case-1111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]<br>[Kedinin dokuz bakışı][g]<br>[@YouArtStudio](usecases/nb3-1111.md)
+
+</td></tr>
+<tr><td id=case-1112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]<br>[Sanal kabin][g]<br>[@Stellakjbk](usecases/nb3-1112.md)
+
+</td><td id=case-1113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]<br>[WebGL ile evren][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1113.md)
+
+</td><td id=case-1115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]<br>[Robot mağazası][g]<br>[@ai&#95;for&#95;success](usecases/nb3-1115.md)
+
+</td></tr>
+<tr><td id=case-1116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]<br>[Sekiz tarayıcı demosu][g]<br>[@dao&#95;npc](usecases/nb3-1116.md)
+
+</td><td id=case-1188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>][g]<br>[Yedi ayarlı sokak lambası][g]<br>[@spinorama](usecases/nb3-1188.md)
+
+</td><td id=case-1189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]<br>[Takı deneme][g]<br>[@jasondu](usecases/nb3-1189.md)
+
+</td></tr>
+<tr><td id=case-1197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>][g]<br>[Gece ve gündüz takılar][g]<br>[@luchoia](usecases/nb3-1197.md)
+
+</td><td id=case-1097>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>][g]<br>[İmleçle portreyi aydınlatma][g]<br>[@Druchiii](usecases/nb3-1097.md)
+
+</td><td id=case-988>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]<br>[Kyoto ışıkları][g]<br>[@Jonathan360](usecases/nb3-988.md)
+
+</td></tr>
+<tr><td id=case-989>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>][g]<br>[Altı kare MiniDV][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-989.md)
+
+</td><td id=case-990>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]<br>[Takı katmanları][g]<br>[@ai&#95;for&#95;success](usecases/nb3-990.md)
+
+</td><td id=case-991>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]<br>[İpekte mürekkep][g]<br>[@DerekNee](usecases/nb3-991.md)
+
+</td></tr>
+<tr><td id=case-992>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]<br>[Tasarımdan siteye][g]<br>[@c0tanpoTesh1ta](usecases/nb3-992.md)
+
+</td><td id=case-993>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]<br>[Kamyonet tasarımı][g]<br>[@ClearWindUS](usecases/nb3-993.md)
+
+</td><td id=case-994>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]<br>[Katman seçimi][g]<br>[@PhotoGarrido](usecases/nb3-994.md)
+
+</td></tr>
+<tr><td id=case-995>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]<br>[Tek fotoğraftan F40][g]<br>[@OrmosBen](usecases/nb3-995.md)
+
+</td><td id=case-1059>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>][g]<br>[Muse karakteri][g]<br>[@star&#95;rinrinrin](usecases/nb3-1059.md)
+
+</td><td id=case-856>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]<br>[Takı deneme][g]<br>[@SuiHuiJi](usecases/nb3-856.md)
+
+</td></tr>
+<tr><td id=case-859>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]<br>[Vitrini giydir][g]<br>[@pootlepress](usecases/nb3-859.md)
+
+</td><td id=case-860>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]<br>[Altı ışıklı oyuncak makinesi][g]<br>[@Astronaut&#95;1216](usecases/nb3-860.md)
+
+</td><td id=case-861>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]<br>[Sanal stüdyo][g]<br>[@trillsapp](usecases/nb3-861.md)
+
+</td></tr>
+<tr><td id=case-862>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]<br>[Ürün iç görünümü][g]<br>[@RonRauwerda](usecases/nb3-862.md)
+
+</td><td id=case-863>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]<br>[Dokunmatik çizim][g]<br>[@ueueueda2002](usecases/nb3-863.md)
+
+</td><td id=case-864>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]<br>[Bebek evi][g]<br>[@sanzi&#95;sannzi](usecases/nb3-864.md)
+
+</td></tr>
+<tr><td id=case-865>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]<br>[Katman görüntüleyici][g]<br>[@micchan8&#95;](usecases/nb3-865.md)
+
+</td><td id=case-866>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]<br>[Klibi keşfet][g]<br>[@egebese](usecases/nb3-866.md)
+
+</td><td id=case-867>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]<br>[Patlatılmış görünüm][g]<br>[@jiangding01](usecases/nb3-867.md)
+
+</td></tr>
+<tr><td id=case-868>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]<br>[Kodla şehir][g]<br>[@tidyowl](usecases/nb3-868.md)
+
+</td><td id=case-828>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]<br>[Kaydırarak kıyafet değişimi][g]<br>[@Scenario&#95;gg](usecases/nb3-828.md)
+
+</td><td id=case-795>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]<br>[Dört fener][g]<br>[@ahajigu](usecases/nb3-795.md)
+
+</td></tr>
+<tr><td id=case-808>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]<br>[Hareketli gölgeler][g]<br>[@danywach](usecases/nb3-808.md)
+
+</td><td id=case-820>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]<br>[Mum enstalasyonu][g]<br>[@MatoToushi](usecases/nb3-820.md)
+
+</td><td id=case-811>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]<br>[Tasarımdan siteye][g]<br>[@0xGoldTooth](usecases/nb3-811.md)
+
+</td></tr>
+<tr><td id=case-801>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>][g]<br>[Tema değiştirme][g]<br>[@rowans&#95;planet](usecases/nb3-801.md)
+
+</td><td id=case-780>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]<br>[Çay yapımı][g]<br>[@Felixlmjz](usecases/nb3-780.md)
+
+</td><td id=case-745>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]<br>[Three.js sahnesi][g]<br>[@nitishhdesai](usecases/nb3-745.md)
+
+</td></tr>
+<tr><td id=case-732>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]<br>[Sabit ürün kadrajı][g]<br>[@KenTheRogers](usecases/nb3-732.md)
+
+</td><td id=case-726>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]<br>[WebGL kar efekti][g]<br>[@currypurin](usecases/nb3-726.md)
+
+</td><td id=case-719>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]<br>[Kayan tarif][g]<br>[@PixVerse](usecases/nb3-719.md)
+
+</td></tr>
+<tr><td id=case-697>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]<br>[3B kart editörü][g]<br>[@YiErin](usecases/nb3-697.md)
+
+</td><td id=case-683>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]<br>[Siberpunk manzarasını web uygulamasına dönüştürme][g]<br>[@sigmode21](usecases/683.md)
+
+</td><td id=case-680>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]<br>[Tarayıcı tabanlı gölge oyunu sahnesi kurma][g]<br>[@FiniYang](usecases/680.md)
+
+</td></tr>
+<tr><td id=case-650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]<br>[NASA fotoğrafını Monty ve Three.js ile yeniden oluşturma][g]<br>[@MattGGGG](usecases/650.md)
+
+</td><td id=case-622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]<br>[İkinci odaya etkileşimli ışık kontrolü ekleme][g]<br>[@rafiroutes](usecases/622.md)
+
+</td><td id=case-621>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]<br>[Three.js'de minyatür bir siber kenti keşfetme][g]<br>[@0xTanlang](usecases/621.md)
+
+</td></tr>
+<tr><td id=case-620>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]<br>[Codex ile altı etkileşimli görsel demo oluşturma][g]<br>[@Caoy86683](usecases/620.md)
+
+</td><td id=case-619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]<br>[Retro arcade tarzında açılış sayfası oluşturma][g]<br>[@colerepo](usecases/619.md)
+
+</td><td id=case-568>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]<br>[Bir tabloyu etkileşimli bilmece sahnesine dönüştürme][g]<br>[@xiaolongc226](usecases/568.md)
+
+</td></tr>
+<tr><td id=case-567>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]<br>[Şeffaf ürün çıkartmalarından animasyonlu mağaza yapma][g]<br>[@stanmikolajczyk](usecases/567.md)
+
+</td><td id=case-566>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]<br>[Etkileşimli R34 parça kataloğu oluşturma][g]<br>[@kawasaki&#95;aic](usecases/566.md)
+
+</td><td id=case-565>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]<br>[Restoran manzarasını oturma yeri ve saate göre önizleme][g]<br>[@fsm&#95;shimizu](usecases/565.md)
+
+</td></tr>
+<tr><td id=case-564>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]<br>[İç mekân dolaylı aydınlatma simülatörü oluşturma][g]<br>[@fsm&#95;shimizu](usecases/564.md)
+
+</td><td id=case-563>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]<br>[Satın alınabilir ürün sahnesine odak halkası ekleme][g]<br>[@stanmikolajczyk](usecases/563.md)
+
+</td><td id=case-561>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]<br>[Canvas sayfasındaki kareleri kaydırmayla eşzamanlama][g]<br>[@dawei38](usecases/561.md)
+
+</td></tr>
+<tr><td id=case-560>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>][g]<br>[Kaydırma animasyonlu çikolata ürün sayfası oluşturma][g]<br>[@viktoroddy](usecases/560.md)
+
+</td><td id=case-559>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]<br>[Şeffaf görselleri kaydırmalı site becerisiyle birleştirme][g]<br>[@himanshubuildss](usecases/559.md)
+
+</td><td id=case-555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]<br>[İzometrik bir sitede on SVG parçasını canlandırma][g]<br>[@husky&#95;&#95;create](usecases/555.md)
+
+</td></tr>
+<tr><td id=case-474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]<br>[Kruvasanlı kaydırma animasyonunu Şansi eriştesine uyarlama][g]<br>[@Tao100086](usecases/474.md)
+
+</td><td id=case-417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]<br>[Şeffaf öğelerle etkileşimli kartlar][g]<br>[@DDJCXX](usecases/417.md)
+
+</td><td id=case-366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]<br>[Sekiz çalınabilir enstrüman için üretilen arayüzler][g]<br>[@sunset&#95;evm](usecases/366.md)
+
+</td></tr>
+<tr><td id=case-347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>][g]<br>[Web sitesi tasarımı için şeffaf simgeler][g]<br>[@LucianoMattica](usecases/347.md)
+
+</td><td id=case-345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]<br>[Kaydırırken zencefilli kurabiye evini pişirme][g]<br>[@MiraOnCode](usecases/345.md)
+
+</td><td id=case-328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]<br>[Açık kaynak tuval düzenleyicisi geliştirme][g]<br>[@codyschneider](usecases/328.md)
+
+</td></tr>
+<tr><td id=case-287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]<br>[lo-rain için etkileşimli duvar kâğıtları][g]<br>[@LockerzLBR](usecases/287.md)
+
+</td><td id=case-282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]<br>[Şeffaf çanta içi nesneleriyle web sitesi yapma][g]<br>[@chanelluuh](usecases/282.md)
+
+</td><td id=case-271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]<br>[Üretilen referans ve dokularla sahne kurma][g]<br>[@exitcode0dev](usecases/271.md)
+
+</td></tr>
+<tr><td id=case-266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]<br>[İki görselden 3B marka aracı oluşturma][g]<br>[@zazzygfx](usecases/266.md)
+
+</td><td id=case-264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]<br>[Kaydırmalı açılış sayfası için ürün görselleri][g]<br>[@brunosolenne](usecases/264.md)
+
+</td><td id=case-245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]<br>[Fotoğraflardan üç etkileşimli demo yapma][g]<br>[@Infoxicador](usecases/245.md)
+
+</td></tr>
+<tr><td id=case-209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]<br>[Üretilen görsellerle üç etkileşimli demo geliştirme][g]<br>[@dhruvalgolakiya](usecases/209.md)
+
+</td><td id=case-207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]<br>[Üretilen malzeme haritalarıyla etkileşimli tuvali yeniden aydınlatma][g]<br>[@jie&#95;taka25956](usecases/207.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Üretilen görsellerle tarayıcıda oynanabilen zindan oyunu yapma][g]<br>[@akokoi1](usecases/182.md)
+
+</td></tr>
+<tr><td id=case-181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]<br>[Nano Banana 3 ve Gemini 4 Neon ile web demosu][g]<br>[@guanmo&#95;ai](usecases/181.md)
+
+</td><td id=case-179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]<br>[Claude ile görsel tasarımı çalışan bir siteye dönüştürme][g]<br>[@amananimates](usecases/179.md)
+
+</td><td id=case-178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[Derinlik ve normal haritalarıyla etkileşimli 2,5D sahne oluşturma][g]<br>[@yixiang6688](usecases/178.md)
+
+</td></tr>
+<tr><td id=case-177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[Washington Square Kemeri’ni beş derinlik katmanıyla yeniden aydınlatma][g]<br>[@koraykv](usecases/177.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Çizimin katmanlarını WebGL ile canlandırma][g]<br>[@kumi0708](usecases/173.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[KomaRig ile tek çizimden etkileşimli avatar oluşturma][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[DeepSeek balinasını etkileşimli bir Live2D karakterine dönüştürme][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[47 parçaya ayrılan karakterde yüz takibi][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]<br>[Etkileşimli Advent takvimi oluşturma][g]<br>[@fofrAI](usecases/116.md)
+
+</td></tr>
+<tr><td id=case-113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]<br>[Antigravity'de web sayfasını yinelemeli geliştirme][g]<br>[@thtbee&#95;](usecases/113.md)
+
+</td><td id=case-112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]<br>[Düz görselden etkileşimli iç mekân oluşturma][g]<br>[@Angaisb&#95;](usecases/112.md)
+
+</td><td id=case-109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]<br>[Hamur işi illüstrasyonunu etkileşimli web sayfasına dönüştürme][g]<br>[@viktoroddy](usecases/109.md)
+
+</td></tr>
+<tr><td id=case-106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>][g]<br>[Üretilen web sayfası konseptini aracıyla uygulama][g]<br>[@Voxyz&#95;ai](usecases/106.md)
+
+</td><td id=case-104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[Üretilen panoramayı tarayıcıda görüntüleme][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[Üretilen haritalarla gerçek zamanlı yeniden aydınlatma][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td></tr>
+<tr><td id=case-99>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]<br>[Three.js ile tarayıcı sahnesini canlandırma][g]<br>[@SnooptyX](usecases/99.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Üretilen varlıkları yalın HTML ve JavaScript ile rigleme][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-97>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[On iki etkileşimli web sahnesi oluşturma][g]<br>[@boringmarketer](usecases/97.md)
+
+</td></tr>
+<tr><td id=case-95>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]<br>[Tarayıcı konseptinden etkileşimli site oluşturma][g]<br>[@Layton&#95;Gott](usecases/95.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[Referans görselden saydam sprite aracı oluşturma][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td id=case-87>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[Tek görsellik sahneyi tarayıcıda yeniden aydınlatma][g]<br>[@xikhar](usecases/87.md)
+
+</td></tr>
+<tr><td id=case-23>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]<br>[Tokyo caz barını dört haritayla yeniden aydınlatma][g]<br>[@m4lkxx](usecases/23.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -299,7 +1587,7 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 
 ### 🎮 Oyun geliştirme
 
-[Sprite ve sprite sayfaları](#game-sprites) (61) · [Oynanabilir oyunlar](#game-playable) (53) · [Sahneler ve diğer oyun varlıkları](#game-scenes) (52)
+[Sprite ve sprite sayfaları](#game-sprites) (64) · [Oynanabilir oyunlar](#game-playable) (58) · [Sahneler ve diğer oyun varlıkları](#game-scenes) (54)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="Topluluktan oyunlar (28 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Topluluktan oyunlar (28 sn)</a></sub></td></tr>
@@ -310,27 +1598,284 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Sprite ve sprite sayfaları
 
 <table><tbody valign=top>
-<tr><td id=case-1433 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Deniz altı mağaza kiti</a><a href=usecases/nb3-1433.md>+</a></td><td id=case-1434 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276><br>Silahlar ve portreler</a><a href=usecases/nb3-1434.md>+</a></td><td id=case-1438 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyun Gezegeni böcekleri</a><a href=usecases/nb3-1438.md>+</a></td></tr>
-<tr><td id=case-1450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki açıdan T. rex</a><a href=usecases/nb3-1450.md>+</a></td><td id=case-1452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Darbe ana kareleri</a><a href=usecases/nb3-1452.md>+</a></td><td id=case-1455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Zeus görsellerini onarma</a><a href=usecases/nb3-1455.md>+</a></td></tr>
-<tr><td id=case-1456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üçlü eşleme parçaları</a><a href=usecases/nb3-1456.md>+</a></td><td id=case-1457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı piksel arşivi</a><a href=usecases/nb3-1457.md>+</a></td><td id=case-1459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli piksel avatar</a><a href=usecases/nb3-1459.md>+</a></td></tr>
-<tr><td id=case-1461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276><br>Savaş ızgarası</a><a href=usecases/nb3-1461.md>+</a></td><td id=case-1348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276><br>Godot el hareketi</a><a href=usecases/nb3-1348.md>+</a></td><td id=case-1349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276><br>Bloomless portreleri</a><a href=usecases/nb3-1349.md>+</a></td></tr>
-<tr><td id=case-1351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kılıç ustası kareleri</a><a href=usecases/nb3-1351.md>+</a></td><td id=case-1352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Birlik hareket kareleri</a><a href=usecases/nb3-1352.md>+</a></td><td id=case-1355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tahta oyunu gemileri</a><a href=usecases/nb3-1355.md>+</a></td></tr>
-<tr><td id=case-1224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Otomatik uçurum karoları</a><a href=usecases/nb3-1224.md>+</a></td><td id=case-1225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276><br>Piksel ızgarası düzeltme</a><a href=usecases/nb3-1225.md>+</a></td><td id=case-1227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276><br>Sekiz açı</a><a href=usecases/nb3-1227.md>+</a></td></tr>
-<tr><td id=case-1238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276><br>Richa pozları</a><a href=usecases/nb3-1238.md>+</a></td><td id=case-1117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört açılı piksel figürler</a><a href=usecases/nb3-1117.md>+</a></td><td id=case-1126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprite yenileme</a><a href=usecases/nb3-1126.md>+</a></td></tr>
-<tr><td id=case-1095><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Siberpunk karakter için sekiz karelik yürüyüş</a><a href=usecases/nb3-1095.md>+</a></td><td id=case-1000><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276><br>Arkadan yürüyüş</a><a href=usecases/nb3-1000.md>+</a></td><td id=case-1001><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276><br>Poz aktarımı</a><a href=usecases/nb3-1001.md>+</a></td></tr>
-<tr><td id=case-1002><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8 karede boyut</a><a href=usecases/nb3-1002.md>+</a></td><td id=case-1003><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprite yenileme</a><a href=usecases/nb3-1003.md>+</a></td><td id=case-879><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz yönlü sprite</a><a href=usecases/nb3-879.md>+</a></td></tr>
-<tr><td id=case-880><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Koşu hataları</a><a href=usecases/nb3-880.md>+</a></td><td id=case-881><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PolySprite hizalaması</a><a href=usecases/nb3-881.md>+</a></td><td id=case-882><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakter hareketi</a><a href=usecases/nb3-882.md>+</a></td></tr>
-<tr><td id=case-883><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276><br>Piksel portreler</a><a href=usecases/nb3-883.md>+</a></td><td id=case-700><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276><br>NPC sprite serileri</a><a href=usecases/nb3-700.md>+</a></td><td id=case-536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprite ayaklarını hizalayıp alfa kenarlarını temizleme</a><a href=usecases/536.md>+</a></td></tr>
-<tr><td id=case-537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3&#x27;ü oyun sprite&#x27;larıyla deneme</a><a href=usecases/537.md>+</a></td><td id=case-653><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276><br>Dört iskelet pozu kılavuzundan sprite üretme</a><a href=usecases/653.md>+</a></td><td id=case-646><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fransız buldogunu bayram temalı sprite&#x27;larla canlandırma</a><a href=usecases/646.md>+</a></td></tr>
-<tr><td id=case-645><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gemini sprite&#x27;larıyla animasyon karelerini sınama</a><a href=usecases/645.md>+</a></td><td id=case-598><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel pagodası için döngülü glitch animasyonu yapma</a><a href=usecases/598.md>+</a></td><td id=case-541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Durağan sprite sayfalarından evrim animasyonu oluşturma</a><a href=usecases/541.md>+</a></td></tr>
-<tr><td id=case-539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>20 karelik piksel animasyonunda hizalamayı sınama</a><a href=usecases/539.md>+</a></td><td id=case-538><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>16 sprite karesini sesle eşzamanlama</a><a href=usecases/538.md>+</a></td><td id=case-514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dokuz karelik sprite sayfasını spektrogramla eşleştirin</a><a href=usecases/514.md>+</a></td></tr>
-<tr><td id=case-512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel çizimi koşu animasyonunun görünümünü değiştirin</a><a href=usecases/512.md>+</a></td><td id=case-341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görsel sprite’ını özel araçla canlandırma</a><a href=usecases/341.md>+</a></td><td id=case-315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276><br>Üretilen görseli temiz piksel ızgarasına dönüştürme</a><a href=usecases/315.md>+</a></td></tr>
-<tr><td id=case-313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen oyun sprite’larından ses efektlerini çözme</a><a href=usecases/313.md>+</a></td><td id=case-298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen piksel çizimleri Aseprite’ta döndürme</a><a href=usecases/298.md>+</a></td><td id=case-261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sprite sayfası ve kodlanmış sesi birlikte üretme</a><a href=usecases/261.md>+</a></td></tr>
-<tr><td id=case-234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276><br>Oyunlar için piksel çizim varlıkları</a><a href=usecases/234.md>+</a></td><td id=case-192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Izgaraya hizalı piksel çizimleri ve normal haritaları üretme</a><a href=usecases/192.md>+</a></td><td id=case-191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276><br>Neon ile geliştirilecek oyun için görseller üretme</a><a href=usecases/191.md>+</a></td></tr>
-<tr><td id=case-186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel çizimini katmanlarla oluşturup ızgaraya hizalama</a><a href=usecases/186.md>+</a></td><td id=case-184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276><br>Piksel animasyonunu tek seferde üretme</a><a href=usecases/184.md>+</a></td><td id=case-183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek istemle beş karakter için hareket dizileri üretme</a><a href=usecases/183.md>+</a></td></tr>
-<tr><td id=case-153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276><br>Piksel sanatını aynı referans ızgarasıyla test etme</a><a href=usecases/153.md>+</a></td><td id=case-149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276><br>Aynı neon piksel sanatı görevini karşılaştırma</a><a href=usecases/149.md>+</a></td><td id=case-108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Herkese açık oyun görseli deneyleri arşivini inceleme</a><a href=usecases/108.md>+</a></td></tr>
-<tr><td id=case-107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel sanatını, animasyon karelerini ve üç görünüşü deneme</a><a href=usecases/107.md>+</a></td><td id=case-102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276><br>Izgarayı voksel modelleriyle doldurma</a><a href=usecases/102.md>+</a></td><td id=case-89><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İskelet rig&#x27;i üzerine piksel kedi çizme</a><a href=usecases/89.md>+</a></td></tr>
-<tr><td id=case-88><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Referans görselden saydam sprite aracı oluşturma</a><a href=usecases/88.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1561 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27910679aa.gif width=276>][g]<br>[Tek sayfada sekiz yön][g]<br>[@Cayden970207](usecases/nb3-1561.md)
+
+</td><td id=case-1562 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[Nian’a karşı silahşor][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
+
+</td><td id=case-1651 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[Korsan gemisinin farklı açıları][g]<br>[@realBreezyBee](usecases/nb3-1651.md)
+
+</td></tr>
+<tr><td id=case-1433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276>][g]<br>[Deniz altı mağaza kiti][g]<br>[@ulgerang](usecases/nb3-1433.md)
+
+</td><td id=case-1434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276>][g]<br>[Silahlar ve portreler][g]<br>[@Filojoan](usecases/nb3-1434.md)
+
+</td><td id=case-1438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276>][g]<br>[Oyun Gezegeni böcekleri][g]<br>[@keremkilic5-eng](usecases/nb3-1438.md)
+
+</td></tr>
+<tr><td id=case-1450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276>][g]<br>[İki açıdan T. rex][g]<br>[@theaivice](usecases/nb3-1450.md)
+
+</td><td id=case-1452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276>][g]<br>[Darbe ana kareleri][g]<br>[@kevin&#95;t&#95;ngo](usecases/nb3-1452.md)
+
+</td><td id=case-1455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276>][g]<br>[Zeus görsellerini onarma][g]<br>[@egormerkushev](usecases/nb3-1455.md)
+
+</td></tr>
+<tr><td id=case-1456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276>][g]<br>[Üçlü eşleme parçaları][g]<br>[@anvik&#95;design](usecases/nb3-1456.md)
+
+</td><td id=case-1457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276>][g]<br>[Katmanlı piksel arşivi][g]<br>[@oliviermichon](usecases/nb3-1457.md)
+
+</td><td id=case-1459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276>][g]<br>[Hareketli piksel avatar][g]<br>[@lucianlamp](usecases/nb3-1459.md)
+
+</td></tr>
+<tr><td id=case-1461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276>][g]<br>[Savaş ızgarası][g]<br>[@Inugami&#95;jyun](usecases/nb3-1461.md)
+
+</td><td id=case-1348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276>][g]<br>[Godot el hareketi][g]<br>[@mr&#95;mods&#95;yg](usecases/nb3-1348.md)
+
+</td><td id=case-1349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276>][g]<br>[Bloomless portreleri][g]<br>[@masiegames](usecases/nb3-1349.md)
+
+</td></tr>
+<tr><td id=case-1351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276>][g]<br>[Kılıç ustası kareleri][g]<br>[@TanLuAI](usecases/nb3-1351.md)
+
+</td><td id=case-1352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276>][g]<br>[Birlik hareket kareleri][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1352.md)
+
+</td><td id=case-1355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276>][g]<br>[Tahta oyunu gemileri][g]<br>[@calvincbzhang](usecases/nb3-1355.md)
+
+</td></tr>
+<tr><td id=case-1224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276>][g]<br>[Otomatik uçurum karoları][g]<br>[@Cayden970207](usecases/nb3-1224.md)
+
+</td><td id=case-1225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276>][g]<br>[Piksel ızgarası düzeltme][g]<br>[@the0ryu](usecases/nb3-1225.md)
+
+</td><td id=case-1227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276>][g]<br>[Sekiz açı][g]<br>[@Garyumaru](usecases/nb3-1227.md)
+
+</td></tr>
+<tr><td id=case-1238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276>][g]<br>[Richa pozları][g]<br>[@Qualityinfo](usecases/nb3-1238.md)
+
+</td><td id=case-1117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276>][g]<br>[Dört açılı piksel figürler][g]<br>[@evanpunk2077](usecases/nb3-1117.md)
+
+</td><td id=case-1126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276>][g]<br>[Sprite yenileme][g]<br>[@egormerkushev](usecases/nb3-1126.md)
+
+</td></tr>
+<tr><td id=case-1095>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276>][g]<br>[Siberpunk karakter için sekiz karelik yürüyüş][g]<br>[@cayden970207](usecases/nb3-1095.md)
+
+</td><td id=case-1000>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276>][g]<br>[Arkadan yürüyüş][g]<br>[@CmUWe6Ayha7pSC0](usecases/nb3-1000.md)
+
+</td><td id=case-1001>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276>][g]<br>[Poz aktarımı][g]<br>[@gt&#95;eros](usecases/nb3-1001.md)
+
+</td></tr>
+<tr><td id=case-1002>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276>][g]<br>[8 karede boyut][g]<br>[@VexSta7](usecases/nb3-1002.md)
+
+</td><td id=case-1003>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276>][g]<br>[Sprite yenileme][g]<br>[@seledka&#95;vodka](usecases/nb3-1003.md)
+
+</td><td id=case-879>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276>][g]<br>[Sekiz yönlü sprite][g]<br>[@Cayden970207](usecases/nb3-879.md)
+
+</td></tr>
+<tr><td id=case-880>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276>][g]<br>[Koşu hataları][g]<br>[@boldbug&#95;dev](usecases/nb3-880.md)
+
+</td><td id=case-881>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276>][g]<br>[PolySprite hizalaması][g]<br>[@VexSta7](usecases/nb3-881.md)
+
+</td><td id=case-882>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276>][g]<br>[Karakter hareketi][g]<br>[@kabakabakaba](usecases/nb3-882.md)
+
+</td></tr>
+<tr><td id=case-883>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276>][g]<br>[Piksel portreler][g]<br>[@dannywayli](usecases/nb3-883.md)
+
+</td><td id=case-700>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276>][g]<br>[NPC sprite serileri][g]<br>[@Cayden970207](usecases/nb3-700.md)
+
+</td><td id=case-536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276>][g]<br>[Sprite ayaklarını hizalayıp alfa kenarlarını temizleme][g]<br>[@kajianAI](usecases/536.md)
+
+</td></tr>
+<tr><td id=case-537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276>][g]<br>[Nano Banana 3'ü oyun sprite'larıyla deneme][g]<br>[@JackWoth98](usecases/537.md)
+
+</td><td id=case-653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276>][g]<br>[Dört iskelet pozu kılavuzundan sprite üretme][g]<br>[@akakuma0219](usecases/653.md)
+
+</td><td id=case-646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276>][g]<br>[Fransız buldogunu bayram temalı sprite'larla canlandırma][g]<br>[@guillaumesimon](usecases/646.md)
+
+</td></tr>
+<tr><td id=case-645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276>][g]<br>[Gemini sprite'larıyla animasyon karelerini sınama][g]<br>[@YOUKANSOSIKI](usecases/645.md)
+
+</td><td id=case-598>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276>][g]<br>[Piksel pagodası için döngülü glitch animasyonu yapma][g]<br>[@richellie27](usecases/598.md)
+
+</td><td id=case-541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276>][g]<br>[Durağan sprite sayfalarından evrim animasyonu oluşturma][g]<br>[@pure&#95;chartist](usecases/541.md)
+
+</td></tr>
+<tr><td id=case-539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276>][g]<br>[20 karelik piksel animasyonunda hizalamayı sınama][g]<br>[@ogdouble&#95;d](usecases/539.md)
+
+</td><td id=case-538>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276>][g]<br>[16 sprite karesini sesle eşzamanlama][g]<br>[@rikard&#95;io](usecases/538.md)
+
+</td><td id=case-514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276>][g]<br>[Dokuz karelik sprite sayfasını spektrogramla eşleştirin][g]<br>[@tetumemo](usecases/514.md)
+
+</td></tr>
+<tr><td id=case-512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276>][g]<br>[Piksel çizimi koşu animasyonunun görünümünü değiştirin][g]<br>[@GrilliotTodd](usecases/512.md)
+
+</td><td id=case-341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276>][g]<br>[Görsel sprite’ını özel araçla canlandırma][g]<br>[@BrentLynch](usecases/341.md)
+
+</td><td id=case-315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276>][g]<br>[Üretilen görseli temiz piksel ızgarasına dönüştürme][g]<br>[@gamebert0](usecases/315.md)
+
+</td></tr>
+<tr><td id=case-313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276>][g]<br>[Üretilen oyun sprite’larından ses efektlerini çözme][g]<br>[@alexmichael](usecases/313.md)
+
+</td><td id=case-298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276>][g]<br>[Üretilen piksel çizimleri Aseprite’ta döndürme][g]<br>[@artlantiko](usecases/298.md)
+
+</td><td id=case-261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276>][g]<br>[Sprite sayfası ve kodlanmış sesi birlikte üretme][g]<br>[@fofrAI](usecases/261.md)
+
+</td></tr>
+<tr><td id=case-234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276>][g]<br>[Oyunlar için piksel çizim varlıkları][g]<br>[@aramh4ck](usecases/234.md)
+
+</td><td id=case-192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[Izgaraya hizalı piksel çizimleri ve normal haritaları üretme][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td id=case-191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276>][g]<br>[Neon ile geliştirilecek oyun için görseller üretme][g]<br>[@LyalinDotCom](usecases/191.md)
+
+</td></tr>
+<tr><td id=case-186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276>][g]<br>[Piksel çizimini katmanlarla oluşturup ızgaraya hizalama][g]<br>[@aiiii498](usecases/186.md)
+
+</td><td id=case-184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276>][g]<br>[Piksel animasyonunu tek seferde üretme][g]<br>[@MozeTech](usecases/184.md)
+
+</td><td id=case-183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276>][g]<br>[Tek istemle beş karakter için hareket dizileri üretme][g]<br>[@solotop999](usecases/183.md)
+
+</td></tr>
+<tr><td id=case-153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276>][g]<br>[Piksel sanatını aynı referans ızgarasıyla test etme][g]<br>[@Angaisb&#95;](usecases/153.md)
+
+</td><td id=case-149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276>][g]<br>[Aynı neon piksel sanatı görevini karşılaştırma][g]<br>[@blueemi99](usecases/149.md)
+
+</td><td id=case-108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276>][g]<br>[Herkese açık oyun görseli deneyleri arşivini inceleme][g]<br>[@photonstorm](usecases/108.md)
+
+</td></tr>
+<tr><td id=case-107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276>][g]<br>[Piksel sanatını, animasyon karelerini ve üç görünüşü deneme][g]<br>[@nayuengin](usecases/107.md)
+
+</td><td id=case-102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276>][g]<br>[Izgarayı voksel modelleriyle doldurma][g]<br>[@Angaisb&#95;](usecases/102.md)
+
+</td><td id=case-89>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]<br>[İskelet rig'i üzerine piksel kedi çizme][g]<br>[@gtanczyk](usecases/89.md)
+
+</td></tr>
+<tr><td id=case-88>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[Referans görselden saydam sprite aracı oluşturma][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -338,24 +1883,258 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Oynanabilir oyunlar
 
 <table><tbody valign=top>
-<tr><td id=case-1435 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276><br>Gizli güneşin öyküsü</a><a href=usecases/nb3-1435.md>+</a></td><td id=case-1436 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276><br>Unity’de lahana kurtarma</a><a href=usecases/nb3-1436.md>+</a></td><td id=case-1451 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fener bekçileri</a><a href=usecases/nb3-1451.md>+</a></td></tr>
-<tr><td id=case-1453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>360° gökyüzünde kızak</a><a href=usecases/nb3-1453.md>+</a></td><td id=case-1460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gezilebilir piksel kasabası</a><a href=usecases/nb3-1460.md>+</a></td><td id=case-1335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276><br>Depoda Noel bulmacaları</a><a href=usecases/nb3-1335.md>+</a></td></tr>
-<tr><td id=case-1353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gezilebilir piksel ofis</a><a href=usecases/nb3-1353.md>+</a></td><td id=case-1228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Robot sıçrama testi</a><a href=usecases/nb3-1228.md>+</a></td><td id=case-1229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Elle yönetilen gölgeler</a><a href=usecases/nb3-1229.md>+</a></td></tr>
-<tr><td id=case-1230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Koridor</a><a href=usecases/nb3-1230.md>+</a></td><td id=case-1231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ukiyo-e gezisi</a><a href=usecases/nb3-1231.md>+</a></td><td id=case-1232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Havada stil değişimi</a><a href=usecases/nb3-1232.md>+</a></td></tr>
-<tr><td id=case-1233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Shiba yürüyüşü</a><a href=usecases/nb3-1233.md>+</a></td><td id=case-1234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Neon Order haritaları</a><a href=usecases/nb3-1234.md>+</a></td><td id=case-1239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276><br>Handaki ifadeler</a><a href=usecases/nb3-1239.md>+</a></td></tr>
-<tr><td id=case-1119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki ekranda MIU</a><a href=usecases/nb3-1119.md>+</a></td><td id=case-1120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yandan kaydırmalı oyun üretici</a><a href=usecases/nb3-1120.md>+</a></td><td id=case-1121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kalkülüs görsel romanı</a><a href=usecases/nb3-1121.md>+</a></td></tr>
-<tr><td id=case-1122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pelikan arenası</a><a href=usecases/nb3-1122.md>+</a></td><td id=case-1125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çok platformlu 2D oyun</a><a href=usecases/nb3-1125.md>+</a></td><td id=case-1096><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276><br>And Dağları üzerinde kâğıt uçak</a><a href=usecases/nb3-1096.md>+</a></td></tr>
-<tr><td id=case-996><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oynanabilir harita</a><a href=usecases/nb3-996.md>+</a></td><td id=case-997><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yandan dövüş</a><a href=usecases/nb3-997.md>+</a></td><td id=case-884><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>360° keşif oyunu</a><a href=usecases/nb3-884.md>+</a></td></tr>
-<tr><td id=case-885><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276><br>Boyama oyunu</a><a href=usecases/nb3-885.md>+</a></td><td id=case-886><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gizli nesneler</a><a href=usecases/nb3-886.md>+</a></td><td id=case-813><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kyoto sokakları</a><a href=usecases/nb3-813.md>+</a></td></tr>
-<tr><td id=case-696><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı katmanlı oyun</a><a href=usecases/nb3-696.md>+</a></td><td id=case-740><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı dikey oyun</a><a href=usecases/nb3-740.md>+</a></td><td id=case-799><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çiftlik oyunu</a><a href=usecases/nb3-799.md>+</a></td></tr>
-<tr><td id=case-647><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik katmanlarından yandan kaydırmalı oyun yapma</a><a href=usecases/647.md>+</a></td><td id=case-615><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilmiş sahneyi 3B varlıklara dönüştürme</a><a href=usecases/615.md>+</a></td><td id=case-614><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarayıcı strateji oyunu için yedi oynanabilir bölüm oluşturma</a><a href=usecases/614.md>+</a></td></tr>
-<tr><td id=case-545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle 2B RPG yapma</a><a href=usecases/545.md>+</a></td><td id=case-544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen sahnelerden tıkla-ilerle macera oyunu yapma</a><a href=usecases/544.md>+</a></td><td id=case-543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çalışma masasını oynanabilir mini golf sahasına dönüştürme</a><a href=usecases/543.md>+</a></td></tr>
-<tr><td id=case-534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flow ile piksel tarzında aksiyon oyunu yapma</a><a href=usecases/534.md>+</a></td><td id=case-533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle hastanede geçen bir arcade oyunu yapma</a><a href=usecases/533.md>+</a></td><td id=case-513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakter sprite sayfasıyla bir mini oyun yapın</a><a href=usecases/513.md>+</a></td></tr>
-<tr><td id=case-503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görsellerden piksel arena oyunu oluşturma</a><a href=usecases/503.md>+</a></td><td id=case-410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle 2,5B metroidvania prototipi yapma</a><a href=usecases/410.md>+</a></td><td id=case-408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On üç görselle oynanabilir kaykay oyunu yapma</a><a href=usecases/408.md>+</a></td></tr>
-<tr><td id=case-349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel çizimleriyle Paris’te geçen yandan kaydırmalı oyun prototipi</a><a href=usecases/349.md>+</a></td><td id=case-338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek konsept görselinden tarayıcı RPG’si yapma</a><a href=usecases/338.md>+</a></td><td id=case-331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen dünya görselini oynanabilir oyuna dönüştürme</a><a href=usecases/331.md>+</a></td></tr>
-<tr><td id=case-326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Retro çöl gerçek zamanlı strateji oyunu prototipi</a><a href=usecases/326.md>+</a></td><td id=case-295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oynanabilir samuray boss savaşı yapma</a><a href=usecases/295.md>+</a></td><td id=case-277><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spawn ve Nano Banana ile bağımsız oyun yapma</a><a href=usecases/277.md>+</a></td></tr>
-<tr><td id=case-270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sahne çizimini oynanabilir 3B prototipe dönüştürme</a><a href=usecases/270.md>+</a></td><td id=case-227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antigravity’de oynanabilir oyun prototipi yapma</a><a href=usecases/227.md>+</a></td><td id=case-182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görsellerle tarayıcıda oynanabilen zindan oyunu yapma</a><a href=usecases/182.md>+</a></td></tr>
-<tr><td id=case-105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276><br>Cyber Steel oyun prototipini oluşturma</a><a href=usecases/105.md>+</a></td><td id=case-90><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek resimden oynanabilir oyun prototipi oluşturma</a><a href=usecases/90.md>+</a></td><td></td></tr>
+<tr><td id=case-1565 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>][g]<br>[Demokrasi temalı fark bulma][g]<br>[@mattsue1003](usecases/nb3-1565.md)
+
+</td><td id=case-1566 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e1912b7244.jpg width=276>][g]<br>[Yunan adasında dört balon][g]<br>[@detherionx](usecases/nb3-1566.md)
+
+</td><td id=case-1567 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>][g]<br>[Volkan arenasında düello][g]<br>[@Py14aK](usecases/nb3-1567.md)
+
+</td></tr>
+<tr><td id=case-1592>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[Retro mobil oyun][g]<br>[@geniusendy](usecases/nb3-1592.md)
+
+</td><td id=case-1615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[Godot’ta PlopTown][g]<br>[@indrazm](usecases/nb3-1615.md)
+
+</td><td id=case-1435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276>][g]<br>[Gizli güneşin öyküsü][g]<br>[@anpesetskaya](usecases/nb3-1435.md)
+
+</td></tr>
+<tr><td id=case-1436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>][g]<br>[Unity’de lahana kurtarma][g]<br>[@mariadatlova8-glitch](usecases/nb3-1436.md)
+
+</td><td id=case-1451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]<br>[Fener bekçileri][g]<br>[@zyinghai](usecases/nb3-1451.md)
+
+</td><td id=case-1453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]<br>[360° gökyüzünde kızak][g]<br>[@Atlas3DAI](usecases/nb3-1453.md)
+
+</td></tr>
+<tr><td id=case-1460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]<br>[Gezilebilir piksel kasabası][g]<br>[@That1AiGuy](usecases/nb3-1460.md)
+
+</td><td id=case-1335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276>][g]<br>[Depoda Noel bulmacaları][g]<br>[@CharlyCastrejon](usecases/nb3-1335.md)
+
+</td><td id=case-1353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]<br>[Gezilebilir piksel ofis][g]<br>[@evanpunk2077](usecases/nb3-1353.md)
+
+</td></tr>
+<tr><td id=case-1228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]<br>[Robot sıçrama testi][g]<br>[@lnbnghng1827351](usecases/nb3-1228.md)
+
+</td><td id=case-1229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]<br>[Elle yönetilen gölgeler][g]<br>[@soloplayer&#95;lee](usecases/nb3-1229.md)
+
+</td><td id=case-1230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]<br>[Koridor][g]<br>[@joeychilson](usecases/nb3-1230.md)
+
+</td></tr>
+<tr><td id=case-1231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]<br>[Ukiyo-e gezisi][g]<br>[@ohmygameai](usecases/nb3-1231.md)
+
+</td><td id=case-1232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]<br>[Havada stil değişimi][g]<br>[@sunset&#95;evm](usecases/nb3-1232.md)
+
+</td><td id=case-1233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]<br>[Shiba yürüyüşü][g]<br>[@NotInYourFeed](usecases/nb3-1233.md)
+
+</td></tr>
+<tr><td id=case-1234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]<br>[Neon Order haritaları][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1234.md)
+
+</td><td id=case-1239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276>][g]<br>[Handaki ifadeler][g]<br>[@byronzen](usecases/nb3-1239.md)
+
+</td><td id=case-1119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]<br>[İki ekranda MIU][g]<br>[@Delroy715](usecases/nb3-1119.md)
+
+</td></tr>
+<tr><td id=case-1120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]<br>[Yandan kaydırmalı oyun üretici][g]<br>[@KenTheRogers](usecases/nb3-1120.md)
+
+</td><td id=case-1121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]<br>[Kalkülüs görsel romanı][g]<br>[@AlexTanbz](usecases/nb3-1121.md)
+
+</td><td id=case-1122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]<br>[Pelikan arenası][g]<br>[@zhkepq](usecases/nb3-1122.md)
+
+</td></tr>
+<tr><td id=case-1125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]<br>[Çok platformlu 2D oyun][g]<br>[@Pumpnasterr](usecases/nb3-1125.md)
+
+</td><td id=case-1096>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276>][g]<br>[And Dağları üzerinde kâğıt uçak][g]<br>[@dbanegasl](usecases/nb3-1096.md)
+
+</td><td id=case-996>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]<br>[Oynanabilir harita][g]<br>[@lucianlamp](usecases/nb3-996.md)
+
+</td></tr>
+<tr><td id=case-997>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]<br>[Yandan dövüş][g]<br>[@aiiii498](usecases/nb3-997.md)
+
+</td><td id=case-884>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]<br>[360° keşif oyunu][g]<br>[@soyukke&#95;game](usecases/nb3-884.md)
+
+</td><td id=case-885>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276>][g]<br>[Boyama oyunu][g]<br>[@antonyaigc](usecases/nb3-885.md)
+
+</td></tr>
+<tr><td id=case-886>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]<br>[Gizli nesneler][g]<br>[@aollivier82](usecases/nb3-886.md)
+
+</td><td id=case-813>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]<br>[Kyoto sokakları][g]<br>[@adayer&#95;](usecases/nb3-813.md)
+
+</td><td id=case-696>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]<br>[Altı katmanlı oyun][g]<br>[@UT&#95;Codex](usecases/nb3-696.md)
+
+</td></tr>
+<tr><td id=case-740>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]<br>[Altı dikey oyun][g]<br>[@rckprtr](usecases/nb3-740.md)
+
+</td><td id=case-799>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]<br>[Çiftlik oyunu][g]<br>[@0xBakeer](usecases/nb3-799.md)
+
+</td><td id=case-647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]<br>[Derinlik katmanlarından yandan kaydırmalı oyun yapma][g]<br>[@xiangjun666&#95;](usecases/647.md)
+
+</td></tr>
+<tr><td id=case-615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]<br>[Üretilmiş sahneyi 3B varlıklara dönüştürme][g]<br>[@kevin&#95;t&#95;ngo](usecases/615.md)
+
+</td><td id=case-614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]<br>[Tarayıcı strateji oyunu için yedi oynanabilir bölüm oluşturma][g]<br>[@bofindsdaily](usecases/614.md)
+
+</td><td id=case-545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]<br>[Üretilen görsellerle 2B RPG yapma][g]<br>[@21stSellout](usecases/545.md)
+
+</td></tr>
+<tr><td id=case-544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]<br>[Üretilen sahnelerden tıkla-ilerle macera oyunu yapma][g]<br>[@dangeislerjr](usecases/544.md)
+
+</td><td id=case-543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]<br>[Çalışma masasını oynanabilir mini golf sahasına dönüştürme][g]<br>[@ishuagra02](usecases/543.md)
+
+</td><td id=case-534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]<br>[Google Flow ile piksel tarzında aksiyon oyunu yapma][g]<br>[@arito&#95;si](usecases/534.md)
+
+</td></tr>
+<tr><td id=case-533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]<br>[Üretilen görsellerle hastanede geçen bir arcade oyunu yapma][g]<br>[@luccacerf](usecases/533.md)
+
+</td><td id=case-513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]<br>[Karakter sprite sayfasıyla bir mini oyun yapın][g]<br>[@That1AiGuy](usecases/513.md)
+
+</td><td id=case-503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]<br>[Görsellerden piksel arena oyunu oluşturma][g]<br>[@kevin&#95;t&#95;ngo](usecases/503.md)
+
+</td></tr>
+<tr><td id=case-410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]<br>[Üretilen görsellerle 2,5B metroidvania prototipi yapma][g]<br>[@OmniStormGaming](usecases/410.md)
+
+</td><td id=case-408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]<br>[On üç görselle oynanabilir kaykay oyunu yapma][g]<br>[@scottcents](usecases/408.md)
+
+</td><td id=case-349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]<br>[Piksel çizimleriyle Paris’te geçen yandan kaydırmalı oyun prototipi][g]<br>[@rnaud](usecases/349.md)
+
+</td></tr>
+<tr><td id=case-338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]<br>[Tek konsept görselinden tarayıcı RPG’si yapma][g]<br>[@NotInYourFeed](usecases/338.md)
+
+</td><td id=case-331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]<br>[Üretilen dünya görselini oynanabilir oyuna dönüştürme][g]<br>[@Aygramm&#95;](usecases/331.md)
+
+</td><td id=case-326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]<br>[Retro çöl gerçek zamanlı strateji oyunu prototipi][g]<br>[@akartit](usecases/326.md)
+
+</td></tr>
+<tr><td id=case-295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]<br>[Oynanabilir samuray boss savaşı yapma][g]<br>[@21stSellout](usecases/295.md)
+
+</td><td id=case-277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]<br>[Spawn ve Nano Banana ile bağımsız oyun yapma][g]<br>[@Pumpnasterr](usecases/277.md)
+
+</td><td id=case-270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]<br>[Sahne çizimini oynanabilir 3B prototipe dönüştürme][g]<br>[@&#95;yatharthg](usecases/270.md)
+
+</td></tr>
+<tr><td id=case-227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]<br>[Antigravity’de oynanabilir oyun prototipi yapma][g]<br>[@ai&#95;for&#95;success](usecases/227.md)
+
+</td><td id=case-182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Üretilen görsellerle tarayıcıda oynanabilen zindan oyunu yapma][g]<br>[@akokoi1](usecases/182.md)
+
+</td><td id=case-105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>][g]<br>[Cyber Steel oyun prototipini oluşturma][g]<br>[@LyalinDotCom](usecases/105.md)
+
+</td></tr>
+<tr><td id=case-90>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]<br>[Tek resimden oynanabilir oyun prototipi oluşturma][g]<br>[@henrik&#95;gombos](usecases/90.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -363,24 +2142,240 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Sahneler ve diğer oyun varlıkları
 
 <table><tbody valign=top>
-<tr><td id=case-1437 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276><br>Dokuz parçalı izometrik sokak</a><a href=usecases/nb3-1437.md>+</a></td><td id=case-1454 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276><br>Dalış simülasyonu taslağı</a><a href=usecases/nb3-1454.md>+</a></td><td id=case-1458 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kart oyunu açılışı</a><a href=usecases/nb3-1458.md>+</a></td></tr>
-<tr><td id=case-1462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel sokağı netleştirme</a><a href=usecases/nb3-1462.md>+</a></td><td id=case-1350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört düzlemde tilki yolu</a><a href=usecases/nb3-1350.md>+</a></td><td id=case-1354><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyun arayüzü ve dokular</a><a href=usecases/nb3-1354.md>+</a></td></tr>
-<tr><td id=case-1226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel plak barı</a><a href=usecases/nb3-1226.md>+</a></td><td id=case-1235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Korku mekânları</a><a href=usecases/nb3-1235.md>+</a></td><td id=case-1236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276><br>Gerçekçi referanslar</a><a href=usecases/nb3-1236.md>+</a></td></tr>
-<tr><td id=case-1237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276><br>Köyün üç hâli</a><a href=usecases/nb3-1237.md>+</a></td><td id=case-1240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276><br>Mum mührü</a><a href=usecases/nb3-1240.md>+</a></td><td id=case-1118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276><br>48 parçalı köy</a><a href=usecases/nb3-1118.md>+</a></td></tr>
-<tr><td id=case-1123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276><br>Dağ pisti</a><a href=usecases/nb3-1123.md>+</a></td><td id=case-1124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kâğıt sahne</a><a href=usecases/nb3-1124.md>+</a></td><td id=case-1177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört açıdan yarış arabası</a><a href=usecases/nb3-1177.md>+</a></td></tr>
-<tr><td id=case-1190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276><br>Kart pisti manzaraları</a><a href=usecases/nb3-1190.md>+</a></td><td id=case-1196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276><br>Kale arka planları</a><a href=usecases/nb3-1196.md>+</a></td><td id=case-1198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276><br>Oyun arayüzü yenileme</a><a href=usecases/nb3-1198.md>+</a></td></tr>
-<tr><td id=case-1099><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276><br>Embervale için sahneler ve portre</a><a href=usecases/nb3-1099.md>+</a></td><td id=case-998><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Piksel çarpışmaları</a><a href=usecases/nb3-998.md>+</a></td><td id=case-999><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fotoğrafta yürüyüş</a><a href=usecases/nb3-999.md>+</a></td></tr>
-<tr><td id=case-1004><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276><br>Lider portreleri</a><a href=usecases/nb3-1004.md>+</a></td><td id=case-1005><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276><br>Oyun taslağı</a><a href=usecases/nb3-1005.md>+</a></td><td id=case-1006><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276><br>Beyzbol görselleri</a><a href=usecases/nb3-1006.md>+</a></td></tr>
-<tr><td id=case-1007><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276><br>Metinden manzara</a><a href=usecases/nb3-1007.md>+</a></td><td id=case-887><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Savaş alanı derinliği</a><a href=usecases/nb3-887.md>+</a></td><td id=case-888><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Odada el feneri</a><a href=usecases/nb3-888.md>+</a></td></tr>
-<tr><td id=case-889><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sütun ardında ışık</a><a href=usecases/nb3-889.md>+</a></td><td id=case-890><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fantastik sprite’lar</a><a href=usecases/nb3-890.md>+</a></td><td id=case-891><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizimden 3B modele</a><a href=usecases/nb3-891.md>+</a></td></tr>
-<tr><td id=case-892><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276><br>Oyun için keçi</a><a href=usecases/nb3-892.md>+</a></td><td id=case-894><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı piksel sahnesi</a><a href=usecases/nb3-894.md>+</a></td><td id=case-754><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276><br>Piksel haritaları</a><a href=usecases/nb3-754.md>+</a></td></tr>
-<tr><td id=case-660><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animasyonlu NPC&#x27;leri oyun sahnesine ekleme</a><a href=usecases/660.md>+</a></td><td id=case-376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Godot gri kutu prototipini hizalı sahne katmanlarıyla değiştirme</a><a href=usecases/376.md>+</a></td><td id=case-720><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spine canavarı</a><a href=usecases/nb3-720.md>+</a></td></tr>
-<tr><td id=case-649><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizilen eklem işaretlerini Roblox pozlarına dönüştürme</a><a href=usecases/649.md>+</a></td><td id=case-540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276><br>Karakter referans sayfasını oyun varlıklarına dönüştürme</a><a href=usecases/540.md>+</a></td><td id=case-535><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Labirentin çözümünü oyun haritasına çizme</a><a href=usecases/535.md>+</a></td></tr>
-<tr><td id=case-464><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prosedürel çitleri ve çimleri render etme</a><a href=usecases/464.md>+</a></td><td id=case-395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276><br>Tıkla-ilerle macera oyunu arka planı</a><a href=usecases/395.md>+</a></td><td id=case-352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276><br>Oyun ekranını altı katmana ayırma</a><a href=usecases/352.md>+</a></td></tr>
-<tr><td id=case-333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Konsept çiziminden gezilebilir lagün yapma</a><a href=usecases/333.md>+</a></td><td id=case-296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek illüstrasyonu katmanlı oyun sahnesine dönüştürme</a><a href=usecases/296.md>+</a></td><td id=case-288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276><br>Oyun varlıkları üretme ve çıktı boyutunu sınama</a><a href=usecases/288.md>+</a></td></tr>
-<tr><td id=case-194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276><br>Tripo’da 3D modelleme için görsel hazırlama</a><a href=usecases/194.md>+</a></td><td id=case-188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276><br>Spawn’da Savi ile vektör logo ve 2D görseller üretme</a><a href=usecases/188.md>+</a></td><td id=case-110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Antigravity&#x27;de oyun varlıkları geliştirme</a><a href=usecases/110.md>+</a></td></tr>
-<tr><td id=case-93><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört karakter görünüşünü Tripo Multiview&#x27;a gönderme</a><a href=usecases/93.md>+</a></td><td id=case-92><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276><br>Üretilen üç görünüşü Tripo modeline dönüştürme</a><a href=usecases/92.md>+</a></td><td id=case-45><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276><br>Üç görünüş sayfasında illüstrasyon stilini koruma</a><a href=usecases/45.md>+</a></td></tr>
-<tr><td id=case-6><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276><br>Harita işaretini izometrik yapıya dönüştürme</a><a href=usecases/6.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1563 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06ff9bf86c.jpg width=276>][g]<br>[Altıgen haritada bahar bayramı][g]<br>[@luyuan-cpp](usecases/nb3-1563.md)
+
+</td><td id=case-1564 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e3c74e00d.jpg width=276>][g]<br>[Steelwake yükleme ekranları][g]<br>[@fairy-pitta](usecases/nb3-1564.md)
+
+</td><td id=case-1437 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>][g]<br>[Dokuz parçalı izometrik sokak][g]<br>[@cayden970207](usecases/nb3-1437.md)
+
+</td></tr>
+<tr><td id=case-1454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276>][g]<br>[Dalış simülasyonu taslağı][g]<br>[@jasteinerman](usecases/nb3-1454.md)
+
+</td><td id=case-1458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]<br>[Kart oyunu açılışı][g]<br>[@gf&#95;t97](usecases/nb3-1458.md)
+
+</td><td id=case-1462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]<br>[Piksel sokağı netleştirme][g]<br>[@eliza&#95;huang](usecases/nb3-1462.md)
+
+</td></tr>
+<tr><td id=case-1350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]<br>[Dört düzlemde tilki yolu][g]<br>[@achabuild](usecases/nb3-1350.md)
+
+</td><td id=case-1354>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]<br>[Oyun arayüzü ve dokular][g]<br>[@wlgns5388](usecases/nb3-1354.md)
+
+</td><td id=case-1226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]<br>[Piksel plak barı][g]<br>[@Cayden970207](usecases/nb3-1226.md)
+
+</td></tr>
+<tr><td id=case-1235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]<br>[Korku mekânları][g]<br>[@pepper0man](usecases/nb3-1235.md)
+
+</td><td id=case-1236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276>][g]<br>[Gerçekçi referanslar][g]<br>[@adarshmotion](usecases/nb3-1236.md)
+
+</td><td id=case-1237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>][g]<br>[Köyün üç hâli][g]<br>[@littlelilis](usecases/nb3-1237.md)
+
+</td></tr>
+<tr><td id=case-1240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276>][g]<br>[Mum mührü][g]<br>[@sculptuscode](usecases/nb3-1240.md)
+
+</td><td id=case-1118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>][g]<br>[48 parçalı köy][g]<br>[@littlelilis](usecases/nb3-1118.md)
+
+</td><td id=case-1123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>][g]<br>[Dağ pisti][g]<br>[@mertcobanov](usecases/nb3-1123.md)
+
+</td></tr>
+<tr><td id=case-1124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]<br>[Kâğıt sahne][g]<br>[@fsm&#95;shimizu](usecases/nb3-1124.md)
+
+</td><td id=case-1177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]<br>[Dört açıdan yarış arabası][g]<br>[@agusegui](usecases/nb3-1177.md)
+
+</td><td id=case-1190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>][g]<br>[Kart pisti manzaraları][g]<br>[@rootsglasssupplyco](usecases/nb3-1190.md)
+
+</td></tr>
+<tr><td id=case-1196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>][g]<br>[Kale arka planları][g]<br>[@JustinCarmony](usecases/nb3-1196.md)
+
+</td><td id=case-1198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276>][g]<br>[Oyun arayüzü yenileme][g]<br>[@SoCal-AI-Labs](usecases/nb3-1198.md)
+
+</td><td id=case-1099>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276>][g]<br>[Embervale için sahneler ve portre][g]<br>[@amongusDoes](usecases/nb3-1099.md)
+
+</td></tr>
+<tr><td id=case-998>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]<br>[Piksel çarpışmaları][g]<br>[@Cayden970207](usecases/nb3-998.md)
+
+</td><td id=case-999>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]<br>[Fotoğrafta yürüyüş][g]<br>[@soidasoidakenvx](usecases/nb3-999.md)
+
+</td><td id=case-1004>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276>][g]<br>[Lider portreleri][g]<br>[@NickEMoran](usecases/nb3-1004.md)
+
+</td></tr>
+<tr><td id=case-1005>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276>][g]<br>[Oyun taslağı][g]<br>[@orcdev](usecases/nb3-1005.md)
+
+</td><td id=case-1006>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>][g]<br>[Beyzbol görselleri][g]<br>[@PinstripeDerek](usecases/nb3-1006.md)
+
+</td><td id=case-1007>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276>][g]<br>[Metinden manzara][g]<br>[@ShinChven](usecases/nb3-1007.md)
+
+</td></tr>
+<tr><td id=case-887>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]<br>[Savaş alanı derinliği][g]<br>[@DangoRin](usecases/nb3-887.md)
+
+</td><td id=case-888>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]<br>[Odada el feneri][g]<br>[@ottershrine](usecases/nb3-888.md)
+
+</td><td id=case-889>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]<br>[Sütun ardında ışık][g]<br>[@ottershrine](usecases/nb3-889.md)
+
+</td></tr>
+<tr><td id=case-890>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]<br>[Fantastik sprite’lar][g]<br>[@Cayden970207](usecases/nb3-890.md)
+
+</td><td id=case-891>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]<br>[Çizimden 3B modele][g]<br>[@szounft](usecases/nb3-891.md)
+
+</td><td id=case-892>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276>][g]<br>[Oyun için keçi][g]<br>[@gt&#95;eros](usecases/nb3-892.md)
+
+</td></tr>
+<tr><td id=case-894>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]<br>[Katmanlı piksel sahnesi][g]<br>[@artlantiko](usecases/nb3-894.md)
+
+</td><td id=case-754>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>][g]<br>[Piksel haritaları][g]<br>[@bhogames](usecases/nb3-754.md)
+
+</td><td id=case-660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]<br>[Animasyonlu NPC'leri oyun sahnesine ekleme][g]<br>[@Cayden970207](usecases/660.md)
+
+</td></tr>
+<tr><td id=case-376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]<br>[Godot gri kutu prototipini hizalı sahne katmanlarıyla değiştirme][g]<br>[@HospitalityMack](usecases/376.md)
+
+</td><td id=case-720>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]<br>[Spine canavarı][g]<br>[@solvenode&#95;games](usecases/nb3-720.md)
+
+</td><td id=case-649>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]<br>[Çizilen eklem işaretlerini Roblox pozlarına dönüştürme][g]<br>[@YorusDevs](usecases/649.md)
+
+</td></tr>
+<tr><td id=case-540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276>][g]<br>[Karakter referans sayfasını oyun varlıklarına dönüştürme][g]<br>[@rhizanthemum](usecases/540.md)
+
+</td><td id=case-535>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]<br>[Labirentin çözümünü oyun haritasına çizme][g]<br>[@KanaWorks&#95;AI](usecases/535.md)
+
+</td><td id=case-464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]<br>[Prosedürel çitleri ve çimleri render etme][g]<br>[@JungleSilicon](usecases/464.md)
+
+</td></tr>
+<tr><td id=case-395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>][g]<br>[Tıkla-ilerle macera oyunu arka planı][g]<br>[@javilopen](usecases/395.md)
+
+</td><td id=case-352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>][g]<br>[Oyun ekranını altı katmana ayırma][g]<br>[@t&#95;skjp](usecases/352.md)
+
+</td><td id=case-333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]<br>[Konsept çiziminden gezilebilir lagün yapma][g]<br>[@morsenxxx](usecases/333.md)
+
+</td></tr>
+<tr><td id=case-296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]<br>[Tek illüstrasyonu katmanlı oyun sahnesine dönüştürme][g]<br>[@toorigin](usecases/296.md)
+
+</td><td id=case-288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276>][g]<br>[Oyun varlıkları üretme ve çıktı boyutunu sınama][g]<br>[@Fushimirio](usecases/288.md)
+
+</td><td id=case-194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276>][g]<br>[Tripo’da 3D modelleme için görsel hazırlama][g]<br>[@LidaMidorin](usecases/194.md)
+
+</td></tr>
+<tr><td id=case-188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>][g]<br>[Spawn’da Savi ile vektör logo ve 2D görseller üretme][g]<br>[@spawn](usecases/188.md)
+
+</td><td id=case-110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]<br>[Google Antigravity'de oyun varlıkları geliştirme][g]<br>[@kevinhou22](usecases/110.md)
+
+</td><td id=case-93>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]<br>[Dört karakter görünüşünü Tripo Multiview'a gönderme][g]<br>[@OdinLovis](usecases/93.md)
+
+</td></tr>
+<tr><td id=case-92>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276>][g]<br>[Üretilen üç görünüşü Tripo modeline dönüştürme][g]<br>[@de&#95;nier&#95;ai](usecases/92.md)
+
+</td><td id=case-45>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276>][g]<br>[Üç görünüş sayfasında illüstrasyon stilini koruma][g]<br>[@npressoworks](usecases/45.md)
+
+</td><td id=case-6>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276>][g]<br>[Harita işaretini izometrik yapıya dönüştürme][g]<br>[@tetumemo](usecases/6.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -388,63 +2383,600 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 ### 🧊 3B dokular ve Blender
 
 <table><tbody valign=top>
-<tr><td id=case-1463 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276><br>Boyalı PBR yüzeyleri</a><a href=usecases/nb3-1463.md>+</a></td><td id=case-1464 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tripo ağına doku</a><a href=usecases/nb3-1464.md>+</a></td><td id=case-1465 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karlı Kyoto’da</a><a href=usecases/nb3-1465.md>+</a></td></tr>
-<tr><td id=case-1466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Render katmanlarından stop motion</a><a href=usecases/nb3-1466.md>+</a></td><td id=case-1467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Portreden Tripo modeline</a><a href=usecases/nb3-1467.md>+</a></td><td id=case-1468><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blender’dan ilk kareye</a><a href=usecases/nb3-1468.md>+</a></td></tr>
-<tr><td id=case-1470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276><br>Ofis canlandırması</a><a href=usecases/nb3-1470.md>+</a></td><td id=case-1356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>VRM için göz dokusu</a><a href=usecases/nb3-1356.md>+</a></td><td id=case-1357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görünümlerden Blender’a</a><a href=usecases/nb3-1357.md>+</a></td></tr>
-<tr><td id=case-1358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276><br>Beş görselle bina</a><a href=usecases/nb3-1358.md>+</a></td><td id=case-1359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bloklardan şehre</a><a href=usecases/nb3-1359.md>+</a></td><td id=case-1360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276><br>Unreal oda çalışması</a><a href=usecases/nb3-1360.md>+</a></td></tr>
-<tr><td id=case-1361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek saç, üç açı</a><a href=usecases/nb3-1361.md>+</a></td><td id=case-1362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gri tonlu baş</a><a href=usecases/nb3-1362.md>+</a></td><td id=case-1363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276><br>Araç görünümlerinden CAD’e</a><a href=usecases/nb3-1363.md>+</a></td></tr>
-<tr><td id=case-1364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276><br>Model parçalama planı</a><a href=usecases/nb3-1364.md>+</a></td><td id=case-1367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Maskeden Cryptomatte’e</a><a href=usecases/nb3-1367.md>+</a></td><td id=case-1241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276><br>Blender dokuları</a><a href=usecases/nb3-1241.md>+</a></td></tr>
-<tr><td id=case-1242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276><br>Üç fotoğraftan sahne</a><a href=usecases/nb3-1242.md>+</a></td><td id=case-1243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kil baş görünümleri</a><a href=usecases/nb3-1243.md>+</a></td><td id=case-1244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276><br>WebXR mutfağı</a><a href=usecases/nb3-1244.md>+</a></td></tr>
-<tr><td id=case-1245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276><br>Akçaağaç dokusu</a><a href=usecases/nb3-1245.md>+</a></td><td id=case-1127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört açıdan doku</a><a href=usecases/nb3-1127.md>+</a></td><td id=case-1128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kozmik paralaks</a><a href=usecases/nb3-1128.md>+</a></td></tr>
-<tr><td id=case-1129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Unreal tuvali</a><a href=usecases/nb3-1129.md>+</a></td><td id=case-1178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276><br>Hizalı gece haritaları</a><a href=usecases/nb3-1178.md>+</a></td><td id=case-1191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276><br>Sanal kış kulübesi</a><a href=usecases/nb3-1191.md>+</a></td></tr>
-<tr><td id=case-1203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276><br>Dört açıdan iskelete</a><a href=usecases/nb3-1203.md>+</a></td><td id=case-1098><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276><br>Blender minyatürleri için pişmiş toprak dokuları</a><a href=usecases/nb3-1098.md>+</a></td><td id=case-1008><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3B referans</a><a href=usecases/nb3-1008.md>+</a></td></tr>
-<tr><td id=case-1009><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Saç hizalama</a><a href=usecases/nb3-1009.md>+</a></td><td id=case-1010><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Su altı dokuları</a><a href=usecases/nb3-1010.md>+</a></td><td id=case-1011><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Akşam Alsas</a><a href=usecases/nb3-1011.md>+</a></td></tr>
-<tr><td id=case-1012><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç açılı T pozu</a><a href=usecases/nb3-1012.md>+</a></td><td id=case-1013><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blender sokağı</a><a href=usecases/nb3-1013.md>+</a></td><td id=case-1014><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bavuldaki dünya</a><a href=usecases/nb3-1014.md>+</a></td></tr>
-<tr><td id=case-1016><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Altı fotoğraftan oda</a><a href=usecases/nb3-1016.md>+</a></td><td id=case-1017><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276><br>Orman dokuları</a><a href=usecases/nb3-1017.md>+</a></td><td id=case-1018><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276><br>Çizimden nesneye</a><a href=usecases/nb3-1018.md>+</a></td></tr>
-<tr><td id=case-1019><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276><br>Yeni açı onarımı</a><a href=usecases/nb3-1019.md>+</a></td><td id=case-857><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Önce ışık sonra render</a><a href=usecases/nb3-857.md>+</a></td><td id=case-869><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açılır duvar kâğıdı</a><a href=usecases/nb3-869.md>+</a></td></tr>
-<tr><td id=case-870><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek çizimden üç harita</a><a href=usecases/nb3-870.md>+</a></td><td id=case-871><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gece projeksiyonu</a><a href=usecases/nb3-871.md>+</a></td><td id=case-872><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik sınırları</a><a href=usecases/nb3-872.md>+</a></td></tr>
-<tr><td id=case-873><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gri veya normal</a><a href=usecases/nb3-873.md>+</a></td><td id=case-874><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seul sokakları</a><a href=usecases/nb3-874.md>+</a></td><td id=case-875><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276><br>Modeli renklendir</a><a href=usecases/nb3-875.md>+</a></td></tr>
-<tr><td id=case-876><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276><br>Gölgeden normale</a><a href=usecases/nb3-876.md>+</a></td><td id=case-877><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22 parçada renk ve yükseklik</a><a href=usecases/nb3-877.md>+</a></td><td id=case-878><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş haritalı malzeme</a><a href=usecases/nb3-878.md>+</a></td></tr>
-<tr><td id=case-743><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blender dokuları</a><a href=usecases/nb3-743.md>+</a></td><td id=case-756><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Terk edilmiş hastane</a><a href=usecases/nb3-756.md>+</a></td><td id=case-569><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blender&#x27;da veba doktoru modelini dokulandırma</a><a href=usecases/569.md>+</a></td></tr>
-<tr><td id=case-774><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sahne dokuları</a><a href=usecases/nb3-774.md>+</a></td><td id=case-767><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nehir kıyısı</a><a href=usecases/nb3-767.md>+</a></td><td id=case-744><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yüzen ada</a><a href=usecases/nb3-744.md>+</a></td></tr>
-<tr><td id=case-686><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276><br>Oyun için orman zemini ve ağaç kabuğu dokuları oluşturma</a><a href=usecases/686.md>+</a></td><td id=case-651><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276><br>Blender&#x27;da müzik eklentisi arayüzü tasarlama</a><a href=usecases/651.md>+</a></td><td id=case-642><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blender&#x27;daki düz yüzeye mekanik derinlik görünümü verme</a><a href=usecases/642.md>+</a></td></tr>
-<tr><td id=case-617><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakter modelinde UV doku düzenlemelerini sınama</a><a href=usecases/617.md>+</a></td><td id=case-616><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyun modelleri için üretilen doku haritalarını karşılaştırma</a><a href=usecases/616.md>+</a></td><td id=case-571><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276><br>Mevcut UV doku haritasını doğrudan düzenleme</a><a href=usecases/571.md>+</a></td></tr>
-<tr><td id=case-570><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>UV açılımı yapmadan 3B baskıyı dokulandırma</a><a href=usecases/570.md>+</a></td><td id=case-542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fabrika&#x27;da oyun çıkartmaları oluşturma</a><a href=usecases/542.md>+</a></td><td id=case-532><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir portreden hareket iskeletli Unreal MetaHuman oluşturma</a><a href=usecases/532.md>+</a></td></tr>
-<tr><td id=case-477><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276><br>Oyun dokuları ve döşenebilir şeffaf çıkartmalar üretme</a><a href=usecases/477.md>+</a></td><td id=case-461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eskizden gezilebilir bir 3B arazi oluşturma</a><a href=usecases/461.md>+</a></td><td id=case-449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276><br>Blender ön görselleştirmesini fotogerçekçi storyboard’a dönüştürme</a><a href=usecases/449.md>+</a></td></tr>
-<tr><td id=case-369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açılmış UV’leri doğrudan istemle dokulandırma</a><a href=usecases/369.md>+</a></td><td id=case-339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prosedürel mantarları üretilen UV haritalarıyla dokulandırma</a><a href=usecases/339.md>+</a></td><td id=case-306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şehir illüstrasyonunu Blender’da mahalleye dönüştürme</a><a href=usecases/306.md>+</a></td></tr>
-<tr><td id=case-278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek düzlemden Blender paralaks malzemesi oluşturma</a><a href=usecases/278.md>+</a></td><td id=case-226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>YamiMart sahnesini yeniden dokulandırma</a><a href=usecases/226.md>+</a></td><td id=case-195><a href=https://evolink.ai/nano-banana-3-prompts>Three.js oyunları için saydam görseller ve PBR haritaları üretme</a><a href=usecases/195.md>+</a></td></tr>
-<tr><td id=case-193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Prosedürel üretilen kayaları dokulandırma</a><a href=usecases/193.md>+</a></td><td id=case-185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli göz dokusu için kareler üretme</a><a href=usecases/185.md>+</a></td><td id=case-119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lamba taslağını 3B basılı nesneye dönüştürme</a><a href=usecases/119.md>+</a></td></tr>
-<tr><td id=case-91><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PBR doku üreteci prototipi oluşturma</a><a href=usecases/91.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1569 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[Song feneri için iki ağ][g]<br>[@fxmqs](usecases/nb3-1569.md)
+
+</td><td id=case-1570 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[Cycles’ta on PBR malzeme][g]<br>[@daniil&#95;barash](usecases/nb3-1570.md)
+
+</td><td id=case-1571 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[Tek modelde farklı saçlar][g]<br>[@fe&#95;yukichi](usecases/nb3-1571.md)
+
+</td></tr>
+<tr><td id=case-1572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[Referanstan prosedürel gövde][g]<br>[@asuka&#95;&#95;create](usecases/nb3-1572.md)
+
+</td><td id=case-1573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[Dönüşte değişen yüz][g]<br>[@nightmare313646](usecases/nb3-1573.md)
+
+</td><td id=case-1574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[Ön görünüşle dönüş kontrolü][g]<br>[@stevenke1981](usecases/nb3-1574.md)
+
+</td></tr>
+<tr><td id=case-1575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[ECHO-9 koridor seti][g]<br>[@Fausting777](usecases/nb3-1575.md)
+
+</td><td id=case-1576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[Temiz arka planlı dioramalar][g]<br>[@sunset&#95;evm](usecases/nb3-1576.md)
+
+</td><td id=case-1577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[Gauss tabanlı minyatür][g]<br>[@sunset&#95;evm](usecases/nb3-1577.md)
+
+</td></tr>
+<tr><td id=case-1578>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[Kiraz göletindeki taşlar][g]<br>[@evanpunk2077](usecases/nb3-1578.md)
+
+</td><td id=case-1619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[Tripo olmadan oyun karakteri][g]<br>[@purohatsu](usecases/nb3-1619.md)
+
+</td><td id=case-1628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[Stilize Unreal sahnesi][g]<br>[@rollacode](usecases/nb3-1628.md)
+
+</td></tr>
+<tr><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[On iki satranç taşı][g]<br>[@SpenserFX](usecases/nb3-1633.md)
+
+</td><td id=case-1640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[Dans fonunda derinlik][g]<br>[@UFO2002616](usecases/nb3-1640.md)
+
+</td><td id=case-1644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[Üç boyutlu Pudong][g]<br>[@andrewsun74](usecases/nb3-1644.md)
+
+</td></tr>
+<tr><td id=case-1463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>][g]<br>[Boyalı PBR yüzeyleri][g]<br>[@layer&#95;ai](usecases/nb3-1463.md)
+
+</td><td id=case-1464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]<br>[Tripo ağına doku][g]<br>[@luccacerf](usecases/nb3-1464.md)
+
+</td><td id=case-1465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]<br>[Karlı Kyoto’da][g]<br>[@mizugame&#95;22](usecases/nb3-1465.md)
+
+</td></tr>
+<tr><td id=case-1466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]<br>[Render katmanlarından stop motion][g]<br>[@YuLin807](usecases/nb3-1466.md)
+
+</td><td id=case-1467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]<br>[Portreden Tripo modeline][g]<br>[@ikura&#95;no&#95;oyaji](usecases/nb3-1467.md)
+
+</td><td id=case-1468>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]<br>[Blender’dan ilk kareye][g]<br>[@AmirMushich](usecases/nb3-1468.md)
+
+</td></tr>
+<tr><td id=case-1470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>][g]<br>[Ofis canlandırması][g]<br>[@lubos&#95;volkov](usecases/nb3-1470.md)
+
+</td><td id=case-1356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]<br>[VRM için göz dokusu][g]<br>[@denobasedenoh](usecases/nb3-1356.md)
+
+</td><td id=case-1357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]<br>[Görünümlerden Blender’a][g]<br>[@supertommy](usecases/nb3-1357.md)
+
+</td></tr>
+<tr><td id=case-1358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276>][g]<br>[Beş görselle bina][g]<br>[@snaggyuk](usecases/nb3-1358.md)
+
+</td><td id=case-1359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]<br>[Bloklardan şehre][g]<br>[@suemaruuuuuuX](usecases/nb3-1359.md)
+
+</td><td id=case-1360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276>][g]<br>[Unreal oda çalışması][g]<br>[@jmtdev0](usecases/nb3-1360.md)
+
+</td></tr>
+<tr><td id=case-1361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]<br>[Tek saç, üç açı][g]<br>[@AlpaguYavuz](usecases/nb3-1361.md)
+
+</td><td id=case-1362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]<br>[Gri tonlu baş][g]<br>[@slot&#95;asuna&#95;ai](usecases/nb3-1362.md)
+
+</td><td id=case-1363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276>][g]<br>[Araç görünümlerinden CAD’e][g]<br>[@hAru&#95;mAki&#95;ch](usecases/nb3-1363.md)
+
+</td></tr>
+<tr><td id=case-1364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276>][g]<br>[Model parçalama planı][g]<br>[@KcMan74](usecases/nb3-1364.md)
+
+</td><td id=case-1367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]<br>[Maskeden Cryptomatte’e][g]<br>[@slavoartist](usecases/nb3-1367.md)
+
+</td><td id=case-1241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276>][g]<br>[Blender dokuları][g]<br>[@Mockapapella](usecases/nb3-1241.md)
+
+</td></tr>
+<tr><td id=case-1242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276>][g]<br>[Üç fotoğraftan sahne][g]<br>[@GaryWales](usecases/nb3-1242.md)
+
+</td><td id=case-1243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]<br>[Kil baş görünümleri][g]<br>[@YouMiurakKRF](usecases/nb3-1243.md)
+
+</td><td id=case-1244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276>][g]<br>[WebXR mutfağı][g]<br>[@spinorama](usecases/nb3-1244.md)
+
+</td></tr>
+<tr><td id=case-1245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276>][g]<br>[Akçaağaç dokusu][g]<br>[@richardanaya](usecases/nb3-1245.md)
+
+</td><td id=case-1127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]<br>[Dört açıdan doku][g]<br>[@danikkk&#95;wqs](usecases/nb3-1127.md)
+
+</td><td id=case-1128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]<br>[Kozmik paralaks][g]<br>[@rsensui](usecases/nb3-1128.md)
+
+</td></tr>
+<tr><td id=case-1129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]<br>[Unreal tuvali][g]<br>[@UnrealSensei](usecases/nb3-1129.md)
+
+</td><td id=case-1178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276>][g]<br>[Hizalı gece haritaları][g]<br>[@a1254766624](usecases/nb3-1178.md)
+
+</td><td id=case-1191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>][g]<br>[Sanal kış kulübesi][g]<br>[@jmbherbert](usecases/nb3-1191.md)
+
+</td></tr>
+<tr><td id=case-1203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>][g]<br>[Dört açıdan iskelete][g]<br>[@byronzen](usecases/nb3-1203.md)
+
+</td><td id=case-1098>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276>][g]<br>[Blender minyatürleri için pişmiş toprak dokuları][g]<br>[@jonathanperis](usecases/nb3-1098.md)
+
+</td><td id=case-1008>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]<br>[3B referans][g]<br>[@studio&#95;yebisu](usecases/nb3-1008.md)
+
+</td></tr>
+<tr><td id=case-1009>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]<br>[Saç hizalama][g]<br>[@kabuco&#95;h](usecases/nb3-1009.md)
+
+</td><td id=case-1010>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]<br>[Su altı dokuları][g]<br>[@Split82](usecases/nb3-1010.md)
+
+</td><td id=case-1011>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]<br>[Akşam Alsas][g]<br>[@KanaWorks&#95;AI](usecases/nb3-1011.md)
+
+</td></tr>
+<tr><td id=case-1012>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]<br>[Üç açılı T pozu][g]<br>[@fe&#95;yukichi](usecases/nb3-1012.md)
+
+</td><td id=case-1013>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]<br>[Blender sokağı][g]<br>[@sankakuten91256](usecases/nb3-1013.md)
+
+</td><td id=case-1014>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]<br>[Bavuldaki dünya][g]<br>[@goghisl](usecases/nb3-1014.md)
+
+</td></tr>
+<tr><td id=case-1016>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]<br>[Altı fotoğraftan oda][g]<br>[@AndrewM&#95;Webb](usecases/nb3-1016.md)
+
+</td><td id=case-1017>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>][g]<br>[Orman dokuları][g]<br>[@piyoroppi](usecases/nb3-1017.md)
+
+</td><td id=case-1018>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>][g]<br>[Çizimden nesneye][g]<br>[@Maoku](usecases/nb3-1018.md)
+
+</td></tr>
+<tr><td id=case-1019>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276>][g]<br>[Yeni açı onarımı][g]<br>[@ippanorc](usecases/nb3-1019.md)
+
+</td><td id=case-857>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]<br>[Önce ışık sonra render][g]<br>[@leozanee](usecases/nb3-857.md)
+
+</td><td id=case-869>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]<br>[Açılır duvar kâğıdı][g]<br>[@Gogono&#95;Gocha](usecases/nb3-869.md)
+
+</td></tr>
+<tr><td id=case-870>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]<br>[Tek çizimden üç harita][g]<br>[@AndreFrelicot](usecases/nb3-870.md)
+
+</td><td id=case-871>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]<br>[Gece projeksiyonu][g]<br>[@aratamadao](usecases/nb3-871.md)
+
+</td><td id=case-872>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]<br>[Derinlik sınırları][g]<br>[@supertask&#95;jp](usecases/nb3-872.md)
+
+</td></tr>
+<tr><td id=case-873>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]<br>[Gri veya normal][g]<br>[@Dstudio&#95;ai](usecases/nb3-873.md)
+
+</td><td id=case-874>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]<br>[Seul sokakları][g]<br>[@yesvanrein](usecases/nb3-874.md)
+
+</td><td id=case-875>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276>][g]<br>[Modeli renklendir][g]<br>[@KcMan74](usecases/nb3-875.md)
+
+</td></tr>
+<tr><td id=case-876>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276>][g]<br>[Gölgeden normale][g]<br>[@0x4149&#95;6f6e6c79](usecases/nb3-876.md)
+
+</td><td id=case-877>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]<br>[22 parçada renk ve yükseklik][g]<br>[@pipe&#95;render&#95;sub](usecases/nb3-877.md)
+
+</td><td id=case-878>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]<br>[Beş haritalı malzeme][g]<br>[@muvi&#95;ai](usecases/nb3-878.md)
+
+</td></tr>
+<tr><td id=case-743>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]<br>[Blender dokuları][g]<br>[@Atomic0111](usecases/nb3-743.md)
+
+</td><td id=case-756>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]<br>[Terk edilmiş hastane][g]<br>[@akakuma0219](usecases/nb3-756.md)
+
+</td><td id=case-569>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]<br>[Blender'da veba doktoru modelini dokulandırma][g]<br>[@andreysuperior](usecases/569.md)
+
+</td></tr>
+<tr><td id=case-774>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]<br>[Sahne dokuları][g]<br>[@luta&#95;ai](usecases/nb3-774.md)
+
+</td><td id=case-767>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]<br>[Nehir kıyısı][g]<br>[@parumezan6](usecases/nb3-767.md)
+
+</td><td id=case-744>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]<br>[Yüzen ada][g]<br>[@YorusDevs](usecases/nb3-744.md)
+
+</td></tr>
+<tr><td id=case-686>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>][g]<br>[Oyun için orman zemini ve ağaç kabuğu dokuları oluşturma][g]<br>[@arcwrightengine](usecases/686.md)
+
+</td><td id=case-651>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>][g]<br>[Blender'da müzik eklentisi arayüzü tasarlama][g]<br>[@BusyWorksBeats](usecases/651.md)
+
+</td><td id=case-642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]<br>[Blender'daki düz yüzeye mekanik derinlik görünümü verme][g]<br>[@neviannn](usecases/642.md)
+
+</td></tr>
+<tr><td id=case-617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]<br>[Karakter modelinde UV doku düzenlemelerini sınama][g]<br>[@ivy432hz](usecases/617.md)
+
+</td><td id=case-616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]<br>[Oyun modelleri için üretilen doku haritalarını karşılaştırma][g]<br>[@YorusDevs](usecases/616.md)
+
+</td><td id=case-571>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276>][g]<br>[Mevcut UV doku haritasını doğrudan düzenleme][g]<br>[@koguGameDev](usecases/571.md)
+
+</td></tr>
+<tr><td id=case-570>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]<br>[UV açılımı yapmadan 3B baskıyı dokulandırma][g]<br>[@ElectronDev](usecases/570.md)
+
+</td><td id=case-542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]<br>[Fabrika'da oyun çıkartmaları oluşturma][g]<br>[@acroqube](usecases/542.md)
+
+</td><td id=case-532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]<br>[Bir portreden hareket iskeletli Unreal MetaHuman oluşturma][g]<br>[@Stefan&#95;3D&#95;AI](usecases/532.md)
+
+</td></tr>
+<tr><td id=case-477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276>][g]<br>[Oyun dokuları ve döşenebilir şeffaf çıkartmalar üretme][g]<br>[@ozmant](usecases/477.md)
+
+</td><td id=case-461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]<br>[Eskizden gezilebilir bir 3B arazi oluşturma][g]<br>[@xikhar](usecases/461.md)
+
+</td><td id=case-449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276>][g]<br>[Blender ön görselleştirmesini fotogerçekçi storyboard’a dönüştürme][g]<br>[@PhantysseyAI](usecases/449.md)
+
+</td></tr>
+<tr><td id=case-369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]<br>[Açılmış UV’leri doğrudan istemle dokulandırma][g]<br>[@RealAstropulse](usecases/369.md)
+
+</td><td id=case-339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]<br>[Prosedürel mantarları üretilen UV haritalarıyla dokulandırma][g]<br>[@JungleSilicon](usecases/339.md)
+
+</td><td id=case-306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]<br>[Şehir illüstrasyonunu Blender’da mahalleye dönüştürme][g]<br>[@DarkFactorr](usecases/306.md)
+
+</td></tr>
+<tr><td id=case-278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]<br>[Tek düzlemden Blender paralaks malzemesi oluşturma][g]<br>[@Atomic0111](usecases/278.md)
+
+</td><td id=case-226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]<br>[YamiMart sahnesini yeniden dokulandırma][g]<br>[@JagTheHero](usecases/226.md)
+
+</td><td id=case-195>
+
+[Three.js oyunları için saydam görseller ve PBR haritaları üretme][g]<br>[@majidmanzarpour](usecases/195.md)
+
+</td></tr>
+<tr><td id=case-193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]<br>[Prosedürel üretilen kayaları dokulandırma][g]<br>[@JungleSilicon](usecases/193.md)
+
+</td><td id=case-185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]<br>[Hareketli göz dokusu için kareler üretme][g]<br>[@JungleSilicon](usecases/185.md)
+
+</td><td id=case-119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]<br>[Lamba taslağını 3B basılı nesneye dönüştürme][g]<br>[@googledevs](usecases/119.md)
+
+</td></tr>
+<tr><td id=case-91>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]<br>[PBR doku üreteci prototipi oluşturma][g]<br>[@Ben&#95;&#95;Springer](usecases/91.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ### 🎨 Profesyonel tasarım
 
-[Marka kimliği ve reklam](#branding) (39) · [E-ticaret ve ürün maketleri](#ecommerce) (38) · [Afiş ve grafik tasarım](#posters) (43)
+[Marka kimliği ve reklam](#branding) (39) · [E-ticaret ve ürün maketleri](#ecommerce) (40) · [Afiş ve grafik tasarım](#posters) (44)
 
-[2,5D afişler ve kartlar](#poster-25d) (38) · [Karakter tasarımı ve illüstrasyon](#illustration) (83) · [Fotoğraf ve rötuş](#photography) (98)
+[2,5D afişler ve kartlar](#poster-25d) (39) · [Karakter tasarımı ve illüstrasyon](#illustration) (94) · [Fotoğraf ve rötuş](#photography) (110)
 
-[Hikâye panoları ve hareketli grafikler](#storyboards) (93) · [İnfografikler](#data-viz) (27) · [Mimari ve iç mekân tasarımı](#architecture) (20)
+[Hikâye panoları ve hareketli grafikler](#storyboards) (105) · [İnfografikler](#data-viz) (29) · [Mimari ve iç mekân tasarımı](#architecture) (22)
 
 <a id="branding"></a>
 
 #### Marka kimliği ve reklam
 
 <table><tbody valign=top>
-<tr><td id=case-1443 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276><br>Mister Cleaner logosu</a><a href=usecases/nb3-1443.md>+</a></td><td id=case-1444 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276><br>Hermes Studio başlığı</a><a href=usecases/nb3-1444.md>+</a></td><td id=case-1445 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276><br>VibeBridge afişi</a><a href=usecases/nb3-1445.md>+</a></td></tr>
-<tr><td id=case-1489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çek bistrosunun kimliği</a><a href=usecases/nb3-1489.md>+</a></td><td id=case-1499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Haftalık yedi gönderi</a><a href=usecases/nb3-1499.md>+</a></td><td id=case-1540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276><br>Avatar çeşitleri</a><a href=usecases/nb3-1540.md>+</a></td></tr>
-<tr><td id=case-1340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276><br>1983 tarzı plak kılıfı</a><a href=usecases/nb3-1340.md>+</a></td><td id=case-1410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276><br>Varak logonun yakın çekimi</a><a href=usecases/nb3-1410.md>+</a></td><td id=case-1282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276><br>Ayakkabı kampanyası</a><a href=usecases/nb3-1282.md>+</a></td></tr>
-<tr><td id=case-1283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276><br>Reklam karakteri</a><a href=usecases/nb3-1283.md>+</a></td><td id=case-1285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276><br>Dört hayalî marka</a><a href=usecases/nb3-1285.md>+</a></td><td id=case-1286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276><br>Kayen görselleri</a><a href=usecases/nb3-1286.md>+</a></td></tr>
-<tr><td id=case-1204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276><br>Uyarlanabilir simge</a><a href=usecases/nb3-1204.md>+</a></td><td id=case-1205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276><br>Oyun logosu ve menü</a><a href=usecases/nb3-1205.md>+</a></td><td id=case-1038><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276><br>Dört marka</a><a href=usecases/nb3-1038.md>+</a></td></tr>
-<tr><td id=case-1057><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276><br>Otomobil taslağı</a><a href=usecases/nb3-1057.md>+</a></td><td id=case-1079><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276><br>Özel araç kaplaması</a><a href=usecases/nb3-1079.md>+</a></td><td id=case-1084><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276><br>Kasetçalar tasarımı</a><a href=usecases/nb3-1084.md>+</a></td></tr>
-<tr><td id=case-1092><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276><br>Portal kampanyası</a><a href=usecases/nb3-1092.md>+</a></td><td id=case-914><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276><br>Tatlı reklamı</a><a href=usecases/nb3-914.md>+</a></td><td id=case-915><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eşofman reklamı</a><a href=usecases/nb3-915.md>+</a></td></tr>
-<tr><td id=case-471><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şablondaki marka adını değiştirerek dikey tanıtım filmi üretme</a><a href=usecases/471.md>+</a></td><td id=case-243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düzleştirilmiş logoyu düzenlenebilir katmanlara ayırma</a><a href=usecases/243.md>+</a></td><td id=case-676><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Parfüm reklamını beş görsel varlığa ayırma</a><a href=usecases/676.md>+</a></td></tr>
-<tr><td id=case-771><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reklamı yeniden kurma</a><a href=usecases/nb3-771.md>+</a></td><td id=case-765><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muz suyu reklamı</a><a href=usecases/nb3-765.md>+</a></td><td id=case-687><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276><br>Reklam için ayrıntılı endüstriyel bileşenler oluşturma</a><a href=usecases/687.md>+</a></td></tr>
-<tr><td id=case-658><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276><br>Bir üründen markalı giyim tasarlama</a><a href=usecases/658.md>+</a></td><td id=case-437><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276><br>İki sigara paketi parodisi tasarımı</a><a href=usecases/437.md>+</a></td><td id=case-414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen atıştırmalık görselini Flow’da canlandırma</a><a href=usecases/414.md>+</a></td></tr>
-<tr><td id=case-393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276><br>Gemini için farklı logo taslakları</a><a href=usecases/393.md>+</a></td><td id=case-332><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276><br>Doğa yürüyüşü markası için görsel kimlik</a><a href=usecases/332.md>+</a></td><td id=case-308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276><br>Yerel düzenlemelerle dört reklam varyantı hazırlama</a><a href=usecases/308.md>+</a></td></tr>
-<tr><td id=case-294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276><br>Karavan markası için reklam görseli</a><a href=usecases/294.md>+</a></td><td id=case-267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Reklam görselini düzenlenebilir katmanlara ayırma</a><a href=usecases/267.md>+</a></td><td id=case-248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276><br>Tek ürün görselinden dört reklam düzenlemesi</a><a href=usecases/248.md>+</a></td></tr>
-<tr><td id=case-235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276><br>Referans fotoğraflardan Y2K ayakkabı kolajı</a><a href=usecases/235.md>+</a></td><td id=case-9><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276><br>Metro reklamına QR kodu ekleme</a><a href=usecases/9.md>+</a></td><td id=case-1><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276><br>Makro ürün fotoğrafını kurgulama</a><a href=usecases/1.md>+</a></td></tr>
+<tr><td id=case-1443 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>][g]<br>[Mister Cleaner logosu][g]<br>[@anefzaoui](usecases/nb3-1443.md)
+
+</td><td id=case-1444 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>][g]<br>[Hermes Studio başlığı][g]<br>[@AndrewMason7](usecases/nb3-1444.md)
+
+</td><td id=case-1445 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>][g]<br>[VibeBridge afişi][g]<br>[@buckster123](usecases/nb3-1445.md)
+
+</td></tr>
+<tr><td id=case-1489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]<br>[Çek bistrosunun kimliği][g]<br>[@lukasersil](usecases/nb3-1489.md)
+
+</td><td id=case-1499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]<br>[Haftalık yedi gönderi][g]<br>[@nunes&#95;zee](usecases/nb3-1499.md)
+
+</td><td id=case-1540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>][g]<br>[Avatar çeşitleri][g]<br>[@maxxu33](usecases/nb3-1540.md)
+
+</td></tr>
+<tr><td id=case-1340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276>][g]<br>[1983 tarzı plak kılıfı][g]<br>[@Hitanorain](usecases/nb3-1340.md)
+
+</td><td id=case-1410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276>][g]<br>[Varak logonun yakın çekimi][g]<br>[@AmirMushich](usecases/nb3-1410.md)
+
+</td><td id=case-1282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276>][g]<br>[Ayakkabı kampanyası][g]<br>[@Phatlines&#95;](usecases/nb3-1282.md)
+
+</td></tr>
+<tr><td id=case-1283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276>][g]<br>[Reklam karakteri][g]<br>[@OgarakuOny39593](usecases/nb3-1283.md)
+
+</td><td id=case-1285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276>][g]<br>[Dört hayalî marka][g]<br>[@AdventureGenAI](usecases/nb3-1285.md)
+
+</td><td id=case-1286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276>][g]<br>[Kayen görselleri][g]<br>[@tahoorsiddiqui786](usecases/nb3-1286.md)
+
+</td></tr>
+<tr><td id=case-1204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276>][g]<br>[Uyarlanabilir simge][g]<br>[@FachrulCH](usecases/nb3-1204.md)
+
+</td><td id=case-1205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276>][g]<br>[Oyun logosu ve menü][g]<br>[@Nosperad](usecases/nb3-1205.md)
+
+</td><td id=case-1038>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>][g]<br>[Dört marka][g]<br>[@Gdgtify](usecases/nb3-1038.md)
+
+</td></tr>
+<tr><td id=case-1057>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276>][g]<br>[Otomobil taslağı][g]<br>[@maxescu](usecases/nb3-1057.md)
+
+</td><td id=case-1079>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276>][g]<br>[Özel araç kaplaması][g]<br>[@abhiness](usecases/nb3-1079.md)
+
+</td><td id=case-1084>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276>][g]<br>[Kasetçalar tasarımı][g]<br>[@amlinarev](usecases/nb3-1084.md)
+
+</td></tr>
+<tr><td id=case-1092>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276>][g]<br>[Portal kampanyası][g]<br>[@rg5353070](usecases/nb3-1092.md)
+
+</td><td id=case-914>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276>][g]<br>[Tatlı reklamı][g]<br>[@heygasatrya](usecases/nb3-914.md)
+
+</td><td id=case-915>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]<br>[Eşofman reklamı][g]<br>[@jeremyrholst](usecases/nb3-915.md)
+
+</td></tr>
+<tr><td id=case-471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]<br>[Şablondaki marka adını değiştirerek dikey tanıtım filmi üretme][g]<br>[@AmirMushich](usecases/471.md)
+
+</td><td id=case-243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]<br>[Düzleştirilmiş logoyu düzenlenebilir katmanlara ayırma][g]<br>[@SRKDAN](usecases/243.md)
+
+</td><td id=case-676>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]<br>[Parfüm reklamını beş görsel varlığa ayırma][g]<br>[@okumuratakashix](usecases/676.md)
+
+</td></tr>
+<tr><td id=case-771>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]<br>[Reklamı yeniden kurma][g]<br>[@nikopo545](usecases/nb3-771.md)
+
+</td><td id=case-765>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]<br>[Muz suyu reklamı][g]<br>[@su&#95;nagomi](usecases/nb3-765.md)
+
+</td><td id=case-687>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276>][g]<br>[Reklam için ayrıntılı endüstriyel bileşenler oluşturma][g]<br>[@antonyaigc](usecases/687.md)
+
+</td></tr>
+<tr><td id=case-658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276>][g]<br>[Bir üründen markalı giyim tasarlama][g]<br>[@Gdgtify](usecases/658.md)
+
+</td><td id=case-437>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276>][g]<br>[İki sigara paketi parodisi tasarımı][g]<br>[@xxxxxyy313](usecases/437.md)
+
+</td><td id=case-414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]<br>[Üretilen atıştırmalık görselini Flow’da canlandırma][g]<br>[@dmgerbino](usecases/414.md)
+
+</td></tr>
+<tr><td id=case-393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276>][g]<br>[Gemini için farklı logo taslakları][g]<br>[@pyzoman1](usecases/393.md)
+
+</td><td id=case-332>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276>][g]<br>[Doğa yürüyüşü markası için görsel kimlik][g]<br>[@NouraAbraham](usecases/332.md)
+
+</td><td id=case-308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276>][g]<br>[Yerel düzenlemelerle dört reklam varyantı hazırlama][g]<br>[@spect3ral](usecases/308.md)
+
+</td></tr>
+<tr><td id=case-294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276>][g]<br>[Karavan markası için reklam görseli][g]<br>[@tomidelu&#95;](usecases/294.md)
+
+</td><td id=case-267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]<br>[Reklam görselini düzenlenebilir katmanlara ayırma][g]<br>[@kairogen&#95;ai](usecases/267.md)
+
+</td><td id=case-248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276>][g]<br>[Tek ürün görselinden dört reklam düzenlemesi][g]<br>[@HeyOz&#95;AI](usecases/248.md)
+
+</td></tr>
+<tr><td id=case-235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276>][g]<br>[Referans fotoğraflardan Y2K ayakkabı kolajı][g]<br>[@ayaboch](usecases/235.md)
+
+</td><td id=case-9>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276>][g]<br>[Metro reklamına QR kodu ekleme][g]<br>[@fofrAI](usecases/9.md)
+
+</td><td id=case-1>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276>][g]<br>[Makro ürün fotoğrafını kurgulama][g]<br>[@AmirMushich](usecases/1.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -452,19 +2984,180 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### E-ticaret ve ürün maketleri
 
 <table><tbody valign=top>
-<tr><td id=case-1488 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beyaz şampuan şişesi</a><a href=usecases/nb3-1488.md>+</a></td><td id=case-1501 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Logo ve küçük yazı</a><a href=usecases/nb3-1501.md>+</a></td><td id=case-1504 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lüks ürün çekimi</a><a href=usecases/nb3-1504.md>+</a></td></tr>
-<tr><td id=case-1509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cilt bakımı reklamı</a><a href=usecases/nb3-1509.md>+</a></td><td id=case-1527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276><br>Altı atıştırmalık reklamı</a><a href=usecases/nb3-1527.md>+</a></td><td id=case-1533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276><br>Burger kesiti</a><a href=usecases/nb3-1533.md>+</a></td></tr>
-<tr><td id=case-1544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276><br>E-mürekkepli cüzdan</a><a href=usecases/nb3-1544.md>+</a></td><td id=case-1338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276><br>Mobil burger menüsü</a><a href=usecases/nb3-1338.md>+</a></td><td id=case-1341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276><br>Baharat kartları</a><a href=usecases/nb3-1341.md>+</a></td></tr>
-<tr><td id=case-1382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gün ışığında güneş kremi</a><a href=usecases/nb3-1382.md>+</a></td><td id=case-1383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mum reklamı ilk karesi</a><a href=usecases/nb3-1383.md>+</a></td><td id=case-1284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276><br>Dört ürün çekimi</a><a href=usecases/nb3-1284.md>+</a></td></tr>
-<tr><td id=case-1143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22 mum görseli</a><a href=usecases/nb3-1143.md>+</a></td><td id=case-1144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276><br>Yılbaşı kampanyası</a><a href=usecases/nb3-1144.md>+</a></td><td id=case-1145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276><br>Tatlı slaytları</a><a href=usecases/nb3-1145.md>+</a></td></tr>
-<tr><td id=case-1146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276><br>Havada asılı kazak</a><a href=usecases/nb3-1146.md>+</a></td><td id=case-1147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276><br>Dokuz ürün fotoğrafı</a><a href=usecases/nb3-1147.md>+</a></td><td id=case-1175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kıyafetten mağazaya</a><a href=usecases/nb3-1175.md>+</a></td></tr>
-<tr><td id=case-1101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276><br>Fark haritasıyla koltuk kumaşı seçimi</a><a href=usecases/nb3-1101.md>+</a></td><td id=case-1040><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört ürün açısı</a><a href=usecases/nb3-1040.md>+</a></td><td id=case-910><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>100 ürün maketi</a><a href=usecases/nb3-910.md>+</a></td></tr>
-<tr><td id=case-911><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276><br>Giysi kesitleri</a><a href=usecases/nb3-911.md>+</a></td><td id=case-912><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kıvrımlarda yazı</a><a href=usecases/nb3-912.md>+</a></td><td id=case-913><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276><br>Şapkanın arkası</a><a href=usecases/nb3-913.md>+</a></td></tr>
-<tr><td id=case-488><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fotoğraftaki poz ve 3B telefonla düzenlenebilir marka maketi oluşturma</a><a href=usecases/488.md>+</a></td><td id=case-690><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276><br>Küçük işletme ürün fotoğrafını stüdyo çekimlerine dönüştürme</a><a href=usecases/690.md>+</a></td><td id=case-370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Telefon maketi için elleri katmana ayırma</a><a href=usecases/370.md>+</a></td></tr>
-<tr><td id=case-689><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276><br>Ürün lansmanı için fotoğraf seti hazırlama</a><a href=usecases/689.md>+</a></td><td id=case-627><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üstten çekilmiş ürün fotoğrafından dokuz öğeyi ayırma</a><a href=usecases/627.md>+</a></td><td id=case-448><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276><br>Kavanoz fotoğrafını katmanlara ayırıp yerel düzenleme yapma</a><a href=usecases/448.md>+</a></td></tr>
-<tr><td id=case-416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sonraki düzenlemeler için PNG ve SVG seçme</a><a href=usecases/416.md>+</a></td><td id=case-307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ambalaj yazısını Korece metinle değiştirme</a><a href=usecases/307.md>+</a></td><td id=case-279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276><br>Ürünü yeniden çizmeden çevresini düzenlemeyi sınama</a><a href=usecases/279.md>+</a></td></tr>
-<tr><td id=case-262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276><br>Kupayı yeniden renklendirirken çevre piksellerini koruma</a><a href=usecases/262.md>+</a></td><td id=case-257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276><br>Ürün fotoğraflarıyla sanal kıyafet deneme</a><a href=usecases/257.md>+</a></td><td id=case-228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276><br>Yayımlanmış bir istemi kendi tasarımına uygulama</a><a href=usecases/228.md>+</a></td></tr>
-<tr><td id=case-70><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretim sonrası ürün yazısını değiştirme</a><a href=usecases/70.md>+</a></td><td id=case-5><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276><br>Markaya özel orijinallik kartı oluşturma</a><a href=usecases/5.md>+</a></td><td></td></tr>
+<tr><td id=case-1606 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[Tek şişe dört reklam][g]<br>[@socialwithaayan](usecases/nb3-1606.md)
+
+</td><td id=case-1659 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[Dağınık fotoğraftan reklama][g]<br>[@SaulPuican](usecases/nb3-1659.md)
+
+</td><td id=case-1488 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]<br>[Beyaz şampuan şişesi][g]<br>[@EntrepreneursAI](usecases/nb3-1488.md)
+
+</td></tr>
+<tr><td id=case-1501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]<br>[Logo ve küçük yazı][g]<br>[@jbedu&#95;cg](usecases/nb3-1501.md)
+
+</td><td id=case-1504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]<br>[Lüks ürün çekimi][g]<br>[@Kanojiyaaakash1](usecases/nb3-1504.md)
+
+</td><td id=case-1509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]<br>[Cilt bakımı reklamı][g]<br>[@DiamondAicreate](usecases/nb3-1509.md)
+
+</td></tr>
+<tr><td id=case-1527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>][g]<br>[Altı atıştırmalık reklamı][g]<br>[@asdhmagency](usecases/nb3-1527.md)
+
+</td><td id=case-1533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>][g]<br>[Burger kesiti][g]<br>[@Rakel076](usecases/nb3-1533.md)
+
+</td><td id=case-1544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>][g]<br>[E-mürekkepli cüzdan][g]<br>[@amlinarev](usecases/nb3-1544.md)
+
+</td></tr>
+<tr><td id=case-1338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276>][g]<br>[Mobil burger menüsü][g]<br>[@sydhmwd031-sys](usecases/nb3-1338.md)
+
+</td><td id=case-1341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276>][g]<br>[Baharat kartları][g]<br>[@Akismo](usecases/nb3-1341.md)
+
+</td><td id=case-1382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]<br>[Gün ışığında güneş kremi][g]<br>[@tripleaforai](usecases/nb3-1382.md)
+
+</td></tr>
+<tr><td id=case-1383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]<br>[Mum reklamı ilk karesi][g]<br>[@AdventureGenAI](usecases/nb3-1383.md)
+
+</td><td id=case-1284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276>][g]<br>[Dört ürün çekimi][g]<br>[@heygasatrya](usecases/nb3-1284.md)
+
+</td><td id=case-1143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]<br>[22 mum görseli][g]<br>[@EvoLinkAi](usecases/nb3-1143.md)
+
+</td></tr>
+<tr><td id=case-1144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276>][g]<br>[Yılbaşı kampanyası][g]<br>[@EvoLinkAi](usecases/nb3-1144.md)
+
+</td><td id=case-1145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276>][g]<br>[Tatlı slaytları][g]<br>[@heygasatrya](usecases/nb3-1145.md)
+
+</td><td id=case-1146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276>][g]<br>[Havada asılı kazak][g]<br>[@Rakel076](usecases/nb3-1146.md)
+
+</td></tr>
+<tr><td id=case-1147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276>][g]<br>[Dokuz ürün fotoğrafı][g]<br>[@Vosikkk](usecases/nb3-1147.md)
+
+</td><td id=case-1175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]<br>[Kıyafetten mağazaya][g]<br>[@figmaweave](usecases/nb3-1175.md)
+
+</td><td id=case-1101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276>][g]<br>[Fark haritasıyla koltuk kumaşı seçimi][g]<br>[@Sam1983Aing](usecases/nb3-1101.md)
+
+</td></tr>
+<tr><td id=case-1040>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]<br>[Dört ürün açısı][g]<br>[@adamuchigabriel](usecases/nb3-1040.md)
+
+</td><td id=case-910>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]<br>[100 ürün maketi][g]<br>[@jacknonstop](usecases/nb3-910.md)
+
+</td><td id=case-911>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276>][g]<br>[Giysi kesitleri][g]<br>[@Meacham2022](usecases/nb3-911.md)
+
+</td></tr>
+<tr><td id=case-912>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]<br>[Kıvrımlarda yazı][g]<br>[@Hugh96Mh](usecases/nb3-912.md)
+
+</td><td id=case-913>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276>][g]<br>[Şapkanın arkası][g]<br>[@heathergreen](usecases/nb3-913.md)
+
+</td><td id=case-488>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]<br>[Fotoğraftaki poz ve 3B telefonla düzenlenebilir marka maketi oluşturma][g]<br>[@rahulbhadoriiya](usecases/488.md)
+
+</td></tr>
+<tr><td id=case-690>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>][g]<br>[Küçük işletme ürün fotoğrafını stüdyo çekimlerine dönüştürme][g]<br>[@heygasatrya](usecases/690.md)
+
+</td><td id=case-370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]<br>[Telefon maketi için elleri katmana ayırma][g]<br>[@nikosolenne](usecases/370.md)
+
+</td><td id=case-689>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276>][g]<br>[Ürün lansmanı için fotoğraf seti hazırlama][g]<br>[@menrva33](usecases/689.md)
+
+</td></tr>
+<tr><td id=case-627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]<br>[Üstten çekilmiş ürün fotoğrafından dokuz öğeyi ayırma][g]<br>[@CiJianchao](usecases/627.md)
+
+</td><td id=case-448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276>][g]<br>[Kavanoz fotoğrafını katmanlara ayırıp yerel düzenleme yapma][g]<br>[@zhangweigt4](usecases/448.md)
+
+</td><td id=case-416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]<br>[Sonraki düzenlemeler için PNG ve SVG seçme][g]<br>[@FalconG&#95;J](usecases/416.md)
+
+</td></tr>
+<tr><td id=case-307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]<br>[Ambalaj yazısını Korece metinle değiştirme][g]<br>[@Shtihmas11](usecases/307.md)
+
+</td><td id=case-279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276>][g]<br>[Ürünü yeniden çizmeden çevresini düzenlemeyi sınama][g]<br>[@mosegaard](usecases/279.md)
+
+</td><td id=case-262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276>][g]<br>[Kupayı yeniden renklendirirken çevre piksellerini koruma][g]<br>[@BrandonCoatesAI](usecases/262.md)
+
+</td></tr>
+<tr><td id=case-257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>][g]<br>[Ürün fotoğraflarıyla sanal kıyafet deneme][g]<br>[@chicageek](usecases/257.md)
+
+</td><td id=case-228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276>][g]<br>[Yayımlanmış bir istemi kendi tasarımına uygulama][g]<br>[@acream&#95;1](usecases/228.md)
+
+</td><td id=case-70>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]<br>[Üretim sonrası ürün yazısını değiştirme][g]<br>[@alexmichael](usecases/70.md)
+
+</td></tr>
+<tr><td id=case-5>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276>][g]<br>[Markaya özel orijinallik kartı oluşturma][g]<br>[@AmirMushich](usecases/5.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -472,21 +3165,197 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Afiş ve grafik tasarım
 
 <table><tbody valign=top>
-<tr><td id=case-1446 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276><br>Yirmi yıl sonu afişi</a><a href=usecases/nb3-1446.md>+</a></td><td id=case-1535 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276><br>Beş satırlık afiş</a><a href=usecases/nb3-1535.md>+</a></td><td id=case-1389 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276><br>Minyatür şehir kapağı</a><a href=usecases/nb3-1389.md>+</a></td></tr>
-<tr><td id=case-1308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276><br>Kent tipografisi</a><a href=usecases/nb3-1308.md>+</a></td><td id=case-1310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276><br>70’lerin TV grafikleri</a><a href=usecases/nb3-1310.md>+</a></td><td id=case-1033><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276><br>Karakter afişi</a><a href=usecases/nb3-1033.md>+</a></td></tr>
-<tr><td id=case-1035><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276><br>Camda afiş</a><a href=usecases/nb3-1035.md>+</a></td><td id=case-1036><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276><br>Gezi kolajı</a><a href=usecases/nb3-1036.md>+</a></td><td id=case-1037><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı oyun kapağı</a><a href=usecases/nb3-1037.md>+</a></td></tr>
-<tr><td id=case-1060><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276><br>Kapak düzeni</a><a href=usecases/nb3-1060.md>+</a></td><td id=case-916><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şarkı sözlerinden kapak</a><a href=usecases/nb3-916.md>+</a></td><td id=case-917><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276><br>Okul afişi</a><a href=usecases/nb3-917.md>+</a></td></tr>
-<tr><td id=case-80><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Motosikleti yeniden renklendirme, başlığı değiştirme, katmanları ayırma</a><a href=usecases/80.md>+</a></td><td id=case-386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fiziksel eskiz defterini dijitalleştirme</a><a href=usecases/386.md>+</a></td><td id=case-74><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çanta ve albüm kapağında Japonca tipografiyi test etme</a><a href=usecases/74.md>+</a></td></tr>
-<tr><td id=case-787><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276><br>Udemy kapakları</a><a href=usecases/nb3-787.md>+</a></td><td id=case-769><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276><br>Kyoto kesitleri</a><a href=usecases/nb3-769.md>+</a></td><td id=case-630><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276><br>Fotoğraflara okunabilir kelimeler gizleme</a><a href=usecases/630.md>+</a></td></tr>
-<tr><td id=case-629><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276><br>Dizgiyi koruyarak aydınlatma ekleme</a><a href=usecases/629.md>+</a></td><td id=case-626><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir açılış sayfasını üç banner boyutuna uyarlama</a><a href=usecases/626.md>+</a></td><td id=case-624><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Web sitesi duyuru görselinin metnini kontrol etme</a><a href=usecases/624.md>+</a></td></tr>
-<tr><td id=case-551><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Film afişini dört istemle düzenleme</a><a href=usecases/551.md>+</a></td><td id=case-550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276><br>Hamlet&#x27;ten bir sahneyi poster olarak dizme</a><a href=usecases/550.md>+</a></td><td id=case-495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276><br>Casus aile afişinin kompozisyonuyla karakter uyarlaması yapma</a><a href=usecases/495.md>+</a></td></tr>
-<tr><td id=case-457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276><br>Afişi netleştirip kedi tasvirini düzeltme</a><a href=usecases/457.md>+</a></td><td id=case-433><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Konser tarihini, ardından bilet fiyatını SVG’de değiştirme</a><a href=usecases/433.md>+</a></td><td id=case-422><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir çiçeği ve logo yazısını değiştirme</a><a href=usecases/422.md>+</a></td></tr>
-<tr><td id=case-420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Restoran broşüründe tek fiyatı değiştirme</a><a href=usecases/420.md>+</a></td><td id=case-397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276><br>Metinli Japon dergi çift sayfası oluşturma</a><a href=usecases/397.md>+</a></td><td id=case-391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Atölye için yerel tanıtım broşürleri hazırlama</a><a href=usecases/391.md>+</a></td></tr>
-<tr><td id=case-390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276><br>Anime posterlerinden dikey kitap sırtları üretme</a><a href=usecases/390.md>+</a></td><td id=case-383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kapak yazısını arka planı silinmiş karakterlerin arkasına yerleştirme</a><a href=usecases/383.md>+</a></td><td id=case-381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276><br>Üretilen görsellerde yoğun Japonca dizgiyi inceleme</a><a href=usecases/381.md>+</a></td></tr>
-<tr><td id=case-302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dışa aktarılan SVG’de kitap kapağı yazısını düzenleme</a><a href=usecases/302.md>+</a></td><td id=case-273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276><br>Roket posterini şeffaf öğelere ayırma</a><a href=usecases/273.md>+</a></td><td id=case-255><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Film başlığının tipografisini kontrol paneliyle yönetme</a><a href=usecases/255.md>+</a></td></tr>
-<tr><td id=case-242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Neon tabelayı hizalı ışık katmanlarıyla canlandırma</a><a href=usecases/242.md>+</a></td><td id=case-129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276><br>Küçük yazıyı, tabelaları ve saydam varlıkları test etme</a><a href=usecases/129.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek stüdyoda yarı saydamlığı ve düzenlenebilir SVG&#x27;yi test etme</a><a href=usecases/61.md>+</a></td></tr>
-<tr><td id=case-35><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276><br>Süslü gotik dantel yazı oluşturma</a><a href=usecases/35.md>+</a></td><td id=case-31><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276><br>Kendi içinde tekrarlanan plak kapağı oluşturma</a><a href=usecases/31.md>+</a></td><td id=case-25><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276><br>Gümüş tonlu brütalist el ilanı tasarlama</a><a href=usecases/25.md>+</a></td></tr>
-<tr><td id=case-8><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276><br>Hayalî fotoğraf kitabı sayfaları üretme</a><a href=usecases/8.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1649 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid tipografisi][g]<br>[@DamienService](usecases/nb3-1649.md)
+
+</td><td id=case-1446 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276>][g]<br>[Yirmi yıl sonu afişi][g]<br>[@suke9800](usecases/nb3-1446.md)
+
+</td><td id=case-1535 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276>][g]<br>[Beş satırlık afiş][g]<br>[@createwithabs](usecases/nb3-1535.md)
+
+</td></tr>
+<tr><td id=case-1389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276>][g]<br>[Minyatür şehir kapağı][g]<br>[@boss&#95;leo&#95;liu](usecases/nb3-1389.md)
+
+</td><td id=case-1308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276>][g]<br>[Kent tipografisi][g]<br>[@Gdgtify](usecases/nb3-1308.md)
+
+</td><td id=case-1310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276>][g]<br>[70’lerin TV grafikleri][g]<br>[@Gdgtify](usecases/nb3-1310.md)
+
+</td></tr>
+<tr><td id=case-1033>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276>][g]<br>[Karakter afişi][g]<br>[@watermoonstudio](usecases/nb3-1033.md)
+
+</td><td id=case-1035>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276>][g]<br>[Camda afiş][g]<br>[@endangered&#95;ai](usecases/nb3-1035.md)
+
+</td><td id=case-1036>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276>][g]<br>[Gezi kolajı][g]<br>[@iamsoulAI](usecases/nb3-1036.md)
+
+</td></tr>
+<tr><td id=case-1037>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276>][g]<br>[Katmanlı oyun kapağı][g]<br>[@NEIGHBOR&#95;MONKEY](usecases/nb3-1037.md)
+
+</td><td id=case-1060>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276>][g]<br>[Kapak düzeni][g]<br>[@antonyaigc](usecases/nb3-1060.md)
+
+</td><td id=case-916>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276>][g]<br>[Şarkı sözlerinden kapak][g]<br>[@Ohki](usecases/nb3-916.md)
+
+</td></tr>
+<tr><td id=case-917>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276>][g]<br>[Okul afişi][g]<br>[@Shadowsync2070s](usecases/nb3-917.md)
+
+</td><td id=case-80>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276>][g]<br>[Motosikleti yeniden renklendirme, başlığı değiştirme, katmanları ayırma][g]<br>[@direkturcrypto](usecases/80.md)
+
+</td><td id=case-386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276>][g]<br>[Fiziksel eskiz defterini dijitalleştirme][g]<br>[@crtvTeknologist](usecases/386.md)
+
+</td></tr>
+<tr><td id=case-74>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276>][g]<br>[Çanta ve albüm kapağında Japonca tipografiyi test etme][g]<br>[@ctgptlb](usecases/74.md)
+
+</td><td id=case-787>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276>][g]<br>[Udemy kapakları][g]<br>[@bushdog](usecases/nb3-787.md)
+
+</td><td id=case-769>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276>][g]<br>[Kyoto kesitleri][g]<br>[@tekitoo&#95;T&#95;cher](usecases/nb3-769.md)
+
+</td></tr>
+<tr><td id=case-630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276>][g]<br>[Fotoğraflara okunabilir kelimeler gizleme][g]<br>[@nateherk](usecases/630.md)
+
+</td><td id=case-629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276>][g]<br>[Dizgiyi koruyarak aydınlatma ekleme][g]<br>[@iibu&#95;jp](usecases/629.md)
+
+</td><td id=case-626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276>][g]<br>[Bir açılış sayfasını üç banner boyutuna uyarlama][g]<br>[@satomi112504](usecases/626.md)
+
+</td></tr>
+<tr><td id=case-624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276>][g]<br>[Web sitesi duyuru görselinin metnini kontrol etme][g]<br>[@isshy&#95;ai&#95;life](usecases/624.md)
+
+</td><td id=case-551>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276>][g]<br>[Film afişini dört istemle düzenleme][g]<br>[@bhushanpawar&#95;ai](usecases/551.md)
+
+</td><td id=case-550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276>][g]<br>[Hamlet'ten bir sahneyi poster olarak dizme][g]<br>[@emollick](usecases/550.md)
+
+</td></tr>
+<tr><td id=case-495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276>][g]<br>[Casus aile afişinin kompozisyonuyla karakter uyarlaması yapma][g]<br>[@PotatoCrusaderV](usecases/495.md)
+
+</td><td id=case-457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276>][g]<br>[Afişi netleştirip kedi tasvirini düzeltme][g]<br>[@PleistosceneLyf](usecases/457.md)
+
+</td><td id=case-433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276>][g]<br>[Konser tarihini, ardından bilet fiyatını SVG’de değiştirme][g]<br>[@Bezalel&#95;X](usecases/433.md)
+
+</td></tr>
+<tr><td id=case-422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276>][g]<br>[Bir çiçeği ve logo yazısını değiştirme][g]<br>[@konmari&#95;tweet](usecases/422.md)
+
+</td><td id=case-420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276>][g]<br>[Restoran broşüründe tek fiyatı değiştirme][g]<br>[@kicdcry](usecases/420.md)
+
+</td><td id=case-397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276>][g]<br>[Metinli Japon dergi çift sayfası oluşturma][g]<br>[@toshikaz55](usecases/397.md)
+
+</td></tr>
+<tr><td id=case-391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276>][g]<br>[Atölye için yerel tanıtım broşürleri hazırlama][g]<br>[@TheValues](usecases/391.md)
+
+</td><td id=case-390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276>][g]<br>[Anime posterlerinden dikey kitap sırtları üretme][g]<br>[@aimikoda](usecases/390.md)
+
+</td><td id=case-383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276>][g]<br>[Kapak yazısını arka planı silinmiş karakterlerin arkasına yerleştirme][g]<br>[@RBLabQ](usecases/383.md)
+
+</td></tr>
+<tr><td id=case-381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276>][g]<br>[Üretilen görsellerde yoğun Japonca dizgiyi inceleme][g]<br>[@DaysHakuba](usecases/381.md)
+
+</td><td id=case-302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276>][g]<br>[Dışa aktarılan SVG’de kitap kapağı yazısını düzenleme][g]<br>[@NirDiamantAI](usecases/302.md)
+
+</td><td id=case-273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276>][g]<br>[Roket posterini şeffaf öğelere ayırma][g]<br>[@dasfacc](usecases/273.md)
+
+</td></tr>
+<tr><td id=case-255>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276>][g]<br>[Film başlığının tipografisini kontrol paneliyle yönetme][g]<br>[@soumyadesign](usecases/255.md)
+
+</td><td id=case-242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276>][g]<br>[Neon tabelayı hizalı ışık katmanlarıyla canlandırma][g]<br>[@gcduncombe](usecases/242.md)
+
+</td><td id=case-129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276>][g]<br>[Küçük yazıyı, tabelaları ve saydam varlıkları test etme][g]<br>[@nayuengin](usecases/129.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[Tek stüdyoda yarı saydamlığı ve düzenlenebilir SVG'yi test etme][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-35>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276>][g]<br>[Süslü gotik dantel yazı oluşturma][g]<br>[@nmatares](usecases/35.md)
+
+</td><td id=case-31>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276>][g]<br>[Kendi içinde tekrarlanan plak kapağı oluşturma][g]<br>[@fofrAI](usecases/31.md)
+
+</td></tr>
+<tr><td id=case-25>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276>][g]<br>[Gümüş tonlu brütalist el ilanı tasarlama][g]<br>[@blueemi99](usecases/25.md)
+
+</td><td id=case-8>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276>][g]<br>[Hayalî fotoğraf kitabı sayfaları üretme][g]<br>[@fofrAI](usecases/8.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="poster-25d"></a>
@@ -494,19 +3363,175 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### 2,5D afişler ve kartlar
 
 <table><tbody valign=top>
-<tr><td id=case-1441 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Liman tramvayında derinlik</a><a href=usecases/nb3-1441.md>+</a></td><td id=case-1365 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaks kâğıt kart</a><a href=usecases/nb3-1365.md>+</a></td><td id=case-1366 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kabartmalı Noel fotoğrafı</a><a href=usecases/nb3-1366.md>+</a></td></tr>
-<tr><td id=case-1247><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman hizalama</a><a href=usecases/nb3-1247.md>+</a></td><td id=case-1130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276><br>Katmanlar arası kamera</a><a href=usecases/nb3-1130.md>+</a></td><td id=case-1039><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı derinlik</a><a href=usecases/nb3-1039.md>+</a></td></tr>
-<tr><td id=case-906><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>25 katmanlı garaj</a><a href=usecases/nb3-906.md>+</a></td><td id=case-907><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç katmanlı paralaks</a><a href=usecases/nb3-907.md>+</a></td><td id=case-908><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kitapta okyanus</a><a href=usecases/nb3-908.md>+</a></td></tr>
-<tr><td id=case-909><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ürün paralaksı</a><a href=usecases/nb3-909.md>+</a></td><td id=case-547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ürün posterlerini 60 FPS paralaksla işleme</a><a href=usecases/547.md>+</a></td><td id=case-470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pokémon kartlarına 2,5B paralaks efekti verme</a><a href=usecases/470.md>+</a></td></tr>
-<tr><td id=case-462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaks efektli bir sahneyi DVD’ye yazma</a><a href=usecases/462.md>+</a></td><td id=case-779><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Jimbocho afişi</a><a href=usecases/nb3-779.md>+</a></td><td id=case-778><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kart çizimi</a><a href=usecases/nb3-778.md>+</a></td></tr>
-<tr><td id=case-776><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>74 etkileşimli katman</a><a href=usecases/nb3-776.md>+</a></td><td id=case-761><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı hologram</a><a href=usecases/nb3-761.md>+</a></td><td id=case-760><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli kart</a><a href=usecases/nb3-760.md>+</a></td></tr>
-<tr><td id=case-750><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>18 katmanlı kart</a><a href=usecases/nb3-750.md>+</a></td><td id=case-725><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2,5B afiş</a><a href=usecases/nb3-725.md>+</a></td><td id=case-712><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muse kartı</a><a href=usecases/nb3-712.md>+</a></td></tr>
-<tr><td id=case-703><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Holografik kartlar</a><a href=usecases/nb3-703.md>+</a></td><td id=case-695><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eğimli kartlar</a><a href=usecases/nb3-695.md>+</a></td><td id=case-673><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Guaş manzarayı on beş katmana ayırma</a><a href=usecases/673.md>+</a></td></tr>
-<tr><td id=case-670><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir fotoğrafı derinlik katmanlarına ayırıp açma</a><a href=usecases/670.md>+</a></td><td id=case-669><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz katmanlı, ışıklı kâğıt gölge kutusu yapma</a><a href=usecases/669.md>+</a></td><td id=case-644><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bilim kurgu kentini altı derinlik katmanına ayırma</a><a href=usecases/644.md>+</a></td></tr>
-<tr><td id=case-641><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düz görselden derinlik ağı oluşturma</a><a href=usecases/641.md>+</a></td><td id=case-640><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çok düzlemli kamerayı WebGL2&#x27;de yeniden kurma</a><a href=usecases/640.md>+</a></td><td id=case-601><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yakın ve uzak katmanları farklı hızlarda hareket ettirme</a><a href=usecases/601.md>+</a></td></tr>
-<tr><td id=case-600><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.js&#x27;de beş katmanlı su altı sahnesi kurma</a><a href=usecases/600.md>+</a></td><td id=case-599><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş katmandan hareketli derin çerçeve oluşturma</a><a href=usecases/599.md>+</a></td><td id=case-552><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört görüntü haritasıyla holografik kartı yeniden aydınlatma</a><a href=usecases/552.md>+</a></td></tr>
-<tr><td id=case-549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seranın durağan görselini dört derinlik katmanına ayırma</a><a href=usecases/549.md>+</a></td><td id=case-548><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL&#x27;de holografik koleksiyon kartı oluşturma</a><a href=usecases/548.md>+</a></td><td id=case-546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Öne çıkan 3B posterler için bir stüdyo kurma</a><a href=usecases/546.md>+</a></td></tr>
-<tr><td id=case-515><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flow’da postere 2.5D paralaks ekleyin</a><a href=usecases/515.md>+</a></td><td id=case-505><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf katmanlardan kesintisiz paralaks döngüleri oluşturma</a><a href=usecases/505.md>+</a></td><td></td></tr>
+<tr><td id=case-1643 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[Çerçeveden çıkan robot][g]<br>[@FiniYang](usecases/nb3-1643.md)
+
+</td><td id=case-1441 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276>][g]<br>[Liman tramvayında derinlik][g]<br>[@Toolsai](usecases/nb3-1441.md)
+
+</td><td id=case-1365 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276>][g]<br>[Paralaks kâğıt kart][g]<br>[@elle&#95;elle&#95;e](usecases/nb3-1365.md)
+
+</td></tr>
+<tr><td id=case-1366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276>][g]<br>[Kabartmalı Noel fotoğrafı][g]<br>[@agent&#95;veyrul](usecases/nb3-1366.md)
+
+</td><td id=case-1247>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276>][g]<br>[Katman hizalama][g]<br>[@maobao&#95;ai](usecases/nb3-1247.md)
+
+</td><td id=case-1130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276>][g]<br>[Katmanlar arası kamera][g]<br>[@llz0072](usecases/nb3-1130.md)
+
+</td></tr>
+<tr><td id=case-1039>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276>][g]<br>[Katmanlı derinlik][g]<br>[@AwajiAqua](usecases/nb3-1039.md)
+
+</td><td id=case-906>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276>][g]<br>[25 katmanlı garaj][g]<br>[@kawasaki&#95;aic](usecases/nb3-906.md)
+
+</td><td id=case-907>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276>][g]<br>[Üç katmanlı paralaks][g]<br>[@AvantiDx](usecases/nb3-907.md)
+
+</td></tr>
+<tr><td id=case-908>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276>][g]<br>[Kitapta okyanus][g]<br>[@Mrzxy91](usecases/nb3-908.md)
+
+</td><td id=case-909>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276>][g]<br>[Ürün paralaksı][g]<br>[@HeyerSascha](usecases/nb3-909.md)
+
+</td><td id=case-547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276>][g]<br>[Ürün posterlerini 60 FPS paralaksla işleme][g]<br>[@maobao&#95;ai](usecases/547.md)
+
+</td></tr>
+<tr><td id=case-470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276>][g]<br>[Pokémon kartlarına 2,5B paralaks efekti verme][g]<br>[@LerSentAI](usecases/470.md)
+
+</td><td id=case-462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276>][g]<br>[Paralaks efektli bir sahneyi DVD’ye yazma][g]<br>[@chiu&#95;hans](usecases/462.md)
+
+</td><td id=case-779>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276>][g]<br>[Jimbocho afişi][g]<br>[@sugimoto&#95;design](usecases/nb3-779.md)
+
+</td></tr>
+<tr><td id=case-778>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276>][g]<br>[Kart çizimi][g]<br>[@reneromero08](usecases/nb3-778.md)
+
+</td><td id=case-776>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276>][g]<br>[74 etkileşimli katman][g]<br>[@TinaLearning](usecases/nb3-776.md)
+
+</td><td id=case-761>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276>][g]<br>[Katmanlı hologram][g]<br>[@hinata877889737](usecases/nb3-761.md)
+
+</td></tr>
+<tr><td id=case-760>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276>][g]<br>[Etkileşimli kart][g]<br>[@hinata877889737](usecases/nb3-760.md)
+
+</td><td id=case-750>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276>][g]<br>[18 katmanlı kart][g]<br>[@badanmunut](usecases/nb3-750.md)
+
+</td><td id=case-725>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276>][g]<br>[2,5B afiş][g]<br>[@cheerselflin](usecases/nb3-725.md)
+
+</td></tr>
+<tr><td id=case-712>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276>][g]<br>[Muse kartı][g]<br>[@abss884](usecases/nb3-712.md)
+
+</td><td id=case-703>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276>][g]<br>[Holografik kartlar][g]<br>[@Moblacksoil](usecases/nb3-703.md)
+
+</td><td id=case-695>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276>][g]<br>[Eğimli kartlar][g]<br>[@yrzhe&#95;top](usecases/nb3-695.md)
+
+</td></tr>
+<tr><td id=case-673>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276>][g]<br>[Guaş manzarayı on beş katmana ayırma][g]<br>[@t&#95;h&#95;builds](usecases/673.md)
+
+</td><td id=case-670>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276>][g]<br>[Bir fotoğrafı derinlik katmanlarına ayırıp açma][g]<br>[@tokufxug](usecases/670.md)
+
+</td><td id=case-669>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276>][g]<br>[Sekiz katmanlı, ışıklı kâğıt gölge kutusu yapma][g]<br>[@CeceMakes](usecases/669.md)
+
+</td></tr>
+<tr><td id=case-644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276>][g]<br>[Bilim kurgu kentini altı derinlik katmanına ayırma][g]<br>[@NotInYourFeed](usecases/644.md)
+
+</td><td id=case-641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276>][g]<br>[Düz görselden derinlik ağı oluşturma][g]<br>[@KimTheara18](usecases/641.md)
+
+</td><td id=case-640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276>][g]<br>[Çok düzlemli kamerayı WebGL2'de yeniden kurma][g]<br>[@adayer&#95;](usecases/640.md)
+
+</td></tr>
+<tr><td id=case-601>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276>][g]<br>[Yakın ve uzak katmanları farklı hızlarda hareket ettirme][g]<br>[@ponzponz15](usecases/601.md)
+
+</td><td id=case-600>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276>][g]<br>[Three.js'de beş katmanlı su altı sahnesi kurma][g]<br>[@ryma&#95;jp](usecases/600.md)
+
+</td><td id=case-599>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276>][g]<br>[Beş katmandan hareketli derin çerçeve oluşturma][g]<br>[@dodoaiaikk](usecases/599.md)
+
+</td></tr>
+<tr><td id=case-552>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276>][g]<br>[Dört görüntü haritasıyla holografik kartı yeniden aydınlatma][g]<br>[@Moblacksoil](usecases/552.md)
+
+</td><td id=case-549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276>][g]<br>[Seranın durağan görselini dört derinlik katmanına ayırma][g]<br>[@benlinbaofu](usecases/549.md)
+
+</td><td id=case-548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276>][g]<br>[WebGL'de holografik koleksiyon kartı oluşturma][g]<br>[@Kedashu](usecases/548.md)
+
+</td></tr>
+<tr><td id=case-546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276>][g]<br>[Öne çıkan 3B posterler için bir stüdyo kurma][g]<br>[@antigravity](usecases/546.md)
+
+</td><td id=case-515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276>][g]<br>[Google Flow’da postere 2.5D paralaks ekleyin][g]<br>[@linlin454136](usecases/515.md)
+
+</td><td id=case-505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276>][g]<br>[Şeffaf katmanlardan kesintisiz paralaks döngüleri oluşturma][g]<br>[@studio&#95;yebisu](usecases/505.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="illustration"></a>
@@ -514,34 +3539,414 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Karakter tasarımı ve illüstrasyon
 
 <table><tbody valign=top>
-<tr><td id=case-1442 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276><br>İki ekrana tek duvar kâğıdı</a><a href=usecases/nb3-1442.md>+</a></td><td id=case-1507 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276><br>Çizimden figüre</a><a href=usecases/nb3-1507.md>+</a></td><td id=case-1511 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276><br>Tarot tarzı hayvan kartı</a><a href=usecases/nb3-1511.md>+</a></td></tr>
-<tr><td id=case-1514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276><br>Ayakkabı eskizi</a><a href=usecases/nb3-1514.md>+</a></td><td id=case-1528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276><br>Çizgiyi koruma</a><a href=usecases/nb3-1528.md>+</a></td><td id=case-1541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276><br>Kaleydoskop örneği</a><a href=usecases/nb3-1541.md>+</a></td></tr>
-<tr><td id=case-1550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276><br>Yıldız yağmuru</a><a href=usecases/nb3-1550.md>+</a></td><td id=case-1339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276><br>2K çözünürlükte on tarz</a><a href=usecases/nb3-1339.md>+</a></td><td id=case-1388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276><br>Aşamalı karakter tasarımı</a><a href=usecases/nb3-1388.md>+</a></td></tr>
-<tr><td id=case-1390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276><br>Açıklamalı kıyafet çizelgesi</a><a href=usecases/nb3-1390.md>+</a></td><td id=case-1409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276><br>Gelişen ada</a><a href=usecases/nb3-1409.md>+</a></td><td id=case-1273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276><br>Eski Japon paletleri</a><a href=usecases/nb3-1273.md>+</a></td></tr>
-<tr><td id=case-1278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276><br>Büyük Kanyon fonu</a><a href=usecases/nb3-1278.md>+</a></td><td id=case-1279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276><br>Eski çizimlere dönüş</a><a href=usecases/nb3-1279.md>+</a></td><td id=case-1280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276><br>Maskot taslağı</a><a href=usecases/nb3-1280.md>+</a></td></tr>
-<tr><td id=case-1281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276><br>Profil tutarlılığı</a><a href=usecases/nb3-1281.md>+</a></td><td id=case-1309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276><br>Film buluşmaları</a><a href=usecases/nb3-1309.md>+</a></td><td id=case-1317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276><br>Bayramda tako gecesi</a><a href=usecases/nb3-1317.md>+</a></td></tr>
-<tr><td id=case-1150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276><br>Boyama sayfası</a><a href=usecases/nb3-1150.md>+</a></td><td id=case-1161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276><br>Chibi oranları</a><a href=usecases/nb3-1161.md>+</a></td><td id=case-1182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276><br>Karakter oluşturucu</a><a href=usecases/nb3-1182.md>+</a></td></tr>
-<tr><td id=case-1202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276><br>Web kitabı çizimleri</a><a href=usecases/nb3-1202.md>+</a></td><td id=case-1052><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276><br>Soyut kavramlar</a><a href=usecases/nb3-1052.md>+</a></td><td id=case-1053><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276><br>Görsel mecaz</a><a href=usecases/nb3-1053.md>+</a></td></tr>
-<tr><td id=case-1054><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276><br>Gösterişli rakun</a><a href=usecases/nb3-1054.md>+</a></td><td id=case-1055><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sözden GIF’e</a><a href=usecases/nb3-1055.md>+</a></td><td id=case-1056><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276><br>Çiçekli portre</a><a href=usecases/nb3-1056.md>+</a></td></tr>
-<tr><td id=case-1058><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276><br>Karakter çıkartmaları</a><a href=usecases/nb3-1058.md>+</a></td><td id=case-1078><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276><br>İzometrik balkon</a><a href=usecases/nb3-1078.md>+</a></td><td id=case-1080><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276><br>Yılbaşı çıkartmaları</a><a href=usecases/nb3-1080.md>+</a></td></tr>
-<tr><td id=case-1083><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276><br>Fotoğraf ve çizim</a><a href=usecases/nb3-1083.md>+</a></td><td id=case-1090><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276><br>Kent çizimleri</a><a href=usecases/nb3-1090.md>+</a></td><td id=case-918><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276><br>16 LINE çıkartması</a><a href=usecases/nb3-918.md>+</a></td></tr>
-<tr><td id=case-919><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276><br>Çıkartma metinleri</a><a href=usecases/nb3-919.md>+</a></td><td id=case-920><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276><br>Curupira’nın ayakları</a><a href=usecases/nb3-920.md>+</a></td><td id=case-921><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276><br>Karakter föyleri</a><a href=usecases/nb3-921.md>+</a></td></tr>
-<tr><td id=case-922><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276><br>Weft ile piksel</a><a href=usecases/nb3-922.md>+</a></td><td id=case-834><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sporcu çizelgesi</a><a href=usecases/nb3-834.md>+</a></td><td id=case-53><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İllüstrasyonu ayırırken örtülü parçaları geri getirme</a><a href=usecases/53.md>+</a></td></tr>
-<tr><td id=case-2><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakteri ayırıp yeni kıyafetler oluşturma</a><a href=usecases/2.md>+</a></td><td id=case-829><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276><br>Atıştırma sahnesi</a><a href=usecases/nb3-829.md>+</a></td><td id=case-827><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Noktalı yükseliş</a><a href=usecases/nb3-827.md>+</a></td></tr>
-<tr><td id=case-822><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276><br>Hayalî uzaylı</a><a href=usecases/nb3-822.md>+</a></td><td id=case-818><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276><br>Tarih öncesi ders</a><a href=usecases/nb3-818.md>+</a></td><td id=case-817><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276><br>Altı çıkartma</a><a href=usecases/nb3-817.md>+</a></td></tr>
-<tr><td id=case-804><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kamyon sanatı</a><a href=usecases/nb3-804.md>+</a></td><td id=case-794><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276><br>Altı görünüm</a><a href=usecases/nb3-794.md>+</a></td><td id=case-793><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276><br>Neon kurye</a><a href=usecases/nb3-793.md>+</a></td></tr>
-<tr><td id=case-764><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276><br>Karakter föyü</a><a href=usecases/nb3-764.md>+</a></td><td id=case-755><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276><br>Sohbet botu memi</a><a href=usecases/nb3-755.md>+</a></td><td id=case-746><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276><br>Kostüm çeşitleri</a><a href=usecases/nb3-746.md>+</a></td></tr>
-<tr><td id=case-738><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276><br>Karakter değişimi</a><a href=usecases/nb3-738.md>+</a></td><td id=case-657><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276><br>Kayıtlı illüstrasyon stilini peri görsellerine uygulama</a><a href=usecases/657.md>+</a></td><td id=case-628><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hizalı katmanlarla karakterin kıyafetini değiştirme</a><a href=usecases/628.md>+</a></td></tr>
-<tr><td id=case-491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276><br>Renkli çizgilerle karakter illüstrasyonu oluşturma</a><a href=usecases/491.md>+</a></td><td id=case-451><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276><br>İllüstrasyon tarzını atlılara aktarma</a><a href=usecases/451.md>+</a></td><td id=case-436><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276><br>Otoportreyi hacker hamster’a dönüştürme</a><a href=usecases/436.md>+</a></td></tr>
-<tr><td id=case-435><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276><br>Şeffaf illüstrasyon öğeleri üretme</a><a href=usecases/435.md>+</a></td><td id=case-428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276><br>Çağdaş sanat tarzında görsel kompozisyonlar deneme</a><a href=usecases/428.md>+</a></td><td id=case-405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276><br>Karakter duruşu ve görüş açısını çeşitlendirme</a><a href=usecases/405.md>+</a></td></tr>
-<tr><td id=case-402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276><br>Kış maskotu görseli ve şeffaf çıkartma üretme</a><a href=usecases/402.md>+</a></td><td id=case-388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276><br>Kişisel avatara 3B görünüm verme</a><a href=usecases/388.md>+</a></td><td id=case-384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276><br>Canlı çekim ve çizgi film tarzında Gravity Falls</a><a href=usecases/384.md>+</a></td></tr>
-<tr><td id=case-382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276><br>Temalı illüstrasyonda ev sahibinin giyim tarzını yansıtma</a><a href=usecases/382.md>+</a></td><td id=case-371><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276><br>Atölye görselinde çıkartma benzeri ayrıntıları işleme</a><a href=usecases/371.md>+</a></td><td id=case-340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276><br>Karaktere eksik kedi kuyruğunu ekleme</a><a href=usecases/340.md>+</a></td></tr>
-<tr><td id=case-319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276><br>Savaş arenasında farklı oyundan karakter</a><a href=usecases/319.md>+</a></td><td id=case-310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276><br>Beyaz fonda turkuaz cam kurbağa</a><a href=usecases/310.md>+</a></td><td id=case-222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki katmandan illüstrasyonu yeniden oluşturma</a><a href=usecases/222.md>+</a></td></tr>
-<tr><td id=case-218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276><br>Kuru boyayla kelebek çizimi</a><a href=usecases/218.md>+</a></td><td id=case-216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276><br>Bir görseli 1930’ların illüstrasyon tarzına dönüştürme</a><a href=usecases/216.md>+</a></td><td id=case-206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276><br>Çizim karakterlerden çıkartma seti</a><a href=usecases/206.md>+</a></td></tr>
-<tr><td id=case-130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276><br>Birden çok çizimi tek kompozisyonda birleştirme</a><a href=usecases/130.md>+</a></td><td id=case-124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276><br>Bulmaca görselinde avatarı gizleme</a><a href=usecases/124.md>+</a></td><td id=case-122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276><br>Sonraki düzenlemelerde tutarlı LINE çıkartmaları oluşturma</a><a href=usecases/122.md>+</a></td></tr>
-<tr><td id=case-73><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276><br>Fotoğraf tarzı sonucu anime çizimine dönüştürme</a><a href=usecases/73.md>+</a></td><td id=case-68><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276><br>Referans çizimin stilinin korunmasını test etme</a><a href=usecases/68.md>+</a></td><td id=case-59><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman ayrıştırma özelliğini deneme</a><a href=usecases/59.md>+</a></td></tr>
-<tr><td id=case-50><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276><br>Özgün eserdeki ögeleri yeniden düzenleme</a><a href=usecases/50.md>+</a></td><td id=case-48><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276><br>İllüstrasyonu ayırdıktan sonra yüz ifadeleri oluşturma</a><a href=usecases/48.md>+</a></td><td id=case-46><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276><br>Ayırma sonrası saç ve kulak kenarlarını inceleme</a><a href=usecases/46.md>+</a></td></tr>
-<tr><td id=case-44><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claude Code ile raster karakter katmanlarını çıkarma</a><a href=usecases/44.md>+</a></td><td id=case-4><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276><br>İllüstrasyonu tek Japonca komutla ayırma</a><a href=usecases/4.md>+</a></td><td></td></tr>
+<tr><td id=case-1593 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[İglo kolajı][g]<br>[@LoganWorkmanArt](usecases/nb3-1593.md)
+
+</td><td id=case-1600 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[Uzaylı diplomat][g]<br>[@Alaryn&#95;Heart](usecases/nb3-1600.md)
+
+</td><td id=case-1608 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[KiHa 185 treni][g]<br>[@katsumoto&#95;ukyou](usecases/nb3-1608.md)
+
+</td></tr>
+<tr><td id=case-1611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[Siber maskot][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1611.md)
+
+</td><td id=case-1612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[Sahilde grup][g]<br>[@yuto01403093](usecases/nb3-1612.md)
+
+</td><td id=case-1617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[Hareketli hayvan çıkartmaları][g]<br>[@googlejapan](usecases/nb3-1617.md)
+
+</td></tr>
+<tr><td id=case-1620>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[Glen’in üç görünümü][g]<br>[@tisch&#95;eins](usecases/nb3-1620.md)
+
+</td><td id=case-1627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[Minik karakter hataları][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1627.md)
+
+</td><td id=case-1647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[Çatlak alçı üzerinde altın][g]<br>[@churvikv](usecases/nb3-1647.md)
+
+</td></tr>
+<tr><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[Kriyojenik drone][g]<br>[@RockGrokAI](usecases/nb3-1654.md)
+
+</td><td id=case-1658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[Yuki’nin renk paleti][g]<br>[@0xMrWzrd](usecases/nb3-1658.md)
+
+</td><td id=case-1442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>][g]<br>[İki ekrana tek duvar kâğıdı][g]<br>[@1thomasalan](usecases/nb3-1442.md)
+
+</td></tr>
+<tr><td id=case-1507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>][g]<br>[Çizimden figüre][g]<br>[@StarLibra07](usecases/nb3-1507.md)
+
+</td><td id=case-1511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>][g]<br>[Tarot tarzı hayvan kartı][g]<br>[@Rito15](usecases/nb3-1511.md)
+
+</td><td id=case-1514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>][g]<br>[Ayakkabı eskizi][g]<br>[@Airijinpei](usecases/nb3-1514.md)
+
+</td></tr>
+<tr><td id=case-1528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>][g]<br>[Çizgiyi koruma][g]<br>[@nobtan&#95;x25](usecases/nb3-1528.md)
+
+</td><td id=case-1541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>][g]<br>[Kaleydoskop örneği][g]<br>[@kaleido&#95;color](usecases/nb3-1541.md)
+
+</td><td id=case-1550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>][g]<br>[Yıldız yağmuru][g]<br>[@createwithabs](usecases/nb3-1550.md)
+
+</td></tr>
+<tr><td id=case-1339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>][g]<br>[2K çözünürlükte on tarz][g]<br>[@solplum](usecases/nb3-1339.md)
+
+</td><td id=case-1388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276>][g]<br>[Aşamalı karakter tasarımı][g]<br>[@nobtan&#95;x25](usecases/nb3-1388.md)
+
+</td><td id=case-1390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276>][g]<br>[Açıklamalı kıyafet çizelgesi][g]<br>[@Rakel076](usecases/nb3-1390.md)
+
+</td></tr>
+<tr><td id=case-1409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>][g]<br>[Gelişen ada][g]<br>[@im&#95;compounding](usecases/nb3-1409.md)
+
+</td><td id=case-1273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276>][g]<br>[Eski Japon paletleri][g]<br>[@&#95;jaydeepkarale](usecases/nb3-1273.md)
+
+</td><td id=case-1278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276>][g]<br>[Büyük Kanyon fonu][g]<br>[@dai&#95;miyabi&#95;](usecases/nb3-1278.md)
+
+</td></tr>
+<tr><td id=case-1279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276>][g]<br>[Eski çizimlere dönüş][g]<br>[@MenkyoAnimes](usecases/nb3-1279.md)
+
+</td><td id=case-1280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276>][g]<br>[Maskot taslağı][g]<br>[@supremeUAA](usecases/nb3-1280.md)
+
+</td><td id=case-1281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276>][g]<br>[Profil tutarlılığı][g]<br>[@aidaoboro](usecases/nb3-1281.md)
+
+</td></tr>
+<tr><td id=case-1309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>][g]<br>[Film buluşmaları][g]<br>[@Gdgtify](usecases/nb3-1309.md)
+
+</td><td id=case-1317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276>][g]<br>[Bayramda tako gecesi][g]<br>[@JasonHeatony7](usecases/nb3-1317.md)
+
+</td><td id=case-1150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>][g]<br>[Boyama sayfası][g]<br>[@heathergreen](usecases/nb3-1150.md)
+
+</td></tr>
+<tr><td id=case-1161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276>][g]<br>[Chibi oranları][g]<br>[@nobtan&#95;x25](usecases/nb3-1161.md)
+
+</td><td id=case-1182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276>][g]<br>[Karakter oluşturucu][g]<br>[@cyberprix&#95;x](usecases/nb3-1182.md)
+
+</td><td id=case-1202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276>][g]<br>[Web kitabı çizimleri][g]<br>[@Seong-Park](usecases/nb3-1202.md)
+
+</td></tr>
+<tr><td id=case-1052>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>][g]<br>[Soyut kavramlar][g]<br>[@hanaponodata](usecases/nb3-1052.md)
+
+</td><td id=case-1053>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>][g]<br>[Görsel mecaz][g]<br>[@hanaponodata](usecases/nb3-1053.md)
+
+</td><td id=case-1054>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276>][g]<br>[Gösterişli rakun][g]<br>[@hanaponodata](usecases/nb3-1054.md)
+
+</td></tr>
+<tr><td id=case-1055>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]<br>[Sözden GIF’e][g]<br>[@hanaponodata](usecases/nb3-1055.md)
+
+</td><td id=case-1056>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>][g]<br>[Çiçekli portre][g]<br>[@Poyom&#95;f](usecases/nb3-1056.md)
+
+</td><td id=case-1058>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276>][g]<br>[Karakter çıkartmaları][g]<br>[@christchisato](usecases/nb3-1058.md)
+
+</td></tr>
+<tr><td id=case-1078>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276>][g]<br>[İzometrik balkon][g]<br>[@NekDenis](usecases/nb3-1078.md)
+
+</td><td id=case-1080>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276>][g]<br>[Yılbaşı çıkartmaları][g]<br>[@yuzuirocreate](usecases/nb3-1080.md)
+
+</td><td id=case-1083>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276>][g]<br>[Fotoğraf ve çizim][g]<br>[@Goodmanprotocol](usecases/nb3-1083.md)
+
+</td></tr>
+<tr><td id=case-1090>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276>][g]<br>[Kent çizimleri][g]<br>[@nisha&#95;gowdaa](usecases/nb3-1090.md)
+
+</td><td id=case-918>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276>][g]<br>[16 LINE çıkartması][g]<br>[@hukuly](usecases/nb3-918.md)
+
+</td><td id=case-919>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276>][g]<br>[Çıkartma metinleri][g]<br>[@hana&#95;diversity](usecases/nb3-919.md)
+
+</td></tr>
+<tr><td id=case-920>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276>][g]<br>[Curupira’nın ayakları][g]<br>[@nardeli03](usecases/nb3-920.md)
+
+</td><td id=case-921>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276>][g]<br>[Karakter föyleri][g]<br>[@CreatedByTosin](usecases/nb3-921.md)
+
+</td><td id=case-922>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276>][g]<br>[Weft ile piksel][g]<br>[@ogdouble&#95;d](usecases/nb3-922.md)
+
+</td></tr>
+<tr><td id=case-834>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]<br>[Sporcu çizelgesi][g]<br>[@ArmandasPuckus](usecases/nb3-834.md)
+
+</td><td id=case-53>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]<br>[İllüstrasyonu ayırırken örtülü parçaları geri getirme][g]<br>[@midori&#95;tatsuta](usecases/53.md)
+
+</td><td id=case-2>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]<br>[Karakteri ayırıp yeni kıyafetler oluşturma][g]<br>[@notoro&#95;ai](usecases/2.md)
+
+</td></tr>
+<tr><td id=case-829>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276>][g]<br>[Atıştırma sahnesi][g]<br>[@Canario19XX](usecases/nb3-829.md)
+
+</td><td id=case-827>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]<br>[Noktalı yükseliş][g]<br>[@Heyotter666](usecases/nb3-827.md)
+
+</td><td id=case-822>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276>][g]<br>[Hayalî uzaylı][g]<br>[@VilasMagare5](usecases/nb3-822.md)
+
+</td></tr>
+<tr><td id=case-818>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>][g]<br>[Tarih öncesi ders][g]<br>[@kurou&#95;nekomaru](usecases/nb3-818.md)
+
+</td><td id=case-817>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276>][g]<br>[Altı çıkartma][g]<br>[@officialvikinga](usecases/nb3-817.md)
+
+</td><td id=case-804>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]<br>[Kamyon sanatı][g]<br>[@mat&#95;een](usecases/nb3-804.md)
+
+</td></tr>
+<tr><td id=case-794>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276>][g]<br>[Altı görünüm][g]<br>[@brestho](usecases/nb3-794.md)
+
+</td><td id=case-793>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>][g]<br>[Neon kurye][g]<br>[@RockGrokAI](usecases/nb3-793.md)
+
+</td><td id=case-764>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>][g]<br>[Karakter föyü][g]<br>[@K9&#95;POLICE](usecases/nb3-764.md)
+
+</td></tr>
+<tr><td id=case-755>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>][g]<br>[Sohbet botu memi][g]<br>[@Kyujin&#95;d](usecases/nb3-755.md)
+
+</td><td id=case-746>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276>][g]<br>[Kostüm çeşitleri][g]<br>[@FriskJunky](usecases/nb3-746.md)
+
+</td><td id=case-738>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276>][g]<br>[Karakter değişimi][g]<br>[@nullbytestack](usecases/nb3-738.md)
+
+</td></tr>
+<tr><td id=case-657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276>][g]<br>[Kayıtlı illüstrasyon stilini peri görsellerine uygulama][g]<br>[@heathergreen](usecases/657.md)
+
+</td><td id=case-628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]<br>[Hizalı katmanlarla karakterin kıyafetini değiştirme][g]<br>[@AIGENTRA&#95;X](usecases/628.md)
+
+</td><td id=case-491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276>][g]<br>[Renkli çizgilerle karakter illüstrasyonu oluşturma][g]<br>[@tkm&#95;hmng8](usecases/491.md)
+
+</td></tr>
+<tr><td id=case-451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276>][g]<br>[İllüstrasyon tarzını atlılara aktarma][g]<br>[@ttywisp](usecases/451.md)
+
+</td><td id=case-436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>][g]<br>[Otoportreyi hacker hamster’a dönüştürme][g]<br>[@aprilwright](usecases/436.md)
+
+</td><td id=case-435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276>][g]<br>[Şeffaf illüstrasyon öğeleri üretme][g]<br>[@rika&#95;&#95;illust](usecases/435.md)
+
+</td></tr>
+<tr><td id=case-428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276>][g]<br>[Çağdaş sanat tarzında görsel kompozisyonlar deneme][g]<br>[@TenTenBoh](usecases/428.md)
+
+</td><td id=case-405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276>][g]<br>[Karakter duruşu ve görüş açısını çeşitlendirme][g]<br>[@star&#95;flow&#95;ai](usecases/405.md)
+
+</td><td id=case-402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>][g]<br>[Kış maskotu görseli ve şeffaf çıkartma üretme][g]<br>[@hssyuu1500](usecases/402.md)
+
+</td></tr>
+<tr><td id=case-388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276>][g]<br>[Kişisel avatara 3B görünüm verme][g]<br>[@u16tanaka](usecases/388.md)
+
+</td><td id=case-384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276>][g]<br>[Canlı çekim ve çizgi film tarzında Gravity Falls][g]<br>[@vovkasolovev](usecases/384.md)
+
+</td><td id=case-382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276>][g]<br>[Temalı illüstrasyonda ev sahibinin giyim tarzını yansıtma][g]<br>[@281haruka](usecases/382.md)
+
+</td></tr>
+<tr><td id=case-371>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276>][g]<br>[Atölye görselinde çıkartma benzeri ayrıntıları işleme][g]<br>[@youmecosme](usecases/371.md)
+
+</td><td id=case-340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276>][g]<br>[Karaktere eksik kedi kuyruğunu ekleme][g]<br>[@ComikeMaster](usecases/340.md)
+
+</td><td id=case-319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>][g]<br>[Savaş arenasında farklı oyundan karakter][g]<br>[@chenmeng61](usecases/319.md)
+
+</td></tr>
+<tr><td id=case-310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276>][g]<br>[Beyaz fonda turkuaz cam kurbağa][g]<br>[@DylanBishopX](usecases/310.md)
+
+</td><td id=case-222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]<br>[İki katmandan illüstrasyonu yeniden oluşturma][g]<br>[@HypedotStudio](usecases/222.md)
+
+</td><td id=case-218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276>][g]<br>[Kuru boyayla kelebek çizimi][g]<br>[@boss&#95;leo&#95;liu](usecases/218.md)
+
+</td></tr>
+<tr><td id=case-216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276>][g]<br>[Bir görseli 1930’ların illüstrasyon tarzına dönüştürme][g]<br>[@MSalimDin](usecases/216.md)
+
+</td><td id=case-206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276>][g]<br>[Çizim karakterlerden çıkartma seti][g]<br>[@798145343h](usecases/206.md)
+
+</td><td id=case-130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>][g]<br>[Birden çok çizimi tek kompozisyonda birleştirme][g]<br>[@mushi&#95;mushi&#95;ex](usecases/130.md)
+
+</td></tr>
+<tr><td id=case-124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>][g]<br>[Bulmaca görselinde avatarı gizleme][g]<br>[@alvarombt](usecases/124.md)
+
+</td><td id=case-122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276>][g]<br>[Sonraki düzenlemelerde tutarlı LINE çıkartmaları oluşturma][g]<br>[@tetumemo](usecases/122.md)
+
+</td><td id=case-73>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>][g]<br>[Fotoğraf tarzı sonucu anime çizimine dönüştürme][g]<br>[@iriomote&#95;ai](usecases/73.md)
+
+</td></tr>
+<tr><td id=case-68>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276>][g]<br>[Referans çizimin stilinin korunmasını test etme][g]<br>[@studiomasakaki](usecases/68.md)
+
+</td><td id=case-59>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]<br>[Katman ayrıştırma özelliğini deneme][g]<br>[@AI&#95;masaou](usecases/59.md)
+
+</td><td id=case-50>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276>][g]<br>[Özgün eserdeki ögeleri yeniden düzenleme][g]<br>[@gizakdag](usecases/50.md)
+
+</td></tr>
+<tr><td id=case-48>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276>][g]<br>[İllüstrasyonu ayırdıktan sonra yüz ifadeleri oluşturma][g]<br>[@vexsrol](usecases/48.md)
+
+</td><td id=case-46>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276>][g]<br>[Ayırma sonrası saç ve kulak kenarlarını inceleme][g]<br>[@88probs](usecases/46.md)
+
+</td><td id=case-44>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]<br>[Claude Code ile raster karakter katmanlarını çıkarma][g]<br>[@grmchn4ai](usecases/44.md)
+
+</td></tr>
+<tr><td id=case-4>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276>][g]<br>[İllüstrasyonu tek Japonca komutla ayırma][g]<br>[@notoro&#95;ai](usecases/4.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -549,39 +3954,483 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Fotoğraf ve rötuş
 
 <table><tbody valign=top>
-<tr><td id=case-1505 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276><br>Sekiz triko portresi</a><a href=usecases/nb3-1505.md>+</a></td><td id=case-1515 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276><br>Pencere ışığında beyaz</a><a href=usecases/nb3-1515.md>+</a></td><td id=case-1516 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276><br>Dış mekânda pembe elbise</a><a href=usecases/nb3-1516.md>+</a></td></tr>
-<tr><td id=case-1517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276><br>Sarı kumaş detayı</a><a href=usecases/nb3-1517.md>+</a></td><td id=case-1519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276><br>Siyah beyaz takım elbise</a><a href=usecases/nb3-1519.md>+</a></td><td id=case-1520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276><br>Sütunlar arasında mavi palto</a><a href=usecases/nb3-1520.md>+</a></td></tr>
-<tr><td id=case-1521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276><br>Üstten telefon portresi</a><a href=usecases/nb3-1521.md>+</a></td><td id=case-1522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276><br>Kış üçlemesi</a><a href=usecases/nb3-1522.md>+</a></td><td id=case-1523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276><br>Golf modası çekimi</a><a href=usecases/nb3-1523.md>+</a></td></tr>
-<tr><td id=case-1524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276><br>Araçta özçekim açıları</a><a href=usecases/nb3-1524.md>+</a></td><td id=case-1525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276><br>Açık duvarda koyu kıyafet</a><a href=usecases/nb3-1525.md>+</a></td><td id=case-1546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276><br>Tuğla duvarda portre</a><a href=usecases/nb3-1546.md>+</a></td></tr>
-<tr><td id=case-1411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276><br>Merdivende flaşlı portre</a><a href=usecases/nb3-1411.md>+</a></td><td id=case-1412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276><br>Sahil yolunda portre</a><a href=usecases/nb3-1412.md>+</a></td><td id=case-1413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276><br>Neonda şeffaf şemsiye</a><a href=usecases/nb3-1413.md>+</a></td></tr>
-<tr><td id=case-1414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276><br>Dört karelik telefon günlüğü</a><a href=usecases/nb3-1414.md>+</a></td><td id=case-1415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276><br>İç mekânda sığ odak</a><a href=usecases/nb3-1415.md>+</a></td><td id=case-1416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276><br>Kış modası</a><a href=usecases/nb3-1416.md>+</a></td></tr>
-<tr><td id=case-1417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276><br>Siyah beyaz son tren</a><a href=usecases/nb3-1417.md>+</a></td><td id=case-1418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276><br>Parlak siyah malzeme</a><a href=usecases/nb3-1418.md>+</a></td><td id=case-1419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276><br>Kırda üst açı portre</a><a href=usecases/nb3-1419.md>+</a></td></tr>
-<tr><td id=case-1420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276><br>Sedir banyosunda sis</a><a href=usecases/nb3-1420.md>+</a></td><td id=case-1421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276><br>Retro kafede portre</a><a href=usecases/nb3-1421.md>+</a></td><td id=case-1311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276><br>Makro canlı çekimleri</a><a href=usecases/nb3-1311.md>+</a></td></tr>
-<tr><td id=case-1312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276><br>İtalyan kafesinde portre</a><a href=usecases/nb3-1312.md>+</a></td><td id=case-1313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276><br>Sade moda seti</a><a href=usecases/nb3-1313.md>+</a></td><td id=case-1314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276><br>Zümrüt stüdyo</a><a href=usecases/nb3-1314.md>+</a></td></tr>
-<tr><td id=case-1315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276><br>Beyaz sokak modası</a><a href=usecases/nb3-1315.md>+</a></td><td id=case-1316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276><br>Serada kehribar ışığı</a><a href=usecases/nb3-1316.md>+</a></td><td id=case-1318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276><br>Sonbahar portresi</a><a href=usecases/nb3-1318.md>+</a></td></tr>
-<tr><td id=case-1319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276><br>Arabada özçekim</a><a href=usecases/nb3-1319.md>+</a></td><td id=case-1320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276><br>Üst açıdan kadraj</a><a href=usecases/nb3-1320.md>+</a></td><td id=case-1321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276><br>Loş restoran ışığı</a><a href=usecases/nb3-1321.md>+</a></td></tr>
-<tr><td id=case-1322><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276><br>Koyu koltukta beyaz</a><a href=usecases/nb3-1322.md>+</a></td><td id=case-1323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276><br>Kafede film greni</a><a href=usecases/nb3-1323.md>+</a></td><td id=case-1324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276><br>Dört doğal portre</a><a href=usecases/nb3-1324.md>+</a></td></tr>
-<tr><td id=case-1151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276><br>Dört karede havada süzülme</a><a href=usecases/nb3-1151.md>+</a></td><td id=case-1152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276><br>Rüzgârda portre</a><a href=usecases/nb3-1152.md>+</a></td><td id=case-1153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276><br>Sıcak ışıkta özçekim</a><a href=usecases/nb3-1153.md>+</a></td></tr>
-<tr><td id=case-1154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276><br>Gece flaşı</a><a href=usecases/nb3-1154.md>+</a></td><td id=case-1155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276><br>Kafede portre</a><a href=usecases/nb3-1155.md>+</a></td><td id=case-1156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276><br>Sandalyede poz</a><a href=usecases/nb3-1156.md>+</a></td></tr>
-<tr><td id=case-1157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276><br>Ofis ışığı</a><a href=usecases/nb3-1157.md>+</a></td><td id=case-1158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276><br>Kızıl gömlek</a><a href=usecases/nb3-1158.md>+</a></td><td id=case-1159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276><br>Dört karede moda</a><a href=usecases/nb3-1159.md>+</a></td></tr>
-<tr><td id=case-1160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276><br>Yemekte portre</a><a href=usecases/nb3-1160.md>+</a></td><td id=case-1184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276><br>Işık ve malzeme</a><a href=usecases/nb3-1184.md>+</a></td><td id=case-1193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki editoryal kare</a><a href=usecases/nb3-1193.md>+</a></td></tr>
-<tr><td id=case-1034><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276><br>Hayvan portresi</a><a href=usecases/nb3-1034.md>+</a></td><td id=case-1081><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276><br>Tarihî fotoğraf</a><a href=usecases/nb3-1081.md>+</a></td><td id=case-1085><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276><br>Dört sonbahar karesi</a><a href=usecases/nb3-1085.md>+</a></td></tr>
-<tr><td id=case-1088><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276><br>Üst açı sokak</a><a href=usecases/nb3-1088.md>+</a></td><td id=case-1089><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276><br>Kıyı portresi</a><a href=usecases/nb3-1089.md>+</a></td><td id=case-1091><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276><br>Balıkgözü kayak</a><a href=usecases/nb3-1091.md>+</a></td></tr>
-<tr><td id=case-1093><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276><br>Tek kıyafet, dört yer</a><a href=usecases/nb3-1093.md>+</a></td><td id=case-928><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276><br>Çilli portre</a><a href=usecases/nb3-928.md>+</a></td><td id=case-929><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276><br>Teknede portre</a><a href=usecases/nb3-929.md>+</a></td></tr>
-<tr><td id=case-930><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276><br>Telefon portresi</a><a href=usecases/nb3-930.md>+</a></td><td id=case-931><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276><br>Dikey kolaj</a><a href=usecases/nb3-931.md>+</a></td><td id=case-932><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276><br>Ciltte damlalar</a><a href=usecases/nb3-932.md>+</a></td></tr>
-<tr><td id=case-933><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276><br>Zümrüt moda</a><a href=usecases/nb3-933.md>+</a></td><td id=case-934><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276><br>Gece portresi</a><a href=usecases/nb3-934.md>+</a></td><td id=case-935><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276><br>İğne ve plak</a><a href=usecases/nb3-935.md>+</a></td></tr>
-<tr><td id=case-936><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276><br>İris makrosu</a><a href=usecases/nb3-936.md>+</a></td><td id=case-81><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İspanyolca düzenleme eğitiminde aynı yüzü izleme</a><a href=usecases/81.md>+</a></td><td id=case-133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Moda görselinde yaratıcı denetimleri test etme</a><a href=usecases/133.md>+</a></td></tr>
-<tr><td id=case-54><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eski futbol fotoğrafını saydam katmanlara ayırma</a><a href=usecases/54.md>+</a></td><td id=case-838><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276><br>Maskeli portre</a><a href=usecases/nb3-838.md>+</a></td><td id=case-835><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276><br>Kurgusal etkinlik fotoğrafı</a><a href=usecases/nb3-835.md>+</a></td></tr>
-<tr><td id=case-831><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Işığı taşıma</a><a href=usecases/nb3-831.md>+</a></td><td id=case-826><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276><br>Kış portresi</a><a href=usecases/nb3-826.md>+</a></td><td id=case-823><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276><br>Kare ve kamera arkası</a><a href=usecases/nb3-823.md>+</a></td></tr>
-<tr><td id=case-783><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276><br>Kişiyi değiştirme</a><a href=usecases/nb3-783.md>+</a></td><td id=case-782><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276><br>Sandalyeleri kaldırma</a><a href=usecases/nb3-782.md>+</a></td><td id=case-773><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Işık ve makyaj</a><a href=usecases/nb3-773.md>+</a></td></tr>
-<tr><td id=case-768><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276><br>Kış modası</a><a href=usecases/nb3-768.md>+</a></td><td id=case-766><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sanal makyaj</a><a href=usecases/nb3-766.md>+</a></td><td id=case-763><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276><br>Profil resmi düzenleme</a><a href=usecases/nb3-763.md>+</a></td></tr>
-<tr><td id=case-742><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276><br>Çekim arkası</a><a href=usecases/nb3-742.md>+</a></td><td id=case-736><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş düzenleme</a><a href=usecases/nb3-736.md>+</a></td><td id=case-727><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seçici ışık</a><a href=usecases/nb3-727.md>+</a></td></tr>
-<tr><td id=case-677><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276><br>Zorlu bir ters ışık fotoğrafında kıyafetin rengini değiştirme</a><a href=usecases/677.md>+</a></td><td id=case-485><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276><br>İç mekânda iki kişilik deneme çekimi</a><a href=usecases/485.md>+</a></td><td id=case-484><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276><br>Sanal karakterin yeni portre serisi</a><a href=usecases/484.md>+</a></td></tr>
-<tr><td id=case-400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276><br>Karanlık ekran görüntüsünü yüz referanslarıyla onarma</a><a href=usecases/400.md>+</a></td><td id=case-367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276><br>Tek fotoğraftan farklı kompozisyonlar</a><a href=usecases/367.md>+</a></td><td id=case-330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Balonu çıkarma ve krater gölünü tamamlama</a><a href=usecases/330.md>+</a></td></tr>
-<tr><td id=case-318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276><br>Portreye Einstein’ın dil çıkaran ifadesini verme</a><a href=usecases/318.md>+</a></td><td id=case-293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yalnızca cildi düzenleyerek portreyi büyütme</a><a href=usecases/293.md>+</a></td><td id=case-283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276><br>Üç planda 35 mm film estetiği</a><a href=usecases/283.md>+</a></td></tr>
-<tr><td id=case-281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276><br>Yüz kimliğini koruyarak ifadeyi değiştirme</a><a href=usecases/281.md>+</a></td><td id=case-280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276><br>Çivit mavisi fotoğraf ışığında parçalı figür</a><a href=usecases/280.md>+</a></td><td id=case-274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276><br>Portredeki kadını erkeğe dönüştürme</a><a href=usecases/274.md>+</a></td></tr>
-<tr><td id=case-263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276><br>Tek Seedream karesinden on dört görünüm üretme</a><a href=usecases/263.md>+</a></td><td id=case-126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276><br>4K&#x27;da kumaş dokusunu inceleme</a><a href=usecases/126.md>+</a></td><td id=case-125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276><br>Kamera ve film karakterlerini test etme</a><a href=usecases/125.md>+</a></td></tr>
-<tr><td id=case-71><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276><br>Karanlık sahnede ışık yönünü tersine çevirme</a><a href=usecases/71.md>+</a></td><td id=case-67><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276><br>Dört fotoğraf düzenlemesinde kimliği izleme</a><a href=usecases/67.md>+</a></td><td></td></tr>
+<tr><td id=case-1584 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[Havuz başında slayt filmi][g]<br>[@ChordRacer](usecases/nb3-1584.md)
+
+</td><td id=case-1602 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[Mermer altında turuncu takım][g]<br>[@createwithabs](usecases/nb3-1602.md)
+
+</td><td id=case-1603 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[Sabah ışığında ipek][g]<br>[@Baizhou&#95;AI](usecases/nb3-1603.md)
+
+</td></tr>
+<tr><td id=case-1605>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[Kömür fonlu portre][g]<br>[@iamsoulAI](usecases/nb3-1605.md)
+
+</td><td id=case-1613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[Mor moda çekimi][g]<br>[@iamsoulAI](usecases/nb3-1613.md)
+
+</td><td id=case-1614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[Keman atölyesinde ışık][g]<br>[@nansolooo](usecases/nb3-1614.md)
+
+</td></tr>
+<tr><td id=case-1624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[Kehribar stüdyo ışığı][g]<br>[@Ozayrr&#95;irl](usecases/nb3-1624.md)
+
+</td><td id=case-1625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[Tırnak taşlarında parlama][g]<br>[@Rakel076](usecases/nb3-1625.md)
+
+</td><td id=case-1631>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[45 derecelik eğim][g]<br>[@pictsbyai](usecases/nb3-1631.md)
+
+</td></tr>
+<tr><td id=case-1646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[Çıtalı duvarda portre][g]<br>[@iamsoulAI](usecases/nb3-1646.md)
+
+</td><td id=case-1652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[Pembe oyun kulaklığı][g]<br>[@Just&#95;sharon7](usecases/nb3-1652.md)
+
+</td><td id=case-1653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[Kumsalda oturma pozu][g]<br>[@Just&#95;sharon7](usecases/nb3-1653.md)
+
+</td></tr>
+<tr><td id=case-1505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>][g]<br>[Sekiz triko portresi][g]<br>[@Baizhou&#95;AI](usecases/nb3-1505.md)
+
+</td><td id=case-1515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>][g]<br>[Pencere ışığında beyaz][g]<br>[@krovsax](usecases/nb3-1515.md)
+
+</td><td id=case-1516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>][g]<br>[Dış mekânda pembe elbise][g]<br>[@krovsax](usecases/nb3-1516.md)
+
+</td></tr>
+<tr><td id=case-1517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>][g]<br>[Sarı kumaş detayı][g]<br>[@krovsax](usecases/nb3-1517.md)
+
+</td><td id=case-1519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>][g]<br>[Siyah beyaz takım elbise][g]<br>[@iamsoulAI](usecases/nb3-1519.md)
+
+</td><td id=case-1520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>][g]<br>[Sütunlar arasında mavi palto][g]<br>[@createwithabs](usecases/nb3-1520.md)
+
+</td></tr>
+<tr><td id=case-1521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>][g]<br>[Üstten telefon portresi][g]<br>[@chrisonss](usecases/nb3-1521.md)
+
+</td><td id=case-1522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>][g]<br>[Kış üçlemesi][g]<br>[@Ziha&#95;ai](usecases/nb3-1522.md)
+
+</td><td id=case-1523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>][g]<br>[Golf modası çekimi][g]<br>[@aniyaintel](usecases/nb3-1523.md)
+
+</td></tr>
+<tr><td id=case-1524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>][g]<br>[Araçta özçekim açıları][g]<br>[@summertimeog](usecases/nb3-1524.md)
+
+</td><td id=case-1525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>][g]<br>[Açık duvarda koyu kıyafet][g]<br>[@krovsax](usecases/nb3-1525.md)
+
+</td><td id=case-1546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>][g]<br>[Tuğla duvarda portre][g]<br>[@pictsbyai](usecases/nb3-1546.md)
+
+</td></tr>
+<tr><td id=case-1411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276>][g]<br>[Merdivende flaşlı portre][g]<br>[@filipugc](usecases/nb3-1411.md)
+
+</td><td id=case-1412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276>][g]<br>[Sahil yolunda portre][g]<br>[@chrisonss](usecases/nb3-1412.md)
+
+</td><td id=case-1413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276>][g]<br>[Neonda şeffaf şemsiye][g]<br>[@createwithabs](usecases/nb3-1413.md)
+
+</td></tr>
+<tr><td id=case-1414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276>][g]<br>[Dört karelik telefon günlüğü][g]<br>[@Naiknelofar788](usecases/nb3-1414.md)
+
+</td><td id=case-1415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276>][g]<br>[İç mekânda sığ odak][g]<br>[@krovsax](usecases/nb3-1415.md)
+
+</td><td id=case-1416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276>][g]<br>[Kış modası][g]<br>[@Ziha&#95;ai](usecases/nb3-1416.md)
+
+</td></tr>
+<tr><td id=case-1417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276>][g]<br>[Siyah beyaz son tren][g]<br>[@cheoneusin](usecases/nb3-1417.md)
+
+</td><td id=case-1418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276>][g]<br>[Parlak siyah malzeme][g]<br>[@krovsax](usecases/nb3-1418.md)
+
+</td><td id=case-1419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>][g]<br>[Kırda üst açı portre][g]<br>[@krovsax](usecases/nb3-1419.md)
+
+</td></tr>
+<tr><td id=case-1420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276>][g]<br>[Sedir banyosunda sis][g]<br>[@nansolooo](usecases/nb3-1420.md)
+
+</td><td id=case-1421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>][g]<br>[Retro kafede portre][g]<br>[@dannywayli](usecases/nb3-1421.md)
+
+</td><td id=case-1311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>][g]<br>[Makro canlı çekimleri][g]<br>[@Gdgtify](usecases/nb3-1311.md)
+
+</td></tr>
+<tr><td id=case-1312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276>][g]<br>[İtalyan kafesinde portre][g]<br>[@Naiknelofar788](usecases/nb3-1312.md)
+
+</td><td id=case-1313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276>][g]<br>[Sade moda seti][g]<br>[@AaqibVx](usecases/nb3-1313.md)
+
+</td><td id=case-1314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276>][g]<br>[Zümrüt stüdyo][g]<br>[@AaqibVx](usecases/nb3-1314.md)
+
+</td></tr>
+<tr><td id=case-1315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276>][g]<br>[Beyaz sokak modası][g]<br>[@filipugc](usecases/nb3-1315.md)
+
+</td><td id=case-1316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276>][g]<br>[Serada kehribar ışığı][g]<br>[@createwithabs](usecases/nb3-1316.md)
+
+</td><td id=case-1318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276>][g]<br>[Sonbahar portresi][g]<br>[@leayaana](usecases/nb3-1318.md)
+
+</td></tr>
+<tr><td id=case-1319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276>][g]<br>[Arabada özçekim][g]<br>[@chrisonss](usecases/nb3-1319.md)
+
+</td><td id=case-1320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276>][g]<br>[Üst açıdan kadraj][g]<br>[@chrisonss](usecases/nb3-1320.md)
+
+</td><td id=case-1321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276>][g]<br>[Loş restoran ışığı][g]<br>[@chrisonss](usecases/nb3-1321.md)
+
+</td></tr>
+<tr><td id=case-1322>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276>][g]<br>[Koyu koltukta beyaz][g]<br>[@filipugc](usecases/nb3-1322.md)
+
+</td><td id=case-1323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276>][g]<br>[Kafede film greni][g]<br>[@Baizhou&#95;AI](usecases/nb3-1323.md)
+
+</td><td id=case-1324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276>][g]<br>[Dört doğal portre][g]<br>[@Jo&#95;Buu0](usecases/nb3-1324.md)
+
+</td></tr>
+<tr><td id=case-1151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>][g]<br>[Dört karede havada süzülme][g]<br>[@Gdgtify](usecases/nb3-1151.md)
+
+</td><td id=case-1152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276>][g]<br>[Rüzgârda portre][g]<br>[@oye&#95;samia](usecases/nb3-1152.md)
+
+</td><td id=case-1153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276>][g]<br>[Sıcak ışıkta özçekim][g]<br>[@krovsax](usecases/nb3-1153.md)
+
+</td></tr>
+<tr><td id=case-1154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276>][g]<br>[Gece flaşı][g]<br>[@filipugc](usecases/nb3-1154.md)
+
+</td><td id=case-1155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276>][g]<br>[Kafede portre][g]<br>[@Ziha&#95;ai](usecases/nb3-1155.md)
+
+</td><td id=case-1156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276>][g]<br>[Sandalyede poz][g]<br>[@AaqibVx](usecases/nb3-1156.md)
+
+</td></tr>
+<tr><td id=case-1157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276>][g]<br>[Ofis ışığı][g]<br>[@krovsax](usecases/nb3-1157.md)
+
+</td><td id=case-1158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276>][g]<br>[Kızıl gömlek][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1158.md)
+
+</td><td id=case-1159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276>][g]<br>[Dört karede moda][g]<br>[@Naiknelofar788](usecases/nb3-1159.md)
+
+</td></tr>
+<tr><td id=case-1160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276>][g]<br>[Yemekte portre][g]<br>[@aniyaintel](usecases/nb3-1160.md)
+
+</td><td id=case-1184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276>][g]<br>[Işık ve malzeme][g]<br>[@TheCREAVIET](usecases/nb3-1184.md)
+
+</td><td id=case-1193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]<br>[İki editoryal kare][g]<br>[@ToXMon](usecases/nb3-1193.md)
+
+</td></tr>
+<tr><td id=case-1034>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>][g]<br>[Hayvan portresi][g]<br>[@Gdgtify](usecases/nb3-1034.md)
+
+</td><td id=case-1081>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>][g]<br>[Tarihî fotoğraf][g]<br>[@Stephwck](usecases/nb3-1081.md)
+
+</td><td id=case-1085>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276>][g]<br>[Dört sonbahar karesi][g]<br>[@Naiknelofar788](usecases/nb3-1085.md)
+
+</td></tr>
+<tr><td id=case-1088>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276>][g]<br>[Üst açı sokak][g]<br>[@Aqsahere&#95;](usecases/nb3-1088.md)
+
+</td><td id=case-1089>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276>][g]<br>[Kıyı portresi][g]<br>[@Aqsahere&#95;](usecases/nb3-1089.md)
+
+</td><td id=case-1091>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276>][g]<br>[Balıkgözü kayak][g]<br>[@Goodmanprotocol](usecases/nb3-1091.md)
+
+</td></tr>
+<tr><td id=case-1093>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276>][g]<br>[Tek kıyafet, dört yer][g]<br>[@danielsomijie](usecases/nb3-1093.md)
+
+</td><td id=case-928>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276>][g]<br>[Çilli portre][g]<br>[@Goodmanprotocol](usecases/nb3-928.md)
+
+</td><td id=case-929>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276>][g]<br>[Teknede portre][g]<br>[@Aqsahere&#95;](usecases/nb3-929.md)
+
+</td></tr>
+<tr><td id=case-930>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276>][g]<br>[Telefon portresi][g]<br>[@filipugc](usecases/nb3-930.md)
+
+</td><td id=case-931>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276>][g]<br>[Dikey kolaj][g]<br>[@Naiknelofar788](usecases/nb3-931.md)
+
+</td><td id=case-932>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276>][g]<br>[Ciltte damlalar][g]<br>[@Ozayrr&#95;irl](usecases/nb3-932.md)
+
+</td></tr>
+<tr><td id=case-933>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276>][g]<br>[Zümrüt moda][g]<br>[@AaqibVx](usecases/nb3-933.md)
+
+</td><td id=case-934>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276>][g]<br>[Gece portresi][g]<br>[@weiinberg](usecases/nb3-934.md)
+
+</td><td id=case-935>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276>][g]<br>[İğne ve plak][g]<br>[@AlexYuts](usecases/nb3-935.md)
+
+</td></tr>
+<tr><td id=case-936>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276>][g]<br>[İris makrosu][g]<br>[@AlexYuts](usecases/nb3-936.md)
+
+</td><td id=case-81>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]<br>[İspanyolca düzenleme eğitiminde aynı yüzü izleme][g]<br>[@jasp](usecases/81.md)
+
+</td><td id=case-133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]<br>[Moda görselinde yaratıcı denetimleri test etme][g]<br>[@thebuggeddev](usecases/133.md)
+
+</td></tr>
+<tr><td id=case-54>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]<br>[Eski futbol fotoğrafını saydam katmanlara ayırma][g]<br>[@lloydhightower](usecases/54.md)
+
+</td><td id=case-838>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276>][g]<br>[Maskeli portre][g]<br>[@Live&#95;life&#95;style](usecases/nb3-838.md)
+
+</td><td id=case-835>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276>][g]<br>[Kurgusal etkinlik fotoğrafı][g]<br>[@lqiu03](usecases/nb3-835.md)
+
+</td></tr>
+<tr><td id=case-831>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]<br>[Işığı taşıma][g]<br>[@JaynitMakwana](usecases/nb3-831.md)
+
+</td><td id=case-826>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276>][g]<br>[Kış portresi][g]<br>[@nansolooo](usecases/nb3-826.md)
+
+</td><td id=case-823>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276>][g]<br>[Kare ve kamera arkası][g]<br>[@NimEshed](usecases/nb3-823.md)
+
+</td></tr>
+<tr><td id=case-783>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276>][g]<br>[Kişiyi değiştirme][g]<br>[@nonbiri&#95;AI](usecases/nb3-783.md)
+
+</td><td id=case-782>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276>][g]<br>[Sandalyeleri kaldırma][g]<br>[@coll70000](usecases/nb3-782.md)
+
+</td><td id=case-773>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]<br>[Işık ve makyaj][g]<br>[@fsm&#95;shimizu](usecases/nb3-773.md)
+
+</td></tr>
+<tr><td id=case-768>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276>][g]<br>[Kış modası][g]<br>[@Ziha&#95;ai](usecases/nb3-768.md)
+
+</td><td id=case-766>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]<br>[Sanal makyaj][g]<br>[@fsm&#95;shimizu](usecases/nb3-766.md)
+
+</td><td id=case-763>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>][g]<br>[Profil resmi düzenleme][g]<br>[@hoshimiya&#95;shobo](usecases/nb3-763.md)
+
+</td></tr>
+<tr><td id=case-742>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276>][g]<br>[Çekim arkası][g]<br>[@icreatelife](usecases/nb3-742.md)
+
+</td><td id=case-736>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]<br>[Beş düzenleme][g]<br>[@talakoubali](usecases/nb3-736.md)
+
+</td><td id=case-727>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]<br>[Seçici ışık][g]<br>[@XmarxM81831](usecases/nb3-727.md)
+
+</td></tr>
+<tr><td id=case-677>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276>][g]<br>[Zorlu bir ters ışık fotoğrafında kıyafetin rengini değiştirme][g]<br>[@Lethobing&#95;](usecases/677.md)
+
+</td><td id=case-485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276>][g]<br>[İç mekânda iki kişilik deneme çekimi][g]<br>[@NotjustRen00](usecases/485.md)
+
+</td><td id=case-484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276>][g]<br>[Sanal karakterin yeni portre serisi][g]<br>[@sumire&#95;hanamura](usecases/484.md)
+
+</td></tr>
+<tr><td id=case-400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276>][g]<br>[Karanlık ekran görüntüsünü yüz referanslarıyla onarma][g]<br>[@inuta2013](usecases/400.md)
+
+</td><td id=case-367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276>][g]<br>[Tek fotoğraftan farklı kompozisyonlar][g]<br>[@postzeebr](usecases/367.md)
+
+</td><td id=case-330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]<br>[Balonu çıkarma ve krater gölünü tamamlama][g]<br>[@nicdunz](usecases/330.md)
+
+</td></tr>
+<tr><td id=case-318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276>][g]<br>[Portreye Einstein’ın dil çıkaran ifadesini verme][g]<br>[@imzodev](usecases/318.md)
+
+</td><td id=case-293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]<br>[Yalnızca cildi düzenleyerek portreyi büyütme][g]<br>[@juan&#95;torralbo&#95;](usecases/293.md)
+
+</td><td id=case-283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276>][g]<br>[Üç planda 35 mm film estetiği][g]<br>[@kaulabs](usecases/283.md)
+
+</td></tr>
+<tr><td id=case-281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276>][g]<br>[Yüz kimliğini koruyarak ifadeyi değiştirme][g]<br>[@imzodev](usecases/281.md)
+
+</td><td id=case-280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276>][g]<br>[Çivit mavisi fotoğraf ışığında parçalı figür][g]<br>[@RiiTiiTi](usecases/280.md)
+
+</td><td id=case-274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276>][g]<br>[Portredeki kadını erkeğe dönüştürme][g]<br>[@marotyan1005](usecases/274.md)
+
+</td></tr>
+<tr><td id=case-263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276>][g]<br>[Tek Seedream karesinden on dört görünüm üretme][g]<br>[@maxescu](usecases/263.md)
+
+</td><td id=case-126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276>][g]<br>[4K'da kumaş dokusunu inceleme][g]<br>[@ayaboch](usecases/126.md)
+
+</td><td id=case-125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276>][g]<br>[Kamera ve film karakterlerini test etme][g]<br>[@azed&#95;ai](usecases/125.md)
+
+</td></tr>
+<tr><td id=case-71>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276>][g]<br>[Karanlık sahnede ışık yönünü tersine çevirme][g]<br>[@cfryant](usecases/71.md)
+
+</td><td id=case-67>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>][g]<br>[Dört fotoğraf düzenlemesinde kimliği izleme][g]<br>[@DatBo0i&#95;](usecases/67.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -589,37 +4438,461 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Hikâye panoları ve hareketli grafikler
 
 <table><tbody valign=top>
-<tr><td id=case-1473 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kodla kola reklamı</a><a href=usecases/nb3-1473.md>+</a></td><td id=case-1474 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arc Film tanıtımı</a><a href=usecases/nb3-1474.md>+</a></td><td id=case-1478 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karakterden kısa animeye</a><a href=usecases/nb3-1478.md>+</a></td></tr>
-<tr><td id=case-1490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kling için oyuncu panosu</a><a href=usecases/nb3-1490.md>+</a></td><td id=case-1491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Noel saç kesimi</a><a href=usecases/nb3-1491.md>+</a></td><td id=case-1493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Klip ana kareleri</a><a href=usecases/nb3-1493.md>+</a></td></tr>
-<tr><td id=case-1495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Konuşan yılbaşı karakterleri</a><a href=usecases/nb3-1495.md>+</a></td><td id=case-1497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Uzay giysisi hareketi</a><a href=usecases/nb3-1497.md>+</a></td><td id=case-1510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Köpeğin spor günlüğü</a><a href=usecases/nb3-1510.md>+</a></td></tr>
-<tr><td id=case-1512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dikey reklam için dokuz açı</a><a href=usecases/nb3-1512.md>+</a></td><td id=case-1377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz tarz, tek motor</a><a href=usecases/nb3-1377.md>+</a></td><td id=case-1378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276><br>Takip sahnesi karakter çizimi</a><a href=usecases/nb3-1378.md>+</a></td></tr>
-<tr><td id=case-1379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek kareden gözyaşlarına</a><a href=usecases/nb3-1379.md>+</a></td><td id=case-1380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Basketbol karakter çizelgesi</a><a href=usecases/nb3-1380.md>+</a></td><td id=case-1381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Shenzhen müzik görselleri</a><a href=usecases/nb3-1381.md>+</a></td></tr>
-<tr><td id=case-1384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Stüdyoda şarkı hareketi testi</a><a href=usecases/nb3-1384.md>+</a></td><td id=case-1385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Su basan tren yolu</a><a href=usecases/nb3-1385.md>+</a></td><td id=case-1386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz davulcu pozu</a><a href=usecases/nb3-1386.md>+</a></td></tr>
-<tr><td id=case-1265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çatıda dans</a><a href=usecases/nb3-1265.md>+</a></td><td id=case-1266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gökteki balinanın sekiz karesi</a><a href=usecases/nb3-1266.md>+</a></td><td id=case-1267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç sahnede tek yaratık</a><a href=usecases/nb3-1267.md>+</a></td></tr>
-<tr><td id=case-1268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Begonvil klibi</a><a href=usecases/nb3-1268.md>+</a></td><td id=case-1269><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizgi roman hareketi</a><a href=usecases/nb3-1269.md>+</a></td><td id=case-1270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276><br>Destansı sahne planı</a><a href=usecases/nb3-1270.md>+</a></td></tr>
-<tr><td id=case-1271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki şarkı referansı</a><a href=usecases/nb3-1271.md>+</a></td><td id=case-1272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fragman katmanları</a><a href=usecases/nb3-1272.md>+</a></td><td id=case-1149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki canavar tasarımı</a><a href=usecases/nb3-1149.md>+</a></td></tr>
-<tr><td id=case-1195><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki canlandırma yöntemi</a><a href=usecases/nb3-1195.md>+</a></td><td id=case-1199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Paralaks reklamı</a><a href=usecases/nb3-1199.md>+</a></td><td id=case-1200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kapadokya sekansı</a><a href=usecases/nb3-1200.md>+</a></td></tr>
-<tr><td id=case-1100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Poz sayfalarından altı kesme kâğıt film</a><a href=usecases/nb3-1100.md>+</a></td><td id=case-1042><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört ana kare</a><a href=usecases/nb3-1042.md>+</a></td><td id=case-1043><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>36 klip öğesi</a><a href=usecases/nb3-1043.md>+</a></td></tr>
-<tr><td id=case-1044><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3B taslak</a><a href=usecases/nb3-1044.md>+</a></td><td id=case-1045><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kare onarımı</a><a href=usecases/nb3-1045.md>+</a></td><td id=case-1046><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şarkı görselleri</a><a href=usecases/nb3-1046.md>+</a></td></tr>
-<tr><td id=case-1047><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yalnız yeşil</a><a href=usecases/nb3-1047.md>+</a></td><td id=case-1048><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Toplu müzik klibi</a><a href=usecases/nb3-1048.md>+</a></td><td id=case-1049><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Keçe Noel</a><a href=usecases/nb3-1049.md>+</a></td></tr>
-<tr><td id=case-1050><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kış çayı</a><a href=usecases/nb3-1050.md>+</a></td><td id=case-1051><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli kareler</a><a href=usecases/nb3-1051.md>+</a></td><td id=case-897><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sinyal yansıması</a><a href=usecases/nb3-897.md>+</a></td></tr>
-<tr><td id=case-898><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı klip</a><a href=usecases/nb3-898.md>+</a></td><td id=case-899><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek görselden yedi sahne</a><a href=usecases/nb3-899.md>+</a></td><td id=case-900><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kabukicho gezisi</a><a href=usecases/nb3-900.md>+</a></td></tr>
-<tr><td id=case-901><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Klip karakterleri</a><a href=usecases/nb3-901.md>+</a></td><td id=case-902><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276><br>AIReel sahne taslağı</a><a href=usecases/nb3-902.md>+</a></td><td id=case-903><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tanıtım klibi</a><a href=usecases/nb3-903.md>+</a></td></tr>
-<tr><td id=case-904><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Açılış görselleri</a><a href=usecases/nb3-904.md>+</a></td><td id=case-905><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört çekim</a><a href=usecases/nb3-905.md>+</a></td><td id=case-923><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kedi sıçrayışı</a><a href=usecases/nb3-923.md>+</a></td></tr>
-<tr><td id=case-472><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir kısa filmi yeniden çekerken iki karakter tasarımını karşılaştırma</a><a href=usecases/472.md>+</a></td><td id=case-466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>HappyWan ile gerçekçi bir kısa film oluşturma</a><a href=usecases/466.md>+</a></td><td id=case-494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki modelle bir kısa film sahnesi oluşturma</a><a href=usecases/494.md>+</a></td></tr>
-<tr><td id=case-839><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Klip montajı</a><a href=usecases/nb3-839.md>+</a></td><td id=case-837><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fantastik yaratıklar</a><a href=usecases/nb3-837.md>+</a></td><td id=case-833><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>RoboHome tasarımı</a><a href=usecases/nb3-833.md>+</a></td></tr>
-<tr><td id=case-830><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dans pozları</a><a href=usecases/nb3-830.md>+</a></td><td id=case-821><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276><br>Üç referans</a><a href=usecases/nb3-821.md>+</a></td><td id=case-806><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düğün taslağı</a><a href=usecases/nb3-806.md>+</a></td></tr>
-<tr><td id=case-802><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>GPT görselini canlandırma</a><a href=usecases/nb3-802.md>+</a></td><td id=case-796><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sekiz kollu barista</a><a href=usecases/nb3-796.md>+</a></td><td id=case-791><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dans döngüsü</a><a href=usecases/nb3-791.md>+</a></td></tr>
-<tr><td id=case-772><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fizik simülasyonu</a><a href=usecases/nb3-772.md>+</a></td><td id=case-759><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Hareketli Dotonbori</a><a href=usecases/nb3-759.md>+</a></td><td id=case-751><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kiremit ejderhası</a><a href=usecases/nb3-751.md>+</a></td></tr>
-<tr><td id=case-749><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düzenlenebilir renk</a><a href=usecases/nb3-749.md>+</a></td><td id=case-688><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf ejderhayı Unreal sahnesine yerleştirme</a><a href=usecases/688.md>+</a></td><td id=case-625><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen üç GIF&#x27;i kesintisiz bir hikâyede birleştirme</a><a href=usecases/625.md>+</a></td></tr>
-<tr><td id=case-597><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizgi romanı katmanlı anime mekânlarında sahneleme</a><a href=usecases/597.md>+</a></td><td id=case-594><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kısa animasyon için beş arka plan hazırlama</a><a href=usecases/594.md>+</a></td><td id=case-593><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kendi başına çalışan bir SVG çizgi filmi oluşturma</a><a href=usecases/593.md>+</a></td></tr>
-<tr><td id=case-493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mutfak kargaşasında sürpriz doğum günü pastası</a><a href=usecases/493.md>+</a></td><td id=case-492><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki karakterli bir çizimi GIF olarak canlandırma</a><a href=usecases/492.md>+</a></td><td id=case-487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görselleri Neon ile birleştirme</a><a href=usecases/487.md>+</a></td></tr>
-<tr><td id=case-475><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kâbusuyla yüzleşen bir savaşçının kısa filmi</a><a href=usecases/475.md>+</a></td><td id=case-469><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>CapCut’ta bir bilimkurgu sahnesi hazırlama</a><a href=usecases/469.md>+</a></td><td id=case-438><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kısa dans animasyonu denemesi</a><a href=usecases/438.md>+</a></td></tr>
-<tr><td id=case-430><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen parçaları birleştirerek eser oluşturma</a><a href=usecases/430.md>+</a></td><td id=case-423><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ayrılan tek katmanı canlandırıp yeniden birleştirme</a><a href=usecases/423.md>+</a></td><td id=case-398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anime dövüşü kare kare üretme</a><a href=usecases/398.md>+</a></td></tr>
-<tr><td id=case-394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlara ayrılmış durağan görüntüyü müzikli klibe dönüştürme</a><a href=usecases/394.md>+</a></td><td id=case-362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kedi hareketini animasyonlu GIF’te gösterme</a><a href=usecases/362.md>+</a></td><td id=case-359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rodeo kızı illüstrasyonunu GIF olarak canlandırma</a><a href=usecases/359.md>+</a></td></tr>
-<tr><td id=case-353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muz temalı Miami Beach kısa filmi tasarlama</a><a href=usecases/353.md>+</a></td><td id=case-335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sel animasyonunda yalnızca ağzı değiştirme</a><a href=usecases/335.md>+</a></td><td id=case-321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276><br>Tek kareden yeni kamera açısı deneme</a><a href=usecases/321.md>+</a></td></tr>
-<tr><td id=case-275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen tek kareyi HappyWan ile canlandırma</a><a href=usecases/275.md>+</a></td><td id=case-272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yeniden çekim için yedi storyboard başlangıç karesi</a><a href=usecases/272.md>+</a></td><td id=case-259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Video modeli olmadan katmanlı anime kısa filmi yapma</a><a href=usecases/259.md>+</a></td></tr>
-<tr><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Aksiyon sahneleri için karakter referans paftaları</a><a href=usecases/221.md>+</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Figma Weave&#x27;de yılbaşı fotoğraf çekimini kurgulama</a><a href=usecases/120.md>+</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görsel iş akışından üretilen hareketli GIF&#x27;i inceleme</a><a href=usecases/118.md>+</a></td></tr>
+<tr><td id=case-1586 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[Tek davul vuruşu][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1586.md)
+
+</td><td id=case-1588 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[Üç planda mürekkep robot][g]<br>[@itsLilyexe](usecases/nb3-1588.md)
+
+</td><td id=case-1596 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[Şehirdeki devler][g]<br>[@abacusai](usecases/nb3-1596.md)
+
+</td></tr>
+<tr><td id=case-1597>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[Buzdolabı ışığı][g]<br>[@AdventureGenAI](usecases/nb3-1597.md)
+
+</td><td id=case-1599>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[İç içe makyaj][g]<br>[@RBLabQ](usecases/nb3-1599.md)
+
+</td><td id=case-1601>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[Mekân ve mimik][g]<br>[@gensoFX](usecases/nb3-1601.md)
+
+</td></tr>
+<tr><td id=case-1622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[Flow ile ilk kısa film][g]<br>[@UserJourneys](usecases/nb3-1622.md)
+
+</td><td id=case-1635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[Sabit görsellerden dört plan][g]<br>[@trezalabs](usecases/nb3-1635.md)
+
+</td><td id=case-1636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[İnce kalan pizza kutusu][g]<br>[@denart&#95;ai](usecases/nb3-1636.md)
+
+</td></tr>
+<tr><td id=case-1650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III açılış karşılaştırması][g]<br>[@Alex&#95;TCTR](usecases/nb3-1650.md)
+
+</td><td id=case-1656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[Yürüyen Sfenks][g]<br>[@blackbear&#95;room](usecases/nb3-1656.md)
+
+</td><td id=case-1657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[Terk edilen tavşan][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1657.md)
+
+</td></tr>
+<tr><td id=case-1473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]<br>[Kodla kola reklamı][g]<br>[@takeyou&#95;ai](usecases/nb3-1473.md)
+
+</td><td id=case-1474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]<br>[Arc Film tanıtımı][g]<br>[@KeWai386772](usecases/nb3-1474.md)
+
+</td><td id=case-1478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]<br>[Karakterden kısa animeye][g]<br>[@mikewty](usecases/nb3-1478.md)
+
+</td></tr>
+<tr><td id=case-1490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]<br>[Kling için oyuncu panosu][g]<br>[@sara&#95;nmt](usecases/nb3-1490.md)
+
+</td><td id=case-1491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]<br>[Noel saç kesimi][g]<br>[@AdventureGenAI](usecases/nb3-1491.md)
+
+</td><td id=case-1493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]<br>[Klip ana kareleri][g]<br>[@shanghuang41971](usecases/nb3-1493.md)
+
+</td></tr>
+<tr><td id=case-1495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]<br>[Konuşan yılbaşı karakterleri][g]<br>[@AdventureGenAI](usecases/nb3-1495.md)
+
+</td><td id=case-1497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]<br>[Uzay giysisi hareketi][g]<br>[@Isam&#95;Abdullla](usecases/nb3-1497.md)
+
+</td><td id=case-1510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]<br>[Köpeğin spor günlüğü][g]<br>[@jongbeomi1](usecases/nb3-1510.md)
+
+</td></tr>
+<tr><td id=case-1512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]<br>[Dikey reklam için dokuz açı][g]<br>[@lufei130](usecases/nb3-1512.md)
+
+</td><td id=case-1377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]<br>[Sekiz tarz, tek motor][g]<br>[@claudenciaga](usecases/nb3-1377.md)
+
+</td><td id=case-1378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276>][g]<br>[Takip sahnesi karakter çizimi][g]<br>[@EvaGlitchAI](usecases/nb3-1378.md)
+
+</td></tr>
+<tr><td id=case-1379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]<br>[Tek kareden gözyaşlarına][g]<br>[@Aurexelle&#95;X](usecases/nb3-1379.md)
+
+</td><td id=case-1380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]<br>[Basketbol karakter çizelgesi][g]<br>[@muku&#95;sns](usecases/nb3-1380.md)
+
+</td><td id=case-1381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]<br>[Shenzhen müzik görselleri][g]<br>[@MannaAGI](usecases/nb3-1381.md)
+
+</td></tr>
+<tr><td id=case-1384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]<br>[Stüdyoda şarkı hareketi testi][g]<br>[@DalinHuang](usecases/nb3-1384.md)
+
+</td><td id=case-1385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]<br>[Su basan tren yolu][g]<br>[@My&#95;dar4m](usecases/nb3-1385.md)
+
+</td><td id=case-1386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]<br>[Sekiz davulcu pozu][g]<br>[@LumiStageGame](usecases/nb3-1386.md)
+
+</td></tr>
+<tr><td id=case-1265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]<br>[Çatıda dans][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1265.md)
+
+</td><td id=case-1266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]<br>[Gökteki balinanın sekiz karesi][g]<br>[@roughneckactual](usecases/nb3-1266.md)
+
+</td><td id=case-1267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]<br>[Üç sahnede tek yaratık][g]<br>[@trezalabs](usecases/nb3-1267.md)
+
+</td></tr>
+<tr><td id=case-1268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]<br>[Begonvil klibi][g]<br>[@kazema1208](usecases/nb3-1268.md)
+
+</td><td id=case-1269>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]<br>[Çizgi roman hareketi][g]<br>[@DumbApe18](usecases/nb3-1269.md)
+
+</td><td id=case-1270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>][g]<br>[Destansı sahne planı][g]<br>[@mentuur&#95;x](usecases/nb3-1270.md)
+
+</td></tr>
+<tr><td id=case-1271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]<br>[İki şarkı referansı][g]<br>[@DalinHuang](usecases/nb3-1271.md)
+
+</td><td id=case-1272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]<br>[Fragman katmanları][g]<br>[@Rnouveau2020](usecases/nb3-1272.md)
+
+</td><td id=case-1149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]<br>[İki canavar tasarımı][g]<br>[@Cupang1997](usecases/nb3-1149.md)
+
+</td></tr>
+<tr><td id=case-1195>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]<br>[İki canlandırma yöntemi][g]<br>[@finkrishna](usecases/nb3-1195.md)
+
+</td><td id=case-1199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]<br>[Paralaks reklamı][g]<br>[@RNGLILO02](usecases/nb3-1199.md)
+
+</td><td id=case-1200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]<br>[Kapadokya sekansı][g]<br>[@avenoxai](usecases/nb3-1200.md)
+
+</td></tr>
+<tr><td id=case-1100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]<br>[Poz sayfalarından altı kesme kâğıt film][g]<br>[@oguzhan-yildirim](usecases/nb3-1100.md)
+
+</td><td id=case-1042>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]<br>[Dört ana kare][g]<br>[@fastgridtrader](usecases/nb3-1042.md)
+
+</td><td id=case-1043>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]<br>[36 klip öğesi][g]<br>[@k&#95;matsumaru](usecases/nb3-1043.md)
+
+</td></tr>
+<tr><td id=case-1044>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]<br>[3B taslak][g]<br>[@ShinobuFujimoto](usecases/nb3-1044.md)
+
+</td><td id=case-1045>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]<br>[Kare onarımı][g]<br>[@AIWarper](usecases/nb3-1045.md)
+
+</td><td id=case-1046>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]<br>[Şarkı görselleri][g]<br>[@kabumaru555](usecases/nb3-1046.md)
+
+</td></tr>
+<tr><td id=case-1047>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]<br>[Yalnız yeşil][g]<br>[@atsu&#95;mada](usecases/nb3-1047.md)
+
+</td><td id=case-1048>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]<br>[Toplu müzik klibi][g]<br>[@marulimoai](usecases/nb3-1048.md)
+
+</td><td id=case-1049>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]<br>[Keçe Noel][g]<br>[@neco1751662](usecases/nb3-1049.md)
+
+</td></tr>
+<tr><td id=case-1050>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]<br>[Kış çayı][g]<br>[@rinko&#95;ai&#95;lab](usecases/nb3-1050.md)
+
+</td><td id=case-1051>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]<br>[Hareketli kareler][g]<br>[@opener&#95;ai](usecases/nb3-1051.md)
+
+</td><td id=case-897>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]<br>[Sinyal yansıması][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-897.md)
+
+</td></tr>
+<tr><td id=case-898>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]<br>[Katmanlı klip][g]<br>[@WBK&#95;SZ](usecases/nb3-898.md)
+
+</td><td id=case-899>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]<br>[Tek görselden yedi sahne][g]<br>[@nikopo545](usecases/nb3-899.md)
+
+</td><td id=case-900>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]<br>[Kabukicho gezisi][g]<br>[@tetumemo](usecases/nb3-900.md)
+
+</td></tr>
+<tr><td id=case-901>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]<br>[Klip karakterleri][g]<br>[@Opi](usecases/nb3-901.md)
+
+</td><td id=case-902>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>][g]<br>[AIReel sahne taslağı][g]<br>[@AIReelofficial](usecases/nb3-902.md)
+
+</td><td id=case-903>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]<br>[Tanıtım klibi][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-903.md)
+
+</td></tr>
+<tr><td id=case-904>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]<br>[Açılış görselleri][g]<br>[@Xi&#95;Xih6](usecases/nb3-904.md)
+
+</td><td id=case-905>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]<br>[Dört çekim][g]<br>[@Phatlines&#95;](usecases/nb3-905.md)
+
+</td><td id=case-923>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]<br>[Kedi sıçrayışı][g]<br>[@megyo9](usecases/nb3-923.md)
+
+</td></tr>
+<tr><td id=case-472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]<br>[Bir kısa filmi yeniden çekerken iki karakter tasarımını karşılaştırma][g]<br>[@leaf&#95;sanren](usecases/472.md)
+
+</td><td id=case-466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]<br>[HappyWan ile gerçekçi bir kısa film oluşturma][g]<br>[@D&#95;studioproject](usecases/466.md)
+
+</td><td id=case-494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]<br>[İki modelle bir kısa film sahnesi oluşturma][g]<br>[@YaseenK7212](usecases/494.md)
+
+</td></tr>
+<tr><td id=case-839>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]<br>[Klip montajı][g]<br>[@lukmanfebrianto](usecases/nb3-839.md)
+
+</td><td id=case-837>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]<br>[Fantastik yaratıklar][g]<br>[@blackright0](usecases/nb3-837.md)
+
+</td><td id=case-833>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]<br>[RoboHome tasarımı][g]<br>[@DustinRing](usecases/nb3-833.md)
+
+</td></tr>
+<tr><td id=case-830>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]<br>[Dans pozları][g]<br>[@khangnguyen&#95;ai](usecases/nb3-830.md)
+
+</td><td id=case-821>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276>][g]<br>[Üç referans][g]<br>[@HosseinBit88](usecases/nb3-821.md)
+
+</td><td id=case-806>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]<br>[Düğün taslağı][g]<br>[@nesaivideo](usecases/nb3-806.md)
+
+</td></tr>
+<tr><td id=case-802>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]<br>[GPT görselini canlandırma][g]<br>[@1banana2546](usecases/nb3-802.md)
+
+</td><td id=case-796>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]<br>[Sekiz kollu barista][g]<br>[@VincentShipsIt](usecases/nb3-796.md)
+
+</td><td id=case-791>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]<br>[Dans döngüsü][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-791.md)
+
+</td></tr>
+<tr><td id=case-772>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]<br>[Fizik simülasyonu][g]<br>[@ouyzme](usecases/nb3-772.md)
+
+</td><td id=case-759>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]<br>[Hareketli Dotonbori][g]<br>[@HarutaGenAI](usecases/nb3-759.md)
+
+</td><td id=case-751>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]<br>[Kiremit ejderhası][g]<br>[@blackbear&#95;room](usecases/nb3-751.md)
+
+</td></tr>
+<tr><td id=case-749>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]<br>[Düzenlenebilir renk][g]<br>[@gcduncombe](usecases/nb3-749.md)
+
+</td><td id=case-688>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]<br>[Şeffaf ejderhayı Unreal sahnesine yerleştirme][g]<br>[@limingyanglove](usecases/688.md)
+
+</td><td id=case-625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]<br>[Üretilen üç GIF'i kesintisiz bir hikâyede birleştirme][g]<br>[@Jiro&#95;Dev](usecases/625.md)
+
+</td></tr>
+<tr><td id=case-597>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]<br>[Çizgi romanı katmanlı anime mekânlarında sahneleme][g]<br>[@G8k9jrh5T580304](usecases/597.md)
+
+</td><td id=case-594>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]<br>[Kısa animasyon için beş arka plan hazırlama][g]<br>[@cryptoninjanime](usecases/594.md)
+
+</td><td id=case-593>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]<br>[Kendi başına çalışan bir SVG çizgi filmi oluşturma][g]<br>[@Toshi&#95;nyaruo&#95;AI](usecases/593.md)
+
+</td></tr>
+<tr><td id=case-493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]<br>[Mutfak kargaşasında sürpriz doğum günü pastası][g]<br>[@oggii&#95;0](usecases/493.md)
+
+</td><td id=case-492>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]<br>[İki karakterli bir çizimi GIF olarak canlandırma][g]<br>[@Luna11054](usecases/492.md)
+
+</td><td id=case-487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]<br>[Üretilen görselleri Neon ile birleştirme][g]<br>[@eliza&#95;huang](usecases/487.md)
+
+</td></tr>
+<tr><td id=case-475>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]<br>[Kâbusuyla yüzleşen bir savaşçının kısa filmi][g]<br>[@oggii&#95;0](usecases/475.md)
+
+</td><td id=case-469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]<br>[CapCut’ta bir bilimkurgu sahnesi hazırlama][g]<br>[@sophiaparkerr&#95;](usecases/469.md)
+
+</td><td id=case-438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]<br>[Kısa dans animasyonu denemesi][g]<br>[@kodama&#95;aiojisan](usecases/438.md)
+
+</td></tr>
+<tr><td id=case-430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]<br>[Üretilen parçaları birleştirerek eser oluşturma][g]<br>[@keitowebai](usecases/430.md)
+
+</td><td id=case-423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]<br>[Ayrılan tek katmanı canlandırıp yeniden birleştirme][g]<br>[@nakazakifam](usecases/423.md)
+
+</td><td id=case-398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]<br>[Anime dövüşü kare kare üretme][g]<br>[@akartit](usecases/398.md)
+
+</td></tr>
+<tr><td id=case-394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]<br>[Katmanlara ayrılmış durağan görüntüyü müzikli klibe dönüştürme][g]<br>[@korodesign](usecases/394.md)
+
+</td><td id=case-362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]<br>[Kedi hareketini animasyonlu GIF’te gösterme][g]<br>[@megyo9](usecases/362.md)
+
+</td><td id=case-359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]<br>[Rodeo kızı illüstrasyonunu GIF olarak canlandırma][g]<br>[@rodeojet](usecases/359.md)
+
+</td></tr>
+<tr><td id=case-353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]<br>[Muz temalı Miami Beach kısa filmi tasarlama][g]<br>[@bykyleford](usecases/353.md)
+
+</td><td id=case-335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]<br>[Sel animasyonunda yalnızca ağzı değiştirme][g]<br>[@hii&#95;studio&#95;jp](usecases/335.md)
+
+</td><td id=case-321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276>][g]<br>[Tek kareden yeni kamera açısı deneme][g]<br>[@HBCoop&#95;](usecases/321.md)
+
+</td></tr>
+<tr><td id=case-275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]<br>[Üretilen tek kareyi HappyWan ile canlandırma][g]<br>[@KscYusuf](usecases/275.md)
+
+</td><td id=case-272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]<br>[Yeniden çekim için yedi storyboard başlangıç karesi][g]<br>[@QloveDudu](usecases/272.md)
+
+</td><td id=case-259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]<br>[Video modeli olmadan katmanlı anime kısa filmi yapma][g]<br>[@a1254766624](usecases/259.md)
+
+</td></tr>
+<tr><td id=case-221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]<br>[Aksiyon sahneleri için karakter referans paftaları][g]<br>[@Saccc&#95;c](usecases/221.md)
+
+</td><td id=case-120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]<br>[Figma Weave'de yılbaşı fotoğraf çekimini kurgulama][g]<br>[@gizakdag](usecases/120.md)
+
+</td><td id=case-118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]<br>[Görsel iş akışından üretilen hareketli GIF'i inceleme][g]<br>[@nayuengin](usecases/118.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -627,15 +4900,132 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### İnfografikler
 
 <table><tbody valign=top>
-<tr><td id=case-1447 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276><br>Kıyaslama şemaları</a><a href=usecases/nb3-1447.md>+</a></td><td id=case-1476 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276><br>Yapay zekâ ders kartları</a><a href=usecases/nb3-1476.md>+</a></td><td id=case-1548 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276><br>Dört makine açılımı</a><a href=usecases/nb3-1548.md>+</a></td></tr>
-<tr><td id=case-1334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276><br>Arayüz, API ve depolama</a><a href=usecases/nb3-1334.md>+</a></td><td id=case-1408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276><br>Beal varsayımı şeması</a><a href=usecases/nb3-1408.md>+</a></td><td id=case-1260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Soru çizimleri</a><a href=usecases/nb3-1260.md>+</a></td></tr>
-<tr><td id=case-1261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276><br>Go ve Rust rehberleri</a><a href=usecases/nb3-1261.md>+</a></td><td id=case-1148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276><br>Yanlış vurgulanan sütun</a><a href=usecases/nb3-1148.md>+</a></td><td id=case-924><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276><br>Dört şema</a><a href=usecases/nb3-924.md>+</a></td></tr>
-<tr><td id=case-925><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276><br>Telefon alışkanlıkları</a><a href=usecases/nb3-925.md>+</a></td><td id=case-926><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Anlatımlı rota</a><a href=usecases/nb3-926.md>+</a></td><td id=case-927><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Soy ağacı</a><a href=usecases/nb3-927.md>+</a></td></tr>
-<tr><td id=case-380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Doğa yürüyüşü fotoğraflarını gözlem defterine dönüştürme</a><a href=usecases/380.md>+</a></td><td id=case-363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fen bilimleri şemasını teste dönüştürme</a><a href=usecases/363.md>+</a></td><td id=case-602><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Python ile patlatılmış görünüm çizimini canlandırma</a><a href=usecases/602.md>+</a></td></tr>
-<tr><td id=case-840><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276><br>Altı tür kartı</a><a href=usecases/nb3-840.md>+</a></td><td id=case-809><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Zırh ayrıntıları</a><a href=usecases/nb3-809.md>+</a></td><td id=case-807><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276><br>Japonca şema</a><a href=usecases/nb3-807.md>+</a></td></tr>
-<tr><td id=case-731><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276><br>Dört karede yemek</a><a href=usecases/nb3-731.md>+</a></td><td id=case-659><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276><br>Yapılandırılmış infografik istemlerini sınama</a><a href=usecases/659.md>+</a></td><td id=case-634><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kale kesitini oda oda resimleme</a><a href=usecases/634.md>+</a></td></tr>
-<tr><td id=case-419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276><br>Japonca etiketli patlatılmış görünüm çizimi</a><a href=usecases/419.md>+</a></td><td id=case-411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276><br>Soyut bir İngilizce cümleyi görselleştirme</a><a href=usecases/411.md>+</a></td><td id=case-309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276><br>Modelin kendisi hakkında infografik oluşturması</a><a href=usecases/309.md>+</a></td></tr>
-<tr><td id=case-136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276><br>Lansman blogunu görsel özete dönüştürme</a><a href=usecases/136.md>+</a></td><td id=case-121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276><br>Açıklayıcı grafikte yoğun tipografiyi test etme</a><a href=usecases/121.md>+</a></td><td id=case-64><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276><br>Grafikte hedefli bir değişikliği inceleme</a><a href=usecases/64.md>+</a></td></tr>
+<tr><td id=case-1585 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[Sığır tartımı anlatımı][g]<br>[@lucasscognamiglio9](usecases/nb3-1585.md)
+
+</td><td id=case-1609 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[Eğitim sonrasını anlatan görsel][g]<br>[@Suba&#95;X1](usecases/nb3-1609.md)
+
+</td><td id=case-1447 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276>][g]<br>[Kıyaslama şemaları][g]<br>[@amphibians-o](usecases/nb3-1447.md)
+
+</td></tr>
+<tr><td id=case-1476>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276>][g]<br>[Yapay zekâ ders kartları][g]<br>[@Nivesh&#95;724](usecases/nb3-1476.md)
+
+</td><td id=case-1548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276>][g]<br>[Dört makine açılımı][g]<br>[@Gdgtify](usecases/nb3-1548.md)
+
+</td><td id=case-1334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276>][g]<br>[Arayüz, API ve depolama][g]<br>[@Yurii201811](usecases/nb3-1334.md)
+
+</td></tr>
+<tr><td id=case-1408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276>][g]<br>[Beal varsayımı şeması][g]<br>[@Lacoude](usecases/nb3-1408.md)
+
+</td><td id=case-1260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]<br>[Soru çizimleri][g]<br>[@why42socratica](usecases/nb3-1260.md)
+
+</td><td id=case-1261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276>][g]<br>[Go ve Rust rehberleri][g]<br>[@neko3cs](usecases/nb3-1261.md)
+
+</td></tr>
+<tr><td id=case-1148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276>][g]<br>[Yanlış vurgulanan sütun][g]<br>[@natsuken1](usecases/nb3-1148.md)
+
+</td><td id=case-924>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>][g]<br>[Dört şema][g]<br>[@shota7180](usecases/nb3-924.md)
+
+</td><td id=case-925>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276>][g]<br>[Telefon alışkanlıkları][g]<br>[@hainare&#95;eng](usecases/nb3-925.md)
+
+</td></tr>
+<tr><td id=case-926>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]<br>[Anlatımlı rota][g]<br>[@KALAgm3](usecases/nb3-926.md)
+
+</td><td id=case-927>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]<br>[Soy ağacı][g]<br>[@KALAgm3](usecases/nb3-927.md)
+
+</td><td id=case-380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]<br>[Doğa yürüyüşü fotoğraflarını gözlem defterine dönüştürme][g]<br>[@nickfromlater](usecases/380.md)
+
+</td></tr>
+<tr><td id=case-363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]<br>[Fen bilimleri şemasını teste dönüştürme][g]<br>[@nokkun&#95;teacher](usecases/363.md)
+
+</td><td id=case-602>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]<br>[Python ile patlatılmış görünüm çizimini canlandırma][g]<br>[@randy&#95;epiccat](usecases/602.md)
+
+</td><td id=case-840>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276>][g]<br>[Altı tür kartı][g]<br>[@DeepBlueX0](usecases/nb3-840.md)
+
+</td></tr>
+<tr><td id=case-809>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]<br>[Zırh ayrıntıları][g]<br>[@KALAgm3](usecases/nb3-809.md)
+
+</td><td id=case-807>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>][g]<br>[Japonca şema][g]<br>[@tetumemo](usecases/nb3-807.md)
+
+</td><td id=case-731>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>][g]<br>[Dört karede yemek][g]<br>[@Gdgtify](usecases/nb3-731.md)
+
+</td></tr>
+<tr><td id=case-659>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>][g]<br>[Yapılandırılmış infografik istemlerini sınama][g]<br>[@Gdgtify](usecases/659.md)
+
+</td><td id=case-634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]<br>[Kale kesitini oda oda resimleme][g]<br>[@KALAgm3](usecases/634.md)
+
+</td><td id=case-419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276>][g]<br>[Japonca etiketli patlatılmış görünüm çizimi][g]<br>[@billyfscd](usecases/419.md)
+
+</td></tr>
+<tr><td id=case-411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>][g]<br>[Soyut bir İngilizce cümleyi görselleştirme][g]<br>[@educate&#95;ko](usecases/411.md)
+
+</td><td id=case-309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276>][g]<br>[Modelin kendisi hakkında infografik oluşturması][g]<br>[@damiande](usecases/309.md)
+
+</td><td id=case-136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>][g]<br>[Lansman blogunu görsel özete dönüştürme][g]<br>[@fofrAI](usecases/136.md)
+
+</td></tr>
+<tr><td id=case-121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>][g]<br>[Açıklayıcı grafikte yoğun tipografiyi test etme][g]<br>[@Majin&#95;AppSheet](usecases/121.md)
+
+</td><td id=case-64>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276>][g]<br>[Grafikte hedefli bir değişikliği inceleme][g]<br>[@AdamHoltererer](usecases/64.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -643,13 +5033,102 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Mimari ve iç mekân tasarımı
 
 <table><tbody valign=top>
-<tr><td id=case-1481 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276><br>Bina olan cihazlar</a><a href=usecases/nb3-1481.md>+</a></td><td id=case-1531 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276><br>Oyun maketi</a><a href=usecases/nb3-1531.md>+</a></td><td id=case-1532 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276><br>Kule maketi</a><a href=usecases/nb3-1532.md>+</a></td></tr>
-<tr><td id=case-1248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Planda mobilyalar</a><a href=usecases/nb3-1248.md>+</a></td><td id=case-1274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276><br>Haritadan izometriye</a><a href=usecases/nb3-1274.md>+</a></td><td id=case-1192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276><br>Antik Complutum</a><a href=usecases/nb3-1192.md>+</a></td></tr>
-<tr><td id=case-69><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lambayı taşıyıp oda aydınlatmasını inceleme</a><a href=usecases/69.md>+</a></td><td id=case-481><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İç mekân fotoğrafından nesne ayırma ve saydam alanları kontrol etme</a><a href=usecases/481.md>+</a></td><td id=case-777><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oyma panel</a><a href=usecases/nb3-777.md>+</a></td></tr>
-<tr><td id=case-775><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Flow iç mekânları</a><a href=usecases/nb3-775.md>+</a></td><td id=case-758><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mobilya önizlemesi</a><a href=usecases/nb3-758.md>+</a></td><td id=case-671><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kulübenin konumunu koruyarak mevsimi değiştirme</a><a href=usecases/671.md>+</a></td></tr>
-<tr><td id=case-412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oturma odasını düzenlenebilir şeffaf nesnelere ayırma</a><a href=usecases/412.md>+</a></td><td id=case-401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276><br>Hava değişirken aynı Paris kafesini koruma</a><a href=usecases/401.md>+</a></td><td id=case-365><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276><br>Bir simge yapıyı inşaat hâlinde yeniden oluşturma</a><a href=usecases/365.md>+</a></td></tr>
-<tr><td id=case-364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276><br>Harita bağlantısıyla Avala Kulesi görseli üretme</a><a href=usecases/364.md>+</a></td><td id=case-337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Farklı mevsim ve açılardan bir kulübe</a><a href=usecases/337.md>+</a></td><td id=case-251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ankara’daki bir dükkân cephesinde beş düzenleme</a><a href=usecases/251.md>+</a></td></tr>
-<tr><td id=case-214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276><br>Banyo planından fayans seçeneklerini görselleştirme</a><a href=usecases/214.md>+</a></td><td id=case-128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276><br>Tokyo&#x27;da hayalî şirket merkezi tasarlama</a><a href=usecases/128.md>+</a></td><td></td></tr>
+<tr><td id=case-1595 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[Meşe kaplı merdiven][g]<br>[@yuzheng132323](usecases/nb3-1595.md)
+
+</td><td id=case-1632 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[Gündelik mimari][g]<br>[@RickDT](usecases/nb3-1632.md)
+
+</td><td id=case-1481 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>][g]<br>[Bina olan cihazlar][g]<br>[@Gdgtify](usecases/nb3-1481.md)
+
+</td></tr>
+<tr><td id=case-1531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>][g]<br>[Oyun maketi][g]<br>[@nobtan&#95;x25](usecases/nb3-1531.md)
+
+</td><td id=case-1532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>][g]<br>[Kule maketi][g]<br>[@nobtan&#95;x25](usecases/nb3-1532.md)
+
+</td><td id=case-1248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]<br>[Planda mobilyalar][g]<br>[@FeFreitasIA](usecases/nb3-1248.md)
+
+</td></tr>
+<tr><td id=case-1274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276>][g]<br>[Haritadan izometriye][g]<br>[@laobaishare](usecases/nb3-1274.md)
+
+</td><td id=case-1192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>][g]<br>[Antik Complutum][g]<br>[@ozelopez](usecases/nb3-1192.md)
+
+</td><td id=case-69>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]<br>[Lambayı taşıyıp oda aydınlatmasını inceleme][g]<br>[@alexmichael](usecases/69.md)
+
+</td></tr>
+<tr><td id=case-481>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]<br>[İç mekân fotoğrafından nesne ayırma ve saydam alanları kontrol etme][g]<br>[@ai&#95;for&#95;success](usecases/481.md)
+
+</td><td id=case-777>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]<br>[Oyma panel][g]<br>[@KanaWorks&#95;AI](usecases/nb3-777.md)
+
+</td><td id=case-775>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]<br>[Flow iç mekânları][g]<br>[@mezdez](usecases/nb3-775.md)
+
+</td></tr>
+<tr><td id=case-758>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]<br>[Mobilya önizlemesi][g]<br>[@mascotfurniture](usecases/nb3-758.md)
+
+</td><td id=case-671>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]<br>[Kulübenin konumunu koruyarak mevsimi değiştirme][g]<br>[@Mrzxy91](usecases/671.md)
+
+</td><td id=case-412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]<br>[Oturma odasını düzenlenebilir şeffaf nesnelere ayırma][g]<br>[@statztl](usecases/412.md)
+
+</td></tr>
+<tr><td id=case-401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276>][g]<br>[Hava değişirken aynı Paris kafesini koruma][g]<br>[@MachgenAI](usecases/401.md)
+
+</td><td id=case-365>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276>][g]<br>[Bir simge yapıyı inşaat hâlinde yeniden oluşturma][g]<br>[@Preda2005](usecases/365.md)
+
+</td><td id=case-364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>][g]<br>[Harita bağlantısıyla Avala Kulesi görseli üretme][g]<br>[@GoranMitic](usecases/364.md)
+
+</td></tr>
+<tr><td id=case-337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]<br>[Farklı mevsim ve açılardan bir kulübe][g]<br>[@PolulinaP](usecases/337.md)
+
+</td><td id=case-251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]<br>[Ankara’daki bir dükkân cephesinde beş düzenleme][g]<br>[@Frknsrdrgl](usecases/251.md)
+
+</td><td id=case-214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276>][g]<br>[Banyo planından fayans seçeneklerini görselleştirme][g]<br>[@naroh](usecases/214.md)
+
+</td></tr>
+<tr><td id=case-128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276>][g]<br>[Tokyo'da hayalî şirket merkezi tasarlama][g]<br>[@AnikaCodes](usecases/128.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -657,19 +5136,180 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 ### 💬 Çizgi romanlar
 
 <table><tbody valign=top>
-<tr><td id=case-1387 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276><br>Manga öncesi ve sonrası</a><a href=usecases/nb3-1387.md>+</a></td><td id=case-1276 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276><br>Dört karelik öykü</a><a href=usecases/nb3-1276.md>+</a></td><td id=case-1277 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276><br>Balonlarda yazım denetimi</a><a href=usecases/nb3-1277.md>+</a></td></tr>
-<tr><td id=case-1180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli manga</a><a href=usecases/nb3-1180.md>+</a></td><td id=case-1062><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276><br>Balon düzenleme</a><a href=usecases/nb3-1062.md>+</a></td><td id=case-1063><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276><br>Üç çizgi roman tarzı</a><a href=usecases/nb3-1063.md>+</a></td></tr>
-<tr><td id=case-937><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276><br>Taslakla manga</a><a href=usecases/nb3-937.md>+</a></td><td id=case-938><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276><br>Dört kare</a><a href=usecases/nb3-938.md>+</a></td><td id=case-939><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276><br>Kare düzenleme</a><a href=usecases/nb3-939.md>+</a></td></tr>
-<tr><td id=case-940><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276><br>Haber karikatürü</a><a href=usecases/nb3-940.md>+</a></td><td id=case-941><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276><br>Karakter tutarlılığı</a><a href=usecases/nb3-941.md>+</a></td><td id=case-824><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276><br>Kapak taslağı</a><a href=usecases/nb3-824.md>+</a></td></tr>
-<tr><td id=case-790><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276><br>Çizgi roman boyama</a><a href=usecases/nb3-790.md>+</a></td><td id=case-784><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276><br>Tarihî karikatür</a><a href=usecases/nb3-784.md>+</a></td><td id=case-757><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276><br>Çizgi karakter değişimi</a><a href=usecases/nb3-757.md>+</a></td></tr>
-<tr><td id=case-684><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Resimli kitap eklentisini Nano Banana 3 ile güncelleme</a><a href=usecases/684.md>+</a></td><td id=case-681><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizgi roman karesini dikey animasyona uyarlama</a><a href=usecases/681.md>+</a></td><td id=case-582><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Teknik bir inceleme belgesini çizgi romana dönüştürmeyi deneme</a><a href=usecases/582.md>+</a></td></tr>
-<tr><td id=case-581><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276><br>Kochi çizgi romanındaki ayrıntıları tek tek düzenleme</a><a href=usecases/581.md>+</a></td><td id=case-580><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276><br>El çizimi referanstan çizgi roman oluşturma</a><a href=usecases/580.md>+</a></td><td id=case-579><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276><br>Uzun bir makaleyi resimli çizgi romana dönüştürme</a><a href=usecases/579.md>+</a></td></tr>
-<tr><td id=case-465><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Manga sayfalarından gerçek çekim tarzında kısa film üretme</a><a href=usecases/465.md>+</a></td><td id=case-453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276><br>Buharda pişen çörekler hakkında dört karelik çizgi roman</a><a href=usecases/453.md>+</a></td><td id=case-442><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animasyon için siyah beyaz manga storyboard’ları</a><a href=usecases/442.md>+</a></td></tr>
-<tr><td id=case-406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276><br>Karakter paftaları ve taslaklardan manga yapma</a><a href=usecases/406.md>+</a></td><td id=case-396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276><br>Sınav notlarını çalışma çizgi romanına dönüştürme</a><a href=usecases/396.md>+</a></td><td id=case-387><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276><br>Tarih notlarını çizgi romana dönüştürme</a><a href=usecases/387.md>+</a></td></tr>
-<tr><td id=case-300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276><br>Günlük çizgi roman için karakter paftasını yenileme</a><a href=usecases/300.md>+</a></td><td id=case-134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Defter notlarını düzenlenebilir çizgi roman panellerine dönüştürme</a><a href=usecases/134.md>+</a></td><td id=case-123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276><br>Antik bir tartışmayı beş panelli çizgi romana dönüştürme</a><a href=usecases/123.md>+</a></td></tr>
-<tr><td id=case-199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276><br>Çizgi romanı diyaloglarda harf tekrarı veya eksik olmadan yeniden hazırlama</a><a href=usecases/199.md>+</a></td><td id=case-200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276><br>Nano Banana 3 ile oluşturulan çizgi roman dizisi</a><a href=usecases/200.md>+</a></td><td id=case-201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276><br>Uzun istemlerle manga hazırlama ve düzenleme</a><a href=usecases/201.md>+</a></td></tr>
-<tr><td id=case-202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276><br>Çizimdeki imzayı düzenlemeden önce ve sonra karşılaştırma</a><a href=usecases/202.md>+</a></td><td id=case-142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276><br>Manga renklendirmesini özgün çizimle karşılaştırma</a><a href=usecases/142.md>+</a></td><td id=case-163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276><br>Sayfa illüstrasyonu kıyaslamasını yineleme</a><a href=usecases/163.md>+</a></td></tr>
-<tr><td id=case-203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276><br>CG sahnesinde yalnızca arka plandaki karakterleri yeniden çizme</a><a href=usecases/203.md>+</a></td><td id=case-204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276><br>Manga karesini parçalara ayırıp gizli bölgeleri tamamlama</a><a href=usecases/204.md>+</a></td><td id=case-72><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276><br>Çizgi roman sahnesini keçe dekorla yeniden oluşturma</a><a href=usecases/72.md>+</a></td></tr>
+<tr><td id=case-1604 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[Çizgi romanla yapay zekâ][g]<br>[@SATAHGO&#95;NOGO](usecases/nb3-1604.md)
+
+</td><td id=case-1387 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276>][g]<br>[Manga öncesi ve sonrası][g]<br>[@kei31](usecases/nb3-1387.md)
+
+</td><td id=case-1276 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276>][g]<br>[Dört karelik öykü][g]<br>[@masaya&#95;chonan](usecases/nb3-1276.md)
+
+</td></tr>
+<tr><td id=case-1277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276>][g]<br>[Balonlarda yazım denetimi][g]<br>[@shimaji98521086](usecases/nb3-1277.md)
+
+</td><td id=case-1180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276>][g]<br>[Etkileşimli manga][g]<br>[@thebuggeddev](usecases/nb3-1180.md)
+
+</td><td id=case-1062>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276>][g]<br>[Balon düzenleme][g]<br>[@carbo&#95;twt](usecases/nb3-1062.md)
+
+</td></tr>
+<tr><td id=case-1063>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276>][g]<br>[Üç çizgi roman tarzı][g]<br>[@komatoko&#95;app](usecases/nb3-1063.md)
+
+</td><td id=case-937>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276>][g]<br>[Taslakla manga][g]<br>[@ImageGardener](usecases/nb3-937.md)
+
+</td><td id=case-938>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276>][g]<br>[Dört kare][g]<br>[@kawainao3](usecases/nb3-938.md)
+
+</td></tr>
+<tr><td id=case-939>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276>][g]<br>[Kare düzenleme][g]<br>[@yuuri&#95;aimanga](usecases/nb3-939.md)
+
+</td><td id=case-940>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276>][g]<br>[Haber karikatürü][g]<br>[@Gdgtify](usecases/nb3-940.md)
+
+</td><td id=case-941>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276>][g]<br>[Karakter tutarlılığı][g]<br>[@quartzh](usecases/nb3-941.md)
+
+</td></tr>
+<tr><td id=case-824>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276>][g]<br>[Kapak taslağı][g]<br>[@BeeatriceAI](usecases/nb3-824.md)
+
+</td><td id=case-790>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276>][g]<br>[Çizgi roman boyama][g]<br>[@miyatomopixiv](usecases/nb3-790.md)
+
+</td><td id=case-784>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276>][g]<br>[Tarihî karikatür][g]<br>[@Yktknj](usecases/nb3-784.md)
+
+</td></tr>
+<tr><td id=case-757>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276>][g]<br>[Çizgi karakter değişimi][g]<br>[@yukky&#95;lucky&#95;3](usecases/nb3-757.md)
+
+</td><td id=case-684>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276>][g]<br>[Resimli kitap eklentisini Nano Banana 3 ile güncelleme][g]<br>[@Ali&#95;F&#95;Dev](usecases/684.md)
+
+</td><td id=case-681>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276>][g]<br>[Çizgi roman karesini dikey animasyona uyarlama][g]<br>[@hiromi&#95;sound](usecases/681.md)
+
+</td></tr>
+<tr><td id=case-582>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276>][g]<br>[Teknik bir inceleme belgesini çizgi romana dönüştürmeyi deneme][g]<br>[@moranweb3](usecases/582.md)
+
+</td><td id=case-581>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276>][g]<br>[Kochi çizgi romanındaki ayrıntıları tek tek düzenleme][g]<br>[@hashimura55](usecases/581.md)
+
+</td><td id=case-580>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276>][g]<br>[El çizimi referanstan çizgi roman oluşturma][g]<br>[@yoshiya&#95;448](usecases/580.md)
+
+</td></tr>
+<tr><td id=case-579>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276>][g]<br>[Uzun bir makaleyi resimli çizgi romana dönüştürme][g]<br>[@btcup99](usecases/579.md)
+
+</td><td id=case-465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276>][g]<br>[Manga sayfalarından gerçek çekim tarzında kısa film üretme][g]<br>[@adilinthewild](usecases/465.md)
+
+</td><td id=case-453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276>][g]<br>[Buharda pişen çörekler hakkında dört karelik çizgi roman][g]<br>[@zukkymm](usecases/453.md)
+
+</td></tr>
+<tr><td id=case-442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276>][g]<br>[Animasyon için siyah beyaz manga storyboard’ları][g]<br>[@nanyuan0412](usecases/442.md)
+
+</td><td id=case-406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276>][g]<br>[Karakter paftaları ve taslaklardan manga yapma][g]<br>[@amjustadam](usecases/406.md)
+
+</td><td id=case-396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276>][g]<br>[Sınav notlarını çalışma çizgi romanına dönüştürme][g]<br>[@SprytCrpt33](usecases/396.md)
+
+</td></tr>
+<tr><td id=case-387>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276>][g]<br>[Tarih notlarını çizgi romana dönüştürme][g]<br>[@cvamarosa](usecases/387.md)
+
+</td><td id=case-300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276>][g]<br>[Günlük çizgi roman için karakter paftasını yenileme][g]<br>[@jiro&#95;favorite](usecases/300.md)
+
+</td><td id=case-134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276>][g]<br>[Defter notlarını düzenlenebilir çizgi roman panellerine dönüştürme][g]<br>[@Gemini&#95;Notebook](usecases/134.md)
+
+</td></tr>
+<tr><td id=case-123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276>][g]<br>[Antik bir tartışmayı beş panelli çizgi romana dönüştürme][g]<br>[@joshwoodward](usecases/123.md)
+
+</td><td id=case-199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276>][g]<br>[Çizgi romanı diyaloglarda harf tekrarı veya eksik olmadan yeniden hazırlama][g]<br>[@Akeiu6b3](usecases/199.md)
+
+</td><td id=case-200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276>][g]<br>[Nano Banana 3 ile oluşturulan çizgi roman dizisi][g]<br>[@XMihura](usecases/200.md)
+
+</td></tr>
+<tr><td id=case-201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276>][g]<br>[Uzun istemlerle manga hazırlama ve düzenleme][g]<br>[@hiyodorixxxx](usecases/201.md)
+
+</td><td id=case-202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276>][g]<br>[Çizimdeki imzayı düzenlemeden önce ve sonra karşılaştırma][g]<br>[@Luna11054](usecases/202.md)
+
+</td><td id=case-142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276>][g]<br>[Manga renklendirmesini özgün çizimle karşılaştırma][g]<br>[@amjustadam](usecases/142.md)
+
+</td></tr>
+<tr><td id=case-163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276>][g]<br>[Sayfa illüstrasyonu kıyaslamasını yineleme][g]<br>[@daromeon](usecases/163.md)
+
+</td><td id=case-203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>][g]<br>[CG sahnesinde yalnızca arka plandaki karakterleri yeniden çizme][g]<br>[@kyuukanba](usecases/203.md)
+
+</td><td id=case-204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276>][g]<br>[Manga karesini parçalara ayırıp gizli bölgeleri tamamlama][g]<br>[@Luna11054](usecases/204.md)
+
+</td></tr>
+<tr><td id=case-72>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276>][g]<br>[Çizgi roman sahnesini keçe dekorla yeniden oluşturma][g]<br>[@kimmonismus](usecases/72.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="panoramas"></a>
@@ -677,55 +5317,463 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 ### 🌍 360° panorama ve sanal gerçeklik
 
 <table><tbody valign=top>
-<tr><td id=case-1492 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8’e 1 geniş kadraj</a><a href=usecases/nb3-1492.md>+</a></td><td id=case-1246 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276><br>Avlu izdüşüm hatası</a><a href=usecases/nb3-1246.md>+</a></td><td id=case-1256 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276><br>Odanın dört açısı</a><a href=usecases/nb3-1256.md>+</a></td></tr>
-<tr><td id=case-1142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Panorama derinliği</a><a href=usecases/nb3-1142.md>+</a></td><td id=case-1041><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Oda panoraması</a><a href=usecases/nb3-1041.md>+</a></td><td id=case-895><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Quest odası</a><a href=usecases/nb3-895.md>+</a></td></tr>
-<tr><td id=case-896><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Panorama anahtar kareleri</a><a href=usecases/nb3-896.md>+</a></td><td id=case-752><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>360° oda</a><a href=usecases/nb3-752.md>+</a></td><td id=case-668><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Eş dikdörtgensel görsellerle sanal mülk turu hazırlama</a><a href=usecases/668.md>+</a></td></tr>
-<tr><td id=case-667><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muse içinde panorama görüntüleyici kurma</a><a href=usecases/667.md>+</a></td><td id=case-666><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen birden çok görünümü nokta bulutuna dönüştürme</a><a href=usecases/666.md>+</a></td><td id=case-592><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen 360° görselleri görüntüleyicide önizleme</a><a href=usecases/592.md>+</a></td></tr>
-<tr><td id=case-591><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Panorama dikişlerini sınayıp 360° sahneyi yeniden aydınlatma</a><a href=usecases/591.md>+</a></td><td id=case-590><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Manga arka planı için dikişsiz panorama üretme</a><a href=usecases/590.md>+</a></td><td id=case-589><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yeniden kullanılabilir 8K panorama harita seti üretme</a><a href=usecases/589.md>+</a></td></tr>
-<tr><td id=case-240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276><br>Ultra geniş en-boy oranlarını karşılaştırma</a><a href=usecases/240.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen panoramayı tarayıcıda görüntüleme</a><a href=usecases/104.md>+</a></td><td id=case-205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8K panoramayı VR için stereoskopik görüntüye dönüştürme</a><a href=usecases/205.md>+</a></td></tr>
+<tr><td id=case-1492 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276>][g]<br>[8’e 1 geniş kadraj][g]<br>[@koh&#95;terai](usecases/nb3-1492.md)
+
+</td><td id=case-1246 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276>][g]<br>[Avlu izdüşüm hatası][g]<br>[@Smallvillers](usecases/nb3-1246.md)
+
+</td><td id=case-1256 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276>][g]<br>[Odanın dört açısı][g]<br>[@Raedchen&#95;](usecases/nb3-1256.md)
+
+</td></tr>
+<tr><td id=case-1142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276>][g]<br>[Panorama derinliği][g]<br>[@rainbowsazaki](usecases/nb3-1142.md)
+
+</td><td id=case-1041>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276>][g]<br>[Oda panoraması][g]<br>[@parumezan6](usecases/nb3-1041.md)
+
+</td><td id=case-895>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276>][g]<br>[Quest odası][g]<br>[@Msfs2000J](usecases/nb3-895.md)
+
+</td></tr>
+<tr><td id=case-896>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276>][g]<br>[Panorama anahtar kareleri][g]<br>[@G8k9jrh5T580304](usecases/nb3-896.md)
+
+</td><td id=case-752>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276>][g]<br>[360° oda][g]<br>[@x&#95;xShin](usecases/nb3-752.md)
+
+</td><td id=case-668>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276>][g]<br>[Eş dikdörtgensel görsellerle sanal mülk turu hazırlama][g]<br>[@BlueStarOasis](usecases/668.md)
+
+</td></tr>
+<tr><td id=case-667>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276>][g]<br>[Muse içinde panorama görüntüleyici kurma][g]<br>[@kishiwadapeople](usecases/667.md)
+
+</td><td id=case-666>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276>][g]<br>[Üretilen birden çok görünümü nokta bulutuna dönüştürme][g]<br>[@kanta13jp1](usecases/666.md)
+
+</td><td id=case-592>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276>][g]<br>[Üretilen 360° görselleri görüntüleyicide önizleme][g]<br>[@plane&#95;frontier](usecases/592.md)
+
+</td></tr>
+<tr><td id=case-591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276>][g]<br>[Panorama dikişlerini sınayıp 360° sahneyi yeniden aydınlatma][g]<br>[@kanta13jp1](usecases/591.md)
+
+</td><td id=case-590>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276>][g]<br>[Manga arka planı için dikişsiz panorama üretme][g]<br>[@vcelab](usecases/590.md)
+
+</td><td id=case-589>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276>][g]<br>[Yeniden kullanılabilir 8K panorama harita seti üretme][g]<br>[@RyanSael](usecases/589.md)
+
+</td></tr>
+<tr><td id=case-240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276>][g]<br>[Ultra geniş en-boy oranlarını karşılaştırma][g]<br>[@kazu&#95;over4](usecases/240.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[Üretilen panoramayı tarayıcıda görüntüleme][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276>][g]<br>[8K panoramayı VR için stereoskopik görüntüye dönüştürme][g]<br>[@RyanSael](usecases/205.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="capabilities"></a>
 
 ### 🛠️ Temel özellikler
 
-[Görsel algı](#perception) (84) · [Katmanları ayırma](#layers) (46)
+[Görsel algı](#perception) (84) · [Katmanları ayırma](#layers) (50)
 
-[Düzenlenebilir SVG](#svg) (15) · [Bölgesel ve çok aşamalı düzenleme](#editing) (56)
+[Düzenlenebilir SVG](#svg) (15) · [Bölgesel ve çok aşamalı düzenleme](#editing) (63)
 
 <a id="perception"></a>
 
 #### Görsel algı
 
 <table><tbody valign=top>
-<tr><td id=case-1526 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276><br>Ofiste yedi yüz</a><a href=usecases/nb3-1526.md>+</a></td><td id=case-1371 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cam yüzey normalleri</a><a href=usecases/nb3-1371.md>+</a></td><td id=case-1372 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İnsan mı çanta mı?</a><a href=usecases/nb3-1372.md>+</a></td></tr>
-<tr><td id=case-1257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276><br>Cam tavanda yürüyüş</a><a href=usecases/nb3-1257.md>+</a></td><td id=case-1258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tellerde Für Elise</a><a href=usecases/nb3-1258.md>+</a></td><td id=case-1259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Urduca tabelalar</a><a href=usecases/nb3-1259.md>+</a></td></tr>
-<tr><td id=case-1264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276><br>Tekrarlı maske testi</a><a href=usecases/nb3-1264.md>+</a></td><td id=case-1132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş maske testi</a><a href=usecases/nb3-1132.md>+</a></td><td id=case-1136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276><br>Yeni kamera açısı</a><a href=usecases/nb3-1136.md>+</a></td></tr>
-<tr><td id=case-1201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276><br>Heyelan maskeleri</a><a href=usecases/nb3-1201.md>+</a></td><td id=case-1020><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276><br>Ses ayrıştırma</a><a href=usecases/nb3-1020.md>+</a></td><td id=case-1021><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sesi çizmek</a><a href=usecases/nb3-1021.md>+</a></td></tr>
-<tr><td id=case-1031><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276><br>Cam zemin açısı</a><a href=usecases/nb3-1031.md>+</a></td><td id=case-943><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276><br>Koordinatlarla Paris</a><a href=usecases/nb3-943.md>+</a></td><td id=case-944><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276><br>Koordinatlarla Chang’an</a><a href=usecases/nb3-944.md>+</a></td></tr>
-<tr><td id=case-945><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276><br>1926’da Salvador</a><a href=usecases/nb3-945.md>+</a></td><td id=case-946><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276><br>Farklı kanji</a><a href=usecases/nb3-946.md>+</a></td><td id=case-418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sabit görselden paralaks videosu hazırlama</a><a href=usecases/418.md>+</a></td></tr>
-<tr><td id=case-460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yağmurlu bir sokak fotoğrafında lambaları tek tek söndürme</a><a href=usecases/460.md>+</a></td><td id=case-480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Open Scenes ile tek görseli etkileşimli sahneye dönüştürme</a><a href=usecases/480.md>+</a></td><td id=case-815><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spektrogramdan WAV’a</a><a href=usecases/nb3-815.md>+</a></td></tr>
-<tr><td id=case-786><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görselden ses</a><a href=usecases/nb3-786.md>+</a></td><td id=case-748><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276><br>Konum ve tarih</a><a href=usecases/nb3-748.md>+</a></td><td id=case-747><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Maske çözümleme</a><a href=usecases/nb3-747.md>+</a></td></tr>
-<tr><td id=case-733><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276><br>626 yılından sahne</a><a href=usecases/nb3-733.md>+</a></td><td id=case-730><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tıklayarak ayırma</a><a href=usecases/nb3-730.md>+</a></td><td id=case-728><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kavanoz ve kapak</a><a href=usecases/nb3-728.md>+</a></td></tr>
-<tr><td id=case-704><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik ve normaller</a><a href=usecases/nb3-704.md>+</a></td><td id=case-675><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek bir katmanlı sahneden etkileşimli aydınlatma oluşturma</a><a href=usecases/675.md>+</a></td><td id=case-674><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş katmanlı illüstrasyonu yeniden aydınlatma</a><a href=usecases/674.md>+</a></td></tr>
-<tr><td id=case-661><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276><br>VFX için derinlik ve normal haritalarını sınama</a><a href=usecases/661.md>+</a></td><td id=case-655><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik ve normal haritalarından sahneyi yeniden kurma</a><a href=usecases/655.md>+</a></td><td id=case-632><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yağmurlu tren peronunda altı ışığı kontrol etme</a><a href=usecases/632.md>+</a></td></tr>
-<tr><td id=case-631><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antika saat atölyesini yeniden aydınlatma</a><a href=usecases/631.md>+</a></td><td id=case-588><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen derinlik ve normal haritalarıyla portreyi aydınlatma</a><a href=usecases/588.md>+</a></td><td id=case-587><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276><br>Hizalı maskeler ve derinlik haritası oluşturma</a><a href=usecases/587.md>+</a></td></tr>
-<tr><td id=case-586><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276><br>Pozitif ve negatif noktalarla bir sweatshirt&#x27;ü ayırma</a><a href=usecases/586.md>+</a></td><td id=case-585><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Roboflow&#x27;da nesne maskelerini otomatik etiketleme</a><a href=usecases/585.md>+</a></td><td id=case-584><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276><br>Segmentasyonu ve derinliği dört örnekte sınama</a><a href=usecases/584.md>+</a></td></tr>
-<tr><td id=case-583><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>STFT görseliyle 3,4 kHz&#x27;lik tonu giderme</a><a href=usecases/583.md>+</a></td><td id=case-479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yarı saydam cam katmanlarıyla optik efektler oluşturma</a><a href=usecases/479.md>+</a></td><td id=case-459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>13 yıllık fotoğraflarla Akihabara’yı yeniden kurma</a><a href=usecases/459.md>+</a></td></tr>
-<tr><td id=case-454><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276><br>Denemeden segmentasyon örneğini inceleme</a><a href=usecases/454.md>+</a></td><td id=case-441><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Malzeme varyantlarında hizalamayı sınama</a><a href=usecases/441.md>+</a></td><td id=case-427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Uydu arazi verisinden Orta Çağ kenti geometrisi üretme</a><a href=usecases/427.md>+</a></td></tr>
-<tr><td id=case-385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276><br>PixVerse Canvas’ta dört render katmanı isteme</a><a href=usecases/385.md>+</a></td><td id=case-378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İmleç hareketiyle üretilen sokaktaki lambaları yakma</a><a href=usecases/378.md>+</a></td><td id=case-375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Demoda normal ve derinlik haritalarını kullanma</a><a href=usecases/375.md>+</a></td></tr>
-<tr><td id=case-374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Animasyonlu hayvan sesleri için spektrogram çizme</a><a href=usecases/374.md>+</a></td><td id=case-361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Segmentasyon maskelerini zor örneklerde sınama</a><a href=usecases/361.md>+</a></td><td id=case-360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen waffle üzerinde şurup dökülmesini simüle etme</a><a href=usecases/360.md>+</a></td></tr>
-<tr><td id=case-358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fotoğrafta kar birikmesini sağlama</a><a href=usecases/358.md>+</a></td><td id=case-351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört zor örnekte istemle görsel algıyı sınama</a><a href=usecases/351.md>+</a></td><td id=case-327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görselden çıkarılan haritalarla 3B model yapma</a><a href=usecases/327.md>+</a></td></tr>
-<tr><td id=case-324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görseli tarayıcıda derinlik geometrisiyle inceleme</a><a href=usecases/324.md>+</a></td><td id=case-323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276><br>Tek görselden derinlik ve normal haritası çıkarma</a><a href=usecases/323.md>+</a></td><td id=case-311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yağmurlu Kyoto sokağını etkileşimli yeniden aydınlatma</a><a href=usecases/311.md>+</a></td></tr>
-<tr><td id=case-299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek görselle hayalet mahzenini yeniden aydınlatma</a><a href=usecases/299.md>+</a></td><td id=case-297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Balkon görünümlerinde alan derinliğini yönetme</a><a href=usecases/297.md>+</a></td><td id=case-268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen ek haritalarla bir efekti yönetme</a><a href=usecases/268.md>+</a></td></tr>
-<tr><td id=case-252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276><br>Beş etkileşimli görsel çalışma alanı</a><a href=usecases/252.md>+</a></td><td id=case-250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276><br>Uzay gemisi kokpit haritaları ve yeniden aydınlatma</a><a href=usecases/250.md>+</a></td><td id=case-237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276><br>İstemle segmentasyon, derinlik ve normal haritaları çıkarma</a><a href=usecases/237.md>+</a></td></tr>
-<tr><td id=case-220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen derinlik haritalarıyla oturma odasını su altında bırakma</a><a href=usecases/220.md>+</a></td><td id=case-198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276><br>Google DeepMind çalışanının paylaştığı görsel algılama kılavuzu</a><a href=usecases/198.md>+</a></td><td id=case-197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görsel algılama görevlerini doğal dille isteme</a><a href=usecases/197.md>+</a></td></tr>
-<tr><td id=case-196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Shibuya fotoğrafından derinlik, normal ve poz bilgilerini çıkarma</a><a href=usecases/196.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Izgaraya hizalı piksel çizimleri ve normal haritaları üretme</a><a href=usecases/192.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik ve normal haritalarıyla etkileşimli 2,5D sahne oluşturma</a><a href=usecases/178.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Washington Square Kemeri’ni beş derinlik katmanıyla yeniden aydınlatma</a><a href=usecases/177.md>+</a></td><td id=case-140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276><br>Görüntü kıyaslamasında segmentasyon maskelerini değerlendirme</a><a href=usecases/140.md>+</a></td><td id=case-127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276><br>Farklı optik yanılsamalar oluşturma</a><a href=usecases/127.md>+</a></td></tr>
-<tr><td id=case-117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Metrik derinlik haritasını nokta bulutuna dönüştürme</a><a href=usecases/117.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3 iş akışlarını ComfyUI&#x27;da açma</a><a href=usecases/114.md>+</a></td><td id=case-103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276><br>Fotoğraftan derinliği ve yüzey normallerini tahmin etme</a><a href=usecases/103.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen haritalarla gerçek zamanlı yeniden aydınlatma</a><a href=usecases/101.md>+</a></td><td id=case-100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Derinlik, normal ve parlaklık haritaları üretme</a><a href=usecases/100.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On iki etkileşimli web sahnesi oluşturma</a><a href=usecases/97.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek görsellik sahneyi tarayıcıda yeniden aydınlatma</a><a href=usecases/87.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Belgelenmiş oluşturma, düzenleme ve dışa aktarma akışlarını inceleme</a><a href=usecases/82.md>+</a></td><td id=case-75><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276><br>Anime çizimini ikili görüntüye dönüştürme</a><a href=usecases/75.md>+</a></td></tr>
-<tr><td id=case-62><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sesi spektrogram üzerinden dolaylı düzenleme</a><a href=usecases/62.md>+</a></td><td id=case-7><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276><br>Ters çevrilmiş derinlik haritasıyla manzara tasarlama</a><a href=usecases/7.md>+</a></td><td id=case-3><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276><br>Pozu, derinliği, kıyafeti ve arka planı çıkarma</a><a href=usecases/3.md>+</a></td></tr>
+<tr><td id=case-1526 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>][g]<br>[Ofiste yedi yüz][g]<br>[@Poyom&#95;f](usecases/nb3-1526.md)
+
+</td><td id=case-1371 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]<br>[Cam yüzey normalleri][g]<br>[@vgabeur](usecases/nb3-1371.md)
+
+</td><td id=case-1372 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]<br>[İnsan mı çanta mı?][g]<br>[@LearnOpenCV](usecases/nb3-1372.md)
+
+</td></tr>
+<tr><td id=case-1257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276>][g]<br>[Cam tavanda yürüyüş][g]<br>[@nobtan&#95;x25](usecases/nb3-1257.md)
+
+</td><td id=case-1258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]<br>[Tellerde Für Elise][g]<br>[@gcduncombe](usecases/nb3-1258.md)
+
+</td><td id=case-1259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]<br>[Urduca tabelalar][g]<br>[@mat&#95;een](usecases/nb3-1259.md)
+
+</td></tr>
+<tr><td id=case-1264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276>][g]<br>[Tekrarlı maske testi][g]<br>[@nagabu](usecases/nb3-1264.md)
+
+</td><td id=case-1132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]<br>[Beş maske testi][g]<br>[@LearnOpenCV](usecases/nb3-1132.md)
+
+</td><td id=case-1136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276>][g]<br>[Yeni kamera açısı][g]<br>[@ippanorc](usecases/nb3-1136.md)
+
+</td></tr>
+<tr><td id=case-1201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276>][g]<br>[Heyelan maskeleri][g]<br>[@CristinaMarsh](usecases/nb3-1201.md)
+
+</td><td id=case-1020>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276>][g]<br>[Ses ayrıştırma][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1020.md)
+
+</td><td id=case-1021>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]<br>[Sesi çizmek][g]<br>[@realtornikeo](usecases/nb3-1021.md)
+
+</td></tr>
+<tr><td id=case-1031>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276>][g]<br>[Cam zemin açısı][g]<br>[@nobtan&#95;x25](usecases/nb3-1031.md)
+
+</td><td id=case-943>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>][g]<br>[Koordinatlarla Paris][g]<br>[@asd03521822](usecases/nb3-943.md)
+
+</td><td id=case-944>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>][g]<br>[Koordinatlarla Chang’an][g]<br>[@Kkvsb6](usecases/nb3-944.md)
+
+</td></tr>
+<tr><td id=case-945>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276>][g]<br>[1926’da Salvador][g]<br>[@everaldoSRN](usecases/nb3-945.md)
+
+</td><td id=case-946>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>][g]<br>[Farklı kanji][g]<br>[@Romsord](usecases/nb3-946.md)
+
+</td><td id=case-418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]<br>[Sabit görselden paralaks videosu hazırlama][g]<br>[@maobao&#95;ai](usecases/418.md)
+
+</td></tr>
+<tr><td id=case-460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]<br>[Yağmurlu bir sokak fotoğrafında lambaları tek tek söndürme][g]<br>[@KanaWorks&#95;AI](usecases/460.md)
+
+</td><td id=case-480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]<br>[Open Scenes ile tek görseli etkileşimli sahneye dönüştürme][g]<br>[@egeozin](usecases/480.md)
+
+</td><td id=case-815>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]<br>[Spektrogramdan WAV’a][g]<br>[@ChiuChildren](usecases/nb3-815.md)
+
+</td></tr>
+<tr><td id=case-786>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]<br>[Görselden ses][g]<br>[@gojiteji](usecases/nb3-786.md)
+
+</td><td id=case-748>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>][g]<br>[Konum ve tarih][g]<br>[@xerias&#95;x](usecases/nb3-748.md)
+
+</td><td id=case-747>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]<br>[Maske çözümleme][g]<br>[@skalskip92](usecases/nb3-747.md)
+
+</td></tr>
+<tr><td id=case-733>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>][g]<br>[626 yılından sahne][g]<br>[@jimzhang7](usecases/nb3-733.md)
+
+</td><td id=case-730>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]<br>[Tıklayarak ayırma][g]<br>[@BowieHole](usecases/nb3-730.md)
+
+</td><td id=case-728>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]<br>[Kavanoz ve kapak][g]<br>[@vgabeur](usecases/nb3-728.md)
+
+</td></tr>
+<tr><td id=case-704>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]<br>[Derinlik ve normaller][g]<br>[@LidaMidorin](usecases/nb3-704.md)
+
+</td><td id=case-675>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]<br>[Tek bir katmanlı sahneden etkileşimli aydınlatma oluşturma][g]<br>[@AurelienSacaze](usecases/675.md)
+
+</td><td id=case-674>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]<br>[Beş katmanlı illüstrasyonu yeniden aydınlatma][g]<br>[@Tojimarumarun](usecases/674.md)
+
+</td></tr>
+<tr><td id=case-661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276>][g]<br>[VFX için derinlik ve normal haritalarını sınama][g]<br>[@studio&#95;veco](usecases/661.md)
+
+</td><td id=case-655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]<br>[Derinlik ve normal haritalarından sahneyi yeniden kurma][g]<br>[@VizardAgent](usecases/655.md)
+
+</td><td id=case-632>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]<br>[Yağmurlu tren peronunda altı ışığı kontrol etme][g]<br>[@kisenhz98](usecases/632.md)
+
+</td></tr>
+<tr><td id=case-631>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]<br>[Antika saat atölyesini yeniden aydınlatma][g]<br>[@maro&#95;ai&#95;note](usecases/631.md)
+
+</td><td id=case-588>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]<br>[Üretilen derinlik ve normal haritalarıyla portreyi aydınlatma][g]<br>[@kcno2](usecases/588.md)
+
+</td><td id=case-587>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276>][g]<br>[Hizalı maskeler ve derinlik haritası oluşturma][g]<br>[@slavoartist](usecases/587.md)
+
+</td></tr>
+<tr><td id=case-586>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276>][g]<br>[Pozitif ve negatif noktalarla bir sweatshirt'ü ayırma][g]<br>[@skalskip92](usecases/586.md)
+
+</td><td id=case-585>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]<br>[Roboflow'da nesne maskelerini otomatik etiketleme][g]<br>[@skalskip92](usecases/585.md)
+
+</td><td id=case-584>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>][g]<br>[Segmentasyonu ve derinliği dört örnekte sınama][g]<br>[@atasrb](usecases/584.md)
+
+</td></tr>
+<tr><td id=case-583>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]<br>[STFT görseliyle 3,4 kHz'lik tonu giderme][g]<br>[@Pulsar&#95;K&#95;AI](usecases/583.md)
+
+</td><td id=case-479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]<br>[Yarı saydam cam katmanlarıyla optik efektler oluşturma][g]<br>[@cobley&#95;ben](usecases/479.md)
+
+</td><td id=case-459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]<br>[13 yıllık fotoğraflarla Akihabara’yı yeniden kurma][g]<br>[@guanyuhan426](usecases/459.md)
+
+</td></tr>
+<tr><td id=case-454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276>][g]<br>[Denemeden segmentasyon örneğini inceleme][g]<br>[@from&#95;host](usecases/454.md)
+
+</td><td id=case-441>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]<br>[Malzeme varyantlarında hizalamayı sınama][g]<br>[@aertascom](usecases/441.md)
+
+</td><td id=case-427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]<br>[Uydu arazi verisinden Orta Çağ kenti geometrisi üretme][g]<br>[@MueangChiangMai](usecases/427.md)
+
+</td></tr>
+<tr><td id=case-385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276>][g]<br>[PixVerse Canvas’ta dört render katmanı isteme][g]<br>[@tea&#95;story&#95;hoshi](usecases/385.md)
+
+</td><td id=case-378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]<br>[İmleç hareketiyle üretilen sokaktaki lambaları yakma][g]<br>[@nameleesAi](usecases/378.md)
+
+</td><td id=case-375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]<br>[Demoda normal ve derinlik haritalarını kullanma][g]<br>[@snejink](usecases/375.md)
+
+</td></tr>
+<tr><td id=case-374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]<br>[Animasyonlu hayvan sesleri için spektrogram çizme][g]<br>[@quasa0](usecases/374.md)
+
+</td><td id=case-361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]<br>[Segmentasyon maskelerini zor örneklerde sınama][g]<br>[@skalskip92](usecases/361.md)
+
+</td><td id=case-360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]<br>[Üretilen waffle üzerinde şurup dökülmesini simüle etme][g]<br>[@gcduncombe](usecases/360.md)
+
+</td></tr>
+<tr><td id=case-358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]<br>[Fotoğrafta kar birikmesini sağlama][g]<br>[@harslan&#95;ai](usecases/358.md)
+
+</td><td id=case-351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]<br>[Dört zor örnekte istemle görsel algıyı sınama][g]<br>[@gota&#95;bara](usecases/351.md)
+
+</td><td id=case-327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]<br>[Görselden çıkarılan haritalarla 3B model yapma][g]<br>[@OhChadol](usecases/327.md)
+
+</td></tr>
+<tr><td id=case-324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]<br>[Görseli tarayıcıda derinlik geometrisiyle inceleme][g]<br>[@AmirMushich](usecases/324.md)
+
+</td><td id=case-323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>][g]<br>[Tek görselden derinlik ve normal haritası çıkarma][g]<br>[@NawafAi&#95;](usecases/323.md)
+
+</td><td id=case-311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]<br>[Yağmurlu Kyoto sokağını etkileşimli yeniden aydınlatma][g]<br>[@neviannn](usecases/311.md)
+
+</td></tr>
+<tr><td id=case-299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]<br>[Tek görselle hayalet mahzenini yeniden aydınlatma][g]<br>[@manigupta630](usecases/299.md)
+
+</td><td id=case-297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]<br>[Balkon görünümlerinde alan derinliğini yönetme][g]<br>[@BrianCChao](usecases/297.md)
+
+</td><td id=case-268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]<br>[Üretilen ek haritalarla bir efekti yönetme][g]<br>[@acroqube](usecases/268.md)
+
+</td></tr>
+<tr><td id=case-252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276>][g]<br>[Beş etkileşimli görsel çalışma alanı][g]<br>[@dao&#95;npc](usecases/252.md)
+
+</td><td id=case-250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>][g]<br>[Uzay gemisi kokpit haritaları ve yeniden aydınlatma][g]<br>[@ALSK&#95;ai](usecases/250.md)
+
+</td><td id=case-237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>][g]<br>[İstemle segmentasyon, derinlik ve normal haritaları çıkarma][g]<br>[@GoogleAIStudio](usecases/237.md)
+
+</td></tr>
+<tr><td id=case-220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]<br>[Üretilen derinlik haritalarıyla oturma odasını su altında bırakma][g]<br>[@anthod0](usecases/220.md)
+
+</td><td id=case-198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276>][g]<br>[Google DeepMind çalışanının paylaştığı görsel algılama kılavuzu][g]<br>[@fofrAI](usecases/198.md)
+
+</td><td id=case-197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]<br>[Görsel algılama görevlerini doğal dille isteme][g]<br>[@songyoupeng](usecases/197.md)
+
+</td></tr>
+<tr><td id=case-196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]<br>[Shibuya fotoğrafından derinlik, normal ve poz bilgilerini çıkarma][g]<br>[@koltregaskes](usecases/196.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[Izgaraya hizalı piksel çizimleri ve normal haritaları üretme][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[Derinlik ve normal haritalarıyla etkileşimli 2,5D sahne oluşturma][g]<br>[@yixiang6688](usecases/178.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[Washington Square Kemeri’ni beş derinlik katmanıyla yeniden aydınlatma][g]<br>[@koraykv](usecases/177.md)
+
+</td><td id=case-140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276>][g]<br>[Görüntü kıyaslamasında segmentasyon maskelerini değerlendirme][g]<br>[@skalskip92](usecases/140.md)
+
+</td><td id=case-127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276>][g]<br>[Farklı optik yanılsamalar oluşturma][g]<br>[@dingchilling](usecases/127.md)
+
+</td></tr>
+<tr><td id=case-117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]<br>[Metrik derinlik haritasını nokta bulutuna dönüştürme][g]<br>[@vgabeur](usecases/117.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[Nano Banana 3 iş akışlarını ComfyUI'da açma][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276>][g]<br>[Fotoğraftan derinliği ve yüzey normallerini tahmin etme][g]<br>[@WrongNebula](usecases/103.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[Üretilen haritalarla gerçek zamanlı yeniden aydınlatma][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td><td id=case-100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]<br>[Derinlik, normal ve parlaklık haritaları üretme][g]<br>[@NathanielRedmon](usecases/100.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[On iki etkileşimli web sahnesi oluşturma][g]<br>[@boringmarketer](usecases/97.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[Tek görsellik sahneyi tarayıcıda yeniden aydınlatma][g]<br>[@xikhar](usecases/87.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Belgelenmiş oluşturma, düzenleme ve dışa aktarma akışlarını inceleme][g]<br>[@crlaze](usecases/82.md)
+
+</td><td id=case-75>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>][g]<br>[Anime çizimini ikili görüntüye dönüştürme][g]<br>[@GianMattya](usecases/75.md)
+
+</td></tr>
+<tr><td id=case-62>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]<br>[Sesi spektrogram üzerinden dolaylı düzenleme][g]<br>[@rikard&#95;io](usecases/62.md)
+
+</td><td id=case-7>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>][g]<br>[Ters çevrilmiş derinlik haritasıyla manzara tasarlama][g]<br>[@fofrAI](usecases/7.md)
+
+</td><td id=case-3>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>][g]<br>[Pozu, derinliği, kıyafeti ve arka planı çıkarma][g]<br>[@riddi0908](usecases/3.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -733,22 +5781,223 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Katmanları ayırma
 
 <table><tbody valign=top>
-<tr><td id=case-1431 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spine için PSD parçaları</a><a href=usecases/nb3-1431.md>+</a></td><td id=case-1477 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek çizim, farklı düzenlemeler</a><a href=usecases/nb3-1477.md>+</a></td><td id=case-1486 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf parçalar ve renk</a><a href=usecases/nb3-1486.md>+</a></td></tr>
-<tr><td id=case-1368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276><br>Dört katmanlı kış masası</a><a href=usecases/nb3-1368.md>+</a></td><td id=case-1369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şövalyenin arkasındaki duvar</a><a href=usecases/nb3-1369.md>+</a></td><td id=case-1370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>26 katmanlı tünel</a><a href=usecases/nb3-1370.md>+</a></td></tr>
-<tr><td id=case-1405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kıyafet değiştirme rehberi</a><a href=usecases/nb3-1405.md>+</a></td><td id=case-1250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Brezilya forması</a><a href=usecases/nb3-1250.md>+</a></td><td id=case-1251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kayan ıstakoz</a><a href=usecases/nb3-1251.md>+</a></td></tr>
-<tr><td id=case-1254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sese duyarlı katmanlar</a><a href=usecases/nb3-1254.md>+</a></td><td id=case-1131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş katmanlı dükkân</a><a href=usecases/nb3-1131.md>+</a></td><td id=case-1133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276><br>Kayan kablolar</a><a href=usecases/nb3-1133.md>+</a></td></tr>
-<tr><td id=case-1134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Sokağın üstünde balina</a><a href=usecases/nb3-1134.md>+</a></td><td id=case-1135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman tezgâhı</a><a href=usecases/nb3-1135.md>+</a></td><td id=case-1141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276><br>Çizimi parçalara ayırma</a><a href=usecases/nb3-1141.md>+</a></td></tr>
-<tr><td id=case-1194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276><br>Çıkartmalı kitap</a><a href=usecases/nb3-1194.md>+</a></td><td id=case-1206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276><br>Stüdyo dekupe</a><a href=usecases/nb3-1206.md>+</a></td><td id=case-1022><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276><br>Şişe ve etiket</a><a href=usecases/nb3-1022.md>+</a></td></tr>
-<tr><td id=case-1023><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gizli bacaklar</a><a href=usecases/nb3-1023.md>+</a></td><td id=case-1024><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Akrilik saydamlığı</a><a href=usecases/nb3-1024.md>+</a></td><td id=case-942><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PNG testi</a><a href=usecases/nb3-942.md>+</a></td></tr>
-<tr><td id=case-953><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Renge göre ayırma</a><a href=usecases/nb3-953.md>+</a></td><td id=case-954><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ayrılan yüzler</a><a href=usecases/nb3-954.md>+</a></td><td id=case-955><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276><br>Sunum parçaları</a><a href=usecases/nb3-955.md>+</a></td></tr>
-<tr><td id=case-49><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görseli 16 düzenlenebilir katmana ayırma</a><a href=usecases/49.md>+</a></td><td id=case-57><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tasarım iş akışında görsel katmanlarını yeniden düzenleme</a><a href=usecases/57.md>+</a></td><td id=case-51><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen sokak sahnesindeki nesneleri tek tek ayırma</a><a href=usecases/51.md>+</a></td></tr>
-<tr><td id=case-832><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276><br>Katmanlar ve yazı</a><a href=usecases/nb3-832.md>+</a></td><td id=case-643><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düz JPG&#x27;den düzenlenebilir katmanlar çıkarma</a><a href=usecases/643.md>+</a></td><td id=case-603><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düz posteri Lumenfix Layer Studio&#x27;da düzenleme</a><a href=usecases/603.md>+</a></td></tr>
-<tr><td id=case-421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Orijinali ilk katman ayırma sonucuyla karşılaştırma</a><a href=usecases/421.md>+</a></td><td id=case-403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276><br>Yarı şeffaf buharı yeniden kullanılabilir katmana çıkarma</a><a href=usecases/403.md>+</a></td><td id=case-356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276><br>Bir üreticiye şeffaf Nano Banana çıktısı ekleme</a><a href=usecases/356.md>+</a></td></tr>
-<tr><td id=case-304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Acrylic düzenleyicide bir görseli ayırma</a><a href=usecases/304.md>+</a></td><td id=case-244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276><br>Referans nesnelerini ayrı sahne katmanlarında gruplama</a><a href=usecases/244.md>+</a></td><td id=case-230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276><br>Üretilen PNG’nin gerçek şeffaflığını doğrulama</a><a href=usecases/230.md>+</a></td></tr>
-<tr><td id=case-229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bir fotoğrafta alan genişletme ve RGBA ayrıştırmasını sınama</a><a href=usecases/229.md>+</a></td><td id=case-217><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Masa üstündeki nesneleri şeffaf katmanlara ayırma</a><a href=usecases/217.md>+</a></td><td id=case-190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276><br>Saydam arka planlı PNG üretme</a><a href=usecases/190.md>+</a></td></tr>
-<tr><td id=case-135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Figma Weave&#x27;de katmanlı tasarım tuvali kullanma</a><a href=usecases/135.md>+</a></td><td id=case-111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276><br>AI SDK ile Nano Banana 3 saydamlığını kullanma</a><a href=usecases/111.md>+</a></td><td id=case-60><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kısa bir komutla katman ayrımını inceleme</a><a href=usecases/60.md>+</a></td></tr>
-<tr><td id=case-58><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adobe Firefly&#x27;da katmanlama ve döndürme kullanma</a><a href=usecases/58.md>+</a></td><td id=case-56><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katman denetimlerini etkileşimli test etme</a><a href=usecases/56.md>+</a></td><td id=case-52><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üretilen görseli katmanlara dönüştürme</a><a href=usecases/52.md>+</a></td></tr>
-<tr><td id=case-30><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Karmaşık moda görselini dört katmana ayırma</a><a href=usecases/30.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1579 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[Çıkarma ve ayırma][g]<br>[@mimiyori&#95;kobo](usecases/nb3-1579.md)
+
+</td><td id=case-1580 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[BananaSeg renk maskeleri][g]<br>[@Hirabayashi&#95;Lab](usecases/nb3-1580.md)
+
+</td><td id=case-1581 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Tauri’de düzenlenebilir katmanlar][g]<br>[@suifei](usecases/nb3-1581.md)
+
+</td></tr>
+<tr><td id=case-1582>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[Altı katmanlı kafe afişi][g]<br>[@tailwind&#95;8](usecases/nb3-1582.md)
+
+</td><td id=case-1431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]<br>[Spine için PSD parçaları][g]<br>[@SANYE37](usecases/nb3-1431.md)
+
+</td><td id=case-1477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]<br>[Tek çizim, farklı düzenlemeler][g]<br>[@Synergy&#95;Cafe](usecases/nb3-1477.md)
+
+</td></tr>
+<tr><td id=case-1486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]<br>[Şeffaf parçalar ve renk][g]<br>[@Pjourney92](usecases/nb3-1486.md)
+
+</td><td id=case-1368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276>][g]<br>[Dört katmanlı kış masası][g]<br>[@coosyinc](usecases/nb3-1368.md)
+
+</td><td id=case-1369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]<br>[Şövalyenin arkasındaki duvar][g]<br>[@quadcode&#95;ai](usecases/nb3-1369.md)
+
+</td></tr>
+<tr><td id=case-1370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]<br>[26 katmanlı tünel][g]<br>[@ciaoalfi](usecases/nb3-1370.md)
+
+</td><td id=case-1405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]<br>[Kıyafet değiştirme rehberi][g]<br>[@fe&#95;yukichi](usecases/nb3-1405.md)
+
+</td><td id=case-1250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]<br>[Brezilya forması][g]<br>[@JoshMellor&#95;](usecases/nb3-1250.md)
+
+</td></tr>
+<tr><td id=case-1251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]<br>[Kayan ıstakoz][g]<br>[@gucci0915](usecases/nb3-1251.md)
+
+</td><td id=case-1254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]<br>[Sese duyarlı katmanlar][g]<br>[@mint&#95;ai&#95;lab](usecases/nb3-1254.md)
+
+</td><td id=case-1131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]<br>[Beş katmanlı dükkân][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1131.md)
+
+</td></tr>
+<tr><td id=case-1133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>][g]<br>[Kayan kablolar][g]<br>[@muvi&#95;ai](usecases/nb3-1133.md)
+
+</td><td id=case-1134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]<br>[Sokağın üstünde balina][g]<br>[@rutinelabo](usecases/nb3-1134.md)
+
+</td><td id=case-1135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]<br>[Katman tezgâhı][g]<br>[@aseemwangoo](usecases/nb3-1135.md)
+
+</td></tr>
+<tr><td id=case-1141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276>][g]<br>[Çizimi parçalara ayırma][g]<br>[@ccc2024mad](usecases/nb3-1141.md)
+
+</td><td id=case-1194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276>][g]<br>[Çıkartmalı kitap][g]<br>[@FeeChain](usecases/nb3-1194.md)
+
+</td><td id=case-1206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276>][g]<br>[Stüdyo dekupe][g]<br>[@kker4m](usecases/nb3-1206.md)
+
+</td></tr>
+<tr><td id=case-1022>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276>][g]<br>[Şişe ve etiket][g]<br>[@uyui&#95;ai](usecases/nb3-1022.md)
+
+</td><td id=case-1023>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]<br>[Gizli bacaklar][g]<br>[@rickorphen](usecases/nb3-1023.md)
+
+</td><td id=case-1024>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]<br>[Akrilik saydamlığı][g]<br>[@BP3GM17P03JXGxF](usecases/nb3-1024.md)
+
+</td></tr>
+<tr><td id=case-942>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]<br>[PNG testi][g]<br>[@AIProdInsights](usecases/nb3-942.md)
+
+</td><td id=case-953>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]<br>[Renge göre ayırma][g]<br>[@xuanzhengtwit](usecases/nb3-953.md)
+
+</td><td id=case-954>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]<br>[Ayrılan yüzler][g]<br>[@LanLeaper](usecases/nb3-954.md)
+
+</td></tr>
+<tr><td id=case-955>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276>][g]<br>[Sunum parçaları][g]<br>[@ATPzGYU](usecases/nb3-955.md)
+
+</td><td id=case-49>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]<br>[Görseli 16 düzenlenebilir katmana ayırma][g]<br>[@onofumi&#95;AI](usecases/49.md)
+
+</td><td id=case-57>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]<br>[Tasarım iş akışında görsel katmanlarını yeniden düzenleme][g]<br>[@TheMattBerman](usecases/57.md)
+
+</td></tr>
+<tr><td id=case-51>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]<br>[Üretilen sokak sahnesindeki nesneleri tek tek ayırma][g]<br>[@nikhilbhima](usecases/51.md)
+
+</td><td id=case-832>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>][g]<br>[Katmanlar ve yazı][g]<br>[@ynakayu](usecases/nb3-832.md)
+
+</td><td id=case-643>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]<br>[Düz JPG'den düzenlenebilir katmanlar çıkarma][g]<br>[@sulfursz](usecases/643.md)
+
+</td></tr>
+<tr><td id=case-603>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]<br>[Düz posteri Lumenfix Layer Studio'da düzenleme][g]<br>[@ios&#95;1261142602](usecases/603.md)
+
+</td><td id=case-421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]<br>[Orijinali ilk katman ayırma sonucuyla karşılaştırma][g]<br>[@Nerumamoru](usecases/421.md)
+
+</td><td id=case-403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276>][g]<br>[Yarı şeffaf buharı yeniden kullanılabilir katmana çıkarma][g]<br>[@makoji&#95;poikatsu](usecases/403.md)
+
+</td></tr>
+<tr><td id=case-356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276>][g]<br>[Bir üreticiye şeffaf Nano Banana çıktısı ekleme][g]<br>[@GoranMitic](usecases/356.md)
+
+</td><td id=case-304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]<br>[Acrylic düzenleyicide bir görseli ayırma][g]<br>[@acrylic&#95;so](usecases/304.md)
+
+</td><td id=case-244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276>][g]<br>[Referans nesnelerini ayrı sahne katmanlarında gruplama][g]<br>[@doe&#95;naps](usecases/244.md)
+
+</td></tr>
+<tr><td id=case-230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>][g]<br>[Üretilen PNG’nin gerçek şeffaflığını doğrulama][g]<br>[@kassadin&#95;brad](usecases/230.md)
+
+</td><td id=case-229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]<br>[Bir fotoğrafta alan genişletme ve RGBA ayrıştırmasını sınama][g]<br>[@Jeffreyxysu](usecases/229.md)
+
+</td><td id=case-217>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]<br>[Masa üstündeki nesneleri şeffaf katmanlara ayırma][g]<br>[@yrzhe&#95;top](usecases/217.md)
+
+</td></tr>
+<tr><td id=case-190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276>][g]<br>[Saydam arka planlı PNG üretme][g]<br>[@GUNNSMART](usecases/190.md)
+
+</td><td id=case-135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]<br>[Figma Weave'de katmanlı tasarım tuvali kullanma][g]<br>[@figmaweave](usecases/135.md)
+
+</td><td id=case-111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276>][g]<br>[AI SDK ile Nano Banana 3 saydamlığını kullanma][g]<br>[@aisdk](usecases/111.md)
+
+</td></tr>
+<tr><td id=case-60>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]<br>[Kısa bir komutla katman ayrımını inceleme][g]<br>[@kazuya&#95;bros](usecases/60.md)
+
+</td><td id=case-58>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]<br>[Adobe Firefly'da katmanlama ve döndürme kullanma][g]<br>[@icreatelife](usecases/58.md)
+
+</td><td id=case-56>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]<br>[Katman denetimlerini etkileşimli test etme][g]<br>[@timourxyz](usecases/56.md)
+
+</td></tr>
+<tr><td id=case-52>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]<br>[Üretilen görseli katmanlara dönüştürme][g]<br>[@kristofcreative](usecases/52.md)
+
+</td><td id=case-30>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]<br>[Karmaşık moda görselini dört katmana ayırma][g]<br>[@ximanuki](usecases/30.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -756,11 +6005,71 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Düzenlenebilir SVG
 
 <table><tbody valign=top>
-<tr><td id=case-1475 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şekilden SVG’ye</a><a href=usecases/nb3-1475.md>+</a></td><td id=case-1538 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276><br>SVG ad katmanı</a><a href=usecases/nb3-1538.md>+</a></td><td id=case-1255 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şeffaf PNG ve SVG</a><a href=usecases/nb3-1255.md>+</a></td></tr>
-<tr><td id=case-1263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276><br>Düzenlenebilir kavisli yazı</a><a href=usecases/nb3-1263.md>+</a></td><td id=case-951><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>SVG katmanları</a><a href=usecases/nb3-951.md>+</a></td><td id=case-952><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Slayt metni</a><a href=usecases/nb3-952.md>+</a></td></tr>
-<tr><td id=case-39><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düzenlenebilir SVG metin ve efektleri dışa aktarma</a><a href=nano-banana-3/usecases/39.md>+</a></td><td id=case-187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flow’da katmanları ayırma ve SVG çıkarma</a><a href=usecases/187.md>+</a></td><td id=case-224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Katmanlı SVG’de vektör yazılarını düzenleme</a><a href=usecases/224.md>+</a></td></tr>
-<tr><td id=case-467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276><br>Flow’da bir görseli düzenlenebilir katmanlara ayırma</a><a href=usecases/467.md>+</a></td><td id=case-348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276><br>API üzerinden düzenlenebilir katmanları ve SVG’yi sınama</a><a href=usecases/348.md>+</a></td><td id=case-344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276><br>Yerel SVG çıktısını ve ayrılmış nesneleri inceleme</a><a href=usecases/344.md>+</a></td></tr>
-<tr><td id=case-189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Metni düzenlenebilen SVG üretme</a><a href=usecases/189.md>+</a></td><td id=case-61><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek stüdyoda yarı saydamlığı ve düzenlenebilir SVG&#x27;yi test etme</a><a href=usecases/61.md>+</a></td><td id=case-55><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düzenlenebilir SVG çıktısını inceleme</a><a href=usecases/55.md>+</a></td></tr>
+<tr><td id=case-1475 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276>][g]<br>[Şekilden SVG’ye][g]<br>[@manishkumar&#95;dev](usecases/nb3-1475.md)
+
+</td><td id=case-1538 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276>][g]<br>[SVG ad katmanı][g]<br>[@mydesignsio](usecases/nb3-1538.md)
+
+</td><td id=case-1255 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276>][g]<br>[Şeffaf PNG ve SVG][g]<br>[@aibiceps](usecases/nb3-1255.md)
+
+</td></tr>
+<tr><td id=case-1263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276>][g]<br>[Düzenlenebilir kavisli yazı][g]<br>[@lahirumaramba](usecases/nb3-1263.md)
+
+</td><td id=case-951>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276>][g]<br>[SVG katmanları][g]<br>[@ghchinoy](usecases/nb3-951.md)
+
+</td><td id=case-952>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276>][g]<br>[Slayt metni][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-952.md)
+
+</td></tr>
+<tr><td id=case-39>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276>][g]<br>[Düzenlenebilir SVG metin ve efektleri dışa aktarma][g]<br>[@cobley&#95;ben](nano-banana-3/usecases/39.md)
+
+</td><td id=case-187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276>][g]<br>[Google Flow’da katmanları ayırma ve SVG çıkarma][g]<br>[@FlowbyGoogle](usecases/187.md)
+
+</td><td id=case-224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276>][g]<br>[Katmanlı SVG’de vektör yazılarını düzenleme][g]<br>[@GoogleDeepMind](usecases/224.md)
+
+</td></tr>
+<tr><td id=case-467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276>][g]<br>[Flow’da bir görseli düzenlenebilir katmanlara ayırma][g]<br>[@linlin454136](usecases/467.md)
+
+</td><td id=case-348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276>][g]<br>[API üzerinden düzenlenebilir katmanları ve SVG’yi sınama][g]<br>[@deskrex](usecases/348.md)
+
+</td><td id=case-344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276>][g]<br>[Yerel SVG çıktısını ve ayrılmış nesneleri inceleme][g]<br>[@extrapolatorai](usecases/344.md)
+
+</td></tr>
+<tr><td id=case-189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276>][g]<br>[Metni düzenlenebilen SVG üretme][g]<br>[@AngryTomtweets](usecases/189.md)
+
+</td><td id=case-61>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[Tek stüdyoda yarı saydamlığı ve düzenlenebilir SVG'yi test etme][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-55>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276>][g]<br>[Düzenlenebilir SVG çıktısını inceleme][g]<br>[@ai&#95;for&#95;success](usecases/55.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="editing"></a>
@@ -768,25 +6077,279 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 #### Bölgesel ve çok aşamalı düzenleme
 
 <table><tbody valign=top>
-<tr><td id=case-1484 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276><br>Mutfakta nesne silme</a><a href=usecases/nb3-1484.md>+</a></td><td id=case-1485 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Küçük resim yazısı</a><a href=usecases/nb3-1485.md>+</a></td><td id=case-1496 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kişinin arkasındaki alan</a><a href=usecases/nb3-1496.md>+</a></td></tr>
-<tr><td id=case-1498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Köpeğe kıyafet değişimi</a><a href=usecases/nb3-1498.md>+</a></td><td id=case-1502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kalan yazım hatası</a><a href=usecases/nb3-1502.md>+</a></td><td id=case-1536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276><br>Blok sokak</a><a href=usecases/nb3-1536.md>+</a></td></tr>
-<tr><td id=case-1537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276><br>Tek sarı gondol</a><a href=usecases/nb3-1537.md>+</a></td><td id=case-1549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276><br>Gece araç düzenleme</a><a href=usecases/nb3-1549.md>+</a></td><td id=case-1337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276><br>Toplu fotoğraf onarımı</a><a href=usecases/nb3-1337.md>+</a></td></tr>
-<tr><td id=case-1373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Podcast kapağında silme hatası</a><a href=usecases/nb3-1373.md>+</a></td><td id=case-1374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kırmızı kupadan maviye</a><a href=usecases/nb3-1374.md>+</a></td><td id=case-1375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mercan rengi deri ceket</a><a href=usecases/nb3-1375.md>+</a></td></tr>
-<tr><td id=case-1376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ev tanıtım broşürü</a><a href=usecases/nb3-1376.md>+</a></td><td id=case-1407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört düzenlemeyi birleştirme</a><a href=usecases/nb3-1407.md>+</a></td><td id=case-1249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Etkileşimli ışık</a><a href=usecases/nb3-1249.md>+</a></td></tr>
-<tr><td id=case-1252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Bölgesel düzenleme</a><a href=usecases/nb3-1252.md>+</a></td><td id=case-1253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek sözcükle silme</a><a href=usecases/nb3-1253.md>+</a></td><td id=case-1262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ayakkabı ve logo</a><a href=usecases/nb3-1262.md>+</a></td></tr>
-<tr><td id=case-1137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276><br>Küçük yazı hataları</a><a href=usecases/nb3-1137.md>+</a></td><td id=case-1138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fincanın rengini değiştir</a><a href=usecases/nb3-1138.md>+</a></td><td id=case-1139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276><br>Mavi fular</a><a href=usecases/nb3-1139.md>+</a></td></tr>
-<tr><td id=case-1140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Natürmortta nesne değişimi</a><a href=usecases/nb3-1140.md>+</a></td><td id=case-1176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276><br>Tabela yazısı ve rengi</a><a href=usecases/nb3-1176.md>+</a></td><td id=case-1183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276><br>Çil giderme</a><a href=usecases/nb3-1183.md>+</a></td></tr>
-<tr><td id=case-1025><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276><br>Ardışık rötuş</a><a href=usecases/nb3-1025.md>+</a></td><td id=case-1026><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tutarlı yansımalar</a><a href=usecases/nb3-1026.md>+</a></td><td id=case-1027><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tarihi değiştir</a><a href=usecases/nb3-1027.md>+</a></td></tr>
-<tr><td id=case-1028><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276><br>Üç kafe düzenlemesi</a><a href=usecases/nb3-1028.md>+</a></td><td id=case-1029><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276><br>Yengeç düzenleme</a><a href=usecases/nb3-1029.md>+</a></td><td id=case-1030><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276><br>Yerinde çeviri</a><a href=usecases/nb3-1030.md>+</a></td></tr>
-<tr><td id=case-1032><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276><br>8K baskı testi</a><a href=usecases/nb3-1032.md>+</a></td><td id=case-947><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276><br>Önden görünüm</a><a href=usecases/nb3-947.md>+</a></td><td id=case-948><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Seçili metin</a><a href=usecases/nb3-948.md>+</a></td></tr>
-<tr><td id=case-949><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276><br>Sadece pozu değiştir</a><a href=usecases/nb3-949.md>+</a></td><td id=case-950><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tek feneri söndür</a><a href=usecases/nb3-950.md>+</a></td><td id=case-84><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flow&#x27;da ögeleri taşıma ve yeniden renklendirme</a><a href=usecases/84.md>+</a></td></tr>
-<tr><td id=case-623><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3 ile tarayıcıda görsel düzenleyici oluşturma</a><a href=usecases/623.md>+</a></td><td id=case-77><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yerel düzenleme dışındaki alanların korunmasını kontrol etme</a><a href=usecases/77.md>+</a></td><td id=case-836><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yerel düzenleme</a><a href=usecases/nb3-836.md>+</a></td></tr>
-<tr><td id=case-803><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yedi kedi düzenlemesi</a><a href=usecases/nb3-803.md>+</a></td><td id=case-656><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört nesneyi değiştirmeden yeniden sıralama</a><a href=usecases/656.md>+</a></td><td id=case-578><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276><br>Kısmen gizli Atari kartuş kapağını düzenleme</a><a href=usecases/578.md>+</a></td></tr>
-<tr><td id=case-504><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spektrogram piksellerini değiştirerek ses düzenleme</a><a href=usecases/504.md>+</a></td><td id=case-350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>GPT’nin ürettiği görseli Nano Banana ile düzenleme</a><a href=usecases/350.md>+</a></td><td id=case-329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Mobilde stil, seçim ve silme denemesi</a><a href=usecases/329.md>+</a></td></tr>
-<tr><td id=case-325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276><br>Gemini’de üç yerel düzenleme denemesi</a><a href=usecases/325.md>+</a></td><td id=case-232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3 düzenlemelerini Google Flow’da sınama</a><a href=usecases/232.md>+</a></td><td id=case-208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki nesneye yapılan düzenlemeyi piksel farklarıyla sınama</a><a href=usecases/208.md>+</a></td></tr>
-<tr><td id=case-114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3 iş akışlarını ComfyUI&#x27;da açma</a><a href=usecases/114.md>+</a></td><td id=case-83><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276><br>Aracıyla yinelemeli görsel üretme</a><a href=usecases/83.md>+</a></td><td id=case-79><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3&#x27;ü Intelligence iş akışında kullanma</a><a href=usecases/79.md>+</a></td></tr>
-<tr><td id=case-78><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276><br>Düzenlenen görselde ayrıntıların korunmasını inceleme</a><a href=usecases/78.md>+</a></td><td id=case-66><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276><br>Fotoğraftaki küçük ayrıntıları ve arka planı değiştirme</a><a href=usecases/66.md>+</a></td><td id=case-65><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Art arda 20 düzenlemeden sonraki sapmayı inceleme</a><a href=usecases/65.md>+</a></td></tr>
-<tr><td id=case-63><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Art arda 50 düzenlemeyi Nano Banana 2.1 ile karşılaştırma</a><a href=usecases/63.md>+</a></td><td id=case-11><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276><br>Üç renkli muzdan birine el yazısı ekleme</a><a href=usecases/11.md>+</a></td><td></td></tr>
+<tr><td id=case-1583 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[Fincanın altındaki ahşap damarları][g]<br>[@tailwind&#95;8](usecases/nb3-1583.md)
+
+</td><td id=case-1598 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[Maskeli son kare][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1598.md)
+
+</td><td id=case-1621 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[İki fotoğraftan profil resmi][g]<br>[@RoiAzari](usecases/nb3-1621.md)
+
+</td></tr>
+<tr><td id=case-1637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[Yüz ve köpek korundu][g]<br>[@Jackdicksonx](usecases/nb3-1637.md)
+
+</td><td id=case-1642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[Animasyon öncesi kıyafet değişimi][g]<br>[@husky&#95;&#95;create](usecases/nb3-1642.md)
+
+</td><td id=case-1645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[Kadrajı koruyarak yüz değiştirme][g]<br>[@KsunnyWazowski](usecases/nb3-1645.md)
+
+</td></tr>
+<tr><td id=case-1655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[Kumsal çiziminden fotoğrafa][g]<br>[@Felix&#95;sgll](usecases/nb3-1655.md)
+
+</td><td id=case-1484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276>][g]<br>[Mutfakta nesne silme][g]<br>[@sattoga](usecases/nb3-1484.md)
+
+</td><td id=case-1485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]<br>[Küçük resim yazısı][g]<br>[@gucci0915](usecases/nb3-1485.md)
+
+</td></tr>
+<tr><td id=case-1496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]<br>[Kişinin arkasındaki alan][g]<br>[@vincedsb](usecases/nb3-1496.md)
+
+</td><td id=case-1498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]<br>[Köpeğe kıyafet değişimi][g]<br>[@husky&#95;&#95;create](usecases/nb3-1498.md)
+
+</td><td id=case-1502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]<br>[Kalan yazım hatası][g]<br>[@jbedu&#95;cg](usecases/nb3-1502.md)
+
+</td></tr>
+<tr><td id=case-1536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276>][g]<br>[Blok sokak][g]<br>[@moconya](usecases/nb3-1536.md)
+
+</td><td id=case-1537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>][g]<br>[Tek sarı gondol][g]<br>[@haru&#95;ai&#95;numa](usecases/nb3-1537.md)
+
+</td><td id=case-1549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276>][g]<br>[Gece araç düzenleme][g]<br>[@omnyphil](usecases/nb3-1549.md)
+
+</td></tr>
+<tr><td id=case-1337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>][g]<br>[Toplu fotoğraf onarımı][g]<br>[@jpfranca-br](usecases/nb3-1337.md)
+
+</td><td id=case-1373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]<br>[Podcast kapağında silme hatası][g]<br>[@yigithanyaramis](usecases/nb3-1373.md)
+
+</td><td id=case-1374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]<br>[Kırmızı kupadan maviye][g]<br>[@wntediluvian](usecases/nb3-1374.md)
+
+</td></tr>
+<tr><td id=case-1375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]<br>[Mercan rengi deri ceket][g]<br>[@gucci0915](usecases/nb3-1375.md)
+
+</td><td id=case-1376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]<br>[Ev tanıtım broşürü][g]<br>[@sattoga](usecases/nb3-1376.md)
+
+</td><td id=case-1407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]<br>[Dört düzenlemeyi birleştirme][g]<br>[@Rakutano&#95;App&#95;AI](usecases/nb3-1407.md)
+
+</td></tr>
+<tr><td id=case-1249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]<br>[Etkileşimli ışık][g]<br>[@OhadZa](usecases/nb3-1249.md)
+
+</td><td id=case-1252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]<br>[Bölgesel düzenleme][g]<br>[@vectary](usecases/nb3-1252.md)
+
+</td><td id=case-1253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]<br>[Tek sözcükle silme][g]<br>[@Jackdicksonx](usecases/nb3-1253.md)
+
+</td></tr>
+<tr><td id=case-1262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]<br>[Ayakkabı ve logo][g]<br>[@aibiceps](usecases/nb3-1262.md)
+
+</td><td id=case-1137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>][g]<br>[Küçük yazı hataları][g]<br>[@Hugh96Mh](usecases/nb3-1137.md)
+
+</td><td id=case-1138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]<br>[Fincanın rengini değiştir][g]<br>[@tailwind&#95;8](usecases/nb3-1138.md)
+
+</td></tr>
+<tr><td id=case-1139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276>][g]<br>[Mavi fular][g]<br>[@aidaoboro](usecases/nb3-1139.md)
+
+</td><td id=case-1140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]<br>[Natürmortta nesne değişimi][g]<br>[@YouArtStudio](usecases/nb3-1140.md)
+
+</td><td id=case-1176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>][g]<br>[Tabela yazısı ve rengi][g]<br>[@Appsclavitud](usecases/nb3-1176.md)
+
+</td></tr>
+<tr><td id=case-1183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276>][g]<br>[Çil giderme][g]<br>[@KsunnyWazowski](usecases/nb3-1183.md)
+
+</td><td id=case-1025>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276>][g]<br>[Ardışık rötuş][g]<br>[@Ethan87859640](usecases/nb3-1025.md)
+
+</td><td id=case-1026>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]<br>[Tutarlı yansımalar][g]<br>[@PixVerse&#95;JP](usecases/nb3-1026.md)
+
+</td></tr>
+<tr><td id=case-1027>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]<br>[Tarihi değiştir][g]<br>[@WEBMARKS2](usecases/nb3-1027.md)
+
+</td><td id=case-1028>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276>][g]<br>[Üç kafe düzenlemesi][g]<br>[@ulprompts](usecases/nb3-1028.md)
+
+</td><td id=case-1029>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276>][g]<br>[Yengeç düzenleme][g]<br>[@DiogoNunes9528](usecases/nb3-1029.md)
+
+</td></tr>
+<tr><td id=case-1030>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276>][g]<br>[Yerinde çeviri][g]<br>[@Hatzhuang](usecases/nb3-1030.md)
+
+</td><td id=case-1032>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276>][g]<br>[8K baskı testi][g]<br>[@0Narasan](usecases/nb3-1032.md)
+
+</td><td id=case-947>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>][g]<br>[Önden görünüm][g]<br>[@daikawan](usecases/nb3-947.md)
+
+</td></tr>
+<tr><td id=case-948>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]<br>[Seçili metin][g]<br>[@isshy&#95;ai&#95;life](usecases/nb3-948.md)
+
+</td><td id=case-949>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276>][g]<br>[Sadece pozu değiştir][g]<br>[@yuuu&#95;lazylife](usecases/nb3-949.md)
+
+</td><td id=case-950>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]<br>[Tek feneri söndür][g]<br>[@AI&#95;bakuchi](usecases/nb3-950.md)
+
+</td></tr>
+<tr><td id=case-84>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]<br>[Google Flow'da ögeleri taşıma ve yeniden renklendirme][g]<br>[@FlowbyGoogle](usecases/84.md)
+
+</td><td id=case-623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]<br>[Nano Banana 3 ile tarayıcıda görsel düzenleyici oluşturma][g]<br>[@ai&#95;for&#95;success](usecases/623.md)
+
+</td><td id=case-77>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]<br>[Yerel düzenleme dışındaki alanların korunmasını kontrol etme][g]<br>[@juliencdt](usecases/77.md)
+
+</td></tr>
+<tr><td id=case-836>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]<br>[Yerel düzenleme][g]<br>[@hs48games](usecases/nb3-836.md)
+
+</td><td id=case-803>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]<br>[Yedi kedi düzenlemesi][g]<br>[@EugenioFierro3](usecases/nb3-803.md)
+
+</td><td id=case-656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]<br>[Dört nesneyi değiştirmeden yeniden sıralama][g]<br>[@nicdunz](usecases/656.md)
+
+</td></tr>
+<tr><td id=case-578>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276>][g]<br>[Kısmen gizli Atari kartuş kapağını düzenleme][g]<br>[@benjedwards](usecases/578.md)
+
+</td><td id=case-504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]<br>[Spektrogram piksellerini değiştirerek ses düzenleme][g]<br>[@KobinFlow](usecases/504.md)
+
+</td><td id=case-350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]<br>[GPT’nin ürettiği görseli Nano Banana ile düzenleme][g]<br>[@tas&#95;buppan](usecases/350.md)
+
+</td></tr>
+<tr><td id=case-329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]<br>[Mobilde stil, seçim ve silme denemesi][g]<br>[@mervbrnc](usecases/329.md)
+
+</td><td id=case-325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>][g]<br>[Gemini’de üç yerel düzenleme denemesi][g]<br>[@Nianhog](usecases/325.md)
+
+</td><td id=case-232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]<br>[Nano Banana 3 düzenlemelerini Google Flow’da sınama][g]<br>[@amjustadam](usecases/232.md)
+
+</td></tr>
+<tr><td id=case-208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]<br>[İki nesneye yapılan düzenlemeyi piksel farklarıyla sınama][g]<br>[@HypedotStudio](usecases/208.md)
+
+</td><td id=case-114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[Nano Banana 3 iş akışlarını ComfyUI'da açma][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-83>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276>][g]<br>[Aracıyla yinelemeli görsel üretme][g]<br>[@thtbee&#95;](usecases/83.md)
+
+</td></tr>
+<tr><td id=case-79>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]<br>[Nano Banana 3'ü Intelligence iş akışında kullanma][g]<br>[@Intelligence&#95;ai](usecases/79.md)
+
+</td><td id=case-78>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276>][g]<br>[Düzenlenen görselde ayrıntıların korunmasını inceleme][g]<br>[@egeberkina](usecases/78.md)
+
+</td><td id=case-66>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276>][g]<br>[Fotoğraftaki küçük ayrıntıları ve arka planı değiştirme][g]<br>[@guilippert&#95;v4](usecases/66.md)
+
+</td></tr>
+<tr><td id=case-65>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]<br>[Art arda 20 düzenlemeden sonraki sapmayı inceleme][g]<br>[@seiiiiiiiiiiru](usecases/65.md)
+
+</td><td id=case-63>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]<br>[Art arda 50 düzenlemeyi Nano Banana 2.1 ile karşılaştırma][g]<br>[@alecwilcock](usecases/63.md)
+
+</td><td id=case-11>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276>][g]<br>[Üç renkli muzdan birine el yazısı ekleme][g]<br>[@fofrAI](usecases/11.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -794,103 +6357,1258 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 ### 🧪 Karşılaştırmalar ve sınırlamalar
 
 <table><tbody valign=top>
-<tr><td id=case-1430 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276><br>Zou için dört rig</a><a href=usecases/nb3-1430.md>+</a></td><td id=case-1448 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276><br>2.1 ile 39 test</a><a href=usecases/nb3-1448.md>+</a></td><td id=case-1469 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dönüşte arka görünüm</a><a href=usecases/nb3-1469.md>+</a></td></tr>
-<tr><td id=case-1479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276><br>Tarih ve koordinatlar</a><a href=usecases/nb3-1479.md>+</a></td><td id=case-1480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276><br>Kapak oylaması</a><a href=usecases/nb3-1480.md>+</a></td><td id=case-1482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276><br>Yandan gün batımı</a><a href=usecases/nb3-1482.md>+</a></td></tr>
-<tr><td id=case-1483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276><br>Muse karşılaştırması</a><a href=usecases/nb3-1483.md>+</a></td><td id=case-1487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Timely’de aynı istem</a><a href=usecases/nb3-1487.md>+</a></td><td id=case-1494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki denizanası yorumu</a><a href=usecases/nb3-1494.md>+</a></td></tr>
-<tr><td id=case-1500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şişedeki küçük yazı</a><a href=usecases/nb3-1500.md>+</a></td><td id=case-1503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276><br>Restoran portresi</a><a href=usecases/nb3-1503.md>+</a></td><td id=case-1506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276><br>Aynı JSON ile özçekim</a><a href=usecases/nb3-1506.md>+</a></td></tr>
-<tr><td id=case-1508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276><br>Kahvaltı tezgâhında kedi</a><a href=usecases/nb3-1508.md>+</a></td><td id=case-1513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276><br>Buğulu lens testi</a><a href=usecases/nb3-1513.md>+</a></td><td id=case-1518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276><br>Eski odada bale</a><a href=usecases/nb3-1518.md>+</a></td></tr>
-<tr><td id=case-1529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276><br>Sokak özçekimi</a><a href=usecases/nb3-1529.md>+</a></td><td id=case-1530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276><br>Ayna portresi</a><a href=usecases/nb3-1530.md>+</a></td><td id=case-1534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276><br>Kör film testi</a><a href=usecases/nb3-1534.md>+</a></td></tr>
-<tr><td id=case-1539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276><br>Köyde eve dönüş</a><a href=usecases/nb3-1539.md>+</a></td><td id=case-1542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276><br>Döndürme testi</a><a href=usecases/nb3-1542.md>+</a></td><td id=case-1543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276><br>Ramen tabelası ve fiyatlar</a><a href=usecases/nb3-1543.md>+</a></td></tr>
-<tr><td id=case-1545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276><br>Haber maskotları</a><a href=usecases/nb3-1545.md>+</a></td><td id=case-1547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276><br>Yalnızca metinle anka</a><a href=usecases/nb3-1547.md>+</a></td><td id=case-1391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276><br>Pickleball marka karşılaştırması</a><a href=usecases/nb3-1391.md>+</a></td></tr>
-<tr><td id=case-1392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276><br>Dört ilk deneme</a><a href=usecases/nb3-1392.md>+</a></td><td id=case-1393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276><br>Haber karikatürü testi</a><a href=usecases/nb3-1393.md>+</a></td><td id=case-1394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276><br>Beş saten portre</a><a href=usecases/nb3-1394.md>+</a></td></tr>
-<tr><td id=case-1395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276><br>Kör portre testi</a><a href=usecases/nb3-1395.md>+</a></td><td id=case-1396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276><br>Dokuz mimari düzenleme</a><a href=usecases/nb3-1396.md>+</a></td><td id=case-1397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276><br>İki grup sahnesi</a><a href=usecases/nb3-1397.md>+</a></td></tr>
-<tr><td id=case-1398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pirinç kâsesi karşılaştırması</a><a href=usecases/nb3-1398.md>+</a></td><td id=case-1399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276><br>Sayılar ve ek metin</a><a href=usecases/nb3-1399.md>+</a></td><td id=case-1400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276><br>Yoğun afiş kompozisyonları</a><a href=usecases/nb3-1400.md>+</a></td></tr>
-<tr><td id=case-1401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276><br>Resimli talimatlar</a><a href=usecases/nb3-1401.md>+</a></td><td id=case-1402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276><br>İki nesilde aynı istem</a><a href=usecases/nb3-1402.md>+</a></td><td id=case-1403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276><br>Beş piksel sanatı denemesi</a><a href=usecases/nb3-1403.md>+</a></td></tr>
-<tr><td id=case-1404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276><br>İki mutfak kompozisyonu</a><a href=usecases/nb3-1404.md>+</a></td><td id=case-1406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276><br>Afişten karakter sayfasına</a><a href=usecases/nb3-1406.md>+</a></td><td id=case-1275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276><br>Eski karakteri yeniden çizmek</a><a href=usecases/nb3-1275.md>+</a></td></tr>
-<tr><td id=case-1289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276><br>Beş renk örneği</a><a href=usecases/nb3-1289.md>+</a></td><td id=case-1290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276><br>Doğum günü afişi</a><a href=usecases/nb3-1290.md>+</a></td><td id=case-1291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Afiş oranı</a><a href=usecases/nb3-1291.md>+</a></td></tr>
-<tr><td id=case-1292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276><br>Bilim insanı anıtları</a><a href=usecases/nb3-1292.md>+</a></td><td id=case-1293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276><br>Edo sokaklarında gren</a><a href=usecases/nb3-1293.md>+</a></td><td id=case-1294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276><br>Üç modelde gerçekçilik</a><a href=usecases/nb3-1294.md>+</a></td></tr>
-<tr><td id=case-1295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yalnızca fincanı değiştir</a><a href=usecases/nb3-1295.md>+</a></td><td id=case-1296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276><br>Kediyle Noel özçekimi</a><a href=usecases/nb3-1296.md>+</a></td><td id=case-1297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276><br>Sarı çipao</a><a href=usecases/nb3-1297.md>+</a></td></tr>
-<tr><td id=case-1298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç Banana sürümü</a><a href=usecases/nb3-1298.md>+</a></td><td id=case-1299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276><br>Dizi karesi karşılaştırması</a><a href=usecases/nb3-1299.md>+</a></td><td id=case-1300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276><br>Kurabiye fırça izleri</a><a href=usecases/nb3-1300.md>+</a></td></tr>
-<tr><td id=case-1301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Labirent duvarları</a><a href=usecases/nb3-1301.md>+</a></td><td id=case-1302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276><br>Tek fotoğraf, iki model</a><a href=usecases/nb3-1302.md>+</a></td><td id=case-1303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276><br>Macenta portre</a><a href=usecases/nb3-1303.md>+</a></td></tr>
-<tr><td id=case-1304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276><br>RPG ve neon taverna</a><a href=usecases/nb3-1304.md>+</a></td><td id=case-1305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276><br>Handa kadeh kaldırma</a><a href=usecases/nb3-1305.md>+</a></td><td id=case-1306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276><br>Portre ışığı</a><a href=usecases/nb3-1306.md>+</a></td></tr>
-<tr><td id=case-1307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276><br>Gevrek reklamı</a><a href=usecases/nb3-1307.md>+</a></td><td id=case-1162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276><br>Yağmurda fiyat etiketleri</a><a href=usecases/nb3-1162.md>+</a></td><td id=case-1163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276><br>Dokuz API denemesi</a><a href=usecases/nb3-1163.md>+</a></td></tr>
-<tr><td id=case-1164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276><br>Etiket testi</a><a href=usecases/nb3-1164.md>+</a></td><td id=case-1165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276><br>Film pusu</a><a href=usecases/nb3-1165.md>+</a></td><td id=case-1166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276><br>Nostaljik Noel kartı</a><a href=usecases/nb3-1166.md>+</a></td></tr>
-<tr><td id=case-1167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276><br>Flaşlı beş portre</a><a href=usecases/nb3-1167.md>+</a></td><td id=case-1168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276><br>Altı modelle portre</a><a href=usecases/nb3-1168.md>+</a></td><td id=case-1169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276><br>Kedi patisi testi</a><a href=usecases/nb3-1169.md>+</a></td></tr>
-<tr><td id=case-1170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276><br>Ayakkabı gölgeleri</a><a href=usecases/nb3-1170.md>+</a></td><td id=case-1171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276><br>Rötuşsuz yüzler</a><a href=usecases/nb3-1171.md>+</a></td><td id=case-1172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276><br>Yılbaşı kazakları</a><a href=usecases/nb3-1172.md>+</a></td></tr>
-<tr><td id=case-1173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276><br>Recraft karşılaştırması</a><a href=usecases/nb3-1173.md>+</a></td><td id=case-1174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276><br>Katman dosyası denetimi</a><a href=usecases/nb3-1174.md>+</a></td><td id=case-1179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Çizgi roman ve çıkartma</a><a href=usecases/nb3-1179.md>+</a></td></tr>
-<tr><td id=case-1181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276><br>Sürümler arası gerçekçilik</a><a href=usecases/nb3-1181.md>+</a></td><td id=case-1061><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İkinci geçiş</a><a href=usecases/nb3-1061.md>+</a></td><td id=case-1064><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276><br>Beş portre</a><a href=usecases/nb3-1064.md>+</a></td></tr>
-<tr><td id=case-1066><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276><br>Ten tonu aralığı</a><a href=usecases/nb3-1066.md>+</a></td><td id=case-1067><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276><br>Üç düzenleme sonrası</a><a href=usecases/nb3-1067.md>+</a></td><td id=case-1068><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276><br>Saç ve kumaş</a><a href=usecases/nb3-1068.md>+</a></td></tr>
-<tr><td id=case-1069><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276><br>Cilt detayı</a><a href=usecases/nb3-1069.md>+</a></td><td id=case-1070><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276><br>İki renkli ışık</a><a href=usecases/nb3-1070.md>+</a></td><td id=case-1071><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276><br>Flaşlı kedi</a><a href=usecases/nb3-1071.md>+</a></td></tr>
-<tr><td id=case-1072><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276><br>Gösterge onarımı</a><a href=usecases/nb3-1072.md>+</a></td><td id=case-1073><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276><br>Mağazada flaş</a><a href=usecases/nb3-1073.md>+</a></td><td id=case-1074><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276><br>Yüz yıllık fotoğraf</a><a href=usecases/nb3-1074.md>+</a></td></tr>
-<tr><td id=case-1075><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276><br>Biryani fotoğrafı</a><a href=usecases/nb3-1075.md>+</a></td><td id=case-1076><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276><br>Sanal deneme</a><a href=usecases/nb3-1076.md>+</a></td><td id=case-1077><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276><br>Ideogram kıyası</a><a href=usecases/nb3-1077.md>+</a></td></tr>
-<tr><td id=case-1082><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276><br>Oyuncak dokusu</a><a href=usecases/nb3-1082.md>+</a></td><td id=case-1086><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276><br>Fantastik moda</a><a href=usecases/nb3-1086.md>+</a></td><td id=case-1087><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276><br>Sanatsal moda</a><a href=usecases/nb3-1087.md>+</a></td></tr>
-<tr><td id=case-1094><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276><br>Afiş kıyası</a><a href=usecases/nb3-1094.md>+</a></td><td id=case-956><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276><br>Duvarda yürüyüş</a><a href=usecases/nb3-956.md>+</a></td><td id=case-957><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276><br>Sokak portreleri</a><a href=usecases/nb3-957.md>+</a></td></tr>
-<tr><td id=case-958><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276><br>PixAI ışık kıyası</a><a href=usecases/nb3-958.md>+</a></td><td id=case-959><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276><br>Portre dokusu</a><a href=usecases/nb3-959.md>+</a></td><td id=case-960><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276><br>Kış gecesi</a><a href=usecases/nb3-960.md>+</a></td></tr>
-<tr><td id=case-961><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276><br>GPT Image kıyası</a><a href=usecases/nb3-961.md>+</a></td><td id=case-962><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276><br>Lens kıyası</a><a href=usecases/nb3-962.md>+</a></td><td id=case-963><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276><br>Muse ile iki çift</a><a href=usecases/nb3-963.md>+</a></td></tr>
-<tr><td id=case-964><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276><br>Kart kıyası</a><a href=usecases/nb3-964.md>+</a></td><td id=case-965><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276><br>Opera portresi</a><a href=usecases/nb3-965.md>+</a></td><td id=case-825><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276><br>Tarih ve koordinatlar</a><a href=usecases/nb3-825.md>+</a></td></tr>
-<tr><td id=case-814><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kırmızı kalan köprü</a><a href=usecases/nb3-814.md>+</a></td><td id=case-812><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yan yana modeller</a><a href=usecases/nb3-812.md>+</a></td><td id=case-810><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276><br>Dört şema düzeni</a><a href=usecases/nb3-810.md>+</a></td></tr>
-<tr><td id=case-805><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On bir sürüm</a><a href=usecases/nb3-805.md>+</a></td><td id=case-800><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276><br>Süper otomobil yorumu</a><a href=usecases/nb3-800.md>+</a></td><td id=case-797><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276><br>Kaş tutarlılığı</a><a href=usecases/nb3-797.md>+</a></td></tr>
-<tr><td id=case-792><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276><br>Payetli elbiseler</a><a href=usecases/nb3-792.md>+</a></td><td id=case-788><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276><br>26 Çince karakter</a><a href=usecases/nb3-788.md>+</a></td><td id=case-781><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>On portre</a><a href=usecases/nb3-781.md>+</a></td></tr>
-<tr><td id=case-753><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276><br>Üç fotoğraf takvimi</a><a href=usecases/nb3-753.md>+</a></td><td id=case-737><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yedi görsel testi</a><a href=usecases/nb3-737.md>+</a></td><td id=case-735><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç müzik girdisi</a><a href=usecases/nb3-735.md>+</a></td></tr>
-<tr><td id=case-734><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276><br>Korunan alanlar</a><a href=usecases/nb3-734.md>+</a></td><td id=case-729><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276><br>Seyahat afişleri</a><a href=usecases/nb3-729.md>+</a></td><td id=case-721><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Şarkı sözü karşılaştırması</a><a href=usecases/nb3-721.md>+</a></td></tr>
-<tr><td id=case-682><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276><br>Zorlu aydınlatma değişimlerinde yüz ayrıntılarını sınama</a><a href=usecases/682.md>+</a></td><td id=case-679><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki modeli beş ortak istemle karşılaştırma</a><a href=usecases/679.md>+</a></td><td id=case-678><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Film stüdyosu sahnesindeki sekiz ardışık düzenlemeyi karşılaştırma</a><a href=usecases/678.md>+</a></td></tr>
-<tr><td id=case-654><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276><br>Karakter tutarlılığını hikâye panosu karelerinde karşılaştırma</a><a href=usecases/654.md>+</a></td><td id=case-652><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276><br>Aynı karakterle yapılan hayran koleksiyon kartlarını karşılaştırma</a><a href=usecases/652.md>+</a></td><td id=case-633><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276><br>24 zorlu görsel üretim görevini sınama</a><a href=usecases/633.md>+</a></td></tr>
-<tr><td id=case-613><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276><br>Yansımaları giderirken ince dantel ayrıntılarını kaybetme</a><a href=usecases/613.md>+</a></td><td id=case-612><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç Nano Banana modelini kör testle karşılaştırma</a><a href=usecases/612.md>+</a></td><td id=case-611><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276><br>Dört görsel modeli aynı istemle karşılaştırma</a><a href=usecases/611.md>+</a></td></tr>
-<tr><td id=case-610><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Dört modeli gerçekçilik ve düzenleme açısından karşılaştırma</a><a href=usecases/610.md>+</a></td><td id=case-609><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki modeli animasyonlu ramen sahnesinde karşılaştırma</a><a href=usecases/609.md>+</a></td><td id=case-608><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276><br>Seçici renk değiştirmeyi ve görsel öğe ayırmayı karşılaştırma</a><a href=usecases/608.md>+</a></td></tr>
-<tr><td id=case-607><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276><br>Metni koruyarak hedefli düzenlemeleri sınama</a><a href=usecases/607.md>+</a></td><td id=case-606><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276><br>Nano Banana 3 ile Pro&#x27;yu 2K çözünürlükte karşılaştırma</a><a href=usecases/606.md>+</a></td><td id=case-605><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Görsel modelleri gerçek prodüksiyon görevleriyle sınama</a><a href=usecases/605.md>+</a></td></tr>
-<tr><td id=case-604><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düz poster üzerinde katman ayırmayı karşılaştırma</a><a href=usecases/604.md>+</a></td><td id=case-577><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç görsel modelin 2K üretim süresini ölçme</a><a href=usecases/577.md>+</a></td><td id=case-576><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276><br>Bulut ve yerel katman ayırmayı karşılaştırma</a><a href=usecases/576.md>+</a></td></tr>
-<tr><td id=case-575><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276><br>Üç modeli açılış sayfası giriş görsellerinde karşılaştırma</a><a href=usecases/575.md>+</a></td><td id=case-574><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276><br>Üç modeli Çince tasarım görevlerinde karşılaştırma</a><a href=usecases/574.md>+</a></td><td id=case-573><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Üç modeli 15 görsel istemiyle karşılaştırma</a><a href=usecases/573.md>+</a></td></tr>
-<tr><td id=case-572><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>12 zorlu arka plan ayırma örneğini SAM 3 ile karşılaştırma</a><a href=usecases/572.md>+</a></td><td id=case-478><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Rubik küpünü aynadaki yansımasıyla karşılaştırma</a><a href=usecases/478.md>+</a></td><td id=case-489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276><br>Yakın plan fotoğraflarda yapay paraziti ve cilt dokusunu inceleme</a><a href=usecases/489.md>+</a></td></tr>
-<tr><td id=case-490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276><br>İki görsel modeline aynı altı patates testini uygulama</a><a href=usecases/490.md>+</a></td><td id=case-482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276><br>Aynı istemle iki modelde restoran portresi oluşturma</a><a href=usecases/482.md>+</a></td><td id=case-483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276><br>İki modelde portre ve yemek ayrıntılarını karşılaştırma</a><a href=usecases/483.md>+</a></td></tr>
-<tr><td id=case-458><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki kelimeyle koşan bir kedi oluşturma</a><a href=usecases/458.md>+</a></td><td id=case-456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276><br>Basit seyahat illüstrasyonu isteminin sonuçlarını karşılaştırma</a><a href=usecases/456.md>+</a></td><td id=case-452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276><br>E-ticaret görsellerinde metin silmeyi ve değiştirmeyi karşılaştırma</a><a href=usecases/452.md>+</a></td></tr>
-<tr><td id=case-447><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276><br>Katlanabilir telefonlu pazar esnafı</a><a href=usecases/447.md>+</a></td><td id=case-445><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276><br>Sokak pazarı görsellerini iki modelde yan yana karşılaştırma</a><a href=usecases/445.md>+</a></td><td id=case-443><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276><br>Nano Banana Pro ile Nano Banana 3’ü karşılaştırma</a><a href=usecases/443.md>+</a></td></tr>
-<tr><td id=case-440><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276><br>Grok Imagine’i tek Nano Banana 3 denemesiyle karşılaştırma</a><a href=usecases/440.md>+</a></td><td id=case-439><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276><br>Dört modeli alttan çekim kompozisyonunda sınama</a><a href=usecases/439.md>+</a></td><td id=case-434><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276><br>Aynı istemle üç model</a><a href=usecases/434.md>+</a></td></tr>
-<tr><td id=case-432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276><br>Nano Banana 3 ve GPT görsel çıktıları</a><a href=usecases/432.md>+</a></td><td id=case-431><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276><br>Makale kapaklarında referans tutarlılığını karşılaştırma</a><a href=usecases/431.md>+</a></td><td id=case-426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki görüntü modelinin doğruluğunu ve stilini karşılaştırma</a><a href=usecases/426.md>+</a></td></tr>
-<tr><td id=case-425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İki modeli yedi görsel görevde karşılaştırma</a><a href=usecases/425.md>+</a></td><td id=case-415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276><br>Üç modelin dış mekân moda fotoğraflarını karşılaştırma</a><a href=usecases/415.md>+</a></td><td id=case-413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276><br>Midjourney 9 ile Nano Banana sinematik görsellerini karşılaştırma</a><a href=usecases/413.md>+</a></td></tr>
-<tr><td id=case-409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276><br>Jambonlu sandviç ve kahve görsellerini karşılaştırma</a><a href=usecases/409.md>+</a></td><td id=case-407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276><br>Flow erişimi ve dışa aktarım sınırlamalarını kaydetme</a><a href=usecases/407.md>+</a></td><td id=case-404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276><br>Belirtilen yirmi figürü ve şeffaf çıktıyı sınama</a><a href=usecases/404.md>+</a></td></tr>
-<tr><td id=case-392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276><br>Dokuz oyun varlığı ve yerel düzenleme testi</a><a href=usecases/392.md>+</a></td><td id=case-389><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276><br>Nano Banana ve GPT’nin doğal portrelerini karşılaştırma</a><a href=usecases/389.md>+</a></td><td id=case-379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276><br>Aynı istemi özel stille ve stilsiz karşılaştırma</a><a href=usecases/379.md>+</a></td></tr>
-<tr><td id=case-377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276><br>Aynı istemle üretilen sonuçlardan dövme modeli seçme</a><a href=usecases/377.md>+</a></td><td id=case-373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276><br>Dört 2K 3B tank simgesini karşılaştırma</a><a href=usecases/373.md>+</a></td><td id=case-372><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276><br>Dört tren temalı küçük resmi karşılaştırma</a><a href=usecases/372.md>+</a></td></tr>
-<tr><td id=case-368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276><br>İskelet kızın dört farklı yorumunu karşılaştırma</a><a href=usecases/368.md>+</a></td><td id=case-357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276><br>Japonca broşür yazısını ve indirim düzenlemelerini karşılaştırma</a><a href=usecases/357.md>+</a></td><td id=case-355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276><br>Midjourney V9 ile Nano Banana 3’ü karşılaştırma</a><a href=usecases/355.md>+</a></td></tr>
-<tr><td id=case-346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276><br>Ardışık beş düzenlemede renklerin korunmasını karşılaştırma</a><a href=usecases/346.md>+</a></td><td id=case-343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276><br>Dava örnekleri için üretilen görselleri karşılaştırma</a><a href=usecases/343.md>+</a></td><td id=case-342><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Artificial Analysis’te Nano Banana 3 sıralamasını inceleme</a><a href=usecases/342.md>+</a></td></tr>
-<tr><td id=case-336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276><br>Şeffaf saç kenarlarını yeşil perdeyle karşılaştırma</a><a href=usecases/336.md>+</a></td><td id=case-320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Modelleri art arda 26 düzenleme istemiyle karşılaştırma</a><a href=usecases/320.md>+</a></td><td id=case-317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276><br>Aynı istemle üretilen ilk portreleri karşılaştırma</a><a href=usecases/317.md>+</a></td></tr>
-<tr><td id=case-314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276><br>GPT Image, Nano Banana ve Qwen’i karşılaştırma</a><a href=usecases/314.md>+</a></td><td id=case-305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276><br>Nano Banana 3 ve GPT’yi aynı istemle karşılaştırma</a><a href=usecases/305.md>+</a></td><td id=case-303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276><br>Üst üste gelen karakterleri tek istemle ayırma</a><a href=usecases/303.md>+</a></td></tr>
-<tr><td id=case-291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276><br>ChatGPT ve Nano Banana 3 ile Rio sahneleri</a><a href=usecases/291.md>+</a></td><td id=case-289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276><br>Görsel oranlarını GPT 2.5 ile karşılaştırma</a><a href=usecases/289.md>+</a></td><td id=case-286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276><br>Neon ışıklı retro zırh portrelerini karşılaştırma</a><a href=usecases/286.md>+</a></td></tr>
-<tr><td id=case-285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Parfüm sahnesinde nesne değiştirme ve katman ayırma</a><a href=usecases/285.md>+</a></td><td id=case-276><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276><br>Wan ile Nano Banana 3 görsellerini karşılaştırma</a><a href=usecases/276.md>+</a></td><td id=case-260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276><br>Eski Midjourney sahnesini gerçekçi fotoğrafa dönüştürme</a><a href=usecases/260.md>+</a></td></tr>
-<tr><td id=case-258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276><br>Sunburst ile Nano Banana 3 çıktılarını karşılaştırma</a><a href=usecases/258.md>+</a></td><td id=case-256><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276><br>Kaydırmalı karşılaştırıcılarla 42 testi inceleme</a><a href=usecases/256.md>+</a></td><td id=case-254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276><br>Dört modeli iki fotoğraf brifiyle karşılaştırma</a><a href=usecases/254.md>+</a></td></tr>
-<tr><td id=case-253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276><br>Aynı istemleri Gemini ve ChatGPT’de karşılaştırma</a><a href=usecases/253.md>+</a></td><td id=case-249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276><br>El pozları ve ayna yansımalarını iki modelde sınama</a><a href=usecases/249.md>+</a></td><td id=case-246><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276><br>Gizli sözcüklü stereogram denemesi</a><a href=usecases/246.md>+</a></td></tr>
-<tr><td id=case-241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276><br>Bilinen istemleri Nano Banana 3’te yeniden deneme</a><a href=usecases/241.md>+</a></td><td id=case-239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276><br>McDonald’s temalı iki görseli karşılaştırma</a><a href=usecases/239.md>+</a></td><td id=case-238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276><br>Krea’da üç görüntü modelinin çıktılarını karşılaştırma</a><a href=usecases/238.md>+</a></td></tr>
-<tr><td id=case-236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276><br>Nano Banana 3, 2 ve Pro’yu karşılaştırma</a><a href=usecases/236.md>+</a></td><td id=case-233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Beş pratik görsel iş akışını karşılaştırma</a><a href=usecases/233.md>+</a></td><td id=case-231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276><br>Aynı istemi yedi görüntü modelinde karşılaştırma</a><a href=usecases/231.md>+</a></td></tr>
-<tr><td id=case-225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276><br>Flow’da üç Nano Banana sürümünü karşılaştırma</a><a href=usecases/225.md>+</a></td><td id=case-219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276><br>Kış kafesinde portre ışığını karşılaştırma</a><a href=usecases/219.md>+</a></td><td id=case-213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yerel düzenlemede arka planın korunmasını karşılaştırma</a><a href=usecases/213.md>+</a></td></tr>
-<tr><td id=case-212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276><br>Üç modeli LINE çıkartması üretiminde karşılaştırma</a><a href=usecases/212.md>+</a></td><td id=case-210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276><br>Nano Banana 3 ve GPT ürün görsellerini karşılaştırma</a><a href=usecases/210.md>+</a></td><td id=case-12><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276><br>Altı modeli aynı portre istemiyle karşılaştırma</a><a href=usecases/12.md>+</a></td></tr>
-<tr><td id=case-13><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276><br>Yüzyıl dönümünde okul çıkışı sahnesi oluşturma</a><a href=usecases/13.md>+</a></td><td id=case-14><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276><br>İki modeli dokuz görsel senaryoda karşılaştırma</a><a href=usecases/14.md>+</a></td><td id=case-15><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276><br>Alacakaranlık portrelerini yazarın belirttiği görsel maliyetiyle karşılaştırma</a><a href=usecases/15.md>+</a></td></tr>
-<tr><td id=case-16><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276><br>Oyun odası portrelerini iki sürümde karşılaştırma</a><a href=usecases/16.md>+</a></td><td id=case-17><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276><br>Dört modelde UGC portre gerçekçiliğini test etme</a><a href=usecases/17.md>+</a></td><td id=case-18><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276><br>Üretilen Minecraft tarzı ekran görüntüsünün ayrıntılarını inceleme</a><a href=usecases/18.md>+</a></td></tr>
-<tr><td id=case-19><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276><br>Yedi Türk kahvesi fincanını sayıp konumlarını kontrol etme</a><a href=usecases/19.md>+</a></td><td id=case-20><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276><br>Dört modeli aynı kişi referansıyla karşılaştırma</a><a href=usecases/20.md>+</a></td><td id=case-21><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276><br>İki fincanı tutup üçüncüye döken elleri inceleme</a><a href=usecases/21.md>+</a></td></tr>
-<tr><td id=case-22><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276><br>Saatçi sahnesini 21 ölçütle karşılaştırma</a><a href=usecases/22.md>+</a></td><td id=case-26><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276><br>Park bankındaki yaşam tarzı fotoğraflarını karşılaştırma</a><a href=usecases/26.md>+</a></td><td id=case-27><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276><br>İskelet saat makro çekimlerini karşılaştırma</a><a href=usecases/27.md>+</a></td></tr>
-<tr><td id=case-28><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276><br>Gece arka koltuk özçekimlerini karşılaştırma</a><a href=usecases/28.md>+</a></td><td id=case-29><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276><br>Gece restoran portrelerini karşılaştırma</a><a href=usecases/29.md>+</a></td><td id=case-32><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276><br>İç mekân özçekim isteminin sonuçlarını karşılaştırma</a><a href=usecases/32.md>+</a></td></tr>
-<tr><td id=case-33><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276><br>Cep saatinin içindeki minyatür şehri karşılaştırma</a><a href=usecases/33.md>+</a></td><td id=case-34><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276><br>70&#x27;ler portresinde karakterin kimliğini koruma</a><a href=usecases/34.md>+</a></td><td id=case-137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276><br>Rubik küpünün yansımasını kontrol etme</a><a href=usecases/137.md>+</a></td></tr>
-<tr><td id=case-138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276><br>Aynı labirenti iki görsel modelle çözme</a><a href=usecases/138.md>+</a></td><td id=case-139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276><br>İki görsel modelde portre ayrıntılarını karşılaştırma</a><a href=usecases/139.md>+</a></td><td id=case-141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Yinelemeli düzenlemeyi GPT Image Sunburst ile karşılaştırma</a><a href=usecases/141.md>+</a></td></tr>
-<tr><td id=case-143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276><br>SDXL referansıyla stilin korunmasını test etme</a><a href=usecases/143.md>+</a></td><td id=case-144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276><br>İki modele aynı karakter paftasını ve komutu verme</a><a href=usecases/144.md>+</a></td><td id=case-145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276><br>İki Nano Banana sürümünü ve Grok&#x27;u karşılaştırma</a><a href=usecases/145.md>+</a></td></tr>
-<tr><td id=case-146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276><br>Nano Banana 2 Lite, 2.1 ve 3&#x27;ü tek illüstrasyonda karşılaştırma</a><a href=usecases/146.md>+</a></td><td id=case-147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276><br>Üç Nano Banana sürümünde stile sadakati karşılaştırma</a><a href=usecases/147.md>+</a></td><td id=case-148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276><br>Aynı istemi ilk ve üçüncü üretimde yineleme</a><a href=usecases/148.md>+</a></td></tr>
-<tr><td id=case-150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276><br>Görsel modelleri beş zor istemle karşılaştırma</a><a href=usecases/150.md>+</a></td><td id=case-151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276><br>İki görsel modeli 4K ve yüksek akıl yürütmeyle karşılaştırma</a><a href=usecases/151.md>+</a></td><td id=case-152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>100 istemlik görsel model karşılaştırmasını izleme</a><a href=usecases/152.md>+</a></td></tr>
-<tr><td id=case-154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276><br>İki görsel modeli aynı istemle deneme</a><a href=usecases/154.md>+</a></td><td id=case-155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276><br>Fotogerçekçi çıktıyı ve yerel düzenlemeyi karşılaştırma</a><a href=usecases/155.md>+</a></td><td id=case-156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276><br>Sürümler arasında algılanan dokuyu karşılaştırma</a><a href=usecases/156.md>+</a></td></tr>
-<tr><td id=case-157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276><br>Aynı istemden üretilen görsel çiftini inceleme</a><a href=usecases/157.md>+</a></td><td id=case-158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276><br>Aynı istemin görsel yorumlarını karşılaştırma</a><a href=usecases/158.md>+</a></td><td id=case-159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276><br>Hayvan hücresi etiketlerini ve mekânsal akıl yürütmeyi test etme</a><a href=usecases/159.md>+</a></td></tr>
-<tr><td id=case-160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276><br>Gerçekçiliği ve renk tonunu karşılaştırma</a><a href=usecases/160.md>+</a></td><td id=case-161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276><br>İki modelin fotogerçekçiliğini karşılaştırma</a><a href=usecases/161.md>+</a></td><td id=case-162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>İstanbul sahnesinde sayımı ve Türkçe yazıyı test etme</a><a href=usecases/162.md>+</a></td></tr>
-<tr><td id=case-164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276><br>Gerçekçilik tercihlerini karşılaştırma</a><a href=usecases/164.md>+</a></td><td id=case-165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276><br>Yeni çıktıyı eski bir 2.1 görseliyle yan yana koyma</a><a href=usecases/165.md>+</a></td><td id=case-166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276><br>Tek istemde stil tercihlerini karşılaştırma</a><a href=usecases/166.md>+</a></td></tr>
-<tr><td id=case-167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276><br>Yazarın etiketlediği iki 4K çıktıyı karşılaştırma</a><a href=usecases/167.md>+</a></td><td id=case-168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276><br>8K yükseltmeyi GPT Image Sunburst ile yan yana inceleme</a><a href=usecases/168.md>+</a></td><td id=case-798><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276><br>Dört Gemini stili</a><a href=usecases/nb3-798.md>+</a></td></tr>
-<tr><td id=case-648><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kayıtlı stilleri yapraklı saat tasarımında sınama</a><a href=usecases/648.md>+</a></td><td id=case-486><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276><br>Erken erişimde farklı konularda görseller üretme</a><a href=usecases/486.md>+</a></td><td id=case-455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276><br>Açık uçlu istemle parfe üretme</a><a href=usecases/455.md>+</a></td></tr>
-<tr><td id=case-446><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276><br>Tek talimatla çeşitli görselleri toplu üretme</a><a href=usecases/446.md>+</a></td><td id=case-444><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276><br>Doğal çeşitlilik gösteren lahana bahçesi üretme</a><a href=usecases/444.md>+</a></td><td id=case-292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Düzenlenebilir tek tuvalde altı sahne</a><a href=usecases/292.md>+</a></td></tr>
-<tr><td id=case-180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276><br>Üretilen web tasarımına eleştirel bakış</a><a href=usecases/180.md>+</a></td><td id=case-132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276><br>Üç stilde örnekler üretme</a><a href=usecases/132.md>+</a></td><td id=case-131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276><br>Magnific&#x27;te üretilen 8K örneği inceleme</a><a href=usecases/131.md>+</a></td></tr>
-<tr><td id=case-86><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276><br>Japonca metni, illüstrasyonu ve referans stilini test etme</a><a href=usecases/86.md>+</a></td><td id=case-85><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Maskeleme, katmanlama, SVG ve çözünürlük artırmayı inceleme</a><a href=usecases/85.md>+</a></td><td id=case-82><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Belgelenmiş oluşturma, düzenleme ve dışa aktarma akışlarını inceleme</a><a href=usecases/82.md>+</a></td></tr>
-<tr><td id=case-76><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gündelik görsel üretim konularını test etme</a><a href=usecases/76.md>+</a></td><td id=case-36><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276><br>Gerçekçilik, stil değişimi ve mizah isteme</a><a href=usecases/36.md>+</a></td><td id=case-24><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Picsart Forge demosunda beş istemi deneme</a><a href=usecases/24.md>+</a></td></tr>
-<tr><td id=case-10><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276><br>Örnek finans analizi ekranı oluşturma</a><a href=usecases/10.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1590 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[Neon yansımaları 3×][g]<br>[@biznissmon](usecases/nb3-1590.md)
+
+</td><td id=case-1594 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[Flaşta uçan kedi][g]<br>[@Hyunsuk](usecases/nb3-1594.md)
+
+</td><td id=case-1607 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[Flow ve Muse için aynı kare][g]<br>[@KeoKeoZ](usecases/nb3-1607.md)
+
+</td></tr>
+<tr><td id=case-1610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[Üç anime tarzı][g]<br>[@iwashima202508](usecases/nb3-1610.md)
+
+</td><td id=case-1616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[Hafif kalça eğimi][g]<br>[@mentuur&#95;x](usecases/nb3-1616.md)
+
+</td><td id=case-1618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[Ayak parmakları karşılaştırması][g]<br>[@Katze&#95;lover](usecases/nb3-1618.md)
+
+</td></tr>
+<tr><td id=case-1623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[İki nesilde Kratos][g]<br>[@KentVigilante](usecases/nb3-1623.md)
+
+</td><td id=case-1626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[Spor salonu ışığı][g]<br>[@CandyTravelight](usecases/nb3-1626.md)
+
+</td><td id=case-1629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[Skyline ızgara tasarımları][g]<br>[@fratoko](usecases/nb3-1629.md)
+
+</td></tr>
+<tr><td id=case-1630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[Tapınakta köpek ve kedi][g]<br>[@okagedog7](usecases/nb3-1630.md)
+
+</td><td id=case-1634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[Kış gecesinde sokak][g]<br>[@24recommend](usecases/nb3-1634.md)
+
+</td><td id=case-1638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[Boncuk şablonları][g]<br>[@Waver22Happy](usecases/nb3-1638.md)
+
+</td></tr>
+<tr><td id=case-1639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[Yüzükler ve yansımalar][g]<br>[@Sprcube](usecases/nb3-1639.md)
+
+</td><td id=case-1641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[Önden takım pozu][g]<br>[@asheem01](usecases/nb3-1641.md)
+
+</td><td id=case-1648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[Dört telefon portresi][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1648.md)
+
+</td></tr>
+<tr><td id=case-1660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[Saray dansçısı][g]<br>[@punkhuri1](usecases/nb3-1660.md)
+
+</td><td id=case-1661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[Karlı Noel sokağı][g]<br>[@punkhuri1](usecases/nb3-1661.md)
+
+</td><td id=case-1662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[Gölgede portre][g]<br>[@punkhuri1](usecases/nb3-1662.md)
+
+</td></tr>
+<tr><td id=case-1663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[Mavi saatte çatı][g]<br>[@punkhuri1](usecases/nb3-1663.md)
+
+</td><td id=case-1664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[Güneşte fildişi çarşaflar][g]<br>[@punkhuri1](usecases/nb3-1664.md)
+
+</td><td id=case-1665>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[Mum ışığında Noel ağacı][g]<br>[@punkhuri1](usecases/nb3-1665.md)
+
+</td></tr>
+<tr><td id=case-1666>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[Villanın taş duvarı][g]<br>[@punkhuri1](usecases/nb3-1666.md)
+
+</td><td id=case-1430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Zou için dört rig][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
+
+</td><td id=case-1448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[2.1 ile 39 test][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
+
+</td></tr>
+<tr><td id=case-1469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[Dönüşte arka görünüm][g]<br>[@Dain0x](usecases/nb3-1469.md)
+
+</td><td id=case-1479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[Tarih ve koordinatlar][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
+
+</td><td id=case-1480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[Kapak oylaması][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
+
+</td></tr>
+<tr><td id=case-1482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[Yandan gün batımı][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
+
+</td><td id=case-1483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Muse karşılaştırması][g]<br>[@ImageGardener](usecases/nb3-1483.md)
+
+</td><td id=case-1487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[Timely’de aynı istem][g]<br>[@reallygood83](usecases/nb3-1487.md)
+
+</td></tr>
+<tr><td id=case-1494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[İki denizanası yorumu][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
+
+</td><td id=case-1500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[Şişedeki küçük yazı][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
+
+</td><td id=case-1503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[Restoran portresi][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
+
+</td></tr>
+<tr><td id=case-1506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[Aynı JSON ile özçekim][g]<br>[@chrisonss](usecases/nb3-1506.md)
+
+</td><td id=case-1508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[Kahvaltı tezgâhında kedi][g]<br>[@zzyran123](usecases/nb3-1508.md)
+
+</td><td id=case-1513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[Buğulu lens testi][g]<br>[@asheem01](usecases/nb3-1513.md)
+
+</td></tr>
+<tr><td id=case-1518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[Eski odada bale][g]<br>[@asheem01](usecases/nb3-1518.md)
+
+</td><td id=case-1529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[Sokak özçekimi][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
+
+</td><td id=case-1530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[Ayna portresi][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
+
+</td></tr>
+<tr><td id=case-1534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[Kör film testi][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
+
+</td><td id=case-1539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[Köyde eve dönüş][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
+
+</td><td id=case-1542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[Döndürme testi][g]<br>[@AetherWu](usecases/nb3-1542.md)
+
+</td></tr>
+<tr><td id=case-1543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[Ramen tabelası ve fiyatlar][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
+
+</td><td id=case-1545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[Haber maskotları][g]<br>[@Gdgtify](usecases/nb3-1545.md)
+
+</td><td id=case-1547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[Yalnızca metinle anka][g]<br>[@chinagt1](usecases/nb3-1547.md)
+
+</td></tr>
+<tr><td id=case-1391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[Pickleball marka karşılaştırması][g]<br>[@avebuilds](usecases/nb3-1391.md)
+
+</td><td id=case-1392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[Dört ilk deneme][g]<br>[@gazspam55](usecases/nb3-1392.md)
+
+</td><td id=case-1393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[Haber karikatürü testi][g]<br>[@Gdgtify](usecases/nb3-1393.md)
+
+</td></tr>
+<tr><td id=case-1394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[Beş saten portre][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
+
+</td><td id=case-1395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[Kör portre testi][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
+
+</td><td id=case-1396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[Dokuz mimari düzenleme][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
+
+</td></tr>
+<tr><td id=case-1397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[İki grup sahnesi][g]<br>[@sushantbnz](usecases/nb3-1397.md)
+
+</td><td id=case-1398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[Pirinç kâsesi karşılaştırması][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
+
+</td><td id=case-1399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[Sayılar ve ek metin][g]<br>[@pensercorp](usecases/nb3-1399.md)
+
+</td></tr>
+<tr><td id=case-1400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[Yoğun afiş kompozisyonları][g]<br>[@jasonyiji](usecases/nb3-1400.md)
+
+</td><td id=case-1401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[Resimli talimatlar][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
+
+</td><td id=case-1402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[İki nesilde aynı istem][g]<br>[@corre1310](usecases/nb3-1402.md)
+
+</td></tr>
+<tr><td id=case-1403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[Beş piksel sanatı denemesi][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
+
+</td><td id=case-1404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[İki mutfak kompozisyonu][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
+
+</td><td id=case-1406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[Afişten karakter sayfasına][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
+
+</td></tr>
+<tr><td id=case-1275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[Eski karakteri yeniden çizmek][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
+
+</td><td id=case-1289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[Beş renk örneği][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
+
+</td><td id=case-1290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[Doğum günü afişi][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
+
+</td></tr>
+<tr><td id=case-1291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[Afiş oranı][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
+
+</td><td id=case-1292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[Bilim insanı anıtları][g]<br>[@Gdgtify](usecases/nb3-1292.md)
+
+</td><td id=case-1293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[Edo sokaklarında gren][g]<br>[@deweytn](usecases/nb3-1293.md)
+
+</td></tr>
+<tr><td id=case-1294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[Üç modelde gerçekçilik][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
+
+</td><td id=case-1295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[Yalnızca fincanı değiştir][g]<br>[@aibiceps](usecases/nb3-1295.md)
+
+</td><td id=case-1296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[Kediyle Noel özçekimi][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
+
+</td></tr>
+<tr><td id=case-1297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[Sarı çipao][g]<br>[@tealdog2](usecases/nb3-1297.md)
+
+</td><td id=case-1298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[Üç Banana sürümü][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
+
+</td><td id=case-1299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[Dizi karesi karşılaştırması][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
+
+</td></tr>
+<tr><td id=case-1300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[Kurabiye fırça izleri][g]<br>[@blueemi99](usecases/nb3-1300.md)
+
+</td><td id=case-1301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[Labirent duvarları][g]<br>[@rutinelabo](usecases/nb3-1301.md)
+
+</td><td id=case-1302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[Tek fotoğraf, iki model][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
+
+</td></tr>
+<tr><td id=case-1303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[Macenta portre][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
+
+</td><td id=case-1304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[RPG ve neon taverna][g]<br>[@WuBistro2](usecases/nb3-1304.md)
+
+</td><td id=case-1305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[Handa kadeh kaldırma][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
+
+</td></tr>
+<tr><td id=case-1306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[Portre ışığı][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
+
+</td><td id=case-1307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[Gevrek reklamı][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
+
+</td><td id=case-1162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[Yağmurda fiyat etiketleri][g]<br>[@huemix777](usecases/nb3-1162.md)
+
+</td></tr>
+<tr><td id=case-1163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[Dokuz API denemesi][g]<br>[@eric2000ai](usecases/nb3-1163.md)
+
+</td><td id=case-1164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[Etiket testi][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
+
+</td><td id=case-1165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[Film pusu][g]<br>[@Juntaohello](usecases/nb3-1165.md)
+
+</td></tr>
+<tr><td id=case-1166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[Nostaljik Noel kartı][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
+
+</td><td id=case-1167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[Flaşlı beş portre][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
+
+</td><td id=case-1168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[Altı modelle portre][g]<br>[@franknolanX](usecases/nb3-1168.md)
+
+</td></tr>
+<tr><td id=case-1169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[Kedi patisi testi][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
+
+</td><td id=case-1170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[Ayakkabı gölgeleri][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
+
+</td><td id=case-1171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[Rötuşsuz yüzler][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
+
+</td></tr>
+<tr><td id=case-1172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[Yılbaşı kazakları][g]<br>[@BandProtocol](usecases/nb3-1172.md)
+
+</td><td id=case-1173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Recraft karşılaştırması][g]<br>[@recraftai](usecases/nb3-1173.md)
+
+</td><td id=case-1174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[Katman dosyası denetimi][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
+
+</td></tr>
+<tr><td id=case-1179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[Çizgi roman ve çıkartma][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
+
+</td><td id=case-1181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[Sürümler arası gerçekçilik][g]<br>[@Njasi3](usecases/nb3-1181.md)
+
+</td><td id=case-1061>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[İkinci geçiş][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
+
+</td></tr>
+<tr><td id=case-1064>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[Beş portre][g]<br>[@claire44](usecases/nb3-1064.md)
+
+</td><td id=case-1066>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[Ten tonu aralığı][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
+
+</td><td id=case-1067>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[Üç düzenleme sonrası][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
+
+</td></tr>
+<tr><td id=case-1068>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[Saç ve kumaş][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
+
+</td><td id=case-1069>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[Cilt detayı][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
+
+</td><td id=case-1070>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[İki renkli ışık][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
+
+</td></tr>
+<tr><td id=case-1071>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[Flaşlı kedi][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
+
+</td><td id=case-1072>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[Gösterge onarımı][g]<br>[@hamachamps](usecases/nb3-1072.md)
+
+</td><td id=case-1073>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[Mağazada flaş][g]<br>[@aCRRAV](usecases/nb3-1073.md)
+
+</td></tr>
+<tr><td id=case-1074>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[Yüz yıllık fotoğraf][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
+
+</td><td id=case-1075>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[Biryani fotoğrafı][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
+
+</td><td id=case-1076>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[Sanal deneme][g]<br>[@chinagt1](usecases/nb3-1076.md)
+
+</td></tr>
+<tr><td id=case-1077>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Ideogram kıyası][g]<br>[@debugsenpai](usecases/nb3-1077.md)
+
+</td><td id=case-1082>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[Oyuncak dokusu][g]<br>[@doodlestein](usecases/nb3-1082.md)
+
+</td><td id=case-1086>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[Fantastik moda][g]<br>[@punkhuri1](usecases/nb3-1086.md)
+
+</td></tr>
+<tr><td id=case-1087>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[Sanatsal moda][g]<br>[@punkhuri1](usecases/nb3-1087.md)
+
+</td><td id=case-1094>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[Afiş kıyası][g]<br>[@KinoviAI](usecases/nb3-1094.md)
+
+</td><td id=case-956>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[Duvarda yürüyüş][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
+
+</td></tr>
+<tr><td id=case-957>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[Sokak portreleri][g]<br>[@harboriis](usecases/nb3-957.md)
+
+</td><td id=case-958>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[PixAI ışık kıyası][g]<br>[@Chillcy363725](usecases/nb3-958.md)
+
+</td><td id=case-959>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[Portre dokusu][g]<br>[@yang3izc](usecases/nb3-959.md)
+
+</td></tr>
+<tr><td id=case-960>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[Kış gecesi][g]<br>[@24recommend](usecases/nb3-960.md)
+
+</td><td id=case-961>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[GPT Image kıyası][g]<br>[@pyzoman1](usecases/nb3-961.md)
+
+</td><td id=case-962>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[Lens kıyası][g]<br>[@deweytn](usecases/nb3-962.md)
+
+</td></tr>
+<tr><td id=case-963>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Muse ile iki çift][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
+
+</td><td id=case-964>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[Kart kıyası][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
+
+</td><td id=case-965>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[Opera portresi][g]<br>[@nansolooo](usecases/nb3-965.md)
+
+</td></tr>
+<tr><td id=case-825>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[Tarih ve koordinatlar][g]<br>[@albertocardenas](usecases/nb3-825.md)
+
+</td><td id=case-814>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[Kırmızı kalan köprü][g]<br>[@RayFernando1337](usecases/nb3-814.md)
+
+</td><td id=case-812>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[Yan yana modeller][g]<br>[@linusscales](usecases/nb3-812.md)
+
+</td></tr>
+<tr><td id=case-810>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[Dört şema düzeni][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
+
+</td><td id=case-805>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[On bir sürüm][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
+
+</td><td id=case-800>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[Süper otomobil yorumu][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
+
+</td></tr>
+<tr><td id=case-797>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[Kaş tutarlılığı][g]<br>[@kimmonismus](usecases/nb3-797.md)
+
+</td><td id=case-792>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[Payetli elbiseler][g]<br>[@asheem01](usecases/nb3-792.md)
+
+</td><td id=case-788>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[26 Çince karakter][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
+
+</td></tr>
+<tr><td id=case-781>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[On portre][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
+
+</td><td id=case-753>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[Üç fotoğraf takvimi][g]<br>[@MrDasCreates](usecases/nb3-753.md)
+
+</td><td id=case-737>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[Yedi görsel testi][g]<br>[@aibiceps](usecases/nb3-737.md)
+
+</td></tr>
+<tr><td id=case-735>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[Üç müzik girdisi][g]<br>[@itsurboyevan](usecases/nb3-735.md)
+
+</td><td id=case-734>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[Korunan alanlar][g]<br>[@MayorKingAI](usecases/nb3-734.md)
+
+</td><td id=case-729>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[Seyahat afişleri][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
+
+</td></tr>
+<tr><td id=case-721>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[Şarkı sözü karşılaştırması][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
+
+</td><td id=case-682>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[Zorlu aydınlatma değişimlerinde yüz ayrıntılarını sınama][g]<br>[@Dlife2026](usecases/682.md)
+
+</td><td id=case-679>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[İki modeli beş ortak istemle karşılaştırma][g]<br>[@chatx&#95;ai](usecases/679.md)
+
+</td></tr>
+<tr><td id=case-678>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[Film stüdyosu sahnesindeki sekiz ardışık düzenlemeyi karşılaştırma][g]<br>[@HBCoop&#95;](usecases/678.md)
+
+</td><td id=case-654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[Karakter tutarlılığını hikâye panosu karelerinde karşılaştırma][g]<br>[@keitaro&#95;aigc](usecases/654.md)
+
+</td><td id=case-652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[Aynı karakterle yapılan hayran koleksiyon kartlarını karşılaştırma][g]<br>[@PochikoAIWorks](usecases/652.md)
+
+</td></tr>
+<tr><td id=case-633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[24 zorlu görsel üretim görevini sınama][g]<br>[@padawanjoy](usecases/633.md)
+
+</td><td id=case-613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[Yansımaları giderirken ince dantel ayrıntılarını kaybetme][g]<br>[@tankaru](usecases/613.md)
+
+</td><td id=case-612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[Üç Nano Banana modelini kör testle karşılaştırma][g]<br>[@JonMacBiz](usecases/612.md)
+
+</td></tr>
+<tr><td id=case-611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[Dört görsel modeli aynı istemle karşılaştırma][g]<br>[@architectburak](usecases/611.md)
+
+</td><td id=case-610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[Dört modeli gerçekçilik ve düzenleme açısından karşılaştırma][g]<br>[@genel&#95;ai](usecases/610.md)
+
+</td><td id=case-609>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[İki modeli animasyonlu ramen sahnesinde karşılaştırma][g]<br>[@HitPawJapan](usecases/609.md)
+
+</td></tr>
+<tr><td id=case-608>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[Seçici renk değiştirmeyi ve görsel öğe ayırmayı karşılaştırma][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
+
+</td><td id=case-607>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[Metni koruyarak hedefli düzenlemeleri sınama][g]<br>[@tetumemo](usecases/607.md)
+
+</td><td id=case-606>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Nano Banana 3 ile Pro'yu 2K çözünürlükte karşılaştırma][g]<br>[@kreavo&#95;ai](usecases/606.md)
+
+</td></tr>
+<tr><td id=case-605>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[Görsel modelleri gerçek prodüksiyon görevleriyle sınama][g]<br>[@vanchYe](usecases/605.md)
+
+</td><td id=case-604>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[Düz poster üzerinde katman ayırmayı karşılaştırma][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
+
+</td><td id=case-577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[Üç görsel modelin 2K üretim süresini ölçme][g]<br>[@PixelDojoAI](usecases/577.md)
+
+</td></tr>
+<tr><td id=case-576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[Bulut ve yerel katman ayırmayı karşılaştırma][g]<br>[@kawasaki&#95;aic](usecases/576.md)
+
+</td><td id=case-575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[Üç modeli açılış sayfası giriş görsellerinde karşılaştırma][g]<br>[@MengTo](usecases/575.md)
+
+</td><td id=case-574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[Üç modeli Çince tasarım görevlerinde karşılaştırma][g]<br>[@lionman888888](usecases/574.md)
+
+</td></tr>
+<tr><td id=case-573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[Üç modeli 15 görsel istemiyle karşılaştırma][g]<br>[@alin&#95;zone](usecases/573.md)
+
+</td><td id=case-572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[12 zorlu arka plan ayırma örneğini SAM 3 ile karşılaştırma][g]<br>[@LearnOpenCV](usecases/572.md)
+
+</td><td id=case-478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[Rubik küpünü aynadaki yansımasıyla karşılaştırma][g]<br>[@TimJayas](usecases/478.md)
+
+</td></tr>
+<tr><td id=case-489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[Yakın plan fotoğraflarda yapay paraziti ve cilt dokusunu inceleme][g]<br>[@levelsio](usecases/489.md)
+
+</td><td id=case-490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[İki görsel modeline aynı altı patates testini uygulama][g]<br>[@argofowl](usecases/490.md)
+
+</td><td id=case-482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[Aynı istemle iki modelde restoran portresi oluşturma][g]<br>[@maxxmalist](usecases/482.md)
+
+</td></tr>
+<tr><td id=case-483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[İki modelde portre ve yemek ayrıntılarını karşılaştırma][g]<br>[@bidyut&#95;io](usecases/483.md)
+
+</td><td id=case-458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[İki kelimeyle koşan bir kedi oluşturma][g]<br>[@R2Cdev&#95;](usecases/458.md)
+
+</td><td id=case-456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[Basit seyahat illüstrasyonu isteminin sonuçlarını karşılaştırma][g]<br>[@gabugabu127](usecases/456.md)
+
+</td></tr>
+<tr><td id=case-452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[E-ticaret görsellerinde metin silmeyi ve değiştirmeyi karşılaştırma][g]<br>[@Peter05704721](usecases/452.md)
+
+</td><td id=case-447>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[Katlanabilir telefonlu pazar esnafı][g]<br>[@Kom&#95;ccc](usecases/447.md)
+
+</td><td id=case-445>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[Sokak pazarı görsellerini iki modelde yan yana karşılaştırma][g]<br>[@Wangsj111924](usecases/445.md)
+
+</td></tr>
+<tr><td id=case-443>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Nano Banana Pro ile Nano Banana 3’ü karşılaştırma][g]<br>[@AHSEUVOU15](usecases/443.md)
+
+</td><td id=case-440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Grok Imagine’i tek Nano Banana 3 denemesiyle karşılaştırma][g]<br>[@brianisupercool](usecases/440.md)
+
+</td><td id=case-439>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[Dört modeli alttan çekim kompozisyonunda sınama][g]<br>[@PICARIN3739](usecases/439.md)
+
+</td></tr>
+<tr><td id=case-434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[Aynı istemle üç model][g]<br>[@BeyondVector](usecases/434.md)
+
+</td><td id=case-432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Nano Banana 3 ve GPT görsel çıktıları][g]<br>[@aronhouyu](usecases/432.md)
+
+</td><td id=case-431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[Makale kapaklarında referans tutarlılığını karşılaştırma][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
+
+</td></tr>
+<tr><td id=case-426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[İki görüntü modelinin doğruluğunu ve stilini karşılaştırma][g]<br>[@Gal&#95;Zajc](usecases/426.md)
+
+</td><td id=case-425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[İki modeli yedi görsel görevde karşılaştırma][g]<br>[@masahirochaen](usecases/425.md)
+
+</td><td id=case-415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[Üç modelin dış mekân moda fotoğraflarını karşılaştırma][g]<br>[@wheelchair&#95;jap](usecases/415.md)
+
+</td></tr>
+<tr><td id=case-413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Midjourney 9 ile Nano Banana sinematik görsellerini karşılaştırma][g]<br>[@trbdrk](usecases/413.md)
+
+</td><td id=case-409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[Jambonlu sandviç ve kahve görsellerini karşılaştırma][g]<br>[@n7wb1l](usecases/409.md)
+
+</td><td id=case-407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Flow erişimi ve dışa aktarım sınırlamalarını kaydetme][g]<br>[@yabaishimarisu](usecases/407.md)
+
+</td></tr>
+<tr><td id=case-404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[Belirtilen yirmi figürü ve şeffaf çıktıyı sınama][g]<br>[@tatsumoto2222](usecases/404.md)
+
+</td><td id=case-392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[Dokuz oyun varlığı ve yerel düzenleme testi][g]<br>[@qianshuixia2026](usecases/392.md)
+
+</td><td id=case-389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Nano Banana ve GPT’nin doğal portrelerini karşılaştırma][g]<br>[@AdventureGenAI](usecases/389.md)
+
+</td></tr>
+<tr><td id=case-379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[Aynı istemi özel stille ve stilsiz karşılaştırma][g]<br>[@ImageGardener](usecases/379.md)
+
+</td><td id=case-377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[Aynı istemle üretilen sonuçlardan dövme modeli seçme][g]<br>[@cesswhite&#95;](usecases/377.md)
+
+</td><td id=case-373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[Dört 2K 3B tank simgesini karşılaştırma][g]<br>[@ahmetmertugrul](usecases/373.md)
+
+</td></tr>
+<tr><td id=case-372>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[Dört tren temalı küçük resmi karşılaştırma][g]<br>[@AutoIntelliMode](usecases/372.md)
+
+</td><td id=case-368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[İskelet kızın dört farklı yorumunu karşılaştırma][g]<br>[@hone&#95;sns](usecases/368.md)
+
+</td><td id=case-357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[Japonca broşür yazısını ve indirim düzenlemelerini karşılaştırma][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
+
+</td></tr>
+<tr><td id=case-355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Midjourney V9 ile Nano Banana 3’ü karşılaştırma][g]<br>[@ItsCuthulhu](usecases/355.md)
+
+</td><td id=case-346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[Ardışık beş düzenlemede renklerin korunmasını karşılaştırma][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
+
+</td><td id=case-343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[Dava örnekleri için üretilen görselleri karşılaştırma][g]<br>[@pdavisjones](usecases/343.md)
+
+</td></tr>
+<tr><td id=case-342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Artificial Analysis’te Nano Banana 3 sıralamasını inceleme][g]<br>[@ArtificialAnlys](usecases/342.md)
+
+</td><td id=case-336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[Şeffaf saç kenarlarını yeşil perdeyle karşılaştırma][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
+
+</td><td id=case-320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[Modelleri art arda 26 düzenleme istemiyle karşılaştırma][g]<br>[@altryne](usecases/320.md)
+
+</td></tr>
+<tr><td id=case-317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[Aynı istemle üretilen ilk portreleri karşılaştırma][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
+
+</td><td id=case-314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[GPT Image, Nano Banana ve Qwen’i karşılaştırma][g]<br>[@Earth&#95;1729](usecases/314.md)
+
+</td><td id=case-305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Nano Banana 3 ve GPT’yi aynı istemle karşılaştırma][g]<br>[@hijustsilvia](usecases/305.md)
+
+</td></tr>
+<tr><td id=case-303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[Üst üste gelen karakterleri tek istemle ayırma][g]<br>[@xhannimx](usecases/303.md)
+
+</td><td id=case-291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[ChatGPT ve Nano Banana 3 ile Rio sahneleri][g]<br>[@kairogen&#95;ai](usecases/291.md)
+
+</td><td id=case-289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[Görsel oranlarını GPT 2.5 ile karşılaştırma][g]<br>[@guidolac](usecases/289.md)
+
+</td></tr>
+<tr><td id=case-286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[Neon ışıklı retro zırh portrelerini karşılaştırma][g]<br>[@jeff&#95;brito](usecases/286.md)
+
+</td><td id=case-285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[Parfüm sahnesinde nesne değiştirme ve katman ayırma][g]<br>[@Whiskyxmph](usecases/285.md)
+
+</td><td id=case-276>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[Wan ile Nano Banana 3 görsellerini karşılaştırma][g]<br>[@BigAbdulWeb3](usecases/276.md)
+
+</td></tr>
+<tr><td id=case-260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[Eski Midjourney sahnesini gerçekçi fotoğrafa dönüştürme][g]<br>[@wartech&#95;ari](usecases/260.md)
+
+</td><td id=case-258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[Sunburst ile Nano Banana 3 çıktılarını karşılaştırma][g]<br>[@cryptowithORO](usecases/258.md)
+
+</td><td id=case-256>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[Kaydırmalı karşılaştırıcılarla 42 testi inceleme][g]<br>[@&#95;halshin](usecases/256.md)
+
+</td></tr>
+<tr><td id=case-254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[Dört modeli iki fotoğraf brifiyle karşılaştırma][g]<br>[@kalamimi27](usecases/254.md)
+
+</td><td id=case-253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[Aynı istemleri Gemini ve ChatGPT’de karşılaştırma][g]<br>[@redataoualdzn](usecases/253.md)
+
+</td><td id=case-249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[El pozları ve ayna yansımalarını iki modelde sınama][g]<br>[@Solivagant7777](usecases/249.md)
+
+</td></tr>
+<tr><td id=case-246>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[Gizli sözcüklü stereogram denemesi][g]<br>[@UFO2002616](usecases/246.md)
+
+</td><td id=case-241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[Bilinen istemleri Nano Banana 3’te yeniden deneme][g]<br>[@alicehan&#95;ai](usecases/241.md)
+
+</td><td id=case-239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[McDonald’s temalı iki görseli karşılaştırma][g]<br>[@ciaoalfi](usecases/239.md)
+
+</td></tr>
+<tr><td id=case-238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Krea’da üç görüntü modelinin çıktılarını karşılaştırma][g]<br>[@WolfRiccardo](usecases/238.md)
+
+</td><td id=case-236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Nano Banana 3, 2 ve Pro’yu karşılaştırma][g]<br>[@heybrettbell](usecases/236.md)
+
+</td><td id=case-233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[Beş pratik görsel iş akışını karşılaştırma][g]<br>[@figmaweave](usecases/233.md)
+
+</td></tr>
+<tr><td id=case-231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[Aynı istemi yedi görüntü modelinde karşılaştırma][g]<br>[@TheOatmilkFan](usecases/231.md)
+
+</td><td id=case-225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[Flow’da üç Nano Banana sürümünü karşılaştırma][g]<br>[@sion41754400](usecases/225.md)
+
+</td><td id=case-219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[Kış kafesinde portre ışığını karşılaştırma][g]<br>[@liyue&#95;ai](usecases/219.md)
+
+</td></tr>
+<tr><td id=case-213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[Yerel düzenlemede arka planın korunmasını karşılaştırma][g]<br>[@softreviewed](usecases/213.md)
+
+</td><td id=case-212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[Üç modeli LINE çıkartması üretiminde karşılaştırma][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
+
+</td><td id=case-210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Nano Banana 3 ve GPT ürün görsellerini karşılaştırma][g]<br>[@rrmdp](usecases/210.md)
+
+</td></tr>
+<tr><td id=case-12>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[Altı modeli aynı portre istemiyle karşılaştırma][g]<br>[@xulijian1994](usecases/12.md)
+
+</td><td id=case-13>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[Yüzyıl dönümünde okul çıkışı sahnesi oluşturma][g]<br>[@wanxubo](usecases/13.md)
+
+</td><td id=case-14>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[İki modeli dokuz görsel senaryoda karşılaştırma][g]<br>[@ZondarkAI](usecases/14.md)
+
+</td></tr>
+<tr><td id=case-15>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[Alacakaranlık portrelerini yazarın belirttiği görsel maliyetiyle karşılaştırma][g]<br>[@simonecanciello](usecases/15.md)
+
+</td><td id=case-16>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[Oyun odası portrelerini iki sürümde karşılaştırma][g]<br>[@Just&#95;sharon7](usecases/16.md)
+
+</td><td id=case-17>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[Dört modelde UGC portre gerçekçiliğini test etme][g]<br>[@DavidRunsAds](usecases/17.md)
+
+</td></tr>
+<tr><td id=case-18>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[Üretilen Minecraft tarzı ekran görüntüsünün ayrıntılarını inceleme][g]<br>[@Angaisb&#95;](usecases/18.md)
+
+</td><td id=case-19>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[Yedi Türk kahvesi fincanını sayıp konumlarını kontrol etme][g]<br>[@ozansihay](usecases/19.md)
+
+</td><td id=case-20>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[Dört modeli aynı kişi referansıyla karşılaştırma][g]<br>[@ozansihay](usecases/20.md)
+
+</td></tr>
+<tr><td id=case-21>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[İki fincanı tutup üçüncüye döken elleri inceleme][g]<br>[@ozansihay](usecases/21.md)
+
+</td><td id=case-22>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[Saatçi sahnesini 21 ölçütle karşılaştırma][g]<br>[@Inmerson](usecases/22.md)
+
+</td><td id=case-26>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[Park bankındaki yaşam tarzı fotoğraflarını karşılaştırma][g]<br>[@sulfursz](usecases/26.md)
+
+</td></tr>
+<tr><td id=case-27>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[İskelet saat makro çekimlerini karşılaştırma][g]<br>[@maxxmalist](usecases/27.md)
+
+</td><td id=case-28>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[Gece arka koltuk özçekimlerini karşılaştırma][g]<br>[@Octoberry](usecases/28.md)
+
+</td><td id=case-29>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[Gece restoran portrelerini karşılaştırma][g]<br>[@katedeyneka](usecases/29.md)
+
+</td></tr>
+<tr><td id=case-32>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[İç mekân özçekim isteminin sonuçlarını karşılaştırma][g]<br>[@Bhavani&#95;00007](usecases/32.md)
+
+</td><td id=case-33>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[Cep saatinin içindeki minyatür şehri karşılaştırma][g]<br>[@RezAIT00](usecases/33.md)
+
+</td><td id=case-34>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[70'ler portresinde karakterin kimliğini koruma][g]<br>[@SahilPanhotra](usecases/34.md)
+
+</td></tr>
+<tr><td id=case-137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[Rubik küpünün yansımasını kontrol etme][g]<br>[@AcerFur](usecases/137.md)
+
+</td><td id=case-138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[Aynı labirenti iki görsel modelle çözme][g]<br>[@ishuagra02](usecases/138.md)
+
+</td><td id=case-139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[İki görsel modelde portre ayrıntılarını karşılaştırma][g]<br>[@masahirochaen](usecases/139.md)
+
+</td></tr>
+<tr><td id=case-141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[Yinelemeli düzenlemeyi GPT Image Sunburst ile karşılaştırma][g]<br>[@relferreira](usecases/141.md)
+
+</td><td id=case-143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[SDXL referansıyla stilin korunmasını test etme][g]<br>[@funifuni365](usecases/143.md)
+
+</td><td id=case-144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[İki modele aynı karakter paftasını ve komutu verme][g]<br>[@dokken92047824](usecases/144.md)
+
+</td></tr>
+<tr><td id=case-145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[İki Nano Banana sürümünü ve Grok'u karşılaştırma][g]<br>[@rhedak1](usecases/145.md)
+
+</td><td id=case-146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Nano Banana 2 Lite, 2.1 ve 3'ü tek illüstrasyonda karşılaştırma][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
+
+</td><td id=case-147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Üç Nano Banana sürümünde stile sadakati karşılaştırma][g]<br>[@barz076](usecases/147.md)
+
+</td></tr>
+<tr><td id=case-148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[Aynı istemi ilk ve üçüncü üretimde yineleme][g]<br>[@ObsceneSelene](usecases/148.md)
+
+</td><td id=case-150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[Görsel modelleri beş zor istemle karşılaştırma][g]<br>[@leploutos](usecases/150.md)
+
+</td><td id=case-151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[İki görsel modeli 4K ve yüksek akıl yürütmeyle karşılaştırma][g]<br>[@notjazii](usecases/151.md)
+
+</td></tr>
+<tr><td id=case-152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[100 istemlik görsel model karşılaştırmasını izleme][g]<br>[@devdivygoyal](usecases/152.md)
+
+</td><td id=case-154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[İki görsel modeli aynı istemle deneme][g]<br>[@jasonugc](usecases/154.md)
+
+</td><td id=case-155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[Fotogerçekçi çıktıyı ve yerel düzenlemeyi karşılaştırma][g]<br>[@xiangning0](usecases/155.md)
+
+</td></tr>
+<tr><td id=case-156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[Sürümler arasında algılanan dokuyu karşılaştırma][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
+
+</td><td id=case-157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[Aynı istemden üretilen görsel çiftini inceleme][g]<br>[@sab8a](usecases/157.md)
+
+</td><td id=case-158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[Aynı istemin görsel yorumlarını karşılaştırma][g]<br>[@gingerpreneur1](usecases/158.md)
+
+</td></tr>
+<tr><td id=case-159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[Hayvan hücresi etiketlerini ve mekânsal akıl yürütmeyi test etme][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
+
+</td><td id=case-160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[Gerçekçiliği ve renk tonunu karşılaştırma][g]<br>[@Octoberry](usecases/160.md)
+
+</td><td id=case-161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[İki modelin fotogerçekçiliğini karşılaştırma][g]<br>[@NovaXCode](usecases/161.md)
+
+</td></tr>
+<tr><td id=case-162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[İstanbul sahnesinde sayımı ve Türkçe yazıyı test etme][g]<br>[@hakki&#95;alkan](usecases/162.md)
+
+</td><td id=case-164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[Gerçekçilik tercihlerini karşılaştırma][g]<br>[@ash&#95;twtz](usecases/164.md)
+
+</td><td id=case-165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[Yeni çıktıyı eski bir 2.1 görseliyle yan yana koyma][g]<br>[@daveeyyy&#95;](usecases/165.md)
+
+</td></tr>
+<tr><td id=case-166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[Tek istemde stil tercihlerini karşılaştırma][g]<br>[@LuminaBench](usecases/166.md)
+
+</td><td id=case-167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[Yazarın etiketlediği iki 4K çıktıyı karşılaştırma][g]<br>[@Angaisb&#95;](usecases/167.md)
+
+</td><td id=case-168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[8K yükseltmeyi GPT Image Sunburst ile yan yana inceleme][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
+
+</td></tr>
+<tr><td id=case-798>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Dört Gemini stili][g]<br>[@sheriff377](usecases/nb3-798.md)
+
+</td><td id=case-648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[Kayıtlı stilleri yapraklı saat tasarımında sınama][g]<br>[@yvchengshanren](usecases/648.md)
+
+</td><td id=case-486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[Erken erişimde farklı konularda görseller üretme][g]<br>[@IamEmily2050](usecases/486.md)
+
+</td></tr>
+<tr><td id=case-455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[Açık uçlu istemle parfe üretme][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
+
+</td><td id=case-446>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[Tek talimatla çeşitli görselleri toplu üretme][g]<br>[@Suzukiphill](usecases/446.md)
+
+</td><td id=case-444>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[Doğal çeşitlilik gösteren lahana bahçesi üretme][g]<br>[@ky0314](usecases/444.md)
+
+</td></tr>
+<tr><td id=case-292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[Düzenlenebilir tek tuvalde altı sahne][g]<br>[@FuzzbucketAI](usecases/292.md)
+
+</td><td id=case-180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[Üretilen web tasarımına eleştirel bakış][g]<br>[@AdamHoltererer](usecases/180.md)
+
+</td><td id=case-132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[Üç stilde örnekler üretme][g]<br>[@orcdev](usecases/132.md)
+
+</td></tr>
+<tr><td id=case-131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Magnific'te üretilen 8K örneği inceleme][g]<br>[@jerrod&#95;lew](usecases/131.md)
+
+</td><td id=case-86>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[Japonca metni, illüstrasyonu ve referans stilini test etme][g]<br>[@studio&#95;yebisu](usecases/86.md)
+
+</td><td id=case-85>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[Maskeleme, katmanlama, SVG ve çözünürlük artırmayı inceleme][g]<br>[@rpnickson](usecases/85.md)
+
+</td></tr>
+<tr><td id=case-82>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Belgelenmiş oluşturma, düzenleme ve dışa aktarma akışlarını inceleme][g]<br>[@crlaze](usecases/82.md)
+
+</td><td id=case-76>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[Gündelik görsel üretim konularını test etme][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
+
+</td><td id=case-36>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[Gerçekçilik, stil değişimi ve mizah isteme][g]<br>[@chetaslua](usecases/36.md)
+
+</td></tr>
+<tr><td id=case-24>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Picsart Forge demosunda beş istemi deneme][g]<br>[@Picsart](usecases/24.md)
+
+</td><td id=case-10>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[Örnek finans analizi ekranı oluşturma][g]<br>[@venturetwins](usecases/10.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Özgün istemli örnekler (268)</summary>
+<summary>✍️ Özgün istemli örnekler (294)</summary>
 
-[1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1666](usecases/nb3-1666.md) [1665](usecases/nb3-1665.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1653](usecases/nb3-1653.md) [1652](usecases/nb3-1652.md) [1648](usecases/nb3-1648.md) [1647](usecases/nb3-1647.md) [1646](usecases/nb3-1646.md) [1641](usecases/nb3-1641.md) [1631](usecases/nb3-1631.md) [1625](usecases/nb3-1625.md) [1624](usecases/nb3-1624.md) [1617](usecases/nb3-1617.md) [1616](usecases/nb3-1616.md) [1613](usecases/nb3-1613.md) [1605](usecases/nb3-1605.md) [1602](usecases/nb3-1602.md) [1600](usecases/nb3-1600.md) [1595](usecases/nb3-1595.md) [1584](usecases/nb3-1584.md) [1582](usecases/nb3-1582.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -964,12 +7682,13 @@ Görsel üretimi için `EVOLINK_API_KEY` veya bağlı bir EvoLink MCP sunucusu g
 
 **Nano Banana 3 ile kullanılan gerçek iş akışlarını ve özgün istemleri keşfedin.**
 
-[Nano Banana 3 galerisi](#nano-banana-3-gallery) (1536) · [Nano Banana 2 İstem Galerisi](#nano-banana-2-gallery) (96)
+[Nano Banana 3 galerisi](#nano-banana-3-gallery) (1652) · [Nano Banana 2 İstem Galerisi](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 Yenilikler
 
+- **December 19, 2026:** Nano Banana 3 galerisine 116 yeni örnek eklendi. 26 örnekte özgün istem yer alıyor.
 - **December 18, 2026:** Nano Banana 3 galerisine 129 yeni örnek eklendi. 34 örnekte özgün istem yer alıyor.
 - **December 17, 2026:** Nano Banana 3 galerisine 97 yeni örnek eklendi. 21 örnekte özgün istem yer alıyor.
 - **December 16, 2026:** Nano Banana 3 galerisine 118 yeni örnek eklendi. 30 örnekte özgün istem yer alıyor.
