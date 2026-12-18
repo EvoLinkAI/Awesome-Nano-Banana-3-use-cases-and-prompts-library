@@ -79,7 +79,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 목차</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 갤러리](#nano-banana-3-gallery) (1651)
+- [🎬 Nano Banana 3 갤러리](#nano-banana-3-gallery) (1650)
   - [🎭 Live2D · 인터랙티브 2D](#live2d) (165)
   - [🌐 웹 디자인](#web) (154)
     - [패럴랙스 웹사이트](#web-parallax) (34)
@@ -106,7 +106,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
     - [레이어 분리](#layers) (50)
     - [편집 가능한 SVG](#svg) (15)
     - [부분 편집 및 반복 편집](#editing) (63)
-  - [🧪 비교 및 한계](#comparisons) (287)
+  - [🧪 비교 및 한계](#comparisons) (286)
   - [✍️ 원문 프롬프트가 있는 사례](#prompts) (294)
 - [🍌 Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
   - [📸 제품 사진](#category-1) (2)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 갤러리
 
-사례 1651개 중 294개에 원문 프롬프트가 포함되어 있습니다. 자세한 설명은 영어로 제공됩니다.
+사례 1650개 중 294개에 원문 프롬프트가 포함되어 있습니다. 자세한 설명은 영어로 제공됩니다.
 
 @이름을 누르면 사례 설명과 출처를 볼 수 있습니다.
 
@@ -1601,9 +1601,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[총잡이와 니엔 전투 소재][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
 
-</td><td id=case-1650 width=33%>
+</td><td id=case-1649 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[해적선 다각도 설정화][g]<br>[@realBreezyBee](usecases/nb3-1650.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[해적선 다각도 설정화][g]<br>[@realBreezyBee](usecases/nb3-1649.md)
 
 </td></tr>
 <tr><td id=case-1433>
@@ -2434,13 +2434,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[체스 기물 12개][g]<br>[@SpenserFX](usecases/nb3-1632.md)
 
-</td><td id=case-1639>
+</td><td id=case-1638>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[춤 배경의 깊이 지도][g]<br>[@UFO2002616](usecases/nb3-1639.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[춤 배경의 깊이 지도][g]<br>[@UFO2002616](usecases/nb3-1638.md)
 
-</td><td id=case-1643>
+</td><td id=case-1642>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[푸둥공항 3D 장면][g]<br>[@andrewsun74](usecases/nb3-1643.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[푸둥공항 3D 장면][g]<br>[@andrewsun74](usecases/nb3-1642.md)
 
 </td></tr>
 <tr><td id=case-1463>
@@ -2983,9 +2983,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[물병 하나로 광고 네 편][g]<br>[@socialwithaayan](usecases/nb3-1605.md)
 
-</td><td id=case-1658 width=33%>
+</td><td id=case-1657 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[복잡한 사진을 광고로][g]<br>[@SaulPuican](usecases/nb3-1658.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[복잡한 사진을 광고로][g]<br>[@SaulPuican](usecases/nb3-1657.md)
 
 </td><td id=case-1488 width=33%>
 
@@ -3160,9 +3160,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 포스터 및 그래픽 디자인
 
 <table><tbody valign=top>
-<tr><td id=case-1648 width=33%>
+<tr><td id=case-1647 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid 포스터 조판][g]<br>[@DamienService](usecases/nb3-1648.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid 포스터 조판][g]<br>[@DamienService](usecases/nb3-1647.md)
 
 </td><td id=case-1446 width=33%>
 
@@ -3358,9 +3358,9 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 2.5D 포스터 및 카드
 
 <table><tbody valign=top>
-<tr><td id=case-1642 width=33%>
+<tr><td id=case-1641 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[액자 밖으로 나오는 로봇][g]<br>[@FiniYang](usecases/nb3-1642.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[액자 밖으로 나오는 로봇][g]<br>[@FiniYang](usecases/nb3-1641.md)
 
 </td><td id=case-1441 width=33%>
 
@@ -3568,18 +3568,18 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[작은 캐릭터의 묘사 오류][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1626.md)
 
-</td><td id=case-1646>
+</td><td id=case-1645>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[갈라진 석고와 금][g]<br>[@churvikv](usecases/nb3-1646.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[갈라진 석고와 금][g]<br>[@churvikv](usecases/nb3-1645.md)
 
 </td></tr>
-<tr><td id=case-1653>
+<tr><td id=case-1652>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[극저온 드론][g]<br>[@RockGrokAI](usecases/nb3-1653.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[극저온 드론][g]<br>[@RockGrokAI](usecases/nb3-1652.md)
 
-</td><td id=case-1657>
+</td><td id=case-1656>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[유키의 배색표][g]<br>[@0xMrWzrd](usecases/nb3-1657.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[유키의 배색표][g]<br>[@0xMrWzrd](usecases/nb3-1656.md)
 
 </td><td id=case-1442>
 
@@ -3988,17 +3988,17 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[45도 기울기][g]<br>[@pictsbyai](usecases/nb3-1630.md)
 
 </td></tr>
-<tr><td id=case-1645>
+<tr><td id=case-1644>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[살대 벽 앞 인물][g]<br>[@iamsoulAI](usecases/nb3-1645.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[살대 벽 앞 인물][g]<br>[@iamsoulAI](usecases/nb3-1644.md)
+
+</td><td id=case-1650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[분홍 게임 헤드셋][g]<br>[@Just&#95;sharon7](usecases/nb3-1650.md)
 
 </td><td id=case-1651>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[분홍 게임 헤드셋][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
-
-</td><td id=case-1652>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[해변에 앉은 자세][g]<br>[@Just&#95;sharon7](usecases/nb3-1652.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[해변에 앉은 자세][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
 
 </td></tr>
 <tr><td id=case-1505>
@@ -4463,26 +4463,26 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[Flow로 만든 첫 단편][g]<br>[@UserJourneys](usecases/nb3-1621.md)
 
+</td><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[정지화로 만든 네 장면][g]<br>[@trezalabs](usecases/nb3-1633.md)
+
 </td><td id=case-1634>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[정지화로 만든 네 장면][g]<br>[@trezalabs](usecases/nb3-1634.md)
-
-</td><td id=case-1635>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[피자 상자 두께 유지][g]<br>[@denart&#95;ai](usecases/nb3-1635.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[피자 상자 두께 유지][g]<br>[@denart&#95;ai](usecases/nb3-1634.md)
 
 </td></tr>
-<tr><td id=case-1649>
+<tr><td id=case-1648>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III 오프닝 비교][g]<br>[@Alex&#95;TCTR](usecases/nb3-1649.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III 오프닝 비교][g]<br>[@Alex&#95;TCTR](usecases/nb3-1648.md)
+
+</td><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[모래를 벗어나는 스핑크스][g]<br>[@blackbear&#95;room](usecases/nb3-1654.md)
 
 </td><td id=case-1655>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[모래를 벗어나는 스핑크스][g]<br>[@blackbear&#95;room](usecases/nb3-1655.md)
-
-</td><td id=case-1656>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[버려진 토끼 인형][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1656.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[버려진 토끼 인형][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1655.md)
 
 </td></tr>
 <tr><td id=case-1473>
@@ -6085,22 +6085,22 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[사진 두 장으로 프로필 만들기][g]<br>[@RoiAzari](usecases/nb3-1620.md)
 
 </td></tr>
-<tr><td id=case-1636>
+<tr><td id=case-1635>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[사람과 개는 유지했지만 지시 누락][g]<br>[@Jackdicksonx](usecases/nb3-1636.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[사람과 개는 유지했지만 지시 누락][g]<br>[@Jackdicksonx](usecases/nb3-1635.md)
 
-</td><td id=case-1641>
+</td><td id=case-1640>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[옷을 바꾼 뒤 영상화][g]<br>[@husky&#95;&#95;create](usecases/nb3-1641.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[옷을 바꾼 뒤 영상화][g]<br>[@husky&#95;&#95;create](usecases/nb3-1640.md)
 
-</td><td id=case-1644>
+</td><td id=case-1643>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[구도를 유지한 얼굴 교체][g]<br>[@KsunnyWazowski](usecases/nb3-1644.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[구도를 유지한 얼굴 교체][g]<br>[@KsunnyWazowski](usecases/nb3-1643.md)
 
 </td></tr>
-<tr><td id=case-1654>
+<tr><td id=case-1653>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[해변 선화를 사진으로][g]<br>[@Felix&#95;sgll](usecases/nb3-1654.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[해변 선화를 사진으로][g]<br>[@Felix&#95;sgll](usecases/nb3-1653.md)
 
 </td><td id=case-1484>
 
@@ -6395,59 +6395,55 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[시바견 수행자와 고양이 무녀][g]<br>[@okagedog7](usecases/nb3-1629.md)
 
-</td><td id=case-1633>
+</td><td id=case-1636>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[거리를 겨울밤으로][g]<br>[@24recommend](usecases/nb3-1633.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[비즈 도안][g]<br>[@Waver22Happy](usecases/nb3-1636.md)
 
 </td><td id=case-1637>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[비즈 도안][g]<br>[@Waver22Happy](usecases/nb3-1637.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[반지의 반사광][g]<br>[@Sprcube](usecases/nb3-1637.md)
 
 </td></tr>
-<tr><td id=case-1638>
+<tr><td id=case-1639>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[반지의 반사광][g]<br>[@Sprcube](usecases/nb3-1638.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[정면 정장 자세][g]<br>[@asheem01](usecases/nb3-1639.md)
 
-</td><td id=case-1640>
+</td><td id=case-1646>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[정면 정장 자세][g]<br>[@asheem01](usecases/nb3-1640.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[스마트폰 인물 사진 네 장][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1646.md)
 
-</td><td id=case-1647>
+</td><td id=case-1658>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[스마트폰 인물 사진 네 장][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1647.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[궁전 무희][g]<br>[@punkhuri1](usecases/nb3-1658.md)
 
 </td></tr>
 <tr><td id=case-1659>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[궁전 무희][g]<br>[@punkhuri1](usecases/nb3-1659.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[눈 내린 성탄 거리][g]<br>[@punkhuri1](usecases/nb3-1659.md)
 
 </td><td id=case-1660>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[눈 내린 성탄 거리][g]<br>[@punkhuri1](usecases/nb3-1660.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[짙은 그림자 속 초상][g]<br>[@punkhuri1](usecases/nb3-1660.md)
 
 </td><td id=case-1661>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[짙은 그림자 속 초상][g]<br>[@punkhuri1](usecases/nb3-1661.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[푸른 저녁 옥상][g]<br>[@punkhuri1](usecases/nb3-1661.md)
 
 </td></tr>
 <tr><td id=case-1662>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[푸른 저녁 옥상][g]<br>[@punkhuri1](usecases/nb3-1662.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[햇살 아래 아이보리 침구][g]<br>[@punkhuri1](usecases/nb3-1662.md)
 
 </td><td id=case-1663>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[햇살 아래 아이보리 침구][g]<br>[@punkhuri1](usecases/nb3-1663.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[촛불과 성탄 트리][g]<br>[@punkhuri1](usecases/nb3-1663.md)
 
 </td><td id=case-1664>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[촛불과 성탄 트리][g]<br>[@punkhuri1](usecases/nb3-1664.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[빌라 돌벽][g]<br>[@punkhuri1](usecases/nb3-1664.md)
 
 </td></tr>
-<tr><td id=case-1665>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[빌라 돌벽][g]<br>[@punkhuri1](usecases/nb3-1665.md)
-
-</td><td id=case-1430>
+<tr><td id=case-1430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Zou 리깅 4종][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
 
@@ -6455,12 +6451,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[2.1과 비교한 39개 항목][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
 
-</td></tr>
-<tr><td id=case-1469>
+</td><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[회전으로 본 뒷면][g]<br>[@Dain0x](usecases/nb3-1469.md)
 
-</td><td id=case-1479>
+</td></tr>
+<tr><td id=case-1479>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[날짜와 좌표만][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
 
@@ -6468,12 +6464,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[만화 표지 투표][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
 
-</td></tr>
-<tr><td id=case-1482>
+</td><td id=case-1482>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[한쪽에 비친 노을][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
 
-</td><td id=case-1483>
+</td></tr>
+<tr><td id=case-1483>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Muse 이미지 비교][g]<br>[@ImageGardener](usecases/nb3-1483.md)
 
@@ -6481,12 +6477,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[타임리 동일 지시 비교][g]<br>[@reallygood83](usecases/nb3-1487.md)
 
-</td></tr>
-<tr><td id=case-1494>
+</td><td id=case-1494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[두 가지 해파리 표현][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
 
-</td><td id=case-1500>
+</td></tr>
+<tr><td id=case-1500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[용기 작은 글씨][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
 
@@ -6494,12 +6490,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[식당 인물 비교][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
 
-</td></tr>
-<tr><td id=case-1506>
+</td><td id=case-1506>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[동일 JSON 셀카 비교][g]<br>[@chrisonss](usecases/nb3-1506.md)
 
-</td><td id=case-1508>
+</td></tr>
+<tr><td id=case-1508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[아침 노점의 고양이][g]<br>[@zzyran123](usecases/nb3-1508.md)
 
@@ -6507,12 +6503,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[흐린 렌즈 비교][g]<br>[@asheem01](usecases/nb3-1513.md)
 
-</td></tr>
-<tr><td id=case-1518>
+</td><td id=case-1518>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[낡은 방의 발레][g]<br>[@asheem01](usecases/nb3-1518.md)
 
-</td><td id=case-1529>
+</td></tr>
+<tr><td id=case-1529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[거리 셀카 비교][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
 
@@ -6520,12 +6516,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[거울 사진 비교][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
 
-</td></tr>
-<tr><td id=case-1534>
+</td><td id=case-1534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[필름 느낌 블라인드 비교][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
 
-</td><td id=case-1539>
+</td></tr>
+<tr><td id=case-1539>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[시골 하굣길][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
 
@@ -6533,12 +6529,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[회전 지시 비교][g]<br>[@AetherWu](usecases/nb3-1542.md)
 
-</td></tr>
-<tr><td id=case-1543>
+</td><td id=case-1543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[라멘 간판과 가격][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
 
-</td><td id=case-1545>
+</td></tr>
+<tr><td id=case-1545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[뉴스 마스코트][g]<br>[@Gdgtify](usecases/nb3-1545.md)
 
@@ -6546,12 +6542,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[글로 재현한 불사조][g]<br>[@chinagt1](usecases/nb3-1547.md)
 
-</td></tr>
-<tr><td id=case-1391>
+</td><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[피클볼 브랜드 비교][g]<br>[@avebuilds](usecases/nb3-1391.md)
 
-</td><td id=case-1392>
+</td></tr>
+<tr><td id=case-1392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[네 모델 첫 결과][g]<br>[@gazspam55](usecases/nb3-1392.md)
 
@@ -6559,12 +6555,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[뉴스 풍자화 비교][g]<br>[@Gdgtify](usecases/nb3-1393.md)
 
-</td></tr>
-<tr><td id=case-1394>
+</td><td id=case-1394>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[다섯 모델의 새틴 인물화][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
 
-</td><td id=case-1395>
+</td></tr>
+<tr><td id=case-1395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[인물 사진 블라인드 평가][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
 
@@ -6572,12 +6568,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[건축 편집 아홉 가지][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
 
-</td></tr>
-<tr><td id=case-1397>
+</td><td id=case-1397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[군중 장면 비교][g]<br>[@sushantbnz](usecases/nb3-1397.md)
 
-</td><td id=case-1398>
+</td></tr>
+<tr><td id=case-1398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[밥 먹는 동작 비교][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
 
@@ -6585,12 +6581,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[수치와 덧붙인 문구][g]<br>[@pensercorp](usecases/nb3-1399.md)
 
-</td></tr>
-<tr><td id=case-1400>
+</td><td id=case-1400>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[밀집 구도 포스터 비교][g]<br>[@jasonyiji](usecases/nb3-1400.md)
 
-</td><td id=case-1401>
+</td></tr>
+<tr><td id=case-1401>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[그림 설명 배치 비교][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
 
@@ -6598,12 +6594,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[1세대와 3세대 비교][g]<br>[@corre1310](usecases/nb3-1402.md)
 
-</td></tr>
-<tr><td id=case-1403>
+</td><td id=case-1403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[픽셀아트 다섯 모델 비교][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
 
-</td><td id=case-1404>
+</td></tr>
+<tr><td id=case-1404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[주방 구도 비교][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
 
@@ -6611,12 +6607,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[포스터에서 캐릭터 시트로][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
 
-</td></tr>
-<tr><td id=case-1275>
+</td><td id=case-1275>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[옛 캐릭터 다시 그리기][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
 
-</td><td id=case-1289>
+</td></tr>
+<tr><td id=case-1289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[다섯 색 견본][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
 
@@ -6624,12 +6620,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[생일 포스터][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
 
-</td></tr>
-<tr><td id=case-1291>
+</td><td id=case-1291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[포스터 비율 비교][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
 
-</td><td id=case-1292>
+</td></tr>
+<tr><td id=case-1292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[과학자 기념상][g]<br>[@Gdgtify](usecases/nb3-1292.md)
 
@@ -6637,12 +6633,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[에도 거리 입자감][g]<br>[@deweytn](usecases/nb3-1293.md)
 
-</td></tr>
-<tr><td id=case-1294>
+</td><td id=case-1294>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[세 모델 사실감 비교][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
 
-</td><td id=case-1295>
+</td></tr>
+<tr><td id=case-1295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[컵만 바꾸기][g]<br>[@aibiceps](usecases/nb3-1295.md)
 
@@ -6650,12 +6646,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[고양이와 성탄 셀카][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
 
-</td></tr>
-<tr><td id=case-1297>
+</td><td id=case-1297>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[노란 치파오][g]<br>[@tealdog2](usecases/nb3-1297.md)
 
-</td><td id=case-1298>
+</td></tr>
+<tr><td id=case-1298>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[바나나 세 버전][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
 
@@ -6663,12 +6659,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[드라마 장면 비교][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
 
-</td></tr>
-<tr><td id=case-1300>
+</td><td id=case-1300>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[쿠키 유화 붓질][g]<br>[@blueemi99](usecases/nb3-1300.md)
 
-</td><td id=case-1301>
+</td></tr>
+<tr><td id=case-1301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[미로 벽 통과 실험][g]<br>[@rutinelabo](usecases/nb3-1301.md)
 
@@ -6676,12 +6672,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[같은 사진 비교][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
 
-</td></tr>
-<tr><td id=case-1303>
+</td><td id=case-1303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[자홍색 인물 피부 표현][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
 
-</td><td id=case-1304>
+</td></tr>
+<tr><td id=case-1304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[고전 RPG와 네온 주점][g]<br>[@WuBistro2](usecases/nb3-1304.md)
 
@@ -6689,12 +6685,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[주점 건배][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
 
-</td></tr>
-<tr><td id=case-1306>
+</td><td id=case-1306>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[인물 조명 비교][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
 
-</td><td id=case-1307>
+</td></tr>
+<tr><td id=case-1307>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[시리얼 광고 비교][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
 
@@ -6702,12 +6698,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[비 오는 밤 가격표][g]<br>[@huemix777](usecases/nb3-1162.md)
 
-</td></tr>
-<tr><td id=case-1163>
+</td><td id=case-1163>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[API 실행 9회][g]<br>[@eric2000ai](usecases/nb3-1163.md)
 
-</td><td id=case-1164>
+</td></tr>
+<tr><td id=case-1164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[상품 라벨 비교][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
 
@@ -6715,12 +6711,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[필름 안개 효과][g]<br>[@Juntaohello](usecases/nb3-1165.md)
 
-</td></tr>
-<tr><td id=case-1166>
+</td><td id=case-1166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[복고풍 성탄 카드][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
 
-</td><td id=case-1167>
+</td></tr>
+<tr><td id=case-1167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[다섯 모델의 플래시 사진][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
 
@@ -6728,12 +6724,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[인물 모델 6종 비교][g]<br>[@franknolanX](usecases/nb3-1168.md)
 
-</td></tr>
-<tr><td id=case-1169>
+</td><td id=case-1169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[고양이 발 비교][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
 
-</td><td id=case-1170>
+</td></tr>
+<tr><td id=case-1170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[신발 그림자][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
 
@@ -6741,12 +6737,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[무보정 인물 비교][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
 
-</td></tr>
-<tr><td id=case-1172>
+</td><td id=case-1172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[성탄 스웨터 세 벌][g]<br>[@BandProtocol](usecases/nb3-1172.md)
 
-</td><td id=case-1173>
+</td></tr>
+<tr><td id=case-1173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Recraft 비교][g]<br>[@recraftai](usecases/nb3-1173.md)
 
@@ -6754,12 +6750,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[레이어 원본 점검][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
 
-</td></tr>
-<tr><td id=case-1179>
+</td><td id=case-1179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[만화와 스티커 비교][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
 
-</td><td id=case-1181>
+</td></tr>
+<tr><td id=case-1181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[세대별 사실감][g]<br>[@Njasi3](usecases/nb3-1181.md)
 
@@ -6767,12 +6763,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[Astra 재처리][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
 
-</td></tr>
-<tr><td id=case-1064>
+</td><td id=case-1064>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[거리 사진 5종][g]<br>[@claire44](usecases/nb3-1064.md)
 
-</td><td id=case-1066>
+</td></tr>
+<tr><td id=case-1066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[피부색 범위][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
 
@@ -6780,12 +6776,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[세 번 수정한 얼굴][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
 
-</td></tr>
-<tr><td id=case-1068>
+</td><td id=case-1068>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[머리와 직물][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
 
-</td><td id=case-1069>
+</td></tr>
+<tr><td id=case-1069>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[피부 접사][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
 
@@ -6793,12 +6789,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[두 색 조명 오류][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
 
-</td></tr>
-<tr><td id=case-1071>
+</td><td id=case-1071>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[플래시와 나는 고양이][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
 
-</td><td id=case-1072>
+</td></tr>
+<tr><td id=case-1072>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[계기판 복원][g]<br>[@hamachamps](usecases/nb3-1072.md)
 
@@ -6806,12 +6802,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[편의점 플래시][g]<br>[@aCRRAV](usecases/nb3-1073.md)
 
-</td></tr>
-<tr><td id=case-1074>
+</td><td id=case-1074>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[백 년 전 사진][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
 
-</td><td id=case-1075>
+</td></tr>
+<tr><td id=case-1075>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[비리야니 사진 보정][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
 
@@ -6819,12 +6815,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[착용 비교][g]<br>[@chinagt1](usecases/nb3-1076.md)
 
-</td></tr>
-<tr><td id=case-1077>
+</td><td id=case-1077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Ideogram 비교][g]<br>[@debugsenpai](usecases/nb3-1077.md)
 
-</td><td id=case-1082>
+</td></tr>
+<tr><td id=case-1082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[장난감 재질][g]<br>[@doodlestein](usecases/nb3-1082.md)
 
@@ -6832,12 +6828,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[판타지 의상 비교][g]<br>[@punkhuri1](usecases/nb3-1086.md)
 
-</td></tr>
-<tr><td id=case-1087>
+</td><td id=case-1087>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[패션 화보 비교][g]<br>[@punkhuri1](usecases/nb3-1087.md)
 
-</td><td id=case-1094>
+</td></tr>
+<tr><td id=case-1094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[포스터 비교][g]<br>[@KinoviAI](usecases/nb3-1094.md)
 
@@ -6845,12 +6841,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[벽 위 걷기][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
 
-</td></tr>
-<tr><td id=case-957>
+</td><td id=case-957>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[거리 인물 비교][g]<br>[@harboriis](usecases/nb3-957.md)
 
-</td><td id=case-958>
+</td></tr>
+<tr><td id=case-958>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[PixAI 조명 비교][g]<br>[@Chillcy363725](usecases/nb3-958.md)
 
@@ -6858,12 +6854,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[인물 질감 한계][g]<br>[@yang3izc](usecases/nb3-959.md)
 
-</td></tr>
-<tr><td id=case-960>
+</td><td id=case-960>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[겨울밤 편집][g]<br>[@24recommend](usecases/nb3-960.md)
 
-</td><td id=case-961>
+</td></tr>
+<tr><td id=case-961>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[GPT Image 비교][g]<br>[@pyzoman1](usecases/nb3-961.md)
 
@@ -6871,12 +6867,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[렌즈 표현 비교][g]<br>[@deweytn](usecases/nb3-962.md)
 
-</td></tr>
-<tr><td id=case-963>
+</td><td id=case-963>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Muse 두 쌍 비교][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
 
-</td><td id=case-964>
+</td></tr>
+<tr><td id=case-964>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[카드 구도 비교][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
 
@@ -6884,12 +6880,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[극장 계단 인물 비교][g]<br>[@nansolooo](usecases/nb3-965.md)
 
-</td></tr>
-<tr><td id=case-825>
+</td><td id=case-825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[좌표와 역사 연상][g]<br>[@albertocardenas](usecases/nb3-825.md)
 
-</td><td id=case-814>
+</td></tr>
+<tr><td id=case-814>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[붉은 다리 편집 실패][g]<br>[@RayFernando1337](usecases/nb3-814.md)
 
@@ -6897,12 +6893,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[동일 프롬프트 비교][g]<br>[@linusscales](usecases/nb3-812.md)
 
-</td></tr>
-<tr><td id=case-810>
+</td><td id=case-810>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[흐름도 레이아웃 4종][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
 
-</td><td id=case-805>
+</td></tr>
+<tr><td id=case-805>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[애니메이션 11차 수정][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
 
@@ -6910,12 +6906,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[슈퍼카 재해석][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
 
-</td></tr>
-<tr><td id=case-797>
+</td><td id=case-797>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[눈썹 일관성][g]<br>[@kimmonismus](usecases/nb3-797.md)
 
-</td><td id=case-792>
+</td></tr>
+<tr><td id=case-792>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[스팽글 의상 비교][g]<br>[@asheem01](usecases/nb3-792.md)
 
@@ -6923,12 +6919,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[한자 26자 검증][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
 
-</td></tr>
-<tr><td id=case-781>
+</td><td id=case-781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[인물 사진 10회 비교][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
 
-</td><td id=case-753>
+</td></tr>
+<tr><td id=case-753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[세 모델 사진 비교][g]<br>[@MrDasCreates](usecases/nb3-753.md)
 
@@ -6936,12 +6932,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[이미지 테스트 7종][g]<br>[@aibiceps](usecases/nb3-737.md)
 
-</td></tr>
-<tr><td id=case-735>
+</td><td id=case-735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[음표 입력 비교][g]<br>[@itsurboyevan](usecases/nb3-735.md)
 
-</td><td id=case-734>
+</td></tr>
+<tr><td id=case-734>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[편집 외 영역 유지][g]<br>[@MayorKingAI](usecases/nb3-734.md)
 
@@ -6949,12 +6945,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[여행 포스터 비교][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
 
-</td></tr>
-<tr><td id=case-721>
+</td><td id=case-721>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[가사 영상 비교][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
 
-</td><td id=case-682>
+</td></tr>
+<tr><td id=case-682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[조명이 크게 달라져도 얼굴 디테일이 유지되는지 테스트하기][g]<br>[@Dlife2026](usecases/682.md)
 
@@ -6962,12 +6958,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[동일한 프롬프트 5개로 두 모델 비교하기][g]<br>[@chatx&#95;ai](usecases/679.md)
 
-</td></tr>
-<tr><td id=case-678>
+</td><td id=case-678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[촬영 스튜디오 장면의 연속 편집 8회 비교하기][g]<br>[@HBCoop&#95;](usecases/678.md)
 
-</td><td id=case-654>
+</td></tr>
+<tr><td id=case-654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[스토리보드 컷 사이의 캐릭터 일관성 비교하기][g]<br>[@keitaro&#95;aigc](usecases/654.md)
 
@@ -6975,12 +6971,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[같은 캐릭터로 만든 팬 트레이딩 카드 비교하기][g]<br>[@PochikoAIWorks](usecases/652.md)
 
-</td></tr>
-<tr><td id=case-633>
+</td><td id=case-633>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[어려운 이미지 생성 과제 24개 테스트하기][g]<br>[@padawanjoy](usecases/633.md)
 
-</td><td id=case-613>
+</td></tr>
+<tr><td id=case-613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[반사 제거가 섬세한 레이스에 미치는 영향 테스트하기][g]<br>[@tankaru](usecases/613.md)
 
@@ -6988,12 +6984,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[Nano Banana 모델 3종 블라인드 테스트하기][g]<br>[@JonMacBiz](usecases/612.md)
 
-</td></tr>
-<tr><td id=case-611>
+</td><td id=case-611>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[동일한 프롬프트로 이미지 모델 4종 비교하기][g]<br>[@architectburak](usecases/611.md)
 
-</td><td id=case-610>
+</td></tr>
+<tr><td id=case-610>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[실사 표현과 편집 성능으로 모델 4종 비교하기][g]<br>[@genel&#95;ai](usecases/610.md)
 
@@ -7001,12 +6997,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[라멘 장면 애니메이션으로 모델 2종 비교하기][g]<br>[@HitPawJapan](usecases/609.md)
 
-</td></tr>
-<tr><td id=case-608>
+</td><td id=case-608>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[선택 영역 색상 변경과 레이어 분리 비교하기][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
 
-</td><td id=case-607>
+</td></tr>
+<tr><td id=case-607>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[글자를 유지하면서 특정 부분만 편집하는 기능 테스트하기][g]<br>[@tetumemo](usecases/607.md)
 
@@ -7014,12 +7010,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Nano Banana 3와 Pro를 2K에서 비교하기][g]<br>[@kreavo&#95;ai](usecases/606.md)
 
-</td></tr>
-<tr><td id=case-605>
+</td><td id=case-605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[실제 제작 브리프로 이미지 모델 테스트하기][g]<br>[@vanchYe](usecases/605.md)
 
-</td><td id=case-604>
+</td></tr>
+<tr><td id=case-604>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[단일 레이어 포스터로 레이어 추출 방식 비교하기][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
 
@@ -7027,12 +7023,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[이미지 모델 3종의 2K 생성 시간 측정하기][g]<br>[@PixelDojoAI](usecases/577.md)
 
-</td></tr>
-<tr><td id=case-576>
+</td><td id=case-576>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[클라우드와 로컬 레이어 추출 비교하기][g]<br>[@kawasaki&#95;aic](usecases/576.md)
 
-</td><td id=case-575>
+</td></tr>
+<tr><td id=case-575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[랜딩 페이지 히어로 제작으로 모델 3종 비교하기][g]<br>[@MengTo](usecases/575.md)
 
@@ -7040,12 +7036,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[중국어 디자인 과제로 모델 3종 비교하기][g]<br>[@lionman888888](usecases/574.md)
 
-</td></tr>
-<tr><td id=case-573>
+</td><td id=case-573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[이미지 프롬프트 15개로 모델 3종 비교하기][g]<br>[@alin&#95;zone](usecases/573.md)
 
-</td><td id=case-572>
+</td></tr>
+<tr><td id=case-572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[까다로운 누끼 작업 12개로 SAM 3와 비교하기][g]<br>[@LearnOpenCV](usecases/572.md)
 
@@ -7053,12 +7049,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[루빅스 큐브와 거울에 비친 큐브 대조하기][g]<br>[@TimJayas](usecases/478.md)
 
-</td></tr>
-<tr><td id=case-489>
+</td><td id=case-489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[인물 클로즈업에서 인위적인 노이즈와 피부 질감 살펴보기][g]<br>[@levelsio](usecases/489.md)
 
-</td><td id=case-490>
+</td></tr>
+<tr><td id=case-490>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[감자를 소재로 한 같은 과제 여섯 개로 두 모델 비교하기][g]<br>[@argofowl](usecases/490.md)
 
@@ -7066,12 +7062,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[같은 프롬프트로 두 모델이 만든 식당 인물 사진 비교하기][g]<br>[@maxxmalist](usecases/482.md)
 
-</td></tr>
-<tr><td id=case-483>
+</td><td id=case-483>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[두 모델이 그린 인물과 음식의 세부 묘사 비교하기][g]<br>[@bidyut&#95;io](usecases/483.md)
 
-</td><td id=case-458>
+</td></tr>
+<tr><td id=case-458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[두 모델에 ‘cat running’을 입력해 달리는 고양이 비교하기][g]<br>[@R2Cdev&#95;](usecases/458.md)
 
@@ -7079,12 +7075,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[이탈리아 여행의 짧은 지시를 두 모델로 비교][g]<br>[@gabugabu127](usecases/456.md)
 
-</td></tr>
-<tr><td id=case-452>
+</td><td id=case-452>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[전자상거래 상품 이미지의 텍스트 제거와 교체 성능 비교][g]<br>[@Peter05704721](usecases/452.md)
 
-</td><td id=case-447>
+</td></tr>
+<tr><td id=case-447>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[폴더블폰을 쓰는 시장 상인을 사실적으로 묘사][g]<br>[@Kom&#95;ccc](usecases/447.md)
 
@@ -7092,12 +7088,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[길거리 시장 이미지의 두 모델 결과 비교][g]<br>[@Wangsj111924](usecases/445.md)
 
-</td></tr>
-<tr><td id=case-443>
+</td><td id=case-443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Nano Banana Pro와 Nano Banana 3 비교][g]<br>[@AHSEUVOU15](usecases/443.md)
 
-</td><td id=case-440>
+</td></tr>
+<tr><td id=case-440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Grok Imagine과 Nano Banana 3의 첫 생성 결과 비교][g]<br>[@brianisupercool](usecases/440.md)
 
@@ -7105,12 +7101,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[네 모델의 로앵글 구도 준수 비교][g]<br>[@PICARIN3739](usecases/439.md)
 
-</td></tr>
-<tr><td id=case-434>
+</td><td id=case-434>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[같은 프롬프트에서 세 모델의 생성 결과 비교][g]<br>[@BeyondVector](usecases/434.md)
 
-</td><td id=case-432>
+</td></tr>
+<tr><td id=case-432>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Nano Banana 3와 GPT 생성 결과 나란히 비교][g]<br>[@aronhouyu](usecases/432.md)
 
@@ -7118,12 +7114,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[기사 표지 이미지의 참고 일관성 비교][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
 
-</td></tr>
-<tr><td id=case-426>
+</td><td id=case-426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[이미지 모델 두 종의 프롬프트 충실도와 스타일 비교][g]<br>[@Gal&#95;Zajc](usecases/426.md)
 
-</td><td id=case-425>
+</td></tr>
+<tr><td id=case-425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[이미지 7개 과제로 Nano Banana와 GPT 비교][g]<br>[@masahirochaen](usecases/425.md)
 
@@ -7131,12 +7127,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[세 모델의 야외 패션 사진 비교][g]<br>[@wheelchair&#95;jap](usecases/415.md)
 
-</td></tr>
-<tr><td id=case-413>
+</td><td id=case-413>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Midjourney 9와 Nano Banana 3의 영화풍 이미지 비교][g]<br>[@trbdrk](usecases/413.md)
 
-</td><td id=case-409>
+</td></tr>
+<tr><td id=case-409>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[햄 샌드위치와 커피 이미지 생성 결과 비교][g]<br>[@n7wb1l](usecases/409.md)
 
@@ -7144,12 +7140,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Flow 이용과 내보내기 한계 기록][g]<br>[@yabaishimarisu](usecases/407.md)
 
-</td></tr>
-<tr><td id=case-404>
+</td><td id=case-404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[20명 배치와 투명 배경의 한계 실험][g]<br>[@tatsumoto2222](usecases/404.md)
 
-</td><td id=case-392>
+</td></tr>
+<tr><td id=case-392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[게임 리소스와 부분 편집 실험 9종][g]<br>[@qianshuixia2026](usecases/392.md)
 
@@ -7157,12 +7153,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Nano Banana 3와 GPT로 자연스러운 인물 스냅 비교][g]<br>[@AdventureGenAI](usecases/389.md)
 
-</td></tr>
-<tr><td id=case-379>
+</td><td id=case-379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[같은 프롬프트에서 사용자 지정 스타일 적용 전후 비교][g]<br>[@ImageGardener](usecases/379.md)
 
-</td><td id=case-377>
+</td></tr>
+<tr><td id=case-377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[같은 프롬프트로 타투 이미지 생성 모델 선택][g]<br>[@cesswhite&#95;](usecases/377.md)
 
@@ -7170,12 +7166,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[2K 3D 전차 아이콘 네 가지 비교][g]<br>[@ahmetmertugrul](usecases/373.md)
 
-</td></tr>
-<tr><td id=case-372>
+</td><td id=case-372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[철도 이야기 썸네일을 네 모델로 비교][g]<br>[@AutoIntelliMode](usecases/372.md)
 
-</td><td id=case-368>
+</td></tr>
+<tr><td id=case-368>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[가샤도쿠로 소녀 표현을 네 모델로 비교][g]<br>[@hone&#95;sns](usecases/368.md)
 
@@ -7183,12 +7179,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[일본어 전단 문구와 할인율 수정 비교][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
 
-</td></tr>
-<tr><td id=case-355>
+</td><td id=case-355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Midjourney V9와 Nano Banana 3 비교][g]<br>[@ItsCuthulhu](usecases/355.md)
 
-</td><td id=case-346>
+</td></tr>
+<tr><td id=case-346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[부분 편집 5회 후 색상 보존 비교][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
 
@@ -7196,12 +7192,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[소송 상황 설명 이미지를 Nano Banana 2와 3로 비교][g]<br>[@pdavisjones](usecases/343.md)
 
-</td></tr>
-<tr><td id=case-342>
+</td><td id=case-342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Artificial Analysis에서 Nano Banana 3 순위 비교][g]<br>[@ArtificialAnlys](usecases/342.md)
 
-</td><td id=case-336>
+</td></tr>
+<tr><td id=case-336>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[머리카락 투명 배경과 그린스크린 비교][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
 
@@ -7209,12 +7205,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[편집 요청 26개를 연속 입력해 모델 비교][g]<br>[@altryne](usecases/320.md)
 
-</td></tr>
-<tr><td id=case-317>
+</td><td id=case-317>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[같은 지시로 두 모델의 첫 인물 사진 비교][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
 
-</td><td id=case-314>
+</td></tr>
+<tr><td id=case-314>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[GPT Image·Nano Banana·Qwen 비교][g]<br>[@Earth&#95;1729](usecases/314.md)
 
@@ -7222,12 +7218,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Nano Banana 3와 GPT의 동일 프롬프트 결과 비교][g]<br>[@hijustsilvia](usecases/305.md)
 
-</td></tr>
-<tr><td id=case-303>
+</td><td id=case-303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[겹친 캐릭터 레이어 분리 비교][g]<br>[@xhannimx](usecases/303.md)
 
-</td><td id=case-291>
+</td></tr>
+<tr><td id=case-291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[같은 지시로 리우의 명소를 그려 ChatGPT와 Nano Banana 3 비교][g]<br>[@kairogen&#95;ai](usecases/291.md)
 
@@ -7235,12 +7231,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[GPT 2.5와 Nano Banana 3의 이미지 비율 비교][g]<br>[@guidolac](usecases/289.md)
 
-</td></tr>
-<tr><td id=case-286>
+</td><td id=case-286>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[네온 조명의 레트로 애니메이션 갑옷 인물화 비교][g]<br>[@jeff&#95;brito](usecases/286.md)
 
-</td><td id=case-285>
+</td></tr>
+<tr><td id=case-285>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[향수 장면의 물체 교체와 레이어 분리 비교][g]<br>[@Whiskyxmph](usecases/285.md)
 
@@ -7248,12 +7244,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[Wan과 Nano Banana 3를 같은 프롬프트로 비교][g]<br>[@BigAbdulWeb3](usecases/276.md)
 
-</td></tr>
-<tr><td id=case-260>
+</td><td id=case-260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[이전 Midjourney 이미지를 실사풍 사진으로 변환][g]<br>[@wartech&#95;ari](usecases/260.md)
 
-</td><td id=case-258>
+</td></tr>
+<tr><td id=case-258>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[Sunburst와 Nano Banana 3의 동일 지시 결과 비교][g]<br>[@cryptowithORO](usecases/258.md)
 
@@ -7261,12 +7257,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[비교 슬라이더로 테스트 42건 살펴보기][g]<br>[@&#95;halshin](usecases/256.md)
 
-</td></tr>
-<tr><td id=case-254>
+</td><td id=case-254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[사진 과제 두 가지로 이미지 모델 네 종 비교][g]<br>[@kalamimi27](usecases/254.md)
 
-</td><td id=case-253>
+</td></tr>
+<tr><td id=case-253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[Gemini와 ChatGPT를 같은 프롬프트로 비교][g]<br>[@redataoualdzn](usecases/253.md)
 
@@ -7274,12 +7270,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[두 모델의 손동작·손목시계·거울 반사 표현 검증][g]<br>[@Solivagant7777](usecases/249.md)
 
-</td></tr>
-<tr><td id=case-246>
+</td><td id=case-246>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[숨은 단어 스테레오그램 테스트][g]<br>[@UFO2002616](usecases/246.md)
 
-</td><td id=case-241>
+</td></tr>
+<tr><td id=case-241>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[기존 프롬프트를 Nano Banana 3에서 다시 실행][g]<br>[@alicehan&#95;ai](usecases/241.md)
 
@@ -7287,12 +7283,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[맥도날드 소재 이미지를 두 모델로 비교][g]<br>[@ciaoalfi](usecases/239.md)
 
-</td></tr>
-<tr><td id=case-238>
+</td><td id=case-238>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Krea의 이미지 생성 경로 세 가지 비교][g]<br>[@WolfRiccardo](usecases/238.md)
 
-</td><td id=case-236>
+</td></tr>
+<tr><td id=case-236>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Nano Banana 3·2·Pro 비교][g]<br>[@heybrettbell](usecases/236.md)
 
@@ -7300,12 +7296,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[실용적인 이미지 작업 흐름 5종 비교][g]<br>[@figmaweave](usecases/233.md)
 
-</td></tr>
-<tr><td id=case-231>
+</td><td id=case-231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[같은 프롬프트로 이미지 모델 7종 비교][g]<br>[@TheOatmilkFan](usecases/231.md)
 
-</td><td id=case-225>
+</td></tr>
+<tr><td id=case-225>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[Flow에서 Nano Banana 세 모델 비교][g]<br>[@sion41754400](usecases/225.md)
 
@@ -7313,12 +7309,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[겨울 카페 인물 사진의 조명 비교][g]<br>[@liyue&#95;ai](usecases/219.md)
 
-</td></tr>
-<tr><td id=case-213>
+</td><td id=case-213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[부분 편집 후 배경 보존 비교][g]<br>[@softreviewed](usecases/213.md)
 
-</td><td id=case-212>
+</td></tr>
+<tr><td id=case-212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[LINE 스티커 제작을 세 모델로 비교][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
 
@@ -7326,12 +7322,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Nano Banana 3와 GPT의 상품 이미지 비교][g]<br>[@rrmdp](usecases/210.md)
 
-</td></tr>
-<tr><td id=case-12>
+</td><td id=case-12>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[인물 프롬프트 하나로 모델 6종 비교][g]<br>[@xulijian1994](usecases/12.md)
 
-</td><td id=case-13>
+</td></tr>
+<tr><td id=case-13>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[2000년 전후의 하교 풍경 생성][g]<br>[@wanxubo](usecases/13.md)
 
@@ -7339,12 +7335,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[시각적 장면 9가지로 모델 2종 비교][g]<br>[@ZondarkAI](usecases/14.md)
 
-</td></tr>
-<tr><td id=case-15>
+</td><td id=case-15>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[게시자가 밝힌 장당 비용으로 황혼 인물 사진 비교][g]<br>[@simonecanciello](usecases/15.md)
 
-</td><td id=case-16>
+</td></tr>
+<tr><td id=case-16>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[게임방 인물 사진을 두 버전에서 비교][g]<br>[@Just&#95;sharon7](usecases/16.md)
 
@@ -7352,12 +7348,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]<br>[@DavidRunsAds](usecases/17.md)
 
-</td></tr>
-<tr><td id=case-18>
+</td><td id=case-18>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[생성한 Minecraft풍 스크린샷의 세부 묘사 검사][g]<br>[@Angaisb&#95;](usecases/18.md)
 
-</td><td id=case-19>
+</td></tr>
+<tr><td id=case-19>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[튀르키예 커피 잔 7개의 개수와 위치 확인][g]<br>[@ozansihay](usecases/19.md)
 
@@ -7365,12 +7361,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[동일한 인물 참조 이미지로 모델 4종 비교][g]<br>[@ozansihay](usecases/20.md)
 
-</td></tr>
-<tr><td id=case-21>
+</td><td id=case-21>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[잔 두 개를 든 채 세 번째 잔에 따르는 손 검사][g]<br>[@ozansihay](usecases/21.md)
 
-</td><td id=case-22>
+</td></tr>
+<tr><td id=case-22>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[시계 장인 장면을 21가지 기준으로 비교][g]<br>[@Inmerson](usecases/22.md)
 
@@ -7378,12 +7374,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[공원 벤치의 일상 사진 비교][g]<br>[@sulfursz](usecases/26.md)
 
-</td></tr>
-<tr><td id=case-27>
+</td><td id=case-27>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[스켈레톤 시계 매크로 이미지 비교][g]<br>[@maxxmalist](usecases/27.md)
 
-</td><td id=case-28>
+</td></tr>
+<tr><td id=case-28>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[야간 뒷좌석 셀카 비교][g]<br>[@Octoberry](usecases/28.md)
 
@@ -7391,12 +7387,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[야간 식당 인물 사진 비교][g]<br>[@katedeyneka](usecases/29.md)
 
-</td></tr>
-<tr><td id=case-32>
+</td><td id=case-32>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[실내 셀카 프롬프트 결과 비교][g]<br>[@Bhavani&#95;00007](usecases/32.md)
 
-</td><td id=case-33>
+</td></tr>
+<tr><td id=case-33>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[회중시계 속 미니어처 도시 비교][g]<br>[@RezAIT00](usecases/33.md)
 
@@ -7404,12 +7400,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[1970년대풍 인물 사진에서 캐릭터 정체성 유지][g]<br>[@SahilPanhotra](usecases/34.md)
 
-</td></tr>
-<tr><td id=case-137>
+</td><td id=case-137>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[루빅스 큐브의 거울 반사 확인][g]<br>[@AcerFur](usecases/137.md)
 
-</td><td id=case-138>
+</td></tr>
+<tr><td id=case-138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[두 이미지 모델로 같은 미로 풀기][g]<br>[@ishuagra02](usecases/138.md)
 
@@ -7417,12 +7413,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[두 이미지 모델의 인물 사진 디테일 비교][g]<br>[@masahirochaen](usecases/139.md)
 
-</td></tr>
-<tr><td id=case-141>
+</td><td id=case-141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[반복 편집 결과를 GPT Image Sunburst와 비교][g]<br>[@relferreira](usecases/141.md)
 
-</td><td id=case-143>
+</td></tr>
+<tr><td id=case-143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[SDXL 참조 이미지로 화풍 유지 여부 테스트][g]<br>[@funifuni365](usecases/143.md)
 
@@ -7430,12 +7426,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[모델 2종에 동일한 캐릭터 시트와 지시 제공][g]<br>[@dokken92047824](usecases/144.md)
 
-</td></tr>
-<tr><td id=case-145>
+</td><td id=case-145>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[Nano Banana 두 버전과 Grok 비교][g]<br>[@rhedak1](usecases/145.md)
 
-</td><td id=case-146>
+</td></tr>
+<tr><td id=case-146>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Nano Banana 2 Lite·2.1·3의 동일 일러스트 결과 비교][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
 
@@ -7443,12 +7439,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Nano Banana 세 버전의 화풍 일치도 비교][g]<br>[@barz076](usecases/147.md)
 
-</td></tr>
-<tr><td id=case-148>
+</td><td id=case-148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[1세대와 3세대에 같은 프롬프트 적용][g]<br>[@ObsceneSelene](usecases/148.md)
 
-</td><td id=case-150>
+</td></tr>
+<tr><td id=case-150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[어려운 프롬프트 5개로 이미지 모델 비교][g]<br>[@leploutos](usecases/150.md)
 
@@ -7456,12 +7452,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[4K·고추론 설정에서 이미지 모델 2종 비교][g]<br>[@notjazii](usecases/151.md)
 
-</td></tr>
-<tr><td id=case-152>
+</td><td id=case-152>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[프롬프트 100개로 이미지 모델 비교 보기][g]<br>[@devdivygoyal](usecases/152.md)
 
-</td><td id=case-154>
+</td></tr>
+<tr><td id=case-154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[두 이미지 모델에 공통 프롬프트 적용][g]<br>[@jasonugc](usecases/154.md)
 
@@ -7469,12 +7465,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[사실적인 생성 결과와 부분 편집 비교][g]<br>[@xiangning0](usecases/155.md)
 
-</td></tr>
-<tr><td id=case-156>
+</td><td id=case-156>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[버전별 질감 표현 비교][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
 
-</td><td id=case-157>
+</td></tr>
+<tr><td id=case-157>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[같은 프롬프트로 만든 이미지 두 장 검사][g]<br>[@sab8a](usecases/157.md)
 
@@ -7482,12 +7478,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[공통 프롬프트의 시각적 해석 비교][g]<br>[@gingerpreneur1](usecases/158.md)
 
-</td></tr>
-<tr><td id=case-159>
+</td><td id=case-159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[동물세포 라벨과 공간 추론 테스트][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
 
-</td><td id=case-160>
+</td></tr>
+<tr><td id=case-160>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[사실감과 색조 차이 비교][g]<br>[@Octoberry](usecases/160.md)
 
@@ -7495,12 +7491,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[두 모델의 이미지 사실감 검사][g]<br>[@NovaXCode](usecases/161.md)
 
-</td></tr>
-<tr><td id=case-162>
+</td><td id=case-162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[이스탄불 장면에서 개수 세기와 튀르키예어 표기 테스트][g]<br>[@hakki&#95;alkan](usecases/162.md)
 
-</td><td id=case-164>
+</td></tr>
+<tr><td id=case-164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[사실적 표현에 대한 선호도 비교][g]<br>[@ash&#95;twtz](usecases/164.md)
 
@@ -7508,12 +7504,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[새 결과와 이전 2.1 이미지 나란히 비교][g]<br>[@daveeyyy&#95;](usecases/165.md)
 
-</td></tr>
-<tr><td id=case-166>
+</td><td id=case-166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[동일한 프롬프트에서 화풍 선택 비교][g]<br>[@LuminaBench](usecases/166.md)
 
-</td><td id=case-167>
+</td></tr>
+<tr><td id=case-167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[작성자의 모델 표기를 포함해 4K 결과 두 장 비교][g]<br>[@Angaisb&#95;](usecases/167.md)
 
@@ -7521,12 +7517,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[8K 업스케일 결과를 GPT Image Sunburst와 비교][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
 
-</td></tr>
-<tr><td id=case-798>
+</td><td id=case-798>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Gemini 스타일 4종][g]<br>[@sheriff377](usecases/nb3-798.md)
 
-</td><td id=case-648>
+</td></tr>
+<tr><td id=case-648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[플립 시계 디자인에 저장한 스타일 테스트하기][g]<br>[@yvchengshanren](usecases/648.md)
 
@@ -7534,12 +7530,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[사전 체험에서 여러 주제의 이미지 생성하기][g]<br>[@IamEmily2050](usecases/486.md)
 
-</td></tr>
-<tr><td id=case-455>
+</td><td id=case-455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[열린 한 문장으로 바나나 파르페 생성][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
 
-</td><td id=case-446>
+</td></tr>
+<tr><td id=case-446>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[한 지시로 여러 랜덤 이미지를 생성][g]<br>[@Suzukiphill](usecases/446.md)
 
@@ -7547,12 +7543,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[양배추밭의 자연스러운 다양성 표현][g]<br>[@ky0314](usecases/444.md)
 
-</td></tr>
-<tr><td id=case-292>
+</td><td id=case-292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[편집 가능한 캔버스 하나에 장면 여섯 가지 구성][g]<br>[@FuzzbucketAI](usecases/292.md)
 
-</td><td id=case-180>
+</td></tr>
+<tr><td id=case-180>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[생성된 웹 디자인에 대한 비평][g]<br>[@AdamHoltererer](usecases/180.md)
 
@@ -7560,12 +7556,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[세 가지 스타일의 샘플 생성][g]<br>[@orcdev](usecases/132.md)
 
-</td></tr>
-<tr><td id=case-131>
+</td><td id=case-131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Magnific에서 만든 8K 예시 검사][g]<br>[@jerrod&#95;lew](usecases/131.md)
 
-</td><td id=case-86>
+</td></tr>
+<tr><td id=case-86>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[일본어 글자·일러스트·참조 화풍 테스트][g]<br>[@studio&#95;yebisu](usecases/86.md)
 
@@ -7573,12 +7569,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[마스킹·레이어·SVG·업스케일링 살펴보기][g]<br>[@rpnickson](usecases/85.md)
 
-</td></tr>
-<tr><td id=case-82>
+</td><td id=case-82>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[문서에 나온 생성·편집·내보내기 과정 살펴보기][g]<br>[@crlaze](usecases/82.md)
 
-</td><td id=case-76>
+</td></tr>
+<tr><td id=case-76>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[일상적인 이미지 생성 과제 테스트][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
 
@@ -7586,16 +7582,16 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[사실감·스타일 전환·유머 테스트][g]<br>[@chetaslua](usecases/36.md)
 
-</td></tr>
-<tr><td id=case-24>
+</td><td id=case-24>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Picsart 대장간 데모의 프롬프트 5개 따라 하기][g]<br>[@Picsart](usecases/24.md)
 
-</td><td id=case-10>
+</td></tr>
+<tr><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[금융 애널리스트 화면 모의 생성][g]<br>[@venturetwins](usecases/10.md)
 
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
@@ -7603,7 +7599,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 <details>
 <summary>✍️ 원문 프롬프트가 있는 사례 (294)</summary>
 
-[1665](usecases/nb3-1665.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1652](usecases/nb3-1652.md) [1651](usecases/nb3-1651.md) [1647](usecases/nb3-1647.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1640](usecases/nb3-1640.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -7677,13 +7673,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 **Nano Banana 3의 실제 작업 흐름과 공개된 원문 프롬프트를 살펴보세요.**
 
-[Nano Banana 3 갤러리](#nano-banana-3-gallery) (1651) · [Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
+[Nano Banana 3 갤러리](#nano-banana-3-gallery) (1650) · [Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 새 소식
 
-- **December 19, 2026:** Nano Banana 3 갤러리에 사례 115개를 추가했습니다. 이 중 26개는 원문 프롬프트를 포함합니다.
+- **December 19, 2026:** Nano Banana 3 갤러리에 사례 114개를 추가했습니다. 이 중 26개는 원문 프롬프트를 포함합니다.
 - **December 18, 2026:** Nano Banana 3 갤러리에 사례 129개를 추가했습니다. 이 중 34개는 원문 프롬프트를 포함합니다.
 - **December 17, 2026:** Nano Banana 3 갤러리에 사례 97개를 추가했습니다. 이 중 21개는 원문 프롬프트를 포함합니다.
 - **December 16, 2026:** Nano Banana 3 갤러리에 사례 118개를 추가했습니다. 이 중 30개는 원문 프롬프트를 포함합니다.

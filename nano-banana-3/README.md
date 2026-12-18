@@ -50,7 +50,7 @@
   - [Layer Separation](#layers) (50)
   - [Editable SVG](#svg) (15)
   - [Local & Multi-turn Editing](#editing) (63)
-- [🧪 Comparisons & Limitations](#comparisons) (287)
+- [🧪 Comparisons & Limitations](#comparisons) (286)
 - [✍️ Cases with original prompts](#prompts) (294)
 - [🍌 Introduction](#intro)
 - [📊 Overview](#overview)
@@ -1512,9 +1512,9 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[Gunner and Nian battle assets][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
 
-</td><td id=case-1650 width=33%>
+</td><td id=case-1649 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[A pirate ship turnaround][g]<br>[@realBreezyBee](usecases/nb3-1650.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[A pirate ship turnaround][g]<br>[@realBreezyBee](usecases/nb3-1649.md)
 
 </td></tr>
 <tr><td id=case-1433>
@@ -2345,13 +2345,13 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[Twelve chess pieces][g]<br>[@SpenserFX](usecases/nb3-1632.md)
 
-</td><td id=case-1639>
+</td><td id=case-1638>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[Depth behind a dance][g]<br>[@UFO2002616](usecases/nb3-1639.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[Depth behind a dance][g]<br>[@UFO2002616](usecases/nb3-1638.md)
 
-</td><td id=case-1643>
+</td><td id=case-1642>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[Pudong Airport in 3D][g]<br>[@andrewsun74](usecases/nb3-1643.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[Pudong Airport in 3D][g]<br>[@andrewsun74](usecases/nb3-1642.md)
 
 </td></tr>
 <tr><td id=case-1463>
@@ -2894,9 +2894,9 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[One bottle in four ads][g]<br>[@socialwithaayan](usecases/nb3-1605.md)
 
-</td><td id=case-1658 width=33%>
+</td><td id=case-1657 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[From clutter to an ad][g]<br>[@SaulPuican](usecases/nb3-1658.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[From clutter to an ad][g]<br>[@SaulPuican](usecases/nb3-1657.md)
 
 </td><td id=case-1488 width=33%>
 
@@ -3071,9 +3071,9 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Posters & Graphic Design
 
 <table><tbody valign=top>
-<tr><td id=case-1648 width=33%>
+<tr><td id=case-1647 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid typography][g]<br>[@DamienService](usecases/nb3-1648.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aid typography][g]<br>[@DamienService](usecases/nb3-1647.md)
 
 </td><td id=case-1446 width=33%>
 
@@ -3269,9 +3269,9 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### 2.5D Posters & Cards
 
 <table><tbody valign=top>
-<tr><td id=case-1642 width=33%>
+<tr><td id=case-1641 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[A robot breaks the frame][g]<br>[@FiniYang](usecases/nb3-1642.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[A robot breaks the frame][g]<br>[@FiniYang](usecases/nb3-1641.md)
 
 </td><td id=case-1441 width=33%>
 
@@ -3479,18 +3479,18 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[Tiny character drift][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1626.md)
 
-</td><td id=case-1646>
+</td><td id=case-1645>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[Gold on cracked plaster][g]<br>[@churvikv](usecases/nb3-1646.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[Gold on cracked plaster][g]<br>[@churvikv](usecases/nb3-1645.md)
 
 </td></tr>
-<tr><td id=case-1653>
+<tr><td id=case-1652>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[Cryogenic drone][g]<br>[@RockGrokAI](usecases/nb3-1653.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[Cryogenic drone][g]<br>[@RockGrokAI](usecases/nb3-1652.md)
 
-</td><td id=case-1657>
+</td><td id=case-1656>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[Yuki’s color reference][g]<br>[@0xMrWzrd](usecases/nb3-1657.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[Yuki’s color reference][g]<br>[@0xMrWzrd](usecases/nb3-1656.md)
 
 </td><td id=case-1442>
 
@@ -3899,17 +3899,17 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[A 45-degree lean][g]<br>[@pictsbyai](usecases/nb3-1630.md)
 
 </td></tr>
-<tr><td id=case-1645>
+<tr><td id=case-1644>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[Portrait by a slatted wall][g]<br>[@iamsoulAI](usecases/nb3-1645.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[Portrait by a slatted wall][g]<br>[@iamsoulAI](usecases/nb3-1644.md)
+
+</td><td id=case-1650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[Pink gaming headset][g]<br>[@Just&#95;sharon7](usecases/nb3-1650.md)
 
 </td><td id=case-1651>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[Pink gaming headset][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
-
-</td><td id=case-1652>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[Seated beach pose][g]<br>[@Just&#95;sharon7](usecases/nb3-1652.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[Seated beach pose][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
 
 </td></tr>
 <tr><td id=case-1505>
@@ -4374,26 +4374,26 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[A first short in Flow][g]<br>[@UserJourneys](usecases/nb3-1621.md)
 
+</td><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[Four shots from stills][g]<br>[@trezalabs](usecases/nb3-1633.md)
+
 </td><td id=case-1634>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[Four shots from stills][g]<br>[@trezalabs](usecases/nb3-1634.md)
-
-</td><td id=case-1635>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[A pizza box that stays flat][g]<br>[@denart&#95;ai](usecases/nb3-1635.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[A pizza box that stays flat][g]<br>[@denart&#95;ai](usecases/nb3-1634.md)
 
 </td></tr>
-<tr><td id=case-1649>
+<tr><td id=case-1648>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III opening comparison][g]<br>[@Alex&#95;TCTR](usecases/nb3-1649.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III opening comparison][g]<br>[@Alex&#95;TCTR](usecases/nb3-1648.md)
+
+</td><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[The Sphinx walks away][g]<br>[@blackbear&#95;room](usecases/nb3-1654.md)
 
 </td><td id=case-1655>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[The Sphinx walks away][g]<br>[@blackbear&#95;room](usecases/nb3-1655.md)
-
-</td><td id=case-1656>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[A discarded rabbit][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1656.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[A discarded rabbit][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1655.md)
 
 </td></tr>
 <tr><td id=case-1473>
@@ -5996,22 +5996,22 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[Two photos into one avatar][g]<br>[@RoiAzari](usecases/nb3-1620.md)
 
 </td></tr>
-<tr><td id=case-1636>
+<tr><td id=case-1635>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[Identity kept, instruction missed][g]<br>[@Jackdicksonx](usecases/nb3-1636.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[Identity kept, instruction missed][g]<br>[@Jackdicksonx](usecases/nb3-1635.md)
 
-</td><td id=case-1641>
+</td><td id=case-1640>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[Outfit swaps before motion][g]<br>[@husky&#95;&#95;create](usecases/nb3-1641.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[Outfit swaps before motion][g]<br>[@husky&#95;&#95;create](usecases/nb3-1640.md)
 
-</td><td id=case-1644>
+</td><td id=case-1643>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[Face replacement in a still][g]<br>[@KsunnyWazowski](usecases/nb3-1644.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[Face replacement in a still][g]<br>[@KsunnyWazowski](usecases/nb3-1643.md)
 
 </td></tr>
-<tr><td id=case-1654>
+<tr><td id=case-1653>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[Beach sketch to photograph][g]<br>[@Felix&#95;sgll](usecases/nb3-1654.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[Beach sketch to photograph][g]<br>[@Felix&#95;sgll](usecases/nb3-1653.md)
 
 </td><td id=case-1484>
 
@@ -6306,59 +6306,55 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[Shiba and cat shrine duo][g]<br>[@okagedog7](usecases/nb3-1629.md)
 
-</td><td id=case-1633>
+</td><td id=case-1636>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717ca9fa3c.jpg width=276>][g]<br>[A street in winter at night][g]<br>[@24recommend](usecases/nb3-1633.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[Fuse bead patterns][g]<br>[@Waver22Happy](usecases/nb3-1636.md)
 
 </td><td id=case-1637>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[Fuse bead patterns][g]<br>[@Waver22Happy](usecases/nb3-1637.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[Rings and reflections][g]<br>[@Sprcube](usecases/nb3-1637.md)
 
 </td></tr>
-<tr><td id=case-1638>
+<tr><td id=case-1639>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[Rings and reflections][g]<br>[@Sprcube](usecases/nb3-1638.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[Front-facing suit pose][g]<br>[@asheem01](usecases/nb3-1639.md)
 
-</td><td id=case-1640>
+</td><td id=case-1646>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[Front-facing suit pose][g]<br>[@asheem01](usecases/nb3-1640.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[Four phone portraits][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1646.md)
 
-</td><td id=case-1647>
+</td><td id=case-1658>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[Four phone portraits][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1647.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[Palace dancer][g]<br>[@punkhuri1](usecases/nb3-1658.md)
 
 </td></tr>
 <tr><td id=case-1659>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[Palace dancer][g]<br>[@punkhuri1](usecases/nb3-1659.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[Snowy Christmas street][g]<br>[@punkhuri1](usecases/nb3-1659.md)
 
 </td><td id=case-1660>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[Snowy Christmas street][g]<br>[@punkhuri1](usecases/nb3-1660.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[Portrait in deep shadow][g]<br>[@punkhuri1](usecases/nb3-1660.md)
 
 </td><td id=case-1661>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[Portrait in deep shadow][g]<br>[@punkhuri1](usecases/nb3-1661.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[Rooftop at blue hour][g]<br>[@punkhuri1](usecases/nb3-1661.md)
 
 </td></tr>
 <tr><td id=case-1662>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[Rooftop at blue hour][g]<br>[@punkhuri1](usecases/nb3-1662.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[Ivory linen in sunlight][g]<br>[@punkhuri1](usecases/nb3-1662.md)
 
 </td><td id=case-1663>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[Ivory linen in sunlight][g]<br>[@punkhuri1](usecases/nb3-1663.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[Candlelit Christmas tree][g]<br>[@punkhuri1](usecases/nb3-1663.md)
 
 </td><td id=case-1664>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[Candlelit Christmas tree][g]<br>[@punkhuri1](usecases/nb3-1664.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[Villa stone wall][g]<br>[@punkhuri1](usecases/nb3-1664.md)
 
 </td></tr>
-<tr><td id=case-1665>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[Villa stone wall][g]<br>[@punkhuri1](usecases/nb3-1665.md)
-
-</td><td id=case-1430>
+<tr><td id=case-1430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Four rigs for Zou][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
 
@@ -6366,12 +6362,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[39 tests against 2.1][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
 
-</td></tr>
-<tr><td id=case-1469>
+</td><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[Turntable reveals the back][g]<br>[@Dain0x](usecases/nb3-1469.md)
 
-</td><td id=case-1479>
+</td></tr>
+<tr><td id=case-1479>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[A date and coordinates][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
 
@@ -6379,12 +6375,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[Comic cover vote][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
 
-</td></tr>
-<tr><td id=case-1482>
+</td><td id=case-1482>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[One-sided sunset light][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
 
-</td><td id=case-1483>
+</td></tr>
+<tr><td id=case-1483>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Muse image trial][g]<br>[@ImageGardener](usecases/nb3-1483.md)
 
@@ -6392,12 +6388,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[Matched prompt in Timely][g]<br>[@reallygood83](usecases/nb3-1487.md)
 
-</td></tr>
-<tr><td id=case-1494>
+</td><td id=case-1494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[Two jellyfish treatments][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
 
-</td><td id=case-1500>
+</td></tr>
+<tr><td id=case-1500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[Fine print on bottles][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
 
@@ -6405,12 +6401,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[Restaurant portrait][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
 
-</td></tr>
-<tr><td id=case-1506>
+</td><td id=case-1506>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[Selfie from one JSON prompt][g]<br>[@chrisonss](usecases/nb3-1506.md)
 
-</td><td id=case-1508>
+</td></tr>
+<tr><td id=case-1508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[Cat at a breakfast stall][g]<br>[@zzyran123](usecases/nb3-1508.md)
 
@@ -6418,12 +6414,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[Hazy lens test][g]<br>[@asheem01](usecases/nb3-1513.md)
 
-</td></tr>
-<tr><td id=case-1518>
+</td><td id=case-1518>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[Ballet in a worn room][g]<br>[@asheem01](usecases/nb3-1518.md)
 
-</td><td id=case-1529>
+</td></tr>
+<tr><td id=case-1529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[Street selfie comparison][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
 
@@ -6431,12 +6427,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[Mirror portrait test][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
 
-</td></tr>
-<tr><td id=case-1534>
+</td><td id=case-1534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[Blind film stock test][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
 
-</td><td id=case-1539>
+</td></tr>
+<tr><td id=case-1539>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[Rural walk home][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
 
@@ -6444,12 +6440,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[Rotation instructions][g]<br>[@AetherWu](usecases/nb3-1542.md)
 
-</td></tr>
-<tr><td id=case-1543>
+</td><td id=case-1543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[Ramen sign and prices][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
 
-</td><td id=case-1545>
+</td></tr>
+<tr><td id=case-1545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[Headlines as mascots][g]<br>[@Gdgtify](usecases/nb3-1545.md)
 
@@ -6457,12 +6453,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[Phoenix from text alone][g]<br>[@chinagt1](usecases/nb3-1547.md)
 
-</td></tr>
-<tr><td id=case-1391>
+</td><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[Pickleball brand systems][g]<br>[@avebuilds](usecases/nb3-1391.md)
 
-</td><td id=case-1392>
+</td></tr>
+<tr><td id=case-1392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[Four first takes][g]<br>[@gazspam55](usecases/nb3-1392.md)
 
@@ -6470,12 +6466,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[News caricature test][g]<br>[@Gdgtify](usecases/nb3-1393.md)
 
-</td></tr>
-<tr><td id=case-1394>
+</td><td id=case-1394>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[Five satin portraits][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
 
-</td><td id=case-1395>
+</td></tr>
+<tr><td id=case-1395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[Blind portrait rankings][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
 
@@ -6483,12 +6479,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[Nine architecture edits][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
 
-</td></tr>
-<tr><td id=case-1397>
+</td><td id=case-1397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[Two group scenes][g]<br>[@sushantbnz](usecases/nb3-1397.md)
 
-</td><td id=case-1398>
+</td></tr>
+<tr><td id=case-1398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[Rice bowl animation pair][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
 
@@ -6496,12 +6492,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[Numbers and invented copy][g]<br>[@pensercorp](usecases/nb3-1399.md)
 
-</td></tr>
-<tr><td id=case-1400>
+</td><td id=case-1400>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[Crowded poster pair][g]<br>[@jasonyiji](usecases/nb3-1400.md)
 
-</td><td id=case-1401>
+</td></tr>
+<tr><td id=case-1401>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[Illustrated instructions][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
 
@@ -6509,12 +6505,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[One prompt across generations][g]<br>[@corre1310](usecases/nb3-1402.md)
 
-</td></tr>
-<tr><td id=case-1403>
+</td><td id=case-1403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[Five pixel-art runs][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
 
-</td><td id=case-1404>
+</td></tr>
+<tr><td id=case-1404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[Two kitchen compositions][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
 
@@ -6522,12 +6518,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[Poster to character sheet][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
 
-</td></tr>
-<tr><td id=case-1275>
+</td><td id=case-1275>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[Redrawing an old character][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
 
-</td><td id=case-1289>
+</td></tr>
+<tr><td id=case-1289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[Five swatch diagram][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
 
@@ -6535,12 +6531,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[Birthday poster from a photo][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
 
-</td></tr>
-<tr><td id=case-1291>
+</td><td id=case-1291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[Poster ratio test][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
 
-</td><td id=case-1292>
+</td></tr>
+<tr><td id=case-1292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[Scientist monuments][g]<br>[@Gdgtify](usecases/nb3-1292.md)
 
@@ -6548,12 +6544,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[Edo street grain][g]<br>[@deweytn](usecases/nb3-1293.md)
 
-</td></tr>
-<tr><td id=case-1294>
+</td><td id=case-1294>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[Three realism tests][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
 
-</td><td id=case-1295>
+</td></tr>
+<tr><td id=case-1295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[Change only the cup][g]<br>[@aibiceps](usecases/nb3-1295.md)
 
@@ -6561,12 +6557,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[Christmas cat selfie][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
 
-</td></tr>
-<tr><td id=case-1297>
+</td><td id=case-1297>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[Yellow cheongsam][g]<br>[@tealdog2](usecases/nb3-1297.md)
 
-</td><td id=case-1298>
+</td></tr>
+<tr><td id=case-1298>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[Three Banana versions][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
 
@@ -6574,12 +6570,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[Drama frame comparison][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
 
-</td></tr>
-<tr><td id=case-1300>
+</td><td id=case-1300>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[Cookie brushwork][g]<br>[@blueemi99](usecases/nb3-1300.md)
 
-</td><td id=case-1301>
+</td></tr>
+<tr><td id=case-1301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[Maze wall crossings][g]<br>[@rutinelabo](usecases/nb3-1301.md)
 
@@ -6587,12 +6583,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[Matching photo inputs][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
 
-</td></tr>
-<tr><td id=case-1303>
+</td><td id=case-1303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[Magenta portrait texture][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
 
-</td><td id=case-1304>
+</td></tr>
+<tr><td id=case-1304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[RPG or neon tavern][g]<br>[@WuBistro2](usecases/nb3-1304.md)
 
@@ -6600,12 +6596,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[Tavern toast][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
 
-</td></tr>
-<tr><td id=case-1306>
+</td><td id=case-1306>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[Portrait lighting match][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
 
-</td><td id=case-1307>
+</td></tr>
+<tr><td id=case-1307>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[Cereal campaign variants][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
 
@@ -6613,12 +6609,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[Rainy price signs][g]<br>[@huemix777](usecases/nb3-1162.md)
 
-</td></tr>
-<tr><td id=case-1163>
+</td><td id=case-1163>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[Nine API runs][g]<br>[@eric2000ai](usecases/nb3-1163.md)
 
-</td><td id=case-1164>
+</td></tr>
+<tr><td id=case-1164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[Product label test][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
 
@@ -6626,12 +6622,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[Film haze][g]<br>[@Juntaohello](usecases/nb3-1165.md)
 
-</td></tr>
-<tr><td id=case-1166>
+</td><td id=case-1166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[Vintage holiday card][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
 
-</td><td id=case-1167>
+</td></tr>
+<tr><td id=case-1167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[Five flash portraits][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
 
@@ -6639,12 +6635,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[Six portrait models][g]<br>[@franknolanX](usecases/nb3-1168.md)
 
-</td></tr>
-<tr><td id=case-1169>
+</td><td id=case-1169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[Cat paw test][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
 
-</td><td id=case-1170>
+</td></tr>
+<tr><td id=case-1170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[Shoe shadows][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
 
@@ -6652,12 +6648,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[Unretouched faces][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
 
-</td></tr>
-<tr><td id=case-1172>
+</td><td id=case-1172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[Holiday sweaters][g]<br>[@BandProtocol](usecases/nb3-1172.md)
 
-</td><td id=case-1173>
+</td></tr>
+<tr><td id=case-1173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Recraft comparison][g]<br>[@recraftai](usecases/nb3-1173.md)
 
@@ -6665,12 +6661,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[Layer file inspection][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
 
-</td></tr>
-<tr><td id=case-1179>
+</td><td id=case-1179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[Comic and sticker test][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
 
-</td><td id=case-1181>
+</td></tr>
+<tr><td id=case-1181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[Realism across versions][g]<br>[@Njasi3](usecases/nb3-1181.md)
 
@@ -6678,12 +6674,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[Astra round trip][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
 
-</td></tr>
-<tr><td id=case-1064>
+</td><td id=case-1064>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[Five street portraits][g]<br>[@claire44](usecases/nb3-1064.md)
 
-</td><td id=case-1066>
+</td></tr>
+<tr><td id=case-1066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[Skin tone range][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
 
@@ -6691,12 +6687,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[Face after three edits][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
 
-</td></tr>
-<tr><td id=case-1068>
+</td><td id=case-1068>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[Hair and fabric][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
 
-</td><td id=case-1069>
+</td></tr>
+<tr><td id=case-1069>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[Skin close-up][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
 
@@ -6704,12 +6700,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[Two-color lighting][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
 
-</td></tr>
-<tr><td id=case-1071>
+</td><td id=case-1071>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[Flash and a flying cat][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
 
-</td><td id=case-1072>
+</td></tr>
+<tr><td id=case-1072>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[Gauge restoration][g]<br>[@hamachamps](usecases/nb3-1072.md)
 
@@ -6717,12 +6713,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[Store flash test][g]<br>[@aCRRAV](usecases/nb3-1073.md)
 
-</td></tr>
-<tr><td id=case-1074>
+</td><td id=case-1074>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[Century-old portrait][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
 
-</td><td id=case-1075>
+</td></tr>
+<tr><td id=case-1075>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[Biryani photo edits][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
 
@@ -6730,12 +6726,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[Virtual try-on][g]<br>[@chinagt1](usecases/nb3-1076.md)
 
-</td></tr>
-<tr><td id=case-1077>
+</td><td id=case-1077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Local Ideogram comparison][g]<br>[@debugsenpai](usecases/nb3-1077.md)
 
-</td><td id=case-1082>
+</td></tr>
+<tr><td id=case-1082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[Toy material test][g]<br>[@doodlestein](usecases/nb3-1082.md)
 
@@ -6743,12 +6739,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[Fantasy fashion][g]<br>[@punkhuri1](usecases/nb3-1086.md)
 
-</td></tr>
-<tr><td id=case-1087>
+</td><td id=case-1087>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[Fine-art fashion][g]<br>[@punkhuri1](usecases/nb3-1087.md)
 
-</td><td id=case-1094>
+</td></tr>
+<tr><td id=case-1094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[Stylized poster test][g]<br>[@KinoviAI](usecases/nb3-1094.md)
 
@@ -6756,12 +6752,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[Walking on a wall][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
 
-</td></tr>
-<tr><td id=case-957>
+</td><td id=case-957>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[Street portrait comparison][g]<br>[@harboriis](usecases/nb3-957.md)
 
-</td><td id=case-958>
+</td></tr>
+<tr><td id=case-958>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[PixAI lighting comparison][g]<br>[@Chillcy363725](usecases/nb3-958.md)
 
@@ -6769,12 +6765,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[Portrait texture limits][g]<br>[@yang3izc](usecases/nb3-959.md)
 
-</td></tr>
-<tr><td id=case-960>
+</td><td id=case-960>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[Winter night edit][g]<br>[@24recommend](usecases/nb3-960.md)
 
-</td><td id=case-961>
+</td></tr>
+<tr><td id=case-961>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[GPT Image side by side][g]<br>[@pyzoman1](usecases/nb3-961.md)
 
@@ -6782,12 +6778,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[Midjourney lens comparison][g]<br>[@deweytn](usecases/nb3-962.md)
 
-</td></tr>
-<tr><td id=case-963>
+</td><td id=case-963>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Two pairs against Muse][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
 
-</td><td id=case-964>
+</td></tr>
+<tr><td id=case-964>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[Trading card comparison][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
 
@@ -6795,12 +6791,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[Opera staircase portrait][g]<br>[@nansolooo](usecases/nb3-965.md)
 
-</td></tr>
-<tr><td id=case-825>
+</td><td id=case-825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[History from coordinates][g]<br>[@albertocardenas](usecases/nb3-825.md)
 
-</td><td id=case-814>
+</td></tr>
+<tr><td id=case-814>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[Red bridge repaint failure][g]<br>[@RayFernando1337](usecases/nb3-814.md)
 
@@ -6808,12 +6804,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[Side-by-side image models][g]<br>[@linusscales](usecases/nb3-812.md)
 
-</td></tr>
-<tr><td id=case-810>
+</td><td id=case-810>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[Four workflow layouts][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
 
-</td><td id=case-805>
+</td></tr>
+<tr><td id=case-805>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[Animation after eleven revisions][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
 
@@ -6821,12 +6817,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[Supercar reinterpretations][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
 
-</td></tr>
-<tr><td id=case-797>
+</td><td id=case-797>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[Eyebrow continuity][g]<br>[@kimmonismus](usecases/nb3-797.md)
 
-</td><td id=case-792>
+</td></tr>
+<tr><td id=case-792>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[Two sequin dress portraits][g]<br>[@asheem01](usecases/nb3-792.md)
 
@@ -6834,12 +6830,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[26 Chinese characters][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
 
-</td></tr>
-<tr><td id=case-781>
+</td><td id=case-781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[Ten portrait iterations][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
 
-</td><td id=case-753>
+</td></tr>
+<tr><td id=case-753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[Three photo calendars][g]<br>[@MrDasCreates](usecases/nb3-753.md)
 
@@ -6847,12 +6843,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[Seven image tests][g]<br>[@aibiceps](usecases/nb3-737.md)
 
-</td></tr>
-<tr><td id=case-735>
+</td><td id=case-735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[Three musical inputs][g]<br>[@itsurboyevan](usecases/nb3-735.md)
 
-</td><td id=case-734>
+</td></tr>
+<tr><td id=case-734>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[Preserving untouched areas][g]<br>[@MayorKingAI](usecases/nb3-734.md)
 
@@ -6860,12 +6856,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[Travel poster comparison][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
 
-</td></tr>
-<tr><td id=case-721>
+</td><td id=case-721>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[Scrolling lyric comparison][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
 
-</td><td id=case-682>
+</td></tr>
+<tr><td id=case-682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[Test Facial Details Across Difficult Lighting Changes][g]<br>[@Dlife2026](usecases/682.md)
 
@@ -6873,12 +6869,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[Compare Two Models over Five Matched Prompts][g]<br>[@chatx&#95;ai](usecases/679.md)
 
-</td></tr>
-<tr><td id=case-678>
+</td><td id=case-678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[Compare Eight Sequential Soundstage Edits][g]<br>[@HBCoop&#95;](usecases/678.md)
 
-</td><td id=case-654>
+</td></tr>
+<tr><td id=case-654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[Compare Character Continuity Across Storyboard Panels][g]<br>[@keitaro&#95;aigc](usecases/654.md)
 
@@ -6886,12 +6882,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[Compare Fan Trading Cards from One Character][g]<br>[@PochikoAIWorks](usecases/652.md)
 
-</td></tr>
-<tr><td id=case-633>
+</td><td id=case-633>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[Test 24 Difficult Image Tasks][g]<br>[@padawanjoy](usecases/633.md)
 
-</td><td id=case-613>
+</td></tr>
+<tr><td id=case-613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[Test Reflection Removal on Fine Lace][g]<br>[@tankaru](usecases/613.md)
 
@@ -6899,12 +6895,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[Blind-Test Three Nano Banana Models][g]<br>[@JonMacBiz](usecases/612.md)
 
-</td></tr>
-<tr><td id=case-611>
+</td><td id=case-611>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[Compare Four Image Models on the Same Prompt][g]<br>[@architectburak](usecases/611.md)
 
-</td><td id=case-610>
+</td></tr>
+<tr><td id=case-610>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[Compare Four Models on Realism and Editing][g]<br>[@genel&#95;ai](usecases/610.md)
 
@@ -6912,12 +6908,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[Compare Two Models on an Animated Ramen Scene][g]<br>[@HitPawJapan](usecases/609.md)
 
-</td></tr>
-<tr><td id=case-608>
+</td><td id=case-608>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[Compare Selective Recoloring and Layer Separation][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
 
-</td><td id=case-607>
+</td></tr>
+<tr><td id=case-607>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[Test Targeted Edits While Preserving Text][g]<br>[@tetumemo](usecases/607.md)
 
@@ -6925,12 +6921,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Compare Nano Banana 3 and Pro at 2K][g]<br>[@kreavo&#95;ai](usecases/606.md)
 
-</td></tr>
-<tr><td id=case-605>
+</td><td id=case-605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[Test Image Models with Production Briefs][g]<br>[@vanchYe](usecases/605.md)
 
-</td><td id=case-604>
+</td></tr>
+<tr><td id=case-604>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[Compare Layer Extraction on a Flat Poster][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
 
@@ -6938,12 +6934,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[Time Three Image Models at 2K][g]<br>[@PixelDojoAI](usecases/577.md)
 
-</td></tr>
-<tr><td id=case-576>
+</td><td id=case-576>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[Compare Cloud and Local Layer Extraction][g]<br>[@kawasaki&#95;aic](usecases/576.md)
 
-</td><td id=case-575>
+</td></tr>
+<tr><td id=case-575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[Compare Three Models on Landing Page Heroes][g]<br>[@MengTo](usecases/575.md)
 
@@ -6951,12 +6947,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[Compare Three Models on Chinese Design Tasks][g]<br>[@lionman888888](usecases/574.md)
 
-</td></tr>
-<tr><td id=case-573>
+</td><td id=case-573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[Compare Three Models Across Fifteen Image Prompts][g]<br>[@alin&#95;zone](usecases/573.md)
 
-</td><td id=case-572>
+</td></tr>
+<tr><td id=case-572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[Compare 12 Difficult Cutouts Against SAM 3][g]<br>[@LearnOpenCV](usecases/572.md)
 
@@ -6964,12 +6960,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[Test a Rubik’s cube against its reflection][g]<br>[@TimJayas](usecases/478.md)
 
-</td></tr>
-<tr><td id=case-489>
+</td><td id=case-489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[Inspect noise and skin texture in portraits][g]<br>[@levelsio](usecases/489.md)
 
-</td><td id=case-490>
+</td></tr>
+<tr><td id=case-490>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[Compare two models on a potato still life][g]<br>[@argofowl](usecases/490.md)
 
@@ -6977,12 +6973,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[Compare two models on a restaurant portrait][g]<br>[@maxxmalist](usecases/482.md)
 
-</td></tr>
-<tr><td id=case-483>
+</td><td id=case-483>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[Compare faces and food across two image models][g]<br>[@bidyut&#95;io](usecases/483.md)
 
-</td><td id=case-458>
+</td></tr>
+<tr><td id=case-458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[Compare two animations of a running cat][g]<br>[@R2Cdev&#95;](usecases/458.md)
 
@@ -6990,12 +6986,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[Compare a simple travel illustration prompt][g]<br>[@gabugabu127](usecases/456.md)
 
-</td></tr>
-<tr><td id=case-452>
+</td><td id=case-452>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[Compare e-commerce text removal and replacement][g]<br>[@Peter05704721](usecases/452.md)
 
-</td><td id=case-447>
+</td></tr>
+<tr><td id=case-447>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[Market Vendor with a Foldable Phone][g]<br>[@Kom&#95;ccc](usecases/447.md)
 
@@ -7003,12 +6999,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[Street Market Side-by-Side Comparison][g]<br>[@Wangsj111924](usecases/445.md)
 
-</td></tr>
-<tr><td id=case-443>
+</td><td id=case-443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Compare Nano Banana Pro against Nano Banana 3][g]<br>[@AHSEUVOU15](usecases/443.md)
 
-</td><td id=case-440>
+</td></tr>
+<tr><td id=case-440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Compare Grok Imagine with a single NB3 try][g]<br>[@brianisupercool](usecases/440.md)
 
@@ -7016,12 +7012,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[Test low-angle composition across four models][g]<br>[@PICARIN3739](usecases/439.md)
 
-</td></tr>
-<tr><td id=case-434>
+</td><td id=case-434>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[Three Models on the Same Prompt][g]<br>[@BeyondVector](usecases/434.md)
 
-</td><td id=case-432>
+</td></tr>
+<tr><td id=case-432>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Nano Banana 3 and GPT Outputs][g]<br>[@aronhouyu](usecases/432.md)
 
@@ -7029,12 +7025,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[Compare reference consistency in article covers][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
 
-</td></tr>
-<tr><td id=case-426>
+</td><td id=case-426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[Inspect accuracy versus style in two image models][g]<br>[@Gal&#95;Zajc](usecases/426.md)
 
-</td><td id=case-425>
+</td></tr>
+<tr><td id=case-425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[Compare two models on seven image tasks][g]<br>[@masahirochaen](usecases/425.md)
 
@@ -7042,12 +7038,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[Compare outdoor fashion photos across three models][g]<br>[@wheelchair&#95;jap](usecases/415.md)
 
-</td></tr>
-<tr><td id=case-413>
+</td><td id=case-413>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Compare Midjourney 9 and Nano Banana cinema images][g]<br>[@trbdrk](usecases/413.md)
 
-</td><td id=case-409>
+</td></tr>
+<tr><td id=case-409>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[Ham Sandwich and Coffee Rendering][g]<br>[@n7wb1l](usecases/409.md)
 
@@ -7055,12 +7051,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Document Flow access and export caveats][g]<br>[@yabaishimarisu](usecases/407.md)
 
-</td></tr>
-<tr><td id=case-404>
+</td><td id=case-404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[Test twenty specified figures and transparent output][g]<br>[@tatsumoto2222](usecases/404.md)
 
-</td><td id=case-392>
+</td></tr>
+<tr><td id=case-392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[Nine Game Asset and Editing Tests][g]<br>[@qianshuixia2026](usecases/392.md)
 
@@ -7068,12 +7064,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Compare candid portraits from Nano Banana and GPT][g]<br>[@AdventureGenAI](usecases/389.md)
 
-</td></tr>
-<tr><td id=case-379>
+</td><td id=case-379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[Compare the same prompt with and without custom style][g]<br>[@ImageGardener](usecases/379.md)
 
-</td><td id=case-377>
+</td></tr>
+<tr><td id=case-377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[Choose a tattoo model from same-prompt outputs][g]<br>[@cesswhite&#95;](usecases/377.md)
 
@@ -7081,12 +7077,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[Compare four 3D tank icons at 2K][g]<br>[@ahmetmertugrul](usecases/373.md)
 
-</td></tr>
-<tr><td id=case-372>
+</td><td id=case-372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[Compare four railway thumbnail generations][g]<br>[@AutoIntelliMode](usecases/372.md)
 
-</td><td id=case-368>
+</td></tr>
+<tr><td id=case-368>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[Compare four interpretations of a skeleton girl][g]<br>[@hone&#95;sns](usecases/368.md)
 
@@ -7094,12 +7090,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[Compare Japanese flyer text and discount edits][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
 
-</td></tr>
-<tr><td id=case-355>
+</td><td id=case-355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Compare Midjourney V9 and Nano Banana 3][g]<br>[@ItsCuthulhu](usecases/355.md)
 
-</td><td id=case-346>
+</td></tr>
+<tr><td id=case-346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[Compare how five successive edits preserve colors][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
 
@@ -7107,12 +7103,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[Compare generated visuals for litigation examples][g]<br>[@pdavisjones](usecases/343.md)
 
-</td></tr>
-<tr><td id=case-342>
+</td><td id=case-342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Read Nano Banana 3 on Artificial Analysis][g]<br>[@ArtificialAnlys](usecases/342.md)
 
-</td><td id=case-336>
+</td></tr>
+<tr><td id=case-336>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[Compare transparent hair edges with green screen][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
 
@@ -7120,12 +7116,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[Run twenty-six consecutive edit prompts across models][g]<br>[@altryne](usecases/320.md)
 
-</td></tr>
-<tr><td id=case-317>
+</td><td id=case-317>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[Compare first-pass portraits under one prompt][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
 
-</td><td id=case-314>
+</td></tr>
+<tr><td id=case-314>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[Compare GPT Image, Nano Banana and Qwen][g]<br>[@Earth&#95;1729](usecases/314.md)
 
@@ -7133,12 +7129,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Compare same-prompt Nano Banana 3 and GPT outputs][g]<br>[@hijustsilvia](usecases/305.md)
 
-</td></tr>
-<tr><td id=case-303>
+</td><td id=case-303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[Separate overlapping characters with one prompt][g]<br>[@xhannimx](usecases/303.md)
 
-</td><td id=case-291>
+</td></tr>
+<tr><td id=case-291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[Rio landmark scenes with ChatGPT and NB3][g]<br>[@kairogen&#95;ai](usecases/291.md)
 
@@ -7146,12 +7142,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[Compare image proportions with GPT 2.5][g]<br>[@guidolac](usecases/289.md)
 
-</td></tr>
-<tr><td id=case-286>
+</td><td id=case-286>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[Compare neon-lit retro armor portraits][g]<br>[@jeff&#95;brito](usecases/286.md)
 
-</td><td id=case-285>
+</td></tr>
+<tr><td id=case-285>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[Perfume Scene Object Replacement and Layers][g]<br>[@Whiskyxmph](usecases/285.md)
 
@@ -7159,12 +7155,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[Compare a Wan image with Nano Banana 3][g]<br>[@BigAbdulWeb3](usecases/276.md)
 
-</td></tr>
-<tr><td id=case-260>
+</td><td id=case-260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[Reinterpret an older Midjourney scene as photography][g]<br>[@wartech&#95;ari](usecases/260.md)
 
-</td><td id=case-258>
+</td></tr>
+<tr><td id=case-258>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[Pair Sunburst and Nano Banana 3 results][g]<br>[@cryptowithORO](usecases/258.md)
 
@@ -7172,12 +7168,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[Inspect forty-two tests with comparison sliders][g]<br>[@&#95;halshin](usecases/256.md)
 
-</td></tr>
-<tr><td id=case-254>
+</td><td id=case-254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[Four Models under Two Photographic Briefs][g]<br>[@kalamimi27](usecases/254.md)
 
-</td><td id=case-253>
+</td></tr>
+<tr><td id=case-253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[Compare identical prompts in Gemini and ChatGPT][g]<br>[@redataoualdzn](usecases/253.md)
 
@@ -7185,12 +7181,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[Test hand poses and mirrors across two models][g]<br>[@Solivagant7777](usecases/249.md)
 
-</td></tr>
-<tr><td id=case-246>
+</td><td id=case-246>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[Hidden-Word Stereogram Test][g]<br>[@UFO2002616](usecases/246.md)
 
-</td><td id=case-241>
+</td></tr>
+<tr><td id=case-241>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[Rerun familiar prompts on Nano Banana 3][g]<br>[@alicehan&#95;ai](usecases/241.md)
 
@@ -7198,12 +7194,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[Compare two versions of a McDonald’s image][g]<br>[@ciaoalfi](usecases/239.md)
 
-</td></tr>
-<tr><td id=case-238>
+</td><td id=case-238>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Compare Krea outputs across three image routes][g]<br>[@WolfRiccardo](usecases/238.md)
 
-</td><td id=case-236>
+</td></tr>
+<tr><td id=case-236>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Compare Nano Banana 3, 2 and Pro][g]<br>[@heybrettbell](usecases/236.md)
 
@@ -7211,12 +7207,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[Compare five practical image workflows][g]<br>[@figmaweave](usecases/233.md)
 
-</td></tr>
-<tr><td id=case-231>
+</td><td id=case-231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[Compare one prompt across seven image models][g]<br>[@TheOatmilkFan](usecases/231.md)
 
-</td><td id=case-225>
+</td></tr>
+<tr><td id=case-225>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[Compare three Nano Banana generations in Flow][g]<br>[@sion41754400](usecases/225.md)
 
@@ -7224,12 +7220,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[Winter Café Portrait Lighting Comparison][g]<br>[@liyue&#95;ai](usecases/219.md)
 
-</td></tr>
-<tr><td id=case-213>
+</td><td id=case-213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[Compare background preservation during a local edit][g]<br>[@softreviewed](usecases/213.md)
 
-</td><td id=case-212>
+</td></tr>
+<tr><td id=case-212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[Compare three models on LINE sticker tasks][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
 
@@ -7237,12 +7233,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Compare Nano Banana 3 and GPT product visuals][g]<br>[@rrmdp](usecases/210.md)
 
-</td></tr>
-<tr><td id=case-12>
+</td><td id=case-12>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[Compare six models with one portrait prompt][g]<br>[@xulijian1994](usecases/12.md)
 
-</td><td id=case-13>
+</td></tr>
+<tr><td id=case-13>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[Generate a turn-of-the-century school dismissal][g]<br>[@wanxubo](usecases/13.md)
 
@@ -7250,12 +7246,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[Compare two models across nine visual scenarios][g]<br>[@ZondarkAI](usecases/14.md)
 
-</td></tr>
-<tr><td id=case-15>
+</td><td id=case-15>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[Compare twilight portraits at the author’s stated per-image cost][g]<br>[@simonecanciello](usecases/15.md)
 
-</td><td id=case-16>
+</td></tr>
+<tr><td id=case-16>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[Compare gaming-room portraits across two versions][g]<br>[@Just&#95;sharon7](usecases/16.md)
 
@@ -7263,12 +7259,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[Compare four models for UGC-style portrait realism][g]<br>[@DavidRunsAds](usecases/17.md)
 
-</td></tr>
-<tr><td id=case-18>
+</td><td id=case-18>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[Inspect detail in a generated Minecraft-style screenshot][g]<br>[@Angaisb&#95;](usecases/18.md)
 
-</td><td id=case-19>
+</td></tr>
+<tr><td id=case-19>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[Count seven Turkish coffee cups and check their positions][g]<br>[@ozansihay](usecases/19.md)
 
@@ -7276,12 +7272,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[Compare four models using one identity reference][g]<br>[@ozansihay](usecases/20.md)
 
-</td></tr>
-<tr><td id=case-21>
+</td><td id=case-21>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[Check hands holding two cups while pouring a third][g]<br>[@ozansihay](usecases/21.md)
 
-</td><td id=case-22>
+</td></tr>
+<tr><td id=case-22>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[Compare a watchmaker scene on twenty-one criteria][g]<br>[@Inmerson](usecases/22.md)
 
@@ -7289,12 +7285,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[Compare park-bench lifestyle photographs][g]<br>[@sulfursz](usecases/26.md)
 
-</td></tr>
-<tr><td id=case-27>
+</td><td id=case-27>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[Compare macro views of an openworked watch][g]<br>[@maxxmalist](usecases/27.md)
 
-</td><td id=case-28>
+</td></tr>
+<tr><td id=case-28>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[Compare back-seat selfies at night][g]<br>[@Octoberry](usecases/28.md)
 
@@ -7302,12 +7298,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[Compare a nighttime restaurant portrait][g]<br>[@katedeyneka](usecases/29.md)
 
-</td></tr>
-<tr><td id=case-32>
+</td><td id=case-32>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[Compare results from an indoor selfie prompt][g]<br>[@Bhavani&#95;00007](usecases/32.md)
 
-</td><td id=case-33>
+</td></tr>
+<tr><td id=case-33>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[Compare a miniature city inside a pocket watch][g]<br>[@RezAIT00](usecases/33.md)
 
@@ -7315,12 +7311,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[Keep a character’s identity in a 1970s portrait][g]<br>[@SahilPanhotra](usecases/34.md)
 
-</td></tr>
-<tr><td id=case-137>
+</td><td id=case-137>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[Check a Rubik’s cube reflection][g]<br>[@AcerFur](usecases/137.md)
 
-</td><td id=case-138>
+</td></tr>
+<tr><td id=case-138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[Solve the same maze in two image models][g]<br>[@ishuagra02](usecases/138.md)
 
@@ -7328,12 +7324,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[Compare portrait details across two image models][g]<br>[@masahirochaen](usecases/139.md)
 
-</td></tr>
-<tr><td id=case-141>
+</td><td id=case-141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[Compare iterative editing with GPT Image Sunburst][g]<br>[@relferreira](usecases/141.md)
 
-</td><td id=case-143>
+</td></tr>
+<tr><td id=case-143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[Test style retention with an SDXL reference][g]<br>[@funifuni365](usecases/143.md)
 
@@ -7341,12 +7337,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[Give two models the same character sheet and instruction][g]<br>[@dokken92047824](usecases/144.md)
 
-</td></tr>
-<tr><td id=case-145>
+</td><td id=case-145>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[Compare two Nano Banana versions and Grok][g]<br>[@rhedak1](usecases/145.md)
 
-</td><td id=case-146>
+</td></tr>
+<tr><td id=case-146>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Compare Nano Banana 2 Lite, 2.1 and 3 on one illustration][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
 
@@ -7354,12 +7350,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Compare three Nano Banana versions on style adherence][g]<br>[@barz076](usecases/147.md)
 
-</td></tr>
-<tr><td id=case-148>
+</td><td id=case-148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[Repeat a fixed prompt in the first and third generations][g]<br>[@ObsceneSelene](usecases/148.md)
 
-</td><td id=case-150>
+</td></tr>
+<tr><td id=case-150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[Compare image models on five difficult prompts][g]<br>[@leploutos](usecases/150.md)
 
@@ -7367,12 +7363,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[Compare two image models at 4K and high reasoning][g]<br>[@notjazii](usecases/151.md)
 
-</td></tr>
-<tr><td id=case-152>
+</td><td id=case-152>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[Watch a 100-prompt image-model comparison][g]<br>[@devdivygoyal](usecases/152.md)
 
-</td><td id=case-154>
+</td></tr>
+<tr><td id=case-154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[Give two image models one shared prompt][g]<br>[@jasonugc](usecases/154.md)
 
@@ -7380,12 +7376,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[Compare photorealistic output with local editing][g]<br>[@xiangning0](usecases/155.md)
 
-</td></tr>
-<tr><td id=case-156>
+</td><td id=case-156>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[Compare perceived texture across versions][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
 
-</td><td id=case-157>
+</td></tr>
+<tr><td id=case-157>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[Inspect a same-prompt image pair][g]<br>[@sab8a](usecases/157.md)
 
@@ -7393,12 +7389,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[Compare visual interpretation of a shared prompt][g]<br>[@gingerpreneur1](usecases/158.md)
 
-</td></tr>
-<tr><td id=case-159>
+</td><td id=case-159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[Test animal-cell labels and spatial reasoning][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
 
-</td><td id=case-160>
+</td></tr>
+<tr><td id=case-160>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[Compare realism and colour tint][g]<br>[@Octoberry](usecases/160.md)
 
@@ -7406,12 +7402,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[Inspect photorealism in a two-model comparison][g]<br>[@NovaXCode](usecases/161.md)
 
-</td></tr>
-<tr><td id=case-162>
+</td><td id=case-162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[Test counting and Turkish lettering in an Istanbul scene][g]<br>[@hakki&#95;alkan](usecases/162.md)
 
-</td><td id=case-164>
+</td></tr>
+<tr><td id=case-164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[Compare preferences on realism][g]<br>[@ash&#95;twtz](usecases/164.md)
 
@@ -7419,12 +7415,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[Put the new output beside an earlier 2.1 image][g]<br>[@daveeyyy&#95;](usecases/165.md)
 
-</td></tr>
-<tr><td id=case-166>
+</td><td id=case-166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[Compare stylistic choices with one prompt][g]<br>[@LuminaBench](usecases/166.md)
 
-</td><td id=case-167>
+</td></tr>
+<tr><td id=case-167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[Compare two 4K outputs with author labels][g]<br>[@Angaisb&#95;](usecases/167.md)
 
@@ -7432,12 +7428,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[Inspect an 8K upscale beside GPT Image Sunburst][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
 
-</td></tr>
-<tr><td id=case-798>
+</td><td id=case-798>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Four Gemini styles][g]<br>[@sheriff377](usecases/nb3-798.md)
 
-</td><td id=case-648>
+</td></tr>
+<tr><td id=case-648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[Test Saved Styles on a Flip-Clock Design][g]<br>[@yvchengshanren](usecases/648.md)
 
@@ -7445,12 +7441,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[Review a sixteen-image early-access portfolio][g]<br>[@IamEmily2050](usecases/486.md)
 
-</td></tr>
-<tr><td id=case-455>
+</td><td id=case-455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[Use an open prompt to generate a parfait][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
 
-</td><td id=case-446>
+</td></tr>
+<tr><td id=case-446>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[Batch-generate varied images with one instruction][g]<br>[@Suzukiphill](usecases/446.md)
 
@@ -7458,12 +7454,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[Generate a cabbage patch with natural variation][g]<br>[@ky0314](usecases/444.md)
 
-</td></tr>
-<tr><td id=case-292>
+</td><td id=case-292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[Produce six scenes on one editable canvas][g]<br>[@FuzzbucketAI](usecases/292.md)
 
-</td><td id=case-180>
+</td></tr>
+<tr><td id=case-180>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[Review the visual design of a generated interface][g]<br>[@AdamHoltererer](usecases/180.md)
 
@@ -7471,12 +7467,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[Generate samples in three styles][g]<br>[@orcdev](usecases/132.md)
 
-</td></tr>
-<tr><td id=case-131>
+</td><td id=case-131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Inspect an 8K sample made in Magnific][g]<br>[@jerrod&#95;lew](usecases/131.md)
 
-</td><td id=case-86>
+</td></tr>
+<tr><td id=case-86>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[Test Japanese text, illustration, and reference style][g]<br>[@studio&#95;yebisu](usecases/86.md)
 
@@ -7484,12 +7480,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[Explore masking, layering, SVG and upscaling][g]<br>[@rpnickson](usecases/85.md)
 
-</td></tr>
-<tr><td id=case-82>
+</td><td id=case-82>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Explore documented creation, edit and export workflows][g]<br>[@crlaze](usecases/82.md)
 
-</td><td id=case-76>
+</td></tr>
+<tr><td id=case-76>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[Test everyday image generation targets][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
 
@@ -7497,16 +7493,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[Ask for realism, style switching and humour][g]<br>[@chetaslua](usecases/36.md)
 
-</td></tr>
-<tr><td id=case-24>
+</td><td id=case-24>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Follow five prompts in a Picsart forge demo][g]<br>[@Picsart](usecases/24.md)
 
-</td><td id=case-10>
+</td></tr>
+<tr><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[Generate a mock financial analyst screen][g]<br>[@venturetwins](usecases/10.md)
 
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
@@ -7514,7 +7510,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 <details>
 <summary>✍️ Cases with original prompts (294)</summary>
 
-[1665](usecases/nb3-1665.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1652](usecases/nb3-1652.md) [1651](usecases/nb3-1651.md) [1647](usecases/nb3-1647.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1640](usecases/nb3-1640.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -7522,7 +7518,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 ## 🍌 Introduction
 
-**Browse 1651 Nano Banana 3 cases, including 294 with original prompts, across image generation, editing, design and model comparisons.**
+**Browse 1650 Nano Banana 3 cases, including 294 with original prompts, across image generation, editing, design and model comparisons.**
 
 Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
 
@@ -7530,13 +7526,13 @@ Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
 
 ## 📊 Overview
 
-The gallery contains 1651 cases, including 294 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
+The gallery contains 1650 cases, including 294 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
 
 <a id="news"></a>
 
 ## 📰 News
 
-- **December 19, 2026:** Added 115 case studies to the Nano Banana 3 Gallery, including 26 with original prompts.
+- **December 19, 2026:** Added 114 case studies to the Nano Banana 3 Gallery, including 26 with original prompts.
 - **December 18, 2026:** Added 129 case studies to the Nano Banana 3 Gallery, including 34 with original prompts.
 - **December 17, 2026:** Added 97 case studies to the Nano Banana 3 Gallery, including 21 with original prompts.
 - **December 16, 2026:** Added 118 case studies to the Nano Banana 3 Gallery, including 30 with original prompts.
