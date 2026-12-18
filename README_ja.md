@@ -79,35 +79,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 目次</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (1536)
-  - [🎭 Live2D · インタラクティブな2D](#live2d) (159)
-  - [🌐 ウェブデザイン](#web) (147)
-    - [パララックスサイト](#web-parallax) (33)
-    - [インタラクティブサイト](#web-interactive) (114)
-  - [🎮 ゲーム開発](#game-assets) (166)
-    - [スプライトとスプライトシート](#game-sprites) (61)
-    - [プレイできるゲーム](#game-playable) (53)
-    - [背景とその他のゲーム素材](#game-scenes) (52)
-  - [🧊 3D テクスチャと Blender](#3d-texture-blender) (79)
-  - [🎨 プロ向けデザイン](#design) (479)
+- [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (1650)
+  - [🎭 Live2D · インタラクティブな2D](#live2d) (165)
+  - [🌐 ウェブデザイン](#web) (154)
+    - [パララックスサイト](#web-parallax) (34)
+    - [インタラクティブサイト](#web-interactive) (120)
+  - [🎮 ゲーム開発](#game-assets) (176)
+    - [スプライトとスプライトシート](#game-sprites) (64)
+    - [プレイできるゲーム](#game-playable) (58)
+    - [背景とその他のゲーム素材](#game-scenes) (54)
+  - [🧊 3D テクスチャと Blender](#3d-texture-blender) (94)
+  - [🎨 プロ向けデザイン](#design) (522)
     - [ブランディングと広告](#branding) (39)
-    - [EC・モックアップ](#ecommerce) (38)
-    - [ポスターとグラフィックデザイン](#posters) (43)
-    - [2.5D ポスターとカード](#poster-25d) (38)
-    - [キャラクターとイラスト](#illustration) (83)
-    - [写真撮影とレタッチ](#photography) (98)
-    - [絵コンテとモーションデザイン](#storyboards) (93)
-    - [インフォグラフィック](#data-viz) (27)
-    - [建築とインテリア](#architecture) (20)
-  - [💬 マンガ](#comics) (39)
+    - [EC・モックアップ](#ecommerce) (40)
+    - [ポスターとグラフィックデザイン](#posters) (44)
+    - [2.5D ポスターとカード](#poster-25d) (39)
+    - [キャラクターとイラスト](#illustration) (94)
+    - [写真撮影とレタッチ](#photography) (110)
+    - [絵コンテとモーションデザイン](#storyboards) (105)
+    - [インフォグラフィック](#data-viz) (29)
+    - [建築とインテリア](#architecture) (22)
+  - [💬 マンガ](#comics) (40)
   - [🌍 360° パノラマと VR](#panoramas) (18)
-  - [🛠️ 基本機能](#capabilities) (201)
+  - [🛠️ 基本機能](#capabilities) (212)
     - [視覚認識](#perception) (84)
-    - [レイヤー分離](#layers) (46)
+    - [レイヤー分離](#layers) (50)
     - [編集可能な SVG](#svg) (15)
-    - [部分編集と反復編集](#editing) (56)
-  - [🧪 比較と限界](#comparisons) (265)
-  - [✍️ 原文プロンプト付きの事例](#prompts) (268)
+    - [部分編集と反復編集](#editing) (63)
+  - [🧪 比較と限界](#comparisons) (286)
+  - [✍️ 原文プロンプト付きの事例](#prompts) (294)
 - [🍌 Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
   - [📸 商品撮影](#category-1) (2)
   - [👤 フォトリアル・ポートレート](#category-2) (8)
@@ -136,9 +136,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 ギャラリー
 
-全1536件の事例のうち、268件はプロンプトの原文を掲載しています。 詳しい解説は英語です。
+全1650件の事例のうち、294件はプロンプトの原文を掲載しています。 詳しい解説は英語です。
 
-**+** で事例の詳細、作者、出典を確認できます。
+@作者名から事例の詳細と出典を確認できます。
+
+[g]: https://evolink.ai/nano-banana-3-prompts
 
 <a id="live2d"></a>
 
@@ -151,66 +153,728 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 🎭 自分で作る：[Live2D スキルをインストール](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-1422 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザでアイドルライブ</a><a href=usecases/nb3-1422.md>+</a></td><td id=case-1423 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>NOAの3周年記念写真</a><a href=usecases/nb3-1423.md>+</a></td><td id=case-1424 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8パーツの重ね合わせ</a><a href=usecases/nb3-1424.md>+</a></td></tr>
-<tr><td id=case-1425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>全身と胸像でリギング</a><a href=usecases/nb3-1425.md>+</a></td><td id=case-1426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>6層と4つの表情</a><a href=usecases/nb3-1426.md>+</a></td><td id=case-1427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276><br>中国語版の5体</a><a href=usecases/nb3-1427.md>+</a></td></tr>
-<tr><td id=case-1428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276><br>米国版の4体</a><a href=usecases/nb3-1428.md>+</a></td><td id=case-1429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276><br>レオの口形3種</a><a href=usecases/nb3-1429.md>+</a></td><td id=case-1432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276><br>Muse用の立ち絵</a><a href=usecases/nb3-1432.md>+</a></td></tr>
-<tr><td id=case-1449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>NOAの2Dと3D共演</a><a href=usecases/nb3-1449.md>+</a></td><td id=case-1325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276><br>32パーツから51層へ</a><a href=usecases/nb3-1325.md>+</a></td><td id=case-1326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276><br>トナカイのパーツ位置合わせ</a><a href=usecases/nb3-1326.md>+</a></td></tr>
-<tr><td id=case-1327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276><br>まひろの4段階分割</a><a href=usecases/nb3-1327.md>+</a></td><td id=case-1328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276><br>セーラー服のミニキャラ</a><a href=usecases/nb3-1328.md>+</a></td><td id=case-1329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276><br>千問のベレー帽と三つ編み</a><a href=usecases/nb3-1329.md>+</a></td></tr>
-<tr><td id=case-1330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276><br>等身版のクジラ娘</a><a href=usecases/nb3-1330.md>+</a></td><td id=case-1207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>視線が先に動く振り向き</a><a href=usecases/nb3-1207.md>+</a></td><td id=case-1208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>狐耳キャラの頬ふくらまし</a><a href=usecases/nb3-1208.md>+</a></td></tr>
-<tr><td id=case-1209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>リボンの遅れ揺れ</a><a href=usecases/nb3-1209.md>+</a></td><td id=case-1210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>頬つまみと照明</a><a href=usecases/nb3-1210.md>+</a></td><td id=case-1211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動きの奥行き検証</a><a href=usecases/nb3-1211.md>+</a></td></tr>
-<tr><td id=case-1212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276><br>表情の参考画</a><a href=usecases/nb3-1212.md>+</a></td><td id=case-1213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276><br>照明用深度マップ</a><a href=usecases/nb3-1213.md>+</a></td><td id=case-1214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276><br>鯨鯨の48レイヤー</a><a href=usecases/nb3-1214.md>+</a></td></tr>
-<tr><td id=case-1215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276><br>KKYの50パーツ</a><a href=usecases/nb3-1215.md>+</a></td><td id=case-1102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>43層と58の操作項目</a><a href=usecases/nb3-1102.md>+</a></td><td id=case-1103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>斜め顔のリップシンク</a><a href=usecases/nb3-1103.md>+</a></td></tr>
-<tr><td id=case-1104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8秒のまばたきループ</a><a href=usecases/nb3-1104.md>+</a></td><td id=case-1105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>耳としっぽの揺れ</a><a href=usecases/nb3-1105.md>+</a></td><td id=case-1106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>配信画面のアバター</a><a href=usecases/nb3-1106.md>+</a></td></tr>
-<tr><td id=case-1107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>マウスで操る影絵</a><a href=usecases/nb3-1107.md>+</a></td><td id=case-1185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276><br>リリーの38層</a><a href=usecases/nb3-1185.md>+</a></td><td id=case-1186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>フードとランタン</a><a href=usecases/nb3-1186.md>+</a></td></tr>
-<tr><td id=case-1187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>まばたきの9段階</a><a href=usecases/nb3-1187.md>+</a></td><td id=case-966><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スマホで77パーツ</a><a href=usecases/nb3-966.md>+</a></td><td id=case-967><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>まばたき追跡</a><a href=usecases/nb3-967.md>+</a></td></tr>
-<tr><td id=case-968><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>18層の表情</a><a href=usecases/nb3-968.md>+</a></td><td id=case-969><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>配信用モデル出力</a><a href=usecases/nb3-969.md>+</a></td><td id=case-970><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>OBSで14表情</a><a href=usecases/nb3-970.md>+</a></td></tr>
-<tr><td id=case-971><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>手の追跡</a><a href=usecases/nb3-971.md>+</a></td><td id=case-972><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>声の案内役</a><a href=usecases/nb3-972.md>+</a></td><td id=case-973><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アバター再構成</a><a href=usecases/nb3-973.md>+</a></td></tr>
-<tr><td id=case-974><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PSDからWebGL2へ</a><a href=usecases/nb3-974.md>+</a></td><td id=case-975><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cubism自動操作</a><a href=usecases/nb3-975.md>+</a></td><td id=case-976><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>二人の同時駆動</a><a href=usecases/nb3-976.md>+</a></td></tr>
-<tr><td id=case-977><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276><br>口パク差分</a><a href=usecases/nb3-977.md>+</a></td><td id=case-978><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>口パクの修正</a><a href=usecases/nb3-978.md>+</a></td><td id=case-979><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>腕の崩れ</a><a href=usecases/nb3-979.md>+</a></td></tr>
-<tr><td id=case-980><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276><br>顔の切り抜き比較</a><a href=usecases/nb3-980.md>+</a></td><td id=case-981><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>78層のループ</a><a href=usecases/nb3-981.md>+</a></td><td id=case-982><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>左右の照明</a><a href=usecases/nb3-982.md>+</a></td></tr>
-<tr><td id=case-983><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>法線マップ照明</a><a href=usecases/nb3-983.md>+</a></td><td id=case-984><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>前髪の影</a><a href=usecases/nb3-984.md>+</a></td><td id=case-985><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>デスクトップペット</a><a href=usecases/nb3-985.md>+</a></td></tr>
-<tr><td id=case-986><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276><br>表情パーツ</a><a href=usecases/nb3-986.md>+</a></td><td id=case-841><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22パーツのアバター</a><a href=usecases/nb3-841.md>+</a></td><td id=case-842><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14層のWebGLアバター</a><a href=usecases/nb3-842.md>+</a></td></tr>
-<tr><td id=case-843><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>パーツ分けからMVへ</a><a href=usecases/nb3-843.md>+</a></td><td id=case-844><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音量連動の口パク</a><a href=usecases/nb3-844.md>+</a></td><td id=case-845><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGLでパーツを組む</a><a href=usecases/nb3-845.md>+</a></td></tr>
-<tr><td id=case-846><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>髪揺れと視線</a><a href=usecases/nb3-846.md>+</a></td><td id=case-847><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D用の分割</a><a href=usecases/nb3-847.md>+</a></td><td id=case-848><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スマホだけで制作</a><a href=usecases/nb3-848.md>+</a></td></tr>
-<tr><td id=case-849><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バーチャル店主</a><a href=usecases/nb3-849.md>+</a></td><td id=case-850><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>話せるWebGLキャラ</a><a href=usecases/nb3-850.md>+</a></td><td id=case-851><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>会話するマスコット</a><a href=usecases/nb3-851.md>+</a></td></tr>
-<tr><td id=case-852><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>VTuber動作テスト</a><a href=usecases/nb3-852.md>+</a></td><td id=case-853><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラのループ動画</a><a href=usecases/nb3-853.md>+</a></td><td id=case-854><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵からアバターへ</a><a href=usecases/nb3-854.md>+</a></td></tr>
-<tr><td id=case-855><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>リグの限界</a><a href=usecases/nb3-855.md>+</a></td><td id=case-819><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276><br>壊れた2層を直す</a><a href=usecases/nb3-819.md>+</a></td><td id=case-816><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>表情パーツの不足</a><a href=usecases/nb3-816.md>+</a></td></tr>
-<tr><td id=case-789><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>立体表情アプリ</a><a href=usecases/nb3-789.md>+</a></td><td id=case-785><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>重力で垂れる髪</a><a href=usecases/nb3-785.md>+</a></td><td id=case-762><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>表情の時間軸</a><a href=usecases/nb3-762.md>+</a></td></tr>
-<tr><td id=case-741><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>声付き立ち絵</a><a href=usecases/nb3-741.md>+</a></td><td id=case-739><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3DGS受付係</a><a href=usecases/nb3-739.md>+</a></td><td id=case-724><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276><br>立ち絵の歪み</a><a href=usecases/nb3-724.md>+</a></td></tr>
-<tr><td id=case-723><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276><br>4点ずつ分解</a><a href=usecases/nb3-723.md>+</a></td><td id=case-722><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Astraのモーフィング</a><a href=usecases/nb3-722.md>+</a></td><td id=case-716><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ヘッドホンのずれ</a><a href=usecases/nb3-716.md>+</a></td></tr>
-<tr><td id=case-715><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276><br>リグ制作記録</a><a href=usecases/nb3-715.md>+</a></td><td id=case-714><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Ikiでパーツを動かす</a><a href=usecases/nb3-714.md>+</a></td><td id=case-713><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アバター試作</a><a href=usecases/nb3-713.md>+</a></td></tr>
-<tr><td id=case-710><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>12秒のループ</a><a href=usecases/nb3-710.md>+</a></td><td id=case-709><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D動作テスト</a><a href=usecases/nb3-709.md>+</a></td><td id=case-708><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>口の動きを補間する</a><a href=usecases/nb3-708.md>+</a></td></tr>
-<tr><td id=case-707><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claude Codeで立ち絵を動かす</a><a href=usecases/nb3-707.md>+</a></td><td id=case-706><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>触れる表情差分</a><a href=usecases/nb3-706.md>+</a></td><td id=case-705><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>HTML一枚で顔追跡</a><a href=usecases/nb3-705.md>+</a></td></tr>
-<tr><td id=case-702><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵のリグ手順</a><a href=usecases/nb3-702.md>+</a></td><td id=case-701><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音声付きノベルゲーム</a><a href=usecases/nb3-701.md>+</a></td><td id=case-694><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>髪揺れの比較</a><a href=usecases/nb3-694.md>+</a></td></tr>
-<tr><td id=case-693><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>44層のアバター照明</a><a href=usecases/nb3-693.md>+</a></td><td id=case-692><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>9方向の視線</a><a href=usecases/nb3-692.md>+</a></td><td id=case-691><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL2の顔追跡</a><a href=usecases/nb3-691.md>+</a></td></tr>
-<tr><td id=case-665><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276><br>頭部追跡アバターの素材を準備する</a><a href=usecases/665.md>+</a></td><td id=case-664><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>解説動画用のVTuberアバターを作る</a><a href=usecases/664.md>+</a></td><td id=case-663><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claudeで作ったビューアーで分割した立ち絵を動かす</a><a href=usecases/663.md>+</a></td></tr>
-<tr><td id=case-662><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14レイヤーでブラウザ向けLive2Dリグを作る</a><a href=usecases/662.md>+</a></td><td id=case-639><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano BananaとAntigravityで立ち絵を動かす</a><a href=usecases/639.md>+</a></td><td id=case-638><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>顔追跡アバターをリアルタイムで試す</a><a href=usecases/638.md>+</a></td></tr>
-<tr><td id=case-637><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>リグの閉じ目と口の形を差し替える</a><a href=usecases/637.md>+</a></td><td id=case-636><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>オリジナルのクジラアバター「汐未央」をリギングする</a><a href=usecases/636.md>+</a></td><td id=case-635><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>EvoLinkのLive2Dスキルで操作できるアバターを作る</a><a href=usecases/635.md>+</a></td></tr>
-<tr><td id=case-596><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポートレートを分割してまばたきするアバターを作る</a><a href=usecases/596.md>+</a></td><td id=case-595><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Geminiへのリクエストを分けてLive2Dパーツを切り出す</a><a href=usecases/595.md>+</a></td><td id=case-531><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ローカルの立ち絵を分割してリアルタイム顔追跡に使う</a><a href=usecases/531.md>+</a></td></tr>
-<tr><td id=case-530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>素のHTMLとJavaScriptで2D素材をリギングする</a><a href=usecases/530.md>+</a></td><td id=case-529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Codexでバーチャルアバターをリギングする</a><a href=usecases/529.md>+</a></td><td id=case-528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276><br>Live2D用レイヤーを準備して手作業でリグを仕上げる</a><a href=usecases/528.md>+</a></td></tr>
-<tr><td id=case-527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像4枚とHTMLファイル1つでアバターを動かす</a><a href=usecases/527.md>+</a></td><td id=case-526><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲームキャラクターをLive2Dアバターとしてリギングする</a><a href=usecases/526.md>+</a></td><td id=case-525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antigravityでリップシンクするアバターを作る</a><a href=usecases/525.md>+</a></td></tr>
-<tr><td id=case-524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ElevenLabsでレイヤー分けしたVTuberに声を付ける</a><a href=usecases/524.md>+</a></td><td id=case-523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スタンプを書き出せるブラウザ向けアバター工房を作る</a><a href=usecases/523.md>+</a></td><td id=case-522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キツネのアバターに向きの変わる鼻を付ける</a><a href=usecases/522.md>+</a></td></tr>
-<tr><td id=case-521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー素材でエージェントのデスクトップペットを改良する</a><a href=usecases/521.md>+</a></td><td id=case-520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アバターを25個のRGBAパーツに分ける</a><a href=usecases/520.md>+</a></td><td id=case-519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Webカメラの顔追跡に対応した4Kアバターを作る</a><a href=usecases/519.md>+</a></td></tr>
-<tr><td id=case-518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>強いパースの立ち絵でLive2D制作環境を再現する</a><a href=usecases/518.md>+</a></td><td id=case-517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Webカメラで44パーツのアバターを動かす</a><a href=usecases/517.md>+</a></td><td id=case-516><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターの座標にLive2Dレイヤーを揃える</a><a href=usecases/516.md>+</a></td></tr>
-<tr><td id=case-509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D立ち絵を部位ごとに34パーツに分ける</a><a href=usecases/509.md>+</a></td><td id=case-508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>29枚の透過PNGでレトロアニメのキャラをGodotで動かす</a><a href=usecases/508.md>+</a></td><td id=case-507><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2Dのレイヤー設計と切り分けを自動化する</a><a href=usecases/507.md>+</a></td></tr>
-<tr><td id=case-506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>参考画像1枚から28パーツのWebGLパペットを作る</a><a href=usecases/506.md>+</a></td><td id=case-502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>難しいポーズでキャラクターのパーツ分割を検証</a><a href=usecases/502.md>+</a></td><td id=case-501><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Live2D準備アプリで18パーツを確認</a><a href=usecases/501.md>+</a></td></tr>
-<tr><td id=case-500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音声の音量でSVGアバターの口を動かす</a><a href=usecases/500.md>+</a></td><td id=case-499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGLでレイヤー分けしたゲームキャラを待機アニメにする</a><a href=usecases/499.md>+</a></td><td id=case-498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>14レイヤーで話すキャラクターの自己紹介を制作</a><a href=usecases/498.md>+</a></td></tr>
-<tr><td id=case-497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Cubism Editorで分割パーツをリグ化</a><a href=usecases/497.md>+</a></td><td id=case-496><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カメラ追跡を分割済みアバターに追加</a><a href=usecases/496.md>+</a></td><td id=case-463><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276><br>OBSで解説を収録するためのアバターを作る</a><a href=usecases/463.md>+</a></td></tr>
-<tr><td id=case-473><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>立ち絵を30層以上に分けてアバターを動かす</a><a href=usecases/473.md>+</a></td><td id=case-450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>影絵の人形を操作できる2Dモデルにする</a><a href=usecases/450.md>+</a></td><td id=case-429><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276><br>隠れたパーツも補うLive2D素材分割</a><a href=usecases/429.md>+</a></td></tr>
-<tr><td id=case-424><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲーム用の動く立ち絵を用意</a><a href=usecases/424.md>+</a></td><td id=case-399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分け素材の待機モーション</a><a href=usecases/399.md>+</a></td><td id=case-301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>10層のサイバー女王蜂アバター</a><a href=usecases/301.md>+</a></td></tr>
-<tr><td id=case-290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276><br>一枚絵から花びらの物理演出付きLive2D風アニメを制作</a><a href=usecases/290.md>+</a></td><td id=case-284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザのキャラクターリグで大きな首振りを試す</a><a href=usecases/284.md>+</a></td><td id=case-215><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276><br>4レイヤーのマスコットをHTMLで動かす</a><a href=usecases/215.md>+</a></td></tr>
-<tr><td id=case-169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターを47パーツに分けてフェイストラッキング</a><a href=usecases/169.md>+</a></td><td id=case-170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>DeepSeekのクジラを操作できるLive2Dキャラクターに</a><a href=usecases/170.md>+</a></td><td id=case-171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>KomaRigで1枚のイラストを操作可能なアバターに</a><a href=usecases/171.md>+</a></td></tr>
-<tr><td id=case-172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>LivLiv-R3-NBで2Dキャラクターを自動リギング</a><a href=usecases/172.md>+</a></td><td id=case-37><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>イラストにリグを入れてLive2D風アバターを作る</a><a href=usecases/37.md>+</a></td><td id=case-173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分割したイラストをWebGLで動かす</a><a href=usecases/173.md>+</a></td></tr>
-<tr><td id=case-98><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>素のHTMLとJavaScriptで生成素材にリグを入れる</a><a href=usecases/98.md>+</a></td><td id=case-41><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Gemini Tasksでアバターを作る</a><a href=usecases/41.md>+</a></td><td id=case-40><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚のキャラクター画像からLive2D風アニメーションを作る</a><a href=usecases/40.md>+</a></td></tr>
-<tr><td id=case-43><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>稲妻の走る衣装でキャラクターを動かす</a><a href=usecases/43.md>+</a></td><td id=case-174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Museで個別に生成したキャラクターパーツを動かす</a><a href=usecases/174.md>+</a></td><td id=case-175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動くアバターをMuseチャットと音声に連動させる</a><a href=usecases/175.md>+</a></td></tr>
-<tr><td id=case-38><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2回のリクエストでキャラクターを17レイヤーに分解</a><a href=usecases/38.md>+</a></td><td id=case-42><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276><br>キャラクターからエフェクトを分離</a><a href=usecases/42.md>+</a></td><td id=case-47><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1回のAPI呼び出しでキャラクターのパーツを分離</a><a href=usecases/47.md>+</a></td></tr>
+<tr><td id=case-1551 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]<br>[クジラ娘の27パーツ][g]<br>[@HermitST&#95;Art](usecases/nb3-1551.md)
+
+</td><td id=case-1552 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[分割指示27種と風鈴のデモ][g]<br>[@Suciko](usecases/nb3-1552.md)
+
+</td><td id=case-1553 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]<br>[ワンクリックで立ち絵分割][g]<br>[@mengmengair](usecases/nb3-1553.md)
+
+</td></tr>
+<tr><td id=case-1554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>][g]<br>[ピアスの白い縁][g]<br>[@yamae&#95;rigger](usecases/nb3-1554.md)
+
+</td><td id=case-1555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>][g]<br>[パーツ分けからRiveへ][g]<br>[@KunoTheca](usecases/nb3-1555.md)
+
+</td><td id=case-1556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]<br>[咲耶の口パク制御][g]<br>[@cryptoninjanime](usecases/nb3-1556.md)
+
+</td></tr>
+<tr><td id=case-1422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]<br>[ブラウザでアイドルライブ][g]<br>[@gaogao&#95;1192](usecases/nb3-1422.md)
+
+</td><td id=case-1423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]<br>[NOAの3周年記念写真][g]<br>[@SushiNFTart](usecases/nb3-1423.md)
+
+</td><td id=case-1424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]<br>[8パーツの重ね合わせ][g]<br>[@onomatoai](usecases/nb3-1424.md)
+
+</td></tr>
+<tr><td id=case-1425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]<br>[全身と胸像でリギング][g]<br>[@SushiNFTart](usecases/nb3-1425.md)
+
+</td><td id=case-1426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]<br>[6層と4つの表情][g]<br>[@VFXDESK](usecases/nb3-1426.md)
+
+</td><td id=case-1427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276>][g]<br>[中国語版の5体][g]<br>[@Sonata1015](usecases/nb3-1427.md)
+
+</td></tr>
+<tr><td id=case-1428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>][g]<br>[米国版の4体][g]<br>[@Sonata1015](usecases/nb3-1428.md)
+
+</td><td id=case-1429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276>][g]<br>[レオの口形3種][g]<br>[@qhgksdlrrj24-cyber](usecases/nb3-1429.md)
+
+</td><td id=case-1432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276>][g]<br>[Muse用の立ち絵][g]<br>[@riddi0908](usecases/nb3-1432.md)
+
+</td></tr>
+<tr><td id=case-1449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]<br>[NOAの2Dと3D共演][g]<br>[@CANINGUM](usecases/nb3-1449.md)
+
+</td><td id=case-1325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276>][g]<br>[32パーツから51層へ][g]<br>[@Fenglin-Maple](usecases/nb3-1325.md)
+
+</td><td id=case-1326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276>][g]<br>[トナカイのパーツ位置合わせ][g]<br>[@deadking8](usecases/nb3-1326.md)
+
+</td></tr>
+<tr><td id=case-1327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276>][g]<br>[まひろの4段階分割][g]<br>[@DarkTama](usecases/nb3-1327.md)
+
+</td><td id=case-1328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276>][g]<br>[セーラー服のミニキャラ][g]<br>[@guxixi278](usecases/nb3-1328.md)
+
+</td><td id=case-1329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276>][g]<br>[千問のベレー帽と三つ編み][g]<br>[@guxixi278](usecases/nb3-1329.md)
+
+</td></tr>
+<tr><td id=case-1330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276>][g]<br>[等身版のクジラ娘][g]<br>[@guxixi278](usecases/nb3-1330.md)
+
+</td><td id=case-1207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]<br>[視線が先に動く振り向き][g]<br>[@TqMiracle18260](usecases/nb3-1207.md)
+
+</td><td id=case-1208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]<br>[狐耳キャラの頬ふくらまし][g]<br>[@Elyvsaya](usecases/nb3-1208.md)
+
+</td></tr>
+<tr><td id=case-1209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]<br>[リボンの遅れ揺れ][g]<br>[@shinshin86](usecases/nb3-1209.md)
+
+</td><td id=case-1210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]<br>[頬つまみと照明][g]<br>[@AlexTanbz](usecases/nb3-1210.md)
+
+</td><td id=case-1211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]<br>[動きの奥行き検証][g]<br>[@PSueoka55133](usecases/nb3-1211.md)
+
+</td></tr>
+<tr><td id=case-1212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276>][g]<br>[表情の参考画][g]<br>[@RUsaginee3](usecases/nb3-1212.md)
+
+</td><td id=case-1213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276>][g]<br>[照明用深度マップ][g]<br>[@duramirmagus](usecases/nb3-1213.md)
+
+</td><td id=case-1214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276>][g]<br>[鯨鯨の48レイヤー][g]<br>[@Hidcote](usecases/nb3-1214.md)
+
+</td></tr>
+<tr><td id=case-1215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276>][g]<br>[KKYの50パーツ][g]<br>[@InaniPupp](usecases/nb3-1215.md)
+
+</td><td id=case-1102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]<br>[43層と58の操作項目][g]<br>[@DreamErislia](usecases/nb3-1102.md)
+
+</td><td id=case-1103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]<br>[斜め顔のリップシンク][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1103.md)
+
+</td></tr>
+<tr><td id=case-1104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]<br>[8秒のまばたきループ][g]<br>[@TqMiracle18260](usecases/nb3-1104.md)
+
+</td><td id=case-1105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]<br>[耳としっぽの揺れ][g]<br>[@PSueoka55133](usecases/nb3-1105.md)
+
+</td><td id=case-1106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]<br>[配信画面のアバター][g]<br>[@lolkain](usecases/nb3-1106.md)
+
+</td></tr>
+<tr><td id=case-1107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]<br>[マウスで操る影絵][g]<br>[@yihui&#95;indie](usecases/nb3-1107.md)
+
+</td><td id=case-1185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276>][g]<br>[リリーの38層][g]<br>[@vivianhaydon](usecases/nb3-1185.md)
+
+</td><td id=case-1186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]<br>[フードとランタン][g]<br>[@feezzz](usecases/nb3-1186.md)
+
+</td></tr>
+<tr><td id=case-1187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]<br>[まばたきの9段階][g]<br>[@HGNICK](usecases/nb3-1187.md)
+
+</td><td id=case-966>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]<br>[スマホで77パーツ][g]<br>[@hiyori&#95;oshilife](usecases/nb3-966.md)
+
+</td><td id=case-967>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]<br>[まばたき追跡][g]<br>[@parumezan6](usecases/nb3-967.md)
+
+</td></tr>
+<tr><td id=case-968>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]<br>[18層の表情][g]<br>[@ryuyen316](usecases/nb3-968.md)
+
+</td><td id=case-969>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]<br>[配信用モデル出力][g]<br>[@shino&#95;ojisan](usecases/nb3-969.md)
+
+</td><td id=case-970>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]<br>[OBSで14表情][g]<br>[@Elyvsaya](usecases/nb3-970.md)
+
+</td></tr>
+<tr><td id=case-971>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]<br>[手の追跡][g]<br>[@jjjContinue](usecases/nb3-971.md)
+
+</td><td id=case-972>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]<br>[声の案内役][g]<br>[@yuru&#95;Ai&#95;kun1](usecases/nb3-972.md)
+
+</td><td id=case-973>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]<br>[アバター再構成][g]<br>[@michanelm](usecases/nb3-973.md)
+
+</td></tr>
+<tr><td id=case-974>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]<br>[PSDからWebGL2へ][g]<br>[@TJJ&#95;Investing](usecases/nb3-974.md)
+
+</td><td id=case-975>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]<br>[Cubism自動操作][g]<br>[@lnkiai](usecases/nb3-975.md)
+
+</td><td id=case-976>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]<br>[二人の同時駆動][g]<br>[@cyhhuan](usecases/nb3-976.md)
+
+</td></tr>
+<tr><td id=case-977>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276>][g]<br>[口パク差分][g]<br>[@mitkusa](usecases/nb3-977.md)
+
+</td><td id=case-978>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]<br>[口パクの修正][g]<br>[@violette&#95;lrn](usecases/nb3-978.md)
+
+</td><td id=case-979>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]<br>[腕の崩れ][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-979.md)
+
+</td></tr>
+<tr><td id=case-980>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>][g]<br>[顔の切り抜き比較][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-980.md)
+
+</td><td id=case-981>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]<br>[78層のループ][g]<br>[@Shin0Asta](usecases/nb3-981.md)
+
+</td><td id=case-982>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]<br>[左右の照明][g]<br>[@MAIOproject05](usecases/nb3-982.md)
+
+</td></tr>
+<tr><td id=case-983>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]<br>[法線マップ照明][g]<br>[@MAIOproject05](usecases/nb3-983.md)
+
+</td><td id=case-984>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]<br>[前髪の影][g]<br>[@MAIOproject05](usecases/nb3-984.md)
+
+</td><td id=case-985>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]<br>[デスクトップペット][g]<br>[@hhxk233](usecases/nb3-985.md)
+
+</td></tr>
+<tr><td id=case-986>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276>][g]<br>[表情パーツ][g]<br>[@CatRick&#95;A](usecases/nb3-986.md)
+
+</td><td id=case-841>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]<br>[22パーツのアバター][g]<br>[@myuzezee](usecases/nb3-841.md)
+
+</td><td id=case-842>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]<br>[14層のWebGLアバター][g]<br>[@Seiya900608](usecases/nb3-842.md)
+
+</td></tr>
+<tr><td id=case-843>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]<br>[パーツ分けからMVへ][g]<br>[@hxhsandy](usecases/nb3-843.md)
+
+</td><td id=case-844>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]<br>[音量連動の口パク][g]<br>[@jjjContinue](usecases/nb3-844.md)
+
+</td><td id=case-845>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]<br>[WebGLでパーツを組む][g]<br>[@se&#95;akina](usecases/nb3-845.md)
+
+</td></tr>
+<tr><td id=case-846>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]<br>[髪揺れと視線][g]<br>[@SushiNFTart](usecases/nb3-846.md)
+
+</td><td id=case-847>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]<br>[Live2D用の分割][g]<br>[@noeffortx](usecases/nb3-847.md)
+
+</td><td id=case-848>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]<br>[スマホだけで制作][g]<br>[@CelestialLunaC](usecases/nb3-848.md)
+
+</td></tr>
+<tr><td id=case-849>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]<br>[バーチャル店主][g]<br>[@uzumakichangam](usecases/nb3-849.md)
+
+</td><td id=case-850>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]<br>[話せるWebGLキャラ][g]<br>[@RajanMCP](usecases/nb3-850.md)
+
+</td><td id=case-851>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]<br>[会話するマスコット][g]<br>[@turtleabyss](usecases/nb3-851.md)
+
+</td></tr>
+<tr><td id=case-852>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]<br>[VTuber動作テスト][g]<br>[@UNfukashigi](usecases/nb3-852.md)
+
+</td><td id=case-853>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]<br>[キャラのループ動画][g]<br>[@anemoia0409](usecases/nb3-853.md)
+
+</td><td id=case-854>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]<br>[一枚絵からアバターへ][g]<br>[@sayhi2ai&#95;jp](usecases/nb3-854.md)
+
+</td></tr>
+<tr><td id=case-855>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]<br>[リグの限界][g]<br>[@OKAI&#95;inin](usecases/nb3-855.md)
+
+</td><td id=case-819>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276>][g]<br>[壊れた2層を直す][g]<br>[@somiya&#95;621](usecases/nb3-819.md)
+
+</td><td id=case-816>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]<br>[表情パーツの不足][g]<br>[@HypedotStudio](usecases/nb3-816.md)
+
+</td></tr>
+<tr><td id=case-789>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]<br>[立体表情アプリ][g]<br>[@DrawnDoDrama](usecases/nb3-789.md)
+
+</td><td id=case-785>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]<br>[重力で垂れる髪][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-785.md)
+
+</td><td id=case-762>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]<br>[表情の時間軸][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-762.md)
+
+</td></tr>
+<tr><td id=case-741>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]<br>[声付き立ち絵][g]<br>[@nanaisaaaan](usecases/nb3-741.md)
+
+</td><td id=case-739>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]<br>[3DGS受付係][g]<br>[@ogawakyo](usecases/nb3-739.md)
+
+</td><td id=case-724>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276>][g]<br>[立ち絵の歪み][g]<br>[@serenamutsuki](usecases/nb3-724.md)
+
+</td></tr>
+<tr><td id=case-723>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276>][g]<br>[4点ずつ分解][g]<br>[@EnigmA61060363](usecases/nb3-723.md)
+
+</td><td id=case-722>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]<br>[Astraのモーフィング][g]<br>[@kokushing](usecases/nb3-722.md)
+
+</td><td id=case-716>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]<br>[ヘッドホンのずれ][g]<br>[@similarmet26508](usecases/nb3-716.md)
+
+</td></tr>
+<tr><td id=case-715>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276>][g]<br>[リグ制作記録][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-715.md)
+
+</td><td id=case-714>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]<br>[Ikiでパーツを動かす][g]<br>[@ryoma&#95;dq](usecases/nb3-714.md)
+
+</td><td id=case-713>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]<br>[アバター試作][g]<br>[@miihi&#95;akizuki](usecases/nb3-713.md)
+
+</td></tr>
+<tr><td id=case-710>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]<br>[12秒のループ][g]<br>[@makeryinc](usecases/nb3-710.md)
+
+</td><td id=case-709>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]<br>[Live2D動作テスト][g]<br>[@gongqing&#95;](usecases/nb3-709.md)
+
+</td><td id=case-708>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]<br>[口の動きを補間する][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-708.md)
+
+</td></tr>
+<tr><td id=case-707>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]<br>[Claude Codeで立ち絵を動かす][g]<br>[@Bianca&#95;AIart&#95;mu](usecases/nb3-707.md)
+
+</td><td id=case-706>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]<br>[触れる表情差分][g]<br>[@piyoroppi](usecases/nb3-706.md)
+
+</td><td id=case-705>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]<br>[HTML一枚で顔追跡][g]<br>[@masamunecode](usecases/nb3-705.md)
+
+</td></tr>
+<tr><td id=case-702>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]<br>[一枚絵のリグ手順][g]<br>[@coffeecake6124](usecases/nb3-702.md)
+
+</td><td id=case-701>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]<br>[音声付きノベルゲーム][g]<br>[@214Hh3](usecases/nb3-701.md)
+
+</td><td id=case-694>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]<br>[髪揺れの比較][g]<br>[@vm3jp6u04](usecases/nb3-694.md)
+
+</td></tr>
+<tr><td id=case-693>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]<br>[44層のアバター照明][g]<br>[@pengx17](usecases/nb3-693.md)
+
+</td><td id=case-692>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]<br>[9方向の視線][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-692.md)
+
+</td><td id=case-691>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]<br>[WebGL2の顔追跡][g]<br>[@vonzoxo](usecases/nb3-691.md)
+
+</td></tr>
+<tr><td id=case-665>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276>][g]<br>[頭部追跡アバターの素材を準備する][g]<br>[@ZziorizZz](usecases/665.md)
+
+</td><td id=case-664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]<br>[解説動画用のVTuberアバターを作る][g]<br>[@kyokoapplab](usecases/664.md)
+
+</td><td id=case-663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]<br>[Claudeで作ったビューアーで分割した立ち絵を動かす][g]<br>[@tdk&#95;yori](usecases/663.md)
+
+</td></tr>
+<tr><td id=case-662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]<br>[14レイヤーでブラウザ向けLive2Dリグを作る][g]<br>[@ZYmvh](usecases/662.md)
+
+</td><td id=case-639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]<br>[Nano BananaとAntigravityで立ち絵を動かす][g]<br>[@ShangW39731](usecases/639.md)
+
+</td><td id=case-638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]<br>[顔追跡アバターをリアルタイムで試す][g]<br>[@cheerselflin](usecases/638.md)
+
+</td></tr>
+<tr><td id=case-637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]<br>[リグの閉じ目と口の形を差し替える][g]<br>[@yukidaruma05329](usecases/637.md)
+
+</td><td id=case-636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]<br>[オリジナルのクジラアバター「汐未央」をリギングする][g]<br>[@MarkBaii](usecases/636.md)
+
+</td><td id=case-635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]<br>[EvoLinkのLive2Dスキルで操作できるアバターを作る][g]<br>[@EvoLinkAi](usecases/635.md)
+
+</td></tr>
+<tr><td id=case-596>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]<br>[ポートレートを分割してまばたきするアバターを作る][g]<br>[@ojigineko&#95;tips](usecases/596.md)
+
+</td><td id=case-595>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]<br>[Geminiへのリクエストを分けてLive2Dパーツを切り出す][g]<br>[@sep&#95;is&#95;heim](usecases/595.md)
+
+</td><td id=case-531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]<br>[ローカルの立ち絵を分割してリアルタイム顔追跡に使う][g]<br>[@DiffFromhesh](usecases/531.md)
+
+</td></tr>
+<tr><td id=case-530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]<br>[素のHTMLとJavaScriptで2D素材をリギングする][g]<br>[@21stSellout](usecases/530.md)
+
+</td><td id=case-529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]<br>[Codexでバーチャルアバターをリギングする][g]<br>[@koresukidayou](usecases/529.md)
+
+</td><td id=case-528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276>][g]<br>[Live2D用レイヤーを準備して手作業でリグを仕上げる][g]<br>[@sylanko](usecases/528.md)
+
+</td></tr>
+<tr><td id=case-527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]<br>[画像4枚とHTMLファイル1つでアバターを動かす][g]<br>[@nekomenboost](usecases/527.md)
+
+</td><td id=case-526>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]<br>[ゲームキャラクターをLive2Dアバターとしてリギングする][g]<br>[@takashikiso](usecases/526.md)
+
+</td><td id=case-525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]<br>[Antigravityでリップシンクするアバターを作る][g]<br>[@shibaDoggs](usecases/525.md)
+
+</td></tr>
+<tr><td id=case-524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]<br>[ElevenLabsでレイヤー分けしたVTuberに声を付ける][g]<br>[@niramayo2096](usecases/524.md)
+
+</td><td id=case-523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]<br>[スタンプを書き出せるブラウザ向けアバター工房を作る][g]<br>[@yunfei&#95;liu0216](usecases/523.md)
+
+</td><td id=case-522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]<br>[キツネのアバターに向きの変わる鼻を付ける][g]<br>[@Elyvsaya](usecases/522.md)
+
+</td></tr>
+<tr><td id=case-521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]<br>[レイヤー素材でエージェントのデスクトップペットを改良する][g]<br>[@ai&#95;edisonZ](usecases/521.md)
+
+</td><td id=case-520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]<br>[アバターを25個のRGBAパーツに分ける][g]<br>[@jiao&#95;jian71924](usecases/520.md)
+
+</td><td id=case-519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]<br>[Webカメラの顔追跡に対応した4Kアバターを作る][g]<br>[@shokupan&#95;yu](usecases/519.md)
+
+</td></tr>
+<tr><td id=case-518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]<br>[強いパースの立ち絵でLive2D制作環境を再現する][g]<br>[@Felixlmjz](usecases/518.md)
+
+</td><td id=case-517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]<br>[Webカメラで44パーツのアバターを動かす][g]<br>[@jjjContinue](usecases/517.md)
+
+</td><td id=case-516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]<br>[キャラクターの座標にLive2Dレイヤーを揃える][g]<br>[@Peter05704721](usecases/516.md)
+
+</td></tr>
+<tr><td id=case-509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]<br>[Live2D立ち絵を部位ごとに34パーツに分ける][g]<br>[@videoai&#95;otaku](usecases/509.md)
+
+</td><td id=case-508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]<br>[29枚の透過PNGでレトロアニメのキャラをGodotで動かす][g]<br>[@KanaWorks&#95;AI](usecases/508.md)
+
+</td><td id=case-507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]<br>[Live2Dのレイヤー設計と切り分けを自動化する][g]<br>[@mingzi206](usecases/507.md)
+
+</td></tr>
+<tr><td id=case-506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]<br>[参考画像1枚から28パーツのWebGLパペットを作る][g]<br>[@Mulight](usecases/506.md)
+
+</td><td id=case-502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]<br>[難しいポーズでキャラクターのパーツ分割を検証][g]<br>[@AiQLee](usecases/502.md)
+
+</td><td id=case-501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]<br>[Live2D準備アプリで18パーツを確認][g]<br>[@pokomko127](usecases/501.md)
+
+</td></tr>
+<tr><td id=case-500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]<br>[音声の音量でSVGアバターの口を動かす][g]<br>[@piyoroppi](usecases/500.md)
+
+</td><td id=case-499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]<br>[WebGLでレイヤー分けしたゲームキャラを待機アニメにする][g]<br>[@haiz&#95;ai](usecases/499.md)
+
+</td><td id=case-498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]<br>[14レイヤーで話すキャラクターの自己紹介を制作][g]<br>[@GeekCatX](usecases/498.md)
+
+</td></tr>
+<tr><td id=case-497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]<br>[Cubism Editorで分割パーツをリグ化][g]<br>[@naoyuki&#95;okada](usecases/497.md)
+
+</td><td id=case-496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]<br>[カメラ追跡を分割済みアバターに追加][g]<br>[@de&#95;nier&#95;ai](usecases/496.md)
+
+</td><td id=case-463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>][g]<br>[OBSで解説を収録するためのアバターを作る][g]<br>[@Re7&#95;AI](usecases/463.md)
+
+</td></tr>
+<tr><td id=case-473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]<br>[立ち絵を30層以上に分けてアバターを動かす][g]<br>[@AIiswonder](usecases/473.md)
+
+</td><td id=case-450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]<br>[影絵の人形を操作できる2Dモデルにする][g]<br>[@eliza&#95;huang](usecases/450.md)
+
+</td><td id=case-429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276>][g]<br>[隠れたパーツも補うLive2D素材分割][g]<br>[@sayaka&#95;aiart](usecases/429.md)
+
+</td></tr>
+<tr><td id=case-424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]<br>[ゲーム用の動く立ち絵を用意][g]<br>[@IHayato](usecases/424.md)
+
+</td><td id=case-399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]<br>[レイヤー分け素材の待機モーション][g]<br>[@rororoAIrororo](usecases/399.md)
+
+</td><td id=case-301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]<br>[10層のサイバー女王蜂アバター][g]<br>[@Pulsar&#95;K&#95;AI](usecases/301.md)
+
+</td></tr>
+<tr><td id=case-290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>][g]<br>[一枚絵から花びらの物理演出付きLive2D風アニメを制作][g]<br>[@jorgecif](usecases/290.md)
+
+</td><td id=case-284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]<br>[ブラウザのキャラクターリグで大きな首振りを試す][g]<br>[@snakeseas](usecases/284.md)
+
+</td><td id=case-215>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276>][g]<br>[4レイヤーのマスコットをHTMLで動かす][g]<br>[@sotongshi](usecases/215.md)
+
+</td></tr>
+<tr><td id=case-169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[キャラクターを47パーツに分けてフェイストラッキング][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[DeepSeekのクジラを操作できるLive2Dキャラクターに][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td><td id=case-171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[KomaRigで1枚のイラストを操作可能なアバターに][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td></tr>
+<tr><td id=case-172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]<br>[LivLiv-R3-NBで2Dキャラクターを自動リギング][g]<br>[@yeko&#95;L](usecases/172.md)
+
+</td><td id=case-37>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]<br>[イラストにリグを入れてLive2D風アバターを作る][g]<br>[@de&#95;nier&#95;ai](usecases/37.md)
+
+</td><td id=case-173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[レイヤー分割したイラストをWebGLで動かす][g]<br>[@kumi0708](usecases/173.md)
+
+</td></tr>
+<tr><td id=case-98>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[素のHTMLとJavaScriptで生成素材にリグを入れる][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-41>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]<br>[Gemini Tasksでアバターを作る][g]<br>[@tetumemo](usecases/41.md)
+
+</td><td id=case-40>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]<br>[1枚のキャラクター画像からLive2D風アニメーションを作る][g]<br>[@Majin&#95;AppSheet](usecases/40.md)
+
+</td></tr>
+<tr><td id=case-43>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]<br>[稲妻の走る衣装でキャラクターを動かす][g]<br>[@nemumusitocha](usecases/43.md)
+
+</td><td id=case-174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]<br>[Museで個別に生成したキャラクターパーツを動かす][g]<br>[@momotomo1](usecases/174.md)
+
+</td><td id=case-175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]<br>[動くアバターをMuseチャットと音声に連動させる][g]<br>[@memuringo7544](usecases/175.md)
+
+</td></tr>
+<tr><td id=case-38>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]<br>[2回のリクエストでキャラクターを17レイヤーに分解][g]<br>[@rickye55](usecases/38.md)
+
+</td><td id=case-42>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276>][g]<br>[キャラクターからエフェクトを分離][g]<br>[@GianMattya](usecases/42.md)
+
+</td><td id=case-47>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]<br>[1回のAPI呼び出しでキャラクターのパーツを分離][g]<br>[@yugen&#95;matuni](usecases/47.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 ウェブデザイン
 
-[パララックスサイト](#web-parallax) (33) · [インタラクティブサイト](#web-interactive) (114)
+[パララックスサイト](#web-parallax) (34) · [インタラクティブサイト](#web-interactive) (120)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="コミュニティの Web サイト作例（30 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ コミュニティの Web サイト作例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="パララックススキル（34 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ パララックススキル（34 秒）</a></sub></td></tr>
@@ -236,17 +900,154 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-1439 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276><br>スクロールで動くコーヒー</a><a href=usecases/nb3-1439.md>+</a></td><td id=case-1332 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276><br>オニバス収穫のスクロール演出</a><a href=usecases/nb3-1332.md>+</a></td><td id=case-1342 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>被写体の後ろを通る見出し</a><a href=usecases/nb3-1342.md>+</a></td></tr>
-<tr><td id=case-1344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵をスクロールで動かす</a><a href=usecases/nb3-1344.md>+</a></td><td id=case-1345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>水晶が光るスクロール演出</a><a href=usecases/nb3-1345.md>+</a></td><td id=case-1216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロール視差スキル</a><a href=usecases/nb3-1216.md>+</a></td></tr>
-<tr><td id=case-1108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>多層ポートフォリオ</a><a href=usecases/nb3-1108.md>+</a></td><td id=case-1114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>卓上アクアリウム</a><a href=usecases/nb3-1114.md>+</a></td><td id=case-987><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>清明上河図の夜</a><a href=usecases/nb3-987.md>+</a></td></tr>
-<tr><td id=case-858><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロール分解</a><a href=usecases/nb3-858.md>+</a></td><td id=case-698><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>15層の視差サイト</a><a href=usecases/nb3-698.md>+</a></td><td id=case-717><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>人物の背後の見出し</a><a href=usecases/nb3-717.md>+</a></td></tr>
-<tr><td id=case-510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>6レイヤーで雲海のスクロール演出を作る</a><a href=usecases/510.md>+</a></td><td id=case-718><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロール演出</a><a href=usecases/nb3-718.md>+</a></td><td id=case-711><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールと質感</a><a href=usecases/nb3-711.md>+</a></td></tr>
-<tr><td id=case-699><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>隠れた格子窓の復元</a><a href=usecases/nb3-699.md>+</a></td><td id=case-618><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>奥行きに反応する商品サイトを作る</a><a href=usecases/618.md>+</a></td><td id=case-562><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1文のプロンプトでパララックスページを作る</a><a href=usecases/562.md>+</a></td></tr>
-<tr><td id=case-558><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>オープンなエージェントスキルでスクロールサイトを作る</a><a href=usecases/558.md>+</a></td><td id=case-557><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>家の写真1枚からパララックスサイトを作る</a><a href=usecases/557.md>+</a></td><td id=case-556><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4レイヤーのライティングを操作できるページを作る</a><a href=usecases/556.md>+</a></td></tr>
-<tr><td id=case-554><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ランディングページの写真レイヤーをスクロールに連動させる</a><a href=usecases/554.md>+</a></td><td id=case-553><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>5レイヤーでCSSスクロール連動のヒーロー画面を作る</a><a href=usecases/553.md>+</a></td><td id=case-511><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>LPの見出しを奥行きレイヤーの間に置く</a><a href=usecases/511.md>+</a></td></tr>
-<tr><td id=case-334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>視差スクロールのトップ画面を昼夜で切り替える</a><a href=usecases/334.md>+</a></td><td id=case-316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分解した写真をスクロールサイトにする</a><a href=usecases/316.md>+</a></td><td id=case-312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールでヘッドホンの構造を段階表示</a><a href=usecases/312.md>+</a></td></tr>
-<tr><td id=case-265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>宋代の帳中香づくりを視差サイトで紹介</a><a href=usecases/265.md>+</a></td><td id=case-211><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過レイヤーから映画風のスクロールサイトを制作</a><a href=usecases/211.md>+</a></td><td id=case-176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過レイヤーでスクロール視差を作る</a><a href=usecases/176.md>+</a></td></tr>
-<tr><td id=case-115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>パララックススキルでスクロール連動ページを作る</a><a href=usecases/115.md>+</a></td><td id=case-96><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過素材でスクロール連動の視差を作る</a><a href=usecases/96.md>+</a></td><td id=case-94><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写真を分解してスクロール連動の視差を作る</a><a href=usecases/94.md>+</a></td></tr>
+<tr><td id=case-1557 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>][g]<br>[視点で変わる画廊][g]<br>[@Wesley-D5](usecases/nb3-1557.md)
+
+</td><td id=case-1439 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>][g]<br>[スクロールで動くコーヒー][g]<br>[@eshaan-eshaan](usecases/nb3-1439.md)
+
+</td><td id=case-1332 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>][g]<br>[オニバス収穫のスクロール演出][g]<br>[@ashlex21](usecases/nb3-1332.md)
+
+</td></tr>
+<tr><td id=case-1342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]<br>[被写体の後ろを通る見出し][g]<br>[@JonMacBiz](usecases/nb3-1342.md)
+
+</td><td id=case-1344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]<br>[一枚絵をスクロールで動かす][g]<br>[@taiyaki&#95;ai3](usecases/nb3-1344.md)
+
+</td><td id=case-1345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]<br>[水晶が光るスクロール演出][g]<br>[@aibiceps](usecases/nb3-1345.md)
+
+</td></tr>
+<tr><td id=case-1216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]<br>[スクロール視差スキル][g]<br>[@adrien&#95;ninet](usecases/nb3-1216.md)
+
+</td><td id=case-1108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]<br>[多層ポートフォリオ][g]<br>[@thebrandonmbest](usecases/nb3-1108.md)
+
+</td><td id=case-1114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]<br>[卓上アクアリウム][g]<br>[@FiniYang](usecases/nb3-1114.md)
+
+</td></tr>
+<tr><td id=case-987>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]<br>[清明上河図の夜][g]<br>[@jiangding01](usecases/nb3-987.md)
+
+</td><td id=case-858>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]<br>[スクロール分解][g]<br>[@husky&#95;&#95;create](usecases/nb3-858.md)
+
+</td><td id=case-698>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]<br>[15層の視差サイト][g]<br>[@sunset&#95;evm](usecases/nb3-698.md)
+
+</td></tr>
+<tr><td id=case-717>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]<br>[人物の背後の見出し][g]<br>[@lucass0x](usecases/nb3-717.md)
+
+</td><td id=case-510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]<br>[6レイヤーで雲海のスクロール演出を作る][g]<br>[@wad0427](usecases/510.md)
+
+</td><td id=case-718>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]<br>[スクロール演出][g]<br>[@himanshubuildss](usecases/nb3-718.md)
+
+</td></tr>
+<tr><td id=case-711>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]<br>[スクロールと質感][g]<br>[@is&#95;doro](usecases/nb3-711.md)
+
+</td><td id=case-699>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]<br>[隠れた格子窓の復元][g]<br>[@CodeQuest&#95;work](usecases/nb3-699.md)
+
+</td><td id=case-618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]<br>[奥行きに反応する商品サイトを作る][g]<br>[@WANGLIAO256442](usecases/618.md)
+
+</td></tr>
+<tr><td id=case-562>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]<br>[1文のプロンプトでパララックスページを作る][g]<br>[@cohnen](usecases/562.md)
+
+</td><td id=case-558>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]<br>[オープンなエージェントスキルでスクロールサイトを作る][g]<br>[@amananimates](usecases/558.md)
+
+</td><td id=case-557>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]<br>[家の写真1枚からパララックスサイトを作る][g]<br>[@mandy&#95;mandex](usecases/557.md)
+
+</td></tr>
+<tr><td id=case-556>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]<br>[4レイヤーのライティングを操作できるページを作る][g]<br>[@SRB0096](usecases/556.md)
+
+</td><td id=case-554>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]<br>[ランディングページの写真レイヤーをスクロールに連動させる][g]<br>[@tobiadonadon&#95;](usecases/554.md)
+
+</td><td id=case-553>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]<br>[5レイヤーでCSSスクロール連動のヒーロー画面を作る][g]<br>[@Moblacksoil](usecases/553.md)
+
+</td></tr>
+<tr><td id=case-511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]<br>[LPの見出しを奥行きレイヤーの間に置く][g]<br>[@ClaudeCode&#95;UT](usecases/511.md)
+
+</td><td id=case-334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]<br>[視差スクロールのトップ画面を昼夜で切り替える][g]<br>[@morion4000](usecases/334.md)
+
+</td><td id=case-316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]<br>[レイヤー分解した写真をスクロールサイトにする][g]<br>[@AlenS0910](usecases/316.md)
+
+</td></tr>
+<tr><td id=case-312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]<br>[スクロールでヘッドホンの構造を段階表示][g]<br>[@a&#95;chmerev](usecases/312.md)
+
+</td><td id=case-265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]<br>[宋代の帳中香づくりを視差サイトで紹介][g]<br>[@BojklL8928](usecases/265.md)
+
+</td><td id=case-211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]<br>[透過レイヤーから映画風のスクロールサイトを制作][g]<br>[@viktoroddy](usecases/211.md)
+
+</td></tr>
+<tr><td id=case-176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]<br>[透過レイヤーでスクロール視差を作る][g]<br>[@awe0&#95;io](usecases/176.md)
+
+</td><td id=case-115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]<br>[パララックススキルでスクロール連動ページを作る][g]<br>[@woleswoosh](usecases/115.md)
+
+</td><td id=case-96>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]<br>[透過素材でスクロール連動の視差を作る][g]<br>[@genevieve&#95;&#95;h](usecases/96.md)
+
+</td></tr>
+<tr><td id=case-94>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]<br>[写真を分解してスクロール連動の視差を作る][g]<br>[@nateherk](usecases/94.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -254,44 +1055,526 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### インタラクティブサイト
 
 <table><tbody valign=top>
-<tr><td id=case-1440 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276><br>植民地時代のサイト素材</a><a href=usecases/nb3-1440.md>+</a></td><td id=case-1471 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポインターの照明</a><a href=usecases/nb3-1471.md>+</a></td><td id=case-1472 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>黒いヘルメットのサイト</a><a href=usecases/nb3-1472.md>+</a></td></tr>
-<tr><td id=case-1331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>表情9種と衣装7着</a><a href=usecases/nb3-1331.md>+</a></td><td id=case-1333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276><br>3通りの作品集</a><a href=usecases/nb3-1333.md>+</a></td><td id=case-1336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276><br>音に反応する灰の森</a><a href=usecases/nb3-1336.md>+</a></td></tr>
-<tr><td id=case-1343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>回せるビデオ棚</a><a href=usecases/nb3-1343.md>+</a></td><td id=case-1346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>植物作品集の葉カーソル</a><a href=usecases/nb3-1346.md>+</a></td><td id=case-1347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>袋入り商品ビューア</a><a href=usecases/nb3-1347.md>+</a></td></tr>
-<tr><td id=case-1218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>子猫の祝日アルバム</a><a href=usecases/nb3-1218.md>+</a></td><td id=case-1219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Loopkinのキャラクター</a><a href=usecases/nb3-1219.md>+</a></td><td id=case-1220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>弾むユニフォーム切替</a><a href=usecases/nb3-1220.md>+</a></td></tr>
-<tr><td id=case-1221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>演奏できるドラムマシン写真</a><a href=usecases/nb3-1221.md>+</a></td><td id=case-1222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>異世界ASCIIカメラ</a><a href=usecases/nb3-1222.md>+</a></td><td id=case-1223><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1995年のタイムズスクエア</a><a href=usecases/nb3-1223.md>+</a></td></tr>
-<tr><td id=case-1287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276><br>作品集のメイン画像</a><a href=usecases/nb3-1287.md>+</a></td><td id=case-1288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ヘアライン鋼の背景</a><a href=usecases/nb3-1288.md>+</a></td><td id=case-1109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>81通りの模様替え</a><a href=usecases/nb3-1109.md>+</a></td></tr>
-<tr><td id=case-1110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>傾きで光る腕時計</a><a href=usecases/nb3-1110.md>+</a></td><td id=case-1111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>猫の視線を9方向に</a><a href=usecases/nb3-1111.md>+</a></td><td id=case-1112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4層の試着室</a><a href=usecases/nb3-1112.md>+</a></td></tr>
-<tr><td id=case-1113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGLで宇宙遊泳</a><a href=usecases/nb3-1113.md>+</a></td><td id=case-1115><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ロボットの注文画面</a><a href=usecases/nb3-1115.md>+</a></td><td id=case-1116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザで遊ぶ8作</a><a href=usecases/nb3-1116.md>+</a></td></tr>
-<tr><td id=case-1188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276><br>街灯7灯の個別調光</a><a href=usecases/nb3-1188.md>+</a></td><td id=case-1189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アクセサリーの重ね付け</a><a href=usecases/nb3-1189.md>+</a></td><td id=case-1197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276><br>昼と夜の宝石店</a><a href=usecases/nb3-1197.md>+</a></td></tr>
-<tr><td id=case-1097><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276><br>カーソルで人物写真の光を動かす</a><a href=usecases/nb3-1097.md>+</a></td><td id=case-988><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>京都の個別照明</a><a href=usecases/nb3-988.md>+</a></td><td id=case-989><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276><br>6枚でMiniDV</a><a href=usecases/nb3-989.md>+</a></td></tr>
-<tr><td id=case-990><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>重ねるジュエリー</a><a href=usecases/nb3-990.md>+</a></td><td id=case-991><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>絹の墨絵</a><a href=usecases/nb3-991.md>+</a></td><td id=case-992><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カンプから実装</a><a href=usecases/nb3-992.md>+</a></td></tr>
-<tr><td id=case-993><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>車の着せ替え</a><a href=usecases/nb3-993.md>+</a></td><td id=case-994><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー選択</a><a href=usecases/nb3-994.md>+</a></td><td id=case-995><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚からF40</a><a href=usecases/nb3-995.md>+</a></td></tr>
-<tr><td id=case-1059><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276><br>Museの会話キャラ</a><a href=usecases/nb3-1059.md>+</a></td><td id=case-856><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ジュエリー試着</a><a href=usecases/nb3-856.md>+</a></td><td id=case-859><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ショーウィンドウ着せ替え</a><a href=usecases/nb3-859.md>+</a></td></tr>
-<tr><td id=case-860><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クレーンゲームの6灯</a><a href=usecases/nb3-860.md>+</a></td><td id=case-861><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>撮影セットの下見</a><a href=usecases/nb3-861.md>+</a></td><td id=case-862><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>製品透視スライダー</a><a href=usecases/nb3-862.md>+</a></td></tr>
-<tr><td id=case-863><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>触れるイラスト</a><a href=usecases/nb3-863.md>+</a></td><td id=case-864><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動かせるドールハウス</a><a href=usecases/nb3-864.md>+</a></td><td id=case-865><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsレイヤー表示</a><a href=usecases/nb3-865.md>+</a></td></tr>
-<tr><td id=case-866><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>MV内を移動</a><a href=usecases/nb3-866.md>+</a></td><td id=case-867><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>分解図ビューア</a><a href=usecases/nb3-867.md>+</a></td><td id=case-868><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>街の絵をコード化</a><a href=usecases/nb3-868.md>+</a></td></tr>
-<tr><td id=case-828><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールで着替え</a><a href=usecases/nb3-828.md>+</a></td><td id=case-795><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>雨夜の灯籠4基</a><a href=usecases/nb3-795.md>+</a></td><td id=case-808><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>影も動くドラッグ</a><a href=usecases/nb3-808.md>+</a></td></tr>
-<tr><td id=case-820><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャンドルのサイト</a><a href=usecases/nb3-820.md>+</a></td><td id=case-811><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>デザインから公開へ</a><a href=usecases/nb3-811.md>+</a></td><td id=case-801><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276><br>テーマ切替画面</a><a href=usecases/nb3-801.md>+</a></td></tr>
-<tr><td id=case-780><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>製茶工程をスクロール</a><a href=usecases/nb3-780.md>+</a></td><td id=case-745><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsの操作画面</a><a href=usecases/nb3-745.md>+</a></td><td id=case-732><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>固定構図の商品照明</a><a href=usecases/nb3-732.md>+</a></td></tr>
-<tr><td id=case-726><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGLの雪</a><a href=usecases/nb3-726.md>+</a></td><td id=case-719><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールレシピ</a><a href=usecases/nb3-719.md>+</a></td><td id=case-697><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>立体カード編集</a><a href=usecases/nb3-697.md>+</a></td></tr>
-<tr><td id=case-683><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>サイバーパンクの風景をWebアプリにする</a><a href=usecases/683.md>+</a></td><td id=case-680><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザで動く影絵の舞台を作る</a><a href=usecases/680.md>+</a></td><td id=case-650><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>MontyとThree.jsでNASAの写真を再現する</a><a href=usecases/650.md>+</a></td></tr>
-<tr><td id=case-622><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2つ目の部屋に操作できる照明を追加する</a><a href=usecases/622.md>+</a></td><td id=case-621><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsでミニチュアのサイバー都市を探索する</a><a href=usecases/621.md>+</a></td><td id=case-620><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Codexで素材を使った6つのインタラクティブデモを作る</a><a href=usecases/620.md>+</a></td></tr>
-<tr><td id=case-619><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レトロなゲームセンター風のランディングページを作る</a><a href=usecases/619.md>+</a></td><td id=case-568><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>絵画を探索できる謎解きシーンに変える</a><a href=usecases/568.md>+</a></td><td id=case-567><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過の商品ステッカーで動くショップを作る</a><a href=usecases/567.md>+</a></td></tr>
-<tr><td id=case-566><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>R34のカスタムパーツを操作できる図鑑を作る</a><a href=usecases/566.md>+</a></td><td id=case-565><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>座席と時間帯を選んでレストランの眺めを確認する</a><a href=usecases/565.md>+</a></td><td id=case-564><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>室内の間接照明シミュレーターを作る</a><a href=usecases/564.md>+</a></td></tr>
-<tr><td id=case-563><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>購入できる商品シーンにフォーカスリングを加える</a><a href=usecases/563.md>+</a></td><td id=case-561><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールに同期するフレームでCanvasページを動かす</a><a href=usecases/561.md>+</a></td><td id=case-560><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276><br>スクロール演出のあるチョコレート商品サイトを公開する</a><a href=usecases/560.md>+</a></td></tr>
-<tr><td id=case-559><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過素材をスクロールサイト制作スキルで使う</a><a href=usecases/559.md>+</a></td><td id=case-555><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アイソメトリックなサイトで10個のSVGパーツを動かす</a><a href=usecases/555.md>+</a></td><td id=case-474><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クロワッサンのスクロールサイトを山西の麺料理版に作り替える</a><a href=usecases/474.md>+</a></td></tr>
-<tr><td id=case-417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過素材を使ったインタラクティブなグリーティングカード</a><a href=usecases/417.md>+</a></td><td id=case-366><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>演奏できる楽器8種に生成した操作パネルを追加</a><a href=usecases/366.md>+</a></td><td id=case-347><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276><br>透過アイコン素材でウェブサイトを再設計</a><a href=usecases/347.md>+</a></td></tr>
-<tr><td id=case-345><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロールに合わせてジンジャーブレッドハウスを焼く</a><a href=usecases/345.md>+</a></td><td id=case-328><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>オープンソースのキャンバスエディターを制作</a><a href=usecases/328.md>+</a></td><td id=case-287><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>lo-rain用の操作できる壁紙を作る</a><a href=usecases/287.md>+</a></td></tr>
-<tr><td id=case-282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過の小物画像からバッグの中身を見せるサイトを制作</a><a href=usecases/282.md>+</a></td><td id=case-271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した参照画像とテクスチャでシーンを構築</a><a href=usecases/271.md>+</a></td><td id=case-266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成画像2枚で3Dブランドツールを制作</a><a href=usecases/266.md>+</a></td></tr>
-<tr><td id=case-264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スクロール型ランディングページ用の商品画像</a><a href=usecases/264.md>+</a></td><td id=case-245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写真から操作できるウェブデモを3つ作る</a><a href=usecases/245.md>+</a></td><td id=case-209><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成画像を使った3種類の対話型プロトタイプ</a><a href=usecases/209.md>+</a></td></tr>
-<tr><td id=case-207><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したマテリアルマップで操作に応じて照明を変える</a><a href=usecases/207.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成素材で遊べるブラウザ向けダンジョンゲームを作る</a><a href=usecases/182.md>+</a></td><td id=case-181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3とGemini 4 Neonを組み合わせたウェブデモ</a><a href=usecases/181.md>+</a></td></tr>
-<tr><td id=case-179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claudeでデザイン案を動くサイトにする</a><a href=usecases/179.md>+</a></td><td id=case-178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深度・法線マップで操作可能な2.5Dシーンを作る</a><a href=usecases/178.md>+</a></td><td id=case-177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ワシントン・スクエア・アーチを5層の深度で再照明</a><a href=usecases/177.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分割したイラストをWebGLで動かす</a><a href=usecases/173.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276><br>KomaRigで1枚のイラストを操作可能なアバターに</a><a href=usecases/171.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>DeepSeekのクジラを操作できるLive2Dキャラクターに</a><a href=usecases/170.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターを47パーツに分けてフェイストラッキング</a><a href=usecases/169.md>+</a></td><td id=case-116><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>インタラクティブなアドベントカレンダーを作る</a><a href=usecases/116.md>+</a></td><td id=case-113><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>AntigravityでWebページの修正を繰り返す</a><a href=usecases/113.md>+</a></td></tr>
-<tr><td id=case-112><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>平面画像からインタラクティブな室内シーンを作る</a><a href=usecases/112.md>+</a></td><td id=case-109><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>菓子のイラストをインタラクティブなWebページにする</a><a href=usecases/109.md>+</a></td><td id=case-106><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276><br>生成したWebデザイン案をエージェントで実装</a><a href=usecases/106.md>+</a></td></tr>
-<tr><td id=case-104><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したパノラマ画像をブラウザーで見る</a><a href=usecases/104.md>+</a></td><td id=case-101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成マップでリアルタイムに照明を変える</a><a href=usecases/101.md>+</a></td><td id=case-99><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsでブラウザーのシーンを動かす</a><a href=usecases/99.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>素のHTMLとJavaScriptで生成素材にリグを入れる</a><a href=usecases/98.md>+</a></td><td id=case-97><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>インタラクティブなWebシーンを12種作る</a><a href=usecases/97.md>+</a></td><td id=case-95><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザーのコンセプト画像からインタラクティブサイトを作る</a><a href=usecases/95.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>参照画像から透明背景のスプライトを作るツール</a><a href=usecases/88.md>+</a></td><td id=case-87><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚の画像からブラウザーで照明を調整</a><a href=usecases/87.md>+</a></td><td id=case-23><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4種の生成マップで東京のジャズバーを照らし直す</a><a href=usecases/23.md>+</a></td></tr>
+<tr><td id=case-1558 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]<br>[立ち絵を包む砂粒][g]<br>[@parabell&#95;life](usecases/nb3-1558.md)
+
+</td><td id=case-1559 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]<br>[AirPodsで光を動かす][g]<br>[@lahiru](usecases/nb3-1559.md)
+
+</td><td id=case-1560 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>][g]<br>[同じ部屋の昼と夜][g]<br>[@Eidosss](usecases/nb3-1560.md)
+
+</td></tr>
+<tr><td id=case-1586>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[ポーランドの夜道][g]<br>[@Greg&#95;GL&#95;87](usecases/nb3-1586.md)
+
+</td><td id=case-1588>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[変形する蛇][g]<br>[@thtbee&#95;](usecases/nb3-1588.md)
+
+</td><td id=case-1590>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[ベアフット靴の販売ページ][g]<br>[@AdityaKTech](usecases/nb3-1590.md)
+
+</td></tr>
+<tr><td id=case-1440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>][g]<br>[植民地時代のサイト素材][g]<br>[@adriancs2](usecases/nb3-1440.md)
+
+</td><td id=case-1471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]<br>[ポインターの照明][g]<br>[@gcduncombe](usecases/nb3-1471.md)
+
+</td><td id=case-1472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]<br>[黒いヘルメットのサイト][g]<br>[@ZarlaAI](usecases/nb3-1472.md)
+
+</td></tr>
+<tr><td id=case-1331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]<br>[表情9種と衣装7着][g]<br>[@AI&#95;swwww](usecases/nb3-1331.md)
+
+</td><td id=case-1333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>][g]<br>[3通りの作品集][g]<br>[@HatoSei03](usecases/nb3-1333.md)
+
+</td><td id=case-1336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>][g]<br>[音に反応する灰の森][g]<br>[@AljGe](usecases/nb3-1336.md)
+
+</td></tr>
+<tr><td id=case-1343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]<br>[回せるビデオ棚][g]<br>[@BuildMotions](usecases/nb3-1343.md)
+
+</td><td id=case-1346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]<br>[植物作品集の葉カーソル][g]<br>[@vamsibatchuk](usecases/nb3-1346.md)
+
+</td><td id=case-1347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]<br>[袋入り商品ビューア][g]<br>[@Nomandsign](usecases/nb3-1347.md)
+
+</td></tr>
+<tr><td id=case-1218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]<br>[子猫の祝日アルバム][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1218.md)
+
+</td><td id=case-1219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]<br>[Loopkinのキャラクター][g]<br>[@BuildMotions](usecases/nb3-1219.md)
+
+</td><td id=case-1220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]<br>[弾むユニフォーム切替][g]<br>[@SsamGpt](usecases/nb3-1220.md)
+
+</td></tr>
+<tr><td id=case-1221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]<br>[演奏できるドラムマシン写真][g]<br>[@gcduncombe](usecases/nb3-1221.md)
+
+</td><td id=case-1222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]<br>[異世界ASCIIカメラ][g]<br>[@uzuki&#95;aoba](usecases/nb3-1222.md)
+
+</td><td id=case-1223>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]<br>[1995年のタイムズスクエア][g]<br>[@DarkFactorr](usecases/nb3-1223.md)
+
+</td></tr>
+<tr><td id=case-1287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>][g]<br>[作品集のメイン画像][g]<br>[@ululbiasaajaa](usecases/nb3-1287.md)
+
+</td><td id=case-1288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]<br>[ヘアライン鋼の背景][g]<br>[@scorpioboyznex](usecases/nb3-1288.md)
+
+</td><td id=case-1109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]<br>[81通りの模様替え][g]<br>[@shota7180](usecases/nb3-1109.md)
+
+</td></tr>
+<tr><td id=case-1110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]<br>[傾きで光る腕時計][g]<br>[@pootlepress](usecases/nb3-1110.md)
+
+</td><td id=case-1111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]<br>[猫の視線を9方向に][g]<br>[@YouArtStudio](usecases/nb3-1111.md)
+
+</td><td id=case-1112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]<br>[4層の試着室][g]<br>[@Stellakjbk](usecases/nb3-1112.md)
+
+</td></tr>
+<tr><td id=case-1113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]<br>[WebGLで宇宙遊泳][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1113.md)
+
+</td><td id=case-1115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]<br>[ロボットの注文画面][g]<br>[@ai&#95;for&#95;success](usecases/nb3-1115.md)
+
+</td><td id=case-1116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]<br>[ブラウザで遊ぶ8作][g]<br>[@dao&#95;npc](usecases/nb3-1116.md)
+
+</td></tr>
+<tr><td id=case-1188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>][g]<br>[街灯7灯の個別調光][g]<br>[@spinorama](usecases/nb3-1188.md)
+
+</td><td id=case-1189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]<br>[アクセサリーの重ね付け][g]<br>[@jasondu](usecases/nb3-1189.md)
+
+</td><td id=case-1197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>][g]<br>[昼と夜の宝石店][g]<br>[@luchoia](usecases/nb3-1197.md)
+
+</td></tr>
+<tr><td id=case-1097>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>][g]<br>[カーソルで人物写真の光を動かす][g]<br>[@Druchiii](usecases/nb3-1097.md)
+
+</td><td id=case-988>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]<br>[京都の個別照明][g]<br>[@Jonathan360](usecases/nb3-988.md)
+
+</td><td id=case-989>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>][g]<br>[6枚でMiniDV][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-989.md)
+
+</td></tr>
+<tr><td id=case-990>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]<br>[重ねるジュエリー][g]<br>[@ai&#95;for&#95;success](usecases/nb3-990.md)
+
+</td><td id=case-991>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]<br>[絹の墨絵][g]<br>[@DerekNee](usecases/nb3-991.md)
+
+</td><td id=case-992>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]<br>[カンプから実装][g]<br>[@c0tanpoTesh1ta](usecases/nb3-992.md)
+
+</td></tr>
+<tr><td id=case-993>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]<br>[車の着せ替え][g]<br>[@ClearWindUS](usecases/nb3-993.md)
+
+</td><td id=case-994>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]<br>[レイヤー選択][g]<br>[@PhotoGarrido](usecases/nb3-994.md)
+
+</td><td id=case-995>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]<br>[1枚からF40][g]<br>[@OrmosBen](usecases/nb3-995.md)
+
+</td></tr>
+<tr><td id=case-1059>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>][g]<br>[Museの会話キャラ][g]<br>[@star&#95;rinrinrin](usecases/nb3-1059.md)
+
+</td><td id=case-856>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]<br>[ジュエリー試着][g]<br>[@SuiHuiJi](usecases/nb3-856.md)
+
+</td><td id=case-859>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]<br>[ショーウィンドウ着せ替え][g]<br>[@pootlepress](usecases/nb3-859.md)
+
+</td></tr>
+<tr><td id=case-860>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]<br>[クレーンゲームの6灯][g]<br>[@Astronaut&#95;1216](usecases/nb3-860.md)
+
+</td><td id=case-861>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]<br>[撮影セットの下見][g]<br>[@trillsapp](usecases/nb3-861.md)
+
+</td><td id=case-862>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]<br>[製品透視スライダー][g]<br>[@RonRauwerda](usecases/nb3-862.md)
+
+</td></tr>
+<tr><td id=case-863>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]<br>[触れるイラスト][g]<br>[@ueueueda2002](usecases/nb3-863.md)
+
+</td><td id=case-864>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]<br>[動かせるドールハウス][g]<br>[@sanzi&#95;sannzi](usecases/nb3-864.md)
+
+</td><td id=case-865>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]<br>[Three.jsレイヤー表示][g]<br>[@micchan8&#95;](usecases/nb3-865.md)
+
+</td></tr>
+<tr><td id=case-866>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]<br>[MV内を移動][g]<br>[@egebese](usecases/nb3-866.md)
+
+</td><td id=case-867>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]<br>[分解図ビューア][g]<br>[@jiangding01](usecases/nb3-867.md)
+
+</td><td id=case-868>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]<br>[街の絵をコード化][g]<br>[@tidyowl](usecases/nb3-868.md)
+
+</td></tr>
+<tr><td id=case-828>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]<br>[スクロールで着替え][g]<br>[@Scenario&#95;gg](usecases/nb3-828.md)
+
+</td><td id=case-795>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]<br>[雨夜の灯籠4基][g]<br>[@ahajigu](usecases/nb3-795.md)
+
+</td><td id=case-808>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]<br>[影も動くドラッグ][g]<br>[@danywach](usecases/nb3-808.md)
+
+</td></tr>
+<tr><td id=case-820>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]<br>[キャンドルのサイト][g]<br>[@MatoToushi](usecases/nb3-820.md)
+
+</td><td id=case-811>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]<br>[デザインから公開へ][g]<br>[@0xGoldTooth](usecases/nb3-811.md)
+
+</td><td id=case-801>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>][g]<br>[テーマ切替画面][g]<br>[@rowans&#95;planet](usecases/nb3-801.md)
+
+</td></tr>
+<tr><td id=case-780>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]<br>[製茶工程をスクロール][g]<br>[@Felixlmjz](usecases/nb3-780.md)
+
+</td><td id=case-745>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]<br>[Three.jsの操作画面][g]<br>[@nitishhdesai](usecases/nb3-745.md)
+
+</td><td id=case-732>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]<br>[固定構図の商品照明][g]<br>[@KenTheRogers](usecases/nb3-732.md)
+
+</td></tr>
+<tr><td id=case-726>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]<br>[WebGLの雪][g]<br>[@currypurin](usecases/nb3-726.md)
+
+</td><td id=case-719>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]<br>[スクロールレシピ][g]<br>[@PixVerse](usecases/nb3-719.md)
+
+</td><td id=case-697>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]<br>[立体カード編集][g]<br>[@YiErin](usecases/nb3-697.md)
+
+</td></tr>
+<tr><td id=case-683>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]<br>[サイバーパンクの風景をWebアプリにする][g]<br>[@sigmode21](usecases/683.md)
+
+</td><td id=case-680>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]<br>[ブラウザで動く影絵の舞台を作る][g]<br>[@FiniYang](usecases/680.md)
+
+</td><td id=case-650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]<br>[MontyとThree.jsでNASAの写真を再現する][g]<br>[@MattGGGG](usecases/650.md)
+
+</td></tr>
+<tr><td id=case-622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]<br>[2つ目の部屋に操作できる照明を追加する][g]<br>[@rafiroutes](usecases/622.md)
+
+</td><td id=case-621>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]<br>[Three.jsでミニチュアのサイバー都市を探索する][g]<br>[@0xTanlang](usecases/621.md)
+
+</td><td id=case-620>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]<br>[Codexで素材を使った6つのインタラクティブデモを作る][g]<br>[@Caoy86683](usecases/620.md)
+
+</td></tr>
+<tr><td id=case-619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]<br>[レトロなゲームセンター風のランディングページを作る][g]<br>[@colerepo](usecases/619.md)
+
+</td><td id=case-568>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]<br>[絵画を探索できる謎解きシーンに変える][g]<br>[@xiaolongc226](usecases/568.md)
+
+</td><td id=case-567>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]<br>[透過の商品ステッカーで動くショップを作る][g]<br>[@stanmikolajczyk](usecases/567.md)
+
+</td></tr>
+<tr><td id=case-566>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]<br>[R34のカスタムパーツを操作できる図鑑を作る][g]<br>[@kawasaki&#95;aic](usecases/566.md)
+
+</td><td id=case-565>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]<br>[座席と時間帯を選んでレストランの眺めを確認する][g]<br>[@fsm&#95;shimizu](usecases/565.md)
+
+</td><td id=case-564>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]<br>[室内の間接照明シミュレーターを作る][g]<br>[@fsm&#95;shimizu](usecases/564.md)
+
+</td></tr>
+<tr><td id=case-563>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]<br>[購入できる商品シーンにフォーカスリングを加える][g]<br>[@stanmikolajczyk](usecases/563.md)
+
+</td><td id=case-561>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]<br>[スクロールに同期するフレームでCanvasページを動かす][g]<br>[@dawei38](usecases/561.md)
+
+</td><td id=case-560>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>][g]<br>[スクロール演出のあるチョコレート商品サイトを公開する][g]<br>[@viktoroddy](usecases/560.md)
+
+</td></tr>
+<tr><td id=case-559>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]<br>[透過素材をスクロールサイト制作スキルで使う][g]<br>[@himanshubuildss](usecases/559.md)
+
+</td><td id=case-555>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]<br>[アイソメトリックなサイトで10個のSVGパーツを動かす][g]<br>[@husky&#95;&#95;create](usecases/555.md)
+
+</td><td id=case-474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]<br>[クロワッサンのスクロールサイトを山西の麺料理版に作り替える][g]<br>[@Tao100086](usecases/474.md)
+
+</td></tr>
+<tr><td id=case-417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]<br>[透過素材を使ったインタラクティブなグリーティングカード][g]<br>[@DDJCXX](usecases/417.md)
+
+</td><td id=case-366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]<br>[演奏できる楽器8種に生成した操作パネルを追加][g]<br>[@sunset&#95;evm](usecases/366.md)
+
+</td><td id=case-347>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>][g]<br>[透過アイコン素材でウェブサイトを再設計][g]<br>[@LucianoMattica](usecases/347.md)
+
+</td></tr>
+<tr><td id=case-345>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]<br>[スクロールに合わせてジンジャーブレッドハウスを焼く][g]<br>[@MiraOnCode](usecases/345.md)
+
+</td><td id=case-328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]<br>[オープンソースのキャンバスエディターを制作][g]<br>[@codyschneider](usecases/328.md)
+
+</td><td id=case-287>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]<br>[lo-rain用の操作できる壁紙を作る][g]<br>[@LockerzLBR](usecases/287.md)
+
+</td></tr>
+<tr><td id=case-282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]<br>[透過の小物画像からバッグの中身を見せるサイトを制作][g]<br>[@chanelluuh](usecases/282.md)
+
+</td><td id=case-271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]<br>[生成した参照画像とテクスチャでシーンを構築][g]<br>[@exitcode0dev](usecases/271.md)
+
+</td><td id=case-266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]<br>[生成画像2枚で3Dブランドツールを制作][g]<br>[@zazzygfx](usecases/266.md)
+
+</td></tr>
+<tr><td id=case-264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]<br>[スクロール型ランディングページ用の商品画像][g]<br>[@brunosolenne](usecases/264.md)
+
+</td><td id=case-245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]<br>[写真から操作できるウェブデモを3つ作る][g]<br>[@Infoxicador](usecases/245.md)
+
+</td><td id=case-209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]<br>[生成画像を使った3種類の対話型プロトタイプ][g]<br>[@dhruvalgolakiya](usecases/209.md)
+
+</td></tr>
+<tr><td id=case-207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]<br>[生成したマテリアルマップで操作に応じて照明を変える][g]<br>[@jie&#95;taka25956](usecases/207.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[生成素材で遊べるブラウザ向けダンジョンゲームを作る][g]<br>[@akokoi1](usecases/182.md)
+
+</td><td id=case-181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]<br>[Nano Banana 3とGemini 4 Neonを組み合わせたウェブデモ][g]<br>[@guanmo&#95;ai](usecases/181.md)
+
+</td></tr>
+<tr><td id=case-179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]<br>[Claudeでデザイン案を動くサイトにする][g]<br>[@amananimates](usecases/179.md)
+
+</td><td id=case-178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[深度・法線マップで操作可能な2.5Dシーンを作る][g]<br>[@yixiang6688](usecases/178.md)
+
+</td><td id=case-177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[ワシントン・スクエア・アーチを5層の深度で再照明][g]<br>[@koraykv](usecases/177.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[レイヤー分割したイラストをWebGLで動かす][g]<br>[@kumi0708](usecases/173.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[KomaRigで1枚のイラストを操作可能なアバターに][g]<br>[@iamai&#95;omni](usecases/171.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[DeepSeekのクジラを操作できるLive2Dキャラクターに][g]<br>[@evanpunk2077](usecases/170.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[キャラクターを47パーツに分けてフェイストラッキング][g]<br>[@misakagogogo](usecases/169.md)
+
+</td><td id=case-116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]<br>[インタラクティブなアドベントカレンダーを作る][g]<br>[@fofrAI](usecases/116.md)
+
+</td><td id=case-113>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]<br>[AntigravityでWebページの修正を繰り返す][g]<br>[@thtbee&#95;](usecases/113.md)
+
+</td></tr>
+<tr><td id=case-112>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]<br>[平面画像からインタラクティブな室内シーンを作る][g]<br>[@Angaisb&#95;](usecases/112.md)
+
+</td><td id=case-109>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]<br>[菓子のイラストをインタラクティブなWebページにする][g]<br>[@viktoroddy](usecases/109.md)
+
+</td><td id=case-106>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>][g]<br>[生成したWebデザイン案をエージェントで実装][g]<br>[@Voxyz&#95;ai](usecases/106.md)
+
+</td></tr>
+<tr><td id=case-104>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[生成したパノラマ画像をブラウザーで見る][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[生成マップでリアルタイムに照明を変える][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td><td id=case-99>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]<br>[Three.jsでブラウザーのシーンを動かす][g]<br>[@SnooptyX](usecases/99.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[素のHTMLとJavaScriptで生成素材にリグを入れる][g]<br>[@dextune](usecases/98.md)
+
+</td><td id=case-97>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[インタラクティブなWebシーンを12種作る][g]<br>[@boringmarketer](usecases/97.md)
+
+</td><td id=case-95>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]<br>[ブラウザーのコンセプト画像からインタラクティブサイトを作る][g]<br>[@Layton&#95;Gott](usecases/95.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[参照画像から透明背景のスプライトを作るツール][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td id=case-87>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[1枚の画像からブラウザーで照明を調整][g]<br>[@xikhar](usecases/87.md)
+
+</td><td id=case-23>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]<br>[4種の生成マップで東京のジャズバーを照らし直す][g]<br>[@m4lkxx](usecases/23.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -299,7 +1582,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 ### 🎮 ゲーム開発
 
-[スプライトとスプライトシート](#game-sprites) (61) · [プレイできるゲーム](#game-playable) (53) · [背景とその他のゲーム素材](#game-scenes) (52)
+[スプライトとスプライトシート](#game-sprites) (64) · [プレイできるゲーム](#game-playable) (58) · [背景とその他のゲーム素材](#game-scenes) (54)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="コミュニティのゲーム作例（28 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ コミュニティのゲーム作例（28 秒）</a></sub></td></tr>
@@ -310,27 +1593,284 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### スプライトとスプライトシート
 
 <table><tbody valign=top>
-<tr><td id=case-1433 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>海底ショップのUI素材</a><a href=usecases/nb3-1433.md>+</a></td><td id=case-1434 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276><br>武器と作家の肖像</a><a href=usecases/nb3-1434.md>+</a></td><td id=case-1438 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲーム惑星の昆虫たち</a><a href=usecases/nb3-1438.md>+</a></td></tr>
-<tr><td id=case-1450><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ティラノの2視点</a><a href=usecases/nb3-1450.md>+</a></td><td id=case-1452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>衝撃エフェクトの原画</a><a href=usecases/nb3-1452.md>+</a></td><td id=case-1455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゼウスのスプライト修復</a><a href=usecases/nb3-1455.md>+</a></td></tr>
-<tr><td id=case-1456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>マッチ3画面の分解</a><a href=usecases/nb3-1456.md>+</a></td><td id=case-1457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>積層ピクセル素材集</a><a href=usecases/nb3-1457.md>+</a></td><td id=case-1459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドットアバターの動作</a><a href=usecases/nb3-1459.md>+</a></td></tr>
-<tr><td id=case-1461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276><br>ツクールの戦闘コマ</a><a href=usecases/nb3-1461.md>+</a></td><td id=case-1348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276><br>Godotの手の振りコマ</a><a href=usecases/nb3-1348.md>+</a></td><td id=case-1349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276><br>荒野の生存ゲームの顔絵</a><a href=usecases/nb3-1349.md>+</a></td></tr>
-<tr><td id=case-1351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>剣士の戦闘コマ</a><a href=usecases/nb3-1351.md>+</a></td><td id=case-1352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部隊スプライト制作</a><a href=usecases/nb3-1352.md>+</a></td><td id=case-1355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>海戦ゲームの艦艇素材</a><a href=usecases/nb3-1355.md>+</a></td></tr>
-<tr><td id=case-1224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>崖のオートタイル</a><a href=usecases/nb3-1224.md>+</a></td><td id=case-1225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276><br>ドットの整列</a><a href=usecases/nb3-1225.md>+</a></td><td id=case-1227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276><br>キャラの8方向図</a><a href=usecases/nb3-1227.md>+</a></td></tr>
-<tr><td id=case-1238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276><br>Richaのポーズ</a><a href=usecases/nb3-1238.md>+</a></td><td id=case-1117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4方向のドット人形</a><a href=usecases/nb3-1117.md>+</a></td><td id=case-1126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>昔のスプライトを復元</a><a href=usecases/nb3-1126.md>+</a></td></tr>
-<tr><td id=case-1095><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>サイバーパンクキャラの歩行8コマ</a><a href=usecases/nb3-1095.md>+</a></td><td id=case-1000><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276><br>後ろ歩きの左右</a><a href=usecases/nb3-1000.md>+</a></td><td id=case-1001><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276><br>ポーズ転写</a><a href=usecases/nb3-1001.md>+</a></td></tr>
-<tr><td id=case-1002><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8コマの寸法</a><a href=usecases/nb3-1002.md>+</a></td><td id=case-1003><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スプライトの高精細化</a><a href=usecases/nb3-1003.md>+</a></td><td id=case-879><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8方向スプライト</a><a href=usecases/nb3-879.md>+</a></td></tr>
-<tr><td id=case-880><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>走行アニメの失敗</a><a href=usecases/nb3-880.md>+</a></td><td id=case-881><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PolySpriteの位置合わせ</a><a href=usecases/nb3-881.md>+</a></td><td id=case-882><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲームキャラの動き</a><a href=usecases/nb3-882.md>+</a></td></tr>
-<tr><td id=case-883><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276><br>ドット絵の立ち絵</a><a href=usecases/nb3-883.md>+</a></td><td id=case-700><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276><br>NPCスプライト量産</a><a href=usecases/nb3-700.md>+</a></td><td id=case-536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スプライトの足元を揃え、透過部分の縁を整える</a><a href=usecases/536.md>+</a></td></tr>
-<tr><td id=case-537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3でゲーム用スプライトを試す</a><a href=usecases/537.md>+</a></td><td id=case-653><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276><br>骨格ポーズをガイドに4枚のスプライトを描画する</a><a href=usecases/653.md>+</a></td><td id=case-646><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>祝日向けスプライトでフレンチブルドッグを動かす</a><a href=usecases/646.md>+</a></td></tr>
-<tr><td id=case-645><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Geminiのスプライトでフレームアニメーションを試す</a><a href=usecases/645.md>+</a></td><td id=case-598><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット絵の塔にグリッチのループアニメを付ける</a><a href=usecases/598.md>+</a></td><td id=case-541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静止スプライトをつないで進化アニメーションを作る</a><a href=usecases/541.md>+</a></td></tr>
-<tr><td id=case-539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>20フレームのドット絵アニメで位置合わせを検証する</a><a href=usecases/539.md>+</a></td><td id=case-538><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>16フレームのスプライトを音声に同期させる</a><a href=usecases/538.md>+</a></td><td id=case-514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>9コマのスプライトとスペクトログラムを同期する</a><a href=usecases/514.md>+</a></td></tr>
-<tr><td id=case-512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット絵の走りモーションの見た目を変える</a><a href=usecases/512.md>+</a></td><td id=case-341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>自作ツールで生成スプライトをアニメーション化</a><a href=usecases/341.md>+</a></td><td id=case-315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276><br>生成画像をきれいなドットグリッドに変換</a><a href=usecases/315.md>+</a></td></tr>
-<tr><td id=case-313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したゲーム用ドット絵から効果音を復号</a><a href=usecases/313.md>+</a></td><td id=case-298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したドット絵素材をAsepriteで回転</a><a href=usecases/298.md>+</a></td><td id=case-261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スプライトシートと復号可能な効果音を同時生成</a><a href=usecases/261.md>+</a></td></tr>
-<tr><td id=case-234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276><br>ゲーム用ドット絵素材の生成</a><a href=usecases/234.md>+</a></td><td id=case-192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>グリッドに合うピクセルアートと法線マップを生成</a><a href=usecases/192.md>+</a></td><td id=case-191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276><br>Neonと組み合わせるゲーム用素材を生成</a><a href=usecases/191.md>+</a></td></tr>
-<tr><td id=case-186><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ピクセルアートをレイヤーで描きグリッドに整える</a><a href=usecases/186.md>+</a></td><td id=case-184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276><br>ピクセルアートのアニメーションを一度で生成</a><a href=usecases/184.md>+</a></td><td id=case-183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1つのプロンプトで5人分の動作シーケンスを生成</a><a href=usecases/183.md>+</a></td></tr>
-<tr><td id=case-153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276><br>同じグリッドを参照してドット絵を検証</a><a href=usecases/153.md>+</a></td><td id=case-149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276><br>同じネオン風ドット絵の生成課題を比較</a><a href=usecases/149.md>+</a></td><td id=case-108><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲームアートの公開実験集を見る</a><a href=usecases/108.md>+</a></td></tr>
-<tr><td id=case-107><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット絵・アニメのコマ・三面図を試す</a><a href=usecases/107.md>+</a></td><td id=case-102><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276><br>グリッドをボクセルモデルで埋める</a><a href=usecases/102.md>+</a></td><td id=case-89><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>骨格リグに合わせてドット絵の猫を描く</a><a href=usecases/89.md>+</a></td></tr>
-<tr><td id=case-88><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>参照画像から透明背景のスプライトを作るツール</a><a href=usecases/88.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1561 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27910679aa.gif width=276>][g]<br>[一枚で8方向のスプライト][g]<br>[@Cayden970207](usecases/nb3-1561.md)
+
+</td><td id=case-1562 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[銃士と年獣の戦闘素材][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
+
+</td><td id=case-1649 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[海賊船の回転図][g]<br>[@realBreezyBee](usecases/nb3-1649.md)
+
+</td></tr>
+<tr><td id=case-1433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276>][g]<br>[海底ショップのUI素材][g]<br>[@ulgerang](usecases/nb3-1433.md)
+
+</td><td id=case-1434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276>][g]<br>[武器と作家の肖像][g]<br>[@Filojoan](usecases/nb3-1434.md)
+
+</td><td id=case-1438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276>][g]<br>[ゲーム惑星の昆虫たち][g]<br>[@keremkilic5-eng](usecases/nb3-1438.md)
+
+</td></tr>
+<tr><td id=case-1450>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276>][g]<br>[ティラノの2視点][g]<br>[@theaivice](usecases/nb3-1450.md)
+
+</td><td id=case-1452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276>][g]<br>[衝撃エフェクトの原画][g]<br>[@kevin&#95;t&#95;ngo](usecases/nb3-1452.md)
+
+</td><td id=case-1455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276>][g]<br>[ゼウスのスプライト修復][g]<br>[@egormerkushev](usecases/nb3-1455.md)
+
+</td></tr>
+<tr><td id=case-1456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276>][g]<br>[マッチ3画面の分解][g]<br>[@anvik&#95;design](usecases/nb3-1456.md)
+
+</td><td id=case-1457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276>][g]<br>[積層ピクセル素材集][g]<br>[@oliviermichon](usecases/nb3-1457.md)
+
+</td><td id=case-1459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276>][g]<br>[ドットアバターの動作][g]<br>[@lucianlamp](usecases/nb3-1459.md)
+
+</td></tr>
+<tr><td id=case-1461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276>][g]<br>[ツクールの戦闘コマ][g]<br>[@Inugami&#95;jyun](usecases/nb3-1461.md)
+
+</td><td id=case-1348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276>][g]<br>[Godotの手の振りコマ][g]<br>[@mr&#95;mods&#95;yg](usecases/nb3-1348.md)
+
+</td><td id=case-1349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276>][g]<br>[荒野の生存ゲームの顔絵][g]<br>[@masiegames](usecases/nb3-1349.md)
+
+</td></tr>
+<tr><td id=case-1351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276>][g]<br>[剣士の戦闘コマ][g]<br>[@TanLuAI](usecases/nb3-1351.md)
+
+</td><td id=case-1352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276>][g]<br>[部隊スプライト制作][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1352.md)
+
+</td><td id=case-1355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276>][g]<br>[海戦ゲームの艦艇素材][g]<br>[@calvincbzhang](usecases/nb3-1355.md)
+
+</td></tr>
+<tr><td id=case-1224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276>][g]<br>[崖のオートタイル][g]<br>[@Cayden970207](usecases/nb3-1224.md)
+
+</td><td id=case-1225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276>][g]<br>[ドットの整列][g]<br>[@the0ryu](usecases/nb3-1225.md)
+
+</td><td id=case-1227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276>][g]<br>[キャラの8方向図][g]<br>[@Garyumaru](usecases/nb3-1227.md)
+
+</td></tr>
+<tr><td id=case-1238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276>][g]<br>[Richaのポーズ][g]<br>[@Qualityinfo](usecases/nb3-1238.md)
+
+</td><td id=case-1117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276>][g]<br>[4方向のドット人形][g]<br>[@evanpunk2077](usecases/nb3-1117.md)
+
+</td><td id=case-1126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276>][g]<br>[昔のスプライトを復元][g]<br>[@egormerkushev](usecases/nb3-1126.md)
+
+</td></tr>
+<tr><td id=case-1095>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276>][g]<br>[サイバーパンクキャラの歩行8コマ][g]<br>[@cayden970207](usecases/nb3-1095.md)
+
+</td><td id=case-1000>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276>][g]<br>[後ろ歩きの左右][g]<br>[@CmUWe6Ayha7pSC0](usecases/nb3-1000.md)
+
+</td><td id=case-1001>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276>][g]<br>[ポーズ転写][g]<br>[@gt&#95;eros](usecases/nb3-1001.md)
+
+</td></tr>
+<tr><td id=case-1002>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276>][g]<br>[8コマの寸法][g]<br>[@VexSta7](usecases/nb3-1002.md)
+
+</td><td id=case-1003>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276>][g]<br>[スプライトの高精細化][g]<br>[@seledka&#95;vodka](usecases/nb3-1003.md)
+
+</td><td id=case-879>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276>][g]<br>[8方向スプライト][g]<br>[@Cayden970207](usecases/nb3-879.md)
+
+</td></tr>
+<tr><td id=case-880>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276>][g]<br>[走行アニメの失敗][g]<br>[@boldbug&#95;dev](usecases/nb3-880.md)
+
+</td><td id=case-881>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276>][g]<br>[PolySpriteの位置合わせ][g]<br>[@VexSta7](usecases/nb3-881.md)
+
+</td><td id=case-882>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276>][g]<br>[ゲームキャラの動き][g]<br>[@kabakabakaba](usecases/nb3-882.md)
+
+</td></tr>
+<tr><td id=case-883>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276>][g]<br>[ドット絵の立ち絵][g]<br>[@dannywayli](usecases/nb3-883.md)
+
+</td><td id=case-700>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276>][g]<br>[NPCスプライト量産][g]<br>[@Cayden970207](usecases/nb3-700.md)
+
+</td><td id=case-536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276>][g]<br>[スプライトの足元を揃え、透過部分の縁を整える][g]<br>[@kajianAI](usecases/536.md)
+
+</td></tr>
+<tr><td id=case-537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276>][g]<br>[Nano Banana 3でゲーム用スプライトを試す][g]<br>[@JackWoth98](usecases/537.md)
+
+</td><td id=case-653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276>][g]<br>[骨格ポーズをガイドに4枚のスプライトを描画する][g]<br>[@akakuma0219](usecases/653.md)
+
+</td><td id=case-646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276>][g]<br>[祝日向けスプライトでフレンチブルドッグを動かす][g]<br>[@guillaumesimon](usecases/646.md)
+
+</td></tr>
+<tr><td id=case-645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276>][g]<br>[Geminiのスプライトでフレームアニメーションを試す][g]<br>[@YOUKANSOSIKI](usecases/645.md)
+
+</td><td id=case-598>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276>][g]<br>[ドット絵の塔にグリッチのループアニメを付ける][g]<br>[@richellie27](usecases/598.md)
+
+</td><td id=case-541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276>][g]<br>[静止スプライトをつないで進化アニメーションを作る][g]<br>[@pure&#95;chartist](usecases/541.md)
+
+</td></tr>
+<tr><td id=case-539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276>][g]<br>[20フレームのドット絵アニメで位置合わせを検証する][g]<br>[@ogdouble&#95;d](usecases/539.md)
+
+</td><td id=case-538>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276>][g]<br>[16フレームのスプライトを音声に同期させる][g]<br>[@rikard&#95;io](usecases/538.md)
+
+</td><td id=case-514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276>][g]<br>[9コマのスプライトとスペクトログラムを同期する][g]<br>[@tetumemo](usecases/514.md)
+
+</td></tr>
+<tr><td id=case-512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276>][g]<br>[ドット絵の走りモーションの見た目を変える][g]<br>[@GrilliotTodd](usecases/512.md)
+
+</td><td id=case-341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276>][g]<br>[自作ツールで生成スプライトをアニメーション化][g]<br>[@BrentLynch](usecases/341.md)
+
+</td><td id=case-315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276>][g]<br>[生成画像をきれいなドットグリッドに変換][g]<br>[@gamebert0](usecases/315.md)
+
+</td></tr>
+<tr><td id=case-313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276>][g]<br>[生成したゲーム用ドット絵から効果音を復号][g]<br>[@alexmichael](usecases/313.md)
+
+</td><td id=case-298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276>][g]<br>[生成したドット絵素材をAsepriteで回転][g]<br>[@artlantiko](usecases/298.md)
+
+</td><td id=case-261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276>][g]<br>[スプライトシートと復号可能な効果音を同時生成][g]<br>[@fofrAI](usecases/261.md)
+
+</td></tr>
+<tr><td id=case-234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276>][g]<br>[ゲーム用ドット絵素材の生成][g]<br>[@aramh4ck](usecases/234.md)
+
+</td><td id=case-192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[グリッドに合うピクセルアートと法線マップを生成][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td id=case-191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276>][g]<br>[Neonと組み合わせるゲーム用素材を生成][g]<br>[@LyalinDotCom](usecases/191.md)
+
+</td></tr>
+<tr><td id=case-186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276>][g]<br>[ピクセルアートをレイヤーで描きグリッドに整える][g]<br>[@aiiii498](usecases/186.md)
+
+</td><td id=case-184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276>][g]<br>[ピクセルアートのアニメーションを一度で生成][g]<br>[@MozeTech](usecases/184.md)
+
+</td><td id=case-183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276>][g]<br>[1つのプロンプトで5人分の動作シーケンスを生成][g]<br>[@solotop999](usecases/183.md)
+
+</td></tr>
+<tr><td id=case-153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276>][g]<br>[同じグリッドを参照してドット絵を検証][g]<br>[@Angaisb&#95;](usecases/153.md)
+
+</td><td id=case-149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276>][g]<br>[同じネオン風ドット絵の生成課題を比較][g]<br>[@blueemi99](usecases/149.md)
+
+</td><td id=case-108>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276>][g]<br>[ゲームアートの公開実験集を見る][g]<br>[@photonstorm](usecases/108.md)
+
+</td></tr>
+<tr><td id=case-107>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276>][g]<br>[ドット絵・アニメのコマ・三面図を試す][g]<br>[@nayuengin](usecases/107.md)
+
+</td><td id=case-102>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276>][g]<br>[グリッドをボクセルモデルで埋める][g]<br>[@Angaisb&#95;](usecases/102.md)
+
+</td><td id=case-89>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]<br>[骨格リグに合わせてドット絵の猫を描く][g]<br>[@gtanczyk](usecases/89.md)
+
+</td></tr>
+<tr><td id=case-88>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[参照画像から透明背景のスプライトを作るツール][g]<br>[@fofrAI](usecases/88.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -338,24 +1878,258 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### プレイできるゲーム
 
 <table><tbody valign=top>
-<tr><td id=case-1435 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276><br>隠れた太陽の物語</a><a href=usecases/nb3-1435.md>+</a></td><td id=case-1436 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276><br>Unityでキャベツ救出</a><a href=usecases/nb3-1436.md>+</a></td><td id=case-1451 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>灯りを守る冒険</a><a href=usecases/nb3-1451.md>+</a></td></tr>
-<tr><td id=case-1453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>全天球の空とそり</a><a href=usecases/nb3-1453.md>+</a></td><td id=case-1460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歩けるドットの町</a><a href=usecases/nb3-1460.md>+</a></td><td id=case-1335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276><br>クリスマスのリポジトリ謎解き</a><a href=usecases/nb3-1335.md>+</a></td></tr>
-<tr><td id=case-1353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歩けるドット絵オフィス</a><a href=usecases/nb3-1353.md>+</a></td><td id=case-1228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ロボットのジャンプ検証</a><a href=usecases/nb3-1228.md>+</a></td><td id=case-1229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>手で操る影絵</a><a href=usecases/nb3-1229.md>+</a></td></tr>
-<tr><td id=case-1230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>横スクロールの廊下</a><a href=usecases/nb3-1230.md>+</a></td><td id=case-1231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>浮世絵の中を歩く</a><a href=usecases/nb3-1231.md>+</a></td><td id=case-1232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>空中で画風切替</a><a href=usecases/nb3-1232.md>+</a></td></tr>
-<tr><td id=case-1233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>柴犬の歩行資料</a><a href=usecases/nb3-1233.md>+</a></td><td id=case-1234><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Neon Orderのマップ</a><a href=usecases/nb3-1234.md>+</a></td><td id=case-1239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276><br>赤霄の宿の表情差分</a><a href=usecases/nb3-1239.md>+</a></td></tr>
-<tr><td id=case-1119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2画面の猫剣士</a><a href=usecases/nb3-1119.md>+</a></td><td id=case-1120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>横スクロールゲーム生成</a><a href=usecases/nb3-1120.md>+</a></td><td id=case-1121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>微積分ノベルゲーム</a><a href=usecases/nb3-1121.md>+</a></td></tr>
-<tr><td id=case-1122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ペリカン競技場</a><a href=usecases/nb3-1122.md>+</a></td><td id=case-1125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>複数端末で遊ぶ2Dゲーム</a><a href=usecases/nb3-1125.md>+</a></td><td id=case-1096><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276><br>アンデスの屋根を飛ぶ紙飛行機</a><a href=usecases/nb3-1096.md>+</a></td></tr>
-<tr><td id=case-996><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>遊べるドット地図</a><a href=usecases/nb3-996.md>+</a></td><td id=case-997><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>横視点の対戦</a><a href=usecases/nb3-997.md>+</a></td><td id=case-884><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>360°探索ゲーム</a><a href=usecases/nb3-884.md>+</a></td></tr>
-<tr><td id=case-885><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276><br>塗り絵ゲーム</a><a href=usecases/nb3-885.md>+</a></td><td id=case-886><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>機械の絵探し</a><a href=usecases/nb3-886.md>+</a></td><td id=case-813><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歩ける京都の街</a><a href=usecases/nb3-813.md>+</a></td></tr>
-<tr><td id=case-696><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>6層の横スクロール</a><a href=usecases/nb3-696.md>+</a></td><td id=case-740><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>縦画面ゲーム6作</a><a href=usecases/nb3-740.md>+</a></td><td id=case-799><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>農場ゲーム</a><a href=usecases/nb3-799.md>+</a></td></tr>
-<tr><td id=case-647><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>奥行きのあるレイヤーで横スクロールゲームを作る</a><a href=usecases/647.md>+</a></td><td id=case-615><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したシーンを3D素材に変える</a><a href=usecases/615.md>+</a></td><td id=case-614><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラウザ戦略ゲーム向けに遊べる7ステージを作る</a><a href=usecases/614.md>+</a></td></tr>
-<tr><td id=case-545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成イラストで2D RPGを作る</a><a href=usecases/545.md>+</a></td><td id=case-544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>シーン素材でポイント＆クリック型の冒険ゲームを作る</a><a href=usecases/544.md>+</a></td><td id=case-543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>机を遊べるミニゴルフコースに変える</a><a href=usecases/543.md>+</a></td></tr>
-<tr><td id=case-534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flowでドット絵のアクションゲームを作る</a><a href=usecases/534.md>+</a></td><td id=case-533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成素材で病院が舞台のアーケードゲームを作る</a><a href=usecases/533.md>+</a></td><td id=case-513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターのスプライトシートをミニゲームに使う</a><a href=usecases/513.md>+</a></td></tr>
-<tr><td id=case-503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像素材から遊べるピクセルアリーナを作る</a><a href=usecases/503.md>+</a></td><td id=case-410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成素材で2.5Dメトロイドヴァニアを試作</a><a href=usecases/410.md>+</a></td><td id=case-408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成画像13枚から遊べるスケートボードゲームを作る</a><a href=usecases/408.md>+</a></td></tr>
-<tr><td id=case-349><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ピクセルアートでパリの横スクロールゲームを試作</a><a href=usecases/349.md>+</a></td><td id=case-338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚のコンセプト画像からブラウザRPGを制作</a><a href=usecases/338.md>+</a></td><td id=case-331><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した一枚の世界画像を遊べるゲームに変える</a><a href=usecases/331.md>+</a></td></tr>
-<tr><td id=case-326><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レトロな砂漠のRTSを試作</a><a href=usecases/326.md>+</a></td><td id=case-295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成素材で遊べる侍のボス戦を作る</a><a href=usecases/295.md>+</a></td><td id=case-277><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>SpawnとNano Banana 3でインディーゲームを制作</a><a href=usecases/277.md>+</a></td></tr>
-<tr><td id=case-270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>シーン画像を操作できる3D試作にする</a><a href=usecases/270.md>+</a></td><td id=case-227><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Antigravityで遊べるゲーム試作を作る</a><a href=usecases/227.md>+</a></td><td id=case-182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成素材で遊べるブラウザ向けダンジョンゲームを作る</a><a href=usecases/182.md>+</a></td></tr>
-<tr><td id=case-105><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276><br>Cyber Steelのゲーム試作を作る</a><a href=usecases/105.md>+</a></td><td id=case-90><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚の画像から遊べるゲームを試作</a><a href=usecases/90.md>+</a></td><td></td></tr>
+<tr><td id=case-1565 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>][g]<br>[民主主義の間違い探し][g]<br>[@mattsue1003](usecases/nb3-1565.md)
+
+</td><td id=case-1566 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e1912b7244.jpg width=276>][g]<br>[ギリシャの島と四つの風船][g]<br>[@detherionx](usecases/nb3-1566.md)
+
+</td><td id=case-1567 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>][g]<br>[火山の闘技場で決闘][g]<br>[@Py14aK](usecases/nb3-1567.md)
+
+</td></tr>
+<tr><td id=case-1591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[懐かしの携帯ゲーム][g]<br>[@geniusendy](usecases/nb3-1591.md)
+
+</td><td id=case-1614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[Godotの街PlopTown][g]<br>[@indrazm](usecases/nb3-1614.md)
+
+</td><td id=case-1435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276>][g]<br>[隠れた太陽の物語][g]<br>[@anpesetskaya](usecases/nb3-1435.md)
+
+</td></tr>
+<tr><td id=case-1436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>][g]<br>[Unityでキャベツ救出][g]<br>[@mariadatlova8-glitch](usecases/nb3-1436.md)
+
+</td><td id=case-1451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]<br>[灯りを守る冒険][g]<br>[@zyinghai](usecases/nb3-1451.md)
+
+</td><td id=case-1453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]<br>[全天球の空とそり][g]<br>[@Atlas3DAI](usecases/nb3-1453.md)
+
+</td></tr>
+<tr><td id=case-1460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]<br>[歩けるドットの町][g]<br>[@That1AiGuy](usecases/nb3-1460.md)
+
+</td><td id=case-1335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276>][g]<br>[クリスマスのリポジトリ謎解き][g]<br>[@CharlyCastrejon](usecases/nb3-1335.md)
+
+</td><td id=case-1353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]<br>[歩けるドット絵オフィス][g]<br>[@evanpunk2077](usecases/nb3-1353.md)
+
+</td></tr>
+<tr><td id=case-1228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]<br>[ロボットのジャンプ検証][g]<br>[@lnbnghng1827351](usecases/nb3-1228.md)
+
+</td><td id=case-1229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]<br>[手で操る影絵][g]<br>[@soloplayer&#95;lee](usecases/nb3-1229.md)
+
+</td><td id=case-1230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]<br>[横スクロールの廊下][g]<br>[@joeychilson](usecases/nb3-1230.md)
+
+</td></tr>
+<tr><td id=case-1231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]<br>[浮世絵の中を歩く][g]<br>[@ohmygameai](usecases/nb3-1231.md)
+
+</td><td id=case-1232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]<br>[空中で画風切替][g]<br>[@sunset&#95;evm](usecases/nb3-1232.md)
+
+</td><td id=case-1233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]<br>[柴犬の歩行資料][g]<br>[@NotInYourFeed](usecases/nb3-1233.md)
+
+</td></tr>
+<tr><td id=case-1234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]<br>[Neon Orderのマップ][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1234.md)
+
+</td><td id=case-1239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276>][g]<br>[赤霄の宿の表情差分][g]<br>[@byronzen](usecases/nb3-1239.md)
+
+</td><td id=case-1119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]<br>[2画面の猫剣士][g]<br>[@Delroy715](usecases/nb3-1119.md)
+
+</td></tr>
+<tr><td id=case-1120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]<br>[横スクロールゲーム生成][g]<br>[@KenTheRogers](usecases/nb3-1120.md)
+
+</td><td id=case-1121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]<br>[微積分ノベルゲーム][g]<br>[@AlexTanbz](usecases/nb3-1121.md)
+
+</td><td id=case-1122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]<br>[ペリカン競技場][g]<br>[@zhkepq](usecases/nb3-1122.md)
+
+</td></tr>
+<tr><td id=case-1125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]<br>[複数端末で遊ぶ2Dゲーム][g]<br>[@Pumpnasterr](usecases/nb3-1125.md)
+
+</td><td id=case-1096>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276>][g]<br>[アンデスの屋根を飛ぶ紙飛行機][g]<br>[@dbanegasl](usecases/nb3-1096.md)
+
+</td><td id=case-996>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]<br>[遊べるドット地図][g]<br>[@lucianlamp](usecases/nb3-996.md)
+
+</td></tr>
+<tr><td id=case-997>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]<br>[横視点の対戦][g]<br>[@aiiii498](usecases/nb3-997.md)
+
+</td><td id=case-884>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]<br>[360°探索ゲーム][g]<br>[@soyukke&#95;game](usecases/nb3-884.md)
+
+</td><td id=case-885>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276>][g]<br>[塗り絵ゲーム][g]<br>[@antonyaigc](usecases/nb3-885.md)
+
+</td></tr>
+<tr><td id=case-886>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]<br>[機械の絵探し][g]<br>[@aollivier82](usecases/nb3-886.md)
+
+</td><td id=case-813>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]<br>[歩ける京都の街][g]<br>[@adayer&#95;](usecases/nb3-813.md)
+
+</td><td id=case-696>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]<br>[6層の横スクロール][g]<br>[@UT&#95;Codex](usecases/nb3-696.md)
+
+</td></tr>
+<tr><td id=case-740>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]<br>[縦画面ゲーム6作][g]<br>[@rckprtr](usecases/nb3-740.md)
+
+</td><td id=case-799>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]<br>[農場ゲーム][g]<br>[@0xBakeer](usecases/nb3-799.md)
+
+</td><td id=case-647>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]<br>[奥行きのあるレイヤーで横スクロールゲームを作る][g]<br>[@xiangjun666&#95;](usecases/647.md)
+
+</td></tr>
+<tr><td id=case-615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]<br>[生成したシーンを3D素材に変える][g]<br>[@kevin&#95;t&#95;ngo](usecases/615.md)
+
+</td><td id=case-614>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]<br>[ブラウザ戦略ゲーム向けに遊べる7ステージを作る][g]<br>[@bofindsdaily](usecases/614.md)
+
+</td><td id=case-545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]<br>[生成イラストで2D RPGを作る][g]<br>[@21stSellout](usecases/545.md)
+
+</td></tr>
+<tr><td id=case-544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]<br>[シーン素材でポイント＆クリック型の冒険ゲームを作る][g]<br>[@dangeislerjr](usecases/544.md)
+
+</td><td id=case-543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]<br>[机を遊べるミニゴルフコースに変える][g]<br>[@ishuagra02](usecases/543.md)
+
+</td><td id=case-534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]<br>[Google Flowでドット絵のアクションゲームを作る][g]<br>[@arito&#95;si](usecases/534.md)
+
+</td></tr>
+<tr><td id=case-533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]<br>[生成素材で病院が舞台のアーケードゲームを作る][g]<br>[@luccacerf](usecases/533.md)
+
+</td><td id=case-513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]<br>[キャラクターのスプライトシートをミニゲームに使う][g]<br>[@That1AiGuy](usecases/513.md)
+
+</td><td id=case-503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]<br>[画像素材から遊べるピクセルアリーナを作る][g]<br>[@kevin&#95;t&#95;ngo](usecases/503.md)
+
+</td></tr>
+<tr><td id=case-410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]<br>[生成素材で2.5Dメトロイドヴァニアを試作][g]<br>[@OmniStormGaming](usecases/410.md)
+
+</td><td id=case-408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]<br>[生成画像13枚から遊べるスケートボードゲームを作る][g]<br>[@scottcents](usecases/408.md)
+
+</td><td id=case-349>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]<br>[ピクセルアートでパリの横スクロールゲームを試作][g]<br>[@rnaud](usecases/349.md)
+
+</td></tr>
+<tr><td id=case-338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]<br>[一枚のコンセプト画像からブラウザRPGを制作][g]<br>[@NotInYourFeed](usecases/338.md)
+
+</td><td id=case-331>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]<br>[生成した一枚の世界画像を遊べるゲームに変える][g]<br>[@Aygramm&#95;](usecases/331.md)
+
+</td><td id=case-326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]<br>[レトロな砂漠のRTSを試作][g]<br>[@akartit](usecases/326.md)
+
+</td></tr>
+<tr><td id=case-295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]<br>[生成素材で遊べる侍のボス戦を作る][g]<br>[@21stSellout](usecases/295.md)
+
+</td><td id=case-277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]<br>[SpawnとNano Banana 3でインディーゲームを制作][g]<br>[@Pumpnasterr](usecases/277.md)
+
+</td><td id=case-270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]<br>[シーン画像を操作できる3D試作にする][g]<br>[@&#95;yatharthg](usecases/270.md)
+
+</td></tr>
+<tr><td id=case-227>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]<br>[Antigravityで遊べるゲーム試作を作る][g]<br>[@ai&#95;for&#95;success](usecases/227.md)
+
+</td><td id=case-182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[生成素材で遊べるブラウザ向けダンジョンゲームを作る][g]<br>[@akokoi1](usecases/182.md)
+
+</td><td id=case-105>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>][g]<br>[Cyber Steelのゲーム試作を作る][g]<br>[@LyalinDotCom](usecases/105.md)
+
+</td></tr>
+<tr><td id=case-90>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]<br>[1枚の画像から遊べるゲームを試作][g]<br>[@henrik&#95;gombos](usecases/90.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -363,24 +2137,240 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 背景とその他のゲーム素材
 
 <table><tbody valign=top>
-<tr><td id=case-1437 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276><br>9分割の街並み</a><a href=usecases/nb3-1437.md>+</a></td><td id=case-1454 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276><br>潜水ゲームの構想画</a><a href=usecases/nb3-1454.md>+</a></td><td id=case-1458 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>大富豪の起動画面</a><a href=usecases/nb3-1458.md>+</a></td></tr>
-<tr><td id=case-1462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット街角の鮮明化</a><a href=usecases/nb3-1462.md>+</a></td><td id=case-1350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>狐の小道を4層に</a><a href=usecases/nb3-1350.md>+</a></td><td id=case-1354><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲーム予告のUIと質感</a><a href=usecases/nb3-1354.md>+</a></td></tr>
-<tr><td id=case-1226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レコードバーのドット絵</a><a href=usecases/nb3-1226.md>+</a></td><td id=case-1235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ホラー背景の統一感</a><a href=usecases/nb3-1235.md>+</a></td><td id=case-1236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276><br>写実的なゲーム資料</a><a href=usecases/nb3-1236.md>+</a></td></tr>
-<tr><td id=case-1237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276><br>村の三つの表情</a><a href=usecases/nb3-1237.md>+</a></td><td id=case-1240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276><br>ランタンの封蝋</a><a href=usecases/nb3-1240.md>+</a></td><td id=case-1118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276><br>村を48部品に分解</a><a href=usecases/nb3-1118.md>+</a></td></tr>
-<tr><td id=case-1123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276><br>峠コースの設計</a><a href=usecases/nb3-1123.md>+</a></td><td id=case-1124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>紙の世界の視差</a><a href=usecases/nb3-1124.md>+</a></td><td id=case-1177><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レースカーの4面図</a><a href=usecases/nb3-1177.md>+</a></td></tr>
-<tr><td id=case-1190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276><br>カート場の遠景</a><a href=usecases/nb3-1190.md>+</a></td><td id=case-1196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276><br>砦の背景画</a><a href=usecases/nb3-1196.md>+</a></td><td id=case-1198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276><br>ゲーム画面の再設計</a><a href=usecases/nb3-1198.md>+</a></td></tr>
-<tr><td id=case-1099><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276><br>Embervaleの背景と探検家の肖像</a><a href=usecases/nb3-1099.md>+</a></td><td id=case-998><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット絵の衝突</a><a href=usecases/nb3-998.md>+</a></td><td id=case-999><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写真の中を歩く</a><a href=usecases/nb3-999.md>+</a></td></tr>
-<tr><td id=case-1004><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276><br>戦略ゲームの肖像</a><a href=usecases/nb3-1004.md>+</a></td><td id=case-1005><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276><br>ゲーム原画</a><a href=usecases/nb3-1005.md>+</a></td><td id=case-1006><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276><br>野球ゲームの画面</a><a href=usecases/nb3-1006.md>+</a></td></tr>
-<tr><td id=case-1007><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276><br>文章だけの背景</a><a href=usecases/nb3-1007.md>+</a></td><td id=case-887><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>戦闘背景の奥行き</a><a href=usecases/nb3-887.md>+</a></td><td id=case-888><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部屋を照らす懐中電灯</a><a href=usecases/nb3-888.md>+</a></td></tr>
-<tr><td id=case-889><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>柱の奥の光球</a><a href=usecases/nb3-889.md>+</a></td><td id=case-890><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>仙境のスプライト</a><a href=usecases/nb3-890.md>+</a></td><td id=case-891><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>告知絵から3Dへ</a><a href=usecases/nb3-891.md>+</a></td></tr>
-<tr><td id=case-892><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276><br>ゲーム用のヤギ</a><a href=usecases/nb3-892.md>+</a></td><td id=case-894><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドット絵の背景分け</a><a href=usecases/nb3-894.md>+</a></td><td id=case-754><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276><br>高密度ドットマップ</a><a href=usecases/nb3-754.md>+</a></td></tr>
-<tr><td id=case-660><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アニメーションするNPCをゲームシーンに組み込む</a><a href=usecases/660.md>+</a></td><td id=case-376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Godotのグレーボックスに背景レイヤーを合わせる</a><a href=usecases/376.md>+</a></td><td id=case-720><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spineのモンスター</a><a href=usecases/nb3-720.md>+</a></td></tr>
-<tr><td id=case-649><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>描いた関節の目印をRobloxのポーズに変換する</a><a href=usecases/649.md>+</a></td><td id=case-540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276><br>キャラクター設定画をゲーム素材に変える</a><a href=usecases/540.md>+</a></td><td id=case-535><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>迷路の解答をゲームマップに直接描く</a><a href=usecases/535.md>+</a></td></tr>
-<tr><td id=case-464><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>自動生成した柵と草地をレンダリングする</a><a href=usecases/464.md>+</a></td><td id=case-395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276><br>ポイント＆クリック型アドベンチャーの背景</a><a href=usecases/395.md>+</a></td><td id=case-352><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276><br>ゲーム画面を6つのレイヤーに分割</a><a href=usecases/352.md>+</a></td></tr>
-<tr><td id=case-333><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>コンセプトアートから探索できるラグーンを作る</a><a href=usecases/333.md>+</a></td><td id=case-296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵をレイヤー分けしてゲーム背景へ</a><a href=usecases/296.md>+</a></td><td id=case-288><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276><br>ゲーム素材の生成と出力サイズ調整</a><a href=usecases/288.md>+</a></td></tr>
-<tr><td id=case-194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276><br>Tripoで3D化するための画像を用意</a><a href=usecases/194.md>+</a></td><td id=case-188><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276><br>SpawnのSaviでベクターロゴと2D素材を作る</a><a href=usecases/188.md>+</a></td><td id=case-110><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Antigravityでゲーム素材を作る</a><a href=usecases/110.md>+</a></td></tr>
-<tr><td id=case-93><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターの4視点をTripoのマルチビューに送る</a><a href=usecases/93.md>+</a></td><td id=case-92><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276><br>生成した三面図をTripoで3Dモデルにする</a><a href=usecases/92.md>+</a></td><td id=case-45><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276><br>三面図でイラストの画風を維持</a><a href=usecases/45.md>+</a></td></tr>
-<tr><td id=case-6><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276><br>地図のピンを等角投影の建物に</a><a href=usecases/6.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1563 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06ff9bf86c.jpg width=276>][g]<br>[春節の六角マップ][g]<br>[@luyuan-cpp](usecases/nb3-1563.md)
+
+</td><td id=case-1564 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e3c74e00d.jpg width=276>][g]<br>[Steelwakeのロード画面][g]<br>[@fairy-pitta](usecases/nb3-1564.md)
+
+</td><td id=case-1437 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>][g]<br>[9分割の街並み][g]<br>[@cayden970207](usecases/nb3-1437.md)
+
+</td></tr>
+<tr><td id=case-1454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276>][g]<br>[潜水ゲームの構想画][g]<br>[@jasteinerman](usecases/nb3-1454.md)
+
+</td><td id=case-1458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]<br>[大富豪の起動画面][g]<br>[@gf&#95;t97](usecases/nb3-1458.md)
+
+</td><td id=case-1462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]<br>[ドット街角の鮮明化][g]<br>[@eliza&#95;huang](usecases/nb3-1462.md)
+
+</td></tr>
+<tr><td id=case-1350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]<br>[狐の小道を4層に][g]<br>[@achabuild](usecases/nb3-1350.md)
+
+</td><td id=case-1354>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]<br>[ゲーム予告のUIと質感][g]<br>[@wlgns5388](usecases/nb3-1354.md)
+
+</td><td id=case-1226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]<br>[レコードバーのドット絵][g]<br>[@Cayden970207](usecases/nb3-1226.md)
+
+</td></tr>
+<tr><td id=case-1235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]<br>[ホラー背景の統一感][g]<br>[@pepper0man](usecases/nb3-1235.md)
+
+</td><td id=case-1236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276>][g]<br>[写実的なゲーム資料][g]<br>[@adarshmotion](usecases/nb3-1236.md)
+
+</td><td id=case-1237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>][g]<br>[村の三つの表情][g]<br>[@littlelilis](usecases/nb3-1237.md)
+
+</td></tr>
+<tr><td id=case-1240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276>][g]<br>[ランタンの封蝋][g]<br>[@sculptuscode](usecases/nb3-1240.md)
+
+</td><td id=case-1118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>][g]<br>[村を48部品に分解][g]<br>[@littlelilis](usecases/nb3-1118.md)
+
+</td><td id=case-1123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>][g]<br>[峠コースの設計][g]<br>[@mertcobanov](usecases/nb3-1123.md)
+
+</td></tr>
+<tr><td id=case-1124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]<br>[紙の世界の視差][g]<br>[@fsm&#95;shimizu](usecases/nb3-1124.md)
+
+</td><td id=case-1177>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]<br>[レースカーの4面図][g]<br>[@agusegui](usecases/nb3-1177.md)
+
+</td><td id=case-1190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>][g]<br>[カート場の遠景][g]<br>[@rootsglasssupplyco](usecases/nb3-1190.md)
+
+</td></tr>
+<tr><td id=case-1196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>][g]<br>[砦の背景画][g]<br>[@JustinCarmony](usecases/nb3-1196.md)
+
+</td><td id=case-1198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276>][g]<br>[ゲーム画面の再設計][g]<br>[@SoCal-AI-Labs](usecases/nb3-1198.md)
+
+</td><td id=case-1099>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276>][g]<br>[Embervaleの背景と探検家の肖像][g]<br>[@amongusDoes](usecases/nb3-1099.md)
+
+</td></tr>
+<tr><td id=case-998>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]<br>[ドット絵の衝突][g]<br>[@Cayden970207](usecases/nb3-998.md)
+
+</td><td id=case-999>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]<br>[写真の中を歩く][g]<br>[@soidasoidakenvx](usecases/nb3-999.md)
+
+</td><td id=case-1004>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276>][g]<br>[戦略ゲームの肖像][g]<br>[@NickEMoran](usecases/nb3-1004.md)
+
+</td></tr>
+<tr><td id=case-1005>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276>][g]<br>[ゲーム原画][g]<br>[@orcdev](usecases/nb3-1005.md)
+
+</td><td id=case-1006>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>][g]<br>[野球ゲームの画面][g]<br>[@PinstripeDerek](usecases/nb3-1006.md)
+
+</td><td id=case-1007>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276>][g]<br>[文章だけの背景][g]<br>[@ShinChven](usecases/nb3-1007.md)
+
+</td></tr>
+<tr><td id=case-887>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]<br>[戦闘背景の奥行き][g]<br>[@DangoRin](usecases/nb3-887.md)
+
+</td><td id=case-888>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]<br>[部屋を照らす懐中電灯][g]<br>[@ottershrine](usecases/nb3-888.md)
+
+</td><td id=case-889>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]<br>[柱の奥の光球][g]<br>[@ottershrine](usecases/nb3-889.md)
+
+</td></tr>
+<tr><td id=case-890>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]<br>[仙境のスプライト][g]<br>[@Cayden970207](usecases/nb3-890.md)
+
+</td><td id=case-891>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]<br>[告知絵から3Dへ][g]<br>[@szounft](usecases/nb3-891.md)
+
+</td><td id=case-892>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276>][g]<br>[ゲーム用のヤギ][g]<br>[@gt&#95;eros](usecases/nb3-892.md)
+
+</td></tr>
+<tr><td id=case-894>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]<br>[ドット絵の背景分け][g]<br>[@artlantiko](usecases/nb3-894.md)
+
+</td><td id=case-754>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>][g]<br>[高密度ドットマップ][g]<br>[@bhogames](usecases/nb3-754.md)
+
+</td><td id=case-660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]<br>[アニメーションするNPCをゲームシーンに組み込む][g]<br>[@Cayden970207](usecases/660.md)
+
+</td></tr>
+<tr><td id=case-376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]<br>[Godotのグレーボックスに背景レイヤーを合わせる][g]<br>[@HospitalityMack](usecases/376.md)
+
+</td><td id=case-720>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]<br>[Spineのモンスター][g]<br>[@solvenode&#95;games](usecases/nb3-720.md)
+
+</td><td id=case-649>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]<br>[描いた関節の目印をRobloxのポーズに変換する][g]<br>[@YorusDevs](usecases/649.md)
+
+</td></tr>
+<tr><td id=case-540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276>][g]<br>[キャラクター設定画をゲーム素材に変える][g]<br>[@rhizanthemum](usecases/540.md)
+
+</td><td id=case-535>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]<br>[迷路の解答をゲームマップに直接描く][g]<br>[@KanaWorks&#95;AI](usecases/535.md)
+
+</td><td id=case-464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]<br>[自動生成した柵と草地をレンダリングする][g]<br>[@JungleSilicon](usecases/464.md)
+
+</td></tr>
+<tr><td id=case-395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>][g]<br>[ポイント＆クリック型アドベンチャーの背景][g]<br>[@javilopen](usecases/395.md)
+
+</td><td id=case-352>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>][g]<br>[ゲーム画面を6つのレイヤーに分割][g]<br>[@t&#95;skjp](usecases/352.md)
+
+</td><td id=case-333>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]<br>[コンセプトアートから探索できるラグーンを作る][g]<br>[@morsenxxx](usecases/333.md)
+
+</td></tr>
+<tr><td id=case-296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]<br>[一枚絵をレイヤー分けしてゲーム背景へ][g]<br>[@toorigin](usecases/296.md)
+
+</td><td id=case-288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276>][g]<br>[ゲーム素材の生成と出力サイズ調整][g]<br>[@Fushimirio](usecases/288.md)
+
+</td><td id=case-194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276>][g]<br>[Tripoで3D化するための画像を用意][g]<br>[@LidaMidorin](usecases/194.md)
+
+</td></tr>
+<tr><td id=case-188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>][g]<br>[SpawnのSaviでベクターロゴと2D素材を作る][g]<br>[@spawn](usecases/188.md)
+
+</td><td id=case-110>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]<br>[Google Antigravityでゲーム素材を作る][g]<br>[@kevinhou22](usecases/110.md)
+
+</td><td id=case-93>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]<br>[キャラクターの4視点をTripoのマルチビューに送る][g]<br>[@OdinLovis](usecases/93.md)
+
+</td></tr>
+<tr><td id=case-92>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276>][g]<br>[生成した三面図をTripoで3Dモデルにする][g]<br>[@de&#95;nier&#95;ai](usecases/92.md)
+
+</td><td id=case-45>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276>][g]<br>[三面図でイラストの画風を維持][g]<br>[@npressoworks](usecases/45.md)
+
+</td><td id=case-6>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276>][g]<br>[地図のピンを等角投影の建物に][g]<br>[@tetumemo](usecases/6.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -388,63 +2378,600 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 🧊 3D テクスチャと Blender
 
 <table><tbody valign=top>
-<tr><td id=case-1463 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276><br>手描きPBR素材</a><a href=usecases/nb3-1463.md>+</a></td><td id=case-1464 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Tripoメッシュの質感</a><a href=usecases/nb3-1464.md>+</a></td><td id=case-1465 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>雪の京都に入る</a><a href=usecases/nb3-1465.md>+</a></td></tr>
-<tr><td id=case-1466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レンダーパスからコマ撮りへ</a><a href=usecases/nb3-1466.md>+</a></td><td id=case-1467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>立ち絵からTripoモデルへ</a><a href=usecases/nb3-1467.md>+</a></td><td id=case-1468><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>白模型から動画の冒頭へ</a><a href=usecases/nb3-1468.md>+</a></td></tr>
-<tr><td id=case-1470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276><br>オフィスの再現</a><a href=usecases/nb3-1470.md>+</a></td><td id=case-1356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>VRMへの目の転写</a><a href=usecases/nb3-1356.md>+</a></td><td id=case-1357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>三面図からBlenderへ</a><a href=usecases/nb3-1357.md>+</a></td></tr>
-<tr><td id=case-1358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276><br>5枚で建物を組むアドオン</a><a href=usecases/nb3-1358.md>+</a></td><td id=case-1359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>白箱から街並みへ</a><a href=usecases/nb3-1359.md>+</a></td><td id=case-1360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276><br>Unrealで部屋を再現</a><a href=usecases/nb3-1360.md>+</a></td></tr>
-<tr><td id=case-1361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>髪型の三面図</a><a href=usecases/nb3-1361.md>+</a></td><td id=case-1362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>無彩色の頭部資料</a><a href=usecases/nb3-1362.md>+</a></td><td id=case-1363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276><br>車両の多視点図からCADへ</a><a href=usecases/nb3-1363.md>+</a></td></tr>
-<tr><td id=case-1364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276><br>模型の分割設計</a><a href=usecases/nb3-1364.md>+</a></td><td id=case-1367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>マスクからCryptomatteへ</a><a href=usecases/nb3-1367.md>+</a></td><td id=case-1241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276><br>Blenderの質感テスト</a><a href=usecases/nb3-1241.md>+</a></td></tr>
-<tr><td id=case-1242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276><br>写真3枚から再構成</a><a href=usecases/nb3-1242.md>+</a></td><td id=case-1243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>粘土風の頭部多面図</a><a href=usecases/nb3-1243.md>+</a></td><td id=case-1244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276><br>WebXRキッチン照明</a><a href=usecases/nb3-1244.md>+</a></td></tr>
-<tr><td id=case-1245><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276><br>カエデの葉の質感</a><a href=usecases/nb3-1245.md>+</a></td><td id=case-1127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4方向から投影</a><a href=usecases/nb3-1127.md>+</a></td><td id=case-1128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>宇宙の視差</a><a href=usecases/nb3-1128.md>+</a></td></tr>
-<tr><td id=case-1129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Unrealのキャンバス</a><a href=usecases/nb3-1129.md>+</a></td><td id=case-1178><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276><br>夜景のマップ位置合わせ</a><a href=usecases/nb3-1178.md>+</a></td><td id=case-1191><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276><br>歩ける雪の小屋</a><a href=usecases/nb3-1191.md>+</a></td></tr>
-<tr><td id=case-1203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276><br>4面図からリグへ</a><a href=usecases/nb3-1203.md>+</a></td><td id=case-1098><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276><br>Blenderのミニチュア用テラコッタ素材</a><a href=usecases/nb3-1098.md>+</a></td><td id=case-1008><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3D用原画</a><a href=usecases/nb3-1008.md>+</a></td></tr>
-<tr><td id=case-1009><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>髪と頭の位置合わせ</a><a href=usecases/nb3-1009.md>+</a></td><td id=case-1010><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>水中の質感</a><a href=usecases/nb3-1010.md>+</a></td><td id=case-1011><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>夕暮れのアルザス</a><a href=usecases/nb3-1011.md>+</a></td></tr>
-<tr><td id=case-1012><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3方向のTポーズ</a><a href=usecases/nb3-1012.md>+</a></td><td id=case-1013><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>路地の質感</a><a href=usecases/nb3-1013.md>+</a></td><td id=case-1014><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>鞄の中の世界</a><a href=usecases/nb3-1014.md>+</a></td></tr>
-<tr><td id=case-1016><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>6枚で室内復元</a><a href=usecases/nb3-1016.md>+</a></td><td id=case-1017><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276><br>森の素材集</a><a href=usecases/nb3-1017.md>+</a></td><td id=case-1018><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276><br>原画から素材へ</a><a href=usecases/nb3-1018.md>+</a></td></tr>
-<tr><td id=case-1019><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276><br>視点変更の補完</a><a href=usecases/nb3-1019.md>+</a></td><td id=case-857><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>再照明と仕上げ</a><a href=usecases/nb3-857.md>+</a></td><td id=case-869><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>飛び出す絵本の壁紙</a><a href=usecases/nb3-869.md>+</a></td></tr>
-<tr><td id=case-870><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵から3種のマップ</a><a href=usecases/nb3-870.md>+</a></td><td id=case-871><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>夜景の投影</a><a href=usecases/nb3-871.md>+</a></td><td id=case-872><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>単眼深度の限界</a><a href=usecases/nb3-872.md>+</a></td></tr>
-<tr><td id=case-873><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>グレー画像と法線</a><a href=usecases/nb3-873.md>+</a></td><td id=case-874><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ソウル街歩き</a><a href=usecases/nb3-874.md>+</a></td><td id=case-875><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276><br>モデルの色替え</a><a href=usecases/nb3-875.md>+</a></td></tr>
-<tr><td id=case-876><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276><br>影抜きから法線へ</a><a href=usecases/nb3-876.md>+</a></td><td id=case-877><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>22部品の色と高さ</a><a href=usecases/nb3-877.md>+</a></td><td id=case-878><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>5枚の素材マップ</a><a href=usecases/nb3-878.md>+</a></td></tr>
-<tr><td id=case-743><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blenderのテクスチャ合成</a><a href=usecases/nb3-743.md>+</a></td><td id=case-756><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>廃病院の散策</a><a href=usecases/nb3-756.md>+</a></td><td id=case-569><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blenderでペスト医師モデルにテクスチャを付ける</a><a href=usecases/569.md>+</a></td></tr>
-<tr><td id=case-774><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>背景の質感制作</a><a href=usecases/nb3-774.md>+</a></td><td id=case-767><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>水辺の未来都市</a><a href=usecases/nb3-767.md>+</a></td><td id=case-744><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blenderの浮島</a><a href=usecases/nb3-744.md>+</a></td></tr>
-<tr><td id=case-686><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276><br>ゲーム用の林床と樹皮のテクスチャを作る</a><a href=usecases/686.md>+</a></td><td id=case-651><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276><br>Blenderで音楽プラグインの画面をデザインする</a><a href=usecases/651.md>+</a></td><td id=case-642><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Blenderの平面に機械部品のような奥行きを持たせる</a><a href=usecases/642.md>+</a></td></tr>
-<tr><td id=case-617><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターモデルのUVテクスチャ編集を試す</a><a href=usecases/617.md>+</a></td><td id=case-616><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲームモデル向けに生成したテクスチャマップを比較する</a><a href=usecases/616.md>+</a></td><td id=case-571><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276><br>既存のUVテクスチャマップを直接編集する</a><a href=usecases/571.md>+</a></td></tr>
-<tr><td id=case-570><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>UV展開せずに3Dプリント用モデルにテクスチャを付ける</a><a href=usecases/570.md>+</a></td><td id=case-542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Fabrikaでゲーム用デカールを生成する</a><a href=usecases/542.md>+</a></td><td id=case-532><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>顔写真1枚からリグ付きのUnreal MetaHumanを作る</a><a href=usecases/532.md>+</a></td></tr>
-<tr><td id=case-477><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276><br>ゲーム用マテリアルと繰り返し配置できる透過デカールを作る</a><a href=usecases/477.md>+</a></td><td id=case-461><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>手描きのスケッチから見て回れる3D地形を作る</a><a href=usecases/461.md>+</a></td><td id=case-449><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276><br>Blenderのプリビズを実写風絵コンテへ</a><a href=usecases/449.md>+</a></td></tr>
-<tr><td id=case-369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>プロンプトからUV展開図にテクスチャを生成</a><a href=usecases/369.md>+</a></td><td id=case-339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したUVテクスチャをプロシージャルなキノコに適用</a><a href=usecases/339.md>+</a></td><td id=case-306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>都市イラストをBlenderの街区に変換</a><a href=usecases/306.md>+</a></td></tr>
-<tr><td id=case-278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚の平面からBlender用の視差マテリアルを作る</a><a href=usecases/278.md>+</a></td><td id=case-226><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>YamiMartのシーンをリテクスチャ</a><a href=usecases/226.md>+</a></td><td id=case-195><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsゲーム用の透過素材とPBRマップを生成</a><a href=usecases/195.md>+</a></td></tr>
-<tr><td id=case-193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>プロシージャル生成した岩にテクスチャを付ける</a><a href=usecases/193.md>+</a></td><td id=case-185><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>目のアニメーション用テクスチャをコマごとに生成</a><a href=usecases/185.md>+</a></td><td id=case-119><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>照明のスケッチを3Dプリントする</a><a href=usecases/119.md>+</a></td></tr>
-<tr><td id=case-91><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>PBRテクスチャ生成ツールを試作</a><a href=usecases/91.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1568 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[宋代の灯籠と二つのメッシュ][g]<br>[@fxmqs](usecases/nb3-1568.md)
+
+</td><td id=case-1569 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[Cyclesで見る10種のPBR素材][g]<br>[@daniil&#95;barash](usecases/nb3-1569.md)
+
+</td><td id=case-1570 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[同じ素体に複数の髪型][g]<br>[@fe&#95;yukichi](usecases/nb3-1570.md)
+
+</td></tr>
+<tr><td id=case-1571>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[資料絵から素体を生成][g]<br>[@asuka&#95;&#95;create](usecases/nb3-1571.md)
+
+</td><td id=case-1572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[回転で崩れる顔の形][g]<br>[@nightmare313646](usecases/nb3-1572.md)
+
+</td><td id=case-1573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[正面図で回転モデルを検証][g]<br>[@stevenke1981](usecases/nb3-1573.md)
+
+</td></tr>
+<tr><td id=case-1574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[ECHO-9の通路キット][g]<br>[@Fausting777](usecases/nb3-1574.md)
+
+</td><td id=case-1575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[箱庭と背景プレート][g]<br>[@sunset&#95;evm](usecases/nb3-1575.md)
+
+</td><td id=case-1576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[ガウシアンによる箱庭][g]<br>[@sunset&#95;evm](usecases/nb3-1576.md)
+
+</td></tr>
+<tr><td id=case-1577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[桜の池の石材][g]<br>[@evanpunk2077](usecases/nb3-1577.md)
+
+</td><td id=case-1618>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[Tripoなしのゲームキャラ][g]<br>[@purohatsu](usecases/nb3-1618.md)
+
+</td><td id=case-1627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[Unrealの様式化シーン][g]<br>[@rollacode](usecases/nb3-1627.md)
+
+</td></tr>
+<tr><td id=case-1632>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[チェスの駒12個][g]<br>[@SpenserFX](usecases/nb3-1632.md)
+
+</td><td id=case-1638>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[踊りの背景深度][g]<br>[@UFO2002616](usecases/nb3-1638.md)
+
+</td><td id=case-1642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[浦東空港の3D風景][g]<br>[@andrewsun74](usecases/nb3-1642.md)
+
+</td></tr>
+<tr><td id=case-1463>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>][g]<br>[手描きPBR素材][g]<br>[@layer&#95;ai](usecases/nb3-1463.md)
+
+</td><td id=case-1464>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]<br>[Tripoメッシュの質感][g]<br>[@luccacerf](usecases/nb3-1464.md)
+
+</td><td id=case-1465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]<br>[雪の京都に入る][g]<br>[@mizugame&#95;22](usecases/nb3-1465.md)
+
+</td></tr>
+<tr><td id=case-1466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]<br>[レンダーパスからコマ撮りへ][g]<br>[@YuLin807](usecases/nb3-1466.md)
+
+</td><td id=case-1467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]<br>[立ち絵からTripoモデルへ][g]<br>[@ikura&#95;no&#95;oyaji](usecases/nb3-1467.md)
+
+</td><td id=case-1468>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]<br>[白模型から動画の冒頭へ][g]<br>[@AmirMushich](usecases/nb3-1468.md)
+
+</td></tr>
+<tr><td id=case-1470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>][g]<br>[オフィスの再現][g]<br>[@lubos&#95;volkov](usecases/nb3-1470.md)
+
+</td><td id=case-1356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]<br>[VRMへの目の転写][g]<br>[@denobasedenoh](usecases/nb3-1356.md)
+
+</td><td id=case-1357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]<br>[三面図からBlenderへ][g]<br>[@supertommy](usecases/nb3-1357.md)
+
+</td></tr>
+<tr><td id=case-1358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276>][g]<br>[5枚で建物を組むアドオン][g]<br>[@snaggyuk](usecases/nb3-1358.md)
+
+</td><td id=case-1359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]<br>[白箱から街並みへ][g]<br>[@suemaruuuuuuX](usecases/nb3-1359.md)
+
+</td><td id=case-1360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276>][g]<br>[Unrealで部屋を再現][g]<br>[@jmtdev0](usecases/nb3-1360.md)
+
+</td></tr>
+<tr><td id=case-1361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]<br>[髪型の三面図][g]<br>[@AlpaguYavuz](usecases/nb3-1361.md)
+
+</td><td id=case-1362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]<br>[無彩色の頭部資料][g]<br>[@slot&#95;asuna&#95;ai](usecases/nb3-1362.md)
+
+</td><td id=case-1363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276>][g]<br>[車両の多視点図からCADへ][g]<br>[@hAru&#95;mAki&#95;ch](usecases/nb3-1363.md)
+
+</td></tr>
+<tr><td id=case-1364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276>][g]<br>[模型の分割設計][g]<br>[@KcMan74](usecases/nb3-1364.md)
+
+</td><td id=case-1367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]<br>[マスクからCryptomatteへ][g]<br>[@slavoartist](usecases/nb3-1367.md)
+
+</td><td id=case-1241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276>][g]<br>[Blenderの質感テスト][g]<br>[@Mockapapella](usecases/nb3-1241.md)
+
+</td></tr>
+<tr><td id=case-1242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276>][g]<br>[写真3枚から再構成][g]<br>[@GaryWales](usecases/nb3-1242.md)
+
+</td><td id=case-1243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]<br>[粘土風の頭部多面図][g]<br>[@YouMiurakKRF](usecases/nb3-1243.md)
+
+</td><td id=case-1244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276>][g]<br>[WebXRキッチン照明][g]<br>[@spinorama](usecases/nb3-1244.md)
+
+</td></tr>
+<tr><td id=case-1245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276>][g]<br>[カエデの葉の質感][g]<br>[@richardanaya](usecases/nb3-1245.md)
+
+</td><td id=case-1127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]<br>[4方向から投影][g]<br>[@danikkk&#95;wqs](usecases/nb3-1127.md)
+
+</td><td id=case-1128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]<br>[宇宙の視差][g]<br>[@rsensui](usecases/nb3-1128.md)
+
+</td></tr>
+<tr><td id=case-1129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]<br>[Unrealのキャンバス][g]<br>[@UnrealSensei](usecases/nb3-1129.md)
+
+</td><td id=case-1178>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276>][g]<br>[夜景のマップ位置合わせ][g]<br>[@a1254766624](usecases/nb3-1178.md)
+
+</td><td id=case-1191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>][g]<br>[歩ける雪の小屋][g]<br>[@jmbherbert](usecases/nb3-1191.md)
+
+</td></tr>
+<tr><td id=case-1203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>][g]<br>[4面図からリグへ][g]<br>[@byronzen](usecases/nb3-1203.md)
+
+</td><td id=case-1098>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276>][g]<br>[Blenderのミニチュア用テラコッタ素材][g]<br>[@jonathanperis](usecases/nb3-1098.md)
+
+</td><td id=case-1008>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]<br>[3D用原画][g]<br>[@studio&#95;yebisu](usecases/nb3-1008.md)
+
+</td></tr>
+<tr><td id=case-1009>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]<br>[髪と頭の位置合わせ][g]<br>[@kabuco&#95;h](usecases/nb3-1009.md)
+
+</td><td id=case-1010>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]<br>[水中の質感][g]<br>[@Split82](usecases/nb3-1010.md)
+
+</td><td id=case-1011>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]<br>[夕暮れのアルザス][g]<br>[@KanaWorks&#95;AI](usecases/nb3-1011.md)
+
+</td></tr>
+<tr><td id=case-1012>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]<br>[3方向のTポーズ][g]<br>[@fe&#95;yukichi](usecases/nb3-1012.md)
+
+</td><td id=case-1013>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]<br>[路地の質感][g]<br>[@sankakuten91256](usecases/nb3-1013.md)
+
+</td><td id=case-1014>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]<br>[鞄の中の世界][g]<br>[@goghisl](usecases/nb3-1014.md)
+
+</td></tr>
+<tr><td id=case-1016>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]<br>[6枚で室内復元][g]<br>[@AndrewM&#95;Webb](usecases/nb3-1016.md)
+
+</td><td id=case-1017>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>][g]<br>[森の素材集][g]<br>[@piyoroppi](usecases/nb3-1017.md)
+
+</td><td id=case-1018>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>][g]<br>[原画から素材へ][g]<br>[@Maoku](usecases/nb3-1018.md)
+
+</td></tr>
+<tr><td id=case-1019>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276>][g]<br>[視点変更の補完][g]<br>[@ippanorc](usecases/nb3-1019.md)
+
+</td><td id=case-857>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]<br>[再照明と仕上げ][g]<br>[@leozanee](usecases/nb3-857.md)
+
+</td><td id=case-869>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]<br>[飛び出す絵本の壁紙][g]<br>[@Gogono&#95;Gocha](usecases/nb3-869.md)
+
+</td></tr>
+<tr><td id=case-870>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]<br>[一枚絵から3種のマップ][g]<br>[@AndreFrelicot](usecases/nb3-870.md)
+
+</td><td id=case-871>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]<br>[夜景の投影][g]<br>[@aratamadao](usecases/nb3-871.md)
+
+</td><td id=case-872>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]<br>[単眼深度の限界][g]<br>[@supertask&#95;jp](usecases/nb3-872.md)
+
+</td></tr>
+<tr><td id=case-873>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]<br>[グレー画像と法線][g]<br>[@Dstudio&#95;ai](usecases/nb3-873.md)
+
+</td><td id=case-874>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]<br>[ソウル街歩き][g]<br>[@yesvanrein](usecases/nb3-874.md)
+
+</td><td id=case-875>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276>][g]<br>[モデルの色替え][g]<br>[@KcMan74](usecases/nb3-875.md)
+
+</td></tr>
+<tr><td id=case-876>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276>][g]<br>[影抜きから法線へ][g]<br>[@0x4149&#95;6f6e6c79](usecases/nb3-876.md)
+
+</td><td id=case-877>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]<br>[22部品の色と高さ][g]<br>[@pipe&#95;render&#95;sub](usecases/nb3-877.md)
+
+</td><td id=case-878>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]<br>[5枚の素材マップ][g]<br>[@muvi&#95;ai](usecases/nb3-878.md)
+
+</td></tr>
+<tr><td id=case-743>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]<br>[Blenderのテクスチャ合成][g]<br>[@Atomic0111](usecases/nb3-743.md)
+
+</td><td id=case-756>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]<br>[廃病院の散策][g]<br>[@akakuma0219](usecases/nb3-756.md)
+
+</td><td id=case-569>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]<br>[Blenderでペスト医師モデルにテクスチャを付ける][g]<br>[@andreysuperior](usecases/569.md)
+
+</td></tr>
+<tr><td id=case-774>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]<br>[背景の質感制作][g]<br>[@luta&#95;ai](usecases/nb3-774.md)
+
+</td><td id=case-767>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]<br>[水辺の未来都市][g]<br>[@parumezan6](usecases/nb3-767.md)
+
+</td><td id=case-744>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]<br>[Blenderの浮島][g]<br>[@YorusDevs](usecases/nb3-744.md)
+
+</td></tr>
+<tr><td id=case-686>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>][g]<br>[ゲーム用の林床と樹皮のテクスチャを作る][g]<br>[@arcwrightengine](usecases/686.md)
+
+</td><td id=case-651>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>][g]<br>[Blenderで音楽プラグインの画面をデザインする][g]<br>[@BusyWorksBeats](usecases/651.md)
+
+</td><td id=case-642>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]<br>[Blenderの平面に機械部品のような奥行きを持たせる][g]<br>[@neviannn](usecases/642.md)
+
+</td></tr>
+<tr><td id=case-617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]<br>[キャラクターモデルのUVテクスチャ編集を試す][g]<br>[@ivy432hz](usecases/617.md)
+
+</td><td id=case-616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]<br>[ゲームモデル向けに生成したテクスチャマップを比較する][g]<br>[@YorusDevs](usecases/616.md)
+
+</td><td id=case-571>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276>][g]<br>[既存のUVテクスチャマップを直接編集する][g]<br>[@koguGameDev](usecases/571.md)
+
+</td></tr>
+<tr><td id=case-570>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]<br>[UV展開せずに3Dプリント用モデルにテクスチャを付ける][g]<br>[@ElectronDev](usecases/570.md)
+
+</td><td id=case-542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]<br>[Fabrikaでゲーム用デカールを生成する][g]<br>[@acroqube](usecases/542.md)
+
+</td><td id=case-532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]<br>[顔写真1枚からリグ付きのUnreal MetaHumanを作る][g]<br>[@Stefan&#95;3D&#95;AI](usecases/532.md)
+
+</td></tr>
+<tr><td id=case-477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276>][g]<br>[ゲーム用マテリアルと繰り返し配置できる透過デカールを作る][g]<br>[@ozmant](usecases/477.md)
+
+</td><td id=case-461>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]<br>[手描きのスケッチから見て回れる3D地形を作る][g]<br>[@xikhar](usecases/461.md)
+
+</td><td id=case-449>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276>][g]<br>[Blenderのプリビズを実写風絵コンテへ][g]<br>[@PhantysseyAI](usecases/449.md)
+
+</td></tr>
+<tr><td id=case-369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]<br>[プロンプトからUV展開図にテクスチャを生成][g]<br>[@RealAstropulse](usecases/369.md)
+
+</td><td id=case-339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]<br>[生成したUVテクスチャをプロシージャルなキノコに適用][g]<br>[@JungleSilicon](usecases/339.md)
+
+</td><td id=case-306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]<br>[都市イラストをBlenderの街区に変換][g]<br>[@DarkFactorr](usecases/306.md)
+
+</td></tr>
+<tr><td id=case-278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]<br>[一枚の平面からBlender用の視差マテリアルを作る][g]<br>[@Atomic0111](usecases/278.md)
+
+</td><td id=case-226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]<br>[YamiMartのシーンをリテクスチャ][g]<br>[@JagTheHero](usecases/226.md)
+
+</td><td id=case-195>
+
+[Three.jsゲーム用の透過素材とPBRマップを生成][g]<br>[@majidmanzarpour](usecases/195.md)
+
+</td></tr>
+<tr><td id=case-193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]<br>[プロシージャル生成した岩にテクスチャを付ける][g]<br>[@JungleSilicon](usecases/193.md)
+
+</td><td id=case-185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]<br>[目のアニメーション用テクスチャをコマごとに生成][g]<br>[@JungleSilicon](usecases/185.md)
+
+</td><td id=case-119>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]<br>[照明のスケッチを3Dプリントする][g]<br>[@googledevs](usecases/119.md)
+
+</td></tr>
+<tr><td id=case-91>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]<br>[PBRテクスチャ生成ツールを試作][g]<br>[@Ben&#95;&#95;Springer](usecases/91.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ### 🎨 プロ向けデザイン
 
-[ブランディングと広告](#branding) (39) · [EC・モックアップ](#ecommerce) (38) · [ポスターとグラフィックデザイン](#posters) (43)
+[ブランディングと広告](#branding) (39) · [EC・モックアップ](#ecommerce) (40) · [ポスターとグラフィックデザイン](#posters) (44)
 
-[2.5D ポスターとカード](#poster-25d) (38) · [キャラクターとイラスト](#illustration) (83) · [写真撮影とレタッチ](#photography) (98)
+[2.5D ポスターとカード](#poster-25d) (39) · [キャラクターとイラスト](#illustration) (94) · [写真撮影とレタッチ](#photography) (110)
 
-[絵コンテとモーションデザイン](#storyboards) (93) · [インフォグラフィック](#data-viz) (27) · [建築とインテリア](#architecture) (20)
+[絵コンテとモーションデザイン](#storyboards) (105) · [インフォグラフィック](#data-viz) (29) · [建築とインテリア](#architecture) (22)
 
 <a id="branding"></a>
 
 #### ブランディングと広告
 
 <table><tbody valign=top>
-<tr><td id=case-1443 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276><br>掃除ツールのロゴ</a><a href=usecases/nb3-1443.md>+</a></td><td id=case-1444 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276><br>Hermes Studioのヘッダー</a><a href=usecases/nb3-1444.md>+</a></td><td id=case-1445 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276><br>VibeBridgeのバナー</a><a href=usecases/nb3-1445.md>+</a></td></tr>
-<tr><td id=case-1489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>チェコの食堂デザイン</a><a href=usecases/nb3-1489.md>+</a></td><td id=case-1499><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1週間の投稿7枚</a><a href=usecases/nb3-1499.md>+</a></td><td id=case-1540><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276><br>アバターの差分</a><a href=usecases/nb3-1540.md>+</a></td></tr>
-<tr><td id=case-1340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276><br>1983年風シングル盤ジャケット</a><a href=usecases/nb3-1340.md>+</a></td><td id=case-1410><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276><br>箔押しロゴの接写</a><a href=usecases/nb3-1410.md>+</a></td><td id=case-1282><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276><br>靴の自主広告</a><a href=usecases/nb3-1282.md>+</a></td></tr>
-<tr><td id=case-1283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276><br>広告用キャラ資料</a><a href=usecases/nb3-1283.md>+</a></td><td id=case-1285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276><br>架空ブランド4案</a><a href=usecases/nb3-1285.md>+</a></td><td id=case-1286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276><br>Kayenのブランド素材</a><a href=usecases/nb3-1286.md>+</a></td></tr>
-<tr><td id=case-1204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276><br>可変アプリアイコン</a><a href=usecases/nb3-1204.md>+</a></td><td id=case-1205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276><br>ゲームロゴとメニュー</a><a href=usecases/nb3-1205.md>+</a></td><td id=case-1038><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276><br>4ブランド比較</a><a href=usecases/nb3-1038.md>+</a></td></tr>
-<tr><td id=case-1057><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276><br>車の反復設計</a><a href=usecases/nb3-1057.md>+</a></td><td id=case-1079><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276><br>専用カラー</a><a href=usecases/nb3-1079.md>+</a></td><td id=case-1084><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276><br>携帯プレーヤー再設計</a><a href=usecases/nb3-1084.md>+</a></td></tr>
-<tr><td id=case-1092><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276><br>製品キャンペーン</a><a href=usecases/nb3-1092.md>+</a></td><td id=case-914><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276><br>デザート広告の改稿</a><a href=usecases/nb3-914.md>+</a></td><td id=case-915><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スポーツウェア広告</a><a href=usecases/nb3-915.md>+</a></td></tr>
-<tr><td id=case-471><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブランド名を差し替えて縦型の広告映像を作る</a><a href=usecases/471.md>+</a></td><td id=case-243><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚のロゴを編集できるレイヤーに分解</a><a href=usecases/243.md>+</a></td><td id=case-676><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>香水広告を5つの素材に分解する</a><a href=usecases/676.md>+</a></td></tr>
-<tr><td id=case-771><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ボトル広告の再構成</a><a href=usecases/nb3-771.md>+</a></td><td id=case-765><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バナナジュースの広告</a><a href=usecases/nb3-765.md>+</a></td><td id=case-687><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276><br>広告用に精密な工業部品の画像を作る</a><a href=usecases/687.md>+</a></td></tr>
-<tr><td id=case-658><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276><br>商品をブランド物のウェアにデザインする</a><a href=usecases/658.md>+</a></td><td id=case-437><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276><br>タバコ箱を模した2つのパッケージデザイン</a><a href=usecases/437.md>+</a></td><td id=case-414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したお菓子の画像をFlowで動かす</a><a href=usecases/414.md>+</a></td></tr>
-<tr><td id=case-393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276><br>Geminiのロゴ案を複数試す</a><a href=usecases/393.md>+</a></td><td id=case-332><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276><br>ハイキングブランドのビジュアルをデザイン</a><a href=usecases/332.md>+</a></td><td id=case-308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276><br>部分編集で広告ビジュアルを4種類作る</a><a href=usecases/308.md>+</a></td></tr>
-<tr><td id=case-294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276><br>キャンピングカーブランドの広告画像を制作</a><a href=usecases/294.md>+</a></td><td id=case-267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚に統合された広告を編集可能なレイヤーに分解</a><a href=usecases/267.md>+</a></td><td id=case-248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276><br>一枚の商品写真から広告画像を4種類編集</a><a href=usecases/248.md>+</a></td></tr>
-<tr><td id=case-235><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276><br>靴の参照写真からY2K風コラージュを制作</a><a href=usecases/235.md>+</a></td><td id=case-9><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276><br>地下鉄の広告にQRコードを追加</a><a href=usecases/9.md>+</a></td><td id=case-1><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276><br>マクロ商品写真を演出</a><a href=usecases/1.md>+</a></td></tr>
+<tr><td id=case-1443 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>][g]<br>[掃除ツールのロゴ][g]<br>[@anefzaoui](usecases/nb3-1443.md)
+
+</td><td id=case-1444 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>][g]<br>[Hermes Studioのヘッダー][g]<br>[@AndrewMason7](usecases/nb3-1444.md)
+
+</td><td id=case-1445 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>][g]<br>[VibeBridgeのバナー][g]<br>[@buckster123](usecases/nb3-1445.md)
+
+</td></tr>
+<tr><td id=case-1489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]<br>[チェコの食堂デザイン][g]<br>[@lukasersil](usecases/nb3-1489.md)
+
+</td><td id=case-1499>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]<br>[1週間の投稿7枚][g]<br>[@nunes&#95;zee](usecases/nb3-1499.md)
+
+</td><td id=case-1540>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>][g]<br>[アバターの差分][g]<br>[@maxxu33](usecases/nb3-1540.md)
+
+</td></tr>
+<tr><td id=case-1340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276>][g]<br>[1983年風シングル盤ジャケット][g]<br>[@Hitanorain](usecases/nb3-1340.md)
+
+</td><td id=case-1410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276>][g]<br>[箔押しロゴの接写][g]<br>[@AmirMushich](usecases/nb3-1410.md)
+
+</td><td id=case-1282>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276>][g]<br>[靴の自主広告][g]<br>[@Phatlines&#95;](usecases/nb3-1282.md)
+
+</td></tr>
+<tr><td id=case-1283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276>][g]<br>[広告用キャラ資料][g]<br>[@OgarakuOny39593](usecases/nb3-1283.md)
+
+</td><td id=case-1285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276>][g]<br>[架空ブランド4案][g]<br>[@AdventureGenAI](usecases/nb3-1285.md)
+
+</td><td id=case-1286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276>][g]<br>[Kayenのブランド素材][g]<br>[@tahoorsiddiqui786](usecases/nb3-1286.md)
+
+</td></tr>
+<tr><td id=case-1204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276>][g]<br>[可変アプリアイコン][g]<br>[@FachrulCH](usecases/nb3-1204.md)
+
+</td><td id=case-1205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276>][g]<br>[ゲームロゴとメニュー][g]<br>[@Nosperad](usecases/nb3-1205.md)
+
+</td><td id=case-1038>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>][g]<br>[4ブランド比較][g]<br>[@Gdgtify](usecases/nb3-1038.md)
+
+</td></tr>
+<tr><td id=case-1057>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276>][g]<br>[車の反復設計][g]<br>[@maxescu](usecases/nb3-1057.md)
+
+</td><td id=case-1079>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276>][g]<br>[専用カラー][g]<br>[@abhiness](usecases/nb3-1079.md)
+
+</td><td id=case-1084>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276>][g]<br>[携帯プレーヤー再設計][g]<br>[@amlinarev](usecases/nb3-1084.md)
+
+</td></tr>
+<tr><td id=case-1092>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276>][g]<br>[製品キャンペーン][g]<br>[@rg5353070](usecases/nb3-1092.md)
+
+</td><td id=case-914>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276>][g]<br>[デザート広告の改稿][g]<br>[@heygasatrya](usecases/nb3-914.md)
+
+</td><td id=case-915>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]<br>[スポーツウェア広告][g]<br>[@jeremyrholst](usecases/nb3-915.md)
+
+</td></tr>
+<tr><td id=case-471>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]<br>[ブランド名を差し替えて縦型の広告映像を作る][g]<br>[@AmirMushich](usecases/471.md)
+
+</td><td id=case-243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]<br>[一枚のロゴを編集できるレイヤーに分解][g]<br>[@SRKDAN](usecases/243.md)
+
+</td><td id=case-676>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]<br>[香水広告を5つの素材に分解する][g]<br>[@okumuratakashix](usecases/676.md)
+
+</td></tr>
+<tr><td id=case-771>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]<br>[ボトル広告の再構成][g]<br>[@nikopo545](usecases/nb3-771.md)
+
+</td><td id=case-765>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]<br>[バナナジュースの広告][g]<br>[@su&#95;nagomi](usecases/nb3-765.md)
+
+</td><td id=case-687>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276>][g]<br>[広告用に精密な工業部品の画像を作る][g]<br>[@antonyaigc](usecases/687.md)
+
+</td></tr>
+<tr><td id=case-658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276>][g]<br>[商品をブランド物のウェアにデザインする][g]<br>[@Gdgtify](usecases/658.md)
+
+</td><td id=case-437>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276>][g]<br>[タバコ箱を模した2つのパッケージデザイン][g]<br>[@xxxxxyy313](usecases/437.md)
+
+</td><td id=case-414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]<br>[生成したお菓子の画像をFlowで動かす][g]<br>[@dmgerbino](usecases/414.md)
+
+</td></tr>
+<tr><td id=case-393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276>][g]<br>[Geminiのロゴ案を複数試す][g]<br>[@pyzoman1](usecases/393.md)
+
+</td><td id=case-332>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276>][g]<br>[ハイキングブランドのビジュアルをデザイン][g]<br>[@NouraAbraham](usecases/332.md)
+
+</td><td id=case-308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276>][g]<br>[部分編集で広告ビジュアルを4種類作る][g]<br>[@spect3ral](usecases/308.md)
+
+</td></tr>
+<tr><td id=case-294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276>][g]<br>[キャンピングカーブランドの広告画像を制作][g]<br>[@tomidelu&#95;](usecases/294.md)
+
+</td><td id=case-267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]<br>[一枚に統合された広告を編集可能なレイヤーに分解][g]<br>[@kairogen&#95;ai](usecases/267.md)
+
+</td><td id=case-248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276>][g]<br>[一枚の商品写真から広告画像を4種類編集][g]<br>[@HeyOz&#95;AI](usecases/248.md)
+
+</td></tr>
+<tr><td id=case-235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276>][g]<br>[靴の参照写真からY2K風コラージュを制作][g]<br>[@ayaboch](usecases/235.md)
+
+</td><td id=case-9>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276>][g]<br>[地下鉄の広告にQRコードを追加][g]<br>[@fofrAI](usecases/9.md)
+
+</td><td id=case-1>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276>][g]<br>[マクロ商品写真を演出][g]<br>[@AmirMushich](usecases/1.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -452,19 +2979,180 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### EC・モックアップ
 
 <table><tbody valign=top>
-<tr><td id=case-1488 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>白いシャンプーボトル</a><a href=usecases/nb3-1488.md>+</a></td><td id=case-1501 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ロゴと細かい英字</a><a href=usecases/nb3-1501.md>+</a></td><td id=case-1504 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>高級感のある商品写真</a><a href=usecases/nb3-1504.md>+</a></td></tr>
-<tr><td id=case-1509><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スキンケア広告案</a><a href=usecases/nb3-1509.md>+</a></td><td id=case-1527><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276><br>菓子袋の広告6案</a><a href=usecases/nb3-1527.md>+</a></td><td id=case-1533><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276><br>バーガーの断面</a><a href=usecases/nb3-1533.md>+</a></td></tr>
-<tr><td id=case-1544><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276><br>電子ペーパー付き財布</a><a href=usecases/nb3-1544.md>+</a></td><td id=case-1338><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276><br>スマホ向けバーガーメニュー</a><a href=usecases/nb3-1338.md>+</a></td><td id=case-1341><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276><br>スパイスの素材カード</a><a href=usecases/nb3-1341.md>+</a></td></tr>
-<tr><td id=case-1382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>朝日の中の日焼け止め</a><a href=usecases/nb3-1382.md>+</a></td><td id=case-1383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャンドル広告の冒頭画</a><a href=usecases/nb3-1383.md>+</a></td><td id=case-1284><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276><br>商品写真の4表現</a><a href=usecases/nb3-1284.md>+</a></td></tr>
-<tr><td id=case-1143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャンドルの画像22点</a><a href=usecases/nb3-1143.md>+</a></td><td id=case-1144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276><br>年末の商品広告</a><a href=usecases/nb3-1144.md>+</a></td><td id=case-1145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276><br>スイーツの連続広告</a><a href=usecases/nb3-1145.md>+</a></td></tr>
-<tr><td id=case-1146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276><br>宙に浮くニット</a><a href=usecases/nb3-1146.md>+</a></td><td id=case-1147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276><br>商品写真9枚の比較</a><a href=usecases/nb3-1147.md>+</a></td><td id=case-1175><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>試着から店舗へ</a><a href=usecases/nb3-1175.md>+</a></td></tr>
-<tr><td id=case-1101><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276><br>差分画像で椅子の張り替えを確認</a><a href=usecases/nb3-1101.md>+</a></td><td id=case-1040><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4方向の商品撮影</a><a href=usecases/nb3-1040.md>+</a></td><td id=case-910><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>100点のモックアップ</a><a href=usecases/nb3-910.md>+</a></td></tr>
-<tr><td id=case-911><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276><br>着せ替えの切り抜き</a><a href=usecases/nb3-911.md>+</a></td><td id=case-912><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>しわの上の文字</a><a href=usecases/nb3-912.md>+</a></td><td id=case-913><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276><br>キャップの背面</a><a href=usecases/nb3-913.md>+</a></td></tr>
-<tr><td id=case-488><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>実写のポーズと3Dスマホで編集可能なモックアップを作る</a><a href=usecases/488.md>+</a></td><td id=case-690><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276><br>小規模事業者の商品写真をスタジオ撮影風に仕上げる</a><a href=usecases/690.md>+</a></td><td id=case-370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>手の素材を分離してスマホのモックアップを編集</a><a href=usecases/370.md>+</a></td></tr>
-<tr><td id=case-689><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276><br>新商品の発売向けに写真一式を作る</a><a href=usecases/689.md>+</a></td><td id=case-627><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>真上から撮った商品写真を9レイヤーに分ける</a><a href=usecases/627.md>+</a></td><td id=case-448><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276><br>瓶の写真をレイヤーに分けて部分編集</a><a href=usecases/448.md>+</a></td></tr>
-<tr><td id=case-416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>後から直すためPNGとSVGを使い分ける</a><a href=usecases/416.md>+</a></td><td id=case-307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>パッケージの英字をハングルに差し替える</a><a href=usecases/307.md>+</a></td><td id=case-279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276><br>周辺を編集しても商品を維持できるかを検証</a><a href=usecases/279.md>+</a></td></tr>
-<tr><td id=case-262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276><br>周囲の画素を保ってマグカップの色だけを変更</a><a href=usecases/262.md>+</a></td><td id=case-257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276><br>商品写真からバーチャル試着を試す</a><a href=usecases/257.md>+</a></td><td id=case-228><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276><br>公開プロンプトを自分の商品デザインに応用</a><a href=usecases/228.md>+</a></td></tr>
-<tr><td id=case-70><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した商品画像の文字を差し替える</a><a href=usecases/70.md>+</a></td><td id=case-5><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276><br>ブランド別の真贋証明カードを生成</a><a href=usecases/5.md>+</a></td><td></td></tr>
+<tr><td id=case-1605 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[一本のボトルで広告4種][g]<br>[@socialwithaayan](usecases/nb3-1605.md)
+
+</td><td id=case-1657 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[雑然とした写真を広告に][g]<br>[@SaulPuican](usecases/nb3-1657.md)
+
+</td><td id=case-1488 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]<br>[白いシャンプーボトル][g]<br>[@EntrepreneursAI](usecases/nb3-1488.md)
+
+</td></tr>
+<tr><td id=case-1501>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]<br>[ロゴと細かい英字][g]<br>[@jbedu&#95;cg](usecases/nb3-1501.md)
+
+</td><td id=case-1504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]<br>[高級感のある商品写真][g]<br>[@Kanojiyaaakash1](usecases/nb3-1504.md)
+
+</td><td id=case-1509>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]<br>[スキンケア広告案][g]<br>[@DiamondAicreate](usecases/nb3-1509.md)
+
+</td></tr>
+<tr><td id=case-1527>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>][g]<br>[菓子袋の広告6案][g]<br>[@asdhmagency](usecases/nb3-1527.md)
+
+</td><td id=case-1533>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>][g]<br>[バーガーの断面][g]<br>[@Rakel076](usecases/nb3-1533.md)
+
+</td><td id=case-1544>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>][g]<br>[電子ペーパー付き財布][g]<br>[@amlinarev](usecases/nb3-1544.md)
+
+</td></tr>
+<tr><td id=case-1338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276>][g]<br>[スマホ向けバーガーメニュー][g]<br>[@sydhmwd031-sys](usecases/nb3-1338.md)
+
+</td><td id=case-1341>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276>][g]<br>[スパイスの素材カード][g]<br>[@Akismo](usecases/nb3-1341.md)
+
+</td><td id=case-1382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]<br>[朝日の中の日焼け止め][g]<br>[@tripleaforai](usecases/nb3-1382.md)
+
+</td></tr>
+<tr><td id=case-1383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]<br>[キャンドル広告の冒頭画][g]<br>[@AdventureGenAI](usecases/nb3-1383.md)
+
+</td><td id=case-1284>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276>][g]<br>[商品写真の4表現][g]<br>[@heygasatrya](usecases/nb3-1284.md)
+
+</td><td id=case-1143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]<br>[キャンドルの画像22点][g]<br>[@EvoLinkAi](usecases/nb3-1143.md)
+
+</td></tr>
+<tr><td id=case-1144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276>][g]<br>[年末の商品広告][g]<br>[@EvoLinkAi](usecases/nb3-1144.md)
+
+</td><td id=case-1145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276>][g]<br>[スイーツの連続広告][g]<br>[@heygasatrya](usecases/nb3-1145.md)
+
+</td><td id=case-1146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276>][g]<br>[宙に浮くニット][g]<br>[@Rakel076](usecases/nb3-1146.md)
+
+</td></tr>
+<tr><td id=case-1147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276>][g]<br>[商品写真9枚の比較][g]<br>[@Vosikkk](usecases/nb3-1147.md)
+
+</td><td id=case-1175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]<br>[試着から店舗へ][g]<br>[@figmaweave](usecases/nb3-1175.md)
+
+</td><td id=case-1101>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276>][g]<br>[差分画像で椅子の張り替えを確認][g]<br>[@Sam1983Aing](usecases/nb3-1101.md)
+
+</td></tr>
+<tr><td id=case-1040>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]<br>[4方向の商品撮影][g]<br>[@adamuchigabriel](usecases/nb3-1040.md)
+
+</td><td id=case-910>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]<br>[100点のモックアップ][g]<br>[@jacknonstop](usecases/nb3-910.md)
+
+</td><td id=case-911>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276>][g]<br>[着せ替えの切り抜き][g]<br>[@Meacham2022](usecases/nb3-911.md)
+
+</td></tr>
+<tr><td id=case-912>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]<br>[しわの上の文字][g]<br>[@Hugh96Mh](usecases/nb3-912.md)
+
+</td><td id=case-913>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276>][g]<br>[キャップの背面][g]<br>[@heathergreen](usecases/nb3-913.md)
+
+</td><td id=case-488>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]<br>[実写のポーズと3Dスマホで編集可能なモックアップを作る][g]<br>[@rahulbhadoriiya](usecases/488.md)
+
+</td></tr>
+<tr><td id=case-690>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>][g]<br>[小規模事業者の商品写真をスタジオ撮影風に仕上げる][g]<br>[@heygasatrya](usecases/690.md)
+
+</td><td id=case-370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]<br>[手の素材を分離してスマホのモックアップを編集][g]<br>[@nikosolenne](usecases/370.md)
+
+</td><td id=case-689>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276>][g]<br>[新商品の発売向けに写真一式を作る][g]<br>[@menrva33](usecases/689.md)
+
+</td></tr>
+<tr><td id=case-627>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]<br>[真上から撮った商品写真を9レイヤーに分ける][g]<br>[@CiJianchao](usecases/627.md)
+
+</td><td id=case-448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276>][g]<br>[瓶の写真をレイヤーに分けて部分編集][g]<br>[@zhangweigt4](usecases/448.md)
+
+</td><td id=case-416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]<br>[後から直すためPNGとSVGを使い分ける][g]<br>[@FalconG&#95;J](usecases/416.md)
+
+</td></tr>
+<tr><td id=case-307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]<br>[パッケージの英字をハングルに差し替える][g]<br>[@Shtihmas11](usecases/307.md)
+
+</td><td id=case-279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276>][g]<br>[周辺を編集しても商品を維持できるかを検証][g]<br>[@mosegaard](usecases/279.md)
+
+</td><td id=case-262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276>][g]<br>[周囲の画素を保ってマグカップの色だけを変更][g]<br>[@BrandonCoatesAI](usecases/262.md)
+
+</td></tr>
+<tr><td id=case-257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>][g]<br>[商品写真からバーチャル試着を試す][g]<br>[@chicageek](usecases/257.md)
+
+</td><td id=case-228>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276>][g]<br>[公開プロンプトを自分の商品デザインに応用][g]<br>[@acream&#95;1](usecases/228.md)
+
+</td><td id=case-70>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]<br>[生成した商品画像の文字を差し替える][g]<br>[@alexmichael](usecases/70.md)
+
+</td></tr>
+<tr><td id=case-5>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276>][g]<br>[ブランド別の真贋証明カードを生成][g]<br>[@AmirMushich](usecases/5.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -472,21 +3160,197 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### ポスターとグラフィックデザイン
 
 <table><tbody valign=top>
-<tr><td id=case-1446 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276><br>年末の横断幕20案</a><a href=usecases/nb3-1446.md>+</a></td><td id=case-1535 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276><br>5行のヒント集</a><a href=usecases/nb3-1535.md>+</a></td><td id=case-1389 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276><br>ミニチュア都市の表紙</a><a href=usecases/nb3-1389.md>+</a></td></tr>
-<tr><td id=case-1308><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276><br>都市の文字グリッド</a><a href=usecases/nb3-1308.md>+</a></td><td id=case-1310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276><br>70年代テレビ図案</a><a href=usecases/nb3-1310.md>+</a></td><td id=case-1033><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276><br>立ち絵ポスター</a><a href=usecases/nb3-1033.md>+</a></td></tr>
-<tr><td id=case-1035><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276><br>曲面ガラスのポスター</a><a href=usecases/nb3-1035.md>+</a></td><td id=case-1036><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276><br>旅のコラージュ</a><a href=usecases/nb3-1036.md>+</a></td><td id=case-1037><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ゲーム表紙の分解</a><a href=usecases/nb3-1037.md>+</a></td></tr>
-<tr><td id=case-1060><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276><br>表紙の文字設計</a><a href=usecases/nb3-1060.md>+</a></td><td id=case-916><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歌詞からジャケットへ</a><a href=usecases/nb3-916.md>+</a></td><td id=case-917><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276><br>学園編のキービジュアル</a><a href=usecases/nb3-917.md>+</a></td></tr>
-<tr><td id=case-80><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バイクの色と見出しを変えてレイヤー分解</a><a href=usecases/80.md>+</a></td><td id=case-386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>手描きのスケッチブックをデジタル化</a><a href=usecases/386.md>+</a></td><td id=case-74><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バッグとレコードジャケットで日本語の文字組みを試す</a><a href=usecases/74.md>+</a></td></tr>
-<tr><td id=case-787><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276><br>講師ページの表紙</a><a href=usecases/nb3-787.md>+</a></td><td id=case-769><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276><br>京都ポスターの切り抜き</a><a href=usecases/nb3-769.md>+</a></td><td id=case-630><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276><br>読める文字を写真の中に自然に隠す</a><a href=usecases/630.md>+</a></td></tr>
-<tr><td id=case-629><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276><br>文字のレイアウトを保ったまま光を加える</a><a href=usecases/629.md>+</a></td><td id=case-626><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚のランディングページを3サイズのバナーに展開する</a><a href=usecases/626.md>+</a></td><td id=case-624><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>サイト告知画像に入れる文字を制御する</a><a href=usecases/624.md>+</a></td></tr>
-<tr><td id=case-551><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4つのプロンプトで映画ポスターを編集する</a><a href=usecases/551.md>+</a></td><td id=case-550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276><br>『ハムレット』の一場面をポスターに組版する</a><a href=usecases/550.md>+</a></td><td id=case-495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276><br>スパイ一家のポスター構図を生かして人物を描き直す</a><a href=usecases/495.md>+</a></td></tr>
-<tr><td id=case-457><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276><br>バナーを鮮明にして猫の描写を調整</a><a href=usecases/457.md>+</a></td><td id=case-433><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ライブの日付を変更し、SVGでチケット価格を編集</a><a href=usecases/433.md>+</a></td><td id=case-422><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>表紙の花とロゴ文字だけを差し替える</a><a href=usecases/422.md>+</a></td></tr>
-<tr><td id=case-420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>飲食店チラシの価格だけを変更</a><a href=usecases/420.md>+</a></td><td id=case-397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276><br>文字入りの日本語雑誌見開きを生成</a><a href=usecases/397.md>+</a></td><td id=case-391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>講座用の地域向け販促チラシを製作</a><a href=usecases/391.md>+</a></td></tr>
-<tr><td id=case-390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276><br>アニメポスターから縦書きの背表紙を生成</a><a href=usecases/390.md>+</a></td><td id=case-383><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>切り抜いた人物の後ろに表紙文字を置く</a><a href=usecases/383.md>+</a></td><td id=case-381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276><br>密な日本語レイアウトで難しい漢字を検証</a><a href=usecases/381.md>+</a></td></tr>
-<tr><td id=case-302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>書き出したSVGで本の表紙の文字を編集</a><a href=usecases/302.md>+</a></td><td id=case-273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276><br>ロケットのポスターを透過素材に分解</a><a href=usecases/273.md>+</a></td><td id=case-255><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>操作パネルで映画タイトルの文字を調整</a><a href=usecases/255.md>+</a></td></tr>
-<tr><td id=case-242><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>整列させた発光レイヤーでネオンサインを動かす</a><a href=usecases/242.md>+</a></td><td id=case-129><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276><br>小さな文字・看板・透過素材を試す</a><a href=usecases/129.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>制作スタジオで半透明画像と編集可能なSVGを試す</a><a href=usecases/61.md>+</a></td></tr>
-<tr><td id=case-35><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276><br>装飾的なゴシックレース文字を作る</a><a href=usecases/35.md>+</a></td><td id=case-31><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276><br>入れ子構図のレコードジャケットを作る</a><a href=usecases/31.md>+</a></td><td id=case-25><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276><br>シルバーのブルータリズム調フライヤーを作る</a><a href=usecases/25.md>+</a></td></tr>
-<tr><td id=case-8><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276><br>架空の写真集の中面を作る</a><a href=usecases/8.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1647 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>][g]<br>[Peace Aidの文字組み][g]<br>[@DamienService](usecases/nb3-1647.md)
+
+</td><td id=case-1446 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276>][g]<br>[年末の横断幕20案][g]<br>[@suke9800](usecases/nb3-1446.md)
+
+</td><td id=case-1535 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276>][g]<br>[5行のヒント集][g]<br>[@createwithabs](usecases/nb3-1535.md)
+
+</td></tr>
+<tr><td id=case-1389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276>][g]<br>[ミニチュア都市の表紙][g]<br>[@boss&#95;leo&#95;liu](usecases/nb3-1389.md)
+
+</td><td id=case-1308>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276>][g]<br>[都市の文字グリッド][g]<br>[@Gdgtify](usecases/nb3-1308.md)
+
+</td><td id=case-1310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276>][g]<br>[70年代テレビ図案][g]<br>[@Gdgtify](usecases/nb3-1310.md)
+
+</td></tr>
+<tr><td id=case-1033>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276>][g]<br>[立ち絵ポスター][g]<br>[@watermoonstudio](usecases/nb3-1033.md)
+
+</td><td id=case-1035>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276>][g]<br>[曲面ガラスのポスター][g]<br>[@endangered&#95;ai](usecases/nb3-1035.md)
+
+</td><td id=case-1036>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276>][g]<br>[旅のコラージュ][g]<br>[@iamsoulAI](usecases/nb3-1036.md)
+
+</td></tr>
+<tr><td id=case-1037>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276>][g]<br>[ゲーム表紙の分解][g]<br>[@NEIGHBOR&#95;MONKEY](usecases/nb3-1037.md)
+
+</td><td id=case-1060>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276>][g]<br>[表紙の文字設計][g]<br>[@antonyaigc](usecases/nb3-1060.md)
+
+</td><td id=case-916>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276>][g]<br>[歌詞からジャケットへ][g]<br>[@Ohki](usecases/nb3-916.md)
+
+</td></tr>
+<tr><td id=case-917>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276>][g]<br>[学園編のキービジュアル][g]<br>[@Shadowsync2070s](usecases/nb3-917.md)
+
+</td><td id=case-80>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276>][g]<br>[バイクの色と見出しを変えてレイヤー分解][g]<br>[@direkturcrypto](usecases/80.md)
+
+</td><td id=case-386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276>][g]<br>[手描きのスケッチブックをデジタル化][g]<br>[@crtvTeknologist](usecases/386.md)
+
+</td></tr>
+<tr><td id=case-74>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276>][g]<br>[バッグとレコードジャケットで日本語の文字組みを試す][g]<br>[@ctgptlb](usecases/74.md)
+
+</td><td id=case-787>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276>][g]<br>[講師ページの表紙][g]<br>[@bushdog](usecases/nb3-787.md)
+
+</td><td id=case-769>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276>][g]<br>[京都ポスターの切り抜き][g]<br>[@tekitoo&#95;T&#95;cher](usecases/nb3-769.md)
+
+</td></tr>
+<tr><td id=case-630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276>][g]<br>[読める文字を写真の中に自然に隠す][g]<br>[@nateherk](usecases/630.md)
+
+</td><td id=case-629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276>][g]<br>[文字のレイアウトを保ったまま光を加える][g]<br>[@iibu&#95;jp](usecases/629.md)
+
+</td><td id=case-626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276>][g]<br>[1枚のランディングページを3サイズのバナーに展開する][g]<br>[@satomi112504](usecases/626.md)
+
+</td></tr>
+<tr><td id=case-624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276>][g]<br>[サイト告知画像に入れる文字を制御する][g]<br>[@isshy&#95;ai&#95;life](usecases/624.md)
+
+</td><td id=case-551>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276>][g]<br>[4つのプロンプトで映画ポスターを編集する][g]<br>[@bhushanpawar&#95;ai](usecases/551.md)
+
+</td><td id=case-550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276>][g]<br>[『ハムレット』の一場面をポスターに組版する][g]<br>[@emollick](usecases/550.md)
+
+</td></tr>
+<tr><td id=case-495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276>][g]<br>[スパイ一家のポスター構図を生かして人物を描き直す][g]<br>[@PotatoCrusaderV](usecases/495.md)
+
+</td><td id=case-457>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276>][g]<br>[バナーを鮮明にして猫の描写を調整][g]<br>[@PleistosceneLyf](usecases/457.md)
+
+</td><td id=case-433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276>][g]<br>[ライブの日付を変更し、SVGでチケット価格を編集][g]<br>[@Bezalel&#95;X](usecases/433.md)
+
+</td></tr>
+<tr><td id=case-422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276>][g]<br>[表紙の花とロゴ文字だけを差し替える][g]<br>[@konmari&#95;tweet](usecases/422.md)
+
+</td><td id=case-420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276>][g]<br>[飲食店チラシの価格だけを変更][g]<br>[@kicdcry](usecases/420.md)
+
+</td><td id=case-397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276>][g]<br>[文字入りの日本語雑誌見開きを生成][g]<br>[@toshikaz55](usecases/397.md)
+
+</td></tr>
+<tr><td id=case-391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276>][g]<br>[講座用の地域向け販促チラシを製作][g]<br>[@TheValues](usecases/391.md)
+
+</td><td id=case-390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276>][g]<br>[アニメポスターから縦書きの背表紙を生成][g]<br>[@aimikoda](usecases/390.md)
+
+</td><td id=case-383>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276>][g]<br>[切り抜いた人物の後ろに表紙文字を置く][g]<br>[@RBLabQ](usecases/383.md)
+
+</td></tr>
+<tr><td id=case-381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276>][g]<br>[密な日本語レイアウトで難しい漢字を検証][g]<br>[@DaysHakuba](usecases/381.md)
+
+</td><td id=case-302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276>][g]<br>[書き出したSVGで本の表紙の文字を編集][g]<br>[@NirDiamantAI](usecases/302.md)
+
+</td><td id=case-273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276>][g]<br>[ロケットのポスターを透過素材に分解][g]<br>[@dasfacc](usecases/273.md)
+
+</td></tr>
+<tr><td id=case-255>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276>][g]<br>[操作パネルで映画タイトルの文字を調整][g]<br>[@soumyadesign](usecases/255.md)
+
+</td><td id=case-242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276>][g]<br>[整列させた発光レイヤーでネオンサインを動かす][g]<br>[@gcduncombe](usecases/242.md)
+
+</td><td id=case-129>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276>][g]<br>[小さな文字・看板・透過素材を試す][g]<br>[@nayuengin](usecases/129.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[制作スタジオで半透明画像と編集可能なSVGを試す][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-35>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276>][g]<br>[装飾的なゴシックレース文字を作る][g]<br>[@nmatares](usecases/35.md)
+
+</td><td id=case-31>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276>][g]<br>[入れ子構図のレコードジャケットを作る][g]<br>[@fofrAI](usecases/31.md)
+
+</td></tr>
+<tr><td id=case-25>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276>][g]<br>[シルバーのブルータリズム調フライヤーを作る][g]<br>[@blueemi99](usecases/25.md)
+
+</td><td id=case-8>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276>][g]<br>[架空の写真集の中面を作る][g]<br>[@fofrAI](usecases/8.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="poster-25d"></a>
@@ -494,19 +3358,175 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 2.5D ポスターとカード
 
 <table><tbody valign=top>
-<tr><td id=case-1441 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>港の路面電車に奥行きを</a><a href=usecases/nb3-1441.md>+</a></td><td id=case-1365 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>紙細工の視差カード</a><a href=usecases/nb3-1365.md>+</a></td><td id=case-1366 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クリスマス写真の立体カード</a><a href=usecases/nb3-1366.md>+</a></td></tr>
-<tr><td id=case-1247><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>視差ポスターの位置合わせ</a><a href=usecases/nb3-1247.md>+</a></td><td id=case-1130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276><br>レイヤー間のカメラ移動</a><a href=usecases/nb3-1130.md>+</a></td><td id=case-1039><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>層で作る奥行き</a><a href=usecases/nb3-1039.md>+</a></td></tr>
-<tr><td id=case-906><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>25層のガレージ</a><a href=usecases/nb3-906.md>+</a></td><td id=case-907><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3層の視差</a><a href=usecases/nb3-907.md>+</a></td><td id=case-908><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>本の中の海</a><a href=usecases/nb3-908.md>+</a></td></tr>
-<tr><td id=case-909><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>商品の視差動画</a><a href=usecases/nb3-909.md>+</a></td><td id=case-547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>商品ポスターに60fpsの視差効果を付ける</a><a href=usecases/547.md>+</a></td><td id=case-470><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポケモンカードを2.5Dの視差アニメにする</a><a href=usecases/470.md>+</a></td></tr>
-<tr><td id=case-462><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>視差をつけた映像をDVDに焼く</a><a href=usecases/462.md>+</a></td><td id=case-779><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>神保町の立体ポスター</a><a href=usecases/nb3-779.md>+</a></td><td id=case-778><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カード原画</a><a href=usecases/nb3-778.md>+</a></td></tr>
-<tr><td id=case-776><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>74層の素材</a><a href=usecases/nb3-776.md>+</a></td><td id=case-761><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>多層ホロカード</a><a href=usecases/nb3-761.md>+</a></td><td id=case-760><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>没入型カード</a><a href=usecases/nb3-760.md>+</a></td></tr>
-<tr><td id=case-750><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>18層の漫画カード</a><a href=usecases/nb3-750.md>+</a></td><td id=case-725><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2.5Dポスター</a><a href=usecases/nb3-725.md>+</a></td><td id=case-712><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muse視差カード</a><a href=usecases/nb3-712.md>+</a></td></tr>
-<tr><td id=case-703><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動くホロカード</a><a href=usecases/nb3-703.md>+</a></td><td id=case-695><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>傾けて変わるカード</a><a href=usecases/nb3-695.md>+</a></td><td id=case-673><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ガッシュの風景画を15レイヤーに分ける</a><a href=usecases/673.md>+</a></td></tr>
-<tr><td id=case-670><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写真を奥行きのあるレイヤーに分解して広げる</a><a href=usecases/670.md>+</a></td><td id=case-669><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>光る8層のペーパーシャドーボックスを作る</a><a href=usecases/669.md>+</a></td><td id=case-644><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>SF都市の画像を奥行きのある6レイヤーに分ける</a><a href=usecases/644.md>+</a></td></tr>
-<tr><td id=case-641><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>平面画像から奥行きメッシュをレンダリングする</a><a href=usecases/641.md>+</a></td><td id=case-640><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGL2でマルチプレーンカメラを再現する</a><a href=usecases/640.md>+</a></td><td id=case-601><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>前景と背景のレイヤーを異なる速さで動かす</a><a href=usecases/601.md>+</a></td></tr>
-<tr><td id=case-600><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Three.jsで5レイヤーの水中シーンを作る</a><a href=usecases/600.md>+</a></td><td id=case-599><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>5レイヤーで動くシャドーボックスをレンダリングする</a><a href=usecases/599.md>+</a></td><td id=case-552><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4種類の画像マップでホログラムカードの照明を変える</a><a href=usecases/552.md>+</a></td></tr>
-<tr><td id=case-549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>温室の静止画を奥行きのある4レイヤーに分ける</a><a href=usecases/549.md>+</a></td><td id=case-548><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>WebGLでホログラムのコレクションカードを作る</a><a href=usecases/548.md>+</a></td><td id=case-546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>飛び出す3Dポスターの制作環境を作る</a><a href=usecases/546.md>+</a></td></tr>
-<tr><td id=case-515><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flowでポスターに2.5D視差を加える</a><a href=usecases/515.md>+</a></td><td id=case-505><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過レイヤーでシームレスなパララックスループを作る</a><a href=usecases/505.md>+</a></td><td></td></tr>
+<tr><td id=case-1641 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[額から飛び出すロボット][g]<br>[@FiniYang](usecases/nb3-1641.md)
+
+</td><td id=case-1441 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276>][g]<br>[港の路面電車に奥行きを][g]<br>[@Toolsai](usecases/nb3-1441.md)
+
+</td><td id=case-1365 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276>][g]<br>[紙細工の視差カード][g]<br>[@elle&#95;elle&#95;e](usecases/nb3-1365.md)
+
+</td></tr>
+<tr><td id=case-1366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276>][g]<br>[クリスマス写真の立体カード][g]<br>[@agent&#95;veyrul](usecases/nb3-1366.md)
+
+</td><td id=case-1247>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276>][g]<br>[視差ポスターの位置合わせ][g]<br>[@maobao&#95;ai](usecases/nb3-1247.md)
+
+</td><td id=case-1130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276>][g]<br>[レイヤー間のカメラ移動][g]<br>[@llz0072](usecases/nb3-1130.md)
+
+</td></tr>
+<tr><td id=case-1039>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276>][g]<br>[層で作る奥行き][g]<br>[@AwajiAqua](usecases/nb3-1039.md)
+
+</td><td id=case-906>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276>][g]<br>[25層のガレージ][g]<br>[@kawasaki&#95;aic](usecases/nb3-906.md)
+
+</td><td id=case-907>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276>][g]<br>[3層の視差][g]<br>[@AvantiDx](usecases/nb3-907.md)
+
+</td></tr>
+<tr><td id=case-908>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276>][g]<br>[本の中の海][g]<br>[@Mrzxy91](usecases/nb3-908.md)
+
+</td><td id=case-909>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276>][g]<br>[商品の視差動画][g]<br>[@HeyerSascha](usecases/nb3-909.md)
+
+</td><td id=case-547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276>][g]<br>[商品ポスターに60fpsの視差効果を付ける][g]<br>[@maobao&#95;ai](usecases/547.md)
+
+</td></tr>
+<tr><td id=case-470>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276>][g]<br>[ポケモンカードを2.5Dの視差アニメにする][g]<br>[@LerSentAI](usecases/470.md)
+
+</td><td id=case-462>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276>][g]<br>[視差をつけた映像をDVDに焼く][g]<br>[@chiu&#95;hans](usecases/462.md)
+
+</td><td id=case-779>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276>][g]<br>[神保町の立体ポスター][g]<br>[@sugimoto&#95;design](usecases/nb3-779.md)
+
+</td></tr>
+<tr><td id=case-778>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276>][g]<br>[カード原画][g]<br>[@reneromero08](usecases/nb3-778.md)
+
+</td><td id=case-776>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276>][g]<br>[74層の素材][g]<br>[@TinaLearning](usecases/nb3-776.md)
+
+</td><td id=case-761>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276>][g]<br>[多層ホロカード][g]<br>[@hinata877889737](usecases/nb3-761.md)
+
+</td></tr>
+<tr><td id=case-760>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276>][g]<br>[没入型カード][g]<br>[@hinata877889737](usecases/nb3-760.md)
+
+</td><td id=case-750>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276>][g]<br>[18層の漫画カード][g]<br>[@badanmunut](usecases/nb3-750.md)
+
+</td><td id=case-725>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276>][g]<br>[2.5Dポスター][g]<br>[@cheerselflin](usecases/nb3-725.md)
+
+</td></tr>
+<tr><td id=case-712>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276>][g]<br>[Muse視差カード][g]<br>[@abss884](usecases/nb3-712.md)
+
+</td><td id=case-703>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276>][g]<br>[動くホロカード][g]<br>[@Moblacksoil](usecases/nb3-703.md)
+
+</td><td id=case-695>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276>][g]<br>[傾けて変わるカード][g]<br>[@yrzhe&#95;top](usecases/nb3-695.md)
+
+</td></tr>
+<tr><td id=case-673>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276>][g]<br>[ガッシュの風景画を15レイヤーに分ける][g]<br>[@t&#95;h&#95;builds](usecases/673.md)
+
+</td><td id=case-670>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276>][g]<br>[写真を奥行きのあるレイヤーに分解して広げる][g]<br>[@tokufxug](usecases/670.md)
+
+</td><td id=case-669>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276>][g]<br>[光る8層のペーパーシャドーボックスを作る][g]<br>[@CeceMakes](usecases/669.md)
+
+</td></tr>
+<tr><td id=case-644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276>][g]<br>[SF都市の画像を奥行きのある6レイヤーに分ける][g]<br>[@NotInYourFeed](usecases/644.md)
+
+</td><td id=case-641>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276>][g]<br>[平面画像から奥行きメッシュをレンダリングする][g]<br>[@KimTheara18](usecases/641.md)
+
+</td><td id=case-640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276>][g]<br>[WebGL2でマルチプレーンカメラを再現する][g]<br>[@adayer&#95;](usecases/640.md)
+
+</td></tr>
+<tr><td id=case-601>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276>][g]<br>[前景と背景のレイヤーを異なる速さで動かす][g]<br>[@ponzponz15](usecases/601.md)
+
+</td><td id=case-600>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276>][g]<br>[Three.jsで5レイヤーの水中シーンを作る][g]<br>[@ryma&#95;jp](usecases/600.md)
+
+</td><td id=case-599>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276>][g]<br>[5レイヤーで動くシャドーボックスをレンダリングする][g]<br>[@dodoaiaikk](usecases/599.md)
+
+</td></tr>
+<tr><td id=case-552>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276>][g]<br>[4種類の画像マップでホログラムカードの照明を変える][g]<br>[@Moblacksoil](usecases/552.md)
+
+</td><td id=case-549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276>][g]<br>[温室の静止画を奥行きのある4レイヤーに分ける][g]<br>[@benlinbaofu](usecases/549.md)
+
+</td><td id=case-548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276>][g]<br>[WebGLでホログラムのコレクションカードを作る][g]<br>[@Kedashu](usecases/548.md)
+
+</td></tr>
+<tr><td id=case-546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276>][g]<br>[飛び出す3Dポスターの制作環境を作る][g]<br>[@antigravity](usecases/546.md)
+
+</td><td id=case-515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276>][g]<br>[Google Flowでポスターに2.5D視差を加える][g]<br>[@linlin454136](usecases/515.md)
+
+</td><td id=case-505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276>][g]<br>[透過レイヤーでシームレスなパララックスループを作る][g]<br>[@studio&#95;yebisu](usecases/505.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="illustration"></a>
@@ -514,34 +3534,414 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### キャラクターとイラスト
 
 <table><tbody valign=top>
-<tr><td id=case-1442 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276><br>2画面で使う壁紙</a><a href=usecases/nb3-1442.md>+</a></td><td id=case-1507 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276><br>イラストをフィギュア風に</a><a href=usecases/nb3-1507.md>+</a></td><td id=case-1511 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276><br>タロット風ペットカード</a><a href=usecases/nb3-1511.md>+</a></td></tr>
-<tr><td id=case-1514><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276><br>靴の白黒線画</a><a href=usecases/nb3-1514.md>+</a></td><td id=case-1528><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276><br>線の質感を保つ</a><a href=usecases/nb3-1528.md>+</a></td><td id=case-1541><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276><br>万華鏡写真を参考に</a><a href=usecases/nb3-1541.md>+</a></td></tr>
-<tr><td id=case-1550><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276><br>町に降る星</a><a href=usecases/nb3-1550.md>+</a></td><td id=case-1339><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276><br>10画風の2K作例</a><a href=usecases/nb3-1339.md>+</a></td><td id=case-1388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276><br>キャラ設定の受け渡し</a><a href=usecases/nb3-1388.md>+</a></td></tr>
-<tr><td id=case-1390><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276><br>注釈付き衣装シート</a><a href=usecases/nb3-1390.md>+</a></td><td id=case-1409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276><br>栄える島</a><a href=usecases/nb3-1409.md>+</a></td><td id=case-1273><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276><br>日本の古い配色見本</a><a href=usecases/nb3-1273.md>+</a></td></tr>
-<tr><td id=case-1278><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276><br>グランドキャニオンの背景</a><a href=usecases/nb3-1278.md>+</a></td><td id=case-1279><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276><br>過去絵の再制作</a><a href=usecases/nb3-1279.md>+</a></td><td id=case-1280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276><br>マスコット設定画</a><a href=usecases/nb3-1280.md>+</a></td></tr>
-<tr><td id=case-1281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276><br>横顔の一貫性</a><a href=usecases/nb3-1281.md>+</a></td><td id=case-1309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276><br>映画のクロスオーバー</a><a href=usecases/nb3-1309.md>+</a></td><td id=case-1317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276><br>タコスの祝宴</a><a href=usecases/nb3-1317.md>+</a></td></tr>
-<tr><td id=case-1150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276><br>太線の塗り絵</a><a href=usecases/nb3-1150.md>+</a></td><td id=case-1161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276><br>ちびキャラの頭身</a><a href=usecases/nb3-1161.md>+</a></td><td id=case-1182><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276><br>人物設定メーカー</a><a href=usecases/nb3-1182.md>+</a></td></tr>
-<tr><td id=case-1202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276><br>ウェブ書籍の挿絵</a><a href=usecases/nb3-1202.md>+</a></td><td id=case-1052><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276><br>抽象概念の絵</a><a href=usecases/nb3-1052.md>+</a></td><td id=case-1053><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276><br>比喩のイラスト</a><a href=usecases/nb3-1053.md>+</a></td></tr>
-<tr><td id=case-1054><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276><br>極彩色のアライグマ</a><a href=usecases/nb3-1054.md>+</a></td><td id=case-1055><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>言葉をGIFに</a><a href=usecases/nb3-1055.md>+</a></td><td id=case-1056><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276><br>花畑の配色</a><a href=usecases/nb3-1056.md>+</a></td></tr>
-<tr><td id=case-1058><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276><br>キャラスタンプ</a><a href=usecases/nb3-1058.md>+</a></td><td id=case-1078><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276><br>ベランダの等角図</a><a href=usecases/nb3-1078.md>+</a></td><td id=case-1080><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276><br>年賀スタンプ</a><a href=usecases/nb3-1080.md>+</a></td></tr>
-<tr><td id=case-1083><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276><br>写真と絵の対比</a><a href=usecases/nb3-1083.md>+</a></td><td id=case-1090><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276><br>街のスケッチ</a><a href=usecases/nb3-1090.md>+</a></td><td id=case-918><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276><br>LINEスタンプ16点</a><a href=usecases/nb3-918.md>+</a></td></tr>
-<tr><td id=case-919><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276><br>自分らしいスタンプ</a><a href=usecases/nb3-919.md>+</a></td><td id=case-920><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276><br>足の向きの指定</a><a href=usecases/nb3-920.md>+</a></td><td id=case-921><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276><br>キャラ設定資料</a><a href=usecases/nb3-921.md>+</a></td></tr>
-<tr><td id=case-922><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276><br>Weftでドット絵化</a><a href=usecases/nb3-922.md>+</a></td><td id=case-834><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>フィットネス設定画</a><a href=usecases/nb3-834.md>+</a></td><td id=case-53><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>イラストの分解時に隠れた部分を補う</a><a href=usecases/53.md>+</a></td></tr>
-<tr><td id=case-2><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクターを分解して着せ替えを作る</a><a href=usecases/2.md>+</a></td><td id=case-829><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276><br>立ち絵からおやつの場面へ</a><a href=usecases/nb3-829.md>+</a></td><td id=case-827><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドットの浮遊表現</a><a href=usecases/nb3-827.md>+</a></td></tr>
-<tr><td id=case-822><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276><br>架空の宇宙人</a><a href=usecases/nb3-822.md>+</a></td><td id=case-818><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276><br>原始人の宇宙船講座</a><a href=usecases/nb3-818.md>+</a></td><td id=case-817><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276><br>同じ顔のシール6枚</a><a href=usecases/nb3-817.md>+</a></td></tr>
-<tr><td id=case-804><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>トラックアートの転用</a><a href=usecases/nb3-804.md>+</a></td><td id=case-794><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276><br>6方向の設定画</a><a href=usecases/nb3-794.md>+</a></td><td id=case-793><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276><br>ネオン街の配達人</a><a href=usecases/nb3-793.md>+</a></td></tr>
-<tr><td id=case-764><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276><br>設定画の更新</a><a href=usecases/nb3-764.md>+</a></td><td id=case-755><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276><br>チャットAIのネタ画像</a><a href=usecases/nb3-755.md>+</a></td><td id=case-746><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276><br>衣装バリエーション</a><a href=usecases/nb3-746.md>+</a></td></tr>
-<tr><td id=case-738><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276><br>人物だけを差し替える</a><a href=usecases/nb3-738.md>+</a></td><td id=case-657><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276><br>保存したイラストスタイルで妖精を描く</a><a href=usecases/657.md>+</a></td><td id=case-628><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>位置を揃えたレイヤーでキャラクターの衣装を着せ替える</a><a href=usecases/628.md>+</a></td></tr>
-<tr><td id=case-491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276><br>色とりどりの線で人物を描く</a><a href=usecases/491.md>+</a></td><td id=case-451><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276><br>山を馬で進む風景に参照イラストの画風を適用</a><a href=usecases/451.md>+</a></td><td id=case-436><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276><br>自画像をハムスターのハッカーに変換</a><a href=usecases/436.md>+</a></td></tr>
-<tr><td id=case-435><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276><br>使い回せる透過イラスト素材を生成</a><a href=usecases/435.md>+</a></td><td id=case-428><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276><br>現代アート風の構成を試す</a><a href=usecases/428.md>+</a></td><td id=case-405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276><br>キャラクターのポーズと視点のバリエーション</a><a href=usecases/405.md>+</a></td></tr>
-<tr><td id=case-402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276><br>冬のマスコット絵と透過ステッカーを制作</a><a href=usecases/402.md>+</a></td><td id=case-388><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276><br>自分のアイコンを3D風に変換</a><a href=usecases/388.md>+</a></td><td id=case-384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276><br>『怪奇ゾーン グラビティフォールズ』を実写風とアニメ風で描く</a><a href=usecases/384.md>+</a></td></tr>
-<tr><td id=case-382><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276><br>主催者のファッションに合わせてイラストを制作</a><a href=usecases/382.md>+</a></td><td id=case-371><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276><br>ワークショップ画像のステッカー表現</a><a href=usecases/371.md>+</a></td><td id=case-340><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276><br>キャラクターの猫しっぽを追加</a><a href=usecases/340.md>+</a></td></tr>
-<tr><td id=case-319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276><br>別作品のゲームキャラクターを対戦アリーナに配置</a><a href=usecases/319.md>+</a></td><td id=case-310><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276><br>白背景に青緑のガラス製ヤドクガエル</a><a href=usecases/310.md>+</a></td><td id=case-222><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2レイヤーに分けたイラストの再合成</a><a href=usecases/222.md>+</a></td></tr>
-<tr><td id=case-218><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276><br>チョウの写真を色鉛筆画に変換</a><a href=usecases/218.md>+</a></td><td id=case-216><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276><br>元画像を1930年代風のイラストに変更</a><a href=usecases/216.md>+</a></td><td id=case-206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276><br>イラストキャラクターのステッカー集</a><a href=usecases/206.md>+</a></td></tr>
-<tr><td id=case-130><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276><br>複数の絵を1つの構図にまとめる</a><a href=usecases/130.md>+</a></td><td id=case-124><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276><br>探し絵に自分のアバターを隠す</a><a href=usecases/124.md>+</a></td><td id=case-122><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276><br>同じキャラクターでLINEスタンプを作り続ける</a><a href=usecases/122.md>+</a></td></tr>
-<tr><td id=case-73><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276><br>写真風の生成結果をアニメ調に変える</a><a href=usecases/73.md>+</a></td><td id=case-68><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276><br>参照イラストの画風を維持できるか検証</a><a href=usecases/68.md>+</a></td><td id=case-59><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分解機能を試す</a><a href=usecases/59.md>+</a></td></tr>
-<tr><td id=case-50><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276><br>元のイラストの要素を並べ替える</a><a href=usecases/50.md>+</a></td><td id=case-48><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276><br>イラストを分解して表情差分を作る</a><a href=usecases/48.md>+</a></td><td id=case-46><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276><br>キャラクター分解後の髪と耳の輪郭を確認</a><a href=usecases/46.md>+</a></td></tr>
-<tr><td id=case-44><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Claude Codeでキャラクターをラスターレイヤーに分解</a><a href=usecases/44.md>+</a></td><td id=case-4><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276><br>日本語の一文でイラストを分解</a><a href=usecases/4.md>+</a></td><td></td></tr>
+<tr><td id=case-1592 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[イグルーのコラージュ][g]<br>[@LoganWorkmanArt](usecases/nb3-1592.md)
+
+</td><td id=case-1599 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[異星の外交官][g]<br>[@Alaryn&#95;Heart](usecases/nb3-1599.md)
+
+</td><td id=case-1607 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[キハ185系][g]<br>[@katsumoto&#95;ukyou](usecases/nb3-1607.md)
+
+</td></tr>
+<tr><td id=case-1610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[サイバーな擬人化][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1610.md)
+
+</td><td id=case-1611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[海辺の集合絵][g]<br>[@yuto01403093](usecases/nb3-1611.md)
+
+</td><td id=case-1616>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[ペットの動くスタンプ][g]<br>[@googlejapan](usecases/nb3-1616.md)
+
+</td></tr>
+<tr><td id=case-1619>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[グレンの三面図][g]<br>[@tisch&#95;eins](usecases/nb3-1619.md)
+
+</td><td id=case-1626>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[ミニキャラの崩れ][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1626.md)
+
+</td><td id=case-1645>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[ひび割れた石膏と金][g]<br>[@churvikv](usecases/nb3-1645.md)
+
+</td></tr>
+<tr><td id=case-1652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[極低温ドローン][g]<br>[@RockGrokAI](usecases/nb3-1652.md)
+
+</td><td id=case-1656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[ユキの配色設定][g]<br>[@0xMrWzrd](usecases/nb3-1656.md)
+
+</td><td id=case-1442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>][g]<br>[2画面で使う壁紙][g]<br>[@1thomasalan](usecases/nb3-1442.md)
+
+</td></tr>
+<tr><td id=case-1507>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>][g]<br>[イラストをフィギュア風に][g]<br>[@StarLibra07](usecases/nb3-1507.md)
+
+</td><td id=case-1511>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>][g]<br>[タロット風ペットカード][g]<br>[@Rito15](usecases/nb3-1511.md)
+
+</td><td id=case-1514>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>][g]<br>[靴の白黒線画][g]<br>[@Airijinpei](usecases/nb3-1514.md)
+
+</td></tr>
+<tr><td id=case-1528>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>][g]<br>[線の質感を保つ][g]<br>[@nobtan&#95;x25](usecases/nb3-1528.md)
+
+</td><td id=case-1541>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>][g]<br>[万華鏡写真を参考に][g]<br>[@kaleido&#95;color](usecases/nb3-1541.md)
+
+</td><td id=case-1550>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>][g]<br>[町に降る星][g]<br>[@createwithabs](usecases/nb3-1550.md)
+
+</td></tr>
+<tr><td id=case-1339>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>][g]<br>[10画風の2K作例][g]<br>[@solplum](usecases/nb3-1339.md)
+
+</td><td id=case-1388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276>][g]<br>[キャラ設定の受け渡し][g]<br>[@nobtan&#95;x25](usecases/nb3-1388.md)
+
+</td><td id=case-1390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276>][g]<br>[注釈付き衣装シート][g]<br>[@Rakel076](usecases/nb3-1390.md)
+
+</td></tr>
+<tr><td id=case-1409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>][g]<br>[栄える島][g]<br>[@im&#95;compounding](usecases/nb3-1409.md)
+
+</td><td id=case-1273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276>][g]<br>[日本の古い配色見本][g]<br>[@&#95;jaydeepkarale](usecases/nb3-1273.md)
+
+</td><td id=case-1278>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276>][g]<br>[グランドキャニオンの背景][g]<br>[@dai&#95;miyabi&#95;](usecases/nb3-1278.md)
+
+</td></tr>
+<tr><td id=case-1279>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276>][g]<br>[過去絵の再制作][g]<br>[@MenkyoAnimes](usecases/nb3-1279.md)
+
+</td><td id=case-1280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276>][g]<br>[マスコット設定画][g]<br>[@supremeUAA](usecases/nb3-1280.md)
+
+</td><td id=case-1281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276>][g]<br>[横顔の一貫性][g]<br>[@aidaoboro](usecases/nb3-1281.md)
+
+</td></tr>
+<tr><td id=case-1309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>][g]<br>[映画のクロスオーバー][g]<br>[@Gdgtify](usecases/nb3-1309.md)
+
+</td><td id=case-1317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276>][g]<br>[タコスの祝宴][g]<br>[@JasonHeatony7](usecases/nb3-1317.md)
+
+</td><td id=case-1150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>][g]<br>[太線の塗り絵][g]<br>[@heathergreen](usecases/nb3-1150.md)
+
+</td></tr>
+<tr><td id=case-1161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276>][g]<br>[ちびキャラの頭身][g]<br>[@nobtan&#95;x25](usecases/nb3-1161.md)
+
+</td><td id=case-1182>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276>][g]<br>[人物設定メーカー][g]<br>[@cyberprix&#95;x](usecases/nb3-1182.md)
+
+</td><td id=case-1202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276>][g]<br>[ウェブ書籍の挿絵][g]<br>[@Seong-Park](usecases/nb3-1202.md)
+
+</td></tr>
+<tr><td id=case-1052>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>][g]<br>[抽象概念の絵][g]<br>[@hanaponodata](usecases/nb3-1052.md)
+
+</td><td id=case-1053>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>][g]<br>[比喩のイラスト][g]<br>[@hanaponodata](usecases/nb3-1053.md)
+
+</td><td id=case-1054>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276>][g]<br>[極彩色のアライグマ][g]<br>[@hanaponodata](usecases/nb3-1054.md)
+
+</td></tr>
+<tr><td id=case-1055>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]<br>[言葉をGIFに][g]<br>[@hanaponodata](usecases/nb3-1055.md)
+
+</td><td id=case-1056>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>][g]<br>[花畑の配色][g]<br>[@Poyom&#95;f](usecases/nb3-1056.md)
+
+</td><td id=case-1058>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276>][g]<br>[キャラスタンプ][g]<br>[@christchisato](usecases/nb3-1058.md)
+
+</td></tr>
+<tr><td id=case-1078>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276>][g]<br>[ベランダの等角図][g]<br>[@NekDenis](usecases/nb3-1078.md)
+
+</td><td id=case-1080>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276>][g]<br>[年賀スタンプ][g]<br>[@yuzuirocreate](usecases/nb3-1080.md)
+
+</td><td id=case-1083>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276>][g]<br>[写真と絵の対比][g]<br>[@Goodmanprotocol](usecases/nb3-1083.md)
+
+</td></tr>
+<tr><td id=case-1090>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276>][g]<br>[街のスケッチ][g]<br>[@nisha&#95;gowdaa](usecases/nb3-1090.md)
+
+</td><td id=case-918>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276>][g]<br>[LINEスタンプ16点][g]<br>[@hukuly](usecases/nb3-918.md)
+
+</td><td id=case-919>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276>][g]<br>[自分らしいスタンプ][g]<br>[@hana&#95;diversity](usecases/nb3-919.md)
+
+</td></tr>
+<tr><td id=case-920>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276>][g]<br>[足の向きの指定][g]<br>[@nardeli03](usecases/nb3-920.md)
+
+</td><td id=case-921>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276>][g]<br>[キャラ設定資料][g]<br>[@CreatedByTosin](usecases/nb3-921.md)
+
+</td><td id=case-922>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276>][g]<br>[Weftでドット絵化][g]<br>[@ogdouble&#95;d](usecases/nb3-922.md)
+
+</td></tr>
+<tr><td id=case-834>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]<br>[フィットネス設定画][g]<br>[@ArmandasPuckus](usecases/nb3-834.md)
+
+</td><td id=case-53>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]<br>[イラストの分解時に隠れた部分を補う][g]<br>[@midori&#95;tatsuta](usecases/53.md)
+
+</td><td id=case-2>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]<br>[キャラクターを分解して着せ替えを作る][g]<br>[@notoro&#95;ai](usecases/2.md)
+
+</td></tr>
+<tr><td id=case-829>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276>][g]<br>[立ち絵からおやつの場面へ][g]<br>[@Canario19XX](usecases/nb3-829.md)
+
+</td><td id=case-827>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]<br>[ドットの浮遊表現][g]<br>[@Heyotter666](usecases/nb3-827.md)
+
+</td><td id=case-822>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276>][g]<br>[架空の宇宙人][g]<br>[@VilasMagare5](usecases/nb3-822.md)
+
+</td></tr>
+<tr><td id=case-818>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>][g]<br>[原始人の宇宙船講座][g]<br>[@kurou&#95;nekomaru](usecases/nb3-818.md)
+
+</td><td id=case-817>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276>][g]<br>[同じ顔のシール6枚][g]<br>[@officialvikinga](usecases/nb3-817.md)
+
+</td><td id=case-804>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]<br>[トラックアートの転用][g]<br>[@mat&#95;een](usecases/nb3-804.md)
+
+</td></tr>
+<tr><td id=case-794>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276>][g]<br>[6方向の設定画][g]<br>[@brestho](usecases/nb3-794.md)
+
+</td><td id=case-793>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>][g]<br>[ネオン街の配達人][g]<br>[@RockGrokAI](usecases/nb3-793.md)
+
+</td><td id=case-764>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>][g]<br>[設定画の更新][g]<br>[@K9&#95;POLICE](usecases/nb3-764.md)
+
+</td></tr>
+<tr><td id=case-755>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>][g]<br>[チャットAIのネタ画像][g]<br>[@Kyujin&#95;d](usecases/nb3-755.md)
+
+</td><td id=case-746>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276>][g]<br>[衣装バリエーション][g]<br>[@FriskJunky](usecases/nb3-746.md)
+
+</td><td id=case-738>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276>][g]<br>[人物だけを差し替える][g]<br>[@nullbytestack](usecases/nb3-738.md)
+
+</td></tr>
+<tr><td id=case-657>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276>][g]<br>[保存したイラストスタイルで妖精を描く][g]<br>[@heathergreen](usecases/657.md)
+
+</td><td id=case-628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]<br>[位置を揃えたレイヤーでキャラクターの衣装を着せ替える][g]<br>[@AIGENTRA&#95;X](usecases/628.md)
+
+</td><td id=case-491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276>][g]<br>[色とりどりの線で人物を描く][g]<br>[@tkm&#95;hmng8](usecases/491.md)
+
+</td></tr>
+<tr><td id=case-451>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276>][g]<br>[山を馬で進む風景に参照イラストの画風を適用][g]<br>[@ttywisp](usecases/451.md)
+
+</td><td id=case-436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>][g]<br>[自画像をハムスターのハッカーに変換][g]<br>[@aprilwright](usecases/436.md)
+
+</td><td id=case-435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276>][g]<br>[使い回せる透過イラスト素材を生成][g]<br>[@rika&#95;&#95;illust](usecases/435.md)
+
+</td></tr>
+<tr><td id=case-428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276>][g]<br>[現代アート風の構成を試す][g]<br>[@TenTenBoh](usecases/428.md)
+
+</td><td id=case-405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276>][g]<br>[キャラクターのポーズと視点のバリエーション][g]<br>[@star&#95;flow&#95;ai](usecases/405.md)
+
+</td><td id=case-402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>][g]<br>[冬のマスコット絵と透過ステッカーを制作][g]<br>[@hssyuu1500](usecases/402.md)
+
+</td></tr>
+<tr><td id=case-388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276>][g]<br>[自分のアイコンを3D風に変換][g]<br>[@u16tanaka](usecases/388.md)
+
+</td><td id=case-384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276>][g]<br>[『怪奇ゾーン グラビティフォールズ』を実写風とアニメ風で描く][g]<br>[@vovkasolovev](usecases/384.md)
+
+</td><td id=case-382>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276>][g]<br>[主催者のファッションに合わせてイラストを制作][g]<br>[@281haruka](usecases/382.md)
+
+</td></tr>
+<tr><td id=case-371>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276>][g]<br>[ワークショップ画像のステッカー表現][g]<br>[@youmecosme](usecases/371.md)
+
+</td><td id=case-340>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276>][g]<br>[キャラクターの猫しっぽを追加][g]<br>[@ComikeMaster](usecases/340.md)
+
+</td><td id=case-319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>][g]<br>[別作品のゲームキャラクターを対戦アリーナに配置][g]<br>[@chenmeng61](usecases/319.md)
+
+</td></tr>
+<tr><td id=case-310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276>][g]<br>[白背景に青緑のガラス製ヤドクガエル][g]<br>[@DylanBishopX](usecases/310.md)
+
+</td><td id=case-222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]<br>[2レイヤーに分けたイラストの再合成][g]<br>[@HypedotStudio](usecases/222.md)
+
+</td><td id=case-218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276>][g]<br>[チョウの写真を色鉛筆画に変換][g]<br>[@boss&#95;leo&#95;liu](usecases/218.md)
+
+</td></tr>
+<tr><td id=case-216>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276>][g]<br>[元画像を1930年代風のイラストに変更][g]<br>[@MSalimDin](usecases/216.md)
+
+</td><td id=case-206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276>][g]<br>[イラストキャラクターのステッカー集][g]<br>[@798145343h](usecases/206.md)
+
+</td><td id=case-130>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>][g]<br>[複数の絵を1つの構図にまとめる][g]<br>[@mushi&#95;mushi&#95;ex](usecases/130.md)
+
+</td></tr>
+<tr><td id=case-124>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>][g]<br>[探し絵に自分のアバターを隠す][g]<br>[@alvarombt](usecases/124.md)
+
+</td><td id=case-122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276>][g]<br>[同じキャラクターでLINEスタンプを作り続ける][g]<br>[@tetumemo](usecases/122.md)
+
+</td><td id=case-73>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>][g]<br>[写真風の生成結果をアニメ調に変える][g]<br>[@iriomote&#95;ai](usecases/73.md)
+
+</td></tr>
+<tr><td id=case-68>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276>][g]<br>[参照イラストの画風を維持できるか検証][g]<br>[@studiomasakaki](usecases/68.md)
+
+</td><td id=case-59>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]<br>[レイヤー分解機能を試す][g]<br>[@AI&#95;masaou](usecases/59.md)
+
+</td><td id=case-50>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276>][g]<br>[元のイラストの要素を並べ替える][g]<br>[@gizakdag](usecases/50.md)
+
+</td></tr>
+<tr><td id=case-48>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276>][g]<br>[イラストを分解して表情差分を作る][g]<br>[@vexsrol](usecases/48.md)
+
+</td><td id=case-46>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276>][g]<br>[キャラクター分解後の髪と耳の輪郭を確認][g]<br>[@88probs](usecases/46.md)
+
+</td><td id=case-44>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]<br>[Claude Codeでキャラクターをラスターレイヤーに分解][g]<br>[@grmchn4ai](usecases/44.md)
+
+</td></tr>
+<tr><td id=case-4>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276>][g]<br>[日本語の一文でイラストを分解][g]<br>[@notoro&#95;ai](usecases/4.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -549,39 +3949,483 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 写真撮影とレタッチ
 
 <table><tbody valign=top>
-<tr><td id=case-1505 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276><br>ニット姿の8枚</a><a href=usecases/nb3-1505.md>+</a></td><td id=case-1515 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276><br>窓辺の白い服</a><a href=usecases/nb3-1515.md>+</a></td><td id=case-1516 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276><br>屋外のピンクのドレス</a><a href=usecases/nb3-1516.md>+</a></td></tr>
-<tr><td id=case-1517><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276><br>黄色い布の近景</a><a href=usecases/nb3-1517.md>+</a></td><td id=case-1519><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276><br>白黒のスーツ姿</a><a href=usecases/nb3-1519.md>+</a></td><td id=case-1520><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276><br>回廊の青いコート</a><a href=usecases/nb3-1520.md>+</a></td></tr>
-<tr><td id=case-1521><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276><br>スマホで俯瞰撮影</a><a href=usecases/nb3-1521.md>+</a></td><td id=case-1522><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276><br>冬の肖像三連画</a><a href=usecases/nb3-1522.md>+</a></td><td id=case-1523><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276><br>ゴルフファッション誌</a><a href=usecases/nb3-1523.md>+</a></td></tr>
-<tr><td id=case-1524><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276><br>車内自撮りの角度</a><a href=usecases/nb3-1524.md>+</a></td><td id=case-1525><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276><br>淡い壁と暗い服</a><a href=usecases/nb3-1525.md>+</a></td><td id=case-1546><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276><br>れんが壁の肖像</a><a href=usecases/nb3-1546.md>+</a></td></tr>
-<tr><td id=case-1411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276><br>階段の直射フラッシュ</a><a href=usecases/nb3-1411.md>+</a></td><td id=case-1412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276><br>海岸道路のポートレート</a><a href=usecases/nb3-1412.md>+</a></td><td id=case-1413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276><br>ネオンの雨と透明傘</a><a href=usecases/nb3-1413.md>+</a></td></tr>
-<tr><td id=case-1414><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276><br>スマホの4コマ日記</a><a href=usecases/nb3-1414.md>+</a></td><td id=case-1415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276><br>室内の浅い被写界深度</a><a href=usecases/nb3-1415.md>+</a></td><td id=case-1416><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276><br>冬の屋外ファッション</a><a href=usecases/nb3-1416.md>+</a></td></tr>
-<tr><td id=case-1417><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276><br>モノクロの終電</a><a href=usecases/nb3-1417.md>+</a></td><td id=case-1418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276><br>黒い光沢素材</a><a href=usecases/nb3-1418.md>+</a></td><td id=case-1419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276><br>田園の俯瞰ポートレート</a><a href=usecases/nb3-1419.md>+</a></td></tr>
-<tr><td id=case-1420><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276><br>杉の露天風呂と霧</a><a href=usecases/nb3-1420.md>+</a></td><td id=case-1421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276><br>レトロ喫茶の肖像</a><a href=usecases/nb3-1421.md>+</a></td><td id=case-1311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276><br>生き物のマクロ4枚</a><a href=usecases/nb3-1311.md>+</a></td></tr>
-<tr><td id=case-1312><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276><br>イタリア風カフェの肖像</a><a href=usecases/nb3-1312.md>+</a></td><td id=case-1313><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276><br>ミニマルな撮影セット</a><a href=usecases/nb3-1313.md>+</a></td><td id=case-1314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276><br>エメラルドのスタジオ</a><a href=usecases/nb3-1314.md>+</a></td></tr>
-<tr><td id=case-1315><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276><br>白い服の街撮り</a><a href=usecases/nb3-1315.md>+</a></td><td id=case-1316><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276><br>温室の琥珀色の光</a><a href=usecases/nb3-1316.md>+</a></td><td id=case-1318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276><br>秋の公園ポートレート</a><a href=usecases/nb3-1318.md>+</a></td></tr>
-<tr><td id=case-1319><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276><br>車窓の自撮り</a><a href=usecases/nb3-1319.md>+</a></td><td id=case-1320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276><br>俯瞰の構図</a><a href=usecases/nb3-1320.md>+</a></td><td id=case-1321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276><br>レストランの暗い光</a><a href=usecases/nb3-1321.md>+</a></td></tr>
-<tr><td id=case-1322><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276><br>白い服と暗いシート</a><a href=usecases/nb3-1322.md>+</a></td><td id=case-1323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276><br>カフェのフィルム粒子</a><a href=usecases/nb3-1323.md>+</a></td><td id=case-1324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276><br>自然な人物写真4枚</a><a href=usecases/nb3-1324.md>+</a></td></tr>
-<tr><td id=case-1151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276><br>空中浮遊の4コマ</a><a href=usecases/nb3-1151.md>+</a></td><td id=case-1152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276><br>風になびく髪</a><a href=usecases/nb3-1152.md>+</a></td><td id=case-1153><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276><br>居間の暖色自撮り</a><a href=usecases/nb3-1153.md>+</a></td></tr>
-<tr><td id=case-1154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276><br>夜の直射フラッシュ</a><a href=usecases/nb3-1154.md>+</a></td><td id=case-1155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276><br>アート喫茶の肖像</a><a href=usecases/nb3-1155.md>+</a></td><td id=case-1156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276><br>椅子を使ったポーズ</a><a href=usecases/nb3-1156.md>+</a></td></tr>
-<tr><td id=case-1157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276><br>オフィスの蛍光灯</a><a href=usecases/nb3-1157.md>+</a></td><td id=case-1158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276><br>深紅のシャツ</a><a href=usecases/nb3-1158.md>+</a></td><td id=case-1159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276><br>4枚のコーデ写真</a><a href=usecases/nb3-1159.md>+</a></td></tr>
-<tr><td id=case-1160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276><br>ディナーの肖像</a><a href=usecases/nb3-1160.md>+</a></td><td id=case-1184><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276><br>光と素材の写真集</a><a href=usecases/nb3-1184.md>+</a></td><td id=case-1193><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>記事用の写真2点</a><a href=usecases/nb3-1193.md>+</a></td></tr>
-<tr><td id=case-1034><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276><br>動物写真の雛形</a><a href=usecases/nb3-1034.md>+</a></td><td id=case-1081><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276><br>古写真の彩色</a><a href=usecases/nb3-1081.md>+</a></td><td id=case-1085><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276><br>秋の4枚組</a><a href=usecases/nb3-1085.md>+</a></td></tr>
-<tr><td id=case-1088><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276><br>俯瞰の街角写真</a><a href=usecases/nb3-1088.md>+</a></td><td id=case-1089><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276><br>海辺の肖像</a><a href=usecases/nb3-1089.md>+</a></td><td id=case-1091><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276><br>魚眼の雪山写真</a><a href=usecases/nb3-1091.md>+</a></td></tr>
-<tr><td id=case-1093><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276><br>同じ服で4地点</a><a href=usecases/nb3-1093.md>+</a></td><td id=case-928><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276><br>そばかすのポートレート</a><a href=usecases/nb3-928.md>+</a></td><td id=case-929><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276><br>川舟のポートレート</a><a href=usecases/nb3-929.md>+</a></td></tr>
-<tr><td id=case-930><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276><br>構造化したスマホ写真</a><a href=usecases/nb3-930.md>+</a></td><td id=case-931><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276><br>縦長の3枚組</a><a href=usecases/nb3-931.md>+</a></td><td id=case-932><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276><br>肌の水滴</a><a href=usecases/nb3-932.md>+</a></td></tr>
-<tr><td id=case-933><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276><br>エメラルドの装い</a><a href=usecases/nb3-933.md>+</a></td><td id=case-934><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276><br>夜の街角写真</a><a href=usecases/nb3-934.md>+</a></td><td id=case-935><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276><br>レコード針の接写</a><a href=usecases/nb3-935.md>+</a></td></tr>
-<tr><td id=case-936><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276><br>虹彩の接写</a><a href=usecases/nb3-936.md>+</a></td><td id=case-81><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スペイン語の編集チュートリアルで同じ顔を維持</a><a href=usecases/81.md>+</a></td><td id=case-133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ファッション画像の表現調整を試す</a><a href=usecases/133.md>+</a></td></tr>
-<tr><td id=case-54><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>古いアメリカンフットボールの写真を透明レイヤーに分解</a><a href=usecases/54.md>+</a></td><td id=case-838><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276><br>マスク姿の細部</a><a href=usecases/nb3-838.md>+</a></td><td id=case-835><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276><br>架空の記念写真</a><a href=usecases/nb3-835.md>+</a></td></tr>
-<tr><td id=case-831><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>主光源を動かす</a><a href=usecases/nb3-831.md>+</a></td><td id=case-826><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276><br>冬の街角ポートレート</a><a href=usecases/nb3-826.md>+</a></td><td id=case-823><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276><br>完成写真と舞台裏</a><a href=usecases/nb3-823.md>+</a></td></tr>
-<tr><td id=case-783><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276><br>手前の人物を交換</a><a href=usecases/nb3-783.md>+</a></td><td id=case-782><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276><br>手前の椅子を除去</a><a href=usecases/nb3-782.md>+</a></td><td id=case-773><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>照明別のメイク</a><a href=usecases/nb3-773.md>+</a></td></tr>
-<tr><td id=case-768><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276><br>冬のファッション写真</a><a href=usecases/nb3-768.md>+</a></td><td id=case-766><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バーチャルメイク</a><a href=usecases/nb3-766.md>+</a></td><td id=case-763><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276><br>アイコンの微調整</a><a href=usecases/nb3-763.md>+</a></td></tr>
-<tr><td id=case-742><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276><br>撮影の舞台裏</a><a href=usecases/nb3-742.md>+</a></td><td id=case-736><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>帽子から始まる5編集</a><a href=usecases/nb3-736.md>+</a></td><td id=case-727><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部分照明</a><a href=usecases/nb3-727.md>+</a></td></tr>
-<tr><td id=case-677><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276><br>強い逆光の写真で服の色だけを変える</a><a href=usecases/677.md>+</a></td><td id=case-485><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276><br>室内のツーショットを試作する</a><a href=usecases/485.md>+</a></td><td id=case-484><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276><br>バーチャル人物「菫さん」の新バージョンをポートレートにする</a><a href=usecases/484.md>+</a></td></tr>
-<tr><td id=case-400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276><br>別写真を参照して暗いキャプチャを修復</a><a href=usecases/400.md>+</a></td><td id=case-367><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276><br>1枚の写真を4つの構図に展開</a><a href=usecases/367.md>+</a></td><td id=case-330><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>気球を取り除いて火口湖の背景を補完</a><a href=usecases/330.md>+</a></td></tr>
-<tr><td id=case-318><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276><br>人物写真をアインシュタイン風の舌出し表情に変える</a><a href=usecases/318.md>+</a></td><td id=case-293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>肌だけを編集しながら人物写真を拡大</a><a href=usecases/293.md>+</a></td><td id=case-283><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276><br>3カットで35mmフィルムの質感を検証</a><a href=usecases/283.md>+</a></td></tr>
-<tr><td id=case-281><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276><br>顔の特徴を保ったまま表情だけを変更</a><a href=usecases/281.md>+</a></td><td id=case-280><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276><br>藍色の光に包まれた断片的な人物写真</a><a href=usecases/280.md>+</a></td><td id=case-274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276><br>女性のポートレートを男性に変更</a><a href=usecases/274.md>+</a></td></tr>
-<tr><td id=case-263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276><br>Seedreamの一枚を14通りの視点で再構成</a><a href=usecases/263.md>+</a></td><td id=case-126><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276><br>4Kで布地の質感を確認</a><a href=usecases/126.md>+</a></td><td id=case-125><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276><br>カメラとフィルムの違いを試す</a><a href=usecases/125.md>+</a></td></tr>
-<tr><td id=case-71><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276><br>暗い場面で照明の向きを反転</a><a href=usecases/71.md>+</a></td><td id=case-67><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276><br>4回の写真編集で人物の同一性を確認</a><a href=usecases/67.md>+</a></td><td></td></tr>
+<tr><td id=case-1583 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[プールサイドのリバーサルフィルム][g]<br>[@ChordRacer](usecases/nb3-1583.md)
+
+</td><td id=case-1601 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[大理石と橙のスーツ][g]<br>[@createwithabs](usecases/nb3-1601.md)
+
+</td><td id=case-1602 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[朝日の中のシルク][g]<br>[@Baizhou&#95;AI](usecases/nb3-1602.md)
+
+</td></tr>
+<tr><td id=case-1604>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[炭黒の背景で撮る肖像][g]<br>[@iamsoulAI](usecases/nb3-1604.md)
+
+</td><td id=case-1612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[紫のファッション誌風写真][g]<br>[@iamsoulAI](usecases/nb3-1612.md)
+
+</td><td id=case-1613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[工房の二つの窓明かり][g]<br>[@nansolooo](usecases/nb3-1613.md)
+
+</td></tr>
+<tr><td id=case-1623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[琥珀色の照明][g]<br>[@Ozayrr&#95;irl](usecases/nb3-1623.md)
+
+</td><td id=case-1624>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[ネイルストーンの反射][g]<br>[@Rakel076](usecases/nb3-1624.md)
+
+</td><td id=case-1630>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[45度の傾き][g]<br>[@pictsbyai](usecases/nb3-1630.md)
+
+</td></tr>
+<tr><td id=case-1644>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[格子壁の前の肖像][g]<br>[@iamsoulAI](usecases/nb3-1644.md)
+
+</td><td id=case-1650>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[ピンクのヘッドセット][g]<br>[@Just&#95;sharon7](usecases/nb3-1650.md)
+
+</td><td id=case-1651>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[浜辺の座りポーズ][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
+
+</td></tr>
+<tr><td id=case-1505>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>][g]<br>[ニット姿の8枚][g]<br>[@Baizhou&#95;AI](usecases/nb3-1505.md)
+
+</td><td id=case-1515>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>][g]<br>[窓辺の白い服][g]<br>[@krovsax](usecases/nb3-1515.md)
+
+</td><td id=case-1516>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>][g]<br>[屋外のピンクのドレス][g]<br>[@krovsax](usecases/nb3-1516.md)
+
+</td></tr>
+<tr><td id=case-1517>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>][g]<br>[黄色い布の近景][g]<br>[@krovsax](usecases/nb3-1517.md)
+
+</td><td id=case-1519>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>][g]<br>[白黒のスーツ姿][g]<br>[@iamsoulAI](usecases/nb3-1519.md)
+
+</td><td id=case-1520>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>][g]<br>[回廊の青いコート][g]<br>[@createwithabs](usecases/nb3-1520.md)
+
+</td></tr>
+<tr><td id=case-1521>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>][g]<br>[スマホで俯瞰撮影][g]<br>[@chrisonss](usecases/nb3-1521.md)
+
+</td><td id=case-1522>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>][g]<br>[冬の肖像三連画][g]<br>[@Ziha&#95;ai](usecases/nb3-1522.md)
+
+</td><td id=case-1523>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>][g]<br>[ゴルフファッション誌][g]<br>[@aniyaintel](usecases/nb3-1523.md)
+
+</td></tr>
+<tr><td id=case-1524>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>][g]<br>[車内自撮りの角度][g]<br>[@summertimeog](usecases/nb3-1524.md)
+
+</td><td id=case-1525>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>][g]<br>[淡い壁と暗い服][g]<br>[@krovsax](usecases/nb3-1525.md)
+
+</td><td id=case-1546>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>][g]<br>[れんが壁の肖像][g]<br>[@pictsbyai](usecases/nb3-1546.md)
+
+</td></tr>
+<tr><td id=case-1411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276>][g]<br>[階段の直射フラッシュ][g]<br>[@filipugc](usecases/nb3-1411.md)
+
+</td><td id=case-1412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276>][g]<br>[海岸道路のポートレート][g]<br>[@chrisonss](usecases/nb3-1412.md)
+
+</td><td id=case-1413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276>][g]<br>[ネオンの雨と透明傘][g]<br>[@createwithabs](usecases/nb3-1413.md)
+
+</td></tr>
+<tr><td id=case-1414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276>][g]<br>[スマホの4コマ日記][g]<br>[@Naiknelofar788](usecases/nb3-1414.md)
+
+</td><td id=case-1415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276>][g]<br>[室内の浅い被写界深度][g]<br>[@krovsax](usecases/nb3-1415.md)
+
+</td><td id=case-1416>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276>][g]<br>[冬の屋外ファッション][g]<br>[@Ziha&#95;ai](usecases/nb3-1416.md)
+
+</td></tr>
+<tr><td id=case-1417>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276>][g]<br>[モノクロの終電][g]<br>[@cheoneusin](usecases/nb3-1417.md)
+
+</td><td id=case-1418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276>][g]<br>[黒い光沢素材][g]<br>[@krovsax](usecases/nb3-1418.md)
+
+</td><td id=case-1419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>][g]<br>[田園の俯瞰ポートレート][g]<br>[@krovsax](usecases/nb3-1419.md)
+
+</td></tr>
+<tr><td id=case-1420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276>][g]<br>[杉の露天風呂と霧][g]<br>[@nansolooo](usecases/nb3-1420.md)
+
+</td><td id=case-1421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>][g]<br>[レトロ喫茶の肖像][g]<br>[@dannywayli](usecases/nb3-1421.md)
+
+</td><td id=case-1311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>][g]<br>[生き物のマクロ4枚][g]<br>[@Gdgtify](usecases/nb3-1311.md)
+
+</td></tr>
+<tr><td id=case-1312>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276>][g]<br>[イタリア風カフェの肖像][g]<br>[@Naiknelofar788](usecases/nb3-1312.md)
+
+</td><td id=case-1313>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276>][g]<br>[ミニマルな撮影セット][g]<br>[@AaqibVx](usecases/nb3-1313.md)
+
+</td><td id=case-1314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276>][g]<br>[エメラルドのスタジオ][g]<br>[@AaqibVx](usecases/nb3-1314.md)
+
+</td></tr>
+<tr><td id=case-1315>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276>][g]<br>[白い服の街撮り][g]<br>[@filipugc](usecases/nb3-1315.md)
+
+</td><td id=case-1316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276>][g]<br>[温室の琥珀色の光][g]<br>[@createwithabs](usecases/nb3-1316.md)
+
+</td><td id=case-1318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276>][g]<br>[秋の公園ポートレート][g]<br>[@leayaana](usecases/nb3-1318.md)
+
+</td></tr>
+<tr><td id=case-1319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276>][g]<br>[車窓の自撮り][g]<br>[@chrisonss](usecases/nb3-1319.md)
+
+</td><td id=case-1320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276>][g]<br>[俯瞰の構図][g]<br>[@chrisonss](usecases/nb3-1320.md)
+
+</td><td id=case-1321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276>][g]<br>[レストランの暗い光][g]<br>[@chrisonss](usecases/nb3-1321.md)
+
+</td></tr>
+<tr><td id=case-1322>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276>][g]<br>[白い服と暗いシート][g]<br>[@filipugc](usecases/nb3-1322.md)
+
+</td><td id=case-1323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276>][g]<br>[カフェのフィルム粒子][g]<br>[@Baizhou&#95;AI](usecases/nb3-1323.md)
+
+</td><td id=case-1324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276>][g]<br>[自然な人物写真4枚][g]<br>[@Jo&#95;Buu0](usecases/nb3-1324.md)
+
+</td></tr>
+<tr><td id=case-1151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>][g]<br>[空中浮遊の4コマ][g]<br>[@Gdgtify](usecases/nb3-1151.md)
+
+</td><td id=case-1152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276>][g]<br>[風になびく髪][g]<br>[@oye&#95;samia](usecases/nb3-1152.md)
+
+</td><td id=case-1153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276>][g]<br>[居間の暖色自撮り][g]<br>[@krovsax](usecases/nb3-1153.md)
+
+</td></tr>
+<tr><td id=case-1154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276>][g]<br>[夜の直射フラッシュ][g]<br>[@filipugc](usecases/nb3-1154.md)
+
+</td><td id=case-1155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276>][g]<br>[アート喫茶の肖像][g]<br>[@Ziha&#95;ai](usecases/nb3-1155.md)
+
+</td><td id=case-1156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276>][g]<br>[椅子を使ったポーズ][g]<br>[@AaqibVx](usecases/nb3-1156.md)
+
+</td></tr>
+<tr><td id=case-1157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276>][g]<br>[オフィスの蛍光灯][g]<br>[@krovsax](usecases/nb3-1157.md)
+
+</td><td id=case-1158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276>][g]<br>[深紅のシャツ][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1158.md)
+
+</td><td id=case-1159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276>][g]<br>[4枚のコーデ写真][g]<br>[@Naiknelofar788](usecases/nb3-1159.md)
+
+</td></tr>
+<tr><td id=case-1160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276>][g]<br>[ディナーの肖像][g]<br>[@aniyaintel](usecases/nb3-1160.md)
+
+</td><td id=case-1184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276>][g]<br>[光と素材の写真集][g]<br>[@TheCREAVIET](usecases/nb3-1184.md)
+
+</td><td id=case-1193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]<br>[記事用の写真2点][g]<br>[@ToXMon](usecases/nb3-1193.md)
+
+</td></tr>
+<tr><td id=case-1034>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>][g]<br>[動物写真の雛形][g]<br>[@Gdgtify](usecases/nb3-1034.md)
+
+</td><td id=case-1081>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>][g]<br>[古写真の彩色][g]<br>[@Stephwck](usecases/nb3-1081.md)
+
+</td><td id=case-1085>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276>][g]<br>[秋の4枚組][g]<br>[@Naiknelofar788](usecases/nb3-1085.md)
+
+</td></tr>
+<tr><td id=case-1088>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276>][g]<br>[俯瞰の街角写真][g]<br>[@Aqsahere&#95;](usecases/nb3-1088.md)
+
+</td><td id=case-1089>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276>][g]<br>[海辺の肖像][g]<br>[@Aqsahere&#95;](usecases/nb3-1089.md)
+
+</td><td id=case-1091>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276>][g]<br>[魚眼の雪山写真][g]<br>[@Goodmanprotocol](usecases/nb3-1091.md)
+
+</td></tr>
+<tr><td id=case-1093>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276>][g]<br>[同じ服で4地点][g]<br>[@danielsomijie](usecases/nb3-1093.md)
+
+</td><td id=case-928>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276>][g]<br>[そばかすのポートレート][g]<br>[@Goodmanprotocol](usecases/nb3-928.md)
+
+</td><td id=case-929>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276>][g]<br>[川舟のポートレート][g]<br>[@Aqsahere&#95;](usecases/nb3-929.md)
+
+</td></tr>
+<tr><td id=case-930>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276>][g]<br>[構造化したスマホ写真][g]<br>[@filipugc](usecases/nb3-930.md)
+
+</td><td id=case-931>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276>][g]<br>[縦長の3枚組][g]<br>[@Naiknelofar788](usecases/nb3-931.md)
+
+</td><td id=case-932>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276>][g]<br>[肌の水滴][g]<br>[@Ozayrr&#95;irl](usecases/nb3-932.md)
+
+</td></tr>
+<tr><td id=case-933>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276>][g]<br>[エメラルドの装い][g]<br>[@AaqibVx](usecases/nb3-933.md)
+
+</td><td id=case-934>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276>][g]<br>[夜の街角写真][g]<br>[@weiinberg](usecases/nb3-934.md)
+
+</td><td id=case-935>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276>][g]<br>[レコード針の接写][g]<br>[@AlexYuts](usecases/nb3-935.md)
+
+</td></tr>
+<tr><td id=case-936>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276>][g]<br>[虹彩の接写][g]<br>[@AlexYuts](usecases/nb3-936.md)
+
+</td><td id=case-81>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]<br>[スペイン語の編集チュートリアルで同じ顔を維持][g]<br>[@jasp](usecases/81.md)
+
+</td><td id=case-133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]<br>[ファッション画像の表現調整を試す][g]<br>[@thebuggeddev](usecases/133.md)
+
+</td></tr>
+<tr><td id=case-54>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]<br>[古いアメリカンフットボールの写真を透明レイヤーに分解][g]<br>[@lloydhightower](usecases/54.md)
+
+</td><td id=case-838>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276>][g]<br>[マスク姿の細部][g]<br>[@Live&#95;life&#95;style](usecases/nb3-838.md)
+
+</td><td id=case-835>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276>][g]<br>[架空の記念写真][g]<br>[@lqiu03](usecases/nb3-835.md)
+
+</td></tr>
+<tr><td id=case-831>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]<br>[主光源を動かす][g]<br>[@JaynitMakwana](usecases/nb3-831.md)
+
+</td><td id=case-826>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276>][g]<br>[冬の街角ポートレート][g]<br>[@nansolooo](usecases/nb3-826.md)
+
+</td><td id=case-823>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276>][g]<br>[完成写真と舞台裏][g]<br>[@NimEshed](usecases/nb3-823.md)
+
+</td></tr>
+<tr><td id=case-783>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276>][g]<br>[手前の人物を交換][g]<br>[@nonbiri&#95;AI](usecases/nb3-783.md)
+
+</td><td id=case-782>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276>][g]<br>[手前の椅子を除去][g]<br>[@coll70000](usecases/nb3-782.md)
+
+</td><td id=case-773>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]<br>[照明別のメイク][g]<br>[@fsm&#95;shimizu](usecases/nb3-773.md)
+
+</td></tr>
+<tr><td id=case-768>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276>][g]<br>[冬のファッション写真][g]<br>[@Ziha&#95;ai](usecases/nb3-768.md)
+
+</td><td id=case-766>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]<br>[バーチャルメイク][g]<br>[@fsm&#95;shimizu](usecases/nb3-766.md)
+
+</td><td id=case-763>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>][g]<br>[アイコンの微調整][g]<br>[@hoshimiya&#95;shobo](usecases/nb3-763.md)
+
+</td></tr>
+<tr><td id=case-742>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276>][g]<br>[撮影の舞台裏][g]<br>[@icreatelife](usecases/nb3-742.md)
+
+</td><td id=case-736>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]<br>[帽子から始まる5編集][g]<br>[@talakoubali](usecases/nb3-736.md)
+
+</td><td id=case-727>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]<br>[部分照明][g]<br>[@XmarxM81831](usecases/nb3-727.md)
+
+</td></tr>
+<tr><td id=case-677>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276>][g]<br>[強い逆光の写真で服の色だけを変える][g]<br>[@Lethobing&#95;](usecases/677.md)
+
+</td><td id=case-485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276>][g]<br>[室内のツーショットを試作する][g]<br>[@NotjustRen00](usecases/485.md)
+
+</td><td id=case-484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276>][g]<br>[バーチャル人物「菫さん」の新バージョンをポートレートにする][g]<br>[@sumire&#95;hanamura](usecases/484.md)
+
+</td></tr>
+<tr><td id=case-400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276>][g]<br>[別写真を参照して暗いキャプチャを修復][g]<br>[@inuta2013](usecases/400.md)
+
+</td><td id=case-367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276>][g]<br>[1枚の写真を4つの構図に展開][g]<br>[@postzeebr](usecases/367.md)
+
+</td><td id=case-330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]<br>[気球を取り除いて火口湖の背景を補完][g]<br>[@nicdunz](usecases/330.md)
+
+</td></tr>
+<tr><td id=case-318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276>][g]<br>[人物写真をアインシュタイン風の舌出し表情に変える][g]<br>[@imzodev](usecases/318.md)
+
+</td><td id=case-293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]<br>[肌だけを編集しながら人物写真を拡大][g]<br>[@juan&#95;torralbo&#95;](usecases/293.md)
+
+</td><td id=case-283>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276>][g]<br>[3カットで35mmフィルムの質感を検証][g]<br>[@kaulabs](usecases/283.md)
+
+</td></tr>
+<tr><td id=case-281>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276>][g]<br>[顔の特徴を保ったまま表情だけを変更][g]<br>[@imzodev](usecases/281.md)
+
+</td><td id=case-280>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276>][g]<br>[藍色の光に包まれた断片的な人物写真][g]<br>[@RiiTiiTi](usecases/280.md)
+
+</td><td id=case-274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276>][g]<br>[女性のポートレートを男性に変更][g]<br>[@marotyan1005](usecases/274.md)
+
+</td></tr>
+<tr><td id=case-263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276>][g]<br>[Seedreamの一枚を14通りの視点で再構成][g]<br>[@maxescu](usecases/263.md)
+
+</td><td id=case-126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276>][g]<br>[4Kで布地の質感を確認][g]<br>[@ayaboch](usecases/126.md)
+
+</td><td id=case-125>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276>][g]<br>[カメラとフィルムの違いを試す][g]<br>[@azed&#95;ai](usecases/125.md)
+
+</td></tr>
+<tr><td id=case-71>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276>][g]<br>[暗い場面で照明の向きを反転][g]<br>[@cfryant](usecases/71.md)
+
+</td><td id=case-67>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>][g]<br>[4回の写真編集で人物の同一性を確認][g]<br>[@DatBo0i&#95;](usecases/67.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -589,37 +4433,461 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 絵コンテとモーションデザイン
 
 <table><tbody valign=top>
-<tr><td id=case-1473 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>コードで動くコーラ広告</a><a href=usecases/nb3-1473.md>+</a></td><td id=case-1474 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Arc Filmの宣伝映像</a><a href=usecases/nb3-1474.md>+</a></td><td id=case-1478 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>設定画から短編アニメへ</a><a href=usecases/nb3-1478.md>+</a></td></tr>
-<tr><td id=case-1490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Kling用の集合画</a><a href=usecases/nb3-1490.md>+</a></td><td id=case-1491><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クリスマスの散髪劇</a><a href=usecases/nb3-1491.md>+</a></td><td id=case-1493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音楽映像の原画</a><a href=usecases/nb3-1493.md>+</a></td></tr>
-<tr><td id=case-1495><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>会話する広告キャラ</a><a href=usecases/nb3-1495.md>+</a></td><td id=case-1497><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>宇宙服の動作研究</a><a href=usecases/nb3-1497.md>+</a></td><td id=case-1510><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>犬の減量日記</a><a href=usecases/nb3-1510.md>+</a></td></tr>
-<tr><td id=case-1512><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>9分割から縦型広告へ</a><a href=usecases/nb3-1512.md>+</a></td><td id=case-1377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8画風を動かす共通エンジン</a><a href=usecases/nb3-1377.md>+</a></td><td id=case-1378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276><br>追跡シーンの回転図</a><a href=usecases/nb3-1378.md>+</a></td></tr>
-<tr><td id=case-1379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵から涙の短編へ</a><a href=usecases/nb3-1379.md>+</a></td><td id=case-1380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バスケアニメの設定画</a><a href=usecases/nb3-1380.md>+</a></td><td id=case-1381><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深圳の楽曲映像</a><a href=usecases/nb3-1381.md>+</a></td></tr>
-<tr><td id=case-1384><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スタジオ歌唱の動作テスト</a><a href=usecases/nb3-1384.md>+</a></td><td id=case-1385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>冠水した線路の絵コンテ</a><a href=usecases/nb3-1385.md>+</a></td><td id=case-1386><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ドラマーの8ポーズ</a><a href=usecases/nb3-1386.md>+</a></td></tr>
-<tr><td id=case-1265><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>屋上ダンスの原画</a><a href=usecases/nb3-1265.md>+</a></td><td id=case-1266><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>空飛ぶクジラの8枚</a><a href=usecases/nb3-1266.md>+</a></td><td id=case-1267><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>同じ生き物と3つの背景</a><a href=usecases/nb3-1267.md>+</a></td></tr>
-<tr><td id=case-1268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブーゲンビリアのMV</a><a href=usecases/nb3-1268.md>+</a></td><td id=case-1269><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画の動作資料</a><a href=usecases/nb3-1269.md>+</a></td><td id=case-1270><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276><br>叙事詩の絵コンテ</a><a href=usecases/nb3-1270.md>+</a></td></tr>
-<tr><td id=case-1271><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歌唱用の参考画2枚</a><a href=usecases/nb3-1271.md>+</a></td><td id=case-1272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>予告編の空間レイヤー</a><a href=usecases/nb3-1272.md>+</a></td><td id=case-1149><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>怪獣2体のデザイン</a><a href=usecases/nb3-1149.md>+</a></td></tr>
-<tr><td id=case-1195><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静止画を動かす2つの方法</a><a href=usecases/nb3-1195.md>+</a></td><td id=case-1199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>視差広告の絵コンテ</a><a href=usecases/nb3-1199.md>+</a></td><td id=case-1200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カッパドキアの短編</a><a href=usecases/nb3-1200.md>+</a></td></tr>
-<tr><td id=case-1100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポーズ集から作る切り絵短編6本</a><a href=usecases/nb3-1100.md>+</a></td><td id=case-1042><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4つのキーフレーム</a><a href=usecases/nb3-1042.md>+</a></td><td id=case-1043><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>MV用の36素材</a><a href=usecases/nb3-1043.md>+</a></td></tr>
-<tr><td id=case-1044><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3D絵コンテ</a><a href=usecases/nb3-1044.md>+</a></td><td id=case-1045><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>コマ補正</a><a href=usecases/nb3-1045.md>+</a></td><td id=case-1046><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歌詞映像の素材</a><a href=usecases/nb3-1046.md>+</a></td></tr>
-<tr><td id=case-1047><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>緑だけを残す</a><a href=usecases/nb3-1047.md>+</a></td><td id=case-1048><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>群像MV</a><a href=usecases/nb3-1048.md>+</a></td><td id=case-1049><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>フェルトの聖夜</a><a href=usecases/nb3-1049.md>+</a></td></tr>
-<tr><td id=case-1050><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>冬のお茶</a><a href=usecases/nb3-1050.md>+</a></td><td id=case-1051><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静止画の動き</a><a href=usecases/nb3-1051.md>+</a></td><td id=case-897><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>踏切の反射光</a><a href=usecases/nb3-897.md>+</a></td></tr>
-<tr><td id=case-898><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤーで作るMV</a><a href=usecases/nb3-898.md>+</a></td><td id=case-899><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚から7場面</a><a href=usecases/nb3-899.md>+</a></td><td id=case-900><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歌舞伎町のカメラ移動</a><a href=usecases/nb3-900.md>+</a></td></tr>
-<tr><td id=case-901><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>MVのキャラ原案</a><a href=usecases/nb3-901.md>+</a></td><td id=case-902><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276><br>AIReel絵コンテ</a><a href=usecases/nb3-902.md>+</a></td><td id=case-903><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>宣伝MVの原画</a><a href=usecases/nb3-903.md>+</a></td></tr>
-<tr><td id=case-904><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>映像冒頭の一括生成</a><a href=usecases/nb3-904.md>+</a></td><td id=case-905><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>4カットの映像</a><a href=usecases/nb3-905.md>+</a></td><td id=case-923><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>猫のジャンプ資料</a><a href=usecases/nb3-923.md>+</a></td></tr>
-<tr><td id=case-472><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>短編の再現に使うキャラクター参考画像を2枚から選ぶ</a><a href=usecases/472.md>+</a></td><td id=case-466><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>HappyWanで実写風の短編を作る</a><a href=usecases/466.md>+</a></td><td id=case-494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2つのモデルで映画のワンシーン風の短編を作る</a><a href=usecases/494.md>+</a></td></tr>
-<tr><td id=case-839><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音楽映像の編集</a><a href=usecases/nb3-839.md>+</a></td><td id=case-837><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>架空生物の映像</a><a href=usecases/nb3-837.md>+</a></td><td id=case-833><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>RoboHomeの設計</a><a href=usecases/nb3-833.md>+</a></td></tr>
-<tr><td id=case-830><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ダンスのポーズ資料</a><a href=usecases/nb3-830.md>+</a></td><td id=case-821><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276><br>3枚の参照画像</a><a href=usecases/nb3-821.md>+</a></td><td id=case-806><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>結婚式の絵コンテ</a><a href=usecases/nb3-806.md>+</a></td></tr>
-<tr><td id=case-802><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>GPT画像の動画化</a><a href=usecases/nb3-802.md>+</a></td><td id=case-796><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8本腕のバリスタ</a><a href=usecases/nb3-796.md>+</a></td><td id=case-791><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ダンスのループ</a><a href=usecases/nb3-791.md>+</a></td></tr>
-<tr><td id=case-772><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>物理演算の映像</a><a href=usecases/nb3-772.md>+</a></td><td id=case-759><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動く道頓堀</a><a href=usecases/nb3-759.md>+</a></td><td id=case-751><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>瓦の竜の絵コンテ</a><a href=usecases/nb3-751.md>+</a></td></tr>
-<tr><td id=case-749><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>編集できる色調</a><a href=usecases/nb3-749.md>+</a></td><td id=case-688><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Unrealのシーンに透過素材のドラゴンを配置する</a><a href=usecases/688.md>+</a></td><td id=case-625><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したGIF3本をつないで1つの物語にする</a><a href=usecases/625.md>+</a></td></tr>
-<tr><td id=case-597><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画をレイヤー付きのアニメ空間で演出する</a><a href=usecases/597.md>+</a></td><td id=case-594><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>短編アニメ用に5種類の背景を作る</a><a href=usecases/594.md>+</a></td><td id=case-593><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>SVGファイル1つで完結するアニメを作る</a><a href=usecases/593.md>+</a></td></tr>
-<tr><td id=case-493><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>厨房の大騒動を誕生日ケーキで締めくくる短編</a><a href=usecases/493.md>+</a></td><td id=case-492><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>キャラクター2人のイラストでGIFを試作する</a><a href=usecases/492.md>+</a></td><td id=case-487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したビジュアルをNeonと組み合わせる</a><a href=usecases/487.md>+</a></td></tr>
-<tr><td id=case-475><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>悪夢と対峙する戦士を描いた短編</a><a href=usecases/475.md>+</a></td><td id=case-469><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>CapCutでSF映画風のワンシーンを作る</a><a href=usecases/469.md>+</a></td><td id=case-438><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>短い手順でダンスアニメを制作</a><a href=usecases/438.md>+</a></td></tr>
-<tr><td id=case-430><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>多数の生成パーツを組み合わせたアート</a><a href=usecases/430.md>+</a></td><td id=case-423><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>分離した人物レイヤーだけを動画化</a><a href=usecases/423.md>+</a></td><td id=case-398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アニメのバトルシーンを1コマずつ生成</a><a href=usecases/398.md>+</a></td></tr>
-<tr><td id=case-394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静止画を分解しBGM付き短尺動画へ</a><a href=usecases/394.md>+</a></td><td id=case-362><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>猫の動きをGIFで表現</a><a href=usecases/362.md>+</a></td><td id=case-359><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ロデオガールのGIFアニメ化</a><a href=usecases/359.md>+</a></td></tr>
-<tr><td id=case-353><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バナナがテーマのマイアミビーチ短編CMを制作</a><a href=usecases/353.md>+</a></td><td id=case-335><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>セルアニメの口元だけを差し替える</a><a href=usecases/335.md>+</a></td><td id=case-321><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276><br>映画の一場面から別のカメラ位置を試す</a><a href=usecases/321.md>+</a></td></tr>
-<tr><td id=case-275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した1枚のフレームをHappyWanで動画化</a><a href=usecases/275.md>+</a></td><td id=case-272><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>リメイク用の絵コンテ7カットの開始フレーム</a><a href=usecases/272.md>+</a></td><td id=case-259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー分解とPythonでアニメ短編を制作</a><a href=usecases/259.md>+</a></td></tr>
-<tr><td id=case-221><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>白背景のキャラクター設定画でアクションをつなぐ</a><a href=usecases/221.md>+</a></td><td id=case-120><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Figma Weaveで新年の写真撮影を演出</a><a href=usecases/120.md>+</a></td><td id=case-118><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像制作フローから作ったアニメGIFを確認</a><a href=usecases/118.md>+</a></td></tr>
+<tr><td id=case-1585 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[太鼓の一打を一コマで][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1585.md)
+
+</td><td id=case-1587 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[墨絵ロボの3カット][g]<br>[@itsLilyexe](usecases/nb3-1587.md)
+
+</td><td id=case-1595 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[街の巨獣][g]<br>[@abacusai](usecases/nb3-1595.md)
+
+</td></tr>
+<tr><td id=case-1596>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[冷蔵庫の明かり][g]<br>[@AdventureGenAI](usecases/nb3-1596.md)
+
+</td><td id=case-1598>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[入れ子の特殊メイク][g]<br>[@RBLabQ](usecases/nb3-1598.md)
+
+</td><td id=case-1600>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[空間と表情の両立][g]<br>[@gensoFX](usecases/nb3-1600.md)
+
+</td></tr>
+<tr><td id=case-1621>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[Flowで初の短編][g]<br>[@UserJourneys](usecases/nb3-1621.md)
+
+</td><td id=case-1633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[静止画から4カット][g]<br>[@trezalabs](usecases/nb3-1633.md)
+
+</td><td id=case-1634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[ピザ箱の厚みを保つ][g]<br>[@denart&#95;ai](usecases/nb3-1634.md)
+
+</td></tr>
+<tr><td id=case-1648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar IIIの冒頭比較][g]<br>[@Alex&#95;TCTR](usecases/nb3-1648.md)
+
+</td><td id=case-1654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[砂から歩き出すスフィンクス][g]<br>[@blackbear&#95;room](usecases/nb3-1654.md)
+
+</td><td id=case-1655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[捨てられたウサギ][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1655.md)
+
+</td></tr>
+<tr><td id=case-1473>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]<br>[コードで動くコーラ広告][g]<br>[@takeyou&#95;ai](usecases/nb3-1473.md)
+
+</td><td id=case-1474>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]<br>[Arc Filmの宣伝映像][g]<br>[@KeWai386772](usecases/nb3-1474.md)
+
+</td><td id=case-1478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]<br>[設定画から短編アニメへ][g]<br>[@mikewty](usecases/nb3-1478.md)
+
+</td></tr>
+<tr><td id=case-1490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]<br>[Kling用の集合画][g]<br>[@sara&#95;nmt](usecases/nb3-1490.md)
+
+</td><td id=case-1491>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]<br>[クリスマスの散髪劇][g]<br>[@AdventureGenAI](usecases/nb3-1491.md)
+
+</td><td id=case-1493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]<br>[音楽映像の原画][g]<br>[@shanghuang41971](usecases/nb3-1493.md)
+
+</td></tr>
+<tr><td id=case-1495>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]<br>[会話する広告キャラ][g]<br>[@AdventureGenAI](usecases/nb3-1495.md)
+
+</td><td id=case-1497>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]<br>[宇宙服の動作研究][g]<br>[@Isam&#95;Abdullla](usecases/nb3-1497.md)
+
+</td><td id=case-1510>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]<br>[犬の減量日記][g]<br>[@jongbeomi1](usecases/nb3-1510.md)
+
+</td></tr>
+<tr><td id=case-1512>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]<br>[9分割から縦型広告へ][g]<br>[@lufei130](usecases/nb3-1512.md)
+
+</td><td id=case-1377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]<br>[8画風を動かす共通エンジン][g]<br>[@claudenciaga](usecases/nb3-1377.md)
+
+</td><td id=case-1378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276>][g]<br>[追跡シーンの回転図][g]<br>[@EvaGlitchAI](usecases/nb3-1378.md)
+
+</td></tr>
+<tr><td id=case-1379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]<br>[一枚絵から涙の短編へ][g]<br>[@Aurexelle&#95;X](usecases/nb3-1379.md)
+
+</td><td id=case-1380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]<br>[バスケアニメの設定画][g]<br>[@muku&#95;sns](usecases/nb3-1380.md)
+
+</td><td id=case-1381>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]<br>[深圳の楽曲映像][g]<br>[@MannaAGI](usecases/nb3-1381.md)
+
+</td></tr>
+<tr><td id=case-1384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]<br>[スタジオ歌唱の動作テスト][g]<br>[@DalinHuang](usecases/nb3-1384.md)
+
+</td><td id=case-1385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]<br>[冠水した線路の絵コンテ][g]<br>[@My&#95;dar4m](usecases/nb3-1385.md)
+
+</td><td id=case-1386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]<br>[ドラマーの8ポーズ][g]<br>[@LumiStageGame](usecases/nb3-1386.md)
+
+</td></tr>
+<tr><td id=case-1265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]<br>[屋上ダンスの原画][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1265.md)
+
+</td><td id=case-1266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]<br>[空飛ぶクジラの8枚][g]<br>[@roughneckactual](usecases/nb3-1266.md)
+
+</td><td id=case-1267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]<br>[同じ生き物と3つの背景][g]<br>[@trezalabs](usecases/nb3-1267.md)
+
+</td></tr>
+<tr><td id=case-1268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]<br>[ブーゲンビリアのMV][g]<br>[@kazema1208](usecases/nb3-1268.md)
+
+</td><td id=case-1269>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]<br>[漫画の動作資料][g]<br>[@DumbApe18](usecases/nb3-1269.md)
+
+</td><td id=case-1270>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>][g]<br>[叙事詩の絵コンテ][g]<br>[@mentuur&#95;x](usecases/nb3-1270.md)
+
+</td></tr>
+<tr><td id=case-1271>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]<br>[歌唱用の参考画2枚][g]<br>[@DalinHuang](usecases/nb3-1271.md)
+
+</td><td id=case-1272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]<br>[予告編の空間レイヤー][g]<br>[@Rnouveau2020](usecases/nb3-1272.md)
+
+</td><td id=case-1149>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]<br>[怪獣2体のデザイン][g]<br>[@Cupang1997](usecases/nb3-1149.md)
+
+</td></tr>
+<tr><td id=case-1195>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]<br>[静止画を動かす2つの方法][g]<br>[@finkrishna](usecases/nb3-1195.md)
+
+</td><td id=case-1199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]<br>[視差広告の絵コンテ][g]<br>[@RNGLILO02](usecases/nb3-1199.md)
+
+</td><td id=case-1200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]<br>[カッパドキアの短編][g]<br>[@avenoxai](usecases/nb3-1200.md)
+
+</td></tr>
+<tr><td id=case-1100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]<br>[ポーズ集から作る切り絵短編6本][g]<br>[@oguzhan-yildirim](usecases/nb3-1100.md)
+
+</td><td id=case-1042>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]<br>[4つのキーフレーム][g]<br>[@fastgridtrader](usecases/nb3-1042.md)
+
+</td><td id=case-1043>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]<br>[MV用の36素材][g]<br>[@k&#95;matsumaru](usecases/nb3-1043.md)
+
+</td></tr>
+<tr><td id=case-1044>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]<br>[3D絵コンテ][g]<br>[@ShinobuFujimoto](usecases/nb3-1044.md)
+
+</td><td id=case-1045>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]<br>[コマ補正][g]<br>[@AIWarper](usecases/nb3-1045.md)
+
+</td><td id=case-1046>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]<br>[歌詞映像の素材][g]<br>[@kabumaru555](usecases/nb3-1046.md)
+
+</td></tr>
+<tr><td id=case-1047>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]<br>[緑だけを残す][g]<br>[@atsu&#95;mada](usecases/nb3-1047.md)
+
+</td><td id=case-1048>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]<br>[群像MV][g]<br>[@marulimoai](usecases/nb3-1048.md)
+
+</td><td id=case-1049>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]<br>[フェルトの聖夜][g]<br>[@neco1751662](usecases/nb3-1049.md)
+
+</td></tr>
+<tr><td id=case-1050>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]<br>[冬のお茶][g]<br>[@rinko&#95;ai&#95;lab](usecases/nb3-1050.md)
+
+</td><td id=case-1051>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]<br>[静止画の動き][g]<br>[@opener&#95;ai](usecases/nb3-1051.md)
+
+</td><td id=case-897>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]<br>[踏切の反射光][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-897.md)
+
+</td></tr>
+<tr><td id=case-898>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]<br>[レイヤーで作るMV][g]<br>[@WBK&#95;SZ](usecases/nb3-898.md)
+
+</td><td id=case-899>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]<br>[1枚から7場面][g]<br>[@nikopo545](usecases/nb3-899.md)
+
+</td><td id=case-900>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]<br>[歌舞伎町のカメラ移動][g]<br>[@tetumemo](usecases/nb3-900.md)
+
+</td></tr>
+<tr><td id=case-901>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]<br>[MVのキャラ原案][g]<br>[@Opi](usecases/nb3-901.md)
+
+</td><td id=case-902>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>][g]<br>[AIReel絵コンテ][g]<br>[@AIReelofficial](usecases/nb3-902.md)
+
+</td><td id=case-903>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]<br>[宣伝MVの原画][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-903.md)
+
+</td></tr>
+<tr><td id=case-904>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]<br>[映像冒頭の一括生成][g]<br>[@Xi&#95;Xih6](usecases/nb3-904.md)
+
+</td><td id=case-905>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]<br>[4カットの映像][g]<br>[@Phatlines&#95;](usecases/nb3-905.md)
+
+</td><td id=case-923>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]<br>[猫のジャンプ資料][g]<br>[@megyo9](usecases/nb3-923.md)
+
+</td></tr>
+<tr><td id=case-472>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]<br>[短編の再現に使うキャラクター参考画像を2枚から選ぶ][g]<br>[@leaf&#95;sanren](usecases/472.md)
+
+</td><td id=case-466>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]<br>[HappyWanで実写風の短編を作る][g]<br>[@D&#95;studioproject](usecases/466.md)
+
+</td><td id=case-494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]<br>[2つのモデルで映画のワンシーン風の短編を作る][g]<br>[@YaseenK7212](usecases/494.md)
+
+</td></tr>
+<tr><td id=case-839>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]<br>[音楽映像の編集][g]<br>[@lukmanfebrianto](usecases/nb3-839.md)
+
+</td><td id=case-837>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]<br>[架空生物の映像][g]<br>[@blackright0](usecases/nb3-837.md)
+
+</td><td id=case-833>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]<br>[RoboHomeの設計][g]<br>[@DustinRing](usecases/nb3-833.md)
+
+</td></tr>
+<tr><td id=case-830>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]<br>[ダンスのポーズ資料][g]<br>[@khangnguyen&#95;ai](usecases/nb3-830.md)
+
+</td><td id=case-821>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276>][g]<br>[3枚の参照画像][g]<br>[@HosseinBit88](usecases/nb3-821.md)
+
+</td><td id=case-806>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]<br>[結婚式の絵コンテ][g]<br>[@nesaivideo](usecases/nb3-806.md)
+
+</td></tr>
+<tr><td id=case-802>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]<br>[GPT画像の動画化][g]<br>[@1banana2546](usecases/nb3-802.md)
+
+</td><td id=case-796>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]<br>[8本腕のバリスタ][g]<br>[@VincentShipsIt](usecases/nb3-796.md)
+
+</td><td id=case-791>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]<br>[ダンスのループ][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-791.md)
+
+</td></tr>
+<tr><td id=case-772>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]<br>[物理演算の映像][g]<br>[@ouyzme](usecases/nb3-772.md)
+
+</td><td id=case-759>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]<br>[動く道頓堀][g]<br>[@HarutaGenAI](usecases/nb3-759.md)
+
+</td><td id=case-751>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]<br>[瓦の竜の絵コンテ][g]<br>[@blackbear&#95;room](usecases/nb3-751.md)
+
+</td></tr>
+<tr><td id=case-749>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]<br>[編集できる色調][g]<br>[@gcduncombe](usecases/nb3-749.md)
+
+</td><td id=case-688>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]<br>[Unrealのシーンに透過素材のドラゴンを配置する][g]<br>[@limingyanglove](usecases/688.md)
+
+</td><td id=case-625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]<br>[生成したGIF3本をつないで1つの物語にする][g]<br>[@Jiro&#95;Dev](usecases/625.md)
+
+</td></tr>
+<tr><td id=case-597>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]<br>[漫画をレイヤー付きのアニメ空間で演出する][g]<br>[@G8k9jrh5T580304](usecases/597.md)
+
+</td><td id=case-594>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]<br>[短編アニメ用に5種類の背景を作る][g]<br>[@cryptoninjanime](usecases/594.md)
+
+</td><td id=case-593>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]<br>[SVGファイル1つで完結するアニメを作る][g]<br>[@Toshi&#95;nyaruo&#95;AI](usecases/593.md)
+
+</td></tr>
+<tr><td id=case-493>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]<br>[厨房の大騒動を誕生日ケーキで締めくくる短編][g]<br>[@oggii&#95;0](usecases/493.md)
+
+</td><td id=case-492>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]<br>[キャラクター2人のイラストでGIFを試作する][g]<br>[@Luna11054](usecases/492.md)
+
+</td><td id=case-487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]<br>[生成したビジュアルをNeonと組み合わせる][g]<br>[@eliza&#95;huang](usecases/487.md)
+
+</td></tr>
+<tr><td id=case-475>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]<br>[悪夢と対峙する戦士を描いた短編][g]<br>[@oggii&#95;0](usecases/475.md)
+
+</td><td id=case-469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]<br>[CapCutでSF映画風のワンシーンを作る][g]<br>[@sophiaparkerr&#95;](usecases/469.md)
+
+</td><td id=case-438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]<br>[短い手順でダンスアニメを制作][g]<br>[@kodama&#95;aiojisan](usecases/438.md)
+
+</td></tr>
+<tr><td id=case-430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]<br>[多数の生成パーツを組み合わせたアート][g]<br>[@keitowebai](usecases/430.md)
+
+</td><td id=case-423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]<br>[分離した人物レイヤーだけを動画化][g]<br>[@nakazakifam](usecases/423.md)
+
+</td><td id=case-398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]<br>[アニメのバトルシーンを1コマずつ生成][g]<br>[@akartit](usecases/398.md)
+
+</td></tr>
+<tr><td id=case-394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]<br>[静止画を分解しBGM付き短尺動画へ][g]<br>[@korodesign](usecases/394.md)
+
+</td><td id=case-362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]<br>[猫の動きをGIFで表現][g]<br>[@megyo9](usecases/362.md)
+
+</td><td id=case-359>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]<br>[ロデオガールのGIFアニメ化][g]<br>[@rodeojet](usecases/359.md)
+
+</td></tr>
+<tr><td id=case-353>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]<br>[バナナがテーマのマイアミビーチ短編CMを制作][g]<br>[@bykyleford](usecases/353.md)
+
+</td><td id=case-335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]<br>[セルアニメの口元だけを差し替える][g]<br>[@hii&#95;studio&#95;jp](usecases/335.md)
+
+</td><td id=case-321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276>][g]<br>[映画の一場面から別のカメラ位置を試す][g]<br>[@HBCoop&#95;](usecases/321.md)
+
+</td></tr>
+<tr><td id=case-275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]<br>[生成した1枚のフレームをHappyWanで動画化][g]<br>[@KscYusuf](usecases/275.md)
+
+</td><td id=case-272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]<br>[リメイク用の絵コンテ7カットの開始フレーム][g]<br>[@QloveDudu](usecases/272.md)
+
+</td><td id=case-259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]<br>[レイヤー分解とPythonでアニメ短編を制作][g]<br>[@a1254766624](usecases/259.md)
+
+</td></tr>
+<tr><td id=case-221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]<br>[白背景のキャラクター設定画でアクションをつなぐ][g]<br>[@Saccc&#95;c](usecases/221.md)
+
+</td><td id=case-120>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]<br>[Figma Weaveで新年の写真撮影を演出][g]<br>[@gizakdag](usecases/120.md)
+
+</td><td id=case-118>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]<br>[画像制作フローから作ったアニメGIFを確認][g]<br>[@nayuengin](usecases/118.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -627,15 +4895,132 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### インフォグラフィック
 
 <table><tbody valign=top>
-<tr><td id=case-1447 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276><br>評価系の構成図</a><a href=usecases/nb3-1447.md>+</a></td><td id=case-1476 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276><br>LLM学習カード</a><a href=usecases/nb3-1476.md>+</a></td><td id=case-1548 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276><br>機械4種の分解図</a><a href=usecases/nb3-1548.md>+</a></td></tr>
-<tr><td id=case-1334><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276><br>画面・API・ストレージの図解</a><a href=usecases/nb3-1334.md>+</a></td><td id=case-1408><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276><br>ビール予想の図解</a><a href=usecases/nb3-1408.md>+</a></td><td id=case-1260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>問題解説の挿絵</a><a href=usecases/nb3-1260.md>+</a></td></tr>
-<tr><td id=case-1261><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276><br>GoとRustの入門図</a><a href=usecases/nb3-1261.md>+</a></td><td id=case-1148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276><br>棒グラフの強調ミス</a><a href=usecases/nb3-1148.md>+</a></td><td id=case-924><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276><br>メモから4種の図</a><a href=usecases/nb3-924.md>+</a></td></tr>
-<tr><td id=case-925><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276><br>スマホ依存の図解</a><a href=usecases/nb3-925.md>+</a></td><td id=case-926><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音声付き経路図</a><a href=usecases/nb3-926.md>+</a></td><td id=case-927><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>家系図の解説</a><a href=usecases/nb3-927.md>+</a></td></tr>
-<tr><td id=case-380><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ハイキング写真を自然観察ノートにまとめる</a><a href=usecases/380.md>+</a></td><td id=case-363><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>理科の図を穴埋め問題にする</a><a href=usecases/363.md>+</a></td><td id=case-602><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Pythonで分解図をアニメーションさせる</a><a href=usecases/602.md>+</a></td></tr>
-<tr><td id=case-840><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276><br>生物6種の図鑑</a><a href=usecases/nb3-840.md>+</a></td><td id=case-809><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>甲冑の各部を巡る</a><a href=usecases/nb3-809.md>+</a></td><td id=case-807><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276><br>文字の多い図解</a><a href=usecases/nb3-807.md>+</a></td></tr>
-<tr><td id=case-731><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276><br>料理の4分割図</a><a href=usecases/nb3-731.md>+</a></td><td id=case-659><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276><br>構造化したインフォグラフィック用プロンプトを試す</a><a href=usecases/659.md>+</a></td><td id=case-634><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部屋ごとに探索できる城の断面図を描く</a><a href=usecases/634.md>+</a></td></tr>
-<tr><td id=case-419><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276><br>日本語ラベル付きの執事分解図</a><a href=usecases/419.md>+</a></td><td id=case-411><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276><br>抽象的な英語例文を画像化</a><a href=usecases/411.md>+</a></td><td id=case-309><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276><br>モデル自身を説明する図解を作らせる</a><a href=usecases/309.md>+</a></td></tr>
-<tr><td id=case-136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276><br>リリース記事を視覚的に要約</a><a href=usecases/136.md>+</a></td><td id=case-121><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276><br>説明用グラフィックで密な文字組みを検証</a><a href=usecases/121.md>+</a></td><td id=case-64><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276><br>グラフの指定箇所だけが変わるか検証</a><a href=usecases/64.md>+</a></td></tr>
+<tr><td id=case-1584 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[牛の体重測定の解説][g]<br>[@lucasscognamiglio9](usecases/nb3-1584.md)
+
+</td><td id=case-1608 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[事後学習の図解][g]<br>[@Suba&#95;X1](usecases/nb3-1608.md)
+
+</td><td id=case-1447 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276>][g]<br>[評価系の構成図][g]<br>[@amphibians-o](usecases/nb3-1447.md)
+
+</td></tr>
+<tr><td id=case-1476>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276>][g]<br>[LLM学習カード][g]<br>[@Nivesh&#95;724](usecases/nb3-1476.md)
+
+</td><td id=case-1548>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276>][g]<br>[機械4種の分解図][g]<br>[@Gdgtify](usecases/nb3-1548.md)
+
+</td><td id=case-1334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276>][g]<br>[画面・API・ストレージの図解][g]<br>[@Yurii201811](usecases/nb3-1334.md)
+
+</td></tr>
+<tr><td id=case-1408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276>][g]<br>[ビール予想の図解][g]<br>[@Lacoude](usecases/nb3-1408.md)
+
+</td><td id=case-1260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]<br>[問題解説の挿絵][g]<br>[@why42socratica](usecases/nb3-1260.md)
+
+</td><td id=case-1261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276>][g]<br>[GoとRustの入門図][g]<br>[@neko3cs](usecases/nb3-1261.md)
+
+</td></tr>
+<tr><td id=case-1148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276>][g]<br>[棒グラフの強調ミス][g]<br>[@natsuken1](usecases/nb3-1148.md)
+
+</td><td id=case-924>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>][g]<br>[メモから4種の図][g]<br>[@shota7180](usecases/nb3-924.md)
+
+</td><td id=case-925>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276>][g]<br>[スマホ依存の図解][g]<br>[@hainare&#95;eng](usecases/nb3-925.md)
+
+</td></tr>
+<tr><td id=case-926>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]<br>[音声付き経路図][g]<br>[@KALAgm3](usecases/nb3-926.md)
+
+</td><td id=case-927>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]<br>[家系図の解説][g]<br>[@KALAgm3](usecases/nb3-927.md)
+
+</td><td id=case-380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]<br>[ハイキング写真を自然観察ノートにまとめる][g]<br>[@nickfromlater](usecases/380.md)
+
+</td></tr>
+<tr><td id=case-363>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]<br>[理科の図を穴埋め問題にする][g]<br>[@nokkun&#95;teacher](usecases/363.md)
+
+</td><td id=case-602>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]<br>[Pythonで分解図をアニメーションさせる][g]<br>[@randy&#95;epiccat](usecases/602.md)
+
+</td><td id=case-840>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276>][g]<br>[生物6種の図鑑][g]<br>[@DeepBlueX0](usecases/nb3-840.md)
+
+</td></tr>
+<tr><td id=case-809>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]<br>[甲冑の各部を巡る][g]<br>[@KALAgm3](usecases/nb3-809.md)
+
+</td><td id=case-807>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>][g]<br>[文字の多い図解][g]<br>[@tetumemo](usecases/nb3-807.md)
+
+</td><td id=case-731>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>][g]<br>[料理の4分割図][g]<br>[@Gdgtify](usecases/nb3-731.md)
+
+</td></tr>
+<tr><td id=case-659>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>][g]<br>[構造化したインフォグラフィック用プロンプトを試す][g]<br>[@Gdgtify](usecases/659.md)
+
+</td><td id=case-634>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]<br>[部屋ごとに探索できる城の断面図を描く][g]<br>[@KALAgm3](usecases/634.md)
+
+</td><td id=case-419>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276>][g]<br>[日本語ラベル付きの執事分解図][g]<br>[@billyfscd](usecases/419.md)
+
+</td></tr>
+<tr><td id=case-411>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>][g]<br>[抽象的な英語例文を画像化][g]<br>[@educate&#95;ko](usecases/411.md)
+
+</td><td id=case-309>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276>][g]<br>[モデル自身を説明する図解を作らせる][g]<br>[@damiande](usecases/309.md)
+
+</td><td id=case-136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>][g]<br>[リリース記事を視覚的に要約][g]<br>[@fofrAI](usecases/136.md)
+
+</td></tr>
+<tr><td id=case-121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>][g]<br>[説明用グラフィックで密な文字組みを検証][g]<br>[@Majin&#95;AppSheet](usecases/121.md)
+
+</td><td id=case-64>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276>][g]<br>[グラフの指定箇所だけが変わるか検証][g]<br>[@AdamHoltererer](usecases/64.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -643,13 +5028,102 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 建築とインテリア
 
 <table><tbody valign=top>
-<tr><td id=case-1481 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276><br>機器を建築に</a><a href=usecases/nb3-1481.md>+</a></td><td id=case-1531 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276><br>ゲームの巨大模型</a><a href=usecases/nb3-1531.md>+</a></td><td id=case-1532 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276><br>高層ビルの模型</a><a href=usecases/nb3-1532.md>+</a></td></tr>
-<tr><td id=case-1248><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>間取りに家具を配置</a><a href=usecases/nb3-1248.md>+</a></td><td id=case-1274><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276><br>地図から等角図へ</a><a href=usecases/nb3-1274.md>+</a></td><td id=case-1192><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276><br>古代都市の復元図</a><a href=usecases/nb3-1192.md>+</a></td></tr>
-<tr><td id=case-69><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ランプを動かして部屋の光を確認</a><a href=usecases/69.md>+</a></td><td id=case-481><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>室内写真から物体を切り抜き、透明部分を確認する</a><a href=usecases/481.md>+</a></td><td id=case-777><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>欄間の立体化</a><a href=usecases/nb3-777.md>+</a></td></tr>
-<tr><td id=case-775><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Flowの空間編集</a><a href=usecases/nb3-775.md>+</a></td><td id=case-758><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>家具の配置</a><a href=usecases/nb3-758.md>+</a></td><td id=case-671><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>小屋の構図を揃えたまま季節を変える</a><a href=usecases/671.md>+</a></td></tr>
-<tr><td id=case-412><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>リビングの家具を透過素材に切り分ける</a><a href=usecases/412.md>+</a></td><td id=case-401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276><br>パリの同じカフェを4種類の天候で描く</a><a href=usecases/401.md>+</a></td><td id=case-365><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276><br>建物の設計図からランドマークの建設中の光景を再現</a><a href=usecases/365.md>+</a></td></tr>
-<tr><td id=case-364><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276><br>Googleマップのリンクからアヴァラ塔の画像を生成</a><a href=usecases/364.md>+</a></td><td id=case-337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>山小屋の風景を季節と視点を変えて描く</a><a href=usecases/337.md>+</a></td><td id=case-251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アンカラの店先の写真に5回の連続編集を加える</a><a href=usecases/251.md>+</a></td></tr>
-<tr><td id=case-214><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276><br>改装図面から浴室タイルの仕上がりをプレビュー</a><a href=usecases/214.md>+</a></td><td id=case-128><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276><br>東京の架空の本社ビルをデザイン</a><a href=usecases/128.md>+</a></td><td></td></tr>
+<tr><td id=case-1594 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[階段のオーク材仕上げ][g]<br>[@yuzheng132323](usecases/nb3-1594.md)
+
+</td><td id=case-1631 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[日常の建築風景][g]<br>[@RickDT](usecases/nb3-1631.md)
+
+</td><td id=case-1481 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>][g]<br>[機器を建築に][g]<br>[@Gdgtify](usecases/nb3-1481.md)
+
+</td></tr>
+<tr><td id=case-1531>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>][g]<br>[ゲームの巨大模型][g]<br>[@nobtan&#95;x25](usecases/nb3-1531.md)
+
+</td><td id=case-1532>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>][g]<br>[高層ビルの模型][g]<br>[@nobtan&#95;x25](usecases/nb3-1532.md)
+
+</td><td id=case-1248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]<br>[間取りに家具を配置][g]<br>[@FeFreitasIA](usecases/nb3-1248.md)
+
+</td></tr>
+<tr><td id=case-1274>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276>][g]<br>[地図から等角図へ][g]<br>[@laobaishare](usecases/nb3-1274.md)
+
+</td><td id=case-1192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>][g]<br>[古代都市の復元図][g]<br>[@ozelopez](usecases/nb3-1192.md)
+
+</td><td id=case-69>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]<br>[ランプを動かして部屋の光を確認][g]<br>[@alexmichael](usecases/69.md)
+
+</td></tr>
+<tr><td id=case-481>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]<br>[室内写真から物体を切り抜き、透明部分を確認する][g]<br>[@ai&#95;for&#95;success](usecases/481.md)
+
+</td><td id=case-777>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]<br>[欄間の立体化][g]<br>[@KanaWorks&#95;AI](usecases/nb3-777.md)
+
+</td><td id=case-775>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]<br>[Flowの空間編集][g]<br>[@mezdez](usecases/nb3-775.md)
+
+</td></tr>
+<tr><td id=case-758>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]<br>[家具の配置][g]<br>[@mascotfurniture](usecases/nb3-758.md)
+
+</td><td id=case-671>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]<br>[小屋の構図を揃えたまま季節を変える][g]<br>[@Mrzxy91](usecases/671.md)
+
+</td><td id=case-412>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]<br>[リビングの家具を透過素材に切り分ける][g]<br>[@statztl](usecases/412.md)
+
+</td></tr>
+<tr><td id=case-401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276>][g]<br>[パリの同じカフェを4種類の天候で描く][g]<br>[@MachgenAI](usecases/401.md)
+
+</td><td id=case-365>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276>][g]<br>[建物の設計図からランドマークの建設中の光景を再現][g]<br>[@Preda2005](usecases/365.md)
+
+</td><td id=case-364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>][g]<br>[Googleマップのリンクからアヴァラ塔の画像を生成][g]<br>[@GoranMitic](usecases/364.md)
+
+</td></tr>
+<tr><td id=case-337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]<br>[山小屋の風景を季節と視点を変えて描く][g]<br>[@PolulinaP](usecases/337.md)
+
+</td><td id=case-251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]<br>[アンカラの店先の写真に5回の連続編集を加える][g]<br>[@Frknsrdrgl](usecases/251.md)
+
+</td><td id=case-214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276>][g]<br>[改装図面から浴室タイルの仕上がりをプレビュー][g]<br>[@naroh](usecases/214.md)
+
+</td></tr>
+<tr><td id=case-128>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276>][g]<br>[東京の架空の本社ビルをデザイン][g]<br>[@AnikaCodes](usecases/128.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -657,19 +5131,180 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 💬 マンガ
 
 <table><tbody valign=top>
-<tr><td id=case-1387 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276><br>漫画の初稿と修整</a><a href=usecases/nb3-1387.md>+</a></td><td id=case-1276 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276><br>日常の四コマ</a><a href=usecases/nb3-1276.md>+</a></td><td id=case-1277 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276><br>漫画の誤字チェック</a><a href=usecases/nb3-1277.md>+</a></td></tr>
-<tr><td id=case-1180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>触って読む漫画</a><a href=usecases/nb3-1180.md>+</a></td><td id=case-1062><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276><br>吹き出しの修正</a><a href=usecases/nb3-1062.md>+</a></td><td id=case-1063><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276><br>漫画の3画風</a><a href=usecases/nb3-1063.md>+</a></td></tr>
-<tr><td id=case-937><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276><br>絵コンテから漫画へ</a><a href=usecases/nb3-937.md>+</a></td><td id=case-938><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276><br>学園4コマ</a><a href=usecases/nb3-938.md>+</a></td><td id=case-939><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276><br>漫画のコマ別修正</a><a href=usecases/nb3-939.md>+</a></td></tr>
-<tr><td id=case-940><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276><br>時事漫画の4分割</a><a href=usecases/nb3-940.md>+</a></td><td id=case-941><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276><br>連載キャラの統一</a><a href=usecases/nb3-941.md>+</a></td><td id=case-824><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276><br>表紙ラフの比較</a><a href=usecases/nb3-824.md>+</a></td></tr>
-<tr><td id=case-790><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276><br>漫画の着色比較</a><a href=usecases/nb3-790.md>+</a></td><td id=case-784><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276><br>歴史創作4コマ</a><a href=usecases/nb3-784.md>+</a></td><td id=case-757><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276><br>漫画の配役変更</a><a href=usecases/nb3-757.md>+</a></td></tr>
-<tr><td id=case-684><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>絵本制作プラグインにNano Banana 3を導入する</a><a href=usecases/684.md>+</a></td><td id=case-681><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画の1コマを縦型アニメーションに変える</a><a href=usecases/681.md>+</a></td><td id=case-582><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>技術ホワイトペーパーの漫画化を試す</a><a href=usecases/582.md>+</a></td></tr>
-<tr><td id=case-581><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276><br>高知を描いた漫画の細部を個別に修正する</a><a href=usecases/581.md>+</a></td><td id=case-580><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276><br>手描きの参考イラストから漫画を生成する</a><a href=usecases/580.md>+</a></td><td id=case-579><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276><br>長文記事をイラスト入りの漫画ページにする</a><a href=usecases/579.md>+</a></td></tr>
-<tr><td id=case-465><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画のページを実写風の短編にする</a><a href=usecases/465.md>+</a></td><td id=case-453><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276><br>肉まん題材の4画像マンガ</a><a href=usecases/453.md>+</a></td><td id=case-442><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アニメ短編のためのモノクロマンガ絵コンテ</a><a href=usecases/442.md>+</a></td></tr>
-<tr><td id=case-406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276><br>キャラクター設定画と下描きから連続したマンガを作る</a><a href=usecases/406.md>+</a></td><td id=case-396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276><br>試験対策ノートを復習マンガにする</a><a href=usecases/396.md>+</a></td><td id=case-387><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276><br>歴史ノートを学習マンガにする</a><a href=usecases/387.md>+</a></td></tr>
-<tr><td id=case-300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276><br>キャラシートを修正して日刊マンガを作る</a><a href=usecases/300.md>+</a></td><td id=case-134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ノートの内容を編集可能な漫画のコマにする</a><a href=usecases/134.md>+</a></td><td id=case-123><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276><br>古代の論争を5コマ漫画にする</a><a href=usecases/123.md>+</a></td></tr>
-<tr><td id=case-199><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276><br>セリフに重複や脱字がないか確認しながら漫画をリメイク</a><a href=usecases/199.md>+</a></td><td id=case-200><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276><br>Nano Banana 3で作成した連続漫画</a><a href=usecases/200.md>+</a></td><td id=case-201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276><br>長いプロンプトで漫画を制作し修正する</a><a href=usecases/201.md>+</a></td></tr>
-<tr><td id=case-202><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276><br>イラスト修正前後のサインを見比べる</a><a href=usecases/202.md>+</a></td><td id=case-142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276><br>漫画の彩色結果を元の線画と比較</a><a href=usecases/142.md>+</a></td><td id=case-163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276><br>ページ用イラストのベンチマークを再実行</a><a href=usecases/163.md>+</a></td></tr>
-<tr><td id=case-203><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276><br>CGシーンのモブだけを描き替える</a><a href=usecases/203.md>+</a></td><td id=case-204><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276><br>漫画のコマを分解して隠れた部分を補完</a><a href=usecases/204.md>+</a></td><td id=case-72><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276><br>漫画の場面をフェルトのセットで再現</a><a href=usecases/72.md>+</a></td></tr>
+<tr><td id=case-1603 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[漫画で見るAIの加速][g]<br>[@SATAHGO&#95;NOGO](usecases/nb3-1603.md)
+
+</td><td id=case-1387 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276>][g]<br>[漫画の初稿と修整][g]<br>[@kei31](usecases/nb3-1387.md)
+
+</td><td id=case-1276 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276>][g]<br>[日常の四コマ][g]<br>[@masaya&#95;chonan](usecases/nb3-1276.md)
+
+</td></tr>
+<tr><td id=case-1277>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276>][g]<br>[漫画の誤字チェック][g]<br>[@shimaji98521086](usecases/nb3-1277.md)
+
+</td><td id=case-1180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276>][g]<br>[触って読む漫画][g]<br>[@thebuggeddev](usecases/nb3-1180.md)
+
+</td><td id=case-1062>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276>][g]<br>[吹き出しの修正][g]<br>[@carbo&#95;twt](usecases/nb3-1062.md)
+
+</td></tr>
+<tr><td id=case-1063>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276>][g]<br>[漫画の3画風][g]<br>[@komatoko&#95;app](usecases/nb3-1063.md)
+
+</td><td id=case-937>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276>][g]<br>[絵コンテから漫画へ][g]<br>[@ImageGardener](usecases/nb3-937.md)
+
+</td><td id=case-938>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276>][g]<br>[学園4コマ][g]<br>[@kawainao3](usecases/nb3-938.md)
+
+</td></tr>
+<tr><td id=case-939>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276>][g]<br>[漫画のコマ別修正][g]<br>[@yuuri&#95;aimanga](usecases/nb3-939.md)
+
+</td><td id=case-940>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276>][g]<br>[時事漫画の4分割][g]<br>[@Gdgtify](usecases/nb3-940.md)
+
+</td><td id=case-941>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276>][g]<br>[連載キャラの統一][g]<br>[@quartzh](usecases/nb3-941.md)
+
+</td></tr>
+<tr><td id=case-824>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276>][g]<br>[表紙ラフの比較][g]<br>[@BeeatriceAI](usecases/nb3-824.md)
+
+</td><td id=case-790>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276>][g]<br>[漫画の着色比較][g]<br>[@miyatomopixiv](usecases/nb3-790.md)
+
+</td><td id=case-784>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276>][g]<br>[歴史創作4コマ][g]<br>[@Yktknj](usecases/nb3-784.md)
+
+</td></tr>
+<tr><td id=case-757>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276>][g]<br>[漫画の配役変更][g]<br>[@yukky&#95;lucky&#95;3](usecases/nb3-757.md)
+
+</td><td id=case-684>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276>][g]<br>[絵本制作プラグインにNano Banana 3を導入する][g]<br>[@Ali&#95;F&#95;Dev](usecases/684.md)
+
+</td><td id=case-681>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276>][g]<br>[漫画の1コマを縦型アニメーションに変える][g]<br>[@hiromi&#95;sound](usecases/681.md)
+
+</td></tr>
+<tr><td id=case-582>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276>][g]<br>[技術ホワイトペーパーの漫画化を試す][g]<br>[@moranweb3](usecases/582.md)
+
+</td><td id=case-581>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276>][g]<br>[高知を描いた漫画の細部を個別に修正する][g]<br>[@hashimura55](usecases/581.md)
+
+</td><td id=case-580>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276>][g]<br>[手描きの参考イラストから漫画を生成する][g]<br>[@yoshiya&#95;448](usecases/580.md)
+
+</td></tr>
+<tr><td id=case-579>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276>][g]<br>[長文記事をイラスト入りの漫画ページにする][g]<br>[@btcup99](usecases/579.md)
+
+</td><td id=case-465>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276>][g]<br>[漫画のページを実写風の短編にする][g]<br>[@adilinthewild](usecases/465.md)
+
+</td><td id=case-453>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276>][g]<br>[肉まん題材の4画像マンガ][g]<br>[@zukkymm](usecases/453.md)
+
+</td></tr>
+<tr><td id=case-442>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276>][g]<br>[アニメ短編のためのモノクロマンガ絵コンテ][g]<br>[@nanyuan0412](usecases/442.md)
+
+</td><td id=case-406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276>][g]<br>[キャラクター設定画と下描きから連続したマンガを作る][g]<br>[@amjustadam](usecases/406.md)
+
+</td><td id=case-396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276>][g]<br>[試験対策ノートを復習マンガにする][g]<br>[@SprytCrpt33](usecases/396.md)
+
+</td></tr>
+<tr><td id=case-387>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276>][g]<br>[歴史ノートを学習マンガにする][g]<br>[@cvamarosa](usecases/387.md)
+
+</td><td id=case-300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276>][g]<br>[キャラシートを修正して日刊マンガを作る][g]<br>[@jiro&#95;favorite](usecases/300.md)
+
+</td><td id=case-134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276>][g]<br>[ノートの内容を編集可能な漫画のコマにする][g]<br>[@Gemini&#95;Notebook](usecases/134.md)
+
+</td></tr>
+<tr><td id=case-123>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276>][g]<br>[古代の論争を5コマ漫画にする][g]<br>[@joshwoodward](usecases/123.md)
+
+</td><td id=case-199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276>][g]<br>[セリフに重複や脱字がないか確認しながら漫画をリメイク][g]<br>[@Akeiu6b3](usecases/199.md)
+
+</td><td id=case-200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276>][g]<br>[Nano Banana 3で作成した連続漫画][g]<br>[@XMihura](usecases/200.md)
+
+</td></tr>
+<tr><td id=case-201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276>][g]<br>[長いプロンプトで漫画を制作し修正する][g]<br>[@hiyodorixxxx](usecases/201.md)
+
+</td><td id=case-202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276>][g]<br>[イラスト修正前後のサインを見比べる][g]<br>[@Luna11054](usecases/202.md)
+
+</td><td id=case-142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276>][g]<br>[漫画の彩色結果を元の線画と比較][g]<br>[@amjustadam](usecases/142.md)
+
+</td></tr>
+<tr><td id=case-163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276>][g]<br>[ページ用イラストのベンチマークを再実行][g]<br>[@daromeon](usecases/163.md)
+
+</td><td id=case-203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>][g]<br>[CGシーンのモブだけを描き替える][g]<br>[@kyuukanba](usecases/203.md)
+
+</td><td id=case-204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276>][g]<br>[漫画のコマを分解して隠れた部分を補完][g]<br>[@Luna11054](usecases/204.md)
+
+</td></tr>
+<tr><td id=case-72>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276>][g]<br>[漫画の場面をフェルトのセットで再現][g]<br>[@kimmonismus](usecases/72.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="panoramas"></a>
@@ -677,55 +5312,463 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 🌍 360° パノラマと VR
 
 <table><tbody valign=top>
-<tr><td id=case-1492 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8対1の超横長構図</a><a href=usecases/nb3-1492.md>+</a></td><td id=case-1246 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276><br>中庭の投影ずれ</a><a href=usecases/nb3-1246.md>+</a></td><td id=case-1256 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276><br>同じ部屋の4視点</a><a href=usecases/nb3-1256.md>+</a></td></tr>
-<tr><td id=case-1142><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>全天球画像の奥行き</a><a href=usecases/nb3-1142.md>+</a></td><td id=case-1041><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>客室の全景</a><a href=usecases/nb3-1041.md>+</a></td><td id=case-895><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Questで部屋を体験</a><a href=usecases/nb3-895.md>+</a></td></tr>
-<tr><td id=case-896><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>パノラマのキーフレーム</a><a href=usecases/nb3-896.md>+</a></td><td id=case-752><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部屋の一角から全景へ</a><a href=usecases/nb3-752.md>+</a></td><td id=case-668><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>正距円筒図法のパノラマ画像で物件のバーチャルツアーを作る</a><a href=usecases/668.md>+</a></td></tr>
-<tr><td id=case-667><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Muse内にパノラマビューアーを作る</a><a href=usecases/667.md>+</a></td><td id=case-666><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>複数の生成ビューを点群に変換する</a><a href=usecases/666.md>+</a></td><td id=case-592><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した360度画像をビューアーでプレビューする</a><a href=usecases/592.md>+</a></td></tr>
-<tr><td id=case-591><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>パノラマの継ぎ目を検証して360度シーンの照明を変える</a><a href=usecases/591.md>+</a></td><td id=case-590><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画背景用に継ぎ目のないパノラマを生成する</a><a href=usecases/590.md>+</a></td><td id=case-589><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>再利用できる8Kパノラマ用のパス一式を生成する</a><a href=usecases/589.md>+</a></td></tr>
-<tr><td id=case-240><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276><br>Nano BananaとGPT Imageの超横長比率</a><a href=usecases/240.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したパノラマ画像をブラウザーで見る</a><a href=usecases/104.md>+</a></td><td id=case-205><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>8KパノラマをVR向けの立体視に変換</a><a href=usecases/205.md>+</a></td></tr>
+<tr><td id=case-1492 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276>][g]<br>[8対1の超横長構図][g]<br>[@koh&#95;terai](usecases/nb3-1492.md)
+
+</td><td id=case-1246 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276>][g]<br>[中庭の投影ずれ][g]<br>[@Smallvillers](usecases/nb3-1246.md)
+
+</td><td id=case-1256 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276>][g]<br>[同じ部屋の4視点][g]<br>[@Raedchen&#95;](usecases/nb3-1256.md)
+
+</td></tr>
+<tr><td id=case-1142>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276>][g]<br>[全天球画像の奥行き][g]<br>[@rainbowsazaki](usecases/nb3-1142.md)
+
+</td><td id=case-1041>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276>][g]<br>[客室の全景][g]<br>[@parumezan6](usecases/nb3-1041.md)
+
+</td><td id=case-895>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276>][g]<br>[Questで部屋を体験][g]<br>[@Msfs2000J](usecases/nb3-895.md)
+
+</td></tr>
+<tr><td id=case-896>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276>][g]<br>[パノラマのキーフレーム][g]<br>[@G8k9jrh5T580304](usecases/nb3-896.md)
+
+</td><td id=case-752>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276>][g]<br>[部屋の一角から全景へ][g]<br>[@x&#95;xShin](usecases/nb3-752.md)
+
+</td><td id=case-668>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276>][g]<br>[正距円筒図法のパノラマ画像で物件のバーチャルツアーを作る][g]<br>[@BlueStarOasis](usecases/668.md)
+
+</td></tr>
+<tr><td id=case-667>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276>][g]<br>[Muse内にパノラマビューアーを作る][g]<br>[@kishiwadapeople](usecases/667.md)
+
+</td><td id=case-666>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276>][g]<br>[複数の生成ビューを点群に変換する][g]<br>[@kanta13jp1](usecases/666.md)
+
+</td><td id=case-592>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276>][g]<br>[生成した360度画像をビューアーでプレビューする][g]<br>[@plane&#95;frontier](usecases/592.md)
+
+</td></tr>
+<tr><td id=case-591>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276>][g]<br>[パノラマの継ぎ目を検証して360度シーンの照明を変える][g]<br>[@kanta13jp1](usecases/591.md)
+
+</td><td id=case-590>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276>][g]<br>[漫画背景用に継ぎ目のないパノラマを生成する][g]<br>[@vcelab](usecases/590.md)
+
+</td><td id=case-589>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276>][g]<br>[再利用できる8Kパノラマ用のパス一式を生成する][g]<br>[@RyanSael](usecases/589.md)
+
+</td></tr>
+<tr><td id=case-240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276>][g]<br>[Nano BananaとGPT Imageの超横長比率][g]<br>[@kazu&#95;over4](usecases/240.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[生成したパノラマ画像をブラウザーで見る][g]<br>[@Angaisb&#95;](usecases/104.md)
+
+</td><td id=case-205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276>][g]<br>[8KパノラマをVR向けの立体視に変換][g]<br>[@RyanSael](usecases/205.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="capabilities"></a>
 
 ### 🛠️ 基本機能
 
-[視覚認識](#perception) (84) · [レイヤー分離](#layers) (46)
+[視覚認識](#perception) (84) · [レイヤー分離](#layers) (50)
 
-[編集可能な SVG](#svg) (15) · [部分編集と反復編集](#editing) (56)
+[編集可能な SVG](#svg) (15) · [部分編集と反復編集](#editing) (63)
 
 <a id="perception"></a>
 
 #### 視覚認識
 
 <table><tbody valign=top>
-<tr><td id=case-1526 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276><br>オフィスの7人</a><a href=usecases/nb3-1526.md>+</a></td><td id=case-1371 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ガラス面の法線</a><a href=usecases/nb3-1371.md>+</a></td><td id=case-1372 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>人かバッグか</a><a href=usecases/nb3-1372.md>+</a></td></tr>
-<tr><td id=case-1257><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276><br>ガラス天井を歩く</a><a href=usecases/nb3-1257.md>+</a></td><td id=case-1258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>電線のエリーゼのために</a><a href=usecases/nb3-1258.md>+</a></td><td id=case-1259><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ウルドゥー語の看板</a><a href=usecases/nb3-1259.md>+</a></td></tr>
-<tr><td id=case-1264><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276><br>反復マスク評価</a><a href=usecases/nb3-1264.md>+</a></td><td id=case-1132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>5種類の領域分割</a><a href=usecases/nb3-1132.md>+</a></td><td id=case-1136><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276><br>別アングルの再描画</a><a href=usecases/nb3-1136.md>+</a></td></tr>
-<tr><td id=case-1201><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276><br>地すべり領域の検証</a><a href=usecases/nb3-1201.md>+</a></td><td id=case-1020><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276><br>音源分離</a><a href=usecases/nb3-1020.md>+</a></td><td id=case-1021><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音を描く</a><a href=usecases/nb3-1021.md>+</a></td></tr>
-<tr><td id=case-1031><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276><br>ガラス床の視点</a><a href=usecases/nb3-1031.md>+</a></td><td id=case-943><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276><br>座標からパリへ</a><a href=usecases/nb3-943.md>+</a></td><td id=case-944><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276><br>座標から長安へ</a><a href=usecases/nb3-944.md>+</a></td></tr>
-<tr><td id=case-945><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276><br>1926年のサルバドール</a><a href=usecases/nb3-945.md>+</a></td><td id=case-946><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276><br>漢字間違い探し</a><a href=usecases/nb3-946.md>+</a></td><td id=case-418><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静止画をレイヤー分解してパララックス動画にする</a><a href=usecases/418.md>+</a></td></tr>
-<tr><td id=case-460><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>雨の路地を写した1枚の写真で街灯を順に消す</a><a href=usecases/460.md>+</a></td><td id=case-480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Open Scenesで1枚の画像を操作できるシーンにする</a><a href=usecases/480.md>+</a></td><td id=case-815><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スペクトルからWAVへ</a><a href=usecases/nb3-815.md>+</a></td></tr>
-<tr><td id=case-786><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像から音声合成</a><a href=usecases/nb3-786.md>+</a></td><td id=case-748><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276><br>座標と日付</a><a href=usecases/nb3-748.md>+</a></td><td id=case-747><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>マスクの復号</a><a href=usecases/nb3-747.md>+</a></td></tr>
-<tr><td id=case-733><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276><br>西暦626年の情景</a><a href=usecases/nb3-733.md>+</a></td><td id=case-730><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クリックで切り抜く</a><a href=usecases/nb3-730.md>+</a></td><td id=case-728><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>瓶と蓋のマスク</a><a href=usecases/nb3-728.md>+</a></td></tr>
-<tr><td id=case-704><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深度と法線の資料</a><a href=usecases/nb3-704.md>+</a></td><td id=case-675><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚のレイヤー付きシーンから操作できる照明を作る</a><a href=usecases/675.md>+</a></td><td id=case-674><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>5レイヤーのイラストの照明を変える</a><a href=usecases/674.md>+</a></td></tr>
-<tr><td id=case-661><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276><br>VFX用の深度マップと法線マップを検証する</a><a href=usecases/661.md>+</a></td><td id=case-655><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像の深度と法線からシーンを再構築する</a><a href=usecases/655.md>+</a></td><td id=case-632><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>雨の夜の駅ホームで6つの照明を操作する</a><a href=usecases/632.md>+</a></td></tr>
-<tr><td id=case-631><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アンティーク時計工房の照明を変える</a><a href=usecases/631.md>+</a></td><td id=case-588><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した深度と法線でポートレートの照明を変える</a><a href=usecases/588.md>+</a></td><td id=case-587><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276><br>位置を揃えたマスクと深度パスを取得する</a><a href=usecases/587.md>+</a></td></tr>
-<tr><td id=case-586><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276><br>正と負のポイントでスウェットを切り抜く</a><a href=usecases/586.md>+</a></td><td id=case-585><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Roboflowでインスタンスマスクに自動注釈を付ける</a><a href=usecases/585.md>+</a></td><td id=case-584><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276><br>4例で領域分割と深度推定を検証する</a><a href=usecases/584.md>+</a></td></tr>
-<tr><td id=case-583><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>STFT画像で3.4 kHzのノイズを取り除く</a><a href=usecases/583.md>+</a></td><td id=case-479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>半透明のガラスレイヤーで光の効果を合成する</a><a href=usecases/479.md>+</a></td><td id=case-459><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>13年前の写真から秋葉原を歩ける3D空間に</a><a href=usecases/459.md>+</a></td></tr>
-<tr><td id=case-454><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276><br>実験で得たセグメンテーション例</a><a href=usecases/454.md>+</a></td><td id=case-441><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>素材条件を変えた画像のピクセル位置を確認</a><a href=usecases/441.md>+</a></td><td id=case-427><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>衛星地形から15世紀リスボンを再構成</a><a href=usecases/427.md>+</a></td></tr>
-<tr><td id=case-385><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276><br>PixVerse Canvasで4種類のパスを出力</a><a href=usecases/385.md>+</a></td><td id=case-378><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カーソルで生成した街並みの街灯を点灯</a><a href=usecases/378.md>+</a></td><td id=case-375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>法線マップと深度マップをデモで活用</a><a href=usecases/375.md>+</a></td></tr>
-<tr><td id=case-374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>動物アニメ用の音声スペクトログラムを描く</a><a href=usecases/374.md>+</a></td><td id=case-361><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>難しいケースで画像分割マスクを検証</a><a href=usecases/361.md>+</a></td><td id=case-360><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したワッフルにシロップをかける動きを再現</a><a href=usecases/360.md>+</a></td></tr>
-<tr><td id=case-358><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写真の階段に雪を積もらせて溶かす</a><a href=usecases/358.md>+</a></td><td id=case-351><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>難しい4題材で視覚認識を試す</a><a href=usecases/351.md>+</a></td><td id=case-327><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像マップを抽出して3Dモデルを作る</a><a href=usecases/327.md>+</a></td></tr>
-<tr><td id=case-324><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深度マップで一枚絵をブラウザ上の3D形状として確認</a><a href=usecases/324.md>+</a></td><td id=case-323><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276><br>一枚の画像から深度・法線マップを出力</a><a href=usecases/323.md>+</a></td><td id=case-311><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>操作に応じて雨の京都の夜景を照らす</a><a href=usecases/311.md>+</a></td></tr>
-<tr><td id=case-299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚絵から幽霊の金庫室の照明を変える</a><a href=usecases/299.md>+</a></td><td id=case-297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した深度マップでバルコニー画像の焦点を調整</a><a href=usecases/297.md>+</a></td><td id=case-268><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した補助マップをリアルタイム演出に活用</a><a href=usecases/268.md>+</a></td></tr>
-<tr><td id=case-252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276><br>操作できる画像ワークベンチ5種類</a><a href=usecases/252.md>+</a></td><td id=case-250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276><br>宇宙船コックピットの画像マップで照明を再現</a><a href=usecases/250.md>+</a></td><td id=case-237><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276><br>指示文から分割・深度・法線マップを出す</a><a href=usecases/237.md>+</a></td></tr>
-<tr><td id=case-220><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した深度マップでリビングの浸水を再現</a><a href=usecases/220.md>+</a></td><td id=case-198><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276><br>Google DeepMindのメンバーが紹介した視覚認識ガイド</a><a href=usecases/198.md>+</a></td><td id=case-197><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>自然言語で視覚認識タスクを指示する</a><a href=usecases/197.md>+</a></td></tr>
-<tr><td id=case-196><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>渋谷の写真から深度・法線・姿勢を抽出</a><a href=usecases/196.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>グリッドに合うピクセルアートと法線マップを生成</a><a href=usecases/192.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深度・法線マップで操作可能な2.5Dシーンを作る</a><a href=usecases/178.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ワシントン・スクエア・アーチを5層の深度で再照明</a><a href=usecases/177.md>+</a></td><td id=case-140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276><br>ビジョンベンチマークでセグメンテーションマスクを評価</a><a href=usecases/140.md>+</a></td><td id=case-127><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276><br>複数の錯視画像を生成</a><a href=usecases/127.md>+</a></td></tr>
-<tr><td id=case-117><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した実寸深度マップから点群を復元</a><a href=usecases/117.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ComfyUIでNano Banana 3の制作フローを開く</a><a href=usecases/114.md>+</a></td><td id=case-103><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276><br>写真から深度と法線を推定</a><a href=usecases/103.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成マップでリアルタイムに照明を変える</a><a href=usecases/101.md>+</a></td><td id=case-100><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>深度・法線・光沢マップを生成</a><a href=usecases/100.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>インタラクティブなWebシーンを12種作る</a><a href=usecases/97.md>+</a></td></tr>
-<tr><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚の画像からブラウザーで照明を調整</a><a href=usecases/87.md>+</a></td><td><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>公式資料に沿って作成・編集・書き出しを確認</a><a href=usecases/82.md>+</a></td><td id=case-75><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276><br>アニメ風イラストを二値画像に変換</a><a href=usecases/75.md>+</a></td></tr>
-<tr><td id=case-62><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スペクトログラムを使って音声を間接編集</a><a href=usecases/62.md>+</a></td><td id=case-7><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276><br>反転した深度マップから風景を作る</a><a href=usecases/7.md>+</a></td><td id=case-3><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276><br>ポーズ・深度・服・背景を抽出</a><a href=usecases/3.md>+</a></td></tr>
+<tr><td id=case-1526 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>][g]<br>[オフィスの7人][g]<br>[@Poyom&#95;f](usecases/nb3-1526.md)
+
+</td><td id=case-1371 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]<br>[ガラス面の法線][g]<br>[@vgabeur](usecases/nb3-1371.md)
+
+</td><td id=case-1372 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]<br>[人かバッグか][g]<br>[@LearnOpenCV](usecases/nb3-1372.md)
+
+</td></tr>
+<tr><td id=case-1257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276>][g]<br>[ガラス天井を歩く][g]<br>[@nobtan&#95;x25](usecases/nb3-1257.md)
+
+</td><td id=case-1258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]<br>[電線のエリーゼのために][g]<br>[@gcduncombe](usecases/nb3-1258.md)
+
+</td><td id=case-1259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]<br>[ウルドゥー語の看板][g]<br>[@mat&#95;een](usecases/nb3-1259.md)
+
+</td></tr>
+<tr><td id=case-1264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276>][g]<br>[反復マスク評価][g]<br>[@nagabu](usecases/nb3-1264.md)
+
+</td><td id=case-1132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]<br>[5種類の領域分割][g]<br>[@LearnOpenCV](usecases/nb3-1132.md)
+
+</td><td id=case-1136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276>][g]<br>[別アングルの再描画][g]<br>[@ippanorc](usecases/nb3-1136.md)
+
+</td></tr>
+<tr><td id=case-1201>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276>][g]<br>[地すべり領域の検証][g]<br>[@CristinaMarsh](usecases/nb3-1201.md)
+
+</td><td id=case-1020>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276>][g]<br>[音源分離][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1020.md)
+
+</td><td id=case-1021>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]<br>[音を描く][g]<br>[@realtornikeo](usecases/nb3-1021.md)
+
+</td></tr>
+<tr><td id=case-1031>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276>][g]<br>[ガラス床の視点][g]<br>[@nobtan&#95;x25](usecases/nb3-1031.md)
+
+</td><td id=case-943>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>][g]<br>[座標からパリへ][g]<br>[@asd03521822](usecases/nb3-943.md)
+
+</td><td id=case-944>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>][g]<br>[座標から長安へ][g]<br>[@Kkvsb6](usecases/nb3-944.md)
+
+</td></tr>
+<tr><td id=case-945>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276>][g]<br>[1926年のサルバドール][g]<br>[@everaldoSRN](usecases/nb3-945.md)
+
+</td><td id=case-946>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>][g]<br>[漢字間違い探し][g]<br>[@Romsord](usecases/nb3-946.md)
+
+</td><td id=case-418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]<br>[静止画をレイヤー分解してパララックス動画にする][g]<br>[@maobao&#95;ai](usecases/418.md)
+
+</td></tr>
+<tr><td id=case-460>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]<br>[雨の路地を写した1枚の写真で街灯を順に消す][g]<br>[@KanaWorks&#95;AI](usecases/460.md)
+
+</td><td id=case-480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]<br>[Open Scenesで1枚の画像を操作できるシーンにする][g]<br>[@egeozin](usecases/480.md)
+
+</td><td id=case-815>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]<br>[スペクトルからWAVへ][g]<br>[@ChiuChildren](usecases/nb3-815.md)
+
+</td></tr>
+<tr><td id=case-786>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]<br>[画像から音声合成][g]<br>[@gojiteji](usecases/nb3-786.md)
+
+</td><td id=case-748>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>][g]<br>[座標と日付][g]<br>[@xerias&#95;x](usecases/nb3-748.md)
+
+</td><td id=case-747>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]<br>[マスクの復号][g]<br>[@skalskip92](usecases/nb3-747.md)
+
+</td></tr>
+<tr><td id=case-733>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>][g]<br>[西暦626年の情景][g]<br>[@jimzhang7](usecases/nb3-733.md)
+
+</td><td id=case-730>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]<br>[クリックで切り抜く][g]<br>[@BowieHole](usecases/nb3-730.md)
+
+</td><td id=case-728>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]<br>[瓶と蓋のマスク][g]<br>[@vgabeur](usecases/nb3-728.md)
+
+</td></tr>
+<tr><td id=case-704>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]<br>[深度と法線の資料][g]<br>[@LidaMidorin](usecases/nb3-704.md)
+
+</td><td id=case-675>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]<br>[1枚のレイヤー付きシーンから操作できる照明を作る][g]<br>[@AurelienSacaze](usecases/675.md)
+
+</td><td id=case-674>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]<br>[5レイヤーのイラストの照明を変える][g]<br>[@Tojimarumarun](usecases/674.md)
+
+</td></tr>
+<tr><td id=case-661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276>][g]<br>[VFX用の深度マップと法線マップを検証する][g]<br>[@studio&#95;veco](usecases/661.md)
+
+</td><td id=case-655>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]<br>[画像の深度と法線からシーンを再構築する][g]<br>[@VizardAgent](usecases/655.md)
+
+</td><td id=case-632>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]<br>[雨の夜の駅ホームで6つの照明を操作する][g]<br>[@kisenhz98](usecases/632.md)
+
+</td></tr>
+<tr><td id=case-631>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]<br>[アンティーク時計工房の照明を変える][g]<br>[@maro&#95;ai&#95;note](usecases/631.md)
+
+</td><td id=case-588>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]<br>[生成した深度と法線でポートレートの照明を変える][g]<br>[@kcno2](usecases/588.md)
+
+</td><td id=case-587>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276>][g]<br>[位置を揃えたマスクと深度パスを取得する][g]<br>[@slavoartist](usecases/587.md)
+
+</td></tr>
+<tr><td id=case-586>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276>][g]<br>[正と負のポイントでスウェットを切り抜く][g]<br>[@skalskip92](usecases/586.md)
+
+</td><td id=case-585>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]<br>[Roboflowでインスタンスマスクに自動注釈を付ける][g]<br>[@skalskip92](usecases/585.md)
+
+</td><td id=case-584>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>][g]<br>[4例で領域分割と深度推定を検証する][g]<br>[@atasrb](usecases/584.md)
+
+</td></tr>
+<tr><td id=case-583>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]<br>[STFT画像で3.4 kHzのノイズを取り除く][g]<br>[@Pulsar&#95;K&#95;AI](usecases/583.md)
+
+</td><td id=case-479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]<br>[半透明のガラスレイヤーで光の効果を合成する][g]<br>[@cobley&#95;ben](usecases/479.md)
+
+</td><td id=case-459>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]<br>[13年前の写真から秋葉原を歩ける3D空間に][g]<br>[@guanyuhan426](usecases/459.md)
+
+</td></tr>
+<tr><td id=case-454>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276>][g]<br>[実験で得たセグメンテーション例][g]<br>[@from&#95;host](usecases/454.md)
+
+</td><td id=case-441>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]<br>[素材条件を変えた画像のピクセル位置を確認][g]<br>[@aertascom](usecases/441.md)
+
+</td><td id=case-427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]<br>[衛星地形から15世紀リスボンを再構成][g]<br>[@MueangChiangMai](usecases/427.md)
+
+</td></tr>
+<tr><td id=case-385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276>][g]<br>[PixVerse Canvasで4種類のパスを出力][g]<br>[@tea&#95;story&#95;hoshi](usecases/385.md)
+
+</td><td id=case-378>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]<br>[カーソルで生成した街並みの街灯を点灯][g]<br>[@nameleesAi](usecases/378.md)
+
+</td><td id=case-375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]<br>[法線マップと深度マップをデモで活用][g]<br>[@snejink](usecases/375.md)
+
+</td></tr>
+<tr><td id=case-374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]<br>[動物アニメ用の音声スペクトログラムを描く][g]<br>[@quasa0](usecases/374.md)
+
+</td><td id=case-361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]<br>[難しいケースで画像分割マスクを検証][g]<br>[@skalskip92](usecases/361.md)
+
+</td><td id=case-360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]<br>[生成したワッフルにシロップをかける動きを再現][g]<br>[@gcduncombe](usecases/360.md)
+
+</td></tr>
+<tr><td id=case-358>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]<br>[写真の階段に雪を積もらせて溶かす][g]<br>[@harslan&#95;ai](usecases/358.md)
+
+</td><td id=case-351>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]<br>[難しい4題材で視覚認識を試す][g]<br>[@gota&#95;bara](usecases/351.md)
+
+</td><td id=case-327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]<br>[画像マップを抽出して3Dモデルを作る][g]<br>[@OhChadol](usecases/327.md)
+
+</td></tr>
+<tr><td id=case-324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]<br>[深度マップで一枚絵をブラウザ上の3D形状として確認][g]<br>[@AmirMushich](usecases/324.md)
+
+</td><td id=case-323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>][g]<br>[一枚の画像から深度・法線マップを出力][g]<br>[@NawafAi&#95;](usecases/323.md)
+
+</td><td id=case-311>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]<br>[操作に応じて雨の京都の夜景を照らす][g]<br>[@neviannn](usecases/311.md)
+
+</td></tr>
+<tr><td id=case-299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]<br>[一枚絵から幽霊の金庫室の照明を変える][g]<br>[@manigupta630](usecases/299.md)
+
+</td><td id=case-297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]<br>[生成した深度マップでバルコニー画像の焦点を調整][g]<br>[@BrianCChao](usecases/297.md)
+
+</td><td id=case-268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]<br>[生成した補助マップをリアルタイム演出に活用][g]<br>[@acroqube](usecases/268.md)
+
+</td></tr>
+<tr><td id=case-252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276>][g]<br>[操作できる画像ワークベンチ5種類][g]<br>[@dao&#95;npc](usecases/252.md)
+
+</td><td id=case-250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>][g]<br>[宇宙船コックピットの画像マップで照明を再現][g]<br>[@ALSK&#95;ai](usecases/250.md)
+
+</td><td id=case-237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>][g]<br>[指示文から分割・深度・法線マップを出す][g]<br>[@GoogleAIStudio](usecases/237.md)
+
+</td></tr>
+<tr><td id=case-220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]<br>[生成した深度マップでリビングの浸水を再現][g]<br>[@anthod0](usecases/220.md)
+
+</td><td id=case-198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276>][g]<br>[Google DeepMindのメンバーが紹介した視覚認識ガイド][g]<br>[@fofrAI](usecases/198.md)
+
+</td><td id=case-197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]<br>[自然言語で視覚認識タスクを指示する][g]<br>[@songyoupeng](usecases/197.md)
+
+</td></tr>
+<tr><td id=case-196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]<br>[渋谷の写真から深度・法線・姿勢を抽出][g]<br>[@koltregaskes](usecases/196.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]<br>[グリッドに合うピクセルアートと法線マップを生成][g]<br>[@0x0funky](usecases/192.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[深度・法線マップで操作可能な2.5Dシーンを作る][g]<br>[@yixiang6688](usecases/178.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[ワシントン・スクエア・アーチを5層の深度で再照明][g]<br>[@koraykv](usecases/177.md)
+
+</td><td id=case-140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276>][g]<br>[ビジョンベンチマークでセグメンテーションマスクを評価][g]<br>[@skalskip92](usecases/140.md)
+
+</td><td id=case-127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276>][g]<br>[複数の錯視画像を生成][g]<br>[@dingchilling](usecases/127.md)
+
+</td></tr>
+<tr><td id=case-117>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]<br>[生成した実寸深度マップから点群を復元][g]<br>[@vgabeur](usecases/117.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[ComfyUIでNano Banana 3の制作フローを開く][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-103>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276>][g]<br>[写真から深度と法線を推定][g]<br>[@WrongNebula](usecases/103.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[生成マップでリアルタイムに照明を変える][g]<br>[@sunset&#95;evm](usecases/101.md)
+
+</td><td id=case-100>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]<br>[深度・法線・光沢マップを生成][g]<br>[@NathanielRedmon](usecases/100.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[インタラクティブなWebシーンを12種作る][g]<br>[@boringmarketer](usecases/97.md)
+
+</td></tr>
+<tr><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[1枚の画像からブラウザーで照明を調整][g]<br>[@xikhar](usecases/87.md)
+
+</td><td>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[公式資料に沿って作成・編集・書き出しを確認][g]<br>[@crlaze](usecases/82.md)
+
+</td><td id=case-75>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>][g]<br>[アニメ風イラストを二値画像に変換][g]<br>[@GianMattya](usecases/75.md)
+
+</td></tr>
+<tr><td id=case-62>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]<br>[スペクトログラムを使って音声を間接編集][g]<br>[@rikard&#95;io](usecases/62.md)
+
+</td><td id=case-7>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>][g]<br>[反転した深度マップから風景を作る][g]<br>[@fofrAI](usecases/7.md)
+
+</td><td id=case-3>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>][g]<br>[ポーズ・深度・服・背景を抽出][g]<br>[@riddi0908](usecases/3.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -733,22 +5776,223 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### レイヤー分離
 
 <table><tbody valign=top>
-<tr><td id=case-1431 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Spine向けPSD分割</a><a href=usecases/nb3-1431.md>+</a></td><td id=case-1477 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>同じ絵で分解実験</a><a href=usecases/nb3-1477.md>+</a></td><td id=case-1486 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過部品と色指定</a><a href=usecases/nb3-1486.md>+</a></td></tr>
-<tr><td id=case-1368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276><br>雪の日の机を4層に</a><a href=usecases/nb3-1368.md>+</a></td><td id=case-1369><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>騎士の背後の城壁</a><a href=usecases/nb3-1369.md>+</a></td><td id=case-1370><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>トンネルの26層合成</a><a href=usecases/nb3-1370.md>+</a></td></tr>
-<tr><td id=case-1405><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>着せ替えの作り方</a><a href=usecases/nb3-1405.md>+</a></td><td id=case-1250><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ブラジル代表ユニフォーム検証</a><a href=usecases/nb3-1250.md>+</a></td><td id=case-1251><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ずれたロブスター</a><a href=usecases/nb3-1251.md>+</a></td></tr>
-<tr><td id=case-1254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音に反応するレイヤー</a><a href=usecases/nb3-1254.md>+</a></td><td id=case-1131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>店先を5層で再現</a><a href=usecases/nb3-1131.md>+</a></td><td id=case-1133><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276><br>ケーブルのずれ</a><a href=usecases/nb3-1133.md>+</a></td></tr>
-<tr><td id=case-1134><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>街の上のクジラ</a><a href=usecases/nb3-1134.md>+</a></td><td id=case-1135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>レイヤー作業台</a><a href=usecases/nb3-1135.md>+</a></td><td id=case-1141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276><br>自作イラストの分割</a><a href=usecases/nb3-1141.md>+</a></td></tr>
-<tr><td id=case-1194><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276><br>シール絵本</a><a href=usecases/nb3-1194.md>+</a></td><td id=case-1206><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276><br>スタジオ素材の切り抜き</a><a href=usecases/nb3-1206.md>+</a></td><td id=case-1022><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276><br>瓶とラベル</a><a href=usecases/nb3-1022.md>+</a></td></tr>
-<tr><td id=case-1023><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>隠れた脚</a><a href=usecases/nb3-1023.md>+</a></td><td id=case-1024><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>アクリルの透明度</a><a href=usecases/nb3-1024.md>+</a></td><td id=case-942><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過PNG検証</a><a href=usecases/nb3-942.md>+</a></td></tr>
-<tr><td id=case-953><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>色面で絵を分解</a><a href=usecases/nb3-953.md>+</a></td><td id=case-954><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>分離後の顔</a><a href=usecases/nb3-954.md>+</a></td><td id=case-955><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276><br>資料用の切り抜き</a><a href=usecases/nb3-955.md>+</a></td></tr>
-<tr><td id=case-49><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像を編集可能な16レイヤーに分解</a><a href=usecases/49.md>+</a></td><td id=case-57><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>デザイン作業で画像レイヤーを並べ替える</a><a href=usecases/57.md>+</a></td><td id=case-51><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成した街並みから個別の物体を切り出す</a><a href=usecases/51.md>+</a></td></tr>
-<tr><td id=case-832><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276><br>レイヤーと書体</a><a href=usecases/nb3-832.md>+</a></td><td id=case-643><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>1枚のJPGから編集可能なレイヤーを抽出する</a><a href=usecases/643.md>+</a></td><td id=case-603><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Lumenfix Layer Studioで単一レイヤーのポスターを編集する</a><a href=usecases/603.md>+</a></td></tr>
-<tr><td id=case-421><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>元画像と初回のレイヤー分割結果を比較</a><a href=usecases/421.md>+</a></td><td id=case-403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276><br>湯気を透過素材として分離</a><a href=usecases/403.md>+</a></td><td id=case-356><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276><br>GenoにNano Banana 3の透過PNG出力を追加</a><a href=usecases/356.md>+</a></td></tr>
-<tr><td id=case-304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Acrylicエディターで一枚絵をレイヤーに分ける</a><a href=usecases/304.md>+</a></td><td id=case-244><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276><br>参照物体をグループ化してシーンをレイヤー別に出力</a><a href=usecases/244.md>+</a></td><td id=case-230><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276><br>生成PNGに本物の透明度があるかを確認</a><a href=usecases/230.md>+</a></td></tr>
-<tr><td id=case-229><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一枚の写真で画面拡張とRGBA分離を検証</a><a href=usecases/229.md>+</a></td><td id=case-217><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>テーブル上の小物を透過レイヤーに分ける</a><a href=usecases/217.md>+</a></td><td id=case-190><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276><br>背景透過PNGを生成</a><a href=usecases/190.md>+</a></td></tr>
-<tr><td id=case-135><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Figma Weaveのレイヤー付きキャンバスを使う</a><a href=usecases/135.md>+</a></td><td id=case-111><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276><br>AI SDKからNano Banana 3の透過機能を使う</a><a href=usecases/111.md>+</a></td><td id=case-60><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>短い指示でのレイヤー分離を検証</a><a href=usecases/60.md>+</a></td></tr>
-<tr><td id=case-58><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Adobe Fireflyでレイヤーと回転を使う</a><a href=usecases/58.md>+</a></td><td id=case-56><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>エディター上でレイヤー操作を試す</a><a href=usecases/56.md>+</a></td><td id=case-52><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成済みの画像をレイヤーに分解</a><a href=usecases/52.md>+</a></td></tr>
-<tr><td id=case-30><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>複雑なファッション画像を4レイヤーに分解</a><a href=usecases/30.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1578 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[抽出とパーツ分け][g]<br>[@mimiyori&#95;kobo](usecases/nb3-1578.md)
+
+</td><td id=case-1579 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[BananaSegの色マスク][g]<br>[@Hirabayashi&#95;Lab](usecases/nb3-1579.md)
+
+</td><td id=case-1580 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Tauriのレイヤー編集][g]<br>[@suifei](usecases/nb3-1580.md)
+
+</td></tr>
+<tr><td id=case-1581>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[カフェポスターの6層][g]<br>[@tailwind&#95;8](usecases/nb3-1581.md)
+
+</td><td id=case-1431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]<br>[Spine向けPSD分割][g]<br>[@SANYE37](usecases/nb3-1431.md)
+
+</td><td id=case-1477>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]<br>[同じ絵で分解実験][g]<br>[@Synergy&#95;Cafe](usecases/nb3-1477.md)
+
+</td></tr>
+<tr><td id=case-1486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]<br>[透過部品と色指定][g]<br>[@Pjourney92](usecases/nb3-1486.md)
+
+</td><td id=case-1368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276>][g]<br>[雪の日の机を4層に][g]<br>[@coosyinc](usecases/nb3-1368.md)
+
+</td><td id=case-1369>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]<br>[騎士の背後の城壁][g]<br>[@quadcode&#95;ai](usecases/nb3-1369.md)
+
+</td></tr>
+<tr><td id=case-1370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]<br>[トンネルの26層合成][g]<br>[@ciaoalfi](usecases/nb3-1370.md)
+
+</td><td id=case-1405>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]<br>[着せ替えの作り方][g]<br>[@fe&#95;yukichi](usecases/nb3-1405.md)
+
+</td><td id=case-1250>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]<br>[ブラジル代表ユニフォーム検証][g]<br>[@JoshMellor&#95;](usecases/nb3-1250.md)
+
+</td></tr>
+<tr><td id=case-1251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]<br>[ずれたロブスター][g]<br>[@gucci0915](usecases/nb3-1251.md)
+
+</td><td id=case-1254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]<br>[音に反応するレイヤー][g]<br>[@mint&#95;ai&#95;lab](usecases/nb3-1254.md)
+
+</td><td id=case-1131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]<br>[店先を5層で再現][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1131.md)
+
+</td></tr>
+<tr><td id=case-1133>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>][g]<br>[ケーブルのずれ][g]<br>[@muvi&#95;ai](usecases/nb3-1133.md)
+
+</td><td id=case-1134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]<br>[街の上のクジラ][g]<br>[@rutinelabo](usecases/nb3-1134.md)
+
+</td><td id=case-1135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]<br>[レイヤー作業台][g]<br>[@aseemwangoo](usecases/nb3-1135.md)
+
+</td></tr>
+<tr><td id=case-1141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276>][g]<br>[自作イラストの分割][g]<br>[@ccc2024mad](usecases/nb3-1141.md)
+
+</td><td id=case-1194>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276>][g]<br>[シール絵本][g]<br>[@FeeChain](usecases/nb3-1194.md)
+
+</td><td id=case-1206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276>][g]<br>[スタジオ素材の切り抜き][g]<br>[@kker4m](usecases/nb3-1206.md)
+
+</td></tr>
+<tr><td id=case-1022>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276>][g]<br>[瓶とラベル][g]<br>[@uyui&#95;ai](usecases/nb3-1022.md)
+
+</td><td id=case-1023>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]<br>[隠れた脚][g]<br>[@rickorphen](usecases/nb3-1023.md)
+
+</td><td id=case-1024>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]<br>[アクリルの透明度][g]<br>[@BP3GM17P03JXGxF](usecases/nb3-1024.md)
+
+</td></tr>
+<tr><td id=case-942>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]<br>[透過PNG検証][g]<br>[@AIProdInsights](usecases/nb3-942.md)
+
+</td><td id=case-953>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]<br>[色面で絵を分解][g]<br>[@xuanzhengtwit](usecases/nb3-953.md)
+
+</td><td id=case-954>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]<br>[分離後の顔][g]<br>[@LanLeaper](usecases/nb3-954.md)
+
+</td></tr>
+<tr><td id=case-955>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276>][g]<br>[資料用の切り抜き][g]<br>[@ATPzGYU](usecases/nb3-955.md)
+
+</td><td id=case-49>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]<br>[画像を編集可能な16レイヤーに分解][g]<br>[@onofumi&#95;AI](usecases/49.md)
+
+</td><td id=case-57>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]<br>[デザイン作業で画像レイヤーを並べ替える][g]<br>[@TheMattBerman](usecases/57.md)
+
+</td></tr>
+<tr><td id=case-51>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]<br>[生成した街並みから個別の物体を切り出す][g]<br>[@nikhilbhima](usecases/51.md)
+
+</td><td id=case-832>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>][g]<br>[レイヤーと書体][g]<br>[@ynakayu](usecases/nb3-832.md)
+
+</td><td id=case-643>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]<br>[1枚のJPGから編集可能なレイヤーを抽出する][g]<br>[@sulfursz](usecases/643.md)
+
+</td></tr>
+<tr><td id=case-603>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]<br>[Lumenfix Layer Studioで単一レイヤーのポスターを編集する][g]<br>[@ios&#95;1261142602](usecases/603.md)
+
+</td><td id=case-421>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]<br>[元画像と初回のレイヤー分割結果を比較][g]<br>[@Nerumamoru](usecases/421.md)
+
+</td><td id=case-403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276>][g]<br>[湯気を透過素材として分離][g]<br>[@makoji&#95;poikatsu](usecases/403.md)
+
+</td></tr>
+<tr><td id=case-356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276>][g]<br>[GenoにNano Banana 3の透過PNG出力を追加][g]<br>[@GoranMitic](usecases/356.md)
+
+</td><td id=case-304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]<br>[Acrylicエディターで一枚絵をレイヤーに分ける][g]<br>[@acrylic&#95;so](usecases/304.md)
+
+</td><td id=case-244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276>][g]<br>[参照物体をグループ化してシーンをレイヤー別に出力][g]<br>[@doe&#95;naps](usecases/244.md)
+
+</td></tr>
+<tr><td id=case-230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>][g]<br>[生成PNGに本物の透明度があるかを確認][g]<br>[@kassadin&#95;brad](usecases/230.md)
+
+</td><td id=case-229>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]<br>[一枚の写真で画面拡張とRGBA分離を検証][g]<br>[@Jeffreyxysu](usecases/229.md)
+
+</td><td id=case-217>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]<br>[テーブル上の小物を透過レイヤーに分ける][g]<br>[@yrzhe&#95;top](usecases/217.md)
+
+</td></tr>
+<tr><td id=case-190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276>][g]<br>[背景透過PNGを生成][g]<br>[@GUNNSMART](usecases/190.md)
+
+</td><td id=case-135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]<br>[Figma Weaveのレイヤー付きキャンバスを使う][g]<br>[@figmaweave](usecases/135.md)
+
+</td><td id=case-111>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276>][g]<br>[AI SDKからNano Banana 3の透過機能を使う][g]<br>[@aisdk](usecases/111.md)
+
+</td></tr>
+<tr><td id=case-60>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]<br>[短い指示でのレイヤー分離を検証][g]<br>[@kazuya&#95;bros](usecases/60.md)
+
+</td><td id=case-58>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]<br>[Adobe Fireflyでレイヤーと回転を使う][g]<br>[@icreatelife](usecases/58.md)
+
+</td><td id=case-56>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]<br>[エディター上でレイヤー操作を試す][g]<br>[@timourxyz](usecases/56.md)
+
+</td></tr>
+<tr><td id=case-52>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]<br>[生成済みの画像をレイヤーに分解][g]<br>[@kristofcreative](usecases/52.md)
+
+</td><td id=case-30>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]<br>[複雑なファッション画像を4レイヤーに分解][g]<br>[@ximanuki](usecases/30.md)
+
+</td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -756,11 +6000,71 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 編集可能な SVG
 
 <table><tbody valign=top>
-<tr><td id=case-1475 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>図をSVGに変換</a><a href=usecases/nb3-1475.md>+</a></td><td id=case-1538 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276><br>SVGの名前レイヤー</a><a href=usecases/nb3-1538.md>+</a></td><td id=case-1255 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>透過PNGとSVG</a><a href=usecases/nb3-1255.md>+</a></td></tr>
-<tr><td id=case-1263><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276><br>曲面ラベルの文字編集</a><a href=usecases/nb3-1263.md>+</a></td><td id=case-951><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>SVGレイヤー表示</a><a href=usecases/nb3-951.md>+</a></td><td id=case-952><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スライド文字の編集</a><a href=usecases/nb3-952.md>+</a></td></tr>
-<tr><td id=case-39><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>文字と効果を編集できるSVGで書き出す</a><a href=nano-banana-3/usecases/39.md>+</a></td><td id=case-187><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flowでレイヤーを分けてSVGを抽出</a><a href=usecases/187.md>+</a></td><td id=case-224><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>生成したレイヤー付きSVGの文字を編集</a><a href=usecases/224.md>+</a></td></tr>
-<tr><td id=case-467><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276><br>Flowで画像を編集可能なレイヤーに分ける</a><a href=usecases/467.md>+</a></td><td id=case-348><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276><br>APIでレイヤー分解と編集可能SVGを検証</a><a href=usecases/348.md>+</a></td><td id=case-344><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276><br>ネイティブSVG出力と個別オブジェクトを確認</a><a href=usecases/344.md>+</a></td></tr>
-<tr><td id=case-189><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>テキストを編集できるSVGを生成</a><a href=usecases/189.md>+</a></td><td id=case-61><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>制作スタジオで半透明画像と編集可能なSVGを試す</a><a href=usecases/61.md>+</a></td><td id=case-55><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>編集可能なSVGの出力を確認</a><a href=usecases/55.md>+</a></td></tr>
+<tr><td id=case-1475 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ec3bf639.gif width=276>][g]<br>[図をSVGに変換][g]<br>[@manishkumar&#95;dev](usecases/nb3-1475.md)
+
+</td><td id=case-1538 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276>][g]<br>[SVGの名前レイヤー][g]<br>[@mydesignsio](usecases/nb3-1538.md)
+
+</td><td id=case-1255 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74d48cfa9e.gif width=276>][g]<br>[透過PNGとSVG][g]<br>[@aibiceps](usecases/nb3-1255.md)
+
+</td></tr>
+<tr><td id=case-1263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276>][g]<br>[曲面ラベルの文字編集][g]<br>[@lahirumaramba](usecases/nb3-1263.md)
+
+</td><td id=case-951>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d4ac97167.gif width=276>][g]<br>[SVGレイヤー表示][g]<br>[@ghchinoy](usecases/nb3-951.md)
+
+</td><td id=case-952>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/486e9d48af.gif width=276>][g]<br>[スライド文字の編集][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-952.md)
+
+</td></tr>
+<tr><td id=case-39>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae86b34f6a.gif width=276>][g]<br>[文字と効果を編集できるSVGで書き出す][g]<br>[@cobley&#95;ben](nano-banana-3/usecases/39.md)
+
+</td><td id=case-187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13a0146c8.gif width=276>][g]<br>[Google Flowでレイヤーを分けてSVGを抽出][g]<br>[@FlowbyGoogle](usecases/187.md)
+
+</td><td id=case-224>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948c7dbbe6.gif width=276>][g]<br>[生成したレイヤー付きSVGの文字を編集][g]<br>[@GoogleDeepMind](usecases/224.md)
+
+</td></tr>
+<tr><td id=case-467>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276>][g]<br>[Flowで画像を編集可能なレイヤーに分ける][g]<br>[@linlin454136](usecases/467.md)
+
+</td><td id=case-348>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276>][g]<br>[APIでレイヤー分解と編集可能SVGを検証][g]<br>[@deskrex](usecases/348.md)
+
+</td><td id=case-344>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276>][g]<br>[ネイティブSVG出力と個別オブジェクトを確認][g]<br>[@extrapolatorai](usecases/344.md)
+
+</td></tr>
+<tr><td id=case-189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2e8d4b327.gif width=276>][g]<br>[テキストを編集できるSVGを生成][g]<br>[@AngryTomtweets](usecases/189.md)
+
+</td><td id=case-61>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]<br>[制作スタジオで半透明画像と編集可能なSVGを試す][g]<br>[@DynamicWebPaige](usecases/61.md)
+
+</td><td id=case-55>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14badc526c.gif width=276>][g]<br>[編集可能なSVGの出力を確認][g]<br>[@ai&#95;for&#95;success](usecases/55.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="editing"></a>
@@ -768,25 +6072,279 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 部分編集と反復編集
 
 <table><tbody valign=top>
-<tr><td id=case-1484 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276><br>台所の物消し</a><a href=usecases/nb3-1484.md>+</a></td><td id=case-1485 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>サムネの文字交換</a><a href=usecases/nb3-1485.md>+</a></td><td id=case-1496 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>人物の背後を補う</a><a href=usecases/nb3-1496.md>+</a></td></tr>
-<tr><td id=case-1498><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>犬の着せ替え</a><a href=usecases/nb3-1498.md>+</a></td><td id=case-1502><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>残った誤植</a><a href=usecases/nb3-1502.md>+</a></td><td id=case-1536><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276><br>街並みをブロック化</a><a href=usecases/nb3-1536.md>+</a></td></tr>
-<tr><td id=case-1537><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276><br>ゴンドラ1台だけ黄色に</a><a href=usecases/nb3-1537.md>+</a></td><td id=case-1549><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276><br>夜の車の編集例</a><a href=usecases/nb3-1549.md>+</a></td><td id=case-1337><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276><br>古写真の一括修復</a><a href=usecases/nb3-1337.md>+</a></td></tr>
-<tr><td id=case-1373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポッドキャスト表紙の消し過ぎ</a><a href=usecases/nb3-1373.md>+</a></td><td id=case-1374><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>赤いカップを青に</a><a href=usecases/nb3-1374.md>+</a></td><td id=case-1375><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>革ジャンをコーラルに</a><a href=usecases/nb3-1375.md>+</a></td></tr>
-<tr><td id=case-1376><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>見学会チラシの部分着色</a><a href=usecases/nb3-1376.md>+</a></td><td id=case-1407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>修正4件をまとめて依頼</a><a href=usecases/nb3-1407.md>+</a></td><td id=case-1249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>対話型の再照明</a><a href=usecases/nb3-1249.md>+</a></td></tr>
-<tr><td id=case-1252><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>複数領域の参照編集</a><a href=usecases/nb3-1252.md>+</a></td><td id=case-1253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>一語で削除</a><a href=usecases/nb3-1253.md>+</a></td><td id=case-1262><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>靴とロゴの編集</a><a href=usecases/nb3-1262.md>+</a></td></tr>
-<tr><td id=case-1137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276><br>缶の小さな誤字</a><a href=usecases/nb3-1137.md>+</a></td><td id=case-1138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カップだけ色替え</a><a href=usecases/nb3-1138.md>+</a></td><td id=case-1139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276><br>猫の青いバンダナ</a><a href=usecases/nb3-1139.md>+</a></td></tr>
-<tr><td id=case-1140><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>静物の入れ替え</a><a href=usecases/nb3-1140.md>+</a></td><td id=case-1176><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276><br>看板の文字と色</a><a href=usecases/nb3-1176.md>+</a></td><td id=case-1183><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276><br>そばかすの除去</a><a href=usecases/nb3-1183.md>+</a></td></tr>
-<tr><td id=case-1025><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276><br>肖像の連続編集</a><a href=usecases/nb3-1025.md>+</a></td><td id=case-1026><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>鏡の整合性</a><a href=usecases/nb3-1026.md>+</a></td><td id=case-1027><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>日付だけ変更</a><a href=usecases/nb3-1027.md>+</a></td></tr>
-<tr><td id=case-1028><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276><br>カフェの3修正</a><a href=usecases/nb3-1028.md>+</a></td><td id=case-1029><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276><br>カニの色変更</a><a href=usecases/nb3-1029.md>+</a></td><td id=case-1030><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276><br>配置を保つ翻訳</a><a href=usecases/nb3-1030.md>+</a></td></tr>
-<tr><td id=case-1032><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276><br>8K印刷テスト</a><a href=usecases/nb3-1032.md>+</a></td><td id=case-947><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276><br>正面に変更</a><a href=usecases/nb3-947.md>+</a></td><td id=case-948><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>選択範囲の文字修正</a><a href=usecases/nb3-948.md>+</a></td></tr>
-<tr><td id=case-949><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276><br>ポーズだけ変更</a><a href=usecases/nb3-949.md>+</a></td><td id=case-950><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>提灯だけ消す</a><a href=usecases/nb3-950.md>+</a></td><td id=case-84><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google Flowで要素の位置と色を変える</a><a href=usecases/84.md>+</a></td></tr>
-<tr><td id=case-623><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Nano Banana 3でブラウザ画像エディターを作る</a><a href=usecases/623.md>+</a></td><td id=case-77><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部分編集で指定範囲外が維持されるか確認</a><a href=usecases/77.md>+</a></td><td id=case-836><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部分編集の実演</a><a href=usecases/nb3-836.md>+</a></td></tr>
-<tr><td id=case-803><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>猫の写真を7回編集</a><a href=usecases/nb3-803.md>+</a></td><td id=case-656><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>同じ4つのオブジェクトを並べ替える</a><a href=usecases/656.md>+</a></td><td id=case-578><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276><br>一部が隠れたAtariのカートリッジ扉を編集する</a><a href=usecases/578.md>+</a></td></tr>
-<tr><td id=case-504><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スペクトログラムの画素を編集して音を変える</a><a href=usecases/504.md>+</a></td><td id=case-350><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ChatGPT生成画像をNano Bananaで編集</a><a href=usecases/350.md>+</a></td><td id=case-329><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スマホでスタイル変更・範囲選択・消去を試す</a><a href=usecases/329.md>+</a></td></tr>
-<tr><td id=case-325><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276><br>Geminiで部分編集を3パターン試す</a><a href=usecases/325.md>+</a></td><td id=case-232><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Google FlowでNano Banana 3の画像編集を検証</a><a href=usecases/232.md>+</a></td><td id=case-208><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2物体の部分編集を画素差分で検証</a><a href=usecases/208.md>+</a></td></tr>
-<tr><td id=case-114><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ComfyUIでNano Banana 3の制作フローを開く</a><a href=usecases/114.md>+</a></td><td id=case-83><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276><br>エージェントで画像生成を繰り返す</a><a href=usecases/83.md>+</a></td><td id=case-79><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Intelligenceの制作フローでNano Banana 3を使う</a><a href=usecases/79.md>+</a></td></tr>
-<tr><td id=case-78><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276><br>編集後に元画像の細部が残るか確認</a><a href=usecases/78.md>+</a></td><td id=case-66><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276><br>写真の細部と背景を差し替える</a><a href=usecases/66.md>+</a></td><td id=case-65><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>20回の連続編集後にずれを確認</a><a href=usecases/65.md>+</a></td></tr>
-<tr><td id=case-63><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>50回の連続編集をNano Banana 2.1と比較</a><a href=usecases/63.md>+</a></td><td id=case-11><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276><br>3本のバナナの1本に手書き文字を入れる</a><a href=usecases/11.md>+</a></td><td></td></tr>
+<tr><td id=case-1582 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[カップの下の木目][g]<br>[@tailwind&#95;8](usecases/nb3-1582.md)
+
+</td><td id=case-1597 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[マスクで終端を編集][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1597.md)
+
+</td><td id=case-1620 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[写真2枚でアイコン作り][g]<br>[@RoiAzari](usecases/nb3-1620.md)
+
+</td></tr>
+<tr><td id=case-1635>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[人と犬は残ったが指示は未達][g]<br>[@Jackdicksonx](usecases/nb3-1635.md)
+
+</td><td id=case-1640>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[着せ替えてから動画化][g]<br>[@husky&#95;&#95;create](usecases/nb3-1640.md)
+
+</td><td id=case-1643>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[構図を保った顔の差し替え][g]<br>[@KsunnyWazowski](usecases/nb3-1643.md)
+
+</td></tr>
+<tr><td id=case-1653>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[浜辺の線画を写真に][g]<br>[@Felix&#95;sgll](usecases/nb3-1653.md)
+
+</td><td id=case-1484>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276>][g]<br>[台所の物消し][g]<br>[@sattoga](usecases/nb3-1484.md)
+
+</td><td id=case-1485>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]<br>[サムネの文字交換][g]<br>[@gucci0915](usecases/nb3-1485.md)
+
+</td></tr>
+<tr><td id=case-1496>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]<br>[人物の背後を補う][g]<br>[@vincedsb](usecases/nb3-1496.md)
+
+</td><td id=case-1498>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]<br>[犬の着せ替え][g]<br>[@husky&#95;&#95;create](usecases/nb3-1498.md)
+
+</td><td id=case-1502>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]<br>[残った誤植][g]<br>[@jbedu&#95;cg](usecases/nb3-1502.md)
+
+</td></tr>
+<tr><td id=case-1536>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276>][g]<br>[街並みをブロック化][g]<br>[@moconya](usecases/nb3-1536.md)
+
+</td><td id=case-1537>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>][g]<br>[ゴンドラ1台だけ黄色に][g]<br>[@haru&#95;ai&#95;numa](usecases/nb3-1537.md)
+
+</td><td id=case-1549>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276>][g]<br>[夜の車の編集例][g]<br>[@omnyphil](usecases/nb3-1549.md)
+
+</td></tr>
+<tr><td id=case-1337>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>][g]<br>[古写真の一括修復][g]<br>[@jpfranca-br](usecases/nb3-1337.md)
+
+</td><td id=case-1373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]<br>[ポッドキャスト表紙の消し過ぎ][g]<br>[@yigithanyaramis](usecases/nb3-1373.md)
+
+</td><td id=case-1374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]<br>[赤いカップを青に][g]<br>[@wntediluvian](usecases/nb3-1374.md)
+
+</td></tr>
+<tr><td id=case-1375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]<br>[革ジャンをコーラルに][g]<br>[@gucci0915](usecases/nb3-1375.md)
+
+</td><td id=case-1376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]<br>[見学会チラシの部分着色][g]<br>[@sattoga](usecases/nb3-1376.md)
+
+</td><td id=case-1407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]<br>[修正4件をまとめて依頼][g]<br>[@Rakutano&#95;App&#95;AI](usecases/nb3-1407.md)
+
+</td></tr>
+<tr><td id=case-1249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]<br>[対話型の再照明][g]<br>[@OhadZa](usecases/nb3-1249.md)
+
+</td><td id=case-1252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]<br>[複数領域の参照編集][g]<br>[@vectary](usecases/nb3-1252.md)
+
+</td><td id=case-1253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]<br>[一語で削除][g]<br>[@Jackdicksonx](usecases/nb3-1253.md)
+
+</td></tr>
+<tr><td id=case-1262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]<br>[靴とロゴの編集][g]<br>[@aibiceps](usecases/nb3-1262.md)
+
+</td><td id=case-1137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>][g]<br>[缶の小さな誤字][g]<br>[@Hugh96Mh](usecases/nb3-1137.md)
+
+</td><td id=case-1138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]<br>[カップだけ色替え][g]<br>[@tailwind&#95;8](usecases/nb3-1138.md)
+
+</td></tr>
+<tr><td id=case-1139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276>][g]<br>[猫の青いバンダナ][g]<br>[@aidaoboro](usecases/nb3-1139.md)
+
+</td><td id=case-1140>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]<br>[静物の入れ替え][g]<br>[@YouArtStudio](usecases/nb3-1140.md)
+
+</td><td id=case-1176>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>][g]<br>[看板の文字と色][g]<br>[@Appsclavitud](usecases/nb3-1176.md)
+
+</td></tr>
+<tr><td id=case-1183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276>][g]<br>[そばかすの除去][g]<br>[@KsunnyWazowski](usecases/nb3-1183.md)
+
+</td><td id=case-1025>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276>][g]<br>[肖像の連続編集][g]<br>[@Ethan87859640](usecases/nb3-1025.md)
+
+</td><td id=case-1026>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]<br>[鏡の整合性][g]<br>[@PixVerse&#95;JP](usecases/nb3-1026.md)
+
+</td></tr>
+<tr><td id=case-1027>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]<br>[日付だけ変更][g]<br>[@WEBMARKS2](usecases/nb3-1027.md)
+
+</td><td id=case-1028>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276>][g]<br>[カフェの3修正][g]<br>[@ulprompts](usecases/nb3-1028.md)
+
+</td><td id=case-1029>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276>][g]<br>[カニの色変更][g]<br>[@DiogoNunes9528](usecases/nb3-1029.md)
+
+</td></tr>
+<tr><td id=case-1030>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276>][g]<br>[配置を保つ翻訳][g]<br>[@Hatzhuang](usecases/nb3-1030.md)
+
+</td><td id=case-1032>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276>][g]<br>[8K印刷テスト][g]<br>[@0Narasan](usecases/nb3-1032.md)
+
+</td><td id=case-947>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>][g]<br>[正面に変更][g]<br>[@daikawan](usecases/nb3-947.md)
+
+</td></tr>
+<tr><td id=case-948>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]<br>[選択範囲の文字修正][g]<br>[@isshy&#95;ai&#95;life](usecases/nb3-948.md)
+
+</td><td id=case-949>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276>][g]<br>[ポーズだけ変更][g]<br>[@yuuu&#95;lazylife](usecases/nb3-949.md)
+
+</td><td id=case-950>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]<br>[提灯だけ消す][g]<br>[@AI&#95;bakuchi](usecases/nb3-950.md)
+
+</td></tr>
+<tr><td id=case-84>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]<br>[Google Flowで要素の位置と色を変える][g]<br>[@FlowbyGoogle](usecases/84.md)
+
+</td><td id=case-623>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]<br>[Nano Banana 3でブラウザ画像エディターを作る][g]<br>[@ai&#95;for&#95;success](usecases/623.md)
+
+</td><td id=case-77>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]<br>[部分編集で指定範囲外が維持されるか確認][g]<br>[@juliencdt](usecases/77.md)
+
+</td></tr>
+<tr><td id=case-836>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]<br>[部分編集の実演][g]<br>[@hs48games](usecases/nb3-836.md)
+
+</td><td id=case-803>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]<br>[猫の写真を7回編集][g]<br>[@EugenioFierro3](usecases/nb3-803.md)
+
+</td><td id=case-656>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]<br>[同じ4つのオブジェクトを並べ替える][g]<br>[@nicdunz](usecases/656.md)
+
+</td></tr>
+<tr><td id=case-578>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276>][g]<br>[一部が隠れたAtariのカートリッジ扉を編集する][g]<br>[@benjedwards](usecases/578.md)
+
+</td><td id=case-504>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]<br>[スペクトログラムの画素を編集して音を変える][g]<br>[@KobinFlow](usecases/504.md)
+
+</td><td id=case-350>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]<br>[ChatGPT生成画像をNano Bananaで編集][g]<br>[@tas&#95;buppan](usecases/350.md)
+
+</td></tr>
+<tr><td id=case-329>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]<br>[スマホでスタイル変更・範囲選択・消去を試す][g]<br>[@mervbrnc](usecases/329.md)
+
+</td><td id=case-325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>][g]<br>[Geminiで部分編集を3パターン試す][g]<br>[@Nianhog](usecases/325.md)
+
+</td><td id=case-232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]<br>[Google FlowでNano Banana 3の画像編集を検証][g]<br>[@amjustadam](usecases/232.md)
+
+</td></tr>
+<tr><td id=case-208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]<br>[2物体の部分編集を画素差分で検証][g]<br>[@HypedotStudio](usecases/208.md)
+
+</td><td id=case-114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[ComfyUIでNano Banana 3の制作フローを開く][g]<br>[@ComfyUI](usecases/114.md)
+
+</td><td id=case-83>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276>][g]<br>[エージェントで画像生成を繰り返す][g]<br>[@thtbee&#95;](usecases/83.md)
+
+</td></tr>
+<tr><td id=case-79>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]<br>[Intelligenceの制作フローでNano Banana 3を使う][g]<br>[@Intelligence&#95;ai](usecases/79.md)
+
+</td><td id=case-78>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276>][g]<br>[編集後に元画像の細部が残るか確認][g]<br>[@egeberkina](usecases/78.md)
+
+</td><td id=case-66>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276>][g]<br>[写真の細部と背景を差し替える][g]<br>[@guilippert&#95;v4](usecases/66.md)
+
+</td></tr>
+<tr><td id=case-65>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]<br>[20回の連続編集後にずれを確認][g]<br>[@seiiiiiiiiiiru](usecases/65.md)
+
+</td><td id=case-63>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]<br>[50回の連続編集をNano Banana 2.1と比較][g]<br>[@alecwilcock](usecases/63.md)
+
+</td><td id=case-11>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276>][g]<br>[3本のバナナの1本に手書き文字を入れる][g]<br>[@fofrAI](usecases/11.md)
+
+</td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -794,103 +6352,1254 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 ### 🧪 比較と限界
 
 <table><tbody valign=top>
-<tr><td id=case-1430 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276><br>Zouのリグ4案</a><a href=usecases/nb3-1430.md>+</a></td><td id=case-1448 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276><br>2.1と比べる39項目</a><a href=usecases/nb3-1448.md>+</a></td><td id=case-1469 width=33%><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>回転で背面を確認</a><a href=usecases/nb3-1469.md>+</a></td></tr>
-<tr><td id=case-1479><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276><br>日付と座標だけ</a><a href=usecases/nb3-1479.md>+</a></td><td id=case-1480><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276><br>漫画表紙の投票</a><a href=usecases/nb3-1480.md>+</a></td><td id=case-1482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276><br>夕日の片側光</a><a href=usecases/nb3-1482.md>+</a></td></tr>
-<tr><td id=case-1483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276><br>Museとの生成比較</a><a href=usecases/nb3-1483.md>+</a></td><td id=case-1487><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Timelyで同じ指示を比較</a><a href=usecases/nb3-1487.md>+</a></td><td id=case-1494><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>クラゲの描き分け</a><a href=usecases/nb3-1494.md>+</a></td></tr>
-<tr><td id=case-1500><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ボトルの細字</a><a href=usecases/nb3-1500.md>+</a></td><td id=case-1503><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276><br>店内ポートレート</a><a href=usecases/nb3-1503.md>+</a></td><td id=case-1506><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276><br>同じJSONで自撮り比較</a><a href=usecases/nb3-1506.md>+</a></td></tr>
-<tr><td id=case-1508><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276><br>朝食屋台の猫</a><a href=usecases/nb3-1508.md>+</a></td><td id=case-1513><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276><br>曇りレンズの比較</a><a href=usecases/nb3-1513.md>+</a></td><td id=case-1518><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276><br>古い部屋のバレエ</a><a href=usecases/nb3-1518.md>+</a></td></tr>
-<tr><td id=case-1529><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276><br>街角の自撮り比較</a><a href=usecases/nb3-1529.md>+</a></td><td id=case-1530><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276><br>鏡越しの写真比較</a><a href=usecases/nb3-1530.md>+</a></td><td id=case-1534><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276><br>フィルム感の目隠し比較</a><a href=usecases/nb3-1534.md>+</a></td></tr>
-<tr><td id=case-1539><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276><br>田舎の下校風景</a><a href=usecases/nb3-1539.md>+</a></td><td id=case-1542><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276><br>回転指示の比較</a><a href=usecases/nb3-1542.md>+</a></td><td id=case-1543><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276><br>ラーメン看板と価格</a><a href=usecases/nb3-1543.md>+</a></td></tr>
-<tr><td id=case-1545><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276><br>ニュースをマスコットに</a><a href=usecases/nb3-1545.md>+</a></td><td id=case-1547><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276><br>文字だけで鳳凰を再現</a><a href=usecases/nb3-1547.md>+</a></td><td id=case-1391><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276><br>ピックルボールのブランド比較</a><a href=usecases/nb3-1391.md>+</a></td></tr>
-<tr><td id=case-1392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276><br>4モデルの初回出力</a><a href=usecases/nb3-1392.md>+</a></td><td id=case-1393><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276><br>ニュース風刺画の比較</a><a href=usecases/nb3-1393.md>+</a></td><td id=case-1394><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276><br>5モデルのサテン衣装</a><a href=usecases/nb3-1394.md>+</a></td></tr>
-<tr><td id=case-1395><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276><br>人物画の盲検評価</a><a href=usecases/nb3-1395.md>+</a></td><td id=case-1396><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276><br>建築編集9組の比較</a><a href=usecases/nb3-1396.md>+</a></td><td id=case-1397><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276><br>群像場面の比較</a><a href=usecases/nb3-1397.md>+</a></td></tr>
-<tr><td id=case-1398><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ご飯を食べる動きの比較</a><a href=usecases/nb3-1398.md>+</a></td><td id=case-1399><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276><br>数字と余計な文言</a><a href=usecases/nb3-1399.md>+</a></td><td id=case-1400><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276><br>密集構図のポスター比較</a><a href=usecases/nb3-1400.md>+</a></td></tr>
-<tr><td id=case-1401><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276><br>図解レイアウトの比較</a><a href=usecases/nb3-1401.md>+</a></td><td id=case-1402><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276><br>初代と第3世代の比較</a><a href=usecases/nb3-1402.md>+</a></td><td id=case-1403><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276><br>ドット絵5モデル比較</a><a href=usecases/nb3-1403.md>+</a></td></tr>
-<tr><td id=case-1404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276><br>台所の構図比較</a><a href=usecases/nb3-1404.md>+</a></td><td id=case-1406><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276><br>ポスターから人物設定へ</a><a href=usecases/nb3-1406.md>+</a></td><td id=case-1275><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276><br>昔のキャラを描き直す</a><a href=usecases/nb3-1275.md>+</a></td></tr>
-<tr><td id=case-1289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276><br>5色の見本図</a><a href=usecases/nb3-1289.md>+</a></td><td id=case-1290><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276><br>写真から誕生日ポスター</a><a href=usecases/nb3-1290.md>+</a></td><td id=case-1291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ポスター比率比較</a><a href=usecases/nb3-1291.md>+</a></td></tr>
-<tr><td id=case-1292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276><br>科学者の記念像</a><a href=usecases/nb3-1292.md>+</a></td><td id=case-1293><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276><br>江戸の街の粒子感</a><a href=usecases/nb3-1293.md>+</a></td><td id=case-1294><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276><br>3モデルの写実比較</a><a href=usecases/nb3-1294.md>+</a></td></tr>
-<tr><td id=case-1295><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>カップだけを変更</a><a href=usecases/nb3-1295.md>+</a></td><td id=case-1296><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276><br>猫とクリスマス自撮り</a><a href=usecases/nb3-1296.md>+</a></td><td id=case-1297><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276><br>黄色のチャイナドレス</a><a href=usecases/nb3-1297.md>+</a></td></tr>
-<tr><td id=case-1298><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>バナナ3種比較</a><a href=usecases/nb3-1298.md>+</a></td><td id=case-1299><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276><br>ドラマのカット比較</a><a href=usecases/nb3-1299.md>+</a></td><td id=case-1300><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276><br>クッキーの油彩筆致</a><a href=usecases/nb3-1300.md>+</a></td></tr>
-<tr><td id=case-1301><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>迷路の壁抜け検証</a><a href=usecases/nb3-1301.md>+</a></td><td id=case-1302><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276><br>同じ写真で比較</a><a href=usecases/nb3-1302.md>+</a></td><td id=case-1303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276><br>マゼンタと肌の質感</a><a href=usecases/nb3-1303.md>+</a></td></tr>
-<tr><td id=case-1304><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276><br>レトロRPGとネオン酒場</a><a href=usecases/nb3-1304.md>+</a></td><td id=case-1305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276><br>酒場の乾杯</a><a href=usecases/nb3-1305.md>+</a></td><td id=case-1306><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276><br>人物照明の比較</a><a href=usecases/nb3-1306.md>+</a></td></tr>
-<tr><td id=case-1307><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276><br>シリアル広告の比較</a><a href=usecases/nb3-1307.md>+</a></td><td id=case-1162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276><br>雨夜の手書き値札</a><a href=usecases/nb3-1162.md>+</a></td><td id=case-1163><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276><br>APIを9回比較</a><a href=usecases/nb3-1163.md>+</a></td></tr>
-<tr><td id=case-1164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276><br>商品ラベルの比較</a><a href=usecases/nb3-1164.md>+</a></td><td id=case-1165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276><br>フィルムの霞み</a><a href=usecases/nb3-1165.md>+</a></td><td id=case-1166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276><br>レトロなクリスマスカード</a><a href=usecases/nb3-1166.md>+</a></td></tr>
-<tr><td id=case-1167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276><br>5モデルのフラッシュ写真</a><a href=usecases/nb3-1167.md>+</a></td><td id=case-1168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276><br>6モデルの人物写真</a><a href=usecases/nb3-1168.md>+</a></td><td id=case-1169><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276><br>猫の手の比較</a><a href=usecases/nb3-1169.md>+</a></td></tr>
-<tr><td id=case-1170><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276><br>靴底の影</a><a href=usecases/nb3-1170.md>+</a></td><td id=case-1171><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276><br>無補正の人物写真</a><a href=usecases/nb3-1171.md>+</a></td><td id=case-1172><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276><br>3種類のクリスマスニット</a><a href=usecases/nb3-1172.md>+</a></td></tr>
-<tr><td id=case-1173><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276><br>Recraftとの比較</a><a href=usecases/nb3-1173.md>+</a></td><td id=case-1174><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276><br>レイヤーファイルの検証</a><a href=usecases/nb3-1174.md>+</a></td><td id=case-1179><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>漫画とステッカーの比較</a><a href=usecases/nb3-1179.md>+</a></td></tr>
-<tr><td id=case-1181><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276><br>世代別の写実感</a><a href=usecases/nb3-1181.md>+</a></td><td id=case-1061><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Astraで再処理</a><a href=usecases/nb3-1061.md>+</a></td><td id=case-1064><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276><br>5種の街角写真</a><a href=usecases/nb3-1064.md>+</a></td></tr>
-<tr><td id=case-1066><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276><br>肌色の幅</a><a href=usecases/nb3-1066.md>+</a></td><td id=case-1067><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276><br>3回編集後の顔</a><a href=usecases/nb3-1067.md>+</a></td><td id=case-1068><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276><br>髪と布地</a><a href=usecases/nb3-1068.md>+</a></td></tr>
-<tr><td id=case-1069><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276><br>肌の接写</a><a href=usecases/nb3-1069.md>+</a></td><td id=case-1070><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276><br>二色照明の誤差</a><a href=usecases/nb3-1070.md>+</a></td><td id=case-1071><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276><br>フラッシュと飛ぶ猫</a><a href=usecases/nb3-1071.md>+</a></td></tr>
-<tr><td id=case-1072><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276><br>計器の復元</a><a href=usecases/nb3-1072.md>+</a></td><td id=case-1073><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276><br>コンビニのフラッシュ</a><a href=usecases/nb3-1073.md>+</a></td><td id=case-1074><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276><br>百年前の写真</a><a href=usecases/nb3-1074.md>+</a></td></tr>
-<tr><td id=case-1075><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276><br>ビリヤニの写真補正</a><a href=usecases/nb3-1075.md>+</a></td><td id=case-1076><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276><br>着用比較</a><a href=usecases/nb3-1076.md>+</a></td><td id=case-1077><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276><br>Ideogram比較</a><a href=usecases/nb3-1077.md>+</a></td></tr>
-<tr><td id=case-1082><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276><br>玩具の質感</a><a href=usecases/nb3-1082.md>+</a></td><td id=case-1086><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276><br>幻想衣装の比較</a><a href=usecases/nb3-1086.md>+</a></td><td id=case-1087><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276><br>芸術写真の比較</a><a href=usecases/nb3-1087.md>+</a></td></tr>
-<tr><td id=case-1094><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276><br>ポスター比較</a><a href=usecases/nb3-1094.md>+</a></td><td id=case-956><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276><br>壁を歩く構図</a><a href=usecases/nb3-956.md>+</a></td><td id=case-957><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276><br>街角写真の比較</a><a href=usecases/nb3-957.md>+</a></td></tr>
-<tr><td id=case-958><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276><br>PixAIの光の比較</a><a href=usecases/nb3-958.md>+</a></td><td id=case-959><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276><br>人物の質感検証</a><a href=usecases/nb3-959.md>+</a></td><td id=case-960><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276><br>冬の夜への変更</a><a href=usecases/nb3-960.md>+</a></td></tr>
-<tr><td id=case-961><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276><br>GPT Imageと比較</a><a href=usecases/nb3-961.md>+</a></td><td id=case-962><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276><br>レンズ描写の比較</a><a href=usecases/nb3-962.md>+</a></td><td id=case-963><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276><br>Museとの2組比較</a><a href=usecases/nb3-963.md>+</a></td></tr>
-<tr><td id=case-964><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276><br>カード構図の比較</a><a href=usecases/nb3-964.md>+</a></td><td id=case-965><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276><br>劇場階段の人物比較</a><a href=usecases/nb3-965.md>+</a></td><td id=case-825><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276><br>座標と歴史の連想</a><a href=usecases/nb3-825.md>+</a></td></tr>
-<tr><td id=case-814><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>赤い橋の塗り替え失敗</a><a href=usecases/nb3-814.md>+</a></td><td id=case-812><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>同じ指示で比較</a><a href=usecases/nb3-812.md>+</a></td><td id=case-810><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276><br>フロー図の4配置</a><a href=usecases/nb3-810.md>+</a></td></tr>
-<tr><td id=case-805><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>作画の第11版</a><a href=usecases/nb3-805.md>+</a></td><td id=case-800><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276><br>スーパーカー再描画</a><a href=usecases/nb3-800.md>+</a></td><td id=case-797><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276><br>眉の特徴を維持</a><a href=usecases/nb3-797.md>+</a></td></tr>
-<tr><td id=case-792><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276><br>スパンコール衣装比較</a><a href=usecases/nb3-792.md>+</a></td><td id=case-788><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276><br>漢字26字の確認</a><a href=usecases/nb3-788.md>+</a></td><td id=case-781><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>人物画像を10回比較</a><a href=usecases/nb3-781.md>+</a></td></tr>
-<tr><td id=case-753><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276><br>3モデルの写真比較</a><a href=usecases/nb3-753.md>+</a></td><td id=case-737><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像7項目の比較</a><a href=usecases/nb3-737.md>+</a></td><td id=case-735><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>音符入力の比較</a><a href=usecases/nb3-735.md>+</a></td></tr>
-<tr><td id=case-734><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276><br>編集外の保持</a><a href=usecases/nb3-734.md>+</a></td><td id=case-729><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276><br>旅行ポスター比較</a><a href=usecases/nb3-729.md>+</a></td><td id=case-721><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>歌詞動画の比較</a><a href=usecases/nb3-721.md>+</a></td></tr>
-<tr><td id=case-682><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276><br>照明が大きく変わっても顔の細部が揃うか試す</a><a href=usecases/682.md>+</a></td><td id=case-679><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>同じ5つのプロンプトで2つのモデルを比較する</a><a href=usecases/679.md>+</a></td><td id=case-678><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>スタジオのシーンを使った8回の連続編集を比較する</a><a href=usecases/678.md>+</a></td></tr>
-<tr><td id=case-654><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276><br>絵コンテのカット間でキャラクターの一貫性を比較する</a><a href=usecases/654.md>+</a></td><td id=case-652><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276><br>同じキャラクターのファン制作トレカを比較する</a><a href=usecases/652.md>+</a></td><td id=case-633><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276><br>画像生成が苦手とする24個の課題を検証する</a><a href=usecases/633.md>+</a></td></tr>
-<tr><td id=case-613><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276><br>反射除去が繊細なレースに与える影響を検証する</a><a href=usecases/613.md>+</a></td><td id=case-612><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3つのNano Bananaモデルをブラインドテストする</a><a href=usecases/612.md>+</a></td><td id=case-611><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276><br>同じプロンプトで4つの画像モデルを比較する</a><a href=usecases/611.md>+</a></td></tr>
-<tr><td id=case-610><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>写実性と編集性能で4つのモデルを比較する</a><a href=usecases/610.md>+</a></td><td id=case-609><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ラーメンのアニメーションで2つのモデルを比較する</a><a href=usecases/609.md>+</a></td><td id=case-608><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276><br>部分的な色変更とレイヤー分離を比較する</a><a href=usecases/608.md>+</a></td></tr>
-<tr><td id=case-607><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276><br>文字を保持したまま部分編集できるか検証する</a><a href=usecases/607.md>+</a></td><td id=case-606><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276><br>Nano Banana 3とProを2Kで比較する</a><a href=usecases/606.md>+</a></td><td id=case-605><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>実案件の制作ブリーフで画像モデルをテストする</a><a href=usecases/605.md>+</a></td></tr>
-<tr><td id=case-604><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>平面的なポスターでレイヤー抽出を比較する</a><a href=usecases/604.md>+</a></td><td id=case-577><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>3つの画像モデルの2K生成時間を測る</a><a href=usecases/577.md>+</a></td><td id=case-576><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276><br>クラウドとローカルのレイヤー抽出を比較する</a><a href=usecases/576.md>+</a></td></tr>
-<tr><td id=case-575><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276><br>ランディングページのヒーロー制作で3つのモデルを比較する</a><a href=usecases/575.md>+</a></td><td id=case-574><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276><br>中国語のデザイン課題で3つのモデルを比較する</a><a href=usecases/574.md>+</a></td><td id=case-573><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>15個の画像プロンプトで3つのモデルを比較する</a><a href=usecases/573.md>+</a></td></tr>
-<tr><td id=case-572><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>難易度の高い切り抜き12例でSAM 3と比較する</a><a href=usecases/572.md>+</a></td><td id=case-478><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>ルービックキューブと鏡像の配置を見比べる</a><a href=usecases/478.md>+</a></td><td id=case-489><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276><br>人物のアップで不自然なノイズや肌の質感を確かめる</a><a href=usecases/489.md>+</a></td></tr>
-<tr><td id=case-490><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276><br>ジャガイモを題材にした同じ6問で2モデルを試す</a><a href=usecases/490.md>+</a></td><td id=case-482><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276><br>同じプロンプトでレストランの人物写真を2モデルで作る</a><a href=usecases/482.md>+</a></td><td id=case-483><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276><br>人物写真と料理の細部を2モデルで見比べる</a><a href=usecases/483.md>+</a></td></tr>
-<tr><td id=case-458><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>「cat running」の2語で走る猫を描き比べる</a><a href=usecases/458.md>+</a></td><td id=case-456><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276><br>イタリア旅行の短い指示を2モデルで比較</a><a href=usecases/456.md>+</a></td><td id=case-452><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276><br>EC商品画像の文字消しと差し替えを比較</a><a href=usecases/452.md>+</a></td></tr>
-<tr><td id=case-447><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276><br>折りたたみスマホを使う市場の店員を写実的に描く</a><a href=usecases/447.md>+</a></td><td id=case-445><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276><br>路上市場の画像を2つのモデルで比較</a><a href=usecases/445.md>+</a></td><td id=case-443><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276><br>Nano Banana ProとNano Banana 3を比較</a><a href=usecases/443.md>+</a></td></tr>
-<tr><td id=case-440><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276><br>Grok ImagineとNano Banana 3の初回出力を比較</a><a href=usecases/440.md>+</a></td><td id=case-439><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276><br>4モデルでアオリ構図の再現を比較</a><a href=usecases/439.md>+</a></td><td id=case-434><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276><br>同じプロンプトで3つのモデルを比較</a><a href=usecases/434.md>+</a></td></tr>
-<tr><td id=case-432><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276><br>Nano Banana 3とGPTの生成結果を並べて比較</a><a href=usecases/432.md>+</a></td><td id=case-431><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276><br>記事カバー画像の参照一貫性を比較</a><a href=usecases/431.md>+</a></td><td id=case-426><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>2つの画像モデルの指示への忠実さと作風を比較</a><a href=usecases/426.md>+</a></td></tr>
-<tr><td id=case-425><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>画像7題でNano BananaとGPTを比較</a><a href=usecases/425.md>+</a></td><td id=case-415><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276><br>3モデルの屋外ファッション写真を比較</a><a href=usecases/415.md>+</a></td><td id=case-413><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276><br>Midjourney 9とNano Banana 3の映画風画像を比較</a><a href=usecases/413.md>+</a></td></tr>
-<tr><td id=case-409><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276><br>ハムサンドとコーヒーの生成画像を比較</a><a href=usecases/409.md>+</a></td><td id=case-407><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276><br>Flowの利用可否と出力制約を記録</a><a href=usecases/407.md>+</a></td><td id=case-404><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276><br>20人の配置と背景透過の限界を検証</a><a href=usecases/404.md>+</a></td></tr>
-<tr><td id=case-392><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276><br>ゲーム素材と部分編集の9種類のテスト</a><a href=usecases/392.md>+</a></td><td id=case-389><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276><br>Nano Banana 3とGPTのスナップポートレートを比較</a><a href=usecases/389.md>+</a></td><td id=case-379><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276><br>同じプロンプトでカスタムスタイルの有無を比較</a><a href=usecases/379.md>+</a></td></tr>
-<tr><td id=case-377><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276><br>同じプロンプトでタトゥー向けのモデルを選ぶ</a><a href=usecases/377.md>+</a></td><td id=case-373><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276><br>4種類の2K・3D戦車アイコンを比較</a><a href=usecases/373.md>+</a></td><td id=case-372><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276><br>鉄道物語のサムネイルを4モデルで比較</a><a href=usecases/372.md>+</a></td></tr>
-<tr><td id=case-368><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276><br>がしゃどくろの少女を4モデルで比較</a><a href=usecases/368.md>+</a></td><td id=case-357><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276><br>日本語チラシの文字・割引率編集を比較</a><a href=usecases/357.md>+</a></td><td id=case-355><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276><br>Midjourney V9とNano Banana 3を比較</a><a href=usecases/355.md>+</a></td></tr>
-<tr><td id=case-346><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276><br>部分編集を5回繰り返して色を比較</a><a href=usecases/346.md>+</a></td><td id=case-343><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276><br>訴訟の説明図をNano Banana 2と3で比較</a><a href=usecases/343.md>+</a></td><td id=case-342><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Artificial AnalysisでNano Banana 3の順位を確認</a><a href=usecases/342.md>+</a></td></tr>
-<tr><td id=case-336><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276><br>髪の透過処理とグリーンバックを比較</a><a href=usecases/336.md>+</a></td><td id=case-320><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>連続26回の編集指示でモデルを比較</a><a href=usecases/320.md>+</a></td><td id=case-317><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276><br>同じ指示で2モデルの初回人物写真を比較</a><a href=usecases/317.md>+</a></td></tr>
-<tr><td id=case-314><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276><br>GPT Image・Nano Banana・Qwenを比較</a><a href=usecases/314.md>+</a></td><td id=case-305><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276><br>Nano Banana 3とGPTを同じプロンプトで比較</a><a href=usecases/305.md>+</a></td><td id=case-303><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276><br>重なったキャラクターのレイヤー分離比較</a><a href=usecases/303.md>+</a></td></tr>
-<tr><td id=case-291><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276><br>同じ指示でリオの名所をChatGPTとNano Banana 3で比較</a><a href=usecases/291.md>+</a></td><td id=case-289><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276><br>GPT 2.5とNano Banana 3の画像比率を比較</a><a href=usecases/289.md>+</a></td><td id=case-286><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276><br>ネオンに照らされたレトロアニメ風の装甲人物画を比較</a><a href=usecases/286.md>+</a></td></tr>
-<tr><td id=case-285><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>香水のシーンで物体の差し替えとレイヤー分解を比較</a><a href=usecases/285.md>+</a></td><td id=case-276><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276><br>WanとNano Banana 3を同じ指示で比較</a><a href=usecases/276.md>+</a></td><td id=case-260><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276><br>過去のMidjourney画像を写実的な写真に変換</a><a href=usecases/260.md>+</a></td></tr>
-<tr><td id=case-258><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276><br>SunburstとNano Banana 3を同一指示で比較</a><a href=usecases/258.md>+</a></td><td id=case-256><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276><br>比較スライダーで42件のテストを確認</a><a href=usecases/256.md>+</a></td><td id=case-254><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276><br>2種類の撮影テーマで画像モデル4種を比較</a><a href=usecases/254.md>+</a></td></tr>
-<tr><td id=case-253><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276><br>GeminiとChatGPTを同じ指示で比較</a><a href=usecases/253.md>+</a></td><td id=case-249><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276><br>手のポーズ・腕時計・鏡の反射を2モデルで検証</a><a href=usecases/249.md>+</a></td><td id=case-246><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276><br>隠し単語入りステレオグラムの検証</a><a href=usecases/246.md>+</a></td></tr>
-<tr><td id=case-241><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276><br>使い慣れたプロンプトをNano Banana 3で再実行</a><a href=usecases/241.md>+</a></td><td id=case-239><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276><br>マクドナルド題材の画像を2モデルで比較</a><a href=usecases/239.md>+</a></td><td id=case-238><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276><br>Kreaの3つの画像生成ルートを比較</a><a href=usecases/238.md>+</a></td></tr>
-<tr><td id=case-236><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276><br>Nano Banana 3・2・Proを比較</a><a href=usecases/236.md>+</a></td><td id=case-233><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>実用的な画像ワークフロー5種類を比較</a><a href=usecases/233.md>+</a></td><td id=case-231><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276><br>同じプロンプトで画像モデル7種を比較</a><a href=usecases/231.md>+</a></td></tr>
-<tr><td id=case-225><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276><br>FlowでNano Bananaの3モデルを比較</a><a href=usecases/225.md>+</a></td><td id=case-219><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276><br>冬のカフェの人物写真で照明を比較</a><a href=usecases/219.md>+</a></td><td id=case-213><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>部分編集で背景がどの程度残るかを比較</a><a href=usecases/213.md>+</a></td></tr>
-<tr><td id=case-212><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276><br>LINEスタンプの制作を3モデルで比較</a><a href=usecases/212.md>+</a></td><td id=case-210><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276><br>Nano Banana 3とGPTの商品ビジュアルを比較</a><a href=usecases/210.md>+</a></td><td id=case-12><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276><br>同じ人物プロンプトで6モデルを比較</a><a href=usecases/12.md>+</a></td></tr>
-<tr><td id=case-13><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276><br>2000年前後の下校風景を生成</a><a href=usecases/13.md>+</a></td><td id=case-14><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276><br>9つの場面で2モデルを比較</a><a href=usecases/14.md>+</a></td><td id=case-15><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276><br>投稿記載の1枚あたり費用で夕暮れの人物写真を比較</a><a href=usecases/15.md>+</a></td></tr>
-<tr><td id=case-16><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276><br>ゲーム部屋の人物写真を2バージョンで比較</a><a href=usecases/16.md>+</a></td><td id=case-17><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276><br>UGC風の人物写真のリアルさを4モデルで比較</a><a href=usecases/17.md>+</a></td><td id=case-18><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276><br>Minecraft風の生成画像を拡大検証</a><a href=usecases/18.md>+</a></td></tr>
-<tr><td id=case-19><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276><br>トルココーヒー7杯の数と位置を確認</a><a href=usecases/19.md>+</a></td><td id=case-20><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276><br>同じ人物参照画像で4モデルを比較</a><a href=usecases/20.md>+</a></td><td id=case-21><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276><br>コップ2つを持って3つ目に注ぐ手を確認</a><a href=usecases/21.md>+</a></td></tr>
-<tr><td id=case-22><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276><br>時計職人の場面を21項目で比較</a><a href=usecases/22.md>+</a></td><td id=case-26><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276><br>公園のベンチで撮った日常写真を比較</a><a href=usecases/26.md>+</a></td><td id=case-27><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276><br>スケルトン腕時計のマクロ写真を比較</a><a href=usecases/27.md>+</a></td></tr>
-<tr><td id=case-28><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276><br>夜の後部座席で撮ったセルフィーを比較</a><a href=usecases/28.md>+</a></td><td id=case-29><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276><br>夜のレストランで撮った人物写真を比較</a><a href=usecases/29.md>+</a></td><td id=case-32><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276><br>屋内セルフィーの生成結果を比較</a><a href=usecases/32.md>+</a></td></tr>
-<tr><td id=case-33><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276><br>懐中時計に収めたミニチュア都市を比較</a><a href=usecases/33.md>+</a></td><td id=case-34><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276><br>同じキャラクターで1970年代風の人物写真を作る</a><a href=usecases/34.md>+</a></td><td id=case-137><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276><br>ルービックキューブの鏡像を検証</a><a href=usecases/137.md>+</a></td></tr>
-<tr><td id=case-138><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276><br>同じ迷路を2つの画像モデルで解く</a><a href=usecases/138.md>+</a></td><td id=case-139><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276><br>2つの画像モデルで人物写真の細部を比較</a><a href=usecases/139.md>+</a></td><td id=case-141><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>連続編集をGPT Image Sunburstと比較</a><a href=usecases/141.md>+</a></td></tr>
-<tr><td id=case-143><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276><br>SDXL参照画像で画風の維持を検証</a><a href=usecases/143.md>+</a></td><td id=case-144><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276><br>同じ設定画と指示を2モデルに渡す</a><a href=usecases/144.md>+</a></td><td id=case-145><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276><br>Nano Bananaの2バージョンとGrokを比較</a><a href=usecases/145.md>+</a></td></tr>
-<tr><td id=case-146><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276><br>Nano Banana 2 Lite・2.1・3で同じイラストを比較</a><a href=usecases/146.md>+</a></td><td id=case-147><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276><br>Nano Bananaの3バージョンで画風の再現度を比較</a><a href=usecases/147.md>+</a></td><td id=case-148><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276><br>初代と第3世代で同じプロンプトを使う</a><a href=usecases/148.md>+</a></td></tr>
-<tr><td id=case-150><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276><br>5つの難しいプロンプトで画像モデルを比較</a><a href=usecases/150.md>+</a></td><td id=case-151><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276><br>4K・高推論設定で2つの画像モデルを比較</a><a href=usecases/151.md>+</a></td><td id=case-152><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>100プロンプトでの画像モデル比較を見る</a><a href=usecases/152.md>+</a></td></tr>
-<tr><td id=case-154><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276><br>2つの画像モデルで同じプロンプトを試す</a><a href=usecases/154.md>+</a></td><td id=case-155><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276><br>写実的な出力と部分編集を比較</a><a href=usecases/155.md>+</a></td><td id=case-156><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276><br>バージョン間で見た目の質感を比較</a><a href=usecases/156.md>+</a></td></tr>
-<tr><td id=case-157><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276><br>同じプロンプトから生成した2枚を見比べる</a><a href=usecases/157.md>+</a></td><td id=case-158><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276><br>同じプロンプトの視覚的な解釈を比較</a><a href=usecases/158.md>+</a></td><td id=case-159><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276><br>動物細胞のラベルと空間推論を検証</a><a href=usecases/159.md>+</a></td></tr>
-<tr><td id=case-160><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276><br>写実性と色かぶりを比較</a><a href=usecases/160.md>+</a></td><td id=case-161><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276><br>2モデルの写真のようなリアルさを比較</a><a href=usecases/161.md>+</a></td><td id=case-162><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>イスタンブールの場面で数え上げとトルコ語表記を検証</a><a href=usecases/162.md>+</a></td></tr>
-<tr><td id=case-164><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276><br>写実表現の好みを比較</a><a href=usecases/164.md>+</a></td><td id=case-165><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276><br>新しい出力と旧バージョン2.1の画像を並べる</a><a href=usecases/165.md>+</a></td><td id=case-166><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276><br>1つのプロンプトで画風の選択を比較</a><a href=usecases/166.md>+</a></td></tr>
-<tr><td id=case-167><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276><br>作者のラベル付きで2つの4K出力を比較</a><a href=usecases/167.md>+</a></td><td id=case-168><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276><br>8Kに拡大した画像をGPT Image Sunburstと比較</a><a href=usecases/168.md>+</a></td><td id=case-798><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276><br>Geminiの4スタイル</a><a href=usecases/nb3-798.md>+</a></td></tr>
-<tr><td id=case-648><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>フリップ式時計のデザインで保存済みスタイルを試す</a><a href=usecases/648.md>+</a></td><td id=case-486><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276><br>先行試用でさまざまな題材の画像を生成する</a><a href=usecases/486.md>+</a></td><td id=case-455><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276><br>自由な1文指示からバナナパフェを生成</a><a href=usecases/455.md>+</a></td></tr>
-<tr><td id=case-446><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276><br>1つの指示でランダム画像をまとめて作る</a><a href=usecases/446.md>+</a></td><td id=case-444><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276><br>キャベツ畑の自然なばらつきを描く</a><a href=usecases/444.md>+</a></td><td id=case-292><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>編集できる一枚のキャンバスに6つのシーンを作る</a><a href=usecases/292.md>+</a></td></tr>
-<tr><td id=case-180><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276><br>生成したウェブデザインへの批評</a><a href=usecases/180.md>+</a></td><td id=case-132><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276><br>3種類のスタイルでサンプルを生成</a><a href=usecases/132.md>+</a></td><td id=case-131><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276><br>Magnificで作成した8Kサンプルを確認</a><a href=usecases/131.md>+</a></td></tr>
-<tr><td id=case-86><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276><br>日本語の文字・イラスト・参照スタイルを試す</a><a href=usecases/86.md>+</a></td><td id=case-85><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>マスク・レイヤー・SVG・アップスケールを試す</a><a href=usecases/85.md>+</a></td><td id=case-82><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>公式資料に沿って作成・編集・書き出しを確認</a><a href=usecases/82.md>+</a></td></tr>
-<tr><td id=case-76><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>日常的な画像生成の題材を試す</a><a href=usecases/76.md>+</a></td><td id=case-36><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276><br>写実表現・スタイル変更・ユーモアを試す</a><a href=usecases/36.md>+</a></td><td id=case-24><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276></a><br><a href=https://evolink.ai/nano-banana-3-prompts>Picsartの鍛冶場デモを5つのプロンプトで追う</a><a href=usecases/24.md>+</a></td></tr>
-<tr><td id=case-10><a href=https://evolink.ai/nano-banana-3-prompts><img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276><br>金融アナリストの画面を再現</a><a href=usecases/10.md>+</a></td><td></td><td></td></tr>
+<tr><td id=case-1589 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[ネオンの反射を3倍で][g]<br>[@biznissmon](usecases/nb3-1589.md)
+
+</td><td id=case-1593 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[フラッシュと空飛ぶ猫][g]<br>[@Hyunsuk](usecases/nb3-1593.md)
+
+</td><td id=case-1606 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[同じ初期画像でFlowとMuse][g]<br>[@KeoKeoZ](usecases/nb3-1606.md)
+
+</td></tr>
+<tr><td id=case-1609>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[アニメ絵柄3種][g]<br>[@iwashima202508](usecases/nb3-1609.md)
+
+</td><td id=case-1615>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[腰の傾きテスト][g]<br>[@mentuur&#95;x](usecases/nb3-1615.md)
+
+</td><td id=case-1617>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[足指の描き分け][g]<br>[@Katze&#95;lover](usecases/nb3-1617.md)
+
+</td></tr>
+<tr><td id=case-1622>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[二世代のクレイトス][g]<br>[@KentVigilante](usecases/nb3-1622.md)
+
+</td><td id=case-1625>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[ジムの照明比較][g]<br>[@CandyTravelight](usecases/nb3-1625.md)
+
+</td><td id=case-1628>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[スカイラインのグリル改造][g]<br>[@fratoko](usecases/nb3-1628.md)
+
+</td></tr>
+<tr><td id=case-1629>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[シバイヌ山伏とネコ巫女][g]<br>[@okagedog7](usecases/nb3-1629.md)
+
+</td><td id=case-1636>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[アイロンビーズの図案][g]<br>[@Waver22Happy](usecases/nb3-1636.md)
+
+</td><td id=case-1637>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[指輪の反射][g]<br>[@Sprcube](usecases/nb3-1637.md)
+
+</td></tr>
+<tr><td id=case-1639>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[スーツの正面ポーズ][g]<br>[@asheem01](usecases/nb3-1639.md)
+
+</td><td id=case-1646>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[スマホポートレート4種][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1646.md)
+
+</td><td id=case-1658>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[宮殿の踊り子][g]<br>[@punkhuri1](usecases/nb3-1658.md)
+
+</td></tr>
+<tr><td id=case-1659>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[雪のクリスマス通り][g]<br>[@punkhuri1](usecases/nb3-1659.md)
+
+</td><td id=case-1660>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[深い影の肖像][g]<br>[@punkhuri1](usecases/nb3-1660.md)
+
+</td><td id=case-1661>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[薄暮の屋上][g]<br>[@punkhuri1](usecases/nb3-1661.md)
+
+</td></tr>
+<tr><td id=case-1662>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[日差しと白い寝具][g]<br>[@punkhuri1](usecases/nb3-1662.md)
+
+</td><td id=case-1663>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[ろうそくとツリー][g]<br>[@punkhuri1](usecases/nb3-1663.md)
+
+</td><td id=case-1664>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[別荘の石壁][g]<br>[@punkhuri1](usecases/nb3-1664.md)
+
+</td></tr>
+<tr><td id=case-1430>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Zouのリグ4案][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
+
+</td><td id=case-1448>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[2.1と比べる39項目][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
+
+</td><td id=case-1469>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[回転で背面を確認][g]<br>[@Dain0x](usecases/nb3-1469.md)
+
+</td></tr>
+<tr><td id=case-1479>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[日付と座標だけ][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
+
+</td><td id=case-1480>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[漫画表紙の投票][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
+
+</td><td id=case-1482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[夕日の片側光][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
+
+</td></tr>
+<tr><td id=case-1483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Museとの生成比較][g]<br>[@ImageGardener](usecases/nb3-1483.md)
+
+</td><td id=case-1487>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[Timelyで同じ指示を比較][g]<br>[@reallygood83](usecases/nb3-1487.md)
+
+</td><td id=case-1494>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[クラゲの描き分け][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
+
+</td></tr>
+<tr><td id=case-1500>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[ボトルの細字][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
+
+</td><td id=case-1503>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[店内ポートレート][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
+
+</td><td id=case-1506>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[同じJSONで自撮り比較][g]<br>[@chrisonss](usecases/nb3-1506.md)
+
+</td></tr>
+<tr><td id=case-1508>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[朝食屋台の猫][g]<br>[@zzyran123](usecases/nb3-1508.md)
+
+</td><td id=case-1513>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[曇りレンズの比較][g]<br>[@asheem01](usecases/nb3-1513.md)
+
+</td><td id=case-1518>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[古い部屋のバレエ][g]<br>[@asheem01](usecases/nb3-1518.md)
+
+</td></tr>
+<tr><td id=case-1529>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[街角の自撮り比較][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
+
+</td><td id=case-1530>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[鏡越しの写真比較][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
+
+</td><td id=case-1534>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[フィルム感の目隠し比較][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
+
+</td></tr>
+<tr><td id=case-1539>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[田舎の下校風景][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
+
+</td><td id=case-1542>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[回転指示の比較][g]<br>[@AetherWu](usecases/nb3-1542.md)
+
+</td><td id=case-1543>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[ラーメン看板と価格][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
+
+</td></tr>
+<tr><td id=case-1545>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[ニュースをマスコットに][g]<br>[@Gdgtify](usecases/nb3-1545.md)
+
+</td><td id=case-1547>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[文字だけで鳳凰を再現][g]<br>[@chinagt1](usecases/nb3-1547.md)
+
+</td><td id=case-1391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[ピックルボールのブランド比較][g]<br>[@avebuilds](usecases/nb3-1391.md)
+
+</td></tr>
+<tr><td id=case-1392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[4モデルの初回出力][g]<br>[@gazspam55](usecases/nb3-1392.md)
+
+</td><td id=case-1393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[ニュース風刺画の比較][g]<br>[@Gdgtify](usecases/nb3-1393.md)
+
+</td><td id=case-1394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[5モデルのサテン衣装][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
+
+</td></tr>
+<tr><td id=case-1395>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[人物画の盲検評価][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
+
+</td><td id=case-1396>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[建築編集9組の比較][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
+
+</td><td id=case-1397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[群像場面の比較][g]<br>[@sushantbnz](usecases/nb3-1397.md)
+
+</td></tr>
+<tr><td id=case-1398>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[ご飯を食べる動きの比較][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
+
+</td><td id=case-1399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[数字と余計な文言][g]<br>[@pensercorp](usecases/nb3-1399.md)
+
+</td><td id=case-1400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[密集構図のポスター比較][g]<br>[@jasonyiji](usecases/nb3-1400.md)
+
+</td></tr>
+<tr><td id=case-1401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[図解レイアウトの比較][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
+
+</td><td id=case-1402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[初代と第3世代の比較][g]<br>[@corre1310](usecases/nb3-1402.md)
+
+</td><td id=case-1403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[ドット絵5モデル比較][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
+
+</td></tr>
+<tr><td id=case-1404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[台所の構図比較][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
+
+</td><td id=case-1406>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[ポスターから人物設定へ][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
+
+</td><td id=case-1275>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[昔のキャラを描き直す][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
+
+</td></tr>
+<tr><td id=case-1289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[5色の見本図][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
+
+</td><td id=case-1290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[写真から誕生日ポスター][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
+
+</td><td id=case-1291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[ポスター比率比較][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
+
+</td></tr>
+<tr><td id=case-1292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[科学者の記念像][g]<br>[@Gdgtify](usecases/nb3-1292.md)
+
+</td><td id=case-1293>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[江戸の街の粒子感][g]<br>[@deweytn](usecases/nb3-1293.md)
+
+</td><td id=case-1294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[3モデルの写実比較][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
+
+</td></tr>
+<tr><td id=case-1295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[カップだけを変更][g]<br>[@aibiceps](usecases/nb3-1295.md)
+
+</td><td id=case-1296>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[猫とクリスマス自撮り][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
+
+</td><td id=case-1297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[黄色のチャイナドレス][g]<br>[@tealdog2](usecases/nb3-1297.md)
+
+</td></tr>
+<tr><td id=case-1298>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[バナナ3種比較][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
+
+</td><td id=case-1299>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[ドラマのカット比較][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
+
+</td><td id=case-1300>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[クッキーの油彩筆致][g]<br>[@blueemi99](usecases/nb3-1300.md)
+
+</td></tr>
+<tr><td id=case-1301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[迷路の壁抜け検証][g]<br>[@rutinelabo](usecases/nb3-1301.md)
+
+</td><td id=case-1302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[同じ写真で比較][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
+
+</td><td id=case-1303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[マゼンタと肌の質感][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
+
+</td></tr>
+<tr><td id=case-1304>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[レトロRPGとネオン酒場][g]<br>[@WuBistro2](usecases/nb3-1304.md)
+
+</td><td id=case-1305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[酒場の乾杯][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
+
+</td><td id=case-1306>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[人物照明の比較][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
+
+</td></tr>
+<tr><td id=case-1307>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[シリアル広告の比較][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
+
+</td><td id=case-1162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[雨夜の手書き値札][g]<br>[@huemix777](usecases/nb3-1162.md)
+
+</td><td id=case-1163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[APIを9回比較][g]<br>[@eric2000ai](usecases/nb3-1163.md)
+
+</td></tr>
+<tr><td id=case-1164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[商品ラベルの比較][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
+
+</td><td id=case-1165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[フィルムの霞み][g]<br>[@Juntaohello](usecases/nb3-1165.md)
+
+</td><td id=case-1166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[レトロなクリスマスカード][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
+
+</td></tr>
+<tr><td id=case-1167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[5モデルのフラッシュ写真][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
+
+</td><td id=case-1168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[6モデルの人物写真][g]<br>[@franknolanX](usecases/nb3-1168.md)
+
+</td><td id=case-1169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[猫の手の比較][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
+
+</td></tr>
+<tr><td id=case-1170>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[靴底の影][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
+
+</td><td id=case-1171>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[無補正の人物写真][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
+
+</td><td id=case-1172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[3種類のクリスマスニット][g]<br>[@BandProtocol](usecases/nb3-1172.md)
+
+</td></tr>
+<tr><td id=case-1173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Recraftとの比較][g]<br>[@recraftai](usecases/nb3-1173.md)
+
+</td><td id=case-1174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[レイヤーファイルの検証][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
+
+</td><td id=case-1179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[漫画とステッカーの比較][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
+
+</td></tr>
+<tr><td id=case-1181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[世代別の写実感][g]<br>[@Njasi3](usecases/nb3-1181.md)
+
+</td><td id=case-1061>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[Astraで再処理][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
+
+</td><td id=case-1064>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[5種の街角写真][g]<br>[@claire44](usecases/nb3-1064.md)
+
+</td></tr>
+<tr><td id=case-1066>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[肌色の幅][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
+
+</td><td id=case-1067>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[3回編集後の顔][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
+
+</td><td id=case-1068>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[髪と布地][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
+
+</td></tr>
+<tr><td id=case-1069>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[肌の接写][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
+
+</td><td id=case-1070>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[二色照明の誤差][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
+
+</td><td id=case-1071>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[フラッシュと飛ぶ猫][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
+
+</td></tr>
+<tr><td id=case-1072>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[計器の復元][g]<br>[@hamachamps](usecases/nb3-1072.md)
+
+</td><td id=case-1073>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[コンビニのフラッシュ][g]<br>[@aCRRAV](usecases/nb3-1073.md)
+
+</td><td id=case-1074>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[百年前の写真][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
+
+</td></tr>
+<tr><td id=case-1075>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[ビリヤニの写真補正][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
+
+</td><td id=case-1076>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[着用比較][g]<br>[@chinagt1](usecases/nb3-1076.md)
+
+</td><td id=case-1077>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Ideogram比較][g]<br>[@debugsenpai](usecases/nb3-1077.md)
+
+</td></tr>
+<tr><td id=case-1082>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[玩具の質感][g]<br>[@doodlestein](usecases/nb3-1082.md)
+
+</td><td id=case-1086>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[幻想衣装の比較][g]<br>[@punkhuri1](usecases/nb3-1086.md)
+
+</td><td id=case-1087>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[芸術写真の比較][g]<br>[@punkhuri1](usecases/nb3-1087.md)
+
+</td></tr>
+<tr><td id=case-1094>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[ポスター比較][g]<br>[@KinoviAI](usecases/nb3-1094.md)
+
+</td><td id=case-956>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[壁を歩く構図][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
+
+</td><td id=case-957>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[街角写真の比較][g]<br>[@harboriis](usecases/nb3-957.md)
+
+</td></tr>
+<tr><td id=case-958>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[PixAIの光の比較][g]<br>[@Chillcy363725](usecases/nb3-958.md)
+
+</td><td id=case-959>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[人物の質感検証][g]<br>[@yang3izc](usecases/nb3-959.md)
+
+</td><td id=case-960>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[冬の夜への変更][g]<br>[@24recommend](usecases/nb3-960.md)
+
+</td></tr>
+<tr><td id=case-961>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[GPT Imageと比較][g]<br>[@pyzoman1](usecases/nb3-961.md)
+
+</td><td id=case-962>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[レンズ描写の比較][g]<br>[@deweytn](usecases/nb3-962.md)
+
+</td><td id=case-963>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Museとの2組比較][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
+
+</td></tr>
+<tr><td id=case-964>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[カード構図の比較][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
+
+</td><td id=case-965>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[劇場階段の人物比較][g]<br>[@nansolooo](usecases/nb3-965.md)
+
+</td><td id=case-825>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[座標と歴史の連想][g]<br>[@albertocardenas](usecases/nb3-825.md)
+
+</td></tr>
+<tr><td id=case-814>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[赤い橋の塗り替え失敗][g]<br>[@RayFernando1337](usecases/nb3-814.md)
+
+</td><td id=case-812>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[同じ指示で比較][g]<br>[@linusscales](usecases/nb3-812.md)
+
+</td><td id=case-810>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[フロー図の4配置][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
+
+</td></tr>
+<tr><td id=case-805>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[作画の第11版][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
+
+</td><td id=case-800>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[スーパーカー再描画][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
+
+</td><td id=case-797>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[眉の特徴を維持][g]<br>[@kimmonismus](usecases/nb3-797.md)
+
+</td></tr>
+<tr><td id=case-792>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[スパンコール衣装比較][g]<br>[@asheem01](usecases/nb3-792.md)
+
+</td><td id=case-788>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[漢字26字の確認][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
+
+</td><td id=case-781>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[人物画像を10回比較][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
+
+</td></tr>
+<tr><td id=case-753>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[3モデルの写真比較][g]<br>[@MrDasCreates](usecases/nb3-753.md)
+
+</td><td id=case-737>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[画像7項目の比較][g]<br>[@aibiceps](usecases/nb3-737.md)
+
+</td><td id=case-735>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[音符入力の比較][g]<br>[@itsurboyevan](usecases/nb3-735.md)
+
+</td></tr>
+<tr><td id=case-734>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[編集外の保持][g]<br>[@MayorKingAI](usecases/nb3-734.md)
+
+</td><td id=case-729>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[旅行ポスター比較][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
+
+</td><td id=case-721>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[歌詞動画の比較][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
+
+</td></tr>
+<tr><td id=case-682>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[照明が大きく変わっても顔の細部が揃うか試す][g]<br>[@Dlife2026](usecases/682.md)
+
+</td><td id=case-679>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[同じ5つのプロンプトで2つのモデルを比較する][g]<br>[@chatx&#95;ai](usecases/679.md)
+
+</td><td id=case-678>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[スタジオのシーンを使った8回の連続編集を比較する][g]<br>[@HBCoop&#95;](usecases/678.md)
+
+</td></tr>
+<tr><td id=case-654>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[絵コンテのカット間でキャラクターの一貫性を比較する][g]<br>[@keitaro&#95;aigc](usecases/654.md)
+
+</td><td id=case-652>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[同じキャラクターのファン制作トレカを比較する][g]<br>[@PochikoAIWorks](usecases/652.md)
+
+</td><td id=case-633>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[画像生成が苦手とする24個の課題を検証する][g]<br>[@padawanjoy](usecases/633.md)
+
+</td></tr>
+<tr><td id=case-613>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[反射除去が繊細なレースに与える影響を検証する][g]<br>[@tankaru](usecases/613.md)
+
+</td><td id=case-612>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[3つのNano Bananaモデルをブラインドテストする][g]<br>[@JonMacBiz](usecases/612.md)
+
+</td><td id=case-611>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[同じプロンプトで4つの画像モデルを比較する][g]<br>[@architectburak](usecases/611.md)
+
+</td></tr>
+<tr><td id=case-610>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[写実性と編集性能で4つのモデルを比較する][g]<br>[@genel&#95;ai](usecases/610.md)
+
+</td><td id=case-609>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[ラーメンのアニメーションで2つのモデルを比較する][g]<br>[@HitPawJapan](usecases/609.md)
+
+</td><td id=case-608>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[部分的な色変更とレイヤー分離を比較する][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
+
+</td></tr>
+<tr><td id=case-607>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[文字を保持したまま部分編集できるか検証する][g]<br>[@tetumemo](usecases/607.md)
+
+</td><td id=case-606>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Nano Banana 3とProを2Kで比較する][g]<br>[@kreavo&#95;ai](usecases/606.md)
+
+</td><td id=case-605>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[実案件の制作ブリーフで画像モデルをテストする][g]<br>[@vanchYe](usecases/605.md)
+
+</td></tr>
+<tr><td id=case-604>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[平面的なポスターでレイヤー抽出を比較する][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
+
+</td><td id=case-577>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[3つの画像モデルの2K生成時間を測る][g]<br>[@PixelDojoAI](usecases/577.md)
+
+</td><td id=case-576>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[クラウドとローカルのレイヤー抽出を比較する][g]<br>[@kawasaki&#95;aic](usecases/576.md)
+
+</td></tr>
+<tr><td id=case-575>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[ランディングページのヒーロー制作で3つのモデルを比較する][g]<br>[@MengTo](usecases/575.md)
+
+</td><td id=case-574>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[中国語のデザイン課題で3つのモデルを比較する][g]<br>[@lionman888888](usecases/574.md)
+
+</td><td id=case-573>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[15個の画像プロンプトで3つのモデルを比較する][g]<br>[@alin&#95;zone](usecases/573.md)
+
+</td></tr>
+<tr><td id=case-572>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[難易度の高い切り抜き12例でSAM 3と比較する][g]<br>[@LearnOpenCV](usecases/572.md)
+
+</td><td id=case-478>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[ルービックキューブと鏡像の配置を見比べる][g]<br>[@TimJayas](usecases/478.md)
+
+</td><td id=case-489>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[人物のアップで不自然なノイズや肌の質感を確かめる][g]<br>[@levelsio](usecases/489.md)
+
+</td></tr>
+<tr><td id=case-490>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[ジャガイモを題材にした同じ6問で2モデルを試す][g]<br>[@argofowl](usecases/490.md)
+
+</td><td id=case-482>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[同じプロンプトでレストランの人物写真を2モデルで作る][g]<br>[@maxxmalist](usecases/482.md)
+
+</td><td id=case-483>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[人物写真と料理の細部を2モデルで見比べる][g]<br>[@bidyut&#95;io](usecases/483.md)
+
+</td></tr>
+<tr><td id=case-458>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[「cat running」の2語で走る猫を描き比べる][g]<br>[@R2Cdev&#95;](usecases/458.md)
+
+</td><td id=case-456>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[イタリア旅行の短い指示を2モデルで比較][g]<br>[@gabugabu127](usecases/456.md)
+
+</td><td id=case-452>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[EC商品画像の文字消しと差し替えを比較][g]<br>[@Peter05704721](usecases/452.md)
+
+</td></tr>
+<tr><td id=case-447>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[折りたたみスマホを使う市場の店員を写実的に描く][g]<br>[@Kom&#95;ccc](usecases/447.md)
+
+</td><td id=case-445>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[路上市場の画像を2つのモデルで比較][g]<br>[@Wangsj111924](usecases/445.md)
+
+</td><td id=case-443>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Nano Banana ProとNano Banana 3を比較][g]<br>[@AHSEUVOU15](usecases/443.md)
+
+</td></tr>
+<tr><td id=case-440>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Grok ImagineとNano Banana 3の初回出力を比較][g]<br>[@brianisupercool](usecases/440.md)
+
+</td><td id=case-439>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[4モデルでアオリ構図の再現を比較][g]<br>[@PICARIN3739](usecases/439.md)
+
+</td><td id=case-434>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[同じプロンプトで3つのモデルを比較][g]<br>[@BeyondVector](usecases/434.md)
+
+</td></tr>
+<tr><td id=case-432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Nano Banana 3とGPTの生成結果を並べて比較][g]<br>[@aronhouyu](usecases/432.md)
+
+</td><td id=case-431>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[記事カバー画像の参照一貫性を比較][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
+
+</td><td id=case-426>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[2つの画像モデルの指示への忠実さと作風を比較][g]<br>[@Gal&#95;Zajc](usecases/426.md)
+
+</td></tr>
+<tr><td id=case-425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[画像7題でNano BananaとGPTを比較][g]<br>[@masahirochaen](usecases/425.md)
+
+</td><td id=case-415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[3モデルの屋外ファッション写真を比較][g]<br>[@wheelchair&#95;jap](usecases/415.md)
+
+</td><td id=case-413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Midjourney 9とNano Banana 3の映画風画像を比較][g]<br>[@trbdrk](usecases/413.md)
+
+</td></tr>
+<tr><td id=case-409>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[ハムサンドとコーヒーの生成画像を比較][g]<br>[@n7wb1l](usecases/409.md)
+
+</td><td id=case-407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Flowの利用可否と出力制約を記録][g]<br>[@yabaishimarisu](usecases/407.md)
+
+</td><td id=case-404>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[20人の配置と背景透過の限界を検証][g]<br>[@tatsumoto2222](usecases/404.md)
+
+</td></tr>
+<tr><td id=case-392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[ゲーム素材と部分編集の9種類のテスト][g]<br>[@qianshuixia2026](usecases/392.md)
+
+</td><td id=case-389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Nano Banana 3とGPTのスナップポートレートを比較][g]<br>[@AdventureGenAI](usecases/389.md)
+
+</td><td id=case-379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[同じプロンプトでカスタムスタイルの有無を比較][g]<br>[@ImageGardener](usecases/379.md)
+
+</td></tr>
+<tr><td id=case-377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[同じプロンプトでタトゥー向けのモデルを選ぶ][g]<br>[@cesswhite&#95;](usecases/377.md)
+
+</td><td id=case-373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[4種類の2K・3D戦車アイコンを比較][g]<br>[@ahmetmertugrul](usecases/373.md)
+
+</td><td id=case-372>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[鉄道物語のサムネイルを4モデルで比較][g]<br>[@AutoIntelliMode](usecases/372.md)
+
+</td></tr>
+<tr><td id=case-368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[がしゃどくろの少女を4モデルで比較][g]<br>[@hone&#95;sns](usecases/368.md)
+
+</td><td id=case-357>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[日本語チラシの文字・割引率編集を比較][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
+
+</td><td id=case-355>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Midjourney V9とNano Banana 3を比較][g]<br>[@ItsCuthulhu](usecases/355.md)
+
+</td></tr>
+<tr><td id=case-346>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[部分編集を5回繰り返して色を比較][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
+
+</td><td id=case-343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[訴訟の説明図をNano Banana 2と3で比較][g]<br>[@pdavisjones](usecases/343.md)
+
+</td><td id=case-342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Artificial AnalysisでNano Banana 3の順位を確認][g]<br>[@ArtificialAnlys](usecases/342.md)
+
+</td></tr>
+<tr><td id=case-336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[髪の透過処理とグリーンバックを比較][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
+
+</td><td id=case-320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[連続26回の編集指示でモデルを比較][g]<br>[@altryne](usecases/320.md)
+
+</td><td id=case-317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[同じ指示で2モデルの初回人物写真を比較][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
+
+</td></tr>
+<tr><td id=case-314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[GPT Image・Nano Banana・Qwenを比較][g]<br>[@Earth&#95;1729](usecases/314.md)
+
+</td><td id=case-305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Nano Banana 3とGPTを同じプロンプトで比較][g]<br>[@hijustsilvia](usecases/305.md)
+
+</td><td id=case-303>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[重なったキャラクターのレイヤー分離比較][g]<br>[@xhannimx](usecases/303.md)
+
+</td></tr>
+<tr><td id=case-291>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[同じ指示でリオの名所をChatGPTとNano Banana 3で比較][g]<br>[@kairogen&#95;ai](usecases/291.md)
+
+</td><td id=case-289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[GPT 2.5とNano Banana 3の画像比率を比較][g]<br>[@guidolac](usecases/289.md)
+
+</td><td id=case-286>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[ネオンに照らされたレトロアニメ風の装甲人物画を比較][g]<br>[@jeff&#95;brito](usecases/286.md)
+
+</td></tr>
+<tr><td id=case-285>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[香水のシーンで物体の差し替えとレイヤー分解を比較][g]<br>[@Whiskyxmph](usecases/285.md)
+
+</td><td id=case-276>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[WanとNano Banana 3を同じ指示で比較][g]<br>[@BigAbdulWeb3](usecases/276.md)
+
+</td><td id=case-260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[過去のMidjourney画像を写実的な写真に変換][g]<br>[@wartech&#95;ari](usecases/260.md)
+
+</td></tr>
+<tr><td id=case-258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[SunburstとNano Banana 3を同一指示で比較][g]<br>[@cryptowithORO](usecases/258.md)
+
+</td><td id=case-256>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[比較スライダーで42件のテストを確認][g]<br>[@&#95;halshin](usecases/256.md)
+
+</td><td id=case-254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[2種類の撮影テーマで画像モデル4種を比較][g]<br>[@kalamimi27](usecases/254.md)
+
+</td></tr>
+<tr><td id=case-253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[GeminiとChatGPTを同じ指示で比較][g]<br>[@redataoualdzn](usecases/253.md)
+
+</td><td id=case-249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[手のポーズ・腕時計・鏡の反射を2モデルで検証][g]<br>[@Solivagant7777](usecases/249.md)
+
+</td><td id=case-246>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[隠し単語入りステレオグラムの検証][g]<br>[@UFO2002616](usecases/246.md)
+
+</td></tr>
+<tr><td id=case-241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[使い慣れたプロンプトをNano Banana 3で再実行][g]<br>[@alicehan&#95;ai](usecases/241.md)
+
+</td><td id=case-239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[マクドナルド題材の画像を2モデルで比較][g]<br>[@ciaoalfi](usecases/239.md)
+
+</td><td id=case-238>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Kreaの3つの画像生成ルートを比較][g]<br>[@WolfRiccardo](usecases/238.md)
+
+</td></tr>
+<tr><td id=case-236>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Nano Banana 3・2・Proを比較][g]<br>[@heybrettbell](usecases/236.md)
+
+</td><td id=case-233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[実用的な画像ワークフロー5種類を比較][g]<br>[@figmaweave](usecases/233.md)
+
+</td><td id=case-231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[同じプロンプトで画像モデル7種を比較][g]<br>[@TheOatmilkFan](usecases/231.md)
+
+</td></tr>
+<tr><td id=case-225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[FlowでNano Bananaの3モデルを比較][g]<br>[@sion41754400](usecases/225.md)
+
+</td><td id=case-219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[冬のカフェの人物写真で照明を比較][g]<br>[@liyue&#95;ai](usecases/219.md)
+
+</td><td id=case-213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[部分編集で背景がどの程度残るかを比較][g]<br>[@softreviewed](usecases/213.md)
+
+</td></tr>
+<tr><td id=case-212>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[LINEスタンプの制作を3モデルで比較][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
+
+</td><td id=case-210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Nano Banana 3とGPTの商品ビジュアルを比較][g]<br>[@rrmdp](usecases/210.md)
+
+</td><td id=case-12>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[同じ人物プロンプトで6モデルを比較][g]<br>[@xulijian1994](usecases/12.md)
+
+</td></tr>
+<tr><td id=case-13>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[2000年前後の下校風景を生成][g]<br>[@wanxubo](usecases/13.md)
+
+</td><td id=case-14>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[9つの場面で2モデルを比較][g]<br>[@ZondarkAI](usecases/14.md)
+
+</td><td id=case-15>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[投稿記載の1枚あたり費用で夕暮れの人物写真を比較][g]<br>[@simonecanciello](usecases/15.md)
+
+</td></tr>
+<tr><td id=case-16>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[ゲーム部屋の人物写真を2バージョンで比較][g]<br>[@Just&#95;sharon7](usecases/16.md)
+
+</td><td id=case-17>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[UGC風の人物写真のリアルさを4モデルで比較][g]<br>[@DavidRunsAds](usecases/17.md)
+
+</td><td id=case-18>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[Minecraft風の生成画像を拡大検証][g]<br>[@Angaisb&#95;](usecases/18.md)
+
+</td></tr>
+<tr><td id=case-19>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[トルココーヒー7杯の数と位置を確認][g]<br>[@ozansihay](usecases/19.md)
+
+</td><td id=case-20>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[同じ人物参照画像で4モデルを比較][g]<br>[@ozansihay](usecases/20.md)
+
+</td><td id=case-21>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[コップ2つを持って3つ目に注ぐ手を確認][g]<br>[@ozansihay](usecases/21.md)
+
+</td></tr>
+<tr><td id=case-22>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[時計職人の場面を21項目で比較][g]<br>[@Inmerson](usecases/22.md)
+
+</td><td id=case-26>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[公園のベンチで撮った日常写真を比較][g]<br>[@sulfursz](usecases/26.md)
+
+</td><td id=case-27>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[スケルトン腕時計のマクロ写真を比較][g]<br>[@maxxmalist](usecases/27.md)
+
+</td></tr>
+<tr><td id=case-28>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[夜の後部座席で撮ったセルフィーを比較][g]<br>[@Octoberry](usecases/28.md)
+
+</td><td id=case-29>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[夜のレストランで撮った人物写真を比較][g]<br>[@katedeyneka](usecases/29.md)
+
+</td><td id=case-32>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[屋内セルフィーの生成結果を比較][g]<br>[@Bhavani&#95;00007](usecases/32.md)
+
+</td></tr>
+<tr><td id=case-33>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[懐中時計に収めたミニチュア都市を比較][g]<br>[@RezAIT00](usecases/33.md)
+
+</td><td id=case-34>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[同じキャラクターで1970年代風の人物写真を作る][g]<br>[@SahilPanhotra](usecases/34.md)
+
+</td><td id=case-137>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[ルービックキューブの鏡像を検証][g]<br>[@AcerFur](usecases/137.md)
+
+</td></tr>
+<tr><td id=case-138>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[同じ迷路を2つの画像モデルで解く][g]<br>[@ishuagra02](usecases/138.md)
+
+</td><td id=case-139>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[2つの画像モデルで人物写真の細部を比較][g]<br>[@masahirochaen](usecases/139.md)
+
+</td><td id=case-141>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[連続編集をGPT Image Sunburstと比較][g]<br>[@relferreira](usecases/141.md)
+
+</td></tr>
+<tr><td id=case-143>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[SDXL参照画像で画風の維持を検証][g]<br>[@funifuni365](usecases/143.md)
+
+</td><td id=case-144>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[同じ設定画と指示を2モデルに渡す][g]<br>[@dokken92047824](usecases/144.md)
+
+</td><td id=case-145>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[Nano Bananaの2バージョンとGrokを比較][g]<br>[@rhedak1](usecases/145.md)
+
+</td></tr>
+<tr><td id=case-146>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Nano Banana 2 Lite・2.1・3で同じイラストを比較][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
+
+</td><td id=case-147>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Nano Bananaの3バージョンで画風の再現度を比較][g]<br>[@barz076](usecases/147.md)
+
+</td><td id=case-148>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[初代と第3世代で同じプロンプトを使う][g]<br>[@ObsceneSelene](usecases/148.md)
+
+</td></tr>
+<tr><td id=case-150>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[5つの難しいプロンプトで画像モデルを比較][g]<br>[@leploutos](usecases/150.md)
+
+</td><td id=case-151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[4K・高推論設定で2つの画像モデルを比較][g]<br>[@notjazii](usecases/151.md)
+
+</td><td id=case-152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[100プロンプトでの画像モデル比較を見る][g]<br>[@devdivygoyal](usecases/152.md)
+
+</td></tr>
+<tr><td id=case-154>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[2つの画像モデルで同じプロンプトを試す][g]<br>[@jasonugc](usecases/154.md)
+
+</td><td id=case-155>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[写実的な出力と部分編集を比較][g]<br>[@xiangning0](usecases/155.md)
+
+</td><td id=case-156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[バージョン間で見た目の質感を比較][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
+
+</td></tr>
+<tr><td id=case-157>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[同じプロンプトから生成した2枚を見比べる][g]<br>[@sab8a](usecases/157.md)
+
+</td><td id=case-158>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[同じプロンプトの視覚的な解釈を比較][g]<br>[@gingerpreneur1](usecases/158.md)
+
+</td><td id=case-159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[動物細胞のラベルと空間推論を検証][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
+
+</td></tr>
+<tr><td id=case-160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[写実性と色かぶりを比較][g]<br>[@Octoberry](usecases/160.md)
+
+</td><td id=case-161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[2モデルの写真のようなリアルさを比較][g]<br>[@NovaXCode](usecases/161.md)
+
+</td><td id=case-162>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[イスタンブールの場面で数え上げとトルコ語表記を検証][g]<br>[@hakki&#95;alkan](usecases/162.md)
+
+</td></tr>
+<tr><td id=case-164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[写実表現の好みを比較][g]<br>[@ash&#95;twtz](usecases/164.md)
+
+</td><td id=case-165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[新しい出力と旧バージョン2.1の画像を並べる][g]<br>[@daveeyyy&#95;](usecases/165.md)
+
+</td><td id=case-166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[1つのプロンプトで画風の選択を比較][g]<br>[@LuminaBench](usecases/166.md)
+
+</td></tr>
+<tr><td id=case-167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[作者のラベル付きで2つの4K出力を比較][g]<br>[@Angaisb&#95;](usecases/167.md)
+
+</td><td id=case-168>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[8Kに拡大した画像をGPT Image Sunburstと比較][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
+
+</td><td id=case-798>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Geminiの4スタイル][g]<br>[@sheriff377](usecases/nb3-798.md)
+
+</td></tr>
+<tr><td id=case-648>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[フリップ式時計のデザインで保存済みスタイルを試す][g]<br>[@yvchengshanren](usecases/648.md)
+
+</td><td id=case-486>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[先行試用でさまざまな題材の画像を生成する][g]<br>[@IamEmily2050](usecases/486.md)
+
+</td><td id=case-455>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[自由な1文指示からバナナパフェを生成][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
+
+</td></tr>
+<tr><td id=case-446>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[1つの指示でランダム画像をまとめて作る][g]<br>[@Suzukiphill](usecases/446.md)
+
+</td><td id=case-444>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[キャベツ畑の自然なばらつきを描く][g]<br>[@ky0314](usecases/444.md)
+
+</td><td id=case-292>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[編集できる一枚のキャンバスに6つのシーンを作る][g]<br>[@FuzzbucketAI](usecases/292.md)
+
+</td></tr>
+<tr><td id=case-180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[生成したウェブデザインへの批評][g]<br>[@AdamHoltererer](usecases/180.md)
+
+</td><td id=case-132>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[3種類のスタイルでサンプルを生成][g]<br>[@orcdev](usecases/132.md)
+
+</td><td id=case-131>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Magnificで作成した8Kサンプルを確認][g]<br>[@jerrod&#95;lew](usecases/131.md)
+
+</td></tr>
+<tr><td id=case-86>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[日本語の文字・イラスト・参照スタイルを試す][g]<br>[@studio&#95;yebisu](usecases/86.md)
+
+</td><td id=case-85>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[マスク・レイヤー・SVG・アップスケールを試す][g]<br>[@rpnickson](usecases/85.md)
+
+</td><td id=case-82>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[公式資料に沿って作成・編集・書き出しを確認][g]<br>[@crlaze](usecases/82.md)
+
+</td></tr>
+<tr><td id=case-76>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[日常的な画像生成の題材を試す][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
+
+</td><td id=case-36>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[写実表現・スタイル変更・ユーモアを試す][g]<br>[@chetaslua](usecases/36.md)
+
+</td><td id=case-24>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Picsartの鍛冶場デモを5つのプロンプトで追う][g]<br>[@Picsart](usecases/24.md)
+
+</td></tr>
+<tr><td id=case-10>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[金融アナリストの画面を再現][g]<br>[@venturetwins](usecases/10.md)
+
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ 原文プロンプト付きの事例 (268)</summary>
+<summary>✍️ 原文プロンプト付きの事例 (294)</summary>
 
-[1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -964,12 +7673,13 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 **Nano Banana 3 の実際の制作フローと公開プロンプトを紹介します。**
 
-[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (1536) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
+[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (1650) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 更新情報
 
+- **December 19, 2026:** Nano Banana 3 ギャラリーに事例を 114 件追加しました。うち 26 件は元のプロンプト付きです。
 - **December 18, 2026:** Nano Banana 3 ギャラリーに事例を 129 件追加しました。うち 34 件は元のプロンプト付きです。
 - **December 17, 2026:** Nano Banana 3 ギャラリーに事例を 97 件追加しました。うち 21 件は元のプロンプト付きです。
 - **December 16, 2026:** Nano Banana 3 ギャラリーに事例を 118 件追加しました。うち 30 件は元のプロンプト付きです。
