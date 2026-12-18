@@ -159,7 +159,7 @@ Cliquez sur le @nom pour lire le cas et voir la source.
 
 </td><td id=case-1552 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[Frange et iris de Fengling][g]<br>[@Suciko](usecases/nb3-1552.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[27 consignes et un carillon][g]<br>[@Suciko](usecases/nb3-1552.md)
 
 </td><td id=case-1553 width=33%>
 

@@ -78,7 +78,7 @@
 
 </td><td id=case-1552 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[风铃的刘海与遮挡虹膜][g]<br>[@Suciko](usecases/zh-CN/nb3-1552.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[27 份拆件指令与风铃演示][g]<br>[@Suciko](usecases/zh-CN/nb3-1552.md)
 
 </td><td id=case-1553 width=33%>
 

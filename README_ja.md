@@ -159,7 +159,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 </td><td id=case-1552 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[風鈴の前髪と隠れた虹彩][g]<br>[@Suciko](usecases/nb3-1552.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[分割指示27種と風鈴のデモ][g]<br>[@Suciko](usecases/nb3-1552.md)
 
 </td><td id=case-1553 width=33%>
 
