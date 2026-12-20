@@ -24,34 +24,34 @@
 <details>
 <summary>📑 Menu</summary>
 
-- [🎭 Live2D · Interactive 2D](#live2d) (165)
-- [🌐 Web Design](#web) (154)
-  - [Parallax websites](#web-parallax) (34)
-  - [Interactive websites](#web-interactive) (120)
-- [🎮 Game Development](#game-assets) (176)
-  - [Sprites & sprite sheets](#game-sprites) (64)
-  - [Playable games](#game-playable) (58)
-  - [Scenes & other game assets](#game-scenes) (54)
-- [🧊 3D Textures & Blender](#3d-texture-blender) (94)
-- [🎨 Professional Design](#design) (522)
-  - [Branding & Advertising](#branding) (39)
-  - [E-commerce & Mockups](#ecommerce) (40)
+- [🎭 Live2D · Interactive 2D](#live2d) (169)
+- [🌐 Web Design](#web) (157)
+  - [Parallax websites](#web-parallax) (35)
+  - [Interactive websites](#web-interactive) (122)
+- [🎮 Game Development](#game-assets) (185)
+  - [Sprites & sprite sheets](#game-sprites) (67)
+  - [Playable games](#game-playable) (59)
+  - [Scenes & other game assets](#game-scenes) (59)
+- [🧊 3D Textures & Blender](#3d-texture-blender) (99)
+- [🎨 Professional Design](#design) (541)
+  - [Branding & Advertising](#branding) (41)
+  - [E-commerce & Mockups](#ecommerce) (44)
   - [Posters & Graphic Design](#posters) (44)
-  - [2.5D Posters & Cards](#poster-25d) (39)
-  - [Character & Illustration](#illustration) (94)
-  - [Photography & Retouching](#photography) (110)
-  - [Storyboard & Motion Design](#storyboards) (105)
-  - [Infographics](#data-viz) (29)
-  - [Architecture & Interior](#architecture) (22)
-- [💬 Comics](#comics) (40)
+  - [2.5D Posters & Cards](#poster-25d) (40)
+  - [Character & Illustration](#illustration) (99)
+  - [Photography & Retouching](#photography) (111)
+  - [Storyboard & Motion Design](#storyboards) (109)
+  - [Infographics](#data-viz) (30)
+  - [Architecture & Interior](#architecture) (23)
+- [💬 Comics](#comics) (41)
 - [🌍 360° Panorama & VR](#panoramas) (18)
-- [🛠️ Core Capabilities](#capabilities) (212)
+- [🛠️ Core Capabilities](#capabilities) (215)
   - [Visual Perception](#perception) (84)
-  - [Layer Separation](#layers) (50)
+  - [Layer Separation](#layers) (51)
   - [Editable SVG](#svg) (15)
-  - [Local & Multi-turn Editing](#editing) (63)
-- [🧪 Comparisons & Limitations](#comparisons) (286)
-- [✍️ Cases with original prompts](#prompts) (294)
+  - [Local & Multi-turn Editing](#editing) (65)
+- [🧪 Comparisons & Limitations](#comparisons) (288)
+- [✍️ Cases with original prompts](#prompts) (305)
 - [🍌 Introduction](#intro)
 - [📊 Overview](#overview)
 - [📰 News](#news)
@@ -72,20 +72,37 @@ Select an @name for case details and the original source.
 ## 🎭 Live2D · Interactive 2D
 
 <table><tbody valign=top>
-<tr><td id=case-1551 width=33%>
+<tr><td id=case-1665 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3b3c602a.jpg width=276>][g]<br>[Blink and mouth frames for a chibi narrator][g]<br>[@studi0&#95;HaO](usecases/nb3-1665.md)
+
+</td><td id=case-1666 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/798a8cc77a.jpg width=276>][g]<br>[Where automatic character layers break][g]<br>[@kirishima&#95;ai5](usecases/nb3-1666.md)
+
+</td><td id=case-1667 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1749296299.jpg width=276>][g]<br>[Two outfits with separate RGBA parts][g]<br>[@YuchuAn222](usecases/nb3-1667.md)
+
+</td></tr>
+<tr><td id=case-1668>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif width=276>][g]<br>[Kirie keeps character parts on one canvas][g]<br>[@Francesco149](usecases/nb3-1668.md)
+
+</td><td id=case-1551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]<br>[Whale girl in 27 parts][g]<br>[@HermitST&#95;Art](usecases/nb3-1551.md)
 
-</td><td id=case-1552 width=33%>
+</td><td id=case-1552>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]<br>[27 prompts and a wind chime demo][g]<br>[@Suciko](usecases/nb3-1552.md)
 
-</td><td id=case-1553 width=33%>
+</td></tr>
+<tr><td id=case-1553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]<br>[One-click Live2D layers][g]<br>[@mengmengair](usecases/nb3-1553.md)
 
-</td></tr>
-<tr><td id=case-1554>
+</td><td id=case-1554>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>][g]<br>[White fringes on earrings][g]<br>[@yamae&#95;rigger](usecases/nb3-1554.md)
 
@@ -93,12 +110,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>][g]<br>[Character layers for Rive][g]<br>[@KunoTheca](usecases/nb3-1555.md)
 
-</td><td id=case-1556>
+</td></tr>
+<tr><td id=case-1556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]<br>[Sakuya’s coded lip sync][g]<br>[@cryptoninjanime](usecases/nb3-1556.md)
 
-</td></tr>
-<tr><td id=case-1422>
+</td><td id=case-1422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]<br>[Browser idol concert][g]<br>[@gaogao&#95;1192](usecases/nb3-1422.md)
 
@@ -106,12 +123,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]<br>[NOA anniversary photo][g]<br>[@SushiNFTart](usecases/nb3-1423.md)
 
-</td><td id=case-1424>
+</td></tr>
+<tr><td id=case-1424>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]<br>[Eight moving parts][g]<br>[@onomatoai](usecases/nb3-1424.md)
 
-</td></tr>
-<tr><td id=case-1425>
+</td><td id=case-1425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]<br>[Two views for rigging][g]<br>[@SushiNFTart](usecases/nb3-1425.md)
 
@@ -119,12 +136,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]<br>[Six layers, four expressions][g]<br>[@VFXDESK](usecases/nb3-1426.md)
 
-</td><td id=case-1427>
+</td></tr>
+<tr><td id=case-1427>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276>][g]<br>[Five Chinese avatars][g]<br>[@Sonata1015](usecases/nb3-1427.md)
 
-</td></tr>
-<tr><td id=case-1428>
+</td><td id=case-1428>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>][g]<br>[Four US avatar rigs][g]<br>[@Sonata1015](usecases/nb3-1428.md)
 
@@ -132,12 +149,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276>][g]<br>[Leo’s three mouth shapes][g]<br>[@qhgksdlrrj24-cyber](usecases/nb3-1429.md)
 
-</td><td id=case-1432>
+</td></tr>
+<tr><td id=case-1432>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276>][g]<br>[Muse avatar portrait][g]<br>[@riddi0908](usecases/nb3-1432.md)
 
-</td></tr>
-<tr><td id=case-1449>
+</td><td id=case-1449>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]<br>[NOA in two and three dimensions][g]<br>[@CANINGUM](usecases/nb3-1449.md)
 
@@ -145,12 +162,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276>][g]<br>[From 32 parts to 51][g]<br>[@Fenglin-Maple](usecases/nb3-1325.md)
 
-</td><td id=case-1326>
+</td></tr>
+<tr><td id=case-1326>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/194cc478ac.jpg width=276>][g]<br>[Reindeer layer registration][g]<br>[@deadking8](usecases/nb3-1326.md)
 
-</td></tr>
-<tr><td id=case-1327>
+</td><td id=case-1327>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276>][g]<br>[Mahiro in four passes][g]<br>[@DarkTama](usecases/nb3-1327.md)
 
@@ -158,12 +175,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276>][g]<br>[Chibi sailor rig][g]<br>[@guxixi278](usecases/nb3-1328.md)
 
-</td><td id=case-1329>
+</td></tr>
+<tr><td id=case-1329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276>][g]<br>[Qianwen’s beret and braid][g]<br>[@guxixi278](usecases/nb3-1329.md)
 
-</td></tr>
-<tr><td id=case-1330>
+</td><td id=case-1330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276>][g]<br>[Full-scale whale avatar][g]<br>[@guxixi278](usecases/nb3-1330.md)
 
@@ -171,12 +188,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]<br>[Eyes lead the turn][g]<br>[@TqMiracle18260](usecases/nb3-1207.md)
 
-</td><td id=case-1208>
+</td></tr>
+<tr><td id=case-1208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]<br>[Fox avatar cheek puff][g]<br>[@Elyvsaya](usecases/nb3-1208.md)
 
-</td></tr>
-<tr><td id=case-1209>
+</td><td id=case-1209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]<br>[Delayed ribbon motion][g]<br>[@shinshin86](usecases/nb3-1209.md)
 
@@ -184,12 +201,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]<br>[Pinch and relight][g]<br>[@AlexTanbz](usecases/nb3-1210.md)
 
-</td><td id=case-1211>
+</td></tr>
+<tr><td id=case-1211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]<br>[Testing depth in motion][g]<br>[@PSueoka55133](usecases/nb3-1211.md)
 
-</td></tr>
-<tr><td id=case-1212>
+</td><td id=case-1212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276>][g]<br>[Expression references][g]<br>[@RUsaginee3](usecases/nb3-1212.md)
 
@@ -197,12 +214,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276>][g]<br>[Depth for rig lighting][g]<br>[@duramirmagus](usecases/nb3-1213.md)
 
-</td><td id=case-1214>
+</td></tr>
+<tr><td id=case-1214>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276>][g]<br>[Jingjing’s 48 layers][g]<br>[@Hidcote](usecases/nb3-1214.md)
 
-</td></tr>
-<tr><td id=case-1215>
+</td><td id=case-1215>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276>][g]<br>[KKY’s 50 parts][g]<br>[@InaniPupp](usecases/nb3-1215.md)
 
@@ -210,12 +227,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]<br>[43 layers, 58 controls][g]<br>[@DreamErislia](usecases/nb3-1102.md)
 
-</td><td id=case-1103>
+</td></tr>
+<tr><td id=case-1103>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]<br>[Lip sync at an angle][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1103.md)
 
-</td></tr>
-<tr><td id=case-1104>
+</td><td id=case-1104>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]<br>[Eight-second blink loop][g]<br>[@TqMiracle18260](usecases/nb3-1104.md)
 
@@ -223,12 +240,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]<br>[Ear and tail sway][g]<br>[@PSueoka55133](usecases/nb3-1105.md)
 
-</td><td id=case-1106>
+</td></tr>
+<tr><td id=case-1106>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]<br>[Stream overlay][g]<br>[@lolkain](usecases/nb3-1106.md)
 
-</td></tr>
-<tr><td id=case-1107>
+</td><td id=case-1107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]<br>[Shadow puppets][g]<br>[@yihui&#95;indie](usecases/nb3-1107.md)
 
@@ -236,12 +253,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276>][g]<br>[Lily in 38 layers][g]<br>[@vivianhaydon](usecases/nb3-1185.md)
 
-</td><td id=case-1186>
+</td></tr>
+<tr><td id=case-1186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]<br>[Hood and lantern][g]<br>[@feezzz](usecases/nb3-1186.md)
 
-</td></tr>
-<tr><td id=case-1187>
+</td><td id=case-1187>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]<br>[Nine blink stages][g]<br>[@HGNICK](usecases/nb3-1187.md)
 
@@ -249,12 +266,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]<br>[77 parts on a phone][g]<br>[@hiyori&#95;oshilife](usecases/nb3-966.md)
 
-</td><td id=case-967>
+</td></tr>
+<tr><td id=case-967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]<br>[iPhone blink tracking][g]<br>[@parumezan6](usecases/nb3-967.md)
 
-</td></tr>
-<tr><td id=case-968>
+</td><td id=case-968>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]<br>[18 layers in motion][g]<br>[@ryuyen316](usecases/nb3-968.md)
 
@@ -262,12 +279,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]<br>[VTube Studio export][g]<br>[@shino&#95;ojisan](usecases/nb3-969.md)
 
-</td><td id=case-970>
+</td></tr>
+<tr><td id=case-970>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]<br>[14 expressions in OBS][g]<br>[@Elyvsaya](usecases/nb3-970.md)
 
-</td></tr>
-<tr><td id=case-971>
+</td><td id=case-971>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]<br>[Webcam hand poses][g]<br>[@jjjContinue](usecases/nb3-971.md)
 
@@ -275,12 +292,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]<br>[Talking dashboard][g]<br>[@yuru&#95;Ai&#95;kun1](usecases/nb3-972.md)
 
-</td><td id=case-973>
+</td></tr>
+<tr><td id=case-973>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]<br>[Avatar rebuild][g]<br>[@michanelm](usecases/nb3-973.md)
 
-</td></tr>
-<tr><td id=case-974>
+</td><td id=case-974>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]<br>[PSD to WebGL2][g]<br>[@TJJ&#95;Investing](usecases/nb3-974.md)
 
@@ -288,12 +305,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]<br>[Cubism automation][g]<br>[@lnkiai](usecases/nb3-975.md)
 
-</td><td id=case-976>
+</td></tr>
+<tr><td id=case-976>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]<br>[Two browser rigs][g]<br>[@cyhhuan](usecases/nb3-976.md)
 
-</td></tr>
-<tr><td id=case-977>
+</td><td id=case-977>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276>][g]<br>[Mouth overlays][g]<br>[@mitkusa](usecases/nb3-977.md)
 
@@ -301,12 +318,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]<br>[Lip-sync repair][g]<br>[@violette&#95;lrn](usecases/nb3-978.md)
 
-</td><td id=case-979>
+</td></tr>
+<tr><td id=case-979>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]<br>[Arm distortion][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-979.md)
 
-</td></tr>
-<tr><td id=case-980>
+</td><td id=case-980>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>][g]<br>[Face crop test][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-980.md)
 
@@ -314,12 +331,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]<br>[78-layer loop][g]<br>[@Shin0Asta](usecases/nb3-981.md)
 
-</td><td id=case-982>
+</td></tr>
+<tr><td id=case-982>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]<br>[Two lighting passes][g]<br>[@MAIOproject05](usecases/nb3-982.md)
 
-</td></tr>
-<tr><td id=case-983>
+</td><td id=case-983>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]<br>[Normal-map lighting][g]<br>[@MAIOproject05](usecases/nb3-983.md)
 
@@ -327,12 +344,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]<br>[Fringe shadows][g]<br>[@MAIOproject05](usecases/nb3-984.md)
 
-</td><td id=case-985>
+</td></tr>
+<tr><td id=case-985>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]<br>[Interactive desktop pet][g]<br>[@hhxk233](usecases/nb3-985.md)
 
-</td></tr>
-<tr><td id=case-986>
+</td><td id=case-986>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276>][g]<br>[Expression cutouts][g]<br>[@CatRick&#95;A](usecases/nb3-986.md)
 
@@ -340,12 +357,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]<br>[22-part browser avatar][g]<br>[@myuzezee](usecases/nb3-841.md)
 
-</td><td id=case-842>
+</td></tr>
+<tr><td id=case-842>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]<br>[14-layer WebGL avatar][g]<br>[@Seiya900608](usecases/nb3-842.md)
 
-</td></tr>
-<tr><td id=case-843>
+</td><td id=case-843>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]<br>[From cutouts to a music video][g]<br>[@hxhsandy](usecases/nb3-843.md)
 
@@ -353,12 +370,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]<br>[Volume-driven lip sync][g]<br>[@jjjContinue](usecases/nb3-844.md)
 
-</td><td id=case-845>
+</td></tr>
+<tr><td id=case-845>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]<br>[WebGL character parts][g]<br>[@se&#95;akina](usecases/nb3-845.md)
 
-</td></tr>
-<tr><td id=case-846>
+</td><td id=case-846>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]<br>[Hair, gaze and blinks][g]<br>[@SushiNFTart](usecases/nb3-846.md)
 
@@ -366,12 +383,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]<br>[Cutouts for Live2D][g]<br>[@noeffortx](usecases/nb3-847.md)
 
-</td><td id=case-848>
+</td></tr>
+<tr><td id=case-848>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]<br>[Phone-only avatar][g]<br>[@CelestialLunaC](usecases/nb3-848.md)
 
-</td></tr>
-<tr><td id=case-849>
+</td><td id=case-849>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]<br>[Virtual bar host][g]<br>[@uzumakichangam](usecases/nb3-849.md)
 
@@ -379,12 +396,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]<br>[Talking WebGL companion][g]<br>[@RajanMCP](usecases/nb3-850.md)
 
-</td><td id=case-851>
+</td></tr>
+<tr><td id=case-851>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]<br>[Desktop chat mascot][g]<br>[@turtleabyss](usecases/nb3-851.md)
 
-</td></tr>
-<tr><td id=case-852>
+</td><td id=case-852>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]<br>[VTuber motion test][g]<br>[@UNfukashigi](usecases/nb3-852.md)
 
@@ -392,12 +409,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]<br>[Looping character art][g]<br>[@anemoia0409](usecases/nb3-853.md)
 
-</td><td id=case-854>
+</td></tr>
+<tr><td id=case-854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]<br>[One illustration to avatar][g]<br>[@sayhi2ai&#95;jp](usecases/nb3-854.md)
 
-</td></tr>
-<tr><td id=case-855>
+</td><td id=case-855>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]<br>[Where the rig falls short][g]<br>[@OKAI&#95;inin](usecases/nb3-855.md)
 
@@ -405,12 +422,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276>][g]<br>[Repair two broken layers][g]<br>[@somiya&#95;621](usecases/nb3-819.md)
 
-</td><td id=case-816>
+</td></tr>
+<tr><td id=case-816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]<br>[Missing expression layers][g]<br>[@HypedotStudio](usecases/nb3-816.md)
 
-</td></tr>
-<tr><td id=case-789>
+</td><td id=case-789>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]<br>[3D expression app][g]<br>[@DrawnDoDrama](usecases/nb3-789.md)
 
@@ -418,12 +435,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]<br>[Hair under gravity][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-785.md)
 
-</td><td id=case-762>
+</td></tr>
+<tr><td id=case-762>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]<br>[Expression timeline][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-762.md)
 
-</td></tr>
-<tr><td id=case-741>
+</td><td id=case-741>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]<br>[Kawaii Shorts voice sync][g]<br>[@nanaisaaaan](usecases/nb3-741.md)
 
@@ -431,12 +448,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]<br>[3DGS concierge][g]<br>[@ogawakyo](usecases/nb3-739.md)
 
-</td><td id=case-724>
+</td></tr>
+<tr><td id=case-724>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276>][g]<br>[Avatar distortion][g]<br>[@serenamutsuki](usecases/nb3-724.md)
 
-</td></tr>
-<tr><td id=case-723>
+</td><td id=case-723>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276>][g]<br>[Four parts at a time][g]<br>[@EnigmA61060363](usecases/nb3-723.md)
 
@@ -444,12 +461,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]<br>[Astra morph loop][g]<br>[@kokushing](usecases/nb3-722.md)
 
-</td><td id=case-716>
+</td></tr>
+<tr><td id=case-716>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]<br>[Fix drifting headphones][g]<br>[@similarmet26508](usecases/nb3-716.md)
 
-</td></tr>
-<tr><td id=case-715>
+</td><td id=case-715>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276>][g]<br>[Antigravity rig diary][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-715.md)
 
@@ -457,12 +474,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]<br>[Animate parts in Iki][g]<br>[@ryoma&#95;dq](usecases/nb3-714.md)
 
-</td><td id=case-713>
+</td></tr>
+<tr><td id=case-713>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]<br>[Personal avatar test][g]<br>[@miihi&#95;akizuki](usecases/nb3-713.md)
 
-</td></tr>
-<tr><td id=case-710>
+</td><td id=case-710>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]<br>[Seamless 12-second loop][g]<br>[@makeryinc](usecases/nb3-710.md)
 
@@ -470,12 +487,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]<br>[Live2D motion study][g]<br>[@gongqing&#95;](usecases/nb3-709.md)
 
-</td><td id=case-708>
+</td></tr>
+<tr><td id=case-708>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]<br>[Keyframed lip motion][g]<br>[@Neko&#95;ai&#95;p](usecases/nb3-708.md)
 
-</td></tr>
-<tr><td id=case-707>
+</td><td id=case-707>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]<br>[Claude Code character motion][g]<br>[@Bianca&#95;AIart&#95;mu](usecases/nb3-707.md)
 
@@ -483,12 +500,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]<br>[Interactive expression swaps][g]<br>[@piyoroppi](usecases/nb3-706.md)
 
-</td><td id=case-705>
+</td></tr>
+<tr><td id=case-705>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]<br>[Face tracking in one HTML file][g]<br>[@masamunecode](usecases/nb3-705.md)
 
-</td></tr>
-<tr><td id=case-702>
+</td><td id=case-702>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]<br>[Single-image rig guide][g]<br>[@coffeecake6124](usecases/nb3-702.md)
 
@@ -496,12 +513,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]<br>[Voiced visual novel][g]<br>[@214Hh3](usecases/nb3-701.md)
 
-</td><td id=case-694>
+</td></tr>
+<tr><td id=case-694>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]<br>[Two hair rigs compared][g]<br>[@vm3jp6u04](usecases/nb3-694.md)
 
-</td></tr>
-<tr><td id=case-693>
+</td><td id=case-693>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]<br>[Relight a 44-layer avatar][g]<br>[@pengx17](usecases/nb3-693.md)
 
@@ -509,12 +526,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]<br>[Nine gaze directions][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-692.md)
 
-</td><td id=case-691>
+</td></tr>
+<tr><td id=case-691>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]<br>[Webcam tracking in WebGL2][g]<br>[@vonzoxo](usecases/nb3-691.md)
 
-</td></tr>
-<tr><td id=case-665>
+</td><td id=case-665>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276>][g]<br>[Prepare Assets for a Head-Tracked Avatar][g]<br>[@ZziorizZz](usecases/665.md)
 
@@ -522,12 +539,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]<br>[Make a VTuber Avatar for Explanation Videos][g]<br>[@kyokoapplab](usecases/664.md)
 
-</td><td id=case-663>
+</td></tr>
+<tr><td id=case-663>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]<br>[Animate Layered Artwork in a Claude-Built Viewer][g]<br>[@tdk&#95;yori](usecases/663.md)
 
-</td></tr>
-<tr><td id=case-662>
+</td><td id=case-662>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]<br>[Build a Browser Live2D Rig with 14 Layers][g]<br>[@ZYmvh](usecases/662.md)
 
@@ -535,12 +552,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]<br>[Animate a Portrait with Nano Banana and Antigravity][g]<br>[@ShangW39731](usecases/639.md)
 
-</td><td id=case-638>
+</td></tr>
+<tr><td id=case-638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]<br>[Test a Face-Tracked Avatar in Real Time][g]<br>[@cheerselflin](usecases/638.md)
 
-</td></tr>
-<tr><td id=case-637>
+</td><td id=case-637>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]<br>[Replace Closed Eyes and Mouth Shapes in a Rig][g]<br>[@yukidaruma05329](usecases/637.md)
 
@@ -548,12 +565,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]<br>[Rig the Original Whale Avatar Xi Weiyang][g]<br>[@MarkBaii](usecases/636.md)
 
-</td><td id=case-635>
+</td></tr>
+<tr><td id=case-635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]<br>[Make an Interactive Avatar with EvoLink's Live2D Skill][g]<br>[@EvoLinkAi](usecases/635.md)
 
-</td></tr>
-<tr><td id=case-596>
+</td><td id=case-596>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]<br>[Layer a Portrait into a Blinking Avatar][g]<br>[@ojigineko&#95;tips](usecases/596.md)
 
@@ -561,12 +578,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]<br>[Split Live2D Parts in Separate Gemini Requests][g]<br>[@sep&#95;is&#95;heim](usecases/595.md)
 
-</td><td id=case-531>
+</td></tr>
+<tr><td id=case-531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]<br>[Split a Local Illustration for Real-Time Face Tracking][g]<br>[@DiffFromhesh](usecases/531.md)
 
-</td></tr>
-<tr><td id=case-530>
+</td><td id=case-530>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]<br>[Rig 2D Assets in Plain HTML and JavaScript][g]<br>[@21stSellout](usecases/530.md)
 
@@ -574,12 +591,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]<br>[Rig a Virtual Avatar with Codex][g]<br>[@koresukidayou](usecases/529.md)
 
-</td><td id=case-528>
+</td></tr>
+<tr><td id=case-528>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276>][g]<br>[Prepare Live2D Layers and Finish the Rig Manually][g]<br>[@sylanko](usecases/528.md)
 
-</td></tr>
-<tr><td id=case-527>
+</td><td id=case-527>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]<br>[Animate a Four-Image Avatar in One HTML File][g]<br>[@nekomenboost](usecases/527.md)
 
@@ -587,12 +604,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]<br>[Rig a Game Character as a Live2D Avatar][g]<br>[@takashikiso](usecases/526.md)
 
-</td><td id=case-525>
+</td></tr>
+<tr><td id=case-525>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]<br>[Build a Lip-Synced Avatar in Antigravity][g]<br>[@shibaDoggs](usecases/525.md)
 
-</td></tr>
-<tr><td id=case-524>
+</td><td id=case-524>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]<br>[Give a Layered VTuber an ElevenLabs Voice][g]<br>[@niramayo2096](usecases/524.md)
 
@@ -600,12 +617,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]<br>[Make a Browser Avatar Workshop with Sticker Export][g]<br>[@yunfei&#95;liu0216](usecases/523.md)
 
-</td><td id=case-522>
+</td></tr>
+<tr><td id=case-522>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]<br>[Give a Fox Avatar a Turning Nose][g]<br>[@Elyvsaya](usecases/522.md)
 
-</td></tr>
-<tr><td id=case-521>
+</td><td id=case-521>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]<br>[Upgrade an Agent Desktop Pet with Layered Art][g]<br>[@ai&#95;edisonZ](usecases/521.md)
 
@@ -613,12 +630,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]<br>[Split an Avatar into 25 RGBA Parts][g]<br>[@jiao&#95;jian71924](usecases/520.md)
 
-</td><td id=case-519>
+</td></tr>
+<tr><td id=case-519>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]<br>[Rig a 4K Avatar with Webcam Tracking][g]<br>[@shokupan&#95;yu](usecases/519.md)
 
-</td></tr>
-<tr><td id=case-518>
+</td><td id=case-518>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]<br>[Rebuild a Live2D Studio for an Extreme Pose][g]<br>[@Felixlmjz](usecases/518.md)
 
@@ -626,12 +643,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]<br>[Drive a 44-Part Avatar with a Webcam][g]<br>[@jjjContinue](usecases/517.md)
 
-</td><td id=case-516>
+</td></tr>
+<tr><td id=case-516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]<br>[Lock Live2D Layers to Character Coordinates][g]<br>[@Peter05704721](usecases/516.md)
 
-</td></tr>
-<tr><td id=case-509>
+</td><td id=case-509>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]<br>[Split a Live2D Character into 34 Parts by Region][g]<br>[@videoai&#95;otaku](usecases/509.md)
 
@@ -639,12 +656,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]<br>[Rig a 29-Part Retro Anime Character in Godot][g]<br>[@KanaWorks&#95;AI](usecases/508.md)
 
-</td><td id=case-507>
+</td></tr>
+<tr><td id=case-507>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]<br>[Automate Live2D Layer Planning and Extraction][g]<br>[@mingzi206](usecases/507.md)
 
-</td></tr>
-<tr><td id=case-506>
+</td><td id=case-506>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]<br>[Build a 28-Part WebGL Puppet from One Reference][g]<br>[@Mulight](usecases/506.md)
 
@@ -652,12 +669,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]<br>[Test character cutouts on difficult poses][g]<br>[@AiQLee](usecases/502.md)
 
-</td><td id=case-501>
+</td></tr>
+<tr><td id=case-501>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]<br>[Inspect 18 parts in a Live2D preparation app][g]<br>[@pokomko127](usecases/501.md)
 
-</td></tr>
-<tr><td id=case-500>
+</td><td id=case-500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]<br>[Drive SVG mouth shapes from audio volume][g]<br>[@piyoroppi](usecases/500.md)
 
@@ -665,12 +682,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]<br>[Animate a layered game character in WebGL][g]<br>[@haiz&#95;ai](usecases/499.md)
 
-</td><td id=case-498>
+</td></tr>
+<tr><td id=case-498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]<br>[Build a 14-layer talking character introduction][g]<br>[@GeekCatX](usecases/498.md)
 
-</td></tr>
-<tr><td id=case-497>
+</td><td id=case-497>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]<br>[Rig split character layers in Cubism Editor][g]<br>[@naoyuki&#95;okada](usecases/497.md)
 
@@ -678,12 +695,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]<br>[Add webcam tracking to a split avatar][g]<br>[@de&#95;nier&#95;ai](usecases/496.md)
 
-</td><td id=case-463>
+</td></tr>
+<tr><td id=case-463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>][g]<br>[Take a personal avatar into OBS][g]<br>[@Re7&#95;AI](usecases/463.md)
 
-</td></tr>
-<tr><td id=case-473>
+</td><td id=case-473>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]<br>[Rig a character from thirty-plus layers][g]<br>[@AIiswonder](usecases/473.md)
 
@@ -691,12 +708,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]<br>[Rig an interactive shadow-puppet character][g]<br>[@eliza&#95;huang](usecases/450.md)
 
-</td><td id=case-429>
+</td></tr>
+<tr><td id=case-429>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276>][g]<br>[Prepare hidden character parts for Live2D][g]<br>[@sayaka&#95;aiart](usecases/429.md)
 
-</td></tr>
-<tr><td id=case-424>
+</td><td id=case-424>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]<br>[Prepare an animated portrait for a game][g]<br>[@IHayato](usecases/424.md)
 
@@ -704,12 +721,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]<br>[Create an idle animation from separated layers][g]<br>[@rororoAIrororo](usecases/399.md)
 
-</td><td id=case-301>
+</td></tr>
+<tr><td id=case-301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]<br>[Rig a ten-layer cyber queen bee][g]<br>[@Pulsar&#95;K&#95;AI](usecases/301.md)
 
-</td></tr>
-<tr><td id=case-290>
+</td><td id=case-290>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>][g]<br>[Live2D-style animation with petal physics][g]<br>[@jorgecif](usecases/290.md)
 
@@ -717,12 +734,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]<br>[Large Head Movement in a Browser Rig][g]<br>[@snakeseas](usecases/284.md)
 
-</td><td id=case-215>
+</td></tr>
+<tr><td id=case-215>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276>][g]<br>[Build a four-layer mascot avatar in HTML][g]<br>[@sotongshi](usecases/215.md)
 
-</td></tr>
-<tr><td id=case-169>
+</td><td id=case-169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[Track a face with a 47-part character rig][g]<br>[@misakagogogo](usecases/169.md)
 
@@ -730,12 +747,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[Rig an interactive whale avatar][g]<br>[@evanpunk2077](usecases/170.md)
 
-</td><td id=case-171>
+</td></tr>
+<tr><td id=case-171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[Turn an illustration into a KomaRig avatar][g]<br>[@iamai&#95;omni](usecases/171.md)
 
-</td></tr>
-<tr><td id=case-172>
+</td><td id=case-172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]<br>[Auto-rig a flat character with LivLiv][g]<br>[@yeko&#95;L](usecases/172.md)
 
@@ -743,12 +760,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]<br>[Rig an illustration as a Live2D-style avatar][g]<br>[@de&#95;nier&#95;ai](usecases/37.md)
 
-</td><td id=case-173>
+</td></tr>
+<tr><td id=case-173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Animate separated layers with WebGL meshes][g]<br>[@kumi0708](usecases/173.md)
 
-</td></tr>
-<tr><td id=case-98>
+</td><td id=case-98>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Rig generated assets in plain HTML and JavaScript][g]<br>[@dextune](usecases/98.md)
 
@@ -756,12 +773,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]<br>[Build an avatar in Gemini Tasks][g]<br>[@tetumemo](usecases/41.md)
 
-</td><td id=case-40>
+</td></tr>
+<tr><td id=case-40>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]<br>[Build a Live2D-style animation from one character image][g]<br>[@Majin&#95;AppSheet](usecases/40.md)
 
-</td></tr>
-<tr><td id=case-43>
+</td><td id=case-43>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]<br>[Animate a character with electrical costume effects][g]<br>[@nemumusitocha](usecases/43.md)
 
@@ -769,12 +786,12 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]<br>[Generate character parts individually for an animated PSD][g]<br>[@momotomo1](usecases/174.md)
 
-</td><td id=case-175>
+</td></tr>
+<tr><td id=case-175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]<br>[Connect a Muse avatar to chat and speech][g]<br>[@memuringo7544](usecases/175.md)
 
-</td></tr>
-<tr><td id=case-38>
+</td><td id=case-38>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]<br>[Extract seventeen character layers in two requests][g]<br>[@rickye55](usecases/38.md)
 
@@ -782,18 +799,19 @@ Select an @name for case details and the original source.
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276>][g]<br>[Separate effects from a character][g]<br>[@GianMattya](usecases/42.md)
 
-</td><td id=case-47>
+</td></tr>
+<tr><td id=case-47>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]<br>[Split character parts in one API call][g]<br>[@yugen&#95;matuni](usecases/47.md)
 
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ## 🌐 Web Design
 
-[Parallax websites](#web-parallax) (34) · [Interactive websites](#web-interactive) (120)
+[Parallax websites](#web-parallax) (35) · [Interactive websites](#web-interactive) (122)
 
 <a id="web-parallax"></a>
 
@@ -815,7 +833,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-1557 width=33%>
+<tr><td id=case-1669 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dcbe4ed3c5.gif width=276>][g]<br>[A jacket stays put as the landscape scrolls][g]<br>[@FLX-357](usecases/nb3-1669.md)
+
+</td><td id=case-1557 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>][g]<br>[A gallery that follows your gaze][g]<br>[@Wesley-D5](usecases/nb3-1557.md)
 
@@ -823,12 +845,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>][g]<br>[Coffee scroll sequence][g]<br>[@eshaan-eshaan](usecases/nb3-1439.md)
 
-</td><td id=case-1332 width=33%>
+</td></tr>
+<tr><td id=case-1332>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>][g]<br>[Fox nut harvest scroll][g]<br>[@ashlex21](usecases/nb3-1332.md)
 
-</td></tr>
-<tr><td id=case-1342>
+</td><td id=case-1342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]<br>[Headline behind the subject][g]<br>[@JonMacBiz](usecases/nb3-1342.md)
 
@@ -836,12 +858,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]<br>[Scroll a still image][g]<br>[@taiyaki&#95;ai3](usecases/nb3-1344.md)
 
-</td><td id=case-1345>
+</td></tr>
+<tr><td id=case-1345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]<br>[Crystal power sequence][g]<br>[@aibiceps](usecases/nb3-1345.md)
 
-</td></tr>
-<tr><td id=case-1216>
+</td><td id=case-1216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]<br>[Scroll parallax skill][g]<br>[@adrien&#95;ninet](usecases/nb3-1216.md)
 
@@ -849,12 +871,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]<br>[Portfolio in layers][g]<br>[@thebrandonmbest](usecases/nb3-1108.md)
 
-</td><td id=case-1114>
+</td></tr>
+<tr><td id=case-1114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]<br>[Desktop aquarium][g]<br>[@FiniYang](usecases/nb3-1114.md)
 
-</td></tr>
-<tr><td id=case-987>
+</td><td id=case-987>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]<br>[Night on the Qingming scroll][g]<br>[@jiangding01](usecases/nb3-987.md)
 
@@ -862,12 +884,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]<br>[Exploded product on scroll][g]<br>[@husky&#95;&#95;create](usecases/nb3-858.md)
 
-</td><td id=case-698>
+</td></tr>
+<tr><td id=case-698>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]<br>[15-layer parallax site][g]<br>[@sunset&#95;evm](usecases/nb3-698.md)
 
-</td></tr>
-<tr><td id=case-717>
+</td><td id=case-717>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]<br>[Headlines behind models][g]<br>[@lucass0x](usecases/nb3-717.md)
 
@@ -875,12 +897,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]<br>[Scroll Through a Sea of Clouds with Six Layers][g]<br>[@wad0427](usecases/510.md)
 
-</td><td id=case-718>
+</td></tr>
+<tr><td id=case-718>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]<br>[Claude scroll layouts][g]<br>[@himanshubuildss](usecases/nb3-718.md)
 
-</td></tr>
-<tr><td id=case-711>
+</td><td id=case-711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]<br>[Scrolltide texture study][g]<br>[@is&#95;doro](usecases/nb3-711.md)
 
@@ -888,12 +910,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]<br>[Reveal a hidden window][g]<br>[@CodeQuest&#95;work](usecases/nb3-699.md)
 
-</td><td id=case-618>
+</td></tr>
+<tr><td id=case-618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]<br>[Build a Depth-Responsive Product Site][g]<br>[@WANGLIAO256442](usecases/618.md)
 
-</td></tr>
-<tr><td id=case-562>
+</td><td id=case-562>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]<br>[Build a Parallax Page with a One-Sentence Prompt][g]<br>[@cohnen](usecases/562.md)
 
@@ -901,12 +923,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]<br>[Build Scroll Websites with an Open Agent Skill][g]<br>[@amananimates](usecases/558.md)
 
-</td><td id=case-557>
+</td></tr>
+<tr><td id=case-557>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]<br>[Build a Parallax Site from One House Photo][g]<br>[@mandy&#95;mandex](usecases/557.md)
 
-</td></tr>
-<tr><td id=case-556>
+</td><td id=case-556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]<br>[Build an Interactive Four-Layer Lighting Page][g]<br>[@SRB0096](usecases/556.md)
 
@@ -914,12 +936,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]<br>[Make Photo Layers Respond to Landing Page Scroll][g]<br>[@tobiadonadon&#95;](usecases/554.md)
 
-</td><td id=case-553>
+</td></tr>
+<tr><td id=case-553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]<br>[Build a Five-Layer CSS Scroll Hero][g]<br>[@Moblacksoil](usecases/553.md)
 
-</td></tr>
-<tr><td id=case-511>
+</td><td id=case-511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]<br>[Place a Landing Page Headline Between Depth Layers][g]<br>[@ClaudeCode&#95;UT](usecases/511.md)
 
@@ -927,12 +949,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]<br>[Switch a parallax hero between day and night][g]<br>[@morion4000](usecases/334.md)
 
-</td><td id=case-316>
+</td></tr>
+<tr><td id=case-316>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]<br>[Scroll through a photo separated into layers][g]<br>[@AlenS0910](usecases/316.md)
 
-</td></tr>
-<tr><td id=case-312>
+</td><td id=case-312>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]<br>[Reveal headphone layers on a scroll landing][g]<br>[@a&#95;chmerev](usecases/312.md)
 
@@ -940,12 +962,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]<br>[Song-Dynasty Incense Parallax Website][g]<br>[@BojklL8928](usecases/265.md)
 
-</td><td id=case-211>
+</td></tr>
+<tr><td id=case-211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]<br>[Turn transparent layers into a cinematic scroll site][g]<br>[@viktoroddy](usecases/211.md)
 
-</td></tr>
-<tr><td id=case-176>
+</td><td id=case-176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]<br>[Build a scrolling scene from three depth layers][g]<br>[@awe0&#95;io](usecases/176.md)
 
@@ -953,16 +975,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]<br>[Build a scroll-driven page using the parallax skill][g]<br>[@woleswoosh](usecases/115.md)
 
-</td><td id=case-96>
+</td></tr>
+<tr><td id=case-96>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]<br>[Build scroll parallax from transparent assets][g]<br>[@genevieve&#95;&#95;h](usecases/96.md)
 
-</td></tr>
-<tr><td id=case-94>
+</td><td id=case-94>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]<br>[Split a photograph for scroll-driven parallax][g]<br>[@nateherk](usecases/94.md)
 
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -970,24 +992,33 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Interactive websites
 
 <table><tbody valign=top>
-<tr><td id=case-1558 width=33%>
+<tr><td id=case-1670 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25be0dd508.gif width=276>][g]<br>[Scroll through a nursery and grow a beech][g]<br>[@FLX-357](usecases/nb3-1670.md)
+
+</td><td id=case-1692 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3c6e1db88.jpg width=276>][g]<br>[Three portraits around an animated light bulb][g]<br>[@passerac01-creator](usecases/nb3-1692.md)
+
+</td><td id=case-1558 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]<br>[Sand particles around a character][g]<br>[@parabell&#95;life](usecases/nb3-1558.md)
 
-</td><td id=case-1559 width=33%>
+</td></tr>
+<tr><td id=case-1559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]<br>[AirPods as a light controller][g]<br>[@lahiru](usecases/nb3-1559.md)
 
-</td><td id=case-1560 width=33%>
+</td><td id=case-1560>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>][g]<br>[Day and night in one room][g]<br>[@Eidosss](usecases/nb3-1560.md)
 
-</td></tr>
-<tr><td id=case-1586>
+</td><td id=case-1586>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]<br>[Poland after dark][g]<br>[@Greg&#95;GL&#95;87](usecases/nb3-1586.md)
 
-</td><td id=case-1588>
+</td></tr>
+<tr><td id=case-1588>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]<br>[A morphing snake][g]<br>[@thtbee&#95;](usecases/nb3-1588.md)
 
@@ -995,12 +1026,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]<br>[Barefoot shoe store][g]<br>[@AdityaKTech](usecases/nb3-1590.md)
 
-</td></tr>
-<tr><td id=case-1440>
+</td><td id=case-1440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>][g]<br>[Age of Colonials site art][g]<br>[@adriancs2](usecases/nb3-1440.md)
 
-</td><td id=case-1471>
+</td></tr>
+<tr><td id=case-1471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]<br>[Pointer spotlight][g]<br>[@gcduncombe](usecases/nb3-1471.md)
 
@@ -1008,12 +1039,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]<br>[Black helmet landing page][g]<br>[@ZarlaAI](usecases/nb3-1472.md)
 
-</td></tr>
-<tr><td id=case-1331>
+</td><td id=case-1331>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]<br>[Nine expressions, seven outfits][g]<br>[@AI&#95;swwww](usecases/nb3-1331.md)
 
-</td><td id=case-1333>
+</td></tr>
+<tr><td id=case-1333>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>][g]<br>[Three portfolio paths][g]<br>[@HatoSei03](usecases/nb3-1333.md)
 
@@ -1021,12 +1052,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>][g]<br>[Sound-reactive ash grove][g]<br>[@AljGe](usecases/nb3-1336.md)
 
-</td></tr>
-<tr><td id=case-1343>
+</td><td id=case-1343>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]<br>[Spin the VHS shelf][g]<br>[@BuildMotions](usecases/nb3-1343.md)
 
-</td><td id=case-1346>
+</td></tr>
+<tr><td id=case-1346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]<br>[Botanical portfolio cursor][g]<br>[@vamsibatchuk](usecases/nb3-1346.md)
 
@@ -1034,12 +1065,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]<br>[Bagged product viewer][g]<br>[@Nomandsign](usecases/nb3-1347.md)
 
-</td></tr>
-<tr><td id=case-1218>
+</td><td id=case-1218>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]<br>[Holiday kitten album][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1218.md)
 
-</td><td id=case-1219>
+</td></tr>
+<tr><td id=case-1219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]<br>[Loopkin characters][g]<br>[@BuildMotions](usecases/nb3-1219.md)
 
@@ -1047,12 +1078,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]<br>[Bouncing jersey switch][g]<br>[@SsamGpt](usecases/nb3-1220.md)
 
-</td></tr>
-<tr><td id=case-1221>
+</td><td id=case-1221>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]<br>[Playable drum machine photo][g]<br>[@gcduncombe](usecases/nb3-1221.md)
 
-</td><td id=case-1222>
+</td></tr>
+<tr><td id=case-1222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]<br>[Fantasy ASCII camera][g]<br>[@uzuki&#95;aoba](usecases/nb3-1222.md)
 
@@ -1060,12 +1091,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]<br>[Times Square in 1995][g]<br>[@DarkFactorr](usecases/nb3-1223.md)
 
-</td></tr>
-<tr><td id=case-1287>
+</td><td id=case-1287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>][g]<br>[Portfolio hero artwork][g]<br>[@ululbiasaajaa](usecases/nb3-1287.md)
 
-</td><td id=case-1288>
+</td></tr>
+<tr><td id=case-1288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]<br>[Brushed steel background][g]<br>[@scorpioboyznex](usecases/nb3-1288.md)
 
@@ -1073,12 +1104,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]<br>[81 room layouts][g]<br>[@shota7180](usecases/nb3-1109.md)
 
-</td></tr>
-<tr><td id=case-1110>
+</td><td id=case-1110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]<br>[Tilt the watch][g]<br>[@pootlepress](usecases/nb3-1110.md)
 
-</td><td id=case-1111>
+</td></tr>
+<tr><td id=case-1111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]<br>[Nine feline glances][g]<br>[@YouArtStudio](usecases/nb3-1111.md)
 
@@ -1086,12 +1117,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]<br>[Virtual fitting room][g]<br>[@Stellakjbk](usecases/nb3-1112.md)
 
-</td></tr>
-<tr><td id=case-1113>
+</td><td id=case-1113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]<br>[WebGL cosmos][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-1113.md)
 
-</td><td id=case-1115>
+</td></tr>
+<tr><td id=case-1115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]<br>[Robot shop][g]<br>[@ai&#95;for&#95;success](usecases/nb3-1115.md)
 
@@ -1099,12 +1130,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]<br>[Eight browser demos][g]<br>[@dao&#95;npc](usecases/nb3-1116.md)
 
-</td></tr>
-<tr><td id=case-1188>
+</td><td id=case-1188>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>][g]<br>[Seven street lights][g]<br>[@spinorama](usecases/nb3-1188.md)
 
-</td><td id=case-1189>
+</td></tr>
+<tr><td id=case-1189>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]<br>[Jewelry fitting][g]<br>[@jasondu](usecases/nb3-1189.md)
 
@@ -1112,12 +1143,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>][g]<br>[Jewelry by day and night][g]<br>[@luchoia](usecases/nb3-1197.md)
 
-</td></tr>
-<tr><td id=case-1097>
+</td><td id=case-1097>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>][g]<br>[Relight a portrait with the cursor][g]<br>[@Druchiii](usecases/nb3-1097.md)
 
-</td><td id=case-988>
+</td></tr>
+<tr><td id=case-988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]<br>[Kyoto light switches][g]<br>[@Jonathan360](usecases/nb3-988.md)
 
@@ -1125,12 +1156,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>][g]<br>[Six-frame MiniDV][g]<br>[@Pulsar&#95;K&#95;AI](usecases/nb3-989.md)
 
-</td></tr>
-<tr><td id=case-990>
+</td><td id=case-990>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]<br>[Jewelry in layers][g]<br>[@ai&#95;for&#95;success](usecases/nb3-990.md)
 
-</td><td id=case-991>
+</td></tr>
+<tr><td id=case-991>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]<br>[Ink on silk][g]<br>[@DerekNee](usecases/nb3-991.md)
 
@@ -1138,12 +1169,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]<br>[Mockup to web page][g]<br>[@c0tanpoTesh1ta](usecases/nb3-992.md)
 
-</td></tr>
-<tr><td id=case-993>
+</td><td id=case-993>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]<br>[Truck configurator][g]<br>[@ClearWindUS](usecases/nb3-993.md)
 
-</td><td id=case-994>
+</td></tr>
+<tr><td id=case-994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]<br>[Layer configurator][g]<br>[@PhotoGarrido](usecases/nb3-994.md)
 
@@ -1151,12 +1182,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]<br>[One-photo F40][g]<br>[@OrmosBen](usecases/nb3-995.md)
 
-</td></tr>
-<tr><td id=case-1059>
+</td><td id=case-1059>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>][g]<br>[Muse chat character][g]<br>[@star&#95;rinrinrin](usecases/nb3-1059.md)
 
-</td><td id=case-856>
+</td></tr>
+<tr><td id=case-856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]<br>[Interactive jewelry fitting][g]<br>[@SuiHuiJi](usecases/nb3-856.md)
 
@@ -1164,12 +1195,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]<br>[Dress a shop window][g]<br>[@pootlepress](usecases/nb3-859.md)
 
-</td></tr>
-<tr><td id=case-860>
+</td><td id=case-860>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]<br>[Six lights in a claw machine][g]<br>[@Astronaut&#95;1216](usecases/nb3-860.md)
 
-</td><td id=case-861>
+</td></tr>
+<tr><td id=case-861>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]<br>[Plan a photo studio][g]<br>[@trillsapp](usecases/nb3-861.md)
 
@@ -1177,12 +1208,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]<br>[Product X-ray slider][g]<br>[@RonRauwerda](usecases/nb3-862.md)
 
-</td></tr>
-<tr><td id=case-863>
+</td><td id=case-863>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]<br>[Touch-responsive artwork][g]<br>[@ueueueda2002](usecases/nb3-863.md)
 
-</td><td id=case-864>
+</td></tr>
+<tr><td id=case-864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]<br>[Mouse-controlled dollhouse][g]<br>[@sanzi&#95;sannzi](usecases/nb3-864.md)
 
@@ -1190,12 +1221,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]<br>[Three.js layer viewer][g]<br>[@micchan8&#95;](usecases/nb3-865.md)
 
-</td></tr>
-<tr><td id=case-866>
+</td><td id=case-866>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]<br>[Move inside a music video][g]<br>[@egebese](usecases/nb3-866.md)
 
-</td><td id=case-867>
+</td></tr>
+<tr><td id=case-867>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]<br>[Exploded object viewer][g]<br>[@jiangding01](usecases/nb3-867.md)
 
@@ -1203,12 +1234,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]<br>[From city art to code][g]<br>[@tidyowl](usecases/nb3-868.md)
 
-</td></tr>
-<tr><td id=case-828>
+</td><td id=case-828>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]<br>[Outfits on scroll][g]<br>[@Scenario&#95;gg](usecases/nb3-828.md)
 
-</td><td id=case-795>
+</td></tr>
+<tr><td id=case-795>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]<br>[Four lantern switches][g]<br>[@ahajigu](usecases/nb3-795.md)
 
@@ -1216,12 +1247,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]<br>[Drag objects with shadows][g]<br>[@danywach](usecases/nb3-808.md)
 
-</td></tr>
-<tr><td id=case-820>
+</td><td id=case-820>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]<br>[Candlelit installation][g]<br>[@MatoToushi](usecases/nb3-820.md)
 
-</td><td id=case-811>
+</td></tr>
+<tr><td id=case-811>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]<br>[From mockup to live site][g]<br>[@0xGoldTooth](usecases/nb3-811.md)
 
@@ -1229,12 +1260,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>][g]<br>[Switchable dashboard themes][g]<br>[@rowans&#95;planet](usecases/nb3-801.md)
 
-</td></tr>
-<tr><td id=case-780>
+</td><td id=case-780>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]<br>[Scroll through a tea recipe][g]<br>[@Felixlmjz](usecases/nb3-780.md)
 
-</td><td id=case-745>
+</td></tr>
+<tr><td id=case-745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]<br>[Interactive Three.js scene][g]<br>[@nitishhdesai](usecases/nb3-745.md)
 
@@ -1242,12 +1273,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]<br>[Fixed-frame product lighting][g]<br>[@KenTheRogers](usecases/nb3-732.md)
 
-</td></tr>
-<tr><td id=case-726>
+</td><td id=case-726>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]<br>[WebGL snowfall][g]<br>[@currypurin](usecases/nb3-726.md)
 
-</td><td id=case-719>
+</td></tr>
+<tr><td id=case-719>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]<br>[Scrolling recipe][g]<br>[@PixVerse](usecases/nb3-719.md)
 
@@ -1255,12 +1286,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]<br>[WebGL card studio][g]<br>[@YiErin](usecases/nb3-697.md)
 
-</td></tr>
-<tr><td id=case-683>
+</td><td id=case-683>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]<br>[Turn a Cyberpunk View into a Web App][g]<br>[@sigmode21](usecases/683.md)
 
-</td><td id=case-680>
+</td></tr>
+<tr><td id=case-680>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]<br>[Build a Browser Shadow-Puppet Stage][g]<br>[@FiniYang](usecases/680.md)
 
@@ -1268,12 +1299,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]<br>[Rebuild a NASA Photo in Three.js with Monty][g]<br>[@MattGGGG](usecases/650.md)
 
-</td></tr>
-<tr><td id=case-622>
+</td><td id=case-622>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]<br>[Add Interactive Light Controls to a Second Room][g]<br>[@rafiroutes](usecases/622.md)
 
-</td><td id=case-621>
+</td></tr>
+<tr><td id=case-621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]<br>[Explore a Miniature Cyber Town in Three.js][g]<br>[@0xTanlang](usecases/621.md)
 
@@ -1281,12 +1312,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]<br>[Build Six Interactive Asset Demos with Codex][g]<br>[@Caoy86683](usecases/620.md)
 
-</td></tr>
-<tr><td id=case-619>
+</td><td id=case-619>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]<br>[Build a Retro Arcade Landing Page][g]<br>[@colerepo](usecases/619.md)
 
-</td><td id=case-568>
+</td></tr>
+<tr><td id=case-568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]<br>[Turn a Painting into an Interactive Riddle Scene][g]<br>[@xiaolongc226](usecases/568.md)
 
@@ -1294,12 +1325,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]<br>[Build an Animated Store from Transparent Product Stickers][g]<br>[@stanmikolajczyk](usecases/567.md)
 
-</td></tr>
-<tr><td id=case-566>
+</td><td id=case-566>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]<br>[Build an Interactive R34 Car Parts Catalog][g]<br>[@kawasaki&#95;aic](usecases/566.md)
 
-</td><td id=case-565>
+</td></tr>
+<tr><td id=case-565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]<br>[Preview Restaurant Views by Seat and Time][g]<br>[@fsm&#95;shimizu](usecases/565.md)
 
@@ -1307,12 +1338,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]<br>[Build an Interior Lighting Simulator][g]<br>[@fsm&#95;shimizu](usecases/564.md)
 
-</td></tr>
-<tr><td id=case-563>
+</td><td id=case-563>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]<br>[Add a Focus Ring to a Shoppable Product Scene][g]<br>[@stanmikolajczyk](usecases/563.md)
 
-</td><td id=case-561>
+</td></tr>
+<tr><td id=case-561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]<br>[Drive a Canvas Page with Scroll-Synced Frames][g]<br>[@dawei38](usecases/561.md)
 
@@ -1320,12 +1351,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>][g]<br>[Build a Live Chocolate Product Site with Scroll Motion][g]<br>[@viktoroddy](usecases/560.md)
 
-</td></tr>
-<tr><td id=case-559>
+</td><td id=case-559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]<br>[Combine Transparent Visuals with a Scroll Website Skill][g]<br>[@himanshubuildss](usecases/559.md)
 
-</td><td id=case-555>
+</td></tr>
+<tr><td id=case-555>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]<br>[Animate Ten SVG Parts on an Isometric Site][g]<br>[@husky&#95;&#95;create](usecases/555.md)
 
@@ -1333,12 +1364,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]<br>[Animate a noodle recipe as the reader scrolls][g]<br>[@Tao100086](usecases/474.md)
 
-</td></tr>
-<tr><td id=case-417>
+</td><td id=case-417>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]<br>[Interactive Cards with Transparent Assets][g]<br>[@DDJCXX](usecases/417.md)
 
-</td><td id=case-366>
+</td></tr>
+<tr><td id=case-366>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]<br>[Use generated skins for eight playable instruments][g]<br>[@sunset&#95;evm](usecases/366.md)
 
@@ -1346,12 +1377,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>][g]<br>[Generate transparent icons for website redesign][g]<br>[@LucianoMattica](usecases/347.md)
 
-</td></tr>
-<tr><td id=case-345>
+</td><td id=case-345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]<br>[Bake a gingerbread house in a scrolling site][g]<br>[@MiraOnCode](usecases/345.md)
 
-</td><td id=case-328>
+</td></tr>
+<tr><td id=case-328>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]<br>[Build an open-source canvas editor][g]<br>[@codyschneider](usecases/328.md)
 
@@ -1359,12 +1390,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]<br>[Interactive wallpapers for lo-rain][g]<br>[@LockerzLBR](usecases/287.md)
 
-</td></tr>
-<tr><td id=case-282>
+</td><td id=case-282>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]<br>[Build a website with generated transparent bag objects][g]<br>[@chanelluuh](usecases/282.md)
 
-</td><td id=case-271>
+</td></tr>
+<tr><td id=case-271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]<br>[Build a scene from generated references and textures][g]<br>[@exitcode0dev](usecases/271.md)
 
@@ -1372,12 +1403,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]<br>[Build a 3D brand tool with two images][g]<br>[@zazzygfx](usecases/266.md)
 
-</td></tr>
-<tr><td id=case-264>
+</td><td id=case-264>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]<br>[Product imagery for a scrolling landing page][g]<br>[@brunosolenne](usecases/264.md)
 
-</td><td id=case-245>
+</td></tr>
+<tr><td id=case-245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]<br>[Build three interactive photograph demos][g]<br>[@Infoxicador](usecases/245.md)
 
@@ -1385,12 +1416,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]<br>[Prototype three interactive demos with generated image assets][g]<br>[@dhruvalgolakiya](usecases/209.md)
 
-</td></tr>
-<tr><td id=case-207>
+</td><td id=case-207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]<br>[Relight an interactive canvas with generated material maps][g]<br>[@jie&#95;taka25956](usecases/207.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Build a browser dungeon game with generated assets][g]<br>[@akokoi1](usecases/182.md)
 
@@ -1398,12 +1429,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]<br>[View a Nano Banana 3 and Gemini Neon web demo][g]<br>[@guanmo&#95;ai](usecases/181.md)
 
-</td></tr>
-<tr><td id=case-179>
+</td><td id=case-179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]<br>[Turn a generated design into a working site with Claude][g]<br>[@amananimates](usecases/179.md)
 
-</td><td id=case-178>
+</td></tr>
+<tr><td id=case-178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]<br>[Grow moss and paint on a 2.5D scene][g]<br>[@yixiang6688](usecases/178.md)
 
@@ -1411,12 +1442,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]<br>[Relight the Washington Square arch across five depth layers][g]<br>[@koraykv](usecases/177.md)
 
-</td></tr>
-<tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]<br>[Animate separated layers with WebGL meshes][g]<br>[@kumi0708](usecases/173.md)
 
-</td><td>
+</td></tr>
+<tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>][g]<br>[Turn an illustration into a KomaRig avatar][g]<br>[@iamai&#95;omni](usecases/171.md)
 
@@ -1424,12 +1455,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]<br>[Rig an interactive whale avatar][g]<br>[@evanpunk2077](usecases/170.md)
 
-</td></tr>
-<tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]<br>[Track a face with a 47-part character rig][g]<br>[@misakagogogo](usecases/169.md)
 
-</td><td id=case-116>
+</td></tr>
+<tr><td id=case-116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]<br>[Build an interactive Advent Calendar][g]<br>[@fofrAI](usecases/116.md)
 
@@ -1437,12 +1468,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]<br>[Iterate on a webpage inside Antigravity][g]<br>[@thtbee&#95;](usecases/113.md)
 
-</td></tr>
-<tr><td id=case-112>
+</td><td id=case-112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]<br>[Build an interactive interior from a flat image][g]<br>[@Angaisb&#95;](usecases/112.md)
 
-</td><td id=case-109>
+</td></tr>
+<tr><td id=case-109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]<br>[Turn a pastry illustration into an interactive webpage][g]<br>[@viktoroddy](usecases/109.md)
 
@@ -1450,12 +1481,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>][g]<br>[Use an agent to implement a generated webpage concept][g]<br>[@Voxyz&#95;ai](usecases/106.md)
 
-</td></tr>
-<tr><td id=case-104>
+</td><td id=case-104>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]<br>[View a generated panorama in a browser][g]<br>[@Angaisb&#95;](usecases/104.md)
 
-</td><td id=case-101>
+</td></tr>
+<tr><td id=case-101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]<br>[Use generated maps for real-time relighting][g]<br>[@sunset&#95;evm](usecases/101.md)
 
@@ -1463,12 +1494,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]<br>[Animate a browser scene with Three.js][g]<br>[@SnooptyX](usecases/99.md)
 
-</td></tr>
-<tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]<br>[Rig generated assets in plain HTML and JavaScript][g]<br>[@dextune](usecases/98.md)
 
-</td><td id=case-97>
+</td></tr>
+<tr><td id=case-97>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]<br>[Build twelve interactive web scenes][g]<br>[@boringmarketer](usecases/97.md)
 
@@ -1476,12 +1507,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]<br>[Build an interactive site from a browser concept][g]<br>[@Layton&#95;Gott](usecases/95.md)
 
-</td></tr>
-<tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]<br>[Build a transparent sprite tool from a reference image][g]<br>[@fofrAI](usecases/88.md)
 
-</td><td id=case-87>
+</td></tr>
+<tr><td id=case-87>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]<br>[Relight a single-image scene in the browser][g]<br>[@xikhar](usecases/87.md)
 
@@ -1489,7 +1520,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]<br>[Relight a Tokyo jazz bar with four generated maps][g]<br>[@m4lkxx](usecases/23.md)
 
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -1497,22 +1528,35 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 ## 🎮 Game Development
 
-[Sprites & sprite sheets](#game-sprites) (64) · [Playable games](#game-playable) (58) · [Scenes & other game assets](#game-scenes) (54)
+[Sprites & sprite sheets](#game-sprites) (67) · [Playable games](#game-playable) (59) · [Scenes & other game assets](#game-scenes) (59)
 
 <a id="game-sprites"></a>
 
 ### Sprites & sprite sheets
 
 <table><tbody valign=top>
-<tr><td id=case-1561 width=33%>
+<tr><td id=case-1671 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89002492c9.gif width=276>][g]<br>[One hundred RPG items from ten sheets][g]<br>[@FiniYang](usecases/nb3-1671.md)
+
+</td><td id=case-1672 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f44a918b9.jpg width=276>][g]<br>[Sleepwalking pixel sprites in three poses][g]<br>[@egonsung](usecases/nb3-1672.md)
+
+</td><td id=case-1673 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6f037c136.jpg width=276>][g]<br>[Evidence and location sheets for a detective game][g]<br>[@OHoln](usecases/nb3-1673.md)
+
+</td></tr>
+<tr><td id=case-1561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27910679aa.gif width=276>][g]<br>[Eight directions from one sprite sheet][g]<br>[@Cayden970207](usecases/nb3-1561.md)
 
-</td><td id=case-1562 width=33%>
+</td><td id=case-1562>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>][g]<br>[Gunner and Nian battle assets][g]<br>[@luyuan-cpp](usecases/nb3-1562.md)
 
-</td><td id=case-1649 width=33%>
+</td><td id=case-1649>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>][g]<br>[A pirate ship turnaround][g]<br>[@realBreezyBee](usecases/nb3-1649.md)
 
@@ -1789,7 +1833,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Playable games
 
 <table><tbody valign=top>
-<tr><td id=case-1565 width=33%>
+<tr><td id=case-1674 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b06014aa68.gif width=276>][g]<br>[Separate card art from gameplay code][g]<br>[@ryannoonan5](usecases/nb3-1674.md)
+
+</td><td id=case-1565 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>][g]<br>[Spot the difference in a democracy game][g]<br>[@mattsue1003](usecases/nb3-1565.md)
 
@@ -1797,12 +1845,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e1912b7244.jpg width=276>][g]<br>[Four Balloons on a Greek island][g]<br>[@detherionx](usecases/nb3-1566.md)
 
-</td><td id=case-1567 width=33%>
+</td></tr>
+<tr><td id=case-1567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>][g]<br>[Duel in a volcanic arena][g]<br>[@Py14aK](usecases/nb3-1567.md)
 
-</td></tr>
-<tr><td id=case-1591>
+</td><td id=case-1591>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]<br>[A 2013-style mobile prototype][g]<br>[@geniusendy](usecases/nb3-1591.md)
 
@@ -1810,12 +1858,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]<br>[PlopTown in Godot][g]<br>[@indrazm](usecases/nb3-1614.md)
 
-</td><td id=case-1435>
+</td></tr>
+<tr><td id=case-1435>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276>][g]<br>[Hidden Sun visual novel][g]<br>[@anpesetskaya](usecases/nb3-1435.md)
 
-</td></tr>
-<tr><td id=case-1436>
+</td><td id=case-1436>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>][g]<br>[Cabbage rescue in Unity][g]<br>[@mariadatlova8-glitch](usecases/nb3-1436.md)
 
@@ -1823,12 +1871,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]<br>[Lantern Keepers][g]<br>[@zyinghai](usecases/nb3-1451.md)
 
-</td><td id=case-1453>
+</td></tr>
+<tr><td id=case-1453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]<br>[Sleigh under a 360° sky][g]<br>[@Atlas3DAI](usecases/nb3-1453.md)
 
-</td></tr>
-<tr><td id=case-1460>
+</td><td id=case-1460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]<br>[Walkable pixel town][g]<br>[@That1AiGuy](usecases/nb3-1460.md)
 
@@ -1836,12 +1884,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276>][g]<br>[Christmas repository puzzles][g]<br>[@CharlyCastrejon](usecases/nb3-1335.md)
 
-</td><td id=case-1353>
+</td></tr>
+<tr><td id=case-1353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]<br>[Walkable pixel office][g]<br>[@evanpunk2077](usecases/nb3-1353.md)
 
-</td></tr>
-<tr><td id=case-1228>
+</td><td id=case-1228>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]<br>[Robot jump test][g]<br>[@lnbnghng1827351](usecases/nb3-1228.md)
 
@@ -1849,12 +1897,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]<br>[Hand-tracked shadow theatre][g]<br>[@soloplayer&#95;lee](usecases/nb3-1229.md)
 
-</td><td id=case-1230>
+</td></tr>
+<tr><td id=case-1230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]<br>[The Corridor][g]<br>[@joeychilson](usecases/nb3-1230.md)
 
-</td></tr>
-<tr><td id=case-1231>
+</td><td id=case-1231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]<br>[Walk through ukiyo-e][g]<br>[@ohmygameai](usecases/nb3-1231.md)
 
@@ -1862,12 +1910,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]<br>[Midair style switch][g]<br>[@sunset&#95;evm](usecases/nb3-1232.md)
 
-</td><td id=case-1233>
+</td></tr>
+<tr><td id=case-1233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]<br>[Shiba walking reference][g]<br>[@NotInYourFeed](usecases/nb3-1233.md)
 
-</td></tr>
-<tr><td id=case-1234>
+</td><td id=case-1234>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]<br>[Neon Order maps][g]<br>[@&#95;&#95;orderandchaos](usecases/nb3-1234.md)
 
@@ -1875,12 +1923,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276>][g]<br>[Crimson Inn expressions][g]<br>[@byronzen](usecases/nb3-1239.md)
 
-</td><td id=case-1119>
+</td></tr>
+<tr><td id=case-1119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]<br>[MIU on two screens][g]<br>[@Delroy715](usecases/nb3-1119.md)
 
-</td></tr>
-<tr><td id=case-1120>
+</td><td id=case-1120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]<br>[Side-scroller generator][g]<br>[@KenTheRogers](usecases/nb3-1120.md)
 
@@ -1888,12 +1936,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]<br>[Calculus visual novel][g]<br>[@AlexTanbz](usecases/nb3-1121.md)
 
-</td><td id=case-1122>
+</td></tr>
+<tr><td id=case-1122>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]<br>[Pelican arena][g]<br>[@zhkepq](usecases/nb3-1122.md)
 
-</td></tr>
-<tr><td id=case-1125>
+</td><td id=case-1125>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]<br>[Cross-platform 2D game][g]<br>[@Pumpnasterr](usecases/nb3-1125.md)
 
@@ -1901,12 +1949,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276>][g]<br>[Paper plane over Andean rooftops][g]<br>[@dbanegasl](usecases/nb3-1096.md)
 
-</td><td id=case-996>
+</td></tr>
+<tr><td id=case-996>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]<br>[Playable pixel map][g]<br>[@lucianlamp](usecases/nb3-996.md)
 
-</td></tr>
-<tr><td id=case-997>
+</td><td id=case-997>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]<br>[Side-view fighter][g]<br>[@aiiii498](usecases/nb3-997.md)
 
@@ -1914,12 +1962,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]<br>[360° exploration game][g]<br>[@soyukke&#95;game](usecases/nb3-884.md)
 
-</td><td id=case-885>
+</td></tr>
+<tr><td id=case-885>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276>][g]<br>[Coloring game][g]<br>[@antonyaigc](usecases/nb3-885.md)
 
-</td></tr>
-<tr><td id=case-886>
+</td><td id=case-886>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]<br>[Mechanical hidden objects][g]<br>[@aollivier82](usecases/nb3-886.md)
 
@@ -1927,12 +1975,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]<br>[Three playable Kyoto streets][g]<br>[@adayer&#95;](usecases/nb3-813.md)
 
-</td><td id=case-696>
+</td></tr>
+<tr><td id=case-696>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]<br>[Six-layer side scroller][g]<br>[@UT&#95;Codex](usecases/nb3-696.md)
 
-</td></tr>
-<tr><td id=case-740>
+</td><td id=case-740>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]<br>[Six playable mobile ads][g]<br>[@rckprtr](usecases/nb3-740.md)
 
@@ -1940,12 +1988,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]<br>[Playable farm][g]<br>[@0xBakeer](usecases/nb3-799.md)
 
-</td><td id=case-647>
+</td></tr>
+<tr><td id=case-647>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]<br>[Build a Side-Scrolling Game from Depth Layers][g]<br>[@xiangjun666&#95;](usecases/647.md)
 
-</td></tr>
-<tr><td id=case-615>
+</td><td id=case-615>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]<br>[Turn a Generated Scene into 3D Assets][g]<br>[@kevin&#95;t&#95;ngo](usecases/615.md)
 
@@ -1953,12 +2001,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]<br>[Build Seven Playable Browser Strategy Levels][g]<br>[@bofindsdaily](usecases/614.md)
 
-</td><td id=case-545>
+</td></tr>
+<tr><td id=case-545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]<br>[Make a 2D RPG with Generated Art][g]<br>[@21stSellout](usecases/545.md)
 
-</td></tr>
-<tr><td id=case-544>
+</td><td id=case-544>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]<br>[Build a Point-and-Click Adventure from Scene Assets][g]<br>[@dangeislerjr](usecases/544.md)
 
@@ -1966,12 +2014,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]<br>[Turn a Desk into a Playable Mini-Golf Course][g]<br>[@ishuagra02](usecases/543.md)
 
-</td><td id=case-534>
+</td></tr>
+<tr><td id=case-534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]<br>[Build a Pixel Action Game with Google Flow][g]<br>[@arito&#95;si](usecases/534.md)
 
-</td></tr>
-<tr><td id=case-533>
+</td><td id=case-533>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]<br>[Build a Hospital Arcade Game with Generated Assets][g]<br>[@luccacerf](usecases/533.md)
 
@@ -1979,12 +2027,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]<br>[Turn a Character Sprite Sheet into a Mini-Game][g]<br>[@That1AiGuy](usecases/513.md)
 
-</td><td id=case-503>
+</td></tr>
+<tr><td id=case-503>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]<br>[Build a pixel arena game from image assets][g]<br>[@kevin&#95;t&#95;ngo](usecases/503.md)
 
-</td></tr>
-<tr><td id=case-410>
+</td><td id=case-410>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]<br>[Prototype a 2.5D metroidvania with generated art][g]<br>[@OmniStormGaming](usecases/410.md)
 
@@ -1992,12 +2040,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]<br>[Build a playable skating game from thirteen images][g]<br>[@scottcents](usecases/408.md)
 
-</td><td id=case-349>
+</td></tr>
+<tr><td id=case-349>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]<br>[Prototype a Paris side-scroller with pixel art][g]<br>[@rnaud](usecases/349.md)
 
-</td></tr>
-<tr><td id=case-338>
+</td><td id=case-338>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]<br>[Build a browser RPG from one concept image][g]<br>[@NotInYourFeed](usecases/338.md)
 
@@ -2005,12 +2053,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]<br>[Bring one generated world image into a playable game][g]<br>[@Aygramm&#95;](usecases/331.md)
 
-</td><td id=case-326>
+</td></tr>
+<tr><td id=case-326>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]<br>[Prototype a retro desert RTS][g]<br>[@akartit](usecases/326.md)
 
-</td></tr>
-<tr><td id=case-295>
+</td><td id=case-295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]<br>[Build a playable samurai boss fight][g]<br>[@21stSellout](usecases/295.md)
 
@@ -2018,12 +2066,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]<br>[Combine Spawn and Nano Banana for an indie game][g]<br>[@Pumpnasterr](usecases/277.md)
 
-</td><td id=case-270>
+</td></tr>
+<tr><td id=case-270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]<br>[Turn scene art into a playable 3D prototype][g]<br>[@&#95;yatharthg](usecases/270.md)
 
-</td></tr>
-<tr><td id=case-227>
+</td><td id=case-227>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]<br>[Build a playable Antigravity game prototype][g]<br>[@ai&#95;for&#95;success](usecases/227.md)
 
@@ -2031,16 +2079,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]<br>[Build a browser dungeon game with generated assets][g]<br>[@akokoi1](usecases/182.md)
 
-</td><td id=case-105>
+</td></tr>
+<tr><td id=case-105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>][g]<br>[Build the Cyber Steel game prototype][g]<br>[@LyalinDotCom](usecases/105.md)
 
-</td></tr>
-<tr><td id=case-90>
+</td><td id=case-90>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]<br>[Prototype a playable game from one picture][g]<br>[@henrik&#95;gombos](usecases/90.md)
 
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -2048,24 +2096,46 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Scenes & other game assets
 
 <table><tbody valign=top>
-<tr><td id=case-1563 width=33%>
+<tr><td id=case-1675 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg width=276>][g]<br>[Three cat sprites guide a story cover][g]<br>[@kevinwithay](usecases/nb3-1675.md)
+
+</td><td id=case-1676 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d388fd375c.jpg width=276>][g]<br>[Character sheets for a shared holiday village][g]<br>[@alchemyagentic](usecases/nb3-1676.md)
+
+</td><td id=case-1677 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c80daee97.gif width=276>][g]<br>[From a knife concept to a first-person view][g]<br>[@chazm&#95;ball](usecases/nb3-1677.md)
+
+</td></tr>
+<tr><td id=case-1678>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f831afcb.gif width=276>][g]<br>[NPC references for a crowd with varied clothing][g]<br>[@chazm&#95;ball](usecases/nb3-1678.md)
+
+</td><td id=case-1679>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38e869002f.gif width=276>][g]<br>[Game interface options from one screenshot][g]<br>[@chazm&#95;ball](usecases/nb3-1679.md)
+
+</td><td id=case-1563>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06ff9bf86c.jpg width=276>][g]<br>[Spring festival on a hex map][g]<br>[@luyuan-cpp](usecases/nb3-1563.md)
 
-</td><td id=case-1564 width=33%>
+</td></tr>
+<tr><td id=case-1564>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e3c74e00d.jpg width=276>][g]<br>[Steelwake loading screens][g]<br>[@fairy-pitta](usecases/nb3-1564.md)
 
-</td><td id=case-1437 width=33%>
+</td><td id=case-1437>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>][g]<br>[Nine-tile isometric street][g]<br>[@cayden970207](usecases/nb3-1437.md)
 
-</td></tr>
-<tr><td id=case-1454>
+</td><td id=case-1454>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276>][g]<br>[Scuba simulator concept][g]<br>[@jasteinerman](usecases/nb3-1454.md)
 
-</td><td id=case-1458>
+</td></tr>
+<tr><td id=case-1458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]<br>[Card game splash screen][g]<br>[@gf&#95;t97](usecases/nb3-1458.md)
 
@@ -2073,12 +2143,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]<br>[Sharpening a pixel street][g]<br>[@eliza&#95;huang](usecases/nb3-1462.md)
 
-</td></tr>
-<tr><td id=case-1350>
+</td><td id=case-1350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]<br>[Fox path in four planes][g]<br>[@achabuild](usecases/nb3-1350.md)
 
-</td><td id=case-1354>
+</td></tr>
+<tr><td id=case-1354>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]<br>[Oathrend interface and textures][g]<br>[@wlgns5388](usecases/nb3-1354.md)
 
@@ -2086,12 +2156,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]<br>[Pixel record bar][g]<br>[@Cayden970207](usecases/nb3-1226.md)
 
-</td></tr>
-<tr><td id=case-1235>
+</td><td id=case-1235>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]<br>[Consistent horror locations][g]<br>[@pepper0man](usecases/nb3-1235.md)
 
-</td><td id=case-1236>
+</td></tr>
+<tr><td id=case-1236>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276>][g]<br>[Realism targets][g]<br>[@adarshmotion](usecases/nb3-1236.md)
 
@@ -2099,12 +2169,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>][g]<br>[Three village moods][g]<br>[@littlelilis](usecases/nb3-1237.md)
 
-</td></tr>
-<tr><td id=case-1240>
+</td><td id=case-1240>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276>][g]<br>[Lantern Wax Seal][g]<br>[@sculptuscode](usecases/nb3-1240.md)
 
-</td><td id=case-1118>
+</td></tr>
+<tr><td id=case-1118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>][g]<br>[48 village parts][g]<br>[@littlelilis](usecases/nb3-1118.md)
 
@@ -2112,12 +2182,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>][g]<br>[Mountain road layout][g]<br>[@mertcobanov](usecases/nb3-1123.md)
 
-</td></tr>
-<tr><td id=case-1124>
+</td><td id=case-1124>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]<br>[Paper scenery][g]<br>[@fsm&#95;shimizu](usecases/nb3-1124.md)
 
-</td><td id=case-1177>
+</td></tr>
+<tr><td id=case-1177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]<br>[Race car turnarounds][g]<br>[@agusegui](usecases/nb3-1177.md)
 
@@ -2125,12 +2195,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>][g]<br>[Kart track scenery][g]<br>[@rootsglasssupplyco](usecases/nb3-1190.md)
 
-</td></tr>
-<tr><td id=case-1196>
+</td><td id=case-1196>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>][g]<br>[Fortress backdrops][g]<br>[@JustinCarmony](usecases/nb3-1196.md)
 
-</td><td id=case-1198>
+</td></tr>
+<tr><td id=case-1198>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276>][g]<br>[Game HUD redesign][g]<br>[@SoCal-AI-Labs](usecases/nb3-1198.md)
 
@@ -2138,12 +2208,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276>][g]<br>[Embervale survival game artwork][g]<br>[@amongusDoes](usecases/nb3-1099.md)
 
-</td></tr>
-<tr><td id=case-998>
+</td><td id=case-998>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]<br>[Pixel collisions][g]<br>[@Cayden970207](usecases/nb3-998.md)
 
-</td><td id=case-999>
+</td></tr>
+<tr><td id=case-999>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]<br>[Walk inside a photo][g]<br>[@soidasoidakenvx](usecases/nb3-999.md)
 
@@ -2151,12 +2221,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276>][g]<br>[Strategy portraits][g]<br>[@NickEMoran](usecases/nb3-1004.md)
 
-</td></tr>
-<tr><td id=case-1005>
+</td><td id=case-1005>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276>][g]<br>[Game concept art][g]<br>[@orcdev](usecases/nb3-1005.md)
 
-</td><td id=case-1006>
+</td></tr>
+<tr><td id=case-1006>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>][g]<br>[Baseball graphics][g]<br>[@PinstripeDerek](usecases/nb3-1006.md)
 
@@ -2164,12 +2234,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276>][g]<br>[Text-only scenery][g]<br>[@ShinChven](usecases/nb3-1007.md)
 
-</td></tr>
-<tr><td id=case-887>
+</td><td id=case-887>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]<br>[Battlefield depth and shadows][g]<br>[@DangoRin](usecases/nb3-887.md)
 
-</td><td id=case-888>
+</td></tr>
+<tr><td id=case-888>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]<br>[Flashlight in a painted room][g]<br>[@ottershrine](usecases/nb3-888.md)
 
@@ -2177,12 +2247,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]<br>[Light behind columns][g]<br>[@ottershrine](usecases/nb3-889.md)
 
-</td></tr>
-<tr><td id=case-890>
+</td><td id=case-890>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]<br>[Fantasy world sprites][g]<br>[@Cayden970207](usecases/nb3-890.md)
 
-</td><td id=case-891>
+</td></tr>
+<tr><td id=case-891>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]<br>[Quest art to 3D][g]<br>[@szounft](usecases/nb3-891.md)
 
@@ -2190,12 +2260,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276>][g]<br>[Goat game asset][g]<br>[@gt&#95;eros](usecases/nb3-892.md)
 
-</td></tr>
-<tr><td id=case-894>
+</td><td id=case-894>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]<br>[Layered pixel scenery][g]<br>[@artlantiko](usecases/nb3-894.md)
 
-</td><td id=case-754>
+</td></tr>
+<tr><td id=case-754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>][g]<br>[Dense pixel maps][g]<br>[@bhogames](usecases/nb3-754.md)
 
@@ -2203,12 +2273,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]<br>[Integrate Animated NPCs into a Game Scene][g]<br>[@Cayden970207](usecases/660.md)
 
-</td></tr>
-<tr><td id=case-376>
+</td><td id=case-376>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]<br>[Replace a Godot graybox with aligned visual plates][g]<br>[@HospitalityMack](usecases/376.md)
 
-</td><td id=case-720>
+</td></tr>
+<tr><td id=case-720>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]<br>[Spine monster rig][g]<br>[@solvenode&#95;games](usecases/nb3-720.md)
 
@@ -2216,12 +2286,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]<br>[Convert Painted Joint Markers into Roblox Poses][g]<br>[@YorusDevs](usecases/649.md)
 
-</td></tr>
-<tr><td id=case-540>
+</td><td id=case-540>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276>][g]<br>[Turn a Character Reference Sheet into Game Assets][g]<br>[@rhizanthemum](usecases/540.md)
 
-</td><td id=case-535>
+</td></tr>
+<tr><td id=case-535>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]<br>[Paint a Maze Solution into the Game Map][g]<br>[@KanaWorks&#95;AI](usecases/535.md)
 
@@ -2229,12 +2299,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]<br>[Render procedural fences and grass with splats][g]<br>[@JungleSilicon](usecases/464.md)
 
-</td></tr>
-<tr><td id=case-395>
+</td><td id=case-395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>][g]<br>[Point-and-click adventure game background][g]<br>[@javilopen](usecases/395.md)
 
-</td><td id=case-352>
+</td></tr>
+<tr><td id=case-352>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>][g]<br>[Split a game screen into six layers][g]<br>[@t&#95;skjp](usecases/352.md)
 
@@ -2242,12 +2312,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]<br>[Build a navigable lagoon from concept art][g]<br>[@morsenxxx](usecases/333.md)
 
-</td></tr>
-<tr><td id=case-296>
+</td><td id=case-296>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]<br>[Turn one illustration into a layered game stage][g]<br>[@toorigin](usecases/296.md)
 
-</td><td id=case-288>
+</td></tr>
+<tr><td id=case-288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276>][g]<br>[Game Asset Generation and Output Sizing][g]<br>[@Fushimirio](usecases/288.md)
 
@@ -2255,12 +2325,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276>][g]<br>[Prepare image references for Tripo][g]<br>[@LidaMidorin](usecases/194.md)
 
-</td></tr>
-<tr><td id=case-188>
+</td><td id=case-188>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>][g]<br>[Create 2D assets and vector logos with Savi][g]<br>[@spawn](usecases/188.md)
 
-</td><td id=case-110>
+</td></tr>
+<tr><td id=case-110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]<br>[Develop game assets in Google Antigravity][g]<br>[@kevinhou22](usecases/110.md)
 
@@ -2268,12 +2338,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]<br>[Send four character views to Tripo multiview][g]<br>[@OdinLovis](usecases/93.md)
 
-</td></tr>
-<tr><td id=case-92>
+</td><td id=case-92>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276>][g]<br>[Turn generated three-view drawings into a Tripo model][g]<br>[@de&#95;nier&#95;ai](usecases/92.md)
 
-</td><td id=case-45>
+</td></tr>
+<tr><td id=case-45>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276>][g]<br>[Preserve illustration style in a three-view sheet][g]<br>[@npressoworks](usecases/45.md)
 
@@ -2281,7 +2351,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276>][g]<br>[Convert a map pin into an isometric landmark][g]<br>[@tetumemo](usecases/6.md)
 
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -2289,24 +2359,46 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ## 🧊 3D Textures & Blender
 
 <table><tbody valign=top>
-<tr><td id=case-1568 width=33%>
+<tr><td id=case-1680 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif width=276>][g]<br>[Relight a watchmaker’s bench with four maps][g]<br>[@vipi-n](usecases/nb3-1680.md)
+
+</td><td id=case-1681 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d274142176.jpg width=276>][g]<br>[One bathhouse image yields 24 reusable materials][g]<br>[@gokayfem](usecases/nb3-1681.md)
+
+</td><td id=case-1682 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c70e456ee3.jpg width=276>][g]<br>[Match a Blender scene to its concept art][g]<br>[@hjlld](usecases/nb3-1682.md)
+
+</td></tr>
+<tr><td id=case-1683>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e370d63647.jpg width=276>][g]<br>[Modular reliefs for a one-pillar pagoda][g]<br>[@duongnq2798](usecases/nb3-1683.md)
+
+</td><td id=case-1684>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49189de57b.gif width=276>][g]<br>[Character turnarounds guide a Blender model][g]<br>[@Francesco149](usecases/nb3-1684.md)
+
+</td><td id=case-1568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]<br>[Two meshes for a Song lantern][g]<br>[@fxmqs](usecases/nb3-1568.md)
 
-</td><td id=case-1569 width=33%>
+</td></tr>
+<tr><td id=case-1569>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>][g]<br>[Ten PBR materials in Cycles][g]<br>[@daniil&#95;barash](usecases/nb3-1569.md)
 
-</td><td id=case-1570 width=33%>
+</td><td id=case-1570>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]<br>[Many hairstyles on one mesh][g]<br>[@fe&#95;yukichi](usecases/nb3-1570.md)
 
-</td></tr>
-<tr><td id=case-1571>
+</td><td id=case-1571>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]<br>[A procedural body from reference art][g]<br>[@asuka&#95;&#95;create](usecases/nb3-1571.md)
 
-</td><td id=case-1572>
+</td></tr>
+<tr><td id=case-1572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>][g]<br>[Head turns that broke consistency][g]<br>[@nightmare313646](usecases/nb3-1572.md)
 
@@ -2314,12 +2406,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]<br>[Turntable against the front view][g]<br>[@stevenke1981](usecases/nb3-1573.md)
 
-</td></tr>
-<tr><td id=case-1574>
+</td><td id=case-1574>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>][g]<br>[ECHO-9 corridor kit][g]<br>[@Fausting777](usecases/nb3-1574.md)
 
-</td><td id=case-1575>
+</td></tr>
+<tr><td id=case-1575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]<br>[Dioramas with clean backgrounds][g]<br>[@sunset&#95;evm](usecases/nb3-1575.md)
 
@@ -2327,12 +2419,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]<br>[A Gaussian splat miniature][g]<br>[@sunset&#95;evm](usecases/nb3-1576.md)
 
-</td></tr>
-<tr><td id=case-1577>
+</td><td id=case-1577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]<br>[Stones by a cherry pond][g]<br>[@evanpunk2077](usecases/nb3-1577.md)
 
-</td><td id=case-1618>
+</td></tr>
+<tr><td id=case-1618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]<br>[Game figure without Tripo][g]<br>[@purohatsu](usecases/nb3-1618.md)
 
@@ -2340,12 +2432,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]<br>[Stylized Unreal set][g]<br>[@rollacode](usecases/nb3-1627.md)
 
-</td></tr>
-<tr><td id=case-1632>
+</td><td id=case-1632>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]<br>[Twelve chess pieces][g]<br>[@SpenserFX](usecases/nb3-1632.md)
 
-</td><td id=case-1638>
+</td></tr>
+<tr><td id=case-1638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]<br>[Depth behind a dance][g]<br>[@UFO2002616](usecases/nb3-1638.md)
 
@@ -2353,12 +2445,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]<br>[Pudong Airport in 3D][g]<br>[@andrewsun74](usecases/nb3-1642.md)
 
-</td></tr>
-<tr><td id=case-1463>
+</td><td id=case-1463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>][g]<br>[Painted PBR surfaces][g]<br>[@layer&#95;ai](usecases/nb3-1463.md)
 
-</td><td id=case-1464>
+</td></tr>
+<tr><td id=case-1464>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]<br>[Texturing a Tripo mesh][g]<br>[@luccacerf](usecases/nb3-1464.md)
 
@@ -2366,12 +2458,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]<br>[Inside snowy Kyoto][g]<br>[@mizugame&#95;22](usecases/nb3-1465.md)
 
-</td></tr>
-<tr><td id=case-1466>
+</td><td id=case-1466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]<br>[Stop motion from render passes][g]<br>[@YuLin807](usecases/nb3-1466.md)
 
-</td><td id=case-1467>
+</td></tr>
+<tr><td id=case-1467>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]<br>[From portrait to Tripo model][g]<br>[@ikura&#95;no&#95;oyaji](usecases/nb3-1467.md)
 
@@ -2379,12 +2471,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]<br>[From Blender to a video frame][g]<br>[@AmirMushich](usecases/nb3-1468.md)
 
-</td></tr>
-<tr><td id=case-1470>
+</td><td id=case-1470>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>][g]<br>[Office reconstruction][g]<br>[@lubos&#95;volkov](usecases/nb3-1470.md)
 
-</td><td id=case-1356>
+</td></tr>
+<tr><td id=case-1356>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]<br>[Eye transfer to VRM][g]<br>[@denobasedenoh](usecases/nb3-1356.md)
 
@@ -2392,12 +2484,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]<br>[Turnarounds to Blender][g]<br>[@supertommy](usecases/nb3-1357.md)
 
-</td></tr>
-<tr><td id=case-1358>
+</td><td id=case-1358>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276>][g]<br>[Five-view building add-on][g]<br>[@snaggyuk](usecases/nb3-1358.md)
 
-</td><td id=case-1359>
+</td></tr>
+<tr><td id=case-1359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]<br>[Blockout to town][g]<br>[@suemaruuuuuuX](usecases/nb3-1359.md)
 
@@ -2405,12 +2497,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276>][g]<br>[Unreal room study][g]<br>[@jmtdev0](usecases/nb3-1360.md)
 
-</td></tr>
-<tr><td id=case-1361>
+</td><td id=case-1361>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]<br>[One hairstyle, three views][g]<br>[@AlpaguYavuz](usecases/nb3-1361.md)
 
-</td><td id=case-1362>
+</td></tr>
+<tr><td id=case-1362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]<br>[Grayscale head reference][g]<br>[@slot&#95;asuna&#95;ai](usecases/nb3-1362.md)
 
@@ -2418,12 +2510,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276>][g]<br>[Vehicle views to CAD][g]<br>[@hAru&#95;mAki&#95;ch](usecases/nb3-1363.md)
 
-</td></tr>
-<tr><td id=case-1364>
+</td><td id=case-1364>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276>][g]<br>[Planning model seams][g]<br>[@KcMan74](usecases/nb3-1364.md)
 
-</td><td id=case-1367>
+</td></tr>
+<tr><td id=case-1367>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]<br>[Masks to Cryptomatte][g]<br>[@slavoartist](usecases/nb3-1367.md)
 
@@ -2431,12 +2523,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276>][g]<br>[Blender texture pass][g]<br>[@Mockapapella](usecases/nb3-1241.md)
 
-</td></tr>
-<tr><td id=case-1242>
+</td><td id=case-1242>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276>][g]<br>[Three-photo reconstruction][g]<br>[@GaryWales](usecases/nb3-1242.md)
 
-</td><td id=case-1243>
+</td></tr>
+<tr><td id=case-1243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]<br>[Clay head views][g]<br>[@YouMiurakKRF](usecases/nb3-1243.md)
 
@@ -2444,12 +2536,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276>][g]<br>[WebXR kitchen lighting][g]<br>[@spinorama](usecases/nb3-1244.md)
 
-</td></tr>
-<tr><td id=case-1245>
+</td><td id=case-1245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276>][g]<br>[Maple leaf shading][g]<br>[@richardanaya](usecases/nb3-1245.md)
 
-</td><td id=case-1127>
+</td></tr>
+<tr><td id=case-1127>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]<br>[Four-view texturing][g]<br>[@danikkk&#95;wqs](usecases/nb3-1127.md)
 
@@ -2457,12 +2549,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]<br>[Cosmic parallax][g]<br>[@rsensui](usecases/nb3-1128.md)
 
-</td></tr>
-<tr><td id=case-1129>
+</td><td id=case-1129>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]<br>[Unreal Canvas][g]<br>[@UnrealSensei](usecases/nb3-1129.md)
 
-</td><td id=case-1178>
+</td></tr>
+<tr><td id=case-1178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276>][g]<br>[Aligned night maps][g]<br>[@a1254766624](usecases/nb3-1178.md)
 
@@ -2470,12 +2562,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>][g]<br>[Walk-in winter cabin][g]<br>[@jmbherbert](usecases/nb3-1191.md)
 
-</td></tr>
-<tr><td id=case-1203>
+</td><td id=case-1203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>][g]<br>[Four views to a rig][g]<br>[@byronzen](usecases/nb3-1203.md)
 
-</td><td id=case-1098>
+</td></tr>
+<tr><td id=case-1098>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38225a365.jpg width=276>][g]<br>[Terracotta maps for Blender miniatures][g]<br>[@jonathanperis](usecases/nb3-1098.md)
 
@@ -2483,12 +2575,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]<br>[3D character reference][g]<br>[@studio&#95;yebisu](usecases/nb3-1008.md)
 
-</td></tr>
-<tr><td id=case-1009>
+</td><td id=case-1009>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]<br>[Hair alignment][g]<br>[@kabuco&#95;h](usecases/nb3-1009.md)
 
-</td><td id=case-1010>
+</td></tr>
+<tr><td id=case-1010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]<br>[Underwater textures][g]<br>[@Split82](usecases/nb3-1010.md)
 
@@ -2496,12 +2588,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]<br>[Alsace at dusk][g]<br>[@KanaWorks&#95;AI](usecases/nb3-1011.md)
 
-</td></tr>
-<tr><td id=case-1012>
+</td><td id=case-1012>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]<br>[Three-view T-pose][g]<br>[@fe&#95;yukichi](usecases/nb3-1012.md)
 
-</td><td id=case-1013>
+</td></tr>
+<tr><td id=case-1013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]<br>[Blender alley][g]<br>[@sankakuten91256](usecases/nb3-1013.md)
 
@@ -2509,12 +2601,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]<br>[Suitcase world][g]<br>[@goghisl](usecases/nb3-1014.md)
 
-</td></tr>
-<tr><td id=case-1016>
+</td><td id=case-1016>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]<br>[Six-photo room][g]<br>[@AndrewM&#95;Webb](usecases/nb3-1016.md)
 
-</td><td id=case-1017>
+</td></tr>
+<tr><td id=case-1017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>][g]<br>[Forest materials][g]<br>[@piyoroppi](usecases/nb3-1017.md)
 
@@ -2522,12 +2614,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>][g]<br>[Reference to assets][g]<br>[@Maoku](usecases/nb3-1018.md)
 
-</td></tr>
-<tr><td id=case-1019>
+</td><td id=case-1019>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276>][g]<br>[Camera shift repair][g]<br>[@ippanorc](usecases/nb3-1019.md)
 
-</td><td id=case-857>
+</td></tr>
+<tr><td id=case-857>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]<br>[Relight before final rendering][g]<br>[@leozanee](usecases/nb3-857.md)
 
@@ -2535,12 +2627,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]<br>[Pop-up Android wallpaper][g]<br>[@Gogono&#95;Gocha](usecases/nb3-869.md)
 
-</td></tr>
-<tr><td id=case-870>
+</td><td id=case-870>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]<br>[Maps from one illustration][g]<br>[@AndreFrelicot](usecases/nb3-870.md)
 
-</td><td id=case-871>
+</td></tr>
+<tr><td id=case-871>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]<br>[Project night textures in Unreal][g]<br>[@aratamadao](usecases/nb3-871.md)
 
@@ -2548,12 +2640,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]<br>[Single-view depth limits][g]<br>[@supertask&#95;jp](usecases/nb3-872.md)
 
-</td></tr>
-<tr><td id=case-873>
+</td><td id=case-873>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]<br>[Grayscale or normals for Tripo][g]<br>[@Dstudio&#95;ai](usecases/nb3-873.md)
 
-</td><td id=case-874>
+</td></tr>
+<tr><td id=case-874>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]<br>[Blender walk through Seoul][g]<br>[@yesvanrein](usecases/nb3-874.md)
 
@@ -2561,12 +2653,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276>][g]<br>[Recolor a Tripo model][g]<br>[@KcMan74](usecases/nb3-875.md)
 
-</td></tr>
-<tr><td id=case-876>
+</td><td id=case-876>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276>][g]<br>[From shadows to normals][g]<br>[@0x4149&#95;6f6e6c79](usecases/nb3-876.md)
 
-</td><td id=case-877>
+</td></tr>
+<tr><td id=case-877>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]<br>[Color and height for 22 parts][g]<br>[@pipe&#95;render&#95;sub](usecases/nb3-877.md)
 
@@ -2574,12 +2666,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]<br>[Five-map WebGL material][g]<br>[@muvi&#95;ai](usecases/nb3-878.md)
 
-</td></tr>
-<tr><td id=case-743>
+</td><td id=case-743>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]<br>[Blender texture stitching][g]<br>[@Atomic0111](usecases/nb3-743.md)
 
-</td><td id=case-756>
+</td></tr>
+<tr><td id=case-756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]<br>[Abandoned hospital][g]<br>[@akakuma0219](usecases/nb3-756.md)
 
@@ -2587,12 +2679,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]<br>[Texture a Plague Doctor Model in Blender][g]<br>[@andreysuperior](usecases/569.md)
 
-</td></tr>
-<tr><td id=case-774>
+</td><td id=case-774>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]<br>[Texturing a Blender set][g]<br>[@luta&#95;ai](usecases/nb3-774.md)
 
-</td><td id=case-767>
+</td></tr>
+<tr><td id=case-767>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]<br>[Riverside city in Blender][g]<br>[@parumezan6](usecases/nb3-767.md)
 
@@ -2600,12 +2692,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]<br>[Floating island in Blender][g]<br>[@YorusDevs](usecases/nb3-744.md)
 
-</td></tr>
-<tr><td id=case-686>
+</td><td id=case-686>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>][g]<br>[Make Forest-Floor and Bark Textures for a Game][g]<br>[@arcwrightengine](usecases/686.md)
 
-</td><td id=case-651>
+</td></tr>
+<tr><td id=case-651>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>][g]<br>[Design a Music Plugin Interface with Blender][g]<br>[@BusyWorksBeats](usecases/651.md)
 
@@ -2613,12 +2705,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]<br>[Make a Flat Blender Plane Look Mechanically Deep][g]<br>[@neviannn](usecases/642.md)
 
-</td></tr>
-<tr><td id=case-617>
+</td><td id=case-617>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]<br>[Test UV Texture Edits on a Character Model][g]<br>[@ivy432hz](usecases/617.md)
 
-</td><td id=case-616>
+</td></tr>
+<tr><td id=case-616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]<br>[Compare Generated Texture Maps for Game Models][g]<br>[@YorusDevs](usecases/616.md)
 
@@ -2626,12 +2718,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276>][g]<br>[Edit an Existing UV Texture Map Directly][g]<br>[@koguGameDev](usecases/571.md)
 
-</td></tr>
-<tr><td id=case-570>
+</td><td id=case-570>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]<br>[Texture a 3D Print Without UV Unwrapping][g]<br>[@ElectronDev](usecases/570.md)
 
-</td><td id=case-542>
+</td></tr>
+<tr><td id=case-542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]<br>[Generate Game Decals in Fabrika][g]<br>[@acroqube](usecases/542.md)
 
@@ -2639,12 +2731,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]<br>[Build a Rigged Unreal MetaHuman from a Portrait][g]<br>[@Stefan&#95;3D&#95;AI](usecases/532.md)
 
-</td></tr>
-<tr><td id=case-477>
+</td><td id=case-477>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276>][g]<br>[Generate material maps and tiling decals][g]<br>[@ozmant](usecases/477.md)
 
-</td><td id=case-461>
+</td></tr>
+<tr><td id=case-461>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]<br>[Turn a terrain sketch into a height field][g]<br>[@xikhar](usecases/461.md)
 
@@ -2652,12 +2744,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276>][g]<br>[Convert Blender previs into photoreal storyboards][g]<br>[@PhantysseyAI](usecases/449.md)
 
-</td></tr>
-<tr><td id=case-369>
+</td><td id=case-369>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]<br>[Texture unwrapped UVs directly from a prompt][g]<br>[@RealAstropulse](usecases/369.md)
 
-</td><td id=case-339>
+</td></tr>
+<tr><td id=case-339>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]<br>[Texture procedural mushrooms with generated UV maps][g]<br>[@JungleSilicon](usecases/339.md)
 
@@ -2665,12 +2757,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]<br>[Turn illustrated city art into a Blender district][g]<br>[@DarkFactorr](usecases/306.md)
 
-</td></tr>
-<tr><td id=case-278>
+</td><td id=case-278>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]<br>[Make Blender parallax materials from one plane][g]<br>[@Atomic0111](usecases/278.md)
 
-</td><td id=case-226>
+</td></tr>
+<tr><td id=case-226>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]<br>[Retexture the YamiMart scene][g]<br>[@JagTheHero](usecases/226.md)
 
@@ -2678,12 +2770,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [Add transparent assets and PBR maps to a Three.js toolset][g]<br>[@majidmanzarpour](usecases/195.md)
 
-</td></tr>
-<tr><td id=case-193>
+</td><td id=case-193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]<br>[Texture procedurally generated rocks][g]<br>[@JungleSilicon](usecases/193.md)
 
-</td><td id=case-185>
+</td></tr>
+<tr><td id=case-185>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]<br>[Animate a model’s eye texture frame by frame][g]<br>[@JungleSilicon](usecases/185.md)
 
@@ -2691,47 +2783,55 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]<br>[Turn a lamp sketch into a 3D-printed object][g]<br>[@googledevs](usecases/119.md)
 
-</td></tr>
-<tr><td id=case-91>
+</td><td id=case-91>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]<br>[Prototype a PBR texture generator][g]<br>[@Ben&#95;&#95;Springer](usecases/91.md)
 
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ## 🎨 Professional Design
 
-[Branding & Advertising](#branding) (39) · [E-commerce & Mockups](#ecommerce) (40) · [Posters & Graphic Design](#posters) (44)
+[Branding & Advertising](#branding) (41) · [E-commerce & Mockups](#ecommerce) (44) · [Posters & Graphic Design](#posters) (44)
 
-[2.5D Posters & Cards](#poster-25d) (39) · [Character & Illustration](#illustration) (94) · [Photography & Retouching](#photography) (110)
+[2.5D Posters & Cards](#poster-25d) (40) · [Character & Illustration](#illustration) (99) · [Photography & Retouching](#photography) (111)
 
-[Storyboard & Motion Design](#storyboards) (105) · [Infographics](#data-viz) (29) · [Architecture & Interior](#architecture) (22)
+[Storyboard & Motion Design](#storyboards) (109) · [Infographics](#data-viz) (30) · [Architecture & Interior](#architecture) (23)
 
 <a id="branding"></a>
 
 ### Branding & Advertising
 
 <table><tbody valign=top>
-<tr><td id=case-1443 width=33%>
+<tr><td id=case-1690 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4b51bd114.jpg width=276>][g]<br>[Hero artwork for a drawing app][g]<br>[@Strongfabandrepair](usecases/nb3-1690.md)
+
+</td><td id=case-1691 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1baf93874f.jpg width=276>][g]<br>[Why paper grain failed to rescue a brand][g]<br>[@hasaneyldrm](usecases/nb3-1691.md)
+
+</td><td id=case-1443 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>][g]<br>[Mister Cleaner logo][g]<br>[@anefzaoui](usecases/nb3-1443.md)
 
-</td><td id=case-1444 width=33%>
+</td></tr>
+<tr><td id=case-1444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>][g]<br>[Hermes Studio masthead][g]<br>[@AndrewMason7](usecases/nb3-1444.md)
 
-</td><td id=case-1445 width=33%>
+</td><td id=case-1445>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>][g]<br>[VibeBridge banner][g]<br>[@buckster123](usecases/nb3-1445.md)
 
-</td></tr>
-<tr><td id=case-1489>
+</td><td id=case-1489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]<br>[Czech bistro identity][g]<br>[@lukasersil](usecases/nb3-1489.md)
 
-</td><td id=case-1499>
+</td></tr>
+<tr><td id=case-1499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]<br>[Seven posts for a week][g]<br>[@nunes&#95;zee](usecases/nb3-1499.md)
 
@@ -2739,12 +2839,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>][g]<br>[Personal avatar variants][g]<br>[@maxxu33](usecases/nb3-1540.md)
 
-</td></tr>
-<tr><td id=case-1340>
+</td><td id=case-1340>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276>][g]<br>[1983 single sleeve][g]<br>[@Hitanorain](usecases/nb3-1340.md)
 
-</td><td id=case-1410>
+</td></tr>
+<tr><td id=case-1410>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276>][g]<br>[Foil-stamped logo macro][g]<br>[@AmirMushich](usecases/nb3-1410.md)
 
@@ -2752,12 +2852,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276>][g]<br>[Unofficial shoe campaign][g]<br>[@Phatlines&#95;](usecases/nb3-1282.md)
 
-</td></tr>
-<tr><td id=case-1283>
+</td><td id=case-1283>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276>][g]<br>[Character-led ad prep][g]<br>[@OgarakuOny39593](usecases/nb3-1283.md)
 
-</td><td id=case-1285>
+</td></tr>
+<tr><td id=case-1285>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276>][g]<br>[Four fictional identities][g]<br>[@AdventureGenAI](usecases/nb3-1285.md)
 
@@ -2765,12 +2865,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276>][g]<br>[Kayen visual assets][g]<br>[@tahoorsiddiqui786](usecases/nb3-1286.md)
 
-</td></tr>
-<tr><td id=case-1204>
+</td><td id=case-1204>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276>][g]<br>[Adaptive app icon][g]<br>[@FachrulCH](usecases/nb3-1204.md)
 
-</td><td id=case-1205>
+</td></tr>
+<tr><td id=case-1205>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276>][g]<br>[Game logo in context][g]<br>[@Nosperad](usecases/nb3-1205.md)
 
@@ -2778,12 +2878,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>][g]<br>[Four-brand grid][g]<br>[@Gdgtify](usecases/nb3-1038.md)
 
-</td></tr>
-<tr><td id=case-1057>
+</td><td id=case-1057>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276>][g]<br>[Iterative car concept][g]<br>[@maxescu](usecases/nb3-1057.md)
 
-</td><td id=case-1079>
+</td></tr>
+<tr><td id=case-1079>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276>][g]<br>[Personal livery][g]<br>[@abhiness](usecases/nb3-1079.md)
 
@@ -2791,12 +2891,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276>][g]<br>[Cassette player redesign][g]<br>[@amlinarev](usecases/nb3-1084.md)
 
-</td></tr>
-<tr><td id=case-1092>
+</td><td id=case-1092>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276>][g]<br>[Portal campaign][g]<br>[@rg5353070](usecases/nb3-1092.md)
 
-</td><td id=case-914>
+</td></tr>
+<tr><td id=case-914>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276>][g]<br>[Dessert ad redesign][g]<br>[@heygasatrya](usecases/nb3-914.md)
 
@@ -2804,12 +2904,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]<br>[Tracksuit campaign][g]<br>[@jeremyrholst](usecases/nb3-915.md)
 
-</td></tr>
-<tr><td id=case-471>
+</td><td id=case-471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]<br>[Swap the brand in a vertical film template][g]<br>[@AmirMushich](usecases/471.md)
 
-</td><td id=case-243>
+</td></tr>
+<tr><td id=case-243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]<br>[Split a flattened logo into editable layers][g]<br>[@SRKDAN](usecases/243.md)
 
@@ -2817,12 +2917,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]<br>[Separate a Perfume Advertisement into Five Assets][g]<br>[@okumuratakashix](usecases/676.md)
 
-</td></tr>
-<tr><td id=case-771>
+</td><td id=case-771>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]<br>[Rebuild a bottle ad][g]<br>[@nikopo545](usecases/nb3-771.md)
 
-</td><td id=case-765>
+</td></tr>
+<tr><td id=case-765>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]<br>[Banana juice campaign][g]<br>[@su&#95;nagomi](usecases/nb3-765.md)
 
@@ -2830,12 +2930,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276>][g]<br>[Create Detailed Industrial Components for an Ad][g]<br>[@antonyaigc](usecases/687.md)
 
-</td></tr>
-<tr><td id=case-658>
+</td><td id=case-658>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276>][g]<br>[Turn a Product into Branded Wearables][g]<br>[@Gdgtify](usecases/658.md)
 
-</td><td id=case-437>
+</td></tr>
+<tr><td id=case-437>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276>][g]<br>[Two Cigarette-Pack Parody Designs][g]<br>[@xxxxxyy313](usecases/437.md)
 
@@ -2843,12 +2943,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]<br>[Animate a generated snack image in Flow][g]<br>[@dmgerbino](usecases/414.md)
 
-</td></tr>
-<tr><td id=case-393>
+</td><td id=case-393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276>][g]<br>[Explore multiple logos for Gemini][g]<br>[@pyzoman1](usecases/393.md)
 
-</td><td id=case-332>
+</td></tr>
+<tr><td id=case-332>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276>][g]<br>[Develop a hiking-brand visual identity][g]<br>[@NouraAbraham](usecases/332.md)
 
@@ -2856,12 +2956,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276>][g]<br>[Make four ad variations with isolated edits][g]<br>[@spect3ral](usecases/308.md)
 
-</td></tr>
-<tr><td id=case-294>
+</td><td id=case-294>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276>][g]<br>[Create an ad image for a camper brand][g]<br>[@tomidelu&#95;](usecases/294.md)
 
-</td><td id=case-267>
+</td></tr>
+<tr><td id=case-267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]<br>[Open a flat ad as editable layers][g]<br>[@kairogen&#95;ai](usecases/267.md)
 
@@ -2869,12 +2969,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276>][g]<br>[Run four product-ad edits from one image][g]<br>[@HeyOz&#95;AI](usecases/248.md)
 
-</td></tr>
-<tr><td id=case-235>
+</td><td id=case-235>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276>][g]<br>[Y2K shoe collage from reference photos][g]<br>[@ayaboch](usecases/235.md)
 
-</td><td id=case-9>
+</td></tr>
+<tr><td id=case-9>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276>][g]<br>[Add a QR code to an Underground advertisement][g]<br>[@fofrAI](usecases/9.md)
 
@@ -2882,7 +2982,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276>][g]<br>[Art-direct a macro product photograph][g]<br>[@AmirMushich](usecases/1.md)
 
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -2890,20 +2990,37 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### E-commerce & Mockups
 
 <table><tbody valign=top>
-<tr><td id=case-1605 width=33%>
+<tr><td id=case-1685 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b91ab4a29e.gif width=276>][g]<br>[Product labels that follow the camera][g]<br>[@gokayfem](usecases/nb3-1685.md)
+
+</td><td id=case-1686 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29b56baa2.gif width=276>][g]<br>[Swap appliance controls between languages][g]<br>[@gokayfem](usecases/nb3-1686.md)
+
+</td><td id=case-1687 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99f12d3876.jpg width=276>][g]<br>[A running shoe and its campaign scene][g]<br>[@mkrosz](usecases/nb3-1687.md)
+
+</td></tr>
+<tr><td id=case-1688>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16c0cb2acb.jpg width=276>][g]<br>[Sample garments for a tailoring preview][g]<br>[@ribocomu-lab](usecases/nb3-1688.md)
+
+</td><td id=case-1605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>][g]<br>[One bottle in four ads][g]<br>[@socialwithaayan](usecases/nb3-1605.md)
 
-</td><td id=case-1657 width=33%>
+</td><td id=case-1657>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]<br>[From clutter to an ad][g]<br>[@SaulPuican](usecases/nb3-1657.md)
 
-</td><td id=case-1488 width=33%>
+</td></tr>
+<tr><td id=case-1488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]<br>[White shampoo bottle][g]<br>[@EntrepreneursAI](usecases/nb3-1488.md)
 
-</td></tr>
-<tr><td id=case-1501>
+</td><td id=case-1501>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]<br>[Logo versus microtype][g]<br>[@jbedu&#95;cg](usecases/nb3-1501.md)
 
@@ -2911,12 +3028,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]<br>[Luxury hero shot][g]<br>[@Kanojiyaaakash1](usecases/nb3-1504.md)
 
-</td><td id=case-1509>
+</td></tr>
+<tr><td id=case-1509>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]<br>[Skincare concept ad][g]<br>[@DiamondAicreate](usecases/nb3-1509.md)
 
-</td></tr>
-<tr><td id=case-1527>
+</td><td id=case-1527>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>][g]<br>[Six snack ads][g]<br>[@asdhmagency](usecases/nb3-1527.md)
 
@@ -2924,12 +3041,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>][g]<br>[Burger cross section][g]<br>[@Rakel076](usecases/nb3-1533.md)
 
-</td><td id=case-1544>
+</td></tr>
+<tr><td id=case-1544>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>][g]<br>[E-ink wallet concept][g]<br>[@amlinarev](usecases/nb3-1544.md)
 
-</td></tr>
-<tr><td id=case-1338>
+</td><td id=case-1338>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276>][g]<br>[Mobile burger menu][g]<br>[@sydhmwd031-sys](usecases/nb3-1338.md)
 
@@ -2937,12 +3054,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276>][g]<br>[Spice ingredient cards][g]<br>[@Akismo](usecases/nb3-1341.md)
 
-</td><td id=case-1382>
+</td></tr>
+<tr><td id=case-1382>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]<br>[Sunlit sunscreen still][g]<br>[@tripleaforai](usecases/nb3-1382.md)
 
-</td></tr>
-<tr><td id=case-1383>
+</td><td id=case-1383>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]<br>[Candle ad first frame][g]<br>[@AdventureGenAI](usecases/nb3-1383.md)
 
@@ -2950,12 +3067,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276>][g]<br>[Four product treatments][g]<br>[@heygasatrya](usecases/nb3-1284.md)
 
-</td><td id=case-1143>
+</td></tr>
+<tr><td id=case-1143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]<br>[22 candle visuals][g]<br>[@EvoLinkAi](usecases/nb3-1143.md)
 
-</td></tr>
-<tr><td id=case-1144>
+</td><td id=case-1144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276>][g]<br>[Holiday campaign][g]<br>[@EvoLinkAi](usecases/nb3-1144.md)
 
@@ -2963,12 +3080,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276>][g]<br>[Dessert carousel][g]<br>[@heygasatrya](usecases/nb3-1145.md)
 
-</td><td id=case-1146>
+</td></tr>
+<tr><td id=case-1146>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276>][g]<br>[Floating knitwear][g]<br>[@Rakel076](usecases/nb3-1146.md)
 
-</td></tr>
-<tr><td id=case-1147>
+</td><td id=case-1147>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276>][g]<br>[Nine product shots][g]<br>[@Vosikkk](usecases/nb3-1147.md)
 
@@ -2976,12 +3093,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]<br>[From outfit to store][g]<br>[@figmaweave](usecases/nb3-1175.md)
 
-</td><td id=case-1101>
+</td></tr>
+<tr><td id=case-1101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276>][g]<br>[Chair fabric picker with a difference map][g]<br>[@Sam1983Aing](usecases/nb3-1101.md)
 
-</td></tr>
-<tr><td id=case-1040>
+</td><td id=case-1040>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]<br>[Four product angles][g]<br>[@adamuchigabriel](usecases/nb3-1040.md)
 
@@ -2989,12 +3106,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]<br>[100 Figma Weave mockups][g]<br>[@jacknonstop](usecases/nb3-910.md)
 
-</td><td id=case-911>
+</td></tr>
+<tr><td id=case-911>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276>][g]<br>[Dress-up cutouts][g]<br>[@Meacham2022](usecases/nb3-911.md)
 
-</td></tr>
-<tr><td id=case-912>
+</td><td id=case-912>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]<br>[Lettering on creased packaging][g]<br>[@Hugh96Mh](usecases/nb3-912.md)
 
@@ -3002,12 +3119,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276>][g]<br>[Trucker cap mockup][g]<br>[@heathergreen](usecases/nb3-913.md)
 
-</td><td id=case-488>
+</td></tr>
+<tr><td id=case-488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]<br>[Separate hands for a reusable phone mockup][g]<br>[@rahulbhadoriiya](usecases/488.md)
 
-</td></tr>
-<tr><td id=case-690>
+</td><td id=case-690>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>][g]<br>[Turn a Small Business Product Photo into Studio Shots][g]<br>[@heygasatrya](usecases/690.md)
 
@@ -3015,12 +3132,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]<br>[Separate hands for a layered phone mockup][g]<br>[@nikosolenne](usecases/370.md)
 
-</td><td id=case-689>
+</td></tr>
+<tr><td id=case-689>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276>][g]<br>[Build a Product Launch Photo Set][g]<br>[@menrva33](usecases/689.md)
 
-</td></tr>
-<tr><td id=case-627>
+</td><td id=case-627>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]<br>[Separate Nine Pieces from a Product Flat Lay][g]<br>[@CiJianchao](usecases/627.md)
 
@@ -3028,12 +3145,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276>][g]<br>[Layered Jar Photo with Targeted Edits][g]<br>[@zhangweigt4](usecases/448.md)
 
-</td><td id=case-416>
+</td></tr>
+<tr><td id=case-416>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]<br>[Choose PNG and SVG for future edits][g]<br>[@FalconG&#95;J](usecases/416.md)
 
-</td></tr>
-<tr><td id=case-307>
+</td><td id=case-307>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]<br>[Replace packaging lettering with Korean text][g]<br>[@Shtihmas11](usecases/307.md)
 
@@ -3041,12 +3158,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276>][g]<br>[Test editing around a product without redrawing it][g]<br>[@mosegaard](usecases/279.md)
 
-</td><td id=case-262>
+</td></tr>
+<tr><td id=case-262>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276>][g]<br>[Recolor a mug while holding surrounding pixels][g]<br>[@BrandonCoatesAI](usecases/262.md)
 
-</td></tr>
-<tr><td id=case-257>
+</td><td id=case-257>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>][g]<br>[Virtual outfit try-on from product photos][g]<br>[@chicageek](usecases/257.md)
 
@@ -3054,16 +3171,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276>][g]<br>[Apply a published prompt to a creator’s design][g]<br>[@acream&#95;1](usecases/228.md)
 
-</td><td id=case-70>
+</td></tr>
+<tr><td id=case-70>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]<br>[Replace text on a product after generation][g]<br>[@alexmichael](usecases/70.md)
 
-</td></tr>
-<tr><td id=case-5>
+</td><td id=case-5>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276>][g]<br>[Generate a brand-specific authenticity card][g]<br>[@AmirMushich](usecases/5.md)
 
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -3269,7 +3386,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### 2.5D Posters & Cards
 
 <table><tbody valign=top>
-<tr><td id=case-1641 width=33%>
+<tr><td id=case-1702 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70018e641f.gif width=276>][g]<br>[Painted figures on depth cards in a burning city][g]<br>[@brucehayles](usecases/nb3-1702.md)
+
+</td><td id=case-1641 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1fcf66e01.gif width=276>][g]<br>[A robot breaks the frame][g]<br>[@FiniYang](usecases/nb3-1641.md)
 
@@ -3277,12 +3398,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b05f57fe6.gif width=276>][g]<br>[Harbor tram in depth][g]<br>[@Toolsai](usecases/nb3-1441.md)
 
-</td><td id=case-1365 width=33%>
+</td></tr>
+<tr><td id=case-1365>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8329a80031.gif width=276>][g]<br>[Paper parallax card][g]<br>[@elle&#95;elle&#95;e](usecases/nb3-1365.md)
 
-</td></tr>
-<tr><td id=case-1366>
+</td><td id=case-1366>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32f7bd3dfc.gif width=276>][g]<br>[Christmas photo in relief][g]<br>[@agent&#95;veyrul](usecases/nb3-1366.md)
 
@@ -3290,12 +3411,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d533c53a4f.gif width=276>][g]<br>[Parallax alignment check][g]<br>[@maobao&#95;ai](usecases/nb3-1247.md)
 
-</td><td id=case-1130>
+</td></tr>
+<tr><td id=case-1130>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276>][g]<br>[Camera through layers][g]<br>[@llz0072](usecases/nb3-1130.md)
 
-</td></tr>
-<tr><td id=case-1039>
+</td><td id=case-1039>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a05b6f6cd.gif width=276>][g]<br>[Layered depth][g]<br>[@AwajiAqua](usecases/nb3-1039.md)
 
@@ -3303,12 +3424,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01af57a41d.gif width=276>][g]<br>[25-layer garage][g]<br>[@kawasaki&#95;aic](usecases/nb3-906.md)
 
-</td><td id=case-907>
+</td></tr>
+<tr><td id=case-907>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0e6ab811c.gif width=276>][g]<br>[Three-plane camera move][g]<br>[@AvantiDx](usecases/nb3-907.md)
 
-</td></tr>
-<tr><td id=case-908>
+</td><td id=case-908>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc6113e4c0.gif width=276>][g]<br>[An ocean inside a book][g]<br>[@Mrzxy91](usecases/nb3-908.md)
 
@@ -3316,12 +3437,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ee16e6b52.gif width=276>][g]<br>[Product parallax reel][g]<br>[@HeyerSascha](usecases/nb3-909.md)
 
-</td><td id=case-547>
+</td></tr>
+<tr><td id=case-547>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c8031b3cd.gif width=276>][g]<br>[Render Product Posters with 60 FPS Parallax][g]<br>[@maobao&#95;ai](usecases/547.md)
 
-</td></tr>
-<tr><td id=case-470>
+</td><td id=case-470>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dc6ee68c0.gif width=276>][g]<br>[Give Pokémon cards parallax depth][g]<br>[@LerSentAI](usecases/470.md)
 
@@ -3329,12 +3450,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37dd33eb73.gif width=276>][g]<br>[Put a parallax scene on DVD][g]<br>[@chiu&#95;hans](usecases/462.md)
 
-</td><td id=case-779>
+</td></tr>
+<tr><td id=case-779>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06f4f8fc6b.gif width=276>][g]<br>[Jimbocho poster depth][g]<br>[@sugimoto&#95;design](usecases/nb3-779.md)
 
-</td></tr>
-<tr><td id=case-778>
+</td><td id=case-778>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/353d229c55.gif width=276>][g]<br>[Trading card illustration][g]<br>[@reneromero08](usecases/nb3-778.md)
 
@@ -3342,12 +3463,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c98e2dbe5a.gif width=276>][g]<br>[74 interactive layers][g]<br>[@TinaLearning](usecases/nb3-776.md)
 
-</td><td id=case-761>
+</td></tr>
+<tr><td id=case-761>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2bb728f28.gif width=276>][g]<br>[Layered hologram][g]<br>[@hinata877889737](usecases/nb3-761.md)
 
-</td></tr>
-<tr><td id=case-760>
+</td><td id=case-760>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70a11b6bfc.gif width=276>][g]<br>[Immersive trading card][g]<br>[@hinata877889737](usecases/nb3-760.md)
 
@@ -3355,12 +3476,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d20558fc33.gif width=276>][g]<br>[18-layer comic cards][g]<br>[@badanmunut](usecases/nb3-750.md)
 
-</td><td id=case-725>
+</td></tr>
+<tr><td id=case-725>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329871da37.gif width=276>][g]<br>[2.5D poster skill][g]<br>[@cheerselflin](usecases/nb3-725.md)
 
-</td></tr>
-<tr><td id=case-712>
+</td><td id=case-712>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a36170c1ff.gif width=276>][g]<br>[Muse parallax card][g]<br>[@abss884](usecases/nb3-712.md)
 
@@ -3368,12 +3489,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e621e197b.gif width=276>][g]<br>[Animated foil cards][g]<br>[@Moblacksoil](usecases/nb3-703.md)
 
-</td><td id=case-695>
+</td></tr>
+<tr><td id=case-695>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d2d58f80c.gif width=276>][g]<br>[Tilt-sensitive lenticular cards][g]<br>[@yrzhe&#95;top](usecases/nb3-695.md)
 
-</td></tr>
-<tr><td id=case-673>
+</td><td id=case-673>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/487e6f2c19.gif width=276>][g]<br>[Separate a Gouache Landscape into Fifteen Layers][g]<br>[@t&#95;h&#95;builds](usecases/673.md)
 
@@ -3381,12 +3502,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3b0b2e23.gif width=276>][g]<br>[Explode a Photograph into Depth Layers][g]<br>[@tokufxug](usecases/670.md)
 
-</td><td id=case-669>
+</td></tr>
+<tr><td id=case-669>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9d1db8db3.gif width=276>][g]<br>[Build an Eight-Layer Glowing Paper Shadow Box][g]<br>[@CeceMakes](usecases/669.md)
 
-</td></tr>
-<tr><td id=case-644>
+</td><td id=case-644>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47b0273430.gif width=276>][g]<br>[Separate a Sci-Fi City into Six Depth Layers][g]<br>[@NotInYourFeed](usecases/644.md)
 
@@ -3394,12 +3515,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f75c1e077.gif width=276>][g]<br>[Render a Depth Mesh from a Flat Image][g]<br>[@KimTheara18](usecases/641.md)
 
-</td><td id=case-640>
+</td></tr>
+<tr><td id=case-640>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b28550692.gif width=276>][g]<br>[Rebuild a Multiplane Camera in WebGL2][g]<br>[@adayer&#95;](usecases/640.md)
 
-</td></tr>
-<tr><td id=case-601>
+</td><td id=case-601>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7c97355e.gif width=276>][g]<br>[Animate Near and Far Layers at Different Speeds][g]<br>[@ponzponz15](usecases/601.md)
 
@@ -3407,12 +3528,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be2ba7106a.gif width=276>][g]<br>[Build a Five-Layer Underwater Scene in Three.js][g]<br>[@ryma&#95;jp](usecases/600.md)
 
-</td><td id=case-599>
+</td></tr>
+<tr><td id=case-599>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6241b0d351.gif width=276>][g]<br>[Render an Animated Shadow Box from Five Layers][g]<br>[@dodoaiaikk](usecases/599.md)
 
-</td></tr>
-<tr><td id=case-552>
+</td><td id=case-552>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3add9a2c84.gif width=276>][g]<br>[Relight a Holographic Card with Four Image Maps][g]<br>[@Moblacksoil](usecases/552.md)
 
@@ -3420,12 +3541,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd6e414902.gif width=276>][g]<br>[Turn a Greenhouse Still into Four Depth Layers][g]<br>[@benlinbaofu](usecases/549.md)
 
-</td><td id=case-548>
+</td></tr>
+<tr><td id=case-548>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0f47cc04.gif width=276>][g]<br>[Make a Holographic Collectible Card in WebGL][g]<br>[@Kedashu](usecases/548.md)
 
-</td></tr>
-<tr><td id=case-546>
+</td><td id=case-546>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/489e22030b.gif width=276>][g]<br>[Build a 3D Pop-Out Poster Studio][g]<br>[@antigravity](usecases/546.md)
 
@@ -3433,11 +3554,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8fcb8ed43.gif width=276>][g]<br>[Add 2.5D Parallax to a Poster in Google Flow][g]<br>[@linlin454136](usecases/515.md)
 
-</td><td id=case-505>
+</td></tr>
+<tr><td id=case-505>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7564c6f548.gif width=276>][g]<br>[Create seamless parallax loops from transparent layers][g]<br>[@studio&#95;yebisu](usecases/505.md)
 
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="illustration"></a>
@@ -3445,24 +3567,46 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Character & Illustration
 
 <table><tbody valign=top>
-<tr><td id=case-1592 width=33%>
+<tr><td id=case-1705 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa4f13fd14.jpg width=276>][g]<br>[Spaceship silhouettes at different scales][g]<br>[@vqt123](usecases/nb3-1705.md)
+
+</td><td id=case-1706 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/180c317fd9.jpg width=276>][g]<br>[From a standing reference to a composed scene][g]<br>[@quartz2pm0905](usecases/nb3-1706.md)
+
+</td><td id=case-1707 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3059a4b8e1.jpg width=276>][g]<br>[Sixteen reactions for a horse sticker set][g]<br>[@hasami&#95;ojisan](usecases/nb3-1707.md)
+
+</td></tr>
+<tr><td id=case-1708>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ab7524f7.jpg width=276>][g]<br>[A crystal fox beside an ice lantern][g]<br>[@Ankon&#95;boss](usecases/nb3-1708.md)
+
+</td><td id=case-1709>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b6a93ef8.jpg width=276>][g]<br>[A Santa hat for a roadside statue][g]<br>[@eien&#95;no&#95;matoAA](usecases/nb3-1709.md)
+
+</td><td id=case-1592>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>][g]<br>[Igloo DMV collage][g]<br>[@LoganWorkmanArt](usecases/nb3-1592.md)
 
-</td><td id=case-1599 width=33%>
+</td></tr>
+<tr><td id=case-1599>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>][g]<br>[An alien diplomat][g]<br>[@Alaryn&#95;Heart](usecases/nb3-1599.md)
 
-</td><td id=case-1607 width=33%>
+</td><td id=case-1607>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>][g]<br>[KiHa 185 train][g]<br>[@katsumoto&#95;ukyou](usecases/nb3-1607.md)
 
-</td></tr>
-<tr><td id=case-1610>
+</td><td id=case-1610>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>][g]<br>[A cyber mascot][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1610.md)
 
-</td><td id=case-1611>
+</td></tr>
+<tr><td id=case-1611>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>][g]<br>[Ensemble on the beach][g]<br>[@yuto01403093](usecases/nb3-1611.md)
 
@@ -3470,12 +3614,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]<br>[Animated pet stickers][g]<br>[@googlejapan](usecases/nb3-1616.md)
 
-</td></tr>
-<tr><td id=case-1619>
+</td><td id=case-1619>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>][g]<br>[Glen from three angles][g]<br>[@tisch&#95;eins](usecases/nb3-1619.md)
 
-</td><td id=case-1626>
+</td></tr>
+<tr><td id=case-1626>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>][g]<br>[Tiny character drift][g]<br>[@7iJ7t7EpWD53057](usecases/nb3-1626.md)
 
@@ -3483,12 +3627,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]<br>[Gold on cracked plaster][g]<br>[@churvikv](usecases/nb3-1645.md)
 
-</td></tr>
-<tr><td id=case-1652>
+</td><td id=case-1652>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>][g]<br>[Cryogenic drone][g]<br>[@RockGrokAI](usecases/nb3-1652.md)
 
-</td><td id=case-1656>
+</td></tr>
+<tr><td id=case-1656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>][g]<br>[Yuki’s color reference][g]<br>[@0xMrWzrd](usecases/nb3-1656.md)
 
@@ -3496,12 +3640,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>][g]<br>[One wallpaper for two screens][g]<br>[@1thomasalan](usecases/nb3-1442.md)
 
-</td></tr>
-<tr><td id=case-1507>
+</td><td id=case-1507>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>][g]<br>[Illustration to figurine][g]<br>[@StarLibra07](usecases/nb3-1507.md)
 
-</td><td id=case-1511>
+</td></tr>
+<tr><td id=case-1511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>][g]<br>[Tarot-style pet card][g]<br>[@Rito15](usecases/nb3-1511.md)
 
@@ -3509,12 +3653,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>][g]<br>[Monochrome shoe sketch][g]<br>[@Airijinpei](usecases/nb3-1514.md)
 
-</td></tr>
-<tr><td id=case-1528>
+</td><td id=case-1528>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>][g]<br>[Preserving line quality][g]<br>[@nobtan&#95;x25](usecases/nb3-1528.md)
 
-</td><td id=case-1541>
+</td></tr>
+<tr><td id=case-1541>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>][g]<br>[Kaleidoscope reference][g]<br>[@kaleido&#95;color](usecases/nb3-1541.md)
 
@@ -3522,12 +3666,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>][g]<br>[Star rain over town][g]<br>[@createwithabs](usecases/nb3-1550.md)
 
-</td></tr>
-<tr><td id=case-1339>
+</td><td id=case-1339>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>][g]<br>[Ten styles at 2K][g]<br>[@solplum](usecases/nb3-1339.md)
 
-</td><td id=case-1388>
+</td></tr>
+<tr><td id=case-1388>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276>][g]<br>[Character design handoff][g]<br>[@nobtan&#95;x25](usecases/nb3-1388.md)
 
@@ -3535,12 +3679,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276>][g]<br>[Annotated outfit sheet][g]<br>[@Rakel076](usecases/nb3-1390.md)
 
-</td></tr>
-<tr><td id=case-1409>
+</td><td id=case-1409>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>][g]<br>[An island prospers][g]<br>[@im&#95;compounding](usecases/nb3-1409.md)
 
-</td><td id=case-1273>
+</td></tr>
+<tr><td id=case-1273>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276>][g]<br>[Vintage Japanese palettes][g]<br>[@&#95;jaydeepkarale](usecases/nb3-1273.md)
 
@@ -3548,12 +3692,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276>][g]<br>[Grand Canyon backdrop][g]<br>[@dai&#95;miyabi&#95;](usecases/nb3-1278.md)
 
-</td></tr>
-<tr><td id=case-1279>
+</td><td id=case-1279>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276>][g]<br>[Archive art revival][g]<br>[@MenkyoAnimes](usecases/nb3-1279.md)
 
-</td><td id=case-1280>
+</td></tr>
+<tr><td id=case-1280>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276>][g]<br>[Mascot model sheet][g]<br>[@supremeUAA](usecases/nb3-1280.md)
 
@@ -3561,12 +3705,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276>][g]<br>[Profile consistency][g]<br>[@aidaoboro](usecases/nb3-1281.md)
 
-</td></tr>
-<tr><td id=case-1309>
+</td><td id=case-1309>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>][g]<br>[Film crossovers][g]<br>[@Gdgtify](usecases/nb3-1309.md)
 
-</td><td id=case-1317>
+</td></tr>
+<tr><td id=case-1317>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276>][g]<br>[Holiday taco night][g]<br>[@JasonHeatony7](usecases/nb3-1317.md)
 
@@ -3574,12 +3718,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>][g]<br>[Coloring page][g]<br>[@heathergreen](usecases/nb3-1150.md)
 
-</td></tr>
-<tr><td id=case-1161>
+</td><td id=case-1161>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276>][g]<br>[Chibi proportions][g]<br>[@nobtan&#95;x25](usecases/nb3-1161.md)
 
-</td><td id=case-1182>
+</td></tr>
+<tr><td id=case-1182>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276>][g]<br>[Character builder][g]<br>[@cyberprix&#95;x](usecases/nb3-1182.md)
 
@@ -3587,12 +3731,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276>][g]<br>[Web book illustrations][g]<br>[@Seong-Park](usecases/nb3-1202.md)
 
-</td></tr>
-<tr><td id=case-1052>
+</td><td id=case-1052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>][g]<br>[Abstractions in pictures][g]<br>[@hanaponodata](usecases/nb3-1052.md)
 
-</td><td id=case-1053>
+</td></tr>
+<tr><td id=case-1053>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>][g]<br>[Visual metaphor][g]<br>[@hanaponodata](usecases/nb3-1053.md)
 
@@ -3600,12 +3744,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276>][g]<br>[Maximalist raccoon][g]<br>[@hanaponodata](usecases/nb3-1054.md)
 
-</td></tr>
-<tr><td id=case-1055>
+</td><td id=case-1055>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]<br>[A saying as a GIF][g]<br>[@hanaponodata](usecases/nb3-1055.md)
 
-</td><td id=case-1056>
+</td></tr>
+<tr><td id=case-1056>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>][g]<br>[Cosmos field portrait][g]<br>[@Poyom&#95;f](usecases/nb3-1056.md)
 
@@ -3613,12 +3757,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276>][g]<br>[Character stickers][g]<br>[@christchisato](usecases/nb3-1058.md)
 
-</td></tr>
-<tr><td id=case-1078>
+</td><td id=case-1078>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276>][g]<br>[Isometric balcony][g]<br>[@NekDenis](usecases/nb3-1078.md)
 
-</td><td id=case-1080>
+</td></tr>
+<tr><td id=case-1080>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276>][g]<br>[New Year stamps][g]<br>[@yuzuirocreate](usecases/nb3-1080.md)
 
@@ -3626,12 +3770,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276>][g]<br>[Photo and drawing][g]<br>[@Goodmanprotocol](usecases/nb3-1083.md)
 
-</td></tr>
-<tr><td id=case-1090>
+</td><td id=case-1090>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276>][g]<br>[Urban sketches][g]<br>[@nisha&#95;gowdaa](usecases/nb3-1090.md)
 
-</td><td id=case-918>
+</td></tr>
+<tr><td id=case-918>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276>][g]<br>[16 LINE stickers][g]<br>[@hukuly](usecases/nb3-918.md)
 
@@ -3639,12 +3783,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276>][g]<br>[Personalized sticker copy][g]<br>[@hana&#95;diversity](usecases/nb3-919.md)
 
-</td></tr>
-<tr><td id=case-920>
+</td><td id=case-920>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276>][g]<br>[Curupira foot direction][g]<br>[@nardeli03](usecases/nb3-920.md)
 
-</td><td id=case-921>
+</td></tr>
+<tr><td id=case-921>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276>][g]<br>[Character development sheets][g]<br>[@CreatedByTosin](usecases/nb3-921.md)
 
@@ -3652,12 +3796,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276>][g]<br>[Weft pixel reconstruction][g]<br>[@ogdouble&#95;d](usecases/nb3-922.md)
 
-</td></tr>
-<tr><td id=case-834>
+</td><td id=case-834>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]<br>[Fitness character sheet][g]<br>[@ArmandasPuckus](usecases/nb3-834.md)
 
-</td><td id=case-53>
+</td></tr>
+<tr><td id=case-53>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]<br>[Recover obscured parts when decomposing an illustration][g]<br>[@midori&#95;tatsuta](usecases/53.md)
 
@@ -3665,12 +3809,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]<br>[Split a character and create replacement outfits][g]<br>[@notoro&#95;ai](usecases/2.md)
 
-</td></tr>
-<tr><td id=case-829>
+</td><td id=case-829>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276>][g]<br>[Turn a portrait into snack time][g]<br>[@Canario19XX](usecases/nb3-829.md)
 
-</td><td id=case-827>
+</td></tr>
+<tr><td id=case-827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]<br>[Dot-matrix levitation][g]<br>[@Heyotter666](usecases/nb3-827.md)
 
@@ -3678,12 +3822,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276>][g]<br>[Imagined alien portrait][g]<br>[@VilasMagare5](usecases/nb3-822.md)
 
-</td></tr>
-<tr><td id=case-818>
+</td><td id=case-818>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>][g]<br>[Prehistoric space lesson][g]<br>[@kurou&#95;nekomaru](usecases/nb3-818.md)
 
-</td><td id=case-817>
+</td></tr>
+<tr><td id=case-817>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276>][g]<br>[Six matching stickers][g]<br>[@officialvikinga](usecases/nb3-817.md)
 
@@ -3691,12 +3835,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]<br>[Pakistani truck art][g]<br>[@mat&#95;een](usecases/nb3-804.md)
 
-</td></tr>
-<tr><td id=case-794>
+</td><td id=case-794>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276>][g]<br>[Six-view reference sheet][g]<br>[@brestho](usecases/nb3-794.md)
 
-</td><td id=case-793>
+</td></tr>
+<tr><td id=case-793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>][g]<br>[Neon courier][g]<br>[@RockGrokAI](usecases/nb3-793.md)
 
@@ -3704,12 +3848,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>][g]<br>[Character sheet update][g]<br>[@K9&#95;POLICE](usecases/nb3-764.md)
 
-</td></tr>
-<tr><td id=case-755>
+</td><td id=case-755>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>][g]<br>[Four-chatbot meme][g]<br>[@Kyujin&#95;d](usecases/nb3-755.md)
 
-</td><td id=case-746>
+</td></tr>
+<tr><td id=case-746>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276>][g]<br>[Channel costume variants][g]<br>[@FriskJunky](usecases/nb3-746.md)
 
@@ -3717,12 +3861,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276>][g]<br>[Swap a character in place][g]<br>[@nullbytestack](usecases/nb3-738.md)
 
-</td></tr>
-<tr><td id=case-657>
+</td><td id=case-657>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276>][g]<br>[Apply a Saved Illustration Style to Fairy Art][g]<br>[@heathergreen](usecases/657.md)
 
-</td><td id=case-628>
+</td></tr>
+<tr><td id=case-628>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]<br>[Swap a Character Outfit with Aligned Layers][g]<br>[@AIGENTRA&#95;X](usecases/628.md)
 
@@ -3730,12 +3874,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276>][g]<br>[Draw a portrait in colored contours][g]<br>[@tkm&#95;hmng8](usecases/491.md)
 
-</td></tr>
-<tr><td id=case-451>
+</td><td id=case-451>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276>][g]<br>[Transfer an illustration style to horseback riders][g]<br>[@ttywisp](usecases/451.md)
 
-</td><td id=case-436>
+</td></tr>
+<tr><td id=case-436>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>][g]<br>[Transform a self-portrait into a hamster][g]<br>[@aprilwright](usecases/436.md)
 
@@ -3743,12 +3887,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276>][g]<br>[Produce transparent illustration assets][g]<br>[@rika&#95;&#95;illust](usecases/435.md)
 
-</td></tr>
-<tr><td id=case-428>
+</td><td id=case-428>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276>][g]<br>[Explore contemporary-art visual compositions][g]<br>[@TenTenBoh](usecases/428.md)
 
-</td><td id=case-405>
+</td></tr>
+<tr><td id=case-405>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276>][g]<br>[Character Pose and Viewpoint Variations][g]<br>[@star&#95;flow&#95;ai](usecases/405.md)
 
@@ -3756,12 +3900,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>][g]<br>[Create winter mascot art and a transparent sticker][g]<br>[@hssyuu1500](usecases/402.md)
 
-</td></tr>
-<tr><td id=case-388>
+</td><td id=case-388>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276>][g]<br>[Give a personal avatar a 3D appearance][g]<br>[@u16tanaka](usecases/388.md)
 
-</td><td id=case-384>
+</td></tr>
+<tr><td id=case-384>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276>][g]<br>[Gravity Falls in live-action and cartoon styles][g]<br>[@vovkasolovev](usecases/384.md)
 
@@ -3769,12 +3913,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276>][g]<br>[Match a host's fashion in a themed illustration][g]<br>[@281haruka](usecases/382.md)
 
-</td></tr>
-<tr><td id=case-371>
+</td><td id=case-371>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276>][g]<br>[Render sticker-like details in a workshop image][g]<br>[@youmecosme](usecases/371.md)
 
-</td><td id=case-340>
+</td></tr>
+<tr><td id=case-340>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276>][g]<br>[Add a missing tail to a character][g]<br>[@ComikeMaster](usecases/340.md)
 
@@ -3782,12 +3926,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>][g]<br>[Crossover Game Character in a Battle Arena][g]<br>[@chenmeng61](usecases/319.md)
 
-</td></tr>
-<tr><td id=case-310>
+</td><td id=case-310>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276>][g]<br>[Turquoise glass frog on white][g]<br>[@DylanBishopX](usecases/310.md)
 
-</td><td id=case-222>
+</td></tr>
+<tr><td id=case-222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]<br>[Rebuild an illustration from two layers][g]<br>[@HypedotStudio](usecases/222.md)
 
@@ -3795,12 +3939,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276>][g]<br>[Colored-Pencil Butterfly Illustration][g]<br>[@boss&#95;leo&#95;liu](usecases/218.md)
 
-</td></tr>
-<tr><td id=case-216>
+</td><td id=case-216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276>][g]<br>[Restyle an existing image as a 1930s illustration][g]<br>[@MSalimDin](usecases/216.md)
 
-</td><td id=case-206>
+</td></tr>
+<tr><td id=case-206>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276>][g]<br>[Illustrated Character Sticker Set][g]<br>[@798145343h](usecases/206.md)
 
@@ -3808,12 +3952,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>][g]<br>[Combine several drawings in one composition][g]<br>[@mushi&#95;mushi&#95;ex](usecases/130.md)
 
-</td></tr>
-<tr><td id=case-124>
+</td><td id=case-124>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>][g]<br>[Hide an avatar in a search-and-find illustration][g]<br>[@alvarombt](usecases/124.md)
 
-</td><td id=case-122>
+</td></tr>
+<tr><td id=case-122>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276>][g]<br>[Create consistent LINE stickers across follow-up edits][g]<br>[@tetumemo](usecases/122.md)
 
@@ -3821,12 +3965,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>][g]<br>[Convert a photo-style result to an anime illustration][g]<br>[@iriomote&#95;ai](usecases/73.md)
 
-</td></tr>
-<tr><td id=case-68>
+</td><td id=case-68>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276>][g]<br>[Test whether reference artwork keeps its style][g]<br>[@studiomasakaki](usecases/68.md)
 
-</td><td id=case-59>
+</td></tr>
+<tr><td id=case-59>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]<br>[Try the layer decomposition feature][g]<br>[@AI&#95;masaou](usecases/59.md)
 
@@ -3834,12 +3978,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276>][g]<br>[Rearrange elements from an original artwork][g]<br>[@gizakdag](usecases/50.md)
 
-</td></tr>
-<tr><td id=case-48>
+</td><td id=case-48>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276>][g]<br>[Create expressions after separating an illustration][g]<br>[@vexsrol](usecases/48.md)
 
-</td><td id=case-46>
+</td></tr>
+<tr><td id=case-46>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276>][g]<br>[Inspect hair and ear edges after character decomposition][g]<br>[@88probs](usecases/46.md)
 
@@ -3847,12 +3991,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]<br>[Extract raster character layers using Claude Code][g]<br>[@grmchn4ai](usecases/44.md)
 
-</td></tr>
-<tr><td id=case-4>
+</td><td id=case-4>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276>][g]<br>[Split an illustration with a single Japanese instruction][g]<br>[@notoro&#95;ai](usecases/4.md)
 
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -3860,7 +4003,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Photography & Retouching
 
 <table><tbody valign=top>
-<tr><td id=case-1583 width=33%>
+<tr><td id=case-1710 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/526ce63eb5.jpg width=276>][g]<br>[Sunlight and phone camera artifacts in a car][g]<br>[@pixclipper](usecases/nb3-1710.md)
+
+</td><td id=case-1583 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>][g]<br>[Slide film by the pool][g]<br>[@ChordRacer](usecases/nb3-1583.md)
 
@@ -3868,12 +4015,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>][g]<br>[Orange suit under marble][g]<br>[@createwithabs](usecases/nb3-1601.md)
 
-</td><td id=case-1602 width=33%>
+</td></tr>
+<tr><td id=case-1602>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>][g]<br>[Silk in morning light][g]<br>[@Baizhou&#95;AI](usecases/nb3-1602.md)
 
-</td></tr>
-<tr><td id=case-1604>
+</td><td id=case-1604>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>][g]<br>[Charcoal studio portrait][g]<br>[@iamsoulAI](usecases/nb3-1604.md)
 
@@ -3881,12 +4028,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>][g]<br>[Royal purple editorial][g]<br>[@iamsoulAI](usecases/nb3-1612.md)
 
-</td><td id=case-1613>
+</td></tr>
+<tr><td id=case-1613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>][g]<br>[Light in a violin workshop][g]<br>[@nansolooo](usecases/nb3-1613.md)
 
-</td></tr>
-<tr><td id=case-1623>
+</td><td id=case-1623>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>][g]<br>[Amber studio light][g]<br>[@Ozayrr&#95;irl](usecases/nb3-1623.md)
 
@@ -3894,12 +4041,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>][g]<br>[Flash on nail gems][g]<br>[@Rakel076](usecases/nb3-1624.md)
 
-</td><td id=case-1630>
+</td></tr>
+<tr><td id=case-1630>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>][g]<br>[A 45-degree lean][g]<br>[@pictsbyai](usecases/nb3-1630.md)
 
-</td></tr>
-<tr><td id=case-1644>
+</td><td id=case-1644>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>][g]<br>[Portrait by a slatted wall][g]<br>[@iamsoulAI](usecases/nb3-1644.md)
 
@@ -3907,12 +4054,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>][g]<br>[Pink gaming headset][g]<br>[@Just&#95;sharon7](usecases/nb3-1650.md)
 
-</td><td id=case-1651>
+</td></tr>
+<tr><td id=case-1651>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>][g]<br>[Seated beach pose][g]<br>[@Just&#95;sharon7](usecases/nb3-1651.md)
 
-</td></tr>
-<tr><td id=case-1505>
+</td><td id=case-1505>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>][g]<br>[Eight knitwear portraits][g]<br>[@Baizhou&#95;AI](usecases/nb3-1505.md)
 
@@ -3920,12 +4067,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>][g]<br>[White top in window light][g]<br>[@krovsax](usecases/nb3-1515.md)
 
-</td><td id=case-1516>
+</td></tr>
+<tr><td id=case-1516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>][g]<br>[Pink dress outdoors][g]<br>[@krovsax](usecases/nb3-1516.md)
 
-</td></tr>
-<tr><td id=case-1517>
+</td><td id=case-1517>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>][g]<br>[Yellow fabric close-up][g]<br>[@krovsax](usecases/nb3-1517.md)
 
@@ -3933,12 +4080,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>][g]<br>[Black suit in monochrome][g]<br>[@iamsoulAI](usecases/nb3-1519.md)
 
-</td><td id=case-1520>
+</td></tr>
+<tr><td id=case-1520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>][g]<br>[Blue coat in a colonnade][g]<br>[@createwithabs](usecases/nb3-1520.md)
 
-</td></tr>
-<tr><td id=case-1521>
+</td><td id=case-1521>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>][g]<br>[Overhead phone portrait][g]<br>[@chrisonss](usecases/nb3-1521.md)
 
@@ -3946,12 +4093,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>][g]<br>[Winter portrait triptych][g]<br>[@Ziha&#95;ai](usecases/nb3-1522.md)
 
-</td><td id=case-1523>
+</td></tr>
+<tr><td id=case-1523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>][g]<br>[Golf fashion editorial][g]<br>[@aniyaintel](usecases/nb3-1523.md)
 
-</td></tr>
-<tr><td id=case-1524>
+</td><td id=case-1524>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>][g]<br>[Car selfie angles][g]<br>[@summertimeog](usecases/nb3-1524.md)
 
@@ -3959,12 +4106,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>][g]<br>[Dark top against a pale wall][g]<br>[@krovsax](usecases/nb3-1525.md)
 
-</td><td id=case-1546>
+</td></tr>
+<tr><td id=case-1546>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>][g]<br>[Brick wall street portrait][g]<br>[@pictsbyai](usecases/nb3-1546.md)
 
-</td></tr>
-<tr><td id=case-1411>
+</td><td id=case-1411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276>][g]<br>[Staircase flash portrait][g]<br>[@filipugc](usecases/nb3-1411.md)
 
@@ -3972,12 +4119,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276>][g]<br>[Coastal road portrait][g]<br>[@chrisonss](usecases/nb3-1412.md)
 
-</td><td id=case-1413>
+</td></tr>
+<tr><td id=case-1413>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276>][g]<br>[Clear umbrella in neon][g]<br>[@createwithabs](usecases/nb3-1413.md)
 
-</td></tr>
-<tr><td id=case-1414>
+</td><td id=case-1414>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276>][g]<br>[Four-panel phone diary][g]<br>[@Naiknelofar788](usecases/nb3-1414.md)
 
@@ -3985,12 +4132,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276>][g]<br>[Soft bedroom focus][g]<br>[@krovsax](usecases/nb3-1415.md)
 
-</td><td id=case-1416>
+</td></tr>
+<tr><td id=case-1416>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276>][g]<br>[Winter fashion portrait][g]<br>[@Ziha&#95;ai](usecases/nb3-1416.md)
 
-</td></tr>
-<tr><td id=case-1417>
+</td><td id=case-1417>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276>][g]<br>[Monochrome last train][g]<br>[@cheoneusin](usecases/nb3-1417.md)
 
@@ -3998,12 +4145,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276>][g]<br>[Glossy black material][g]<br>[@krovsax](usecases/nb3-1418.md)
 
-</td><td id=case-1419>
+</td></tr>
+<tr><td id=case-1419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>][g]<br>[High angle in the countryside][g]<br>[@krovsax](usecases/nb3-1419.md)
 
-</td></tr>
-<tr><td id=case-1420>
+</td><td id=case-1420>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276>][g]<br>[Mist over a cedar bath][g]<br>[@nansolooo](usecases/nb3-1420.md)
 
@@ -4011,12 +4158,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>][g]<br>[Retro café portrait][g]<br>[@dannywayli](usecases/nb3-1421.md)
 
-</td><td id=case-1311>
+</td></tr>
+<tr><td id=case-1311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>][g]<br>[Macro creature grid][g]<br>[@Gdgtify](usecases/nb3-1311.md)
 
-</td></tr>
-<tr><td id=case-1312>
+</td><td id=case-1312>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276>][g]<br>[Italian café portrait][g]<br>[@Naiknelofar788](usecases/nb3-1312.md)
 
@@ -4024,12 +4171,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276>][g]<br>[Minimal fashion set][g]<br>[@AaqibVx](usecases/nb3-1313.md)
 
-</td><td id=case-1314>
+</td></tr>
+<tr><td id=case-1314>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276>][g]<br>[Emerald studio][g]<br>[@AaqibVx](usecases/nb3-1314.md)
 
-</td></tr>
-<tr><td id=case-1315>
+</td><td id=case-1315>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276>][g]<br>[Street fashion in white][g]<br>[@filipugc](usecases/nb3-1315.md)
 
@@ -4037,12 +4184,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276>][g]<br>[Amber greenhouse light][g]<br>[@createwithabs](usecases/nb3-1316.md)
 
-</td><td id=case-1318>
+</td></tr>
+<tr><td id=case-1318>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276>][g]<br>[Autumn park portrait][g]<br>[@leayaana](usecases/nb3-1318.md)
 
-</td></tr>
-<tr><td id=case-1319>
+</td><td id=case-1319>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276>][g]<br>[Car window selfie][g]<br>[@chrisonss](usecases/nb3-1319.md)
 
@@ -4050,12 +4197,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276>][g]<br>[High-angle framing][g]<br>[@chrisonss](usecases/nb3-1320.md)
 
-</td><td id=case-1321>
+</td></tr>
+<tr><td id=case-1321>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276>][g]<br>[Dim restaurant light][g]<br>[@chrisonss](usecases/nb3-1321.md)
 
-</td></tr>
-<tr><td id=case-1322>
+</td><td id=case-1322>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276>][g]<br>[White against dark upholstery][g]<br>[@filipugc](usecases/nb3-1322.md)
 
@@ -4063,12 +4210,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276>][g]<br>[Café film grain][g]<br>[@Baizhou&#95;AI](usecases/nb3-1323.md)
 
-</td><td id=case-1324>
+</td></tr>
+<tr><td id=case-1324>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276>][g]<br>[Four candid portraits][g]<br>[@Jo&#95;Buu0](usecases/nb3-1324.md)
 
-</td></tr>
-<tr><td id=case-1151>
+</td><td id=case-1151>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>][g]<br>[Levitation grid][g]<br>[@Gdgtify](usecases/nb3-1151.md)
 
@@ -4076,12 +4223,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276>][g]<br>[Windblown portrait][g]<br>[@oye&#95;samia](usecases/nb3-1152.md)
 
-</td><td id=case-1153>
+</td></tr>
+<tr><td id=case-1153>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276>][g]<br>[Warm room selfie][g]<br>[@krovsax](usecases/nb3-1153.md)
 
-</td></tr>
-<tr><td id=case-1154>
+</td><td id=case-1154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276>][g]<br>[Direct flash at night][g]<br>[@filipugc](usecases/nb3-1154.md)
 
@@ -4089,12 +4236,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276>][g]<br>[Art café portrait][g]<br>[@Ziha&#95;ai](usecases/nb3-1155.md)
 
-</td><td id=case-1156>
+</td></tr>
+<tr><td id=case-1156>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276>][g]<br>[Chair pose study][g]<br>[@AaqibVx](usecases/nb3-1156.md)
 
-</td></tr>
-<tr><td id=case-1157>
+</td><td id=case-1157>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276>][g]<br>[Office lighting][g]<br>[@krovsax](usecases/nb3-1157.md)
 
@@ -4102,12 +4249,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276>][g]<br>[Crimson shirt][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1158.md)
 
-</td><td id=case-1159>
+</td></tr>
+<tr><td id=case-1159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276>][g]<br>[Four fashion frames][g]<br>[@Naiknelofar788](usecases/nb3-1159.md)
 
-</td></tr>
-<tr><td id=case-1160>
+</td><td id=case-1160>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276>][g]<br>[Dining portrait][g]<br>[@aniyaintel](usecases/nb3-1160.md)
 
@@ -4115,12 +4262,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276>][g]<br>[Light and materials][g]<br>[@TheCREAVIET](usecases/nb3-1184.md)
 
-</td><td id=case-1193>
+</td></tr>
+<tr><td id=case-1193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]<br>[Two editorial stills][g]<br>[@ToXMon](usecases/nb3-1193.md)
 
-</td></tr>
-<tr><td id=case-1034>
+</td><td id=case-1034>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>][g]<br>[Animal portrait template][g]<br>[@Gdgtify](usecases/nb3-1034.md)
 
@@ -4128,12 +4275,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>][g]<br>[Historic photo color][g]<br>[@Stephwck](usecases/nb3-1081.md)
 
-</td><td id=case-1085>
+</td></tr>
+<tr><td id=case-1085>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276>][g]<br>[Autumn contact sheet][g]<br>[@Naiknelofar788](usecases/nb3-1085.md)
 
-</td></tr>
-<tr><td id=case-1088>
+</td><td id=case-1088>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276>][g]<br>[High-angle street shot][g]<br>[@Aqsahere&#95;](usecases/nb3-1088.md)
 
@@ -4141,12 +4288,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276>][g]<br>[Coastal portrait][g]<br>[@Aqsahere&#95;](usecases/nb3-1089.md)
 
-</td><td id=case-1091>
+</td></tr>
+<tr><td id=case-1091>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276>][g]<br>[Fisheye ski shot][g]<br>[@Goodmanprotocol](usecases/nb3-1091.md)
 
-</td></tr>
-<tr><td id=case-1093>
+</td><td id=case-1093>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276>][g]<br>[One outfit, four places][g]<br>[@danielsomijie](usecases/nb3-1093.md)
 
@@ -4154,12 +4301,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276>][g]<br>[Freckled editorial portrait][g]<br>[@Goodmanprotocol](usecases/nb3-928.md)
 
-</td><td id=case-929>
+</td></tr>
+<tr><td id=case-929>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276>][g]<br>[Riverboat portrait][g]<br>[@Aqsahere&#95;](usecases/nb3-929.md)
 
-</td></tr>
-<tr><td id=case-930>
+</td><td id=case-930>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276>][g]<br>[Structured phone portrait][g]<br>[@filipugc](usecases/nb3-930.md)
 
@@ -4167,12 +4314,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276>][g]<br>[Three-photo vertical collage][g]<br>[@Naiknelofar788](usecases/nb3-931.md)
 
-</td><td id=case-932>
+</td></tr>
+<tr><td id=case-932>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276>][g]<br>[Dew on skin][g]<br>[@Ozayrr&#95;irl](usecases/nb3-932.md)
 
-</td></tr>
-<tr><td id=case-933>
+</td><td id=case-933>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276>][g]<br>[Emerald fashion editorial][g]<br>[@AaqibVx](usecases/nb3-933.md)
 
@@ -4180,12 +4327,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276>][g]<br>[Night street portrait][g]<br>[@weiinberg](usecases/nb3-934.md)
 
-</td><td id=case-935>
+</td></tr>
+<tr><td id=case-935>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276>][g]<br>[Stylus and vinyl][g]<br>[@AlexYuts](usecases/nb3-935.md)
 
-</td></tr>
-<tr><td id=case-936>
+</td><td id=case-936>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276>][g]<br>[Iris fibers in macro][g]<br>[@AlexYuts](usecases/nb3-936.md)
 
@@ -4193,12 +4340,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]<br>[Track the same face through a Spanish editing tutorial][g]<br>[@jasp](usecases/81.md)
 
-</td><td id=case-133>
+</td></tr>
+<tr><td id=case-133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]<br>[Test creative controls for a fashion image][g]<br>[@thebuggeddev](usecases/133.md)
 
-</td></tr>
-<tr><td id=case-54>
+</td><td id=case-54>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]<br>[Decompose an old football photo into transparent layers][g]<br>[@lloydhightower](usecases/54.md)
 
@@ -4206,12 +4353,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276>][g]<br>[Masked portrait details][g]<br>[@Live&#95;life&#95;style](usecases/nb3-838.md)
 
-</td><td id=case-835>
+</td></tr>
+<tr><td id=case-835>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276>][g]<br>[Imagined event photo][g]<br>[@lqiu03](usecases/nb3-835.md)
 
-</td></tr>
-<tr><td id=case-831>
+</td><td id=case-831>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]<br>[Move the key light][g]<br>[@JaynitMakwana](usecases/nb3-831.md)
 
@@ -4219,12 +4366,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276>][g]<br>[Winter street portrait][g]<br>[@nansolooo](usecases/nb3-826.md)
 
-</td><td id=case-823>
+</td></tr>
+<tr><td id=case-823>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276>][g]<br>[Studio shot and backstage][g]<br>[@NimEshed](usecases/nb3-823.md)
 
-</td></tr>
-<tr><td id=case-783>
+</td><td id=case-783>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276>][g]<br>[Swap the foreground figure][g]<br>[@nonbiri&#95;AI](usecases/nb3-783.md)
 
@@ -4232,12 +4379,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276>][g]<br>[Remove foreground chairs][g]<br>[@coll70000](usecases/nb3-782.md)
 
-</td><td id=case-773>
+</td></tr>
+<tr><td id=case-773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]<br>[Makeup under changing light][g]<br>[@fsm&#95;shimizu](usecases/nb3-773.md)
 
-</td></tr>
-<tr><td id=case-768>
+</td><td id=case-768>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276>][g]<br>[Winter fashion portraits][g]<br>[@Ziha&#95;ai](usecases/nb3-768.md)
 
@@ -4245,12 +4392,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]<br>[Virtual makeup][g]<br>[@fsm&#95;shimizu](usecases/nb3-766.md)
 
-</td><td id=case-763>
+</td></tr>
+<tr><td id=case-763>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>][g]<br>[Profile icon refresh][g]<br>[@hoshimiya&#95;shobo](usecases/nb3-763.md)
 
-</td></tr>
-<tr><td id=case-742>
+</td><td id=case-742>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276>][g]<br>[Portrait shoot backstage][g]<br>[@icreatelife](usecases/nb3-742.md)
 
@@ -4258,12 +4405,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]<br>[Five edits from a cap][g]<br>[@talakoubali](usecases/nb3-736.md)
 
-</td><td id=case-727>
+</td></tr>
+<tr><td id=case-727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]<br>[Selective relighting][g]<br>[@XmarxM81831](usecases/nb3-727.md)
 
-</td></tr>
-<tr><td id=case-677>
+</td><td id=case-677>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276>][g]<br>[Recolor Clothing in a Difficult Backlit Photo][g]<br>[@Lethobing&#95;](usecases/677.md)
 
@@ -4271,12 +4418,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276>][g]<br>[Photograph a pair of characters indoors][g]<br>[@NotjustRen00](usecases/485.md)
 
-</td><td id=case-484>
+</td></tr>
+<tr><td id=case-484>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276>][g]<br>[Update a virtual character’s portrait series][g]<br>[@sumire&#95;hanamura](usecases/484.md)
 
-</td></tr>
-<tr><td id=case-400>
+</td><td id=case-400>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276>][g]<br>[Restore a dim capture with face references][g]<br>[@inuta2013](usecases/400.md)
 
@@ -4284,12 +4431,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276>][g]<br>[Rework one photo into four compositions][g]<br>[@postzeebr](usecases/367.md)
 
-</td><td id=case-330>
+</td></tr>
+<tr><td id=case-330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]<br>[Remove a balloon and restore the crater lake][g]<br>[@nicdunz](usecases/330.md)
 
-</td></tr>
-<tr><td id=case-318>
+</td><td id=case-318>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276>][g]<br>[Change a portrait to an Einstein-like expression][g]<br>[@imzodev](usecases/318.md)
 
@@ -4297,12 +4444,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]<br>[Upscale a portrait while editing only skin][g]<br>[@juan&#95;torralbo&#95;](usecases/293.md)
 
-</td><td id=case-283>
+</td></tr>
+<tr><td id=case-283>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276>][g]<br>[35 mm film look across three shots][g]<br>[@kaulabs](usecases/283.md)
 
-</td></tr>
-<tr><td id=case-281>
+</td><td id=case-281>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276>][g]<br>[Change an expression while retaining facial identity][g]<br>[@imzodev](usecases/281.md)
 
@@ -4310,12 +4457,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276>][g]<br>[Fragmented figure with indigo photographic lighting][g]<br>[@RiiTiiTi](usecases/280.md)
 
-</td><td id=case-274>
+</td></tr>
+<tr><td id=case-274>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276>][g]<br>[Transform a woman in a portrait into a man][g]<br>[@marotyan1005](usecases/274.md)
 
-</td></tr>
-<tr><td id=case-263>
+</td><td id=case-263>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276>][g]<br>[Reframe one Seedream shot into fourteen views][g]<br>[@maxescu](usecases/263.md)
 
@@ -4323,12 +4470,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276>][g]<br>[Inspect fabric texture at 4K][g]<br>[@ayaboch](usecases/126.md)
 
-</td><td id=case-125>
+</td></tr>
+<tr><td id=case-125>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276>][g]<br>[Test camera and film-stock treatments][g]<br>[@azed&#95;ai](usecases/125.md)
 
-</td></tr>
-<tr><td id=case-71>
+</td><td id=case-71>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276>][g]<br>[Reverse the lighting direction in a dark scene][g]<br>[@cfryant](usecases/71.md)
 
@@ -4336,7 +4483,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>][g]<br>[Track identity across four photo edits][g]<br>[@DatBo0i&#95;](usecases/67.md)
 
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -4344,20 +4491,37 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Storyboard & Motion Design
 
 <table><tbody valign=top>
-<tr><td id=case-1585 width=33%>
+<tr><td id=case-1696 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3672380730.jpg width=276>][g]<br>[Painted frames for a lyric video][g]<br>[@sakshamj0304](usecases/nb3-1696.md)
+
+</td><td id=case-1697 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43fc788ecc.jpg width=276>][g]<br>[Bathroom props for a shot replacement][g]<br>[@scor16](usecases/nb3-1697.md)
+
+</td><td id=case-1703 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53b63138e9.gif width=276>][g]<br>[One puppet reference across three clips][g]<br>[@alexkoumpas](usecases/nb3-1703.md)
+
+</td></tr>
+<tr><td id=case-1704>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccbb91a177.jpg width=276>][g]<br>[A desert battle opening frame][g]<br>[@mihomiho2025](usecases/nb3-1704.md)
+
+</td><td id=case-1585>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]<br>[One stretched drumbeat][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1585.md)
 
-</td><td id=case-1587 width=33%>
+</td><td id=case-1587>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]<br>[Ink robot in three shots][g]<br>[@itsLilyexe](usecases/nb3-1587.md)
 
-</td><td id=case-1595 width=33%>
+</td></tr>
+<tr><td id=case-1595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]<br>[Titans in the city][g]<br>[@abacusai](usecases/nb3-1595.md)
 
-</td></tr>
-<tr><td id=case-1596>
+</td><td id=case-1596>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>][g]<br>[Kitchen lit by a fridge][g]<br>[@AdventureGenAI](usecases/nb3-1596.md)
 
@@ -4365,12 +4529,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]<br>[Nested stage makeup][g]<br>[@RBLabQ](usecases/nb3-1598.md)
 
-</td><td id=case-1600>
+</td></tr>
+<tr><td id=case-1600>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>][g]<br>[Rooms versus expressions][g]<br>[@gensoFX](usecases/nb3-1600.md)
 
-</td></tr>
-<tr><td id=case-1621>
+</td><td id=case-1621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]<br>[A first short in Flow][g]<br>[@UserJourneys](usecases/nb3-1621.md)
 
@@ -4378,12 +4542,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]<br>[Four shots from stills][g]<br>[@trezalabs](usecases/nb3-1633.md)
 
-</td><td id=case-1634>
+</td></tr>
+<tr><td id=case-1634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]<br>[A pizza box that stays flat][g]<br>[@denart&#95;ai](usecases/nb3-1634.md)
 
-</td></tr>
-<tr><td id=case-1648>
+</td><td id=case-1648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]<br>[Caesar III opening comparison][g]<br>[@Alex&#95;TCTR](usecases/nb3-1648.md)
 
@@ -4391,12 +4555,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]<br>[The Sphinx walks away][g]<br>[@blackbear&#95;room](usecases/nb3-1654.md)
 
-</td><td id=case-1655>
+</td></tr>
+<tr><td id=case-1655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]<br>[A discarded rabbit][g]<br>[@Adele&#95;AI&#95;Studio](usecases/nb3-1655.md)
 
-</td></tr>
-<tr><td id=case-1473>
+</td><td id=case-1473>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]<br>[Code-driven cola ad][g]<br>[@takeyou&#95;ai](usecases/nb3-1473.md)
 
@@ -4404,12 +4568,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]<br>[Arc Film promo sequence][g]<br>[@KeWai386772](usecases/nb3-1474.md)
 
-</td><td id=case-1478>
+</td></tr>
+<tr><td id=case-1478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]<br>[Anime cast to short film][g]<br>[@mikewty](usecases/nb3-1478.md)
 
-</td></tr>
-<tr><td id=case-1490>
+</td><td id=case-1490>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]<br>[Cast board for Kling][g]<br>[@sara&#95;nmt](usecases/nb3-1490.md)
 
@@ -4417,12 +4581,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]<br>[Christmas haircut reveal][g]<br>[@AdventureGenAI](usecases/nb3-1491.md)
 
-</td><td id=case-1493>
+</td></tr>
+<tr><td id=case-1493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]<br>[Music video keyframes][g]<br>[@shanghuang41971](usecases/nb3-1493.md)
 
-</td></tr>
-<tr><td id=case-1495>
+</td><td id=case-1495>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]<br>[Talking holiday cast][g]<br>[@AdventureGenAI](usecases/nb3-1495.md)
 
@@ -4430,12 +4594,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]<br>[Space suit motion study][g]<br>[@Isam&#95;Abdullla](usecases/nb3-1497.md)
 
-</td><td id=case-1510>
+</td></tr>
+<tr><td id=case-1510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]<br>[Dog fitness diary][g]<br>[@jongbeomi1](usecases/nb3-1510.md)
 
-</td></tr>
-<tr><td id=case-1512>
+</td><td id=case-1512>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]<br>[Nine views for a vertical ad][g]<br>[@lufei130](usecases/nb3-1512.md)
 
@@ -4443,12 +4607,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]<br>[Eight styles, one animation engine][g]<br>[@claudenciaga](usecases/nb3-1377.md)
 
-</td><td id=case-1378>
+</td></tr>
+<tr><td id=case-1378>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276>][g]<br>[Chase scene turnaround][g]<br>[@EvaGlitchAI](usecases/nb3-1378.md)
 
-</td></tr>
-<tr><td id=case-1379>
+</td><td id=case-1379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]<br>[Tears from one frame][g]<br>[@Aurexelle&#95;X](usecases/nb3-1379.md)
 
@@ -4456,12 +4620,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]<br>[Basketball character sheet][g]<br>[@muku&#95;sns](usecases/nb3-1380.md)
 
-</td><td id=case-1381>
+</td></tr>
+<tr><td id=case-1381>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]<br>[Shenzhen music visuals][g]<br>[@MannaAGI](usecases/nb3-1381.md)
 
-</td></tr>
-<tr><td id=case-1384>
+</td><td id=case-1384>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]<br>[Studio singing motion test][g]<br>[@DalinHuang](usecases/nb3-1384.md)
 
@@ -4469,12 +4633,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]<br>[Flooded railway sequence][g]<br>[@My&#95;dar4m](usecases/nb3-1385.md)
 
-</td><td id=case-1386>
+</td></tr>
+<tr><td id=case-1386>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]<br>[Eight drummer poses][g]<br>[@LumiStageGame](usecases/nb3-1386.md)
 
-</td></tr>
-<tr><td id=case-1265>
+</td><td id=case-1265>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]<br>[Rooftop dance frames][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-1265.md)
 
@@ -4482,12 +4646,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]<br>[Eight sky whale frames][g]<br>[@roughneckactual](usecases/nb3-1266.md)
 
-</td><td id=case-1267>
+</td></tr>
+<tr><td id=case-1267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]<br>[One creature, three sets][g]<br>[@trezalabs](usecases/nb3-1267.md)
 
-</td></tr>
-<tr><td id=case-1268>
+</td><td id=case-1268>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]<br>[Bougainvillea music video][g]<br>[@kazema1208](usecases/nb3-1268.md)
 
@@ -4495,12 +4659,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]<br>[Comic motion references][g]<br>[@DumbApe18](usecases/nb3-1269.md)
 
-</td><td id=case-1270>
+</td></tr>
+<tr><td id=case-1270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>][g]<br>[Epic scene boards][g]<br>[@mentuur&#95;x](usecases/nb3-1270.md)
 
-</td></tr>
-<tr><td id=case-1271>
+</td><td id=case-1271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]<br>[Singing reference pair][g]<br>[@DalinHuang](usecases/nb3-1271.md)
 
@@ -4508,12 +4672,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]<br>[Layered trailer scenes][g]<br>[@Rnouveau2020](usecases/nb3-1272.md)
 
-</td><td id=case-1149>
+</td></tr>
+<tr><td id=case-1149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]<br>[Two monster designs][g]<br>[@Cupang1997](usecases/nb3-1149.md)
 
-</td></tr>
-<tr><td id=case-1195>
+</td><td id=case-1195>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]<br>[Two animation methods][g]<br>[@finkrishna](usecases/nb3-1195.md)
 
@@ -4521,12 +4685,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]<br>[Parallax ad frames][g]<br>[@RNGLILO02](usecases/nb3-1199.md)
 
-</td><td id=case-1200>
+</td></tr>
+<tr><td id=case-1200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]<br>[Cappadocia sequence][g]<br>[@avenoxai](usecases/nb3-1200.md)
 
-</td></tr>
-<tr><td id=case-1100>
+</td><td id=case-1100>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]<br>[Six paper cutout films from pose sheets][g]<br>[@oguzhan-yildirim](usecases/nb3-1100.md)
 
@@ -4534,12 +4698,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]<br>[Four keyframes][g]<br>[@fastgridtrader](usecases/nb3-1042.md)
 
-</td><td id=case-1043>
+</td></tr>
+<tr><td id=case-1043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]<br>[36 music video assets][g]<br>[@k&#95;matsumaru](usecases/nb3-1043.md)
 
-</td></tr>
-<tr><td id=case-1044>
+</td><td id=case-1044>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]<br>[Blender storyboard][g]<br>[@ShinobuFujimoto](usecases/nb3-1044.md)
 
@@ -4547,12 +4711,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]<br>[Frame grid repair][g]<br>[@AIWarper](usecases/nb3-1045.md)
 
-</td><td id=case-1046>
+</td></tr>
+<tr><td id=case-1046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]<br>[Lyric video art][g]<br>[@kabumaru555](usecases/nb3-1046.md)
 
-</td></tr>
-<tr><td id=case-1047>
+</td><td id=case-1047>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]<br>[Selective green][g]<br>[@atsu&#95;mada](usecases/nb3-1047.md)
 
@@ -4560,12 +4724,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]<br>[Ensemble music clip][g]<br>[@marulimoai](usecases/nb3-1048.md)
 
-</td><td id=case-1049>
+</td></tr>
+<tr><td id=case-1049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]<br>[Felt Christmas story][g]<br>[@neco1751662](usecases/nb3-1049.md)
 
-</td></tr>
-<tr><td id=case-1050>
+</td><td id=case-1050>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]<br>[Winter tea break][g]<br>[@rinko&#95;ai&#95;lab](usecases/nb3-1050.md)
 
@@ -4573,12 +4737,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]<br>[Stills to motion][g]<br>[@opener&#95;ai](usecases/nb3-1051.md)
 
-</td><td id=case-897>
+</td></tr>
+<tr><td id=case-897>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]<br>[Railway signal reflections][g]<br>[@hii&#95;studio&#95;jp](usecases/nb3-897.md)
 
-</td></tr>
-<tr><td id=case-898>
+</td><td id=case-898>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]<br>[Layered music video][g]<br>[@WBK&#95;SZ](usecases/nb3-898.md)
 
@@ -4586,12 +4750,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]<br>[Seven shots from one reference][g]<br>[@nikopo545](usecases/nb3-899.md)
 
-</td><td id=case-900>
+</td></tr>
+<tr><td id=case-900>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]<br>[Kabukicho camera move][g]<br>[@tetumemo](usecases/nb3-900.md)
 
-</td></tr>
-<tr><td id=case-901>
+</td><td id=case-901>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]<br>[Music video character prototypes][g]<br>[@Opi](usecases/nb3-901.md)
 
@@ -4599,12 +4763,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>][g]<br>[AIReel storyboards][g]<br>[@AIReelofficial](usecases/nb3-902.md)
 
-</td><td id=case-903>
+</td></tr>
+<tr><td id=case-903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]<br>[Promotional music video][g]<br>[@Multi&#95;Serio&#95;Ai](usecases/nb3-903.md)
 
-</td></tr>
-<tr><td id=case-904>
+</td><td id=case-904>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]<br>[Batch images for an opener][g]<br>[@Xi&#95;Xih6](usecases/nb3-904.md)
 
@@ -4612,12 +4776,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]<br>[Four-shot character sequence][g]<br>[@Phatlines&#95;](usecases/nb3-905.md)
 
-</td><td id=case-923>
+</td></tr>
+<tr><td id=case-923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]<br>[Cat jump motion reference][g]<br>[@megyo9](usecases/nb3-923.md)
 
-</td></tr>
-<tr><td id=case-472>
+</td><td id=case-472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]<br>[Compare character references before recreating a short film][g]<br>[@leaf&#95;sanren](usecases/472.md)
 
@@ -4625,12 +4789,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]<br>[Stage a photorealistic office scene with HappyWan][g]<br>[@D&#95;studioproject](usecases/466.md)
 
-</td><td id=case-494>
+</td></tr>
+<tr><td id=case-494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]<br>[Create a cinematic aircraft sequence][g]<br>[@YaseenK7212](usecases/494.md)
 
-</td></tr>
-<tr><td id=case-839>
+</td><td id=case-839>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]<br>[Music video assembly][g]<br>[@lukmanfebrianto](usecases/nb3-839.md)
 
@@ -4638,12 +4802,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]<br>[Fantasy creature sequence][g]<br>[@blackright0](usecases/nb3-837.md)
 
-</td><td id=case-833>
+</td></tr>
+<tr><td id=case-833>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]<br>[RoboHome concept][g]<br>[@DustinRing](usecases/nb3-833.md)
 
-</td></tr>
-<tr><td id=case-830>
+</td><td id=case-830>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]<br>[Dance pose references][g]<br>[@khangnguyen&#95;ai](usecases/nb3-830.md)
 
@@ -4651,12 +4815,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276>][g]<br>[Three storyboard references][g]<br>[@HosseinBit88](usecases/nb3-821.md)
 
-</td><td id=case-806>
+</td></tr>
+<tr><td id=case-806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]<br>[Wedding storyboard][g]<br>[@nesaivideo](usecases/nb3-806.md)
 
-</td></tr>
-<tr><td id=case-802>
+</td><td id=case-802>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]<br>[Animate a GPT still][g]<br>[@1banana2546](usecases/nb3-802.md)
 
@@ -4664,12 +4828,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]<br>[Eight-armed barista][g]<br>[@VincentShipsIt](usecases/nb3-796.md)
 
-</td><td id=case-791>
+</td></tr>
+<tr><td id=case-791>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]<br>[Dance loop from a still][g]<br>[@sep&#95;is&#95;heim](usecases/nb3-791.md)
 
-</td></tr>
-<tr><td id=case-772>
+</td><td id=case-772>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]<br>[Physics-guided shots][g]<br>[@ouyzme](usecases/nb3-772.md)
 
@@ -4677,12 +4841,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]<br>[Dotonbori in motion][g]<br>[@HarutaGenAI](usecases/nb3-759.md)
 
-</td><td id=case-751>
+</td></tr>
+<tr><td id=case-751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]<br>[The Tile Dragon storyboards][g]<br>[@blackbear&#95;room](usecases/nb3-751.md)
 
-</td></tr>
-<tr><td id=case-749>
+</td><td id=case-749>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]<br>[Editable color grades][g]<br>[@gcduncombe](usecases/nb3-749.md)
 
@@ -4690,12 +4854,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]<br>[Place a Transparent Dragon into an Unreal Scene][g]<br>[@limingyanglove](usecases/688.md)
 
-</td><td id=case-625>
+</td></tr>
+<tr><td id=case-625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]<br>[Join Three Generated GIFs into a Continuous Story][g]<br>[@Jiro&#95;Dev](usecases/625.md)
 
-</td></tr>
-<tr><td id=case-597>
+</td><td id=case-597>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]<br>[Stage a Comic in Layered Anime Spaces][g]<br>[@G8k9jrh5T580304](usecases/597.md)
 
@@ -4703,12 +4867,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]<br>[Build Five Backgrounds for an Animated Short][g]<br>[@cryptoninjanime](usecases/594.md)
 
-</td><td id=case-593>
+</td></tr>
+<tr><td id=case-593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]<br>[Make a Self-Contained SVG Cartoon][g]<br>[@Toshi&#95;nyaruo&#95;AI](usecases/593.md)
 
-</td></tr>
-<tr><td id=case-493>
+</td><td id=case-493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]<br>[Stage a birthday-cake reversal in a kitchen][g]<br>[@oggii&#95;0](usecases/493.md)
 
@@ -4716,12 +4880,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]<br>[Animate a two-character illustration][g]<br>[@Luna11054](usecases/492.md)
 
-</td><td id=case-487>
+</td></tr>
+<tr><td id=case-487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]<br>[Show generated visuals in Antigravity][g]<br>[@eliza&#95;huang](usecases/487.md)
 
-</td></tr>
-<tr><td id=case-475>
+</td><td id=case-475>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]<br>[Stage a warrior’s encounter with a nightmare][g]<br>[@oggii&#95;0](usecases/475.md)
 
@@ -4729,12 +4893,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]<br>[Build a science-fiction sequence in CapCut][g]<br>[@sophiaparkerr&#95;](usecases/469.md)
 
-</td><td id=case-438>
+</td></tr>
+<tr><td id=case-438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]<br>[Make a quick dance animation experiment][g]<br>[@kodama&#95;aiojisan](usecases/438.md)
 
-</td></tr>
-<tr><td id=case-430>
+</td><td id=case-430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]<br>[Assemble an artwork from generated components][g]<br>[@keitowebai](usecases/430.md)
 
@@ -4742,12 +4906,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]<br>[Animate one separated layer and recomposite][g]<br>[@nakazakifam](usecases/423.md)
 
-</td><td id=case-398>
+</td></tr>
+<tr><td id=case-398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]<br>[Generate an anime fight frame by frame][g]<br>[@akartit](usecases/398.md)
 
-</td></tr>
-<tr><td id=case-394>
+</td><td id=case-394>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]<br>[Turn a separated still into a soundtrack clip][g]<br>[@korodesign](usecases/394.md)
 
@@ -4755,12 +4919,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]<br>[Illustrate cat movement in an animated GIF][g]<br>[@megyo9](usecases/362.md)
 
-</td><td id=case-359>
+</td></tr>
+<tr><td id=case-359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]<br>[Animate the rodeo-girl illustration as a GIF][g]<br>[@rodeojet](usecases/359.md)
 
-</td></tr>
-<tr><td id=case-353>
+</td><td id=case-353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]<br>[Art-direct a banana-themed Miami Beach spot][g]<br>[@bykyleford](usecases/353.md)
 
@@ -4768,12 +4932,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]<br>[Replace only the mouth in cel animation][g]<br>[@hii&#95;studio&#95;jp](usecases/335.md)
 
-</td><td id=case-321>
+</td></tr>
+<tr><td id=case-321>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276>][g]<br>[Try a new camera angle from one frame][g]<br>[@HBCoop&#95;](usecases/321.md)
 
-</td></tr>
-<tr><td id=case-275>
+</td><td id=case-275>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]<br>[Animate a single generated frame with HappyWan][g]<br>[@KscYusuf](usecases/275.md)
 
@@ -4781,12 +4945,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]<br>[Seven Storyboard Frames for a Remake][g]<br>[@QloveDudu](usecases/272.md)
 
-</td><td id=case-259>
+</td></tr>
+<tr><td id=case-259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]<br>[Make a layered anime short without a video model][g]<br>[@a1254766624](usecases/259.md)
 
-</td></tr>
-<tr><td id=case-221>
+</td><td id=case-221>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]<br>[Character Reference Sheets for Action Sequences][g]<br>[@Saccc&#95;c](usecases/221.md)
 
@@ -4794,11 +4958,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]<br>[Direct a New Year photo shoot in Figma Weave][g]<br>[@gizakdag](usecases/120.md)
 
-</td><td id=case-118>
+</td></tr>
+<tr><td id=case-118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]<br>[Inspect an animated GIF made from an image workflow][g]<br>[@nayuengin](usecases/118.md)
 
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -4806,7 +4971,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Infographics
 
 <table><tbody valign=top>
-<tr><td id=case-1584 width=33%>
+<tr><td id=case-1694 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e699044da.jpg width=276>][g]<br>[Grayscale templates for four-step slides][g]<br>[@yumi966](usecases/nb3-1694.md)
+
+</td><td id=case-1584 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]<br>[Explaining cattle weighing][g]<br>[@lucasscognamiglio9](usecases/nb3-1584.md)
 
@@ -4814,12 +4983,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>][g]<br>[Explaining post-training][g]<br>[@Suba&#95;X1](usecases/nb3-1608.md)
 
-</td><td id=case-1447 width=33%>
+</td></tr>
+<tr><td id=case-1447>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276>][g]<br>[Oracle benchmark diagrams][g]<br>[@amphibians-o](usecases/nb3-1447.md)
 
-</td></tr>
-<tr><td id=case-1476>
+</td><td id=case-1476>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276>][g]<br>[LLM study cards][g]<br>[@Nivesh&#95;724](usecases/nb3-1476.md)
 
@@ -4827,12 +4996,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276>][g]<br>[Four machine breakdowns][g]<br>[@Gdgtify](usecases/nb3-1548.md)
 
-</td><td id=case-1334>
+</td></tr>
+<tr><td id=case-1334>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276>][g]<br>[UI, API and storage][g]<br>[@Yurii201811](usecases/nb3-1334.md)
 
-</td></tr>
-<tr><td id=case-1408>
+</td><td id=case-1408>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276>][g]<br>[Beal conjecture diagram][g]<br>[@Lacoude](usecases/nb3-1408.md)
 
@@ -4840,12 +5009,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]<br>[Question illustrations][g]<br>[@why42socratica](usecases/nb3-1260.md)
 
-</td><td id=case-1261>
+</td></tr>
+<tr><td id=case-1261>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276>][g]<br>[Go and Rust primers][g]<br>[@neko3cs](usecases/nb3-1261.md)
 
-</td></tr>
-<tr><td id=case-1148>
+</td><td id=case-1148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276>][g]<br>[Wrong bar highlighted][g]<br>[@natsuken1](usecases/nb3-1148.md)
 
@@ -4853,12 +5022,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>][g]<br>[Four diagrams from notes][g]<br>[@shota7180](usecases/nb3-924.md)
 
-</td><td id=case-925>
+</td></tr>
+<tr><td id=case-925>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276>][g]<br>[Phone habits diagram][g]<br>[@hainare&#95;eng](usecases/nb3-925.md)
 
-</td></tr>
-<tr><td id=case-926>
+</td><td id=case-926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]<br>[A narrated route map][g]<br>[@KALAgm3](usecases/nb3-926.md)
 
@@ -4866,12 +5035,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]<br>[Narrated family tree][g]<br>[@KALAgm3](usecases/nb3-927.md)
 
-</td><td id=case-380>
+</td></tr>
+<tr><td id=case-380>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]<br>[Turn trail photos into a naturalist’s notebook][g]<br>[@nickfromlater](usecases/380.md)
 
-</td></tr>
-<tr><td id=case-363>
+</td><td id=case-363>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]<br>[Turn a science diagram into a quiz][g]<br>[@nokkun&#95;teacher](usecases/363.md)
 
@@ -4879,12 +5048,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]<br>[Animate an Exploded Diagram with Python][g]<br>[@randy&#95;epiccat](usecases/602.md)
 
-</td><td id=case-840>
+</td></tr>
+<tr><td id=case-840>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276>][g]<br>[Six species profile sheets][g]<br>[@DeepBlueX0](usecases/nb3-840.md)
 
-</td></tr>
-<tr><td id=case-809>
+</td><td id=case-809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]<br>[Armor detail tour][g]<br>[@KALAgm3](usecases/nb3-809.md)
 
@@ -4892,12 +5061,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>][g]<br>[Dense Japanese diagrams][g]<br>[@tetumemo](usecases/nb3-807.md)
 
-</td><td id=case-731>
+</td></tr>
+<tr><td id=case-731>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>][g]<br>[Food in four panels][g]<br>[@Gdgtify](usecases/nb3-731.md)
 
-</td></tr>
-<tr><td id=case-659>
+</td><td id=case-659>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>][g]<br>[Test Structured Infographic Prompts][g]<br>[@Gdgtify](usecases/659.md)
 
@@ -4905,12 +5074,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]<br>[Illustrate a Room-by-Room Castle Cutaway][g]<br>[@KALAgm3](usecases/634.md)
 
-</td><td id=case-419>
+</td></tr>
+<tr><td id=case-419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276>][g]<br>[Draw an exploded view with Japanese labels][g]<br>[@billyfscd](usecases/419.md)
 
-</td></tr>
-<tr><td id=case-411>
+</td><td id=case-411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>][g]<br>[Visualize an abstract English sentence][g]<br>[@educate&#95;ko](usecases/411.md)
 
@@ -4918,12 +5087,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276>][g]<br>[Ask the model to illustrate itself][g]<br>[@damiande](usecases/309.md)
 
-</td><td id=case-136>
+</td></tr>
+<tr><td id=case-136>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>][g]<br>[Turn the launch blog into a visual summary][g]<br>[@fofrAI](usecases/136.md)
 
-</td></tr>
-<tr><td id=case-121>
+</td><td id=case-121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>][g]<br>[Test dense typography in an explanatory graphic][g]<br>[@Majin&#95;AppSheet](usecases/121.md)
 
@@ -4931,7 +5100,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276>][g]<br>[Inspect a targeted change on a chart][g]<br>[@AdamHoltererer](usecases/64.md)
 
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -4939,7 +5108,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Architecture & Interior
 
 <table><tbody valign=top>
-<tr><td id=case-1594 width=33%>
+<tr><td id=case-1689 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/469e544f33.jpg width=276>][g]<br>[Room previews for a furniture brief][g]<br>[@akash-k-cs](usecases/nb3-1689.md)
+
+</td><td id=case-1594 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>][g]<br>[Oak panels on unfinished stairs][g]<br>[@yuzheng132323](usecases/nb3-1594.md)
 
@@ -4947,12 +5120,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]<br>[Everyday architecture][g]<br>[@RickDT](usecases/nb3-1631.md)
 
-</td><td id=case-1481 width=33%>
+</td></tr>
+<tr><td id=case-1481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>][g]<br>[Gadgets as buildings][g]<br>[@Gdgtify](usecases/nb3-1481.md)
 
-</td></tr>
-<tr><td id=case-1531>
+</td><td id=case-1531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>][g]<br>[Game world in miniature][g]<br>[@nobtan&#95;x25](usecases/nb3-1531.md)
 
@@ -4960,12 +5133,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>][g]<br>[Tower scale model][g]<br>[@nobtan&#95;x25](usecases/nb3-1532.md)
 
-</td><td id=case-1248>
+</td></tr>
+<tr><td id=case-1248>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]<br>[Furnishing a floor plan][g]<br>[@FeFreitasIA](usecases/nb3-1248.md)
 
-</td></tr>
-<tr><td id=case-1274>
+</td><td id=case-1274>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276>][g]<br>[Map pin to isometric art][g]<br>[@laobaishare](usecases/nb3-1274.md)
 
@@ -4973,12 +5146,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>][g]<br>[Ancient Complutum][g]<br>[@ozelopez](usecases/nb3-1192.md)
 
-</td><td id=case-69>
+</td></tr>
+<tr><td id=case-69>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]<br>[Move a lamp and inspect room lighting][g]<br>[@alexmichael](usecases/69.md)
 
-</td></tr>
-<tr><td id=case-481>
+</td><td id=case-481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]<br>[Isolate an object in a furnished room][g]<br>[@ai&#95;for&#95;success](usecases/481.md)
 
@@ -4986,12 +5159,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]<br>[Carved panels in Unreal][g]<br>[@KanaWorks&#95;AI](usecases/nb3-777.md)
 
-</td><td id=case-775>
+</td></tr>
+<tr><td id=case-775>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]<br>[Three Flow workflows][g]<br>[@mezdez](usecases/nb3-775.md)
 
-</td></tr>
-<tr><td id=case-758>
+</td><td id=case-758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]<br>[Furniture preview][g]<br>[@mascotfurniture](usecases/nb3-758.md)
 
@@ -4999,12 +5172,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]<br>[Change Seasons While Keeping a Cabin Aligned][g]<br>[@Mrzxy91](usecases/671.md)
 
-</td><td id=case-412>
+</td></tr>
+<tr><td id=case-412>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]<br>[Separate a living room into transparent objects][g]<br>[@statztl](usecases/412.md)
 
-</td></tr>
-<tr><td id=case-401>
+</td><td id=case-401>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276>][g]<br>[Keep one Paris café across weather changes][g]<br>[@MachgenAI](usecases/401.md)
 
@@ -5012,12 +5185,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276>][g]<br>[Reconstruct a landmark under construction][g]<br>[@Preda2005](usecases/365.md)
 
-</td><td id=case-364>
+</td></tr>
+<tr><td id=case-364>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>][g]<br>[Generate an Avala Tower image from a map link][g]<br>[@GoranMitic](usecases/364.md)
 
-</td></tr>
-<tr><td id=case-337>
+</td><td id=case-337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]<br>[Change a cottage scene across seasons and angles][g]<br>[@PolulinaP](usecases/337.md)
 
@@ -5025,16 +5198,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]<br>[Five edits to one Ankara storefront][g]<br>[@Frknsrdrgl](usecases/251.md)
 
-</td><td id=case-214>
+</td></tr>
+<tr><td id=case-214>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276>][g]<br>[Bathroom tile previews from renovation plans][g]<br>[@naroh](usecases/214.md)
 
-</td></tr>
-<tr><td id=case-128>
+</td><td id=case-128>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276>][g]<br>[Design an imaginary Tokyo headquarters][g]<br>[@AnikaCodes](usecases/128.md)
 
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -5042,7 +5215,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ## 💬 Comics
 
 <table><tbody valign=top>
-<tr><td id=case-1603 width=33%>
+<tr><td id=case-1695 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8da0081d25.jpg width=276>][g]<br>[Comic panels with bilingual text added later][g]<br>[@vee-hk](usecases/nb3-1695.md)
+
+</td><td id=case-1603 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>][g]<br>[AI acceleration in panels][g]<br>[@SATAHGO&#95;NOGO](usecases/nb3-1603.md)
 
@@ -5050,12 +5227,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276>][g]<br>[Manga retouch pair][g]<br>[@kei31](usecases/nb3-1387.md)
 
-</td><td id=case-1276 width=33%>
+</td></tr>
+<tr><td id=case-1276>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276>][g]<br>[Four-panel anecdote][g]<br>[@masaya&#95;chonan](usecases/nb3-1276.md)
 
-</td></tr>
-<tr><td id=case-1277>
+</td><td id=case-1277>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276>][g]<br>[Dialogue typo check][g]<br>[@shimaji98521086](usecases/nb3-1277.md)
 
@@ -5063,12 +5240,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276>][g]<br>[Interactive manga][g]<br>[@thebuggeddev](usecases/nb3-1180.md)
 
-</td><td id=case-1062>
+</td></tr>
+<tr><td id=case-1062>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276>][g]<br>[Speech bubble repair][g]<br>[@carbo&#95;twt](usecases/nb3-1062.md)
 
-</td></tr>
-<tr><td id=case-1063>
+</td><td id=case-1063>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276>][g]<br>[Three comic styles][g]<br>[@komatoko&#95;app](usecases/nb3-1063.md)
 
@@ -5076,12 +5253,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276>][g]<br>[Manga from a storyboard][g]<br>[@ImageGardener](usecases/nb3-937.md)
 
-</td><td id=case-938>
+</td></tr>
+<tr><td id=case-938>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276>][g]<br>[Four-panel school comic][g]<br>[@kawainao3](usecases/nb3-938.md)
 
-</td></tr>
-<tr><td id=case-939>
+</td><td id=case-939>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276>][g]<br>[Page-to-panel workflow][g]<br>[@yuuri&#95;aimanga](usecases/nb3-939.md)
 
@@ -5089,12 +5266,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276>][g]<br>[News cartoon grid][g]<br>[@Gdgtify](usecases/nb3-940.md)
 
-</td><td id=case-941>
+</td></tr>
+<tr><td id=case-941>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276>][g]<br>[Recurring comic characters][g]<br>[@quartzh](usecases/nb3-941.md)
 
-</td></tr>
-<tr><td id=case-824>
+</td><td id=case-824>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276>][g]<br>[One comic cover sketch][g]<br>[@BeeatriceAI](usecases/nb3-824.md)
 
@@ -5102,12 +5279,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276>][g]<br>[Color a grayscale comic][g]<br>[@miyatomopixiv](usecases/nb3-790.md)
 
-</td><td id=case-784>
+</td></tr>
+<tr><td id=case-784>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276>][g]<br>[Four-panel historical fiction][g]<br>[@Yktknj](usecases/nb3-784.md)
 
-</td></tr>
-<tr><td id=case-757>
+</td><td id=case-757>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276>][g]<br>[Swap a comic character][g]<br>[@yukky&#95;lucky&#95;3](usecases/nb3-757.md)
 
@@ -5115,12 +5292,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276>][g]<br>[Update a Picture Book Plugin with Nano Banana 3][g]<br>[@Ali&#95;F&#95;Dev](usecases/684.md)
 
-</td><td id=case-681>
+</td></tr>
+<tr><td id=case-681>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276>][g]<br>[Adapt a Comic Panel into a Vertical Animation][g]<br>[@hiromi&#95;sound](usecases/681.md)
 
-</td></tr>
-<tr><td id=case-582>
+</td><td id=case-582>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276>][g]<br>[Test a Technical White Paper as a Comic][g]<br>[@moranweb3](usecases/582.md)
 
@@ -5128,12 +5305,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276>][g]<br>[Edit Individual Details in a Kochi Comic][g]<br>[@hashimura55](usecases/581.md)
 
-</td><td id=case-580>
+</td></tr>
+<tr><td id=case-580>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276>][g]<br>[Generate a Comic from a Hand-Drawn Reference][g]<br>[@yoshiya&#95;448](usecases/580.md)
 
-</td></tr>
-<tr><td id=case-579>
+</td><td id=case-579>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276>][g]<br>[Convert a Long Article into Illustrated Comic Pages][g]<br>[@btcup99](usecases/579.md)
 
@@ -5141,12 +5318,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276>][g]<br>[Adapt manga panels into live-action footage][g]<br>[@adilinthewild](usecases/465.md)
 
-</td><td id=case-453>
+</td></tr>
+<tr><td id=case-453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276>][g]<br>[Make a four-image comic about steamed buns][g]<br>[@zukkymm](usecases/453.md)
 
-</td></tr>
-<tr><td id=case-442>
+</td><td id=case-442>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276>][g]<br>[Ink Manga Storyboards for Animation][g]<br>[@nanyuan0412](usecases/442.md)
 
@@ -5154,12 +5331,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276>][g]<br>[Adapt character sheets and drafts into a manga][g]<br>[@amjustadam](usecases/406.md)
 
-</td><td id=case-396>
+</td></tr>
+<tr><td id=case-396>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276>][g]<br>[Turn exam notes into a study comic][g]<br>[@SprytCrpt33](usecases/396.md)
 
-</td></tr>
-<tr><td id=case-387>
+</td><td id=case-387>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276>][g]<br>[Turn history notes into a study comic][g]<br>[@cvamarosa](usecases/387.md)
 
@@ -5167,12 +5344,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276>][g]<br>[Revise a character sheet for a daily comic][g]<br>[@jiro&#95;favorite](usecases/300.md)
 
-</td><td id=case-134>
+</td></tr>
+<tr><td id=case-134>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276>][g]<br>[Turn notebook notes into editable comic panels][g]<br>[@Gemini&#95;Notebook](usecases/134.md)
 
-</td></tr>
-<tr><td id=case-123>
+</td><td id=case-123>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276>][g]<br>[Turn an ancient debate into a five-panel comic][g]<br>[@joshwoodward](usecases/123.md)
 
@@ -5180,12 +5357,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276>][g]<br>[Check Japanese dialogue in a remade comic][g]<br>[@Akeiu6b3](usecases/199.md)
 
-</td><td id=case-200>
+</td></tr>
+<tr><td id=case-200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276>][g]<br>[Read a generated comic alongside the quoted reference][g]<br>[@XMihura](usecases/200.md)
 
-</td></tr>
-<tr><td id=case-201>
+</td><td id=case-201>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276>][g]<br>[Revise a four-panel comic with long prompts][g]<br>[@hiyodorixxxx](usecases/201.md)
 
@@ -5193,12 +5370,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276>][g]<br>[Compare a base illustration with its edited version][g]<br>[@Luna11054](usecases/202.md)
 
-</td><td id=case-142>
+</td></tr>
+<tr><td id=case-142>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276>][g]<br>[Compare manga colouring against the original drawing][g]<br>[@amjustadam](usecases/142.md)
 
-</td></tr>
-<tr><td id=case-163>
+</td><td id=case-163>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276>][g]<br>[Repeat a page-illustration benchmark][g]<br>[@daromeon](usecases/163.md)
 
@@ -5206,16 +5383,16 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>][g]<br>[Redraw background characters over a CG scene][g]<br>[@kyuukanba](usecases/203.md)
 
-</td><td id=case-204>
+</td></tr>
+<tr><td id=case-204>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276>][g]<br>[Separate a manga panel and extend hidden areas][g]<br>[@Luna11054](usecases/204.md)
 
-</td></tr>
-<tr><td id=case-72>
+</td><td id=case-72>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276>][g]<br>[Rebuild a comic as a felt set][g]<br>[@kimmonismus](usecases/72.md)
 
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="panoramas"></a>
@@ -5307,9 +5484,9 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 ## 🛠️ Core Capabilities
 
-[Visual Perception](#perception) (84) · [Layer Separation](#layers) (50)
+[Visual Perception](#perception) (84) · [Layer Separation](#layers) (51)
 
-[Editable SVG](#svg) (15) · [Local & Multi-turn Editing](#editing) (63)
+[Editable SVG](#svg) (15) · [Local & Multi-turn Editing](#editing) (65)
 
 <a id="perception"></a>
 
@@ -5687,7 +5864,11 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Layer Separation
 
 <table><tbody valign=top>
-<tr><td id=case-1578 width=33%>
+<tr><td id=case-1693 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif width=276>][g]<br>[Reframe a video without repainting the footage][g]<br>[@RazerberryLee](usecases/nb3-1693.md)
+
+</td><td id=case-1578 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>][g]<br>[Extraction versus splitting][g]<br>[@mimiyori&#95;kobo](usecases/nb3-1578.md)
 
@@ -5695,12 +5876,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>][g]<br>[BananaSeg mask colors][g]<br>[@Hirabayashi&#95;Lab](usecases/nb3-1579.md)
 
-</td><td id=case-1580 width=33%>
+</td></tr>
+<tr><td id=case-1580>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>][g]<br>[Editable layers in Tauri][g]<br>[@suifei](usecases/nb3-1580.md)
 
-</td></tr>
-<tr><td id=case-1581>
+</td><td id=case-1581>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]<br>[Café poster in six layers][g]<br>[@tailwind&#95;8](usecases/nb3-1581.md)
 
@@ -5708,12 +5889,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]<br>[Spine-ready PSD parts][g]<br>[@SANYE37](usecases/nb3-1431.md)
 
-</td><td id=case-1477>
+</td></tr>
+<tr><td id=case-1477>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]<br>[One illustration, many edits][g]<br>[@Synergy&#95;Cafe](usecases/nb3-1477.md)
 
-</td></tr>
-<tr><td id=case-1486>
+</td><td id=case-1486>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]<br>[Transparent parts by color][g]<br>[@Pjourney92](usecases/nb3-1486.md)
 
@@ -5721,12 +5902,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276>][g]<br>[Snowy desk in four layers][g]<br>[@coosyinc](usecases/nb3-1368.md)
 
-</td><td id=case-1369>
+</td></tr>
+<tr><td id=case-1369>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]<br>[Behind the knight][g]<br>[@quadcode&#95;ai](usecases/nb3-1369.md)
 
-</td></tr>
-<tr><td id=case-1370>
+</td><td id=case-1370>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]<br>[Tunnel in 26 passes][g]<br>[@ciaoalfi](usecases/nb3-1370.md)
 
@@ -5734,12 +5915,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]<br>[Wardrobe walkthrough][g]<br>[@fe&#95;yukichi](usecases/nb3-1405.md)
 
-</td><td id=case-1250>
+</td></tr>
+<tr><td id=case-1250>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]<br>[Brazil kit test][g]<br>[@JoshMellor&#95;](usecases/nb3-1250.md)
 
-</td></tr>
-<tr><td id=case-1251>
+</td><td id=case-1251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]<br>[Misaligned lobster][g]<br>[@gucci0915](usecases/nb3-1251.md)
 
@@ -5747,12 +5928,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]<br>[Sound-reactive layers][g]<br>[@mint&#95;ai&#95;lab](usecases/nb3-1254.md)
 
-</td><td id=case-1131>
+</td></tr>
+<tr><td id=case-1131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]<br>[Storefront reconstruction][g]<br>[@SKYEVAL&#95;AI](usecases/nb3-1131.md)
 
-</td></tr>
-<tr><td id=case-1133>
+</td><td id=case-1133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>][g]<br>[Detached cables][g]<br>[@muvi&#95;ai](usecases/nb3-1133.md)
 
@@ -5760,12 +5941,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]<br>[Whale above the street][g]<br>[@rutinelabo](usecases/nb3-1134.md)
 
-</td><td id=case-1135>
+</td></tr>
+<tr><td id=case-1135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]<br>[Layer workbench][g]<br>[@aseemwangoo](usecases/nb3-1135.md)
 
-</td></tr>
-<tr><td id=case-1141>
+</td><td id=case-1141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276>][g]<br>[Illustration parts][g]<br>[@ccc2024mad](usecases/nb3-1141.md)
 
@@ -5773,12 +5954,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276>][g]<br>[Sticker storybook][g]<br>[@FeeChain](usecases/nb3-1194.md)
 
-</td><td id=case-1206>
+</td></tr>
+<tr><td id=case-1206>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276>][g]<br>[Studio cutout][g]<br>[@kker4m](usecases/nb3-1206.md)
 
-</td></tr>
-<tr><td id=case-1022>
+</td><td id=case-1022>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276>][g]<br>[Bottle and label][g]<br>[@uyui&#95;ai](usecases/nb3-1022.md)
 
@@ -5786,12 +5967,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]<br>[Hidden legs][g]<br>[@rickorphen](usecases/nb3-1023.md)
 
-</td><td id=case-1024>
+</td></tr>
+<tr><td id=case-1024>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]<br>[Acrylic transparency][g]<br>[@BP3GM17P03JXGxF](usecases/nb3-1024.md)
 
-</td></tr>
-<tr><td id=case-942>
+</td><td id=case-942>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]<br>[Transparent PNG checks][g]<br>[@AIProdInsights](usecases/nb3-942.md)
 
@@ -5799,12 +5980,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]<br>[Separate a painting by color][g]<br>[@xuanzhengtwit](usecases/nb3-953.md)
 
-</td><td id=case-954>
+</td></tr>
+<tr><td id=case-954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]<br>[Faces after separation][g]<br>[@LanLeaper](usecases/nb3-954.md)
 
-</td></tr>
-<tr><td id=case-955>
+</td><td id=case-955>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276>][g]<br>[Presentation cutouts][g]<br>[@ATPzGYU](usecases/nb3-955.md)
 
@@ -5812,12 +5993,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]<br>[Decompose a picture into sixteen editable layers][g]<br>[@onofumi&#95;AI](usecases/49.md)
 
-</td><td id=case-57>
+</td></tr>
+<tr><td id=case-57>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]<br>[Rearrange image layers in a design workflow][g]<br>[@TheMattBerman](usecases/57.md)
 
-</td></tr>
-<tr><td id=case-51>
+</td><td id=case-51>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]<br>[Isolate individual objects in a generated street scene][g]<br>[@nikhilbhima](usecases/51.md)
 
@@ -5825,12 +6006,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>][g]<br>[Layers and typography][g]<br>[@ynakayu](usecases/nb3-832.md)
 
-</td><td id=case-643>
+</td></tr>
+<tr><td id=case-643>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]<br>[Extract Editable Layers from a Flat JPG][g]<br>[@sulfursz](usecases/643.md)
 
-</td></tr>
-<tr><td id=case-603>
+</td><td id=case-603>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]<br>[Edit a Flat Poster in Lumenfix Layer Studio][g]<br>[@ios&#95;1261142602](usecases/603.md)
 
@@ -5838,12 +6019,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]<br>[Original and First Layer Split Comparison][g]<br>[@Nerumamoru](usecases/421.md)
 
-</td><td id=case-403>
+</td></tr>
+<tr><td id=case-403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276>][g]<br>[Extract translucent steam as a reusable layer][g]<br>[@makoji&#95;poikatsu](usecases/403.md)
 
-</td></tr>
-<tr><td id=case-356>
+</td><td id=case-356>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276>][g]<br>[Add transparent Nano Banana output to a generator][g]<br>[@GoranMitic](usecases/356.md)
 
@@ -5851,12 +6032,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]<br>[Split one image in the Acrylic editor][g]<br>[@acrylic&#95;so](usecases/304.md)
 
-</td><td id=case-244>
+</td></tr>
+<tr><td id=case-244>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276>][g]<br>[Group reference subjects into separate scene layers][g]<br>[@doe&#95;naps](usecases/244.md)
 
-</td></tr>
-<tr><td id=case-230>
+</td><td id=case-230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>][g]<br>[Verify a generated PNG has real transparency][g]<br>[@kassadin&#95;brad](usecases/230.md)
 
@@ -5864,12 +6045,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]<br>[Test outpainting and RGBA separation on one photo][g]<br>[@Jeffreyxysu](usecases/229.md)
 
-</td><td id=case-217>
+</td></tr>
+<tr><td id=case-217>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]<br>[Transparent Layers for Tabletop Objects][g]<br>[@yrzhe&#95;top](usecases/217.md)
 
-</td></tr>
-<tr><td id=case-190>
+</td><td id=case-190>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276>][g]<br>[Generate PNG assets on transparent backgrounds][g]<br>[@GUNNSMART](usecases/190.md)
 
@@ -5877,12 +6058,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]<br>[Use a layered design canvas in Figma Weave][g]<br>[@figmaweave](usecases/135.md)
 
-</td><td id=case-111>
+</td></tr>
+<tr><td id=case-111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276>][g]<br>[Use Nano Banana 3 transparency through the AI SDK][g]<br>[@aisdk](usecases/111.md)
 
-</td></tr>
-<tr><td id=case-60>
+</td><td id=case-60>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]<br>[Inspect layer separation from a brief instruction][g]<br>[@kazuya&#95;bros](usecases/60.md)
 
@@ -5890,12 +6071,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]<br>[Use layering and rotation in Adobe Firefly][g]<br>[@icreatelife](usecases/58.md)
 
-</td><td id=case-56>
+</td></tr>
+<tr><td id=case-56>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]<br>[Test layer controls interactively][g]<br>[@timourxyz](usecases/56.md)
 
-</td></tr>
-<tr><td id=case-52>
+</td><td id=case-52>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]<br>[Convert a generated image into layers][g]<br>[@kristofcreative](usecases/52.md)
 
@@ -5903,7 +6084,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]<br>[Split a complex fashion image into four layers][g]<br>[@ximanuki](usecases/30.md)
 
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -5983,24 +6164,33 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ### Local & Multi-turn Editing
 
 <table><tbody valign=top>
-<tr><td id=case-1582 width=33%>
+<tr><td id=case-1700 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea05a606c1.jpg width=276>][g]<br>[Seven local edits on the same café image][g]<br>[@yuuu&#95;lazylife](usecases/nb3-1700.md)
+
+</td><td id=case-1701 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4073d573a5.jpg width=276>][g]<br>[Refining facial structure for a stylized portrait][g]<br>[@xpg0970](usecases/nb3-1701.md)
+
+</td><td id=case-1582 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]<br>[Wood grain under a cup][g]<br>[@tailwind&#95;8](usecases/nb3-1582.md)
 
-</td><td id=case-1597 width=33%>
+</td></tr>
+<tr><td id=case-1597>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]<br>[Masked end frame][g]<br>[@Fujimoto&#95;hina](usecases/nb3-1597.md)
 
-</td><td id=case-1620 width=33%>
+</td><td id=case-1620>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>][g]<br>[Two photos into one avatar][g]<br>[@RoiAzari](usecases/nb3-1620.md)
 
-</td></tr>
-<tr><td id=case-1635>
+</td><td id=case-1635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]<br>[Identity kept, instruction missed][g]<br>[@Jackdicksonx](usecases/nb3-1635.md)
 
-</td><td id=case-1640>
+</td></tr>
+<tr><td id=case-1640>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]<br>[Outfit swaps before motion][g]<br>[@husky&#95;&#95;create](usecases/nb3-1640.md)
 
@@ -6008,12 +6198,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>][g]<br>[Face replacement in a still][g]<br>[@KsunnyWazowski](usecases/nb3-1643.md)
 
-</td></tr>
-<tr><td id=case-1653>
+</td><td id=case-1653>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>][g]<br>[Beach sketch to photograph][g]<br>[@Felix&#95;sgll](usecases/nb3-1653.md)
 
-</td><td id=case-1484>
+</td></tr>
+<tr><td id=case-1484>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276>][g]<br>[Kitchen object removal][g]<br>[@sattoga](usecases/nb3-1484.md)
 
@@ -6021,12 +6211,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]<br>[Replacing thumbnail text][g]<br>[@gucci0915](usecases/nb3-1485.md)
 
-</td></tr>
-<tr><td id=case-1496>
+</td><td id=case-1496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]<br>[What was behind the person][g]<br>[@vincedsb](usecases/nb3-1496.md)
 
-</td><td id=case-1498>
+</td></tr>
+<tr><td id=case-1498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]<br>[Dog wardrobe changes][g]<br>[@husky&#95;&#95;create](usecases/nb3-1498.md)
 
@@ -6034,12 +6224,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]<br>[A typo that survived][g]<br>[@jbedu&#95;cg](usecases/nb3-1502.md)
 
-</td></tr>
-<tr><td id=case-1536>
+</td><td id=case-1536>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276>][g]<br>[Brick-built street][g]<br>[@moconya](usecases/nb3-1536.md)
 
-</td><td id=case-1537>
+</td></tr>
+<tr><td id=case-1537>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>][g]<br>[One yellow gondola][g]<br>[@haru&#95;ai&#95;numa](usecases/nb3-1537.md)
 
@@ -6047,12 +6237,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276>][g]<br>[Night car edit series][g]<br>[@omnyphil](usecases/nb3-1549.md)
 
-</td></tr>
-<tr><td id=case-1337>
+</td><td id=case-1337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>][g]<br>[Batch photo restoration][g]<br>[@jpfranca-br](usecases/nb3-1337.md)
 
-</td><td id=case-1373>
+</td></tr>
+<tr><td id=case-1373>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]<br>[Podcast cover mishap][g]<br>[@yigithanyaramis](usecases/nb3-1373.md)
 
@@ -6060,12 +6250,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]<br>[Red mug to blue][g]<br>[@wntediluvian](usecases/nb3-1374.md)
 
-</td></tr>
-<tr><td id=case-1375>
+</td><td id=case-1375>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]<br>[Coral leather jacket][g]<br>[@gucci0915](usecases/nb3-1375.md)
 
-</td><td id=case-1376>
+</td></tr>
+<tr><td id=case-1376>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]<br>[Open house flyer][g]<br>[@sattoga](usecases/nb3-1376.md)
 
@@ -6073,12 +6263,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]<br>[Batching four edits][g]<br>[@Rakutano&#95;App&#95;AI](usecases/nb3-1407.md)
 
-</td></tr>
-<tr><td id=case-1249>
+</td><td id=case-1249>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]<br>[Interactive relighting][g]<br>[@OhadZa](usecases/nb3-1249.md)
 
-</td><td id=case-1252>
+</td></tr>
+<tr><td id=case-1252>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]<br>[Multi-region references][g]<br>[@vectary](usecases/nb3-1252.md)
 
@@ -6086,12 +6276,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]<br>[One-word removal][g]<br>[@Jackdicksonx](usecases/nb3-1253.md)
 
-</td></tr>
-<tr><td id=case-1262>
+</td><td id=case-1262>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]<br>[Shoe and logo edits][g]<br>[@aibiceps](usecases/nb3-1262.md)
 
-</td><td id=case-1137>
+</td></tr>
+<tr><td id=case-1137>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>][g]<br>[Tiny label errors][g]<br>[@Hugh96Mh](usecases/nb3-1137.md)
 
@@ -6099,12 +6289,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]<br>[Recolor one cup][g]<br>[@tailwind&#95;8](usecases/nb3-1138.md)
 
-</td></tr>
-<tr><td id=case-1139>
+</td><td id=case-1139>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276>][g]<br>[Blue bandana][g]<br>[@aidaoboro](usecases/nb3-1139.md)
 
-</td><td id=case-1140>
+</td></tr>
+<tr><td id=case-1140>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]<br>[Still life swaps][g]<br>[@YouArtStudio](usecases/nb3-1140.md)
 
@@ -6112,12 +6302,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>][g]<br>[Sign and color edits][g]<br>[@Appsclavitud](usecases/nb3-1176.md)
 
-</td></tr>
-<tr><td id=case-1183>
+</td><td id=case-1183>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276>][g]<br>[Freckle removal][g]<br>[@KsunnyWazowski](usecases/nb3-1183.md)
 
-</td><td id=case-1025>
+</td></tr>
+<tr><td id=case-1025>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276>][g]<br>[Portrait edit chain][g]<br>[@Ethan87859640](usecases/nb3-1025.md)
 
@@ -6125,12 +6315,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]<br>[Mirror consistency][g]<br>[@PixVerse&#95;JP](usecases/nb3-1026.md)
 
-</td></tr>
-<tr><td id=case-1027>
+</td><td id=case-1027>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]<br>[Change one date][g]<br>[@WEBMARKS2](usecases/nb3-1027.md)
 
-</td><td id=case-1028>
+</td></tr>
+<tr><td id=case-1028>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276>][g]<br>[Three café edits][g]<br>[@ulprompts](usecases/nb3-1028.md)
 
@@ -6138,12 +6328,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276>][g]<br>[Crab character edits][g]<br>[@DiogoNunes9528](usecases/nb3-1029.md)
 
-</td></tr>
-<tr><td id=case-1030>
+</td><td id=case-1030>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276>][g]<br>[Layout translation][g]<br>[@Hatzhuang](usecases/nb3-1030.md)
 
-</td><td id=case-1032>
+</td></tr>
+<tr><td id=case-1032>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276>][g]<br>[8K print trial][g]<br>[@0Narasan](usecases/nb3-1032.md)
 
@@ -6151,12 +6341,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>][g]<br>[Change to front view][g]<br>[@daikawan](usecases/nb3-947.md)
 
-</td></tr>
-<tr><td id=case-948>
+</td><td id=case-948>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]<br>[Correct one text region][g]<br>[@isshy&#95;ai&#95;life](usecases/nb3-948.md)
 
-</td><td id=case-949>
+</td></tr>
+<tr><td id=case-949>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276>][g]<br>[Change only the pose][g]<br>[@yuuu&#95;lazylife](usecases/nb3-949.md)
 
@@ -6164,12 +6354,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]<br>[Switch off one lantern][g]<br>[@AI&#95;bakuchi](usecases/nb3-950.md)
 
-</td></tr>
-<tr><td id=case-84>
+</td><td id=case-84>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]<br>[Move and recolour elements in Google Flow][g]<br>[@FlowbyGoogle](usecases/84.md)
 
-</td><td id=case-623>
+</td></tr>
+<tr><td id=case-623>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]<br>[Build a Browser Image Editor with Nano Banana 3][g]<br>[@ai&#95;for&#95;success](usecases/623.md)
 
@@ -6177,12 +6367,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]<br>[Check retention outside a local edit][g]<br>[@juliencdt](usecases/77.md)
 
-</td></tr>
-<tr><td id=case-836>
+</td><td id=case-836>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]<br>[Local edit walkthrough][g]<br>[@hs48games](usecases/nb3-836.md)
 
-</td><td id=case-803>
+</td></tr>
+<tr><td id=case-803>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]<br>[Seven edits to a cat][g]<br>[@EugenioFierro3](usecases/nb3-803.md)
 
@@ -6190,12 +6380,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]<br>[Reorder Four Objects Without Replacing Them][g]<br>[@nicdunz](usecases/656.md)
 
-</td></tr>
-<tr><td id=case-578>
+</td><td id=case-578>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276>][g]<br>[Edit an Obscured Atari Cartridge Door][g]<br>[@benjedwards](usecases/578.md)
 
-</td><td id=case-504>
+</td></tr>
+<tr><td id=case-504>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]<br>[Edit sound by changing spectrogram pixels][g]<br>[@KobinFlow](usecases/504.md)
 
@@ -6203,12 +6393,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]<br>[Edit a GPT-generated image with Nano Banana][g]<br>[@tas&#95;buppan](usecases/350.md)
 
-</td></tr>
-<tr><td id=case-329>
+</td><td id=case-329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]<br>[Restyle, select and erase on mobile][g]<br>[@mervbrnc](usecases/329.md)
 
-</td><td id=case-325>
+</td></tr>
+<tr><td id=case-325>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>][g]<br>[Three Local Editing Trials in Gemini][g]<br>[@Nianhog](usecases/325.md)
 
@@ -6216,12 +6406,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]<br>[Test Nano Banana 3 editing inside Google Flow][g]<br>[@amjustadam](usecases/232.md)
 
-</td></tr>
-<tr><td id=case-208>
+</td><td id=case-208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]<br>[Test a two-object edit with pixel differences][g]<br>[@HypedotStudio](usecases/208.md)
 
-</td><td id=case-114>
+</td></tr>
+<tr><td id=case-114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]<br>[Open Nano Banana 3 workflows in ComfyUI][g]<br>[@ComfyUI](usecases/114.md)
 
@@ -6229,12 +6419,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276>][g]<br>[Iterate on image generation with an agent][g]<br>[@thtbee&#95;](usecases/83.md)
 
-</td></tr>
-<tr><td id=case-79>
+</td><td id=case-79>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]<br>[Use Nano Banana 3 in an Intelligence workflow][g]<br>[@Intelligence&#95;ai](usecases/79.md)
 
-</td><td id=case-78>
+</td></tr>
+<tr><td id=case-78>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276>][g]<br>[Inspect detail retention in an edited image][g]<br>[@egeberkina](usecases/78.md)
 
@@ -6242,12 +6432,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276>][g]<br>[Replace small details and the background in a photo][g]<br>[@guilippert&#95;v4](usecases/66.md)
 
-</td></tr>
-<tr><td id=case-65>
+</td><td id=case-65>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]<br>[Inspect drift after twenty consecutive edits][g]<br>[@seiiiiiiiiiiru](usecases/65.md)
 
-</td><td id=case-63>
+</td></tr>
+<tr><td id=case-63>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]<br>[Compare fifty consecutive edits against Nano Banana 2.1][g]<br>[@alecwilcock](usecases/63.md)
 
@@ -6255,7 +6445,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276>][g]<br>[Place handwriting on one of three coloured bananas][g]<br>[@fofrAI](usecases/11.md)
 
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -6263,24 +6453,33 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 ## 🧪 Comparisons & Limitations
 
 <table><tbody valign=top>
-<tr><td id=case-1589 width=33%>
+<tr><td id=case-1698 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d7266061f.jpg width=276>][g]<br>[Four models interpret crowded reference sheets][g]<br>[@zi&#95;xun38721](usecases/nb3-1698.md)
+
+</td><td id=case-1699 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fb971d035.jpg width=276>][g]<br>[Pose retention across five short-video frames][g]<br>[@consumerxai](usecases/nb3-1699.md)
+
+</td><td id=case-1589 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]<br>[Neon reflections at 3×][g]<br>[@biznissmon](usecases/nb3-1589.md)
 
-</td><td id=case-1593 width=33%>
+</td></tr>
+<tr><td id=case-1593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>][g]<br>[Flying cat under flash][g]<br>[@Hyunsuk](usecases/nb3-1593.md)
 
-</td><td id=case-1606 width=33%>
+</td><td id=case-1606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]<br>[One frame for Flow and Muse][g]<br>[@KeoKeoZ](usecases/nb3-1606.md)
 
-</td></tr>
-<tr><td id=case-1609>
+</td><td id=case-1609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>][g]<br>[Three anime styles][g]<br>[@iwashima202508](usecases/nb3-1609.md)
 
-</td><td id=case-1615>
+</td></tr>
+<tr><td id=case-1615>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>][g]<br>[A slight hip shift][g]<br>[@mentuur&#95;x](usecases/nb3-1615.md)
 
@@ -6288,12 +6487,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>][g]<br>[Counting toes][g]<br>[@Katze&#95;lover](usecases/nb3-1617.md)
 
-</td></tr>
-<tr><td id=case-1622>
+</td><td id=case-1622>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>][g]<br>[Kratos across two generations][g]<br>[@KentVigilante](usecases/nb3-1622.md)
 
-</td><td id=case-1625>
+</td></tr>
+<tr><td id=case-1625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>][g]<br>[Gym lighting][g]<br>[@CandyTravelight](usecases/nb3-1625.md)
 
@@ -6301,12 +6500,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>][g]<br>[Skyline grille redesigns][g]<br>[@fratoko](usecases/nb3-1628.md)
 
-</td></tr>
-<tr><td id=case-1629>
+</td><td id=case-1629>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>][g]<br>[Shiba and cat shrine duo][g]<br>[@okagedog7](usecases/nb3-1629.md)
 
-</td><td id=case-1636>
+</td></tr>
+<tr><td id=case-1636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>][g]<br>[Fuse bead patterns][g]<br>[@Waver22Happy](usecases/nb3-1636.md)
 
@@ -6314,12 +6513,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>][g]<br>[Rings and reflections][g]<br>[@Sprcube](usecases/nb3-1637.md)
 
-</td></tr>
-<tr><td id=case-1639>
+</td><td id=case-1639>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>][g]<br>[Front-facing suit pose][g]<br>[@asheem01](usecases/nb3-1639.md)
 
-</td><td id=case-1646>
+</td></tr>
+<tr><td id=case-1646>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>][g]<br>[Four phone portraits][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1646.md)
 
@@ -6327,12 +6526,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>][g]<br>[Palace dancer][g]<br>[@punkhuri1](usecases/nb3-1658.md)
 
-</td></tr>
-<tr><td id=case-1659>
+</td><td id=case-1659>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>][g]<br>[Snowy Christmas street][g]<br>[@punkhuri1](usecases/nb3-1659.md)
 
-</td><td id=case-1660>
+</td></tr>
+<tr><td id=case-1660>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>][g]<br>[Portrait in deep shadow][g]<br>[@punkhuri1](usecases/nb3-1660.md)
 
@@ -6340,12 +6539,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>][g]<br>[Rooftop at blue hour][g]<br>[@punkhuri1](usecases/nb3-1661.md)
 
-</td></tr>
-<tr><td id=case-1662>
+</td><td id=case-1662>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>][g]<br>[Ivory linen in sunlight][g]<br>[@punkhuri1](usecases/nb3-1662.md)
 
-</td><td id=case-1663>
+</td></tr>
+<tr><td id=case-1663>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>][g]<br>[Candlelit Christmas tree][g]<br>[@punkhuri1](usecases/nb3-1663.md)
 
@@ -6353,12 +6552,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>][g]<br>[Villa stone wall][g]<br>[@punkhuri1](usecases/nb3-1664.md)
 
-</td></tr>
-<tr><td id=case-1430>
+</td><td id=case-1430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>][g]<br>[Four rigs for Zou][g]<br>[@OwlEnglishLab](usecases/nb3-1430.md)
 
-</td><td id=case-1448>
+</td></tr>
+<tr><td id=case-1448>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>][g]<br>[39 tests against 2.1][g]<br>[@tong0619453646-dev](usecases/nb3-1448.md)
 
@@ -6366,12 +6565,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]<br>[Turntable reveals the back][g]<br>[@Dain0x](usecases/nb3-1469.md)
 
-</td></tr>
-<tr><td id=case-1479>
+</td><td id=case-1479>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>][g]<br>[A date and coordinates][g]<br>[@AurelienSacaze](usecases/nb3-1479.md)
 
-</td><td id=case-1480>
+</td></tr>
+<tr><td id=case-1480>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>][g]<br>[Comic cover vote][g]<br>[@brotherdannyboy](usecases/nb3-1480.md)
 
@@ -6379,12 +6578,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>][g]<br>[One-sided sunset light][g]<br>[@mentuur&#95;x](usecases/nb3-1482.md)
 
-</td></tr>
-<tr><td id=case-1483>
+</td><td id=case-1483>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>][g]<br>[Muse image trial][g]<br>[@ImageGardener](usecases/nb3-1483.md)
 
-</td><td id=case-1487>
+</td></tr>
+<tr><td id=case-1487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]<br>[Matched prompt in Timely][g]<br>[@reallygood83](usecases/nb3-1487.md)
 
@@ -6392,12 +6591,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]<br>[Two jellyfish treatments][g]<br>[@KazeAI&#95;official](usecases/nb3-1494.md)
 
-</td></tr>
-<tr><td id=case-1500>
+</td><td id=case-1500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]<br>[Fine print on bottles][g]<br>[@jbedu&#95;cg](usecases/nb3-1500.md)
 
-</td><td id=case-1503>
+</td></tr>
+<tr><td id=case-1503>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>][g]<br>[Restaurant portrait][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1503.md)
 
@@ -6405,12 +6604,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>][g]<br>[Selfie from one JSON prompt][g]<br>[@chrisonss](usecases/nb3-1506.md)
 
-</td></tr>
-<tr><td id=case-1508>
+</td><td id=case-1508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>][g]<br>[Cat at a breakfast stall][g]<br>[@zzyran123](usecases/nb3-1508.md)
 
-</td><td id=case-1513>
+</td></tr>
+<tr><td id=case-1513>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>][g]<br>[Hazy lens test][g]<br>[@asheem01](usecases/nb3-1513.md)
 
@@ -6418,12 +6617,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>][g]<br>[Ballet in a worn room][g]<br>[@asheem01](usecases/nb3-1518.md)
 
-</td></tr>
-<tr><td id=case-1529>
+</td><td id=case-1529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>][g]<br>[Street selfie comparison][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1529.md)
 
-</td><td id=case-1530>
+</td></tr>
+<tr><td id=case-1530>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>][g]<br>[Mirror portrait test][g]<br>[@Live&#95;life&#95;style](usecases/nb3-1530.md)
 
@@ -6431,12 +6630,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>][g]<br>[Blind film stock test][g]<br>[@hugecoolcn](usecases/nb3-1534.md)
 
-</td></tr>
-<tr><td id=case-1539>
+</td><td id=case-1539>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>][g]<br>[Rural walk home][g]<br>[@qoo&#95;kantoku](usecases/nb3-1539.md)
 
-</td><td id=case-1542>
+</td></tr>
+<tr><td id=case-1542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>][g]<br>[Rotation instructions][g]<br>[@AetherWu](usecases/nb3-1542.md)
 
@@ -6444,12 +6643,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>][g]<br>[Ramen sign and prices][g]<br>[@sammyo&#95;official](usecases/nb3-1543.md)
 
-</td></tr>
-<tr><td id=case-1545>
+</td><td id=case-1545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>][g]<br>[Headlines as mascots][g]<br>[@Gdgtify](usecases/nb3-1545.md)
 
-</td><td id=case-1547>
+</td></tr>
+<tr><td id=case-1547>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>][g]<br>[Phoenix from text alone][g]<br>[@chinagt1](usecases/nb3-1547.md)
 
@@ -6457,12 +6656,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>][g]<br>[Pickleball brand systems][g]<br>[@avebuilds](usecases/nb3-1391.md)
 
-</td></tr>
-<tr><td id=case-1392>
+</td><td id=case-1392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>][g]<br>[Four first takes][g]<br>[@gazspam55](usecases/nb3-1392.md)
 
-</td><td id=case-1393>
+</td></tr>
+<tr><td id=case-1393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>][g]<br>[News caricature test][g]<br>[@Gdgtify](usecases/nb3-1393.md)
 
@@ -6470,12 +6669,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>][g]<br>[Five satin portraits][g]<br>[@Just&#95;sharon7](usecases/nb3-1394.md)
 
-</td></tr>
-<tr><td id=case-1395>
+</td><td id=case-1395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>][g]<br>[Blind portrait rankings][g]<br>[@ianodad&#95;dev](usecases/nb3-1395.md)
 
-</td><td id=case-1396>
+</td></tr>
+<tr><td id=case-1396>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>][g]<br>[Nine architecture edits][g]<br>[@formas&#95;ai](usecases/nb3-1396.md)
 
@@ -6483,12 +6682,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>][g]<br>[Two group scenes][g]<br>[@sushantbnz](usecases/nb3-1397.md)
 
-</td></tr>
-<tr><td id=case-1398>
+</td><td id=case-1398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]<br>[Rice bowl animation pair][g]<br>[@HitPawJapan](usecases/nb3-1398.md)
 
-</td><td id=case-1399>
+</td></tr>
+<tr><td id=case-1399>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>][g]<br>[Numbers and invented copy][g]<br>[@pensercorp](usecases/nb3-1399.md)
 
@@ -6496,12 +6695,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>][g]<br>[Crowded poster pair][g]<br>[@jasonyiji](usecases/nb3-1400.md)
 
-</td></tr>
-<tr><td id=case-1401>
+</td><td id=case-1401>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>][g]<br>[Illustrated instructions][g]<br>[@zero&#95;sekoufuryo](usecases/nb3-1401.md)
 
-</td><td id=case-1402>
+</td></tr>
+<tr><td id=case-1402>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>][g]<br>[One prompt across generations][g]<br>[@corre1310](usecases/nb3-1402.md)
 
@@ -6509,12 +6708,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>][g]<br>[Five pixel-art runs][g]<br>[@auriga&#95;channel](usecases/nb3-1403.md)
 
-</td></tr>
-<tr><td id=case-1404>
+</td><td id=case-1404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>][g]<br>[Two kitchen compositions][g]<br>[@impossibuild&#95;](usecases/nb3-1404.md)
 
-</td><td id=case-1406>
+</td></tr>
+<tr><td id=case-1406>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>][g]<br>[Poster to character sheet][g]<br>[@nobtan&#95;x25](usecases/nb3-1406.md)
 
@@ -6522,12 +6721,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>][g]<br>[Redrawing an old character][g]<br>[@CrazyAriesX](usecases/nb3-1275.md)
 
-</td></tr>
-<tr><td id=case-1289>
+</td><td id=case-1289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>][g]<br>[Five swatch diagram][g]<br>[@RockGrokAI](usecases/nb3-1289.md)
 
-</td><td id=case-1290>
+</td></tr>
+<tr><td id=case-1290>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>][g]<br>[Birthday poster from a photo][g]<br>[@mentuur&#95;x](usecases/nb3-1290.md)
 
@@ -6535,12 +6734,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]<br>[Poster ratio test][g]<br>[@Wayjetaiall](usecases/nb3-1291.md)
 
-</td></tr>
-<tr><td id=case-1292>
+</td><td id=case-1292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>][g]<br>[Scientist monuments][g]<br>[@Gdgtify](usecases/nb3-1292.md)
 
-</td><td id=case-1293>
+</td></tr>
+<tr><td id=case-1293>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>][g]<br>[Edo street grain][g]<br>[@deweytn](usecases/nb3-1293.md)
 
@@ -6548,12 +6747,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>][g]<br>[Three realism tests][g]<br>[@sammyXXIV](usecases/nb3-1294.md)
 
-</td></tr>
-<tr><td id=case-1295>
+</td><td id=case-1295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]<br>[Change only the cup][g]<br>[@aibiceps](usecases/nb3-1295.md)
 
-</td><td id=case-1296>
+</td></tr>
+<tr><td id=case-1296>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>][g]<br>[Christmas cat selfie][g]<br>[@AmsterFlow](usecases/nb3-1296.md)
 
@@ -6561,12 +6760,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>][g]<br>[Yellow cheongsam][g]<br>[@tealdog2](usecases/nb3-1297.md)
 
-</td></tr>
-<tr><td id=case-1298>
+</td><td id=case-1298>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]<br>[Three Banana versions][g]<br>[@koh&#95;terai](usecases/nb3-1298.md)
 
-</td><td id=case-1299>
+</td></tr>
+<tr><td id=case-1299>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>][g]<br>[Drama frame comparison][g]<br>[@&#95;GiftK](usecases/nb3-1299.md)
 
@@ -6574,12 +6773,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>][g]<br>[Cookie brushwork][g]<br>[@blueemi99](usecases/nb3-1300.md)
 
-</td></tr>
-<tr><td id=case-1301>
+</td><td id=case-1301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]<br>[Maze wall crossings][g]<br>[@rutinelabo](usecases/nb3-1301.md)
 
-</td><td id=case-1302>
+</td></tr>
+<tr><td id=case-1302>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>][g]<br>[Matching photo inputs][g]<br>[@abs&#95;crea8or](usecases/nb3-1302.md)
 
@@ -6587,12 +6786,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>][g]<br>[Magenta portrait texture][g]<br>[@CandyTravelight](usecases/nb3-1303.md)
 
-</td></tr>
-<tr><td id=case-1304>
+</td><td id=case-1304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>][g]<br>[RPG or neon tavern][g]<br>[@WuBistro2](usecases/nb3-1304.md)
 
-</td><td id=case-1305>
+</td></tr>
+<tr><td id=case-1305>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>][g]<br>[Tavern toast][g]<br>[@wotanecopaw](usecases/nb3-1305.md)
 
@@ -6600,12 +6799,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>][g]<br>[Portrait lighting match][g]<br>[@oliverxmedia](usecases/nb3-1306.md)
 
-</td></tr>
-<tr><td id=case-1307>
+</td><td id=case-1307>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>][g]<br>[Cereal campaign variants][g]<br>[@SerhiyTo](usecases/nb3-1307.md)
 
-</td><td id=case-1162>
+</td></tr>
+<tr><td id=case-1162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>][g]<br>[Rainy price signs][g]<br>[@huemix777](usecases/nb3-1162.md)
 
@@ -6613,12 +6812,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>][g]<br>[Nine API runs][g]<br>[@eric2000ai](usecases/nb3-1163.md)
 
-</td></tr>
-<tr><td id=case-1164>
+</td><td id=case-1164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>][g]<br>[Product label test][g]<br>[@mentuur&#95;x](usecases/nb3-1164.md)
 
-</td><td id=case-1165>
+</td></tr>
+<tr><td id=case-1165>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>][g]<br>[Film haze][g]<br>[@Juntaohello](usecases/nb3-1165.md)
 
@@ -6626,12 +6825,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>][g]<br>[Vintage holiday card][g]<br>[@Goodmanprotocol](usecases/nb3-1166.md)
 
-</td></tr>
-<tr><td id=case-1167>
+</td><td id=case-1167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>][g]<br>[Five flash portraits][g]<br>[@Satori&#95;btc](usecases/nb3-1167.md)
 
-</td><td id=case-1168>
+</td></tr>
+<tr><td id=case-1168>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>][g]<br>[Six portrait models][g]<br>[@franknolanX](usecases/nb3-1168.md)
 
@@ -6639,12 +6838,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>][g]<br>[Cat paw test][g]<br>[@KeiraxAI](usecases/nb3-1169.md)
 
-</td></tr>
-<tr><td id=case-1170>
+</td><td id=case-1170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>][g]<br>[Shoe shadows][g]<br>[@grind&#95;gurus](usecases/nb3-1170.md)
 
-</td><td id=case-1171>
+</td></tr>
+<tr><td id=case-1171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>][g]<br>[Unretouched faces][g]<br>[@mentuur&#95;x](usecases/nb3-1171.md)
 
@@ -6652,12 +6851,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>][g]<br>[Holiday sweaters][g]<br>[@BandProtocol](usecases/nb3-1172.md)
 
-</td></tr>
-<tr><td id=case-1173>
+</td><td id=case-1173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>][g]<br>[Recraft comparison][g]<br>[@recraftai](usecases/nb3-1173.md)
 
-</td><td id=case-1174>
+</td></tr>
+<tr><td id=case-1174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>][g]<br>[Layer file inspection][g]<br>[@Ivenshao123](usecases/nb3-1174.md)
 
@@ -6665,12 +6864,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]<br>[Comic and sticker test][g]<br>[@ElTestdeTuring](usecases/nb3-1179.md)
 
-</td></tr>
-<tr><td id=case-1181>
+</td><td id=case-1181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>][g]<br>[Realism across versions][g]<br>[@Njasi3](usecases/nb3-1181.md)
 
-</td><td id=case-1061>
+</td></tr>
+<tr><td id=case-1061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]<br>[Astra round trip][g]<br>[@Vena&#95;iart](usecases/nb3-1061.md)
 
@@ -6678,12 +6877,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>][g]<br>[Five street portraits][g]<br>[@claire44](usecases/nb3-1064.md)
 
-</td></tr>
-<tr><td id=case-1066>
+</td><td id=case-1066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>][g]<br>[Skin tone range][g]<br>[@mentuur&#95;x](usecases/nb3-1066.md)
 
-</td><td id=case-1067>
+</td></tr>
+<tr><td id=case-1067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>][g]<br>[Face after three edits][g]<br>[@mentuur&#95;x](usecases/nb3-1067.md)
 
@@ -6691,12 +6890,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>][g]<br>[Hair and fabric][g]<br>[@mentuur&#95;x](usecases/nb3-1068.md)
 
-</td></tr>
-<tr><td id=case-1069>
+</td><td id=case-1069>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>][g]<br>[Skin close-up][g]<br>[@mentuur&#95;x](usecases/nb3-1069.md)
 
-</td><td id=case-1070>
+</td></tr>
+<tr><td id=case-1070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>][g]<br>[Two-color lighting][g]<br>[@mentuur&#95;x](usecases/nb3-1070.md)
 
@@ -6704,12 +6903,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>][g]<br>[Flash and a flying cat][g]<br>[@aChow&#95;hz](usecases/nb3-1071.md)
 
-</td></tr>
-<tr><td id=case-1072>
+</td><td id=case-1072>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>][g]<br>[Gauge restoration][g]<br>[@hamachamps](usecases/nb3-1072.md)
 
-</td><td id=case-1073>
+</td></tr>
+<tr><td id=case-1073>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>][g]<br>[Store flash test][g]<br>[@aCRRAV](usecases/nb3-1073.md)
 
@@ -6717,12 +6916,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>][g]<br>[Century-old portrait][g]<br>[@JuanjoSC](usecases/nb3-1074.md)
 
-</td></tr>
-<tr><td id=case-1075>
+</td><td id=case-1075>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>][g]<br>[Biryani photo edits][g]<br>[@eiji&#95;who](usecases/nb3-1075.md)
 
-</td><td id=case-1076>
+</td></tr>
+<tr><td id=case-1076>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>][g]<br>[Virtual try-on][g]<br>[@chinagt1](usecases/nb3-1076.md)
 
@@ -6730,12 +6929,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>][g]<br>[Local Ideogram comparison][g]<br>[@debugsenpai](usecases/nb3-1077.md)
 
-</td></tr>
-<tr><td id=case-1082>
+</td><td id=case-1082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>][g]<br>[Toy material test][g]<br>[@doodlestein](usecases/nb3-1082.md)
 
-</td><td id=case-1086>
+</td></tr>
+<tr><td id=case-1086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>][g]<br>[Fantasy fashion][g]<br>[@punkhuri1](usecases/nb3-1086.md)
 
@@ -6743,12 +6942,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>][g]<br>[Fine-art fashion][g]<br>[@punkhuri1](usecases/nb3-1087.md)
 
-</td></tr>
-<tr><td id=case-1094>
+</td><td id=case-1094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>][g]<br>[Stylized poster test][g]<br>[@KinoviAI](usecases/nb3-1094.md)
 
-</td><td id=case-956>
+</td></tr>
+<tr><td id=case-956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>][g]<br>[Walking on a wall][g]<br>[@nobtan&#95;x25](usecases/nb3-956.md)
 
@@ -6756,12 +6955,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>][g]<br>[Street portrait comparison][g]<br>[@harboriis](usecases/nb3-957.md)
 
-</td></tr>
-<tr><td id=case-958>
+</td><td id=case-958>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>][g]<br>[PixAI lighting comparison][g]<br>[@Chillcy363725](usecases/nb3-958.md)
 
-</td><td id=case-959>
+</td></tr>
+<tr><td id=case-959>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>][g]<br>[Portrait texture limits][g]<br>[@yang3izc](usecases/nb3-959.md)
 
@@ -6769,12 +6968,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>][g]<br>[Winter night edit][g]<br>[@24recommend](usecases/nb3-960.md)
 
-</td></tr>
-<tr><td id=case-961>
+</td><td id=case-961>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>][g]<br>[GPT Image side by side][g]<br>[@pyzoman1](usecases/nb3-961.md)
 
-</td><td id=case-962>
+</td></tr>
+<tr><td id=case-962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>][g]<br>[Midjourney lens comparison][g]<br>[@deweytn](usecases/nb3-962.md)
 
@@ -6782,12 +6981,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>][g]<br>[Two pairs against Muse][g]<br>[@BiancaEzeanodo](usecases/nb3-963.md)
 
-</td></tr>
-<tr><td id=case-964>
+</td><td id=case-964>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>][g]<br>[Trading card comparison][g]<br>[@PochikoAIWorks](usecases/nb3-964.md)
 
-</td><td id=case-965>
+</td></tr>
+<tr><td id=case-965>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>][g]<br>[Opera staircase portrait][g]<br>[@nansolooo](usecases/nb3-965.md)
 
@@ -6795,12 +6994,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>][g]<br>[History from coordinates][g]<br>[@albertocardenas](usecases/nb3-825.md)
 
-</td></tr>
-<tr><td id=case-814>
+</td><td id=case-814>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]<br>[Red bridge repaint failure][g]<br>[@RayFernando1337](usecases/nb3-814.md)
 
-</td><td id=case-812>
+</td></tr>
+<tr><td id=case-812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]<br>[Side-by-side image models][g]<br>[@linusscales](usecases/nb3-812.md)
 
@@ -6808,12 +7007,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>][g]<br>[Four workflow layouts][g]<br>[@MyPassion&#95;M9T](usecases/nb3-810.md)
 
-</td></tr>
-<tr><td id=case-805>
+</td><td id=case-805>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]<br>[Animation after eleven revisions][g]<br>[@cryptoninjanime](usecases/nb3-805.md)
 
-</td><td id=case-800>
+</td></tr>
+<tr><td id=case-800>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>][g]<br>[Supercar reinterpretations][g]<br>[@wartech&#95;ari](usecases/nb3-800.md)
 
@@ -6821,12 +7020,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>][g]<br>[Eyebrow continuity][g]<br>[@kimmonismus](usecases/nb3-797.md)
 
-</td></tr>
-<tr><td id=case-792>
+</td><td id=case-792>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>][g]<br>[Two sequin dress portraits][g]<br>[@asheem01](usecases/nb3-792.md)
 
-</td><td id=case-788>
+</td></tr>
+<tr><td id=case-788>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>][g]<br>[26 Chinese characters][g]<br>[@hanxuefei4848](usecases/nb3-788.md)
 
@@ -6834,12 +7033,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]<br>[Ten portrait iterations][g]<br>[@zawa&#95;c&#95;i](usecases/nb3-781.md)
 
-</td></tr>
-<tr><td id=case-753>
+</td><td id=case-753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>][g]<br>[Three photo calendars][g]<br>[@MrDasCreates](usecases/nb3-753.md)
 
-</td><td id=case-737>
+</td></tr>
+<tr><td id=case-737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]<br>[Seven image tests][g]<br>[@aibiceps](usecases/nb3-737.md)
 
@@ -6847,12 +7046,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]<br>[Three musical inputs][g]<br>[@itsurboyevan](usecases/nb3-735.md)
 
-</td></tr>
-<tr><td id=case-734>
+</td><td id=case-734>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>][g]<br>[Preserving untouched areas][g]<br>[@MayorKingAI](usecases/nb3-734.md)
 
-</td><td id=case-729>
+</td></tr>
+<tr><td id=case-729>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>][g]<br>[Travel poster comparison][g]<br>[@Goodmanprotocol](usecases/nb3-729.md)
 
@@ -6860,12 +7059,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]<br>[Scrolling lyric comparison][g]<br>[@RealDavidIsrael](usecases/nb3-721.md)
 
-</td></tr>
-<tr><td id=case-682>
+</td><td id=case-682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>][g]<br>[Test Facial Details Across Difficult Lighting Changes][g]<br>[@Dlife2026](usecases/682.md)
 
-</td><td id=case-679>
+</td></tr>
+<tr><td id=case-679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]<br>[Compare Two Models over Five Matched Prompts][g]<br>[@chatx&#95;ai](usecases/679.md)
 
@@ -6873,12 +7072,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]<br>[Compare Eight Sequential Soundstage Edits][g]<br>[@HBCoop&#95;](usecases/678.md)
 
-</td></tr>
-<tr><td id=case-654>
+</td><td id=case-654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>][g]<br>[Compare Character Continuity Across Storyboard Panels][g]<br>[@keitaro&#95;aigc](usecases/654.md)
 
-</td><td id=case-652>
+</td></tr>
+<tr><td id=case-652>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>][g]<br>[Compare Fan Trading Cards from One Character][g]<br>[@PochikoAIWorks](usecases/652.md)
 
@@ -6886,12 +7085,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>][g]<br>[Test 24 Difficult Image Tasks][g]<br>[@padawanjoy](usecases/633.md)
 
-</td></tr>
-<tr><td id=case-613>
+</td><td id=case-613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>][g]<br>[Test Reflection Removal on Fine Lace][g]<br>[@tankaru](usecases/613.md)
 
-</td><td id=case-612>
+</td></tr>
+<tr><td id=case-612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]<br>[Blind-Test Three Nano Banana Models][g]<br>[@JonMacBiz](usecases/612.md)
 
@@ -6899,12 +7098,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>][g]<br>[Compare Four Image Models on the Same Prompt][g]<br>[@architectburak](usecases/611.md)
 
-</td></tr>
-<tr><td id=case-610>
+</td><td id=case-610>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]<br>[Compare Four Models on Realism and Editing][g]<br>[@genel&#95;ai](usecases/610.md)
 
-</td><td id=case-609>
+</td></tr>
+<tr><td id=case-609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]<br>[Compare Two Models on an Animated Ramen Scene][g]<br>[@HitPawJapan](usecases/609.md)
 
@@ -6912,12 +7111,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>][g]<br>[Compare Selective Recoloring and Layer Separation][g]<br>[@aiko&#95;ai&#95;ai](usecases/608.md)
 
-</td></tr>
-<tr><td id=case-607>
+</td><td id=case-607>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>][g]<br>[Test Targeted Edits While Preserving Text][g]<br>[@tetumemo](usecases/607.md)
 
-</td><td id=case-606>
+</td></tr>
+<tr><td id=case-606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>][g]<br>[Compare Nano Banana 3 and Pro at 2K][g]<br>[@kreavo&#95;ai](usecases/606.md)
 
@@ -6925,12 +7124,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]<br>[Test Image Models with Production Briefs][g]<br>[@vanchYe](usecases/605.md)
 
-</td></tr>
-<tr><td id=case-604>
+</td><td id=case-604>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]<br>[Compare Layer Extraction on a Flat Poster][g]<br>[@atlas&#95;cloud&#95;ai](usecases/604.md)
 
-</td><td id=case-577>
+</td></tr>
+<tr><td id=case-577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]<br>[Time Three Image Models at 2K][g]<br>[@PixelDojoAI](usecases/577.md)
 
@@ -6938,12 +7137,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>][g]<br>[Compare Cloud and Local Layer Extraction][g]<br>[@kawasaki&#95;aic](usecases/576.md)
 
-</td></tr>
-<tr><td id=case-575>
+</td><td id=case-575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>][g]<br>[Compare Three Models on Landing Page Heroes][g]<br>[@MengTo](usecases/575.md)
 
-</td><td id=case-574>
+</td></tr>
+<tr><td id=case-574>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>][g]<br>[Compare Three Models on Chinese Design Tasks][g]<br>[@lionman888888](usecases/574.md)
 
@@ -6951,12 +7150,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]<br>[Compare Three Models Across Fifteen Image Prompts][g]<br>[@alin&#95;zone](usecases/573.md)
 
-</td></tr>
-<tr><td id=case-572>
+</td><td id=case-572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]<br>[Compare 12 Difficult Cutouts Against SAM 3][g]<br>[@LearnOpenCV](usecases/572.md)
 
-</td><td id=case-478>
+</td></tr>
+<tr><td id=case-478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]<br>[Test a Rubik’s cube against its reflection][g]<br>[@TimJayas](usecases/478.md)
 
@@ -6964,12 +7163,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>][g]<br>[Inspect noise and skin texture in portraits][g]<br>[@levelsio](usecases/489.md)
 
-</td></tr>
-<tr><td id=case-490>
+</td><td id=case-490>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>][g]<br>[Compare two models on a potato still life][g]<br>[@argofowl](usecases/490.md)
 
-</td><td id=case-482>
+</td></tr>
+<tr><td id=case-482>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>][g]<br>[Compare two models on a restaurant portrait][g]<br>[@maxxmalist](usecases/482.md)
 
@@ -6977,12 +7176,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>][g]<br>[Compare faces and food across two image models][g]<br>[@bidyut&#95;io](usecases/483.md)
 
-</td></tr>
-<tr><td id=case-458>
+</td><td id=case-458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]<br>[Compare two animations of a running cat][g]<br>[@R2Cdev&#95;](usecases/458.md)
 
-</td><td id=case-456>
+</td></tr>
+<tr><td id=case-456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>][g]<br>[Compare a simple travel illustration prompt][g]<br>[@gabugabu127](usecases/456.md)
 
@@ -6990,12 +7189,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>][g]<br>[Compare e-commerce text removal and replacement][g]<br>[@Peter05704721](usecases/452.md)
 
-</td></tr>
-<tr><td id=case-447>
+</td><td id=case-447>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>][g]<br>[Market Vendor with a Foldable Phone][g]<br>[@Kom&#95;ccc](usecases/447.md)
 
-</td><td id=case-445>
+</td></tr>
+<tr><td id=case-445>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>][g]<br>[Street Market Side-by-Side Comparison][g]<br>[@Wangsj111924](usecases/445.md)
 
@@ -7003,12 +7202,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>][g]<br>[Compare Nano Banana Pro against Nano Banana 3][g]<br>[@AHSEUVOU15](usecases/443.md)
 
-</td></tr>
-<tr><td id=case-440>
+</td><td id=case-440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>][g]<br>[Compare Grok Imagine with a single NB3 try][g]<br>[@brianisupercool](usecases/440.md)
 
-</td><td id=case-439>
+</td></tr>
+<tr><td id=case-439>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>][g]<br>[Test low-angle composition across four models][g]<br>[@PICARIN3739](usecases/439.md)
 
@@ -7016,12 +7215,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>][g]<br>[Three Models on the Same Prompt][g]<br>[@BeyondVector](usecases/434.md)
 
-</td></tr>
-<tr><td id=case-432>
+</td><td id=case-432>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>][g]<br>[Nano Banana 3 and GPT Outputs][g]<br>[@aronhouyu](usecases/432.md)
 
-</td><td id=case-431>
+</td></tr>
+<tr><td id=case-431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>][g]<br>[Compare reference consistency in article covers][g]<br>[@sep&#95;is&#95;heim](usecases/431.md)
 
@@ -7029,12 +7228,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]<br>[Inspect accuracy versus style in two image models][g]<br>[@Gal&#95;Zajc](usecases/426.md)
 
-</td></tr>
-<tr><td id=case-425>
+</td><td id=case-425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]<br>[Compare two models on seven image tasks][g]<br>[@masahirochaen](usecases/425.md)
 
-</td><td id=case-415>
+</td></tr>
+<tr><td id=case-415>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>][g]<br>[Compare outdoor fashion photos across three models][g]<br>[@wheelchair&#95;jap](usecases/415.md)
 
@@ -7042,12 +7241,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>][g]<br>[Compare Midjourney 9 and Nano Banana cinema images][g]<br>[@trbdrk](usecases/413.md)
 
-</td></tr>
-<tr><td id=case-409>
+</td><td id=case-409>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>][g]<br>[Ham Sandwich and Coffee Rendering][g]<br>[@n7wb1l](usecases/409.md)
 
-</td><td id=case-407>
+</td></tr>
+<tr><td id=case-407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>][g]<br>[Document Flow access and export caveats][g]<br>[@yabaishimarisu](usecases/407.md)
 
@@ -7055,12 +7254,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>][g]<br>[Test twenty specified figures and transparent output][g]<br>[@tatsumoto2222](usecases/404.md)
 
-</td></tr>
-<tr><td id=case-392>
+</td><td id=case-392>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>][g]<br>[Nine Game Asset and Editing Tests][g]<br>[@qianshuixia2026](usecases/392.md)
 
-</td><td id=case-389>
+</td></tr>
+<tr><td id=case-389>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>][g]<br>[Compare candid portraits from Nano Banana and GPT][g]<br>[@AdventureGenAI](usecases/389.md)
 
@@ -7068,12 +7267,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>][g]<br>[Compare the same prompt with and without custom style][g]<br>[@ImageGardener](usecases/379.md)
 
-</td></tr>
-<tr><td id=case-377>
+</td><td id=case-377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>][g]<br>[Choose a tattoo model from same-prompt outputs][g]<br>[@cesswhite&#95;](usecases/377.md)
 
-</td><td id=case-373>
+</td></tr>
+<tr><td id=case-373>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>][g]<br>[Compare four 3D tank icons at 2K][g]<br>[@ahmetmertugrul](usecases/373.md)
 
@@ -7081,12 +7280,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>][g]<br>[Compare four railway thumbnail generations][g]<br>[@AutoIntelliMode](usecases/372.md)
 
-</td></tr>
-<tr><td id=case-368>
+</td><td id=case-368>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>][g]<br>[Compare four interpretations of a skeleton girl][g]<br>[@hone&#95;sns](usecases/368.md)
 
-</td><td id=case-357>
+</td></tr>
+<tr><td id=case-357>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>][g]<br>[Compare Japanese flyer text and discount edits][g]<br>[@&#95;Ta&#95;tsu&#95;](usecases/357.md)
 
@@ -7094,12 +7293,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>][g]<br>[Compare Midjourney V9 and Nano Banana 3][g]<br>[@ItsCuthulhu](usecases/355.md)
 
-</td></tr>
-<tr><td id=case-346>
+</td><td id=case-346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>][g]<br>[Compare how five successive edits preserve colors][g]<br>[@yukky&#95;lucky&#95;3](usecases/346.md)
 
-</td><td id=case-343>
+</td></tr>
+<tr><td id=case-343>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>][g]<br>[Compare generated visuals for litigation examples][g]<br>[@pdavisjones](usecases/343.md)
 
@@ -7107,12 +7306,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]<br>[Read Nano Banana 3 on Artificial Analysis][g]<br>[@ArtificialAnlys](usecases/342.md)
 
-</td></tr>
-<tr><td id=case-336>
+</td><td id=case-336>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>][g]<br>[Compare transparent hair edges with green screen][g]<br>[@hii&#95;studio&#95;jp](usecases/336.md)
 
-</td><td id=case-320>
+</td></tr>
+<tr><td id=case-320>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]<br>[Run twenty-six consecutive edit prompts across models][g]<br>[@altryne](usecases/320.md)
 
@@ -7120,12 +7319,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>][g]<br>[Compare first-pass portraits under one prompt][g]<br>[@After&#95;Dark&#95;AI](usecases/317.md)
 
-</td></tr>
-<tr><td id=case-314>
+</td><td id=case-314>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>][g]<br>[Compare GPT Image, Nano Banana and Qwen][g]<br>[@Earth&#95;1729](usecases/314.md)
 
-</td><td id=case-305>
+</td></tr>
+<tr><td id=case-305>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>][g]<br>[Compare same-prompt Nano Banana 3 and GPT outputs][g]<br>[@hijustsilvia](usecases/305.md)
 
@@ -7133,12 +7332,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>][g]<br>[Separate overlapping characters with one prompt][g]<br>[@xhannimx](usecases/303.md)
 
-</td></tr>
-<tr><td id=case-291>
+</td><td id=case-291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>][g]<br>[Rio landmark scenes with ChatGPT and NB3][g]<br>[@kairogen&#95;ai](usecases/291.md)
 
-</td><td id=case-289>
+</td></tr>
+<tr><td id=case-289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>][g]<br>[Compare image proportions with GPT 2.5][g]<br>[@guidolac](usecases/289.md)
 
@@ -7146,12 +7345,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>][g]<br>[Compare neon-lit retro armor portraits][g]<br>[@jeff&#95;brito](usecases/286.md)
 
-</td></tr>
-<tr><td id=case-285>
+</td><td id=case-285>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]<br>[Perfume Scene Object Replacement and Layers][g]<br>[@Whiskyxmph](usecases/285.md)
 
-</td><td id=case-276>
+</td></tr>
+<tr><td id=case-276>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>][g]<br>[Compare a Wan image with Nano Banana 3][g]<br>[@BigAbdulWeb3](usecases/276.md)
 
@@ -7159,12 +7358,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>][g]<br>[Reinterpret an older Midjourney scene as photography][g]<br>[@wartech&#95;ari](usecases/260.md)
 
-</td></tr>
-<tr><td id=case-258>
+</td><td id=case-258>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>][g]<br>[Pair Sunburst and Nano Banana 3 results][g]<br>[@cryptowithORO](usecases/258.md)
 
-</td><td id=case-256>
+</td></tr>
+<tr><td id=case-256>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>][g]<br>[Inspect forty-two tests with comparison sliders][g]<br>[@&#95;halshin](usecases/256.md)
 
@@ -7172,12 +7371,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>][g]<br>[Four Models under Two Photographic Briefs][g]<br>[@kalamimi27](usecases/254.md)
 
-</td></tr>
-<tr><td id=case-253>
+</td><td id=case-253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>][g]<br>[Compare identical prompts in Gemini and ChatGPT][g]<br>[@redataoualdzn](usecases/253.md)
 
-</td><td id=case-249>
+</td></tr>
+<tr><td id=case-249>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>][g]<br>[Test hand poses and mirrors across two models][g]<br>[@Solivagant7777](usecases/249.md)
 
@@ -7185,12 +7384,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>][g]<br>[Hidden-Word Stereogram Test][g]<br>[@UFO2002616](usecases/246.md)
 
-</td></tr>
-<tr><td id=case-241>
+</td><td id=case-241>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>][g]<br>[Rerun familiar prompts on Nano Banana 3][g]<br>[@alicehan&#95;ai](usecases/241.md)
 
-</td><td id=case-239>
+</td></tr>
+<tr><td id=case-239>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>][g]<br>[Compare two versions of a McDonald’s image][g]<br>[@ciaoalfi](usecases/239.md)
 
@@ -7198,12 +7397,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>][g]<br>[Compare Krea outputs across three image routes][g]<br>[@WolfRiccardo](usecases/238.md)
 
-</td></tr>
-<tr><td id=case-236>
+</td><td id=case-236>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>][g]<br>[Compare Nano Banana 3, 2 and Pro][g]<br>[@heybrettbell](usecases/236.md)
 
-</td><td id=case-233>
+</td></tr>
+<tr><td id=case-233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]<br>[Compare five practical image workflows][g]<br>[@figmaweave](usecases/233.md)
 
@@ -7211,12 +7410,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>][g]<br>[Compare one prompt across seven image models][g]<br>[@TheOatmilkFan](usecases/231.md)
 
-</td></tr>
-<tr><td id=case-225>
+</td><td id=case-225>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>][g]<br>[Compare three Nano Banana generations in Flow][g]<br>[@sion41754400](usecases/225.md)
 
-</td><td id=case-219>
+</td></tr>
+<tr><td id=case-219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>][g]<br>[Winter Café Portrait Lighting Comparison][g]<br>[@liyue&#95;ai](usecases/219.md)
 
@@ -7224,12 +7423,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]<br>[Compare background preservation during a local edit][g]<br>[@softreviewed](usecases/213.md)
 
-</td></tr>
-<tr><td id=case-212>
+</td><td id=case-212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>][g]<br>[Compare three models on LINE sticker tasks][g]<br>[@CartonnageArt&#95;Y](usecases/212.md)
 
-</td><td id=case-210>
+</td></tr>
+<tr><td id=case-210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>][g]<br>[Compare Nano Banana 3 and GPT product visuals][g]<br>[@rrmdp](usecases/210.md)
 
@@ -7237,12 +7436,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>][g]<br>[Compare six models with one portrait prompt][g]<br>[@xulijian1994](usecases/12.md)
 
-</td></tr>
-<tr><td id=case-13>
+</td><td id=case-13>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>][g]<br>[Generate a turn-of-the-century school dismissal][g]<br>[@wanxubo](usecases/13.md)
 
-</td><td id=case-14>
+</td></tr>
+<tr><td id=case-14>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>][g]<br>[Compare two models across nine visual scenarios][g]<br>[@ZondarkAI](usecases/14.md)
 
@@ -7250,12 +7449,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>][g]<br>[Compare twilight portraits at the author’s stated per-image cost][g]<br>[@simonecanciello](usecases/15.md)
 
-</td></tr>
-<tr><td id=case-16>
+</td><td id=case-16>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>][g]<br>[Compare gaming-room portraits across two versions][g]<br>[@Just&#95;sharon7](usecases/16.md)
 
-</td><td id=case-17>
+</td></tr>
+<tr><td id=case-17>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>][g]<br>[Compare four models for UGC-style portrait realism][g]<br>[@DavidRunsAds](usecases/17.md)
 
@@ -7263,12 +7462,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>][g]<br>[Inspect detail in a generated Minecraft-style screenshot][g]<br>[@Angaisb&#95;](usecases/18.md)
 
-</td></tr>
-<tr><td id=case-19>
+</td><td id=case-19>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>][g]<br>[Count seven Turkish coffee cups and check their positions][g]<br>[@ozansihay](usecases/19.md)
 
-</td><td id=case-20>
+</td></tr>
+<tr><td id=case-20>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>][g]<br>[Compare four models using one identity reference][g]<br>[@ozansihay](usecases/20.md)
 
@@ -7276,12 +7475,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>][g]<br>[Check hands holding two cups while pouring a third][g]<br>[@ozansihay](usecases/21.md)
 
-</td></tr>
-<tr><td id=case-22>
+</td><td id=case-22>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>][g]<br>[Compare a watchmaker scene on twenty-one criteria][g]<br>[@Inmerson](usecases/22.md)
 
-</td><td id=case-26>
+</td></tr>
+<tr><td id=case-26>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>][g]<br>[Compare park-bench lifestyle photographs][g]<br>[@sulfursz](usecases/26.md)
 
@@ -7289,12 +7488,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>][g]<br>[Compare macro views of an openworked watch][g]<br>[@maxxmalist](usecases/27.md)
 
-</td></tr>
-<tr><td id=case-28>
+</td><td id=case-28>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>][g]<br>[Compare back-seat selfies at night][g]<br>[@Octoberry](usecases/28.md)
 
-</td><td id=case-29>
+</td></tr>
+<tr><td id=case-29>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>][g]<br>[Compare a nighttime restaurant portrait][g]<br>[@katedeyneka](usecases/29.md)
 
@@ -7302,12 +7501,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>][g]<br>[Compare results from an indoor selfie prompt][g]<br>[@Bhavani&#95;00007](usecases/32.md)
 
-</td></tr>
-<tr><td id=case-33>
+</td><td id=case-33>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>][g]<br>[Compare a miniature city inside a pocket watch][g]<br>[@RezAIT00](usecases/33.md)
 
-</td><td id=case-34>
+</td></tr>
+<tr><td id=case-34>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>][g]<br>[Keep a character’s identity in a 1970s portrait][g]<br>[@SahilPanhotra](usecases/34.md)
 
@@ -7315,12 +7514,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>][g]<br>[Check a Rubik’s cube reflection][g]<br>[@AcerFur](usecases/137.md)
 
-</td></tr>
-<tr><td id=case-138>
+</td><td id=case-138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>][g]<br>[Solve the same maze in two image models][g]<br>[@ishuagra02](usecases/138.md)
 
-</td><td id=case-139>
+</td></tr>
+<tr><td id=case-139>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>][g]<br>[Compare portrait details across two image models][g]<br>[@masahirochaen](usecases/139.md)
 
@@ -7328,12 +7527,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]<br>[Compare iterative editing with GPT Image Sunburst][g]<br>[@relferreira](usecases/141.md)
 
-</td></tr>
-<tr><td id=case-143>
+</td><td id=case-143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>][g]<br>[Test style retention with an SDXL reference][g]<br>[@funifuni365](usecases/143.md)
 
-</td><td id=case-144>
+</td></tr>
+<tr><td id=case-144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>][g]<br>[Give two models the same character sheet and instruction][g]<br>[@dokken92047824](usecases/144.md)
 
@@ -7341,12 +7540,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>][g]<br>[Compare two Nano Banana versions and Grok][g]<br>[@rhedak1](usecases/145.md)
 
-</td></tr>
-<tr><td id=case-146>
+</td><td id=case-146>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>][g]<br>[Compare Nano Banana 2 Lite, 2.1 and 3 on one illustration][g]<br>[@tsukiakari&#95;girl](usecases/146.md)
 
-</td><td id=case-147>
+</td></tr>
+<tr><td id=case-147>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>][g]<br>[Compare three Nano Banana versions on style adherence][g]<br>[@barz076](usecases/147.md)
 
@@ -7354,12 +7553,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>][g]<br>[Repeat a fixed prompt in the first and third generations][g]<br>[@ObsceneSelene](usecases/148.md)
 
-</td></tr>
-<tr><td id=case-150>
+</td><td id=case-150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>][g]<br>[Compare image models on five difficult prompts][g]<br>[@leploutos](usecases/150.md)
 
-</td><td id=case-151>
+</td></tr>
+<tr><td id=case-151>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>][g]<br>[Compare two image models at 4K and high reasoning][g]<br>[@notjazii](usecases/151.md)
 
@@ -7367,12 +7566,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]<br>[Watch a 100-prompt image-model comparison][g]<br>[@devdivygoyal](usecases/152.md)
 
-</td></tr>
-<tr><td id=case-154>
+</td><td id=case-154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>][g]<br>[Give two image models one shared prompt][g]<br>[@jasonugc](usecases/154.md)
 
-</td><td id=case-155>
+</td></tr>
+<tr><td id=case-155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>][g]<br>[Compare photorealistic output with local editing][g]<br>[@xiangning0](usecases/155.md)
 
@@ -7380,12 +7579,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>][g]<br>[Compare perceived texture across versions][g]<br>[@VOID&#95;SwimAIART](usecases/156.md)
 
-</td></tr>
-<tr><td id=case-157>
+</td><td id=case-157>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>][g]<br>[Inspect a same-prompt image pair][g]<br>[@sab8a](usecases/157.md)
 
-</td><td id=case-158>
+</td></tr>
+<tr><td id=case-158>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>][g]<br>[Compare visual interpretation of a shared prompt][g]<br>[@gingerpreneur1](usecases/158.md)
 
@@ -7393,12 +7592,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>][g]<br>[Test animal-cell labels and spatial reasoning][g]<br>[@pigeon&#95;&#95;s](usecases/159.md)
 
-</td></tr>
-<tr><td id=case-160>
+</td><td id=case-160>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>][g]<br>[Compare realism and colour tint][g]<br>[@Octoberry](usecases/160.md)
 
-</td><td id=case-161>
+</td></tr>
+<tr><td id=case-161>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>][g]<br>[Inspect photorealism in a two-model comparison][g]<br>[@NovaXCode](usecases/161.md)
 
@@ -7406,12 +7605,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]<br>[Test counting and Turkish lettering in an Istanbul scene][g]<br>[@hakki&#95;alkan](usecases/162.md)
 
-</td></tr>
-<tr><td id=case-164>
+</td><td id=case-164>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>][g]<br>[Compare preferences on realism][g]<br>[@ash&#95;twtz](usecases/164.md)
 
-</td><td id=case-165>
+</td></tr>
+<tr><td id=case-165>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>][g]<br>[Put the new output beside an earlier 2.1 image][g]<br>[@daveeyyy&#95;](usecases/165.md)
 
@@ -7419,12 +7618,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>][g]<br>[Compare stylistic choices with one prompt][g]<br>[@LuminaBench](usecases/166.md)
 
-</td></tr>
-<tr><td id=case-167>
+</td><td id=case-167>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>][g]<br>[Compare two 4K outputs with author labels][g]<br>[@Angaisb&#95;](usecases/167.md)
 
-</td><td id=case-168>
+</td></tr>
+<tr><td id=case-168>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>][g]<br>[Inspect an 8K upscale beside GPT Image Sunburst][g]<br>[@pankajkumar&#95;dev](usecases/168.md)
 
@@ -7432,12 +7631,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>][g]<br>[Four Gemini styles][g]<br>[@sheriff377](usecases/nb3-798.md)
 
-</td></tr>
-<tr><td id=case-648>
+</td><td id=case-648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]<br>[Test Saved Styles on a Flip-Clock Design][g]<br>[@yvchengshanren](usecases/648.md)
 
-</td><td id=case-486>
+</td></tr>
+<tr><td id=case-486>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>][g]<br>[Review a sixteen-image early-access portfolio][g]<br>[@IamEmily2050](usecases/486.md)
 
@@ -7445,12 +7644,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>][g]<br>[Use an open prompt to generate a parfait][g]<br>[@Yusuke&#95;Nakan0](usecases/455.md)
 
-</td></tr>
-<tr><td id=case-446>
+</td><td id=case-446>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>][g]<br>[Batch-generate varied images with one instruction][g]<br>[@Suzukiphill](usecases/446.md)
 
-</td><td id=case-444>
+</td></tr>
+<tr><td id=case-444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>][g]<br>[Generate a cabbage patch with natural variation][g]<br>[@ky0314](usecases/444.md)
 
@@ -7458,12 +7657,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]<br>[Produce six scenes on one editable canvas][g]<br>[@FuzzbucketAI](usecases/292.md)
 
-</td></tr>
-<tr><td id=case-180>
+</td><td id=case-180>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>][g]<br>[Review the visual design of a generated interface][g]<br>[@AdamHoltererer](usecases/180.md)
 
-</td><td id=case-132>
+</td></tr>
+<tr><td id=case-132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>][g]<br>[Generate samples in three styles][g]<br>[@orcdev](usecases/132.md)
 
@@ -7471,12 +7670,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>][g]<br>[Inspect an 8K sample made in Magnific][g]<br>[@jerrod&#95;lew](usecases/131.md)
 
-</td></tr>
-<tr><td id=case-86>
+</td><td id=case-86>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>][g]<br>[Test Japanese text, illustration, and reference style][g]<br>[@studio&#95;yebisu](usecases/86.md)
 
-</td><td id=case-85>
+</td></tr>
+<tr><td id=case-85>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]<br>[Explore masking, layering, SVG and upscaling][g]<br>[@rpnickson](usecases/85.md)
 
@@ -7484,12 +7683,12 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]<br>[Explore documented creation, edit and export workflows][g]<br>[@crlaze](usecases/82.md)
 
-</td></tr>
-<tr><td id=case-76>
+</td><td id=case-76>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]<br>[Test everyday image generation targets][g]<br>[@seiiiiiiiiiiru](usecases/76.md)
 
-</td><td id=case-36>
+</td></tr>
+<tr><td id=case-36>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>][g]<br>[Ask for realism, style switching and humour][g]<br>[@chetaslua](usecases/36.md)
 
@@ -7497,20 +7696,19 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]<br>[Follow five prompts in a Picsart forge demo][g]<br>[@Picsart](usecases/24.md)
 
-</td></tr>
-<tr><td id=case-10>
+</td><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>][g]<br>[Generate a mock financial analyst screen][g]<br>[@venturetwins](usecases/10.md)
 
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Cases with original prompts (294)</summary>
+<summary>✍️ Cases with original prompts (305)</summary>
 
-[1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[1710](usecases/nb3-1710.md) [1709](usecases/nb3-1709.md) [1700](usecases/nb3-1700.md) [1698](usecases/nb3-1698.md) [1694](usecases/nb3-1694.md) [1693](usecases/nb3-1693.md) [1686](usecases/nb3-1686.md) [1685](usecases/nb3-1685.md) [1680](usecases/nb3-1680.md) [1675](usecases/nb3-1675.md) [1668](usecases/nb3-1668.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1696](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -7518,7 +7716,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 ## 🍌 Introduction
 
-**Browse 1650 Nano Banana 3 cases, including 294 with original prompts, across image generation, editing, design and model comparisons.**
+**Browse 1696 Nano Banana 3 cases, including 305 with original prompts, across image generation, editing, design and model comparisons.**
 
 Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
 
@@ -7526,12 +7724,13 @@ Gallery languages: [English](README.md) · [简体中文](README_zh-CN.md)
 
 ## 📊 Overview
 
-The gallery contains 1650 cases, including 294 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
+The gallery contains 1696 cases, including 305 with the original model instructions. Workflow cases identify which steps use the image model and which use other tools.
 
 <a id="news"></a>
 
 ## 📰 News
 
+- **December 21, 2026:** Added 46 case studies to the Nano Banana 3 Gallery, including 11 with original prompts.
 - **December 19, 2026:** Added 114 case studies to the Nano Banana 3 Gallery, including 26 with original prompts.
 - **December 18, 2026:** Added 129 case studies to the Nano Banana 3 Gallery, including 34 with original prompts.
 - **December 17, 2026:** Added 97 case studies to the Nano Banana 3 Gallery, including 21 with original prompts.
