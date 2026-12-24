@@ -90,7 +90,7 @@
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[摄像头驱动的角色][g]\
+[语音对话][g]\
 [@takaryo101010](usecases/zh-CN/nb3-2014.md)
 </td><td id=case-2015>
 
@@ -1074,7 +1074,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-深度图 · First Light][g]\
+分层视差 · First Light][g]\
 [@tylerprogramming](usecases/zh-CN/nb3-2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3156,7 +3156,7 @@ Embervale 生存游戏场景与肖像][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[摄像头驱动的角色 · 3DGS][g]\
+[面部追踪 · 3DGS][g]\
 [@koukiwf](usecases/zh-CN/nb3-2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3186,12 +3186,12 @@ Embervale 生存游戏场景与肖像][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-法线贴图 · Tripo][g]\
+姿势参考 · Tripo][g]\
 [@eta1ia](usecases/zh-CN/nb3-2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[逐帧绘制 · Blender][g]\
+[匹配转场 · Blender][g]\
 [@ponzponz15](usecases/zh-CN/nb3-2043.md)
 </td><td id=case-1923>
 
@@ -4086,7 +4086,7 @@ Kayen 品牌素材][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[角色设定图 · Firefly][g]\
+[分镜表 · Firefly][g]\
 [@MO_IAI](usecases/zh-CN/nb3-2052.md)
 </td><td id=case-2053>
 
@@ -4662,7 +4662,7 @@ Peace Aid 海报排字][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-深度图][g]\
+分层视差][g]\
 [@skipnickk](usecases/zh-CN/nb3-2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4905,7 +4905,7 @@ Peace Aid 海报排字][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-重新布光 · ❄][g]\
+插画 · ❄][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6396,7 +6396,7 @@ Weft 像素重构][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[微缩地标 · ☕][g]\
+[微缩景观 · ☕][g]\
 [@churvikv](usecases/zh-CN/nb3-2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6436,7 +6436,7 @@ Weft 像素重构][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[逐帧绘制 · Tama][g]\
+[匹配转场 · Tama][g]\
 [@takeyou_ai](usecases/zh-CN/nb3-2086.md)
 </td><td id=case-2087>
 
@@ -7357,7 +7357,7 @@ Go 与 Rust 入门图][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-纸艺模型 · 4:5][g]\
+建筑设计研究 · 4:5][g]\
 [@necrophosalpha](usecases/zh-CN/nb3-2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7773,7 +7773,7 @@ Go 与 Rust 入门图][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[缝补天空 · 360°][g]\
+[全景图 · 360°][g]\
 [@aichof21](usecases/zh-CN/nb3-2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9196,12 +9196,12 @@ Gemini 三组局部编辑实测][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-姿势参考 · 📚][g]\
+画面对比 · 📚][g]\
 [@rocksun](usecases/zh-CN/nb3-2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-发束拟合 · 4×][g]\
+发量对比 · 4×][g]\
 [@NgelCreates](usecases/zh-CN/nb3-2108.md)
 </td><td id=case-2109>
 

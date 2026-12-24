@@ -171,7 +171,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[웹캠 아바타][g]\
+[음성 대화][g]\
 [@takaryo101010](usecases/nb3-2014.md)
 </td><td id=case-2015>
 
@@ -1159,7 +1159,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-깊이 맵 · First Light][g]\
+시차 효과 · First Light][g]\
 [@tylerprogramming](c/2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3245,7 +3245,7 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[웹캠 아바타 · 3DGS][g]\
+[얼굴 추적 · 3DGS][g]\
 [@koukiwf](usecases/nb3-2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3275,12 +3275,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-노멀 맵 · Tripo][g]\
+자세 가이드 · Tripo][g]\
 [@eta1ia](usecases/nb3-2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[프레임별 제작 · Blender][g]\
+[매치 컷 · Blender][g]\
 [@ponzponz15](usecases/nb3-2043.md)
 </td><td id=case-1923>
 
@@ -4175,7 +4175,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[캐릭터 설정화 · Firefly][g]\
+[스토리보드 · Firefly][g]\
 [@MO_IAI](usecases/nb3-2052.md)
 </td><td id=case-2053>
 
@@ -4751,7 +4751,7 @@ Peace Aid 포스터 조판][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-깊이 맵][g]\
+시차 효과][g]\
 [@skipnickk](usecases/nb3-2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4994,7 +4994,7 @@ Peace Aid 포스터 조판][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-조명 변경 · ❄][g]\
+일러스트 · ❄][g]\
 [@DeepBlueX0](usecases/nb3-2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6485,7 +6485,7 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[미니어처 명소 · ☕][g]\
+[디오라마 · ☕][g]\
 [@churvikv](usecases/nb3-2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6525,7 +6525,7 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[프레임별 제작 · Tama][g]\
+[매치 컷 · Tama][g]\
 [@takeyou_ai](usecases/nb3-2086.md)
 </td><td id=case-2087>
 
@@ -7446,7 +7446,7 @@ Go와 Rust 입문][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-종이 공예 · 4:5][g]\
+건축 연구 · 4:5][g]\
 [@necrophosalpha](c/2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7862,7 +7862,7 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[하늘 꿰매기 · 360°][g]\
+[파노라마 · 360°][g]\
 [@aichof21](usecases/nb3-2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9285,12 +9285,12 @@ Gemini에서 부분 편집 세 가지 실험][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-자세 가이드 · 📚][g]\
+이미지 비교 · 📚][g]\
 [@rocksun](usecases/nb3-2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-머리카락 맞춤 · 4×][g]\
+모발 볼륨 · 4×][g]\
 [@NgelCreates](usecases/nb3-2108.md)
 </td><td id=case-2109>
 

@@ -171,7 +171,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[カメラ連動アバター][g]\
+[音声対話][g]\
 [@takaryo101010](c/2014.md)
 </td><td id=case-2015>
 
@@ -1159,7 +1159,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-深度マップ · First Light][g]\
+視差効果 · First Light][g]\
 [@tylerprogramming](c/2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3245,7 +3245,7 @@ SpawnのSaviでベクターロゴと2D素材を作る][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[カメラ連動アバター · 3DGS][g]\
+[顔追跡 · 3DGS][g]\
 [@koukiwf](c/2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3275,12 +3275,12 @@ SpawnのSaviでベクターロゴと2D素材を作る][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-法線マップ · Tripo][g]\
+ポーズ見本 · Tripo][g]\
 [@eta1ia](c/2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[一コマずつ描く · Blender][g]\
+[マッチカット · Blender][g]\
 [@ponzponz15](c/2043.md)
 </td><td id=case-1923>
 
@@ -4175,7 +4175,7 @@ Geminiのロゴ案を複数試す][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[キャラ設定画 · Firefly][g]\
+[絵コンテ · Firefly][g]\
 [@MO_IAI](c/2052.md)
 </td><td id=case-2053>
 
@@ -4751,7 +4751,7 @@ Peace Aidの文字組み][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-深度マップ][g]\
+視差効果][g]\
 [@skipnickk](c/2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4994,7 +4994,7 @@ Peace Aidの文字組み][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-照明の変更 · ❄][g]\
+イラスト · ❄][g]\
 [@DeepBlueX0](c/2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6485,7 +6485,7 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[名所のミニチュア · ☕][g]\
+[ジオラマ · ☕][g]\
 [@churvikv](c/2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6525,7 +6525,7 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[一コマずつ描く · Tama][g]\
+[マッチカット · Tama][g]\
 [@takeyou_ai](c/2086.md)
 </td><td id=case-2087>
 
@@ -7446,7 +7446,7 @@ GoとRustの入門図][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-ペーパークラフト · 4:5][g]\
+建築の検討 · 4:5][g]\
 [@necrophosalpha](c/2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7862,7 +7862,7 @@ CGシーンのモブだけを描き替える][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[空を縫う · 360°][g]\
+[パノラマ · 360°][g]\
 [@aichof21](c/2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9285,12 +9285,12 @@ Geminiで部分編集を3パターン試す][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-ポーズ見本 · 📚][g]\
+画像比較 · 📚][g]\
 [@rocksun](c/2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-毛束の調整 · 4×][g]\
+髪のボリューム · 4×][g]\
 [@NgelCreates](c/2108.md)
 </td><td id=case-2109>
 

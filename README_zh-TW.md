@@ -171,7 +171,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[攝影機驅動的角色][g]\
+[語音對話][g]\
 [@takaryo101010](c/z/2014.md)
 </td><td id=case-2015>
 
@@ -1159,7 +1159,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-深度圖 · First Light][g]\
+分層視差 · First Light][g]\
 [@tylerprogramming](c/z/2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3245,7 +3245,7 @@ Embervale 生存遊戲場景與肖像][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[攝影機驅動的角色 · 3DGS][g]\
+[臉部追蹤 · 3DGS][g]\
 [@koukiwf](c/z/2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3275,12 +3275,12 @@ Embervale 生存遊戲場景與肖像][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-法線貼圖 · Tripo][g]\
+姿勢參考 · Tripo][g]\
 [@eta1ia](c/z/2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[逐格繪製 · Blender][g]\
+[匹配轉場 · Blender][g]\
 [@ponzponz15](c/z/2043.md)
 </td><td id=case-1923>
 
@@ -4175,7 +4175,7 @@ Kayen 品牌素材][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[角色設定圖 · Firefly][g]\
+[分鏡表 · Firefly][g]\
 [@MO_IAI](c/z/2052.md)
 </td><td id=case-2053>
 
@@ -4751,7 +4751,7 @@ Peace Aid 海報排字][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-深度圖][g]\
+分層視差][g]\
 [@skipnickk](c/z/2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4994,7 +4994,7 @@ Peace Aid 海報排字][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-重新打光 · ❄][g]\
+插畫 · ❄][g]\
 [@DeepBlueX0](c/z/2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6485,7 +6485,7 @@ Weft 畫素重構][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[微縮地標 · ☕][g]\
+[微縮景觀 · ☕][g]\
 [@churvikv](c/z/2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6525,7 +6525,7 @@ Weft 畫素重構][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[逐格繪製 · Tama][g]\
+[匹配轉場 · Tama][g]\
 [@takeyou_ai](c/z/2086.md)
 </td><td id=case-2087>
 
@@ -7446,7 +7446,7 @@ Go 與 Rust 入門圖][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-紙藝模型 · 4:5][g]\
+建築設計研究 · 4:5][g]\
 [@necrophosalpha](c/z/2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7862,7 +7862,7 @@ Go 與 Rust 入門圖][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[縫補天空 · 360°][g]\
+[全景圖 · 360°][g]\
 [@aichof21](c/z/2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9285,12 +9285,12 @@ Gemini 三組局部編輯實測][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-姿勢參考 · 📚][g]\
+畫面比較 · 📚][g]\
 [@rocksun](c/z/2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-髮束擬合 · 4×][g]\
+髮量對比 · 4×][g]\
 [@NgelCreates](c/z/2108.md)
 </td><td id=case-2109>
 

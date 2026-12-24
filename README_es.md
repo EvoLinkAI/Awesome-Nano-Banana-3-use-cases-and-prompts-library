@@ -171,7 +171,7 @@ Vistas múltiples · 3×3][g]\
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[Avatar con cámara][g]\
+[Chat de voz][g]\
 [@takaryo101010](usecases/nb3-2014.md)
 </td><td id=case-2015>
 
@@ -1159,7 +1159,7 @@ Para generar imágenes, usa `EVOLINK_API_KEY` o una conexión a EvoLink MCP. [Gu
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-Mapa de profundidad · First Light][g]\
+Paralaje · First Light][g]\
 [@tylerprogramming](c/2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3245,7 +3245,7 @@ Convertir un marcador del mapa en un monumento isométrico][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[Avatar con cámara · 3DGS][g]\
+[Rastreo facial · 3DGS][g]\
 [@koukiwf](usecases/nb3-2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3275,12 +3275,12 @@ Vistas múltiples · Blender][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-Mapas de normales · Tripo][g]\
+Guías de poses · Tripo][g]\
 [@eta1ia](usecases/nb3-2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[Fotograma a fotograma · Blender][g]\
+[Cortes por similitud · Blender][g]\
 [@ponzponz15](usecases/nb3-2043.md)
 </td><td id=case-1923>
 
@@ -4175,7 +4175,7 @@ Fotos de producto · 4×][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[Fichas de personaje · Firefly][g]\
+[Guion gráfico · Firefly][g]\
 [@MO_IAI](usecases/nb3-2052.md)
 </td><td id=case-2053>
 
@@ -4751,7 +4751,7 @@ Crear páginas de un libro de fotografía imaginario][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-Mapa de profundidad][g]\
+Paralaje][g]\
 [@skipnickk](usecases/nb3-2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4994,7 +4994,7 @@ Ilustración · 🎄][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-Cambio de luz · ❄][g]\
+Ilustración · ❄][g]\
 [@DeepBlueX0](usecases/nb3-2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6485,7 +6485,7 @@ Seguir la identidad a través de cuatro retoques fotográficos][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[Monumentos en miniatura · ☕][g]\
+[Diorama · ☕][g]\
 [@churvikv](usecases/nb3-2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6525,7 +6525,7 @@ Editorial de moda · CapCut][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[Fotograma a fotograma · Tama][g]\
+[Cortes por similitud · Tama][g]\
 [@takeyou_ai](usecases/nb3-2086.md)
 </td><td id=case-2087>
 
@@ -7446,7 +7446,7 @@ Examinar un cambio localizado en un gráfico][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-Modelos de papel · 4:5][g]\
+Estudio arquitectónico · 4:5][g]\
 [@necrophosalpha](c/2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7862,7 +7862,7 @@ Recrear una escena de cómic como un decorado de fieltro][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[Coser el cielo · 360°][g]\
+[Panorama · 360°][g]\
 [@aichof21](usecases/nb3-2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9285,12 +9285,12 @@ Comparación visual · CCTV][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-Guías de poses · 📚][g]\
+Comparación visual · 📚][g]\
 [@rocksun](usecases/nb3-2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-Ajuste del pelo · 4×][g]\
+Volumen de pelo · 4×][g]\
 [@NgelCreates](usecases/nb3-2108.md)
 </td><td id=case-2109>
 

@@ -171,7 +171,7 @@ Mehrere Ansichten · 3×3][g]\
 </td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
-[Webcam-Avatar][g]\
+[Sprachchat][g]\
 [@takaryo101010](usecases/nb3-2014.md)
 </td><td id=case-2015>
 
@@ -1159,7 +1159,7 @@ Für die Bildgenerierung brauchst du `EVOLINK_API_KEY` oder eine Verbindung zu E
 </td><td id=case-2019 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
-Tiefenkarte · First Light][g]\
+Parallaxe · First Light][g]\
 [@tylerprogramming](usecases/nb3-2019.md)
 </td><td id=case-2020 width=33%>
 
@@ -3245,7 +3245,7 @@ Eine Kartenmarkierung in ein isometrisches Wahrzeichen verwandeln][g]\
 </td><td id=case-2036 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
-[Webcam-Avatar · 3DGS][g]\
+[Gesichtstracking · 3DGS][g]\
 [@koukiwf](usecases/nb3-2036.md)
 </td></tr><tr><td id=case-2037>
 
@@ -3275,12 +3275,12 @@ Mehrere Ansichten · Blender][g]\
 </td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
-Normalmaps · Tripo][g]\
+Posenvorlagen · Tripo][g]\
 [@eta1ia](usecases/nb3-2042.md)
 </td></tr><tr><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
-[Bild für Bild · Blender][g]\
+[Match Cuts · Blender][g]\
 [@ponzponz15](usecases/nb3-2043.md)
 </td><td id=case-1923>
 
@@ -4175,7 +4175,7 @@ Produktfotos · 4×][g]\
 </td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
-[Figurenentwürfe · Firefly][g]\
+[Storyboard · Firefly][g]\
 [@MO_IAI](usecases/nb3-2052.md)
 </td><td id=case-2053>
 
@@ -4751,7 +4751,7 @@ Seiten für einen fiktiven Fotoband erzeugen][g]\
 </td><td id=case-2045 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
-Tiefenkarte][g]\
+Parallaxe][g]\
 [@skipnickk](usecases/nb3-2045.md)
 </td><td id=case-1717 width=33%>
 
@@ -4994,7 +4994,7 @@ Illustration · 🎄][g]\
 </td><td id=case-2061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
-Neue Beleuchtung · ❄][g]\
+Illustration · ❄][g]\
 [@DeepBlueX0](usecases/nb3-2061.md)
 </td></tr><tr><td id=case-2062>
 
@@ -6485,7 +6485,7 @@ Identität über vier Fotobearbeitungen hinweg verfolgen][g]\
 </td><td id=case-2078 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
-[Miniaturbauten · ☕][g]\
+[Diorama · ☕][g]\
 [@churvikv](usecases/nb3-2078.md)
 </td></tr><tr><td id=case-2079>
 
@@ -6525,7 +6525,7 @@ Modestrecke · CapCut][g]\
 </td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
-[Bild für Bild · Tama][g]\
+[Match Cuts · Tama][g]\
 [@takeyou_ai](usecases/nb3-2086.md)
 </td><td id=case-2087>
 
@@ -7446,7 +7446,7 @@ Gezielte Änderung an einem Diagramm prüfen][g]\
 </td><td id=case-2047 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
-Papiermodell · 4:5][g]\
+Architekturstudie · 4:5][g]\
 [@necrophosalpha](usecases/nb3-2047.md)
 </td><td id=case-1936 width=33%>
 
@@ -7862,7 +7862,7 @@ Eine Comicszene als Filzkulisse nachbauen][g]\
 <tr><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
-[Den Himmel nähen · 360°][g]\
+[Panorama · 360°][g]\
 [@aichof21](usecases/nb3-2093.md)
 </td><td id=case-1958 width=33%>
 
@@ -9285,12 +9285,12 @@ Bildvergleich · CCTV][g]\
 </td></tr><tr><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
-Posenvorlagen · 📚][g]\
+Bildvergleich · 📚][g]\
 [@rocksun](usecases/nb3-2107.md)
 </td><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
-Haaranpassung · 4×][g]\
+Haarvolumen · 4×][g]\
 [@NgelCreates](usecases/nb3-2108.md)
 </td><td id=case-2109>
 
