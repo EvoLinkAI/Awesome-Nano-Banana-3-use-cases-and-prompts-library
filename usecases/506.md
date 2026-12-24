@@ -7,7 +7,7 @@
 
 **Mulight uses Nano Banana 3 to create a character illustration from a reference and separate 28 parts, then rigs them in a custom WebGL2 studio with mouse control, microphone-driven motion and six animated backdrops.**
 
-[Supporting source 1](https://0xmulight.github.io/ai-puppet-studio/)
+[Supporting source 1](https://heymulight.github.io/ai-puppet-studio/)
 
 [Supporting source 2](https://github.com/0xMulight/ai-puppet-studio)
 
