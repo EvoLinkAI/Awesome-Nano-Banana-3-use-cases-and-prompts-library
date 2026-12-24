@@ -7,7 +7,7 @@
 
 **Mulight 用 Nano Banana 3 从参考图生成角色立绘并拆出 28 个部件，再用自制 WebGL2 工作台实现鼠标操控、麦克风驱动和六套动态背景。**
 
-[补充来源 1](https://0xmulight.github.io/ai-puppet-studio/)
+[补充来源 1](https://heymulight.github.io/ai-puppet-studio/)
 
 [补充来源 2](https://github.com/0xMulight/ai-puppet-studio)
 
