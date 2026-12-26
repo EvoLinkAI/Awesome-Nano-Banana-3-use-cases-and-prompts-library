@@ -79,35 +79,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 Содержание</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Галерея Nano Banana 3](#nano-banana-3-gallery) (2247)
-  - [🎭 Live2D · Интерактивная 2D-графика](#live2d) (200)
-  - [🌐 Веб-дизайн](#web) (185)
-    - [Сайты с параллаксом](#web-parallax) (46)
-    - [Интерактивные сайты](#web-interactive) (139)
-  - [🎮 Разработка игр](#game-assets) (244)
+- [🎬 Галерея Nano Banana 3](#nano-banana-3-gallery) (2321)
+  - [🎭 Live2D · Интерактивная 2D-графика](#live2d) (206)
+  - [🌐 Веб-дизайн](#web) (190)
+    - [Сайты с параллаксом](#web-parallax) (47)
+    - [Интерактивные сайты](#web-interactive) (143)
+  - [🎮 Разработка игр](#game-assets) (247)
     - [Спрайты и атласы](#game-sprites) (86)
     - [Игры, в которые можно играть](#game-playable) (74)
-    - [Сцены и другие игровые ресурсы](#game-scenes) (84)
+    - [Сцены и другие игровые ресурсы](#game-scenes) (87)
   - [🧊 3D-текстуры и Blender](#3d-texture-blender) (138)
-  - [🎨 Профессиональный дизайн](#design) (793)
-    - [Брендинг и реклама](#branding) (50)
-    - [Товары и мокапы](#ecommerce) (59)
-    - [Плакаты и графика](#posters) (61)
+  - [🎨 Профессиональный дизайн](#design) (830)
+    - [Брендинг и реклама](#branding) (55)
+    - [Товары и мокапы](#ecommerce) (60)
+    - [Плакаты и графика](#posters) (65)
     - [Плакаты и карточки 2,5D](#poster-25d) (43)
-    - [Герои и иллюстрации](#illustration) (152)
-    - [Фото и ретушь](#photography) (180)
-    - [Раскадровка и анимация](#storyboards) (175)
-    - [Инфографика](#data-viz) (38)
-    - [Архитектура и интерьеры](#architecture) (35)
-  - [💬 Комиксы](#comics) (53)
+    - [Герои и иллюстрации](#illustration) (161)
+    - [Фото и ретушь](#photography) (184)
+    - [Раскадровка и анимация](#storyboards) (185)
+    - [Инфографика](#data-viz) (40)
+    - [Архитектура и интерьеры](#architecture) (37)
+  - [💬 Комиксы](#comics) (56)
   - [🌍 Панорамы 360° и VR](#panoramas) (21)
-  - [🛠️ Возможности](#capabilities) (266)
-    - [Восприятие изображений](#perception) (90)
+  - [🛠️ Возможности](#capabilities) (272)
+    - [Восприятие изображений](#perception) (91)
     - [Разбивка на слои](#layers) (59)
     - [Редактируемый SVG](#svg) (17)
-    - [Локальные и поэтапные правки](#editing) (100)
-  - [🧪 Сравнения и ограничения](#comparisons) (364)
-  - [✍️ Примеры с оригинальными промптами](#prompts) (462)
+    - [Локальные и поэтапные правки](#editing) (105)
+  - [🧪 Сравнения и ограничения](#comparisons) (378)
+  - [✍️ Примеры с оригинальными промптами](#prompts) (482)
 - [🍌 Галерея промптов Nano Banana 2](#nano-banana-2-gallery) (96)
   - [📸 Предметная съёмка](#category-1) (2)
   - [👤 Фотореализм и портреты](#category-2) (8)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Галерея Nano Banana 3
 
-2247 примеров, из них 462 с оригинальными промптами. Подробные описания примеров доступны на английском.
+2321 примеров, из них 482 с оригинальными промптами. Подробные описания примеров доступны на английском.
 
 Ссылка «+» рядом с именем автора открывает описание примера.
 
@@ -155,15 +155,39 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 🎭 Сделайте своего: [установить навык Live2D](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-2111 width=33%>
+<tr><td id=case-2269 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46aa532ec5.gif width=276>][g]\
+[Голосовой чат][g] [@ushifuto](usecases/nb3-2269.md)
+</td><td id=case-2270 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f27c5e5ff.gif width=276>][g]\
+[Риг ресниц][g] [@yskim_3271](usecases/nb3-2270.md)
+</td><td id=case-2271 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1323f5ca.gif width=276>][g]\
+[Сравнение изображений][g] [@xueyu1125](usecases/nb3-2271.md)
+</td></tr><tr><td id=case-2272>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/700cf548a8.gif width=276>][g]\
+[Риг персонажа · 5][g] [@hAru_mAki_ch](usecases/nb3-2272.md)
+</td><td id=case-2273>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cddb192db2.gif width=276>][g]\
+[Театр теней][g] [@ozansihay](usecases/nb3-2273.md)
+</td><td id=case-2302>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53f0ac0b2b.gif width=276>][g]\
+[Маски рук][g] [@rickye55](usecases/nb3-2302.md)
+</td></tr><tr><td id=case-2111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif width=276>][g]\
 [Разделение на слои · 46][g] [@hAru_mAki_ch](usecases/nb3-2111.md)
-</td><td id=case-2112 width=33%>
+</td><td id=case-2112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif width=276>][g]\
 [Мимика · 3×3][g] [@yskim_3271](usecases/nb3-2112.md)
-</td><td id=case-2113 width=33%>
+</td><td id=case-2113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif width=276>][g]\
 [Моделирование зубов][g] [@yskim_3271](usecases/nb3-2113.md)
@@ -209,11 +233,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 Разные ракурсы · ±72°][g] [@jksiuwu-ai](c/2016.md)
 </td><td id=case-1903>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9ece2e0da.jpg width=276>\
+[<img src=assets/nb3/1903.jpg width=276>\
 Риг персонажа · Aoi][g] [@shiinshi](c/1903.md)
 </td><td id=case-1904>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41e6fff38c.jpg width=276>\
+[<img src=assets/nb3/1904.jpg width=276>\
 Синхронизация губ · 月蝕綺譚][g] [@IHayato](c/1904.md)
 </td></tr><tr><td id=case-1905>
 
@@ -237,7 +261,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [Риг персонажа · Cubism][g] [@similarmet26508](c/1745.md)
 </td><td id=case-1746>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e1d5aa00a.jpg width=276>\
+[<img src=assets/nb3/1746.jpg width=276>\
 Слои лица][g] [@FushimiAiko](c/1746.md)
 </td></tr><tr><td id=case-1747>
 
@@ -245,7 +269,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [Аватар с веб-камерой · Antigravity][g] [@shinnamo_ai](c/1747.md)
 </td><td id=case-1748>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64fb3b8ed6.jpg width=276>\
+[<img src=assets/nb3/1748.jpg width=276>\
 Интерактивный просмотр · Aura Motion][g] [@sifue](c/1748.md)
 </td><td id=case-1749>
 
@@ -273,7 +297,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [Клип · はるはるふろりあ][g] [@anko1oo7](c/1754.md)
 </td><td id=case-1755>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e157fcb21.jpg width=276>\
+[<img src=assets/nb3/1755.jpg width=276>\
 Слои лица · 8][g] [@onomatoai](c/1755.md)
 </td></tr><tr><td id=case-1711>
 
@@ -313,11 +337,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [Слои Live2D за один клик][g] [@mengmengair](c/1553.md)
 </td></tr><tr><td id=case-1554>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>\
+[<img src=assets/nb3/1554.jpg width=276>\
 Белая кайма на серьгах][g] [@yamae_rigger](c/1554.md)
 </td><td id=case-1555>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>\
+[<img src=assets/nb3/1555.jpg width=276>\
 Слои персонажа для Rive][g] [@KunoTheca](c/1555.md)
 </td><td id=case-1556>
 
@@ -962,7 +986,7 @@ KKY из 50 деталей][g] [@InaniPupp](c/1215.md)
 
 ### 🌐 Веб-дизайн
 
-[Сайты с параллаксом](#web-parallax) (46) · [Интерактивные сайты](#web-interactive) (139)
+[Сайты с параллаксом](#web-parallax) (47) · [Интерактивные сайты](#web-interactive) (143)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="Сайты от сообщества (30 с)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Сайты от сообщества (30 с)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="Навык параллакса (34 с)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ Навык параллакса (34 с)</a></sub></td></tr>
@@ -988,7 +1012,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-2117 width=33%>
+<tr><td id=case-2274 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d165633d.gif width=276>][g]\
+[Параллакс][g] [@vasquez343](usecases/nb3-2274.md)
+</td><td id=case-2117 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0908bd8645.gif width=276>][g]\
 [Параллакс · 冰城纪][g] [@fng958075918031](usecases/nb3-2117.md)
@@ -996,11 +1024,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/444bbd3d21.gif width=276>][g]\
 [Параллакс · 21][g] [@ponzponz15](usecases/nb3-2216.md)
-</td><td id=case-2018 width=33%>
+</td></tr><tr><td id=case-2018>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c39b39341a.gif width=276>][g]\
 [Разделение на слои · ☕][g] [@jaiatecontar](c/2018.md)
-</td></tr><tr><td id=case-2019>
+</td><td id=case-2019>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
 Параллакс · First Light][g] [@tylerprogramming](c/2019.md)
@@ -1008,47 +1036,47 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dca20a883c.jpg width=276>\
 Архитектурный эскиз · Vermare][g] [@kanada9832-droid](c/2020.md)
-</td><td id=case-1909>
+</td></tr><tr><td id=case-1909>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153bbd1a96.jpg width=276>\
 Разделение на слои · Moonlit Village][g] [@svilotti-od](c/1909.md)
-</td></tr><tr><td id=case-1759>
+</td><td id=case-1759>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/216b43899d.jpg width=276>\
+[<img src=assets/nb3/1759.jpg width=276>\
 Разделение на слои · ATLAS][g] [@riadandany](c/1759.md)
 </td><td id=case-1760>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20ad90e84c.gif width=276>][g]\
 [Карта глубины · Weave][g] [@MengTo](c/1760.md)
-</td><td id=case-1796>
+</td></tr><tr><td id=case-1796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c278d1561.gif width=276>][g]\
 [Поезд в облаках][g] [@evanpunk2077](c/1796.md)
-</td></tr><tr><td id=case-1817>
+</td><td id=case-1817>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33ff496be5.gif width=276>][g]\
 [Карта глубины · Gemini Neon][g] [@thebuggeddev](c/1817.md)
 </td><td id=case-1714>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14c66789c0.jpg width=276>\
+[<img src=assets/nb3/1714.jpg width=276>\
 Три плана при прокрутке страницы игр][g] [@Suiten728](c/1714.md)
-</td><td id=case-1669>
+</td></tr><tr><td id=case-1669>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dcbe4ed3c5.gif width=276>][g]\
 [Куртка на фоне движущихся гор][g] [@FLX-357](c/1669.md)
-</td></tr><tr><td id=case-1557>
+</td><td id=case-1557>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>\
+[<img src=assets/nb3/1557.jpg width=276>\
 Галерея со сменой ракурса][g] [@Wesley-D5](c/1557.md)
 </td><td id=case-1439>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>\
 Сайт о кофе][g] [@eshaan-eshaan](c/1439.md)
-</td><td id=case-1332>
+</td></tr><tr><td id=case-1332>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>\
 Урожай маханы в параллаксе][g] [@ashlex21](c/1332.md)
-</td></tr><tr><td id=case-1342>
+</td><td id=case-1342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]\
 [Заголовок за объектом][g] [@JonMacBiz](c/1342.md)
@@ -1056,11 +1084,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]\
 [Прокрутка одной картинки][g] [@taiyaki_ai3](c/1344.md)
-</td><td id=case-1345>
+</td></tr><tr><td id=case-1345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]\
 [Зарядка кристалла][g] [@aibiceps](c/1345.md)
-</td></tr><tr><td id=case-1216>
+</td><td id=case-1216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]\
 [Параллакс при прокрутке][g] [@adrien_ninet](c/1216.md)
@@ -1068,11 +1096,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]\
 [Многослойное портфолио][g] [@thebrandonmbest](c/1108.md)
-</td><td id=case-1114>
+</td></tr><tr><td id=case-1114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]\
 [Настольный аквариум][g] [@FiniYang](c/1114.md)
-</td></tr><tr><td id=case-987>
+</td><td id=case-987>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]\
 [Ночной свиток][g] [@jiangding01](c/987.md)
@@ -1080,11 +1108,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]\
 [Разборка при прокрутке][g] [@husky\_\_create](c/858.md)
-</td><td id=case-698>
+</td></tr><tr><td id=case-698>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]\
 [Сайт из 15 слоёв][g] [@sunset_evm](c/698.md)
-</td></tr><tr><td id=case-717>
+</td><td id=case-717>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]\
 [Текст за фигурой][g] [@lucass0x](c/717.md)
@@ -1092,11 +1120,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]\
 [Слои облаков][g] [@wad0427](c/510.md)
-</td><td id=case-718>
+</td></tr><tr><td id=case-718>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]\
 [Прокрутка сайта][g] [@himanshubuildss](c/718.md)
-</td></tr><tr><td id=case-711>
+</td><td id=case-711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]\
 [Текстуры при прокрутке][g] [@is_doro](c/711.md)
@@ -1104,11 +1132,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]\
 [Скрытое окно][g] [@CodeQuest_work](c/699.md)
-</td><td id=case-618>
+</td></tr><tr><td id=case-618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]\
 [Глубина витрины][g] [@WANGLIAO256442](c/618.md)
-</td></tr><tr><td id=case-562>
+</td><td id=case-562>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]\
 [Параллакс из фразы][g] [@cohnen](c/562.md)
@@ -1116,11 +1144,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]\
 [Навык для скролл-сайтов][g] [@amananimates](c/558.md)
-</td><td id=case-557>
+</td></tr><tr><td id=case-557>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]\
 [Сайт из фото дома][g] [@mandy_mandex](c/557.md)
-</td></tr><tr><td id=case-556>
+</td><td id=case-556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]\
 [Свет на четырёх слоях][g] [@SRB0096](c/556.md)
@@ -1128,11 +1156,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]\
 [Связать слои фото с прокруткой лендинга][g] [@tobiadonadon\_](c/554.md)
-</td><td id=case-553>
+</td></tr><tr><td id=case-553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]\
 [Сделать CSS-экран с прокруткой из пяти слоёв][g] [@Moblacksoil](c/553.md)
-</td></tr><tr><td id=case-511>
+</td><td id=case-511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]\
 [Заголовок в глубине][g] [@ClaudeCode_UT](c/511.md)
@@ -1140,11 +1168,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]\
 [День и ночь][g] [@morion4000](c/334.md)
-</td><td id=case-316>
+</td></tr><tr><td id=case-316>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]\
 [Прокрутка фотографии, разделённой на слои][g] [@AlenS0910](usecases/316.md)
-</td></tr><tr><td id=case-312>
+</td><td id=case-312>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]\
 [Демонстрация слоёв наушников при прокрутке][g] [@a_chmerev](usecases/312.md)
@@ -1152,11 +1180,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]\
 [Параллакс-сайт о благовониях эпохи Сун][g] [@BojklL8928](usecases/265.md)
-</td><td id=case-211>
+</td></tr><tr><td id=case-211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]\
 [Киносайт с прокруткой][g] [@viktoroddy](usecases/211.md)
-</td></tr><tr><td id=case-176>
+</td><td id=case-176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]\
 [Параллакс при прокрутке из прозрачных слоёв][g] [@awe0_io](usecases/176.md)
@@ -1164,15 +1192,15 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]\
 [Навык параллакса][g] [@woleswoosh](usecases/115.md)
-</td><td id=case-96>
+</td></tr><tr><td id=case-96>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]\
 [Прозрачный сдвиг][g] [@genevieve\_\_h](usecases/96.md)
-</td></tr><tr><td id=case-94>
+</td><td id=case-94>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]\
 [Параллакс фото][g] [@nateherk](usecases/94.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -1180,19 +1208,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### Интерактивные сайты
 
 <table><tbody valign=top>
-<tr><td id=case-2118 width=33%>
+<tr><td id=case-2275 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7fe2db229.gif width=276>][g]\
+[Интерактивный просмотр · 8][g] [@jeffgrimes9](usecases/nb3-2275.md)
+</td><td id=case-2298 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18de19868c.jpg width=276>\
+Иллюстрация][g] [@tanmayBeginsJourney](usecases/nb3-2298.md)
+</td><td id=case-2300 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666c928297.jpg width=276>\
+Образцы поз][g] [@vinaydotblog](usecases/nb3-2300.md)
+</td></tr><tr><td id=case-2318>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204ffbda64.jpg width=276>\
+Карта офиса][g] [@ez110kimo](usecases/nb3-2318.md)
+</td><td id=case-2118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd188f7a5.jpg width=276>\
 Смена освещения · Cabin][g] [@cadmusthefounder](usecases/nb3-2118.md)
-</td><td id=case-2119 width=33%>
+</td><td id=case-2119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a81bd26e3.jpg width=276>\
 Смена освещения · Hangar][g] [@dominonotesexpert](usecases/nb3-2119.md)
-</td><td id=case-2120 width=33%>
+</td></tr><tr><td id=case-2120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a57917c83.jpg width=276>\
 Интерактивный просмотр · Jingle Globe][g] [@SlizerTheChosen](usecases/nb3-2120.md)
-</td></tr><tr><td id=case-2121>
+</td><td id=case-2121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/976090771a.jpg width=276>\
 Архитектурный эскиз · Aurora][g] [@denysovski](usecases/nb3-2121.md)
@@ -1200,11 +1244,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b00efc513.jpg width=276>\
 Обои · City Pop][g] [@Rozendecade](usecases/nb3-2122.md)
-</td><td id=case-2213>
+</td></tr><tr><td id=case-2213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ac643b221.jpg width=276>\
 Обои · HEX][g] [@caomaowang1](usecases/nb3-2213.md)
-</td></tr><tr><td id=case-2017>
+</td><td id=case-2017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0555d1f7f6.gif width=276>][g]\
 [Смена освещения · Pagoda][g] [@BeyondTheBoxCN](c/2017.md)
@@ -1212,11 +1256,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce72fd3c86.jpg width=276>\
 Соотношение размеров · ⚓][g] [@idvorkin-ai-tools](c/2021.md)
-</td><td id=case-2022>
+</td></tr><tr><td id=case-2022>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg width=276>\
 Иллюстрации карты · 江南][g] [@sliday](c/2022.md)
-</td></tr><tr><td id=case-1910>
+</td><td id=case-1910>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48038b7825.gif width=276>][g]\
 [Бумажная модель · Three.js][g] [@0xCharlota](c/1910.md)
@@ -1224,11 +1268,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0428c4cb.jpg width=276>\
 Интерактивный просмотр · Neon][g] [@evanpunk2077](c/1911.md)
-</td><td id=case-1912>
+</td></tr><tr><td id=case-1912>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/104d415d24.jpg width=276>\
+[<img src=assets/nb3/1912.jpg width=276>\
 Иллюстрации карты][g] [@chltnstlf](c/1912.md)
-</td></tr><tr><td id=case-1756>
+</td><td id=case-1756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/593f4ca268.gif width=276>][g]\
 [Риг персонажа · WebGL 2][g] [@rafaelcaricio](c/1756.md)
@@ -1236,23 +1280,23 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf51f7cb6.gif width=276>][g]\
 [Поворот товара мышью · Gemini Omni][g] [@bgungor44](c/1757.md)
-</td><td id=case-1758>
+</td></tr><tr><td id=case-1758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f53c7af6a1.gif width=276>][g]\
 [Разделение на слои · Espresso][g] [@strapopovic](c/1758.md)
-</td></tr><tr><td id=case-1715>
+</td><td id=case-1715>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6701dec622.jpg width=276>\
 Разбор сцены и перемещение света][g] [@jbrinso2](c/1715.md)
 </td><td id=case-1716>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fb74c8080.jpg width=276>\
+[<img src=assets/nb3/1716.jpg width=276>\
 Смена букетов при прокрутке][g] [@spohgeboq](c/1716.md)
-</td><td id=case-1670>
+</td></tr><tr><td id=case-1670>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25be0dd508.gif width=276>][g]\
 [Прогулка по питомнику и рост бука][g] [@FLX-357](c/1670.md)
-</td></tr><tr><td id=case-1692>
+</td><td id=case-1692>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3c6e1db88.jpg width=276>\
 Три портрета и оживающая лампочка][g] [@passerac01-creator](c/1692.md)
@@ -1260,23 +1304,23 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]\
 [Песчинки вокруг героя][g] [@parabell_life](c/1558.md)
-</td><td id=case-1559>
+</td></tr><tr><td id=case-1559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]\
 [Управление светом с AirPods][g] [@lahiru](c/1559.md)
-</td></tr><tr><td id=case-1560>
+</td><td id=case-1560>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd44a10a93.jpg width=276>\
+[<img src=assets/nb3/1560.jpg width=276>\
 Комната днём и ночью][g] [@Eidosss](c/1560.md)
 </td><td id=case-1586>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]\
 [Ночная Польша][g] [@Greg_GL_87](c/1586.md)
-</td><td id=case-1588>
+</td></tr><tr><td id=case-1588>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]\
 [Меняющая форму змея][g] [@thtbee\_](c/1588.md)
-</td></tr><tr><td id=case-1590>
+</td><td id=case-1590>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]\
 [Магазин минималистичной обуви][g] [@AdityaKTech](c/1590.md)
@@ -1284,11 +1328,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>\
 Арт сайта игры][g] [@adriancs2](c/1440.md)
-</td><td id=case-1471>
+</td></tr><tr><td id=case-1471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]\
 [Луч курсора][g] [@gcduncombe](c/1471.md)
-</td></tr><tr><td id=case-1472>
+</td><td id=case-1472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]\
 [Сайт о шлеме][g] [@ZarlaAI](c/1472.md)
@@ -1296,11 +1340,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]\
 [Девять эмоций и семь нарядов][g] [@AI_swwww](c/1331.md)
-</td><td id=case-1333>
+</td></tr><tr><td id=case-1333>
 
 [<img src=assets/nb3/1333.jpg width=276>\
 Три маршрута по портфолио][g] [@HatoSei03](c/1333.md)
-</td></tr><tr><td id=case-1336>
+</td><td id=case-1336>
 
 [<img src=assets/nb3/1336.jpg width=276>\
 Роща в такт музыке][g] [@AljGe](c/1336.md)
@@ -1308,11 +1352,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]\
 [Вращающаяся полка VHS][g] [@BuildMotions](c/1343.md)
-</td><td id=case-1346>
+</td></tr><tr><td id=case-1346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]\
 [Курсор в виде листа][g] [@vamsibatchuk](c/1346.md)
-</td></tr><tr><td id=case-1347>
+</td><td id=case-1347>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]\
 [Товар в пакете][g] [@Nomandsign](c/1347.md)
@@ -1320,11 +1364,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]\
 [Праздничный альбом котёнка][g] [@SKYEVAL_AI](c/1218.md)
-</td><td id=case-1219>
+</td></tr><tr><td id=case-1219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]\
 [Персонажи Loopkin][g] [@BuildMotions](c/1219.md)
-</td></tr><tr><td id=case-1220>
+</td><td id=case-1220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]\
 [Смена формы][g] [@SsamGpt](c/1220.md)
@@ -1332,11 +1376,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]\
 [Драм-машина на фотографии][g] [@gcduncombe](c/1221.md)
-</td><td id=case-1222>
+</td></tr><tr><td id=case-1222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]\
 [Фэнтези-камера ASCII][g] [@uzuki_aoba](c/1222.md)
-</td></tr><tr><td id=case-1223>
+</td><td id=case-1223>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]\
 [Таймс-сквер в 1995 году][g] [@DarkFactorr](c/1223.md)
@@ -1344,11 +1388,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=assets/nb3/1287.jpg width=276>\
 Обложка портфолио][g] [@ululbiasaajaa](c/1287.md)
-</td><td id=case-1288>
+</td></tr><tr><td id=case-1288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]\
 [Фон из шлифованной стали][g] [@scorpioboyznex](c/1288.md)
-</td></tr><tr><td id=case-1109>
+</td><td id=case-1109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]\
 [81 вариант интерьера][g] [@shota7180](c/1109.md)
@@ -1356,11 +1400,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]\
 [Блики на часах при наклоне][g] [@pootlepress](c/1110.md)
-</td><td id=case-1111>
+</td></tr><tr><td id=case-1111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]\
 [Девять кошачьих взглядов][g] [@YouArtStudio](c/1111.md)
-</td></tr><tr><td id=case-1112>
+</td><td id=case-1112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]\
 [Виртуальная примерочная][g] [@Stellakjbk](c/1112.md)
@@ -1368,11 +1412,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]\
 [Космос в WebGL][g] [@Pulsar_K_AI](c/1113.md)
-</td><td id=case-1115>
+</td></tr><tr><td id=case-1115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]\
 [Магазин роботов][g] [@ai_for_success](c/1115.md)
-</td></tr><tr><td id=case-1116>
+</td><td id=case-1116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]\
 [Восемь веб-демо][g] [@dao_npc](c/1116.md)
@@ -1380,11 +1424,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>\
 Семь регулируемых фонарей][g] [@spinorama](c/1188.md)
-</td><td id=case-1189>
+</td></tr><tr><td id=case-1189>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]\
 [Примерка украшений][g] [@jasondu](c/1189.md)
-</td></tr><tr><td id=case-1197>
+</td><td id=case-1197>
 
 [<img src=assets/nb3/1197.jpg width=276>\
 Украшения днём и ночью][g] [@luchoia](c/1197.md)
@@ -1392,11 +1436,11 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 
 [<img src=assets/nb3/1097.jpg width=276>\
 Свет за курсором на портрете][g] [@Druchiii](c/1097.md)
-</td><td id=case-988>
+</td></tr><tr><td id=case-988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]\
 [Огни Киото][g] [@Jonathan360](c/988.md)
-</td></tr><tr><td id=case-989>
+</td><td id=case-989>
 
 [<img src=assets/nb3/989.jpg width=276>\
 MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
@@ -1404,11 +1448,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]\
 [Слои украшений][g] [@ai_for_success](c/990.md)
-</td><td id=case-991>
+</td></tr><tr><td id=case-991>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]\
 [Тушь на шёлке][g] [@DerekNee](c/991.md)
-</td></tr><tr><td id=case-992>
+</td><td id=case-992>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]\
 [Из макета в сайт][g] [@c0tanpoTesh1ta](c/992.md)
@@ -1416,11 +1460,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]\
 [Тюнинг пикапа][g] [@ClearWindUS](c/993.md)
-</td><td id=case-994>
+</td></tr><tr><td id=case-994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]\
 [Выбор слоёв][g] [@PhotoGarrido](c/994.md)
-</td></tr><tr><td id=case-995>
+</td><td id=case-995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]\
 [F40 по фото][g] [@OrmosBen](c/995.md)
@@ -1428,11 +1472,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/1059.jpg width=276>\
 Персонаж Muse][g] [@star_rinrinrin](c/1059.md)
-</td><td id=case-856>
+</td></tr><tr><td id=case-856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]\
 [Примерка украшений][g] [@SuiHuiJi](c/856.md)
-</td></tr><tr><td id=case-859>
+</td><td id=case-859>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]\
 [Наряды для витрины][g] [@pootlepress](c/859.md)
@@ -1440,11 +1484,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]\
 [Шесть ламп автомата][g] [@Astronaut_1216](c/860.md)
-</td><td id=case-861>
+</td></tr><tr><td id=case-861>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]\
 [Виртуальная студия][g] [@trillsapp](c/861.md)
-</td></tr><tr><td id=case-862>
+</td><td id=case-862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]\
 [Разрез товара][g] [@RonRauwerda](c/862.md)
@@ -1452,11 +1496,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]\
 [Рисунок с откликом][g] [@ueueueda2002](c/863.md)
-</td><td id=case-864>
+</td></tr><tr><td id=case-864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]\
 [Кукольный дом][g] [@sanzi_sannzi](c/864.md)
-</td></tr><tr><td id=case-865>
+</td><td id=case-865>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]\
 [Просмотр слоёв][g] [@micchan8\_](c/865.md)
@@ -1464,11 +1508,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]\
 [Прогулка по клипу][g] [@egebese](c/866.md)
-</td><td id=case-867>
+</td></tr><tr><td id=case-867>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]\
 [Детали в разборе][g] [@jiangding01](c/867.md)
-</td></tr><tr><td id=case-868>
+</td><td id=case-868>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]\
 [Город в коде][g] [@tidyowl](c/868.md)
@@ -1476,11 +1520,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]\
 [Наряды при прокрутке][g] [@Scenario_gg](c/828.md)
-</td><td id=case-795>
+</td></tr><tr><td id=case-795>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]\
 [Четыре фонаря][g] [@ahajigu](c/795.md)
-</td></tr><tr><td id=case-808>
+</td><td id=case-808>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]\
 [Подвижные тени][g] [@danywach](c/808.md)
@@ -1488,11 +1532,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]\
 [Инсталляция со свечами][g] [@MatoToushi](c/820.md)
-</td><td id=case-811>
+</td></tr><tr><td id=case-811>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]\
 [От макета до сайта][g] [@0xGoldTooth](c/811.md)
-</td></tr><tr><td id=case-801>
+</td><td id=case-801>
 
 [<img src=assets/nb3/801.jpg width=276>\
 Смена тем панели][g] [@rowans_planet](c/801.md)
@@ -1500,11 +1544,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]\
 [Приготовление чая][g] [@Felixlmjz](c/780.md)
-</td><td id=case-745>
+</td></tr><tr><td id=case-745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]\
 [Сцена Three.js][g] [@nitishhdesai](c/745.md)
-</td></tr><tr><td id=case-732>
+</td><td id=case-732>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]\
 [Свет в одном ракурсе][g] [@KenTheRogers](c/732.md)
@@ -1512,11 +1556,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]\
 [Снег в WebGL][g] [@currypurin](c/726.md)
-</td><td id=case-719>
+</td></tr><tr><td id=case-719>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]\
 [Рецепт с прокруткой][g] [@PixVerse](c/719.md)
-</td></tr><tr><td id=case-697>
+</td><td id=case-697>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]\
 [Редактор 3D-карт][g] [@YiErin](c/697.md)
@@ -1524,11 +1568,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]\
 [Превратить киберпанк-сцену в веб-приложение][g] [@sigmode21](c/683.md)
-</td><td id=case-680>
+</td></tr><tr><td id=case-680>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]\
 [Сделать сцену театра теней в браузере][g] [@FiniYang](c/680.md)
-</td></tr><tr><td id=case-650>
+</td><td id=case-650>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]\
 [Воссоздать фото NASA с Monty и Three.js][g] [@MattGGGG](c/650.md)
@@ -1536,11 +1580,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]\
 [Свет в комнате][g] [@rafiroutes](c/622.md)
-</td><td id=case-621>
+</td></tr><tr><td id=case-621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]\
 [Исследовать миниатюрный кибергород в Three.js][g] [@0xTanlang](c/621.md)
-</td></tr><tr><td id=case-620>
+</td><td id=case-620>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]\
 [Сделать шесть интерактивных демо с Codex][g] [@Caoy86683](c/620.md)
@@ -1548,11 +1592,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]\
 [Сделать лендинг в стиле ретроаркады][g] [@colerepo](c/619.md)
-</td><td id=case-568>
+</td></tr><tr><td id=case-568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]\
 [Загадки на картине][g] [@xiaolongc226](c/568.md)
-</td></tr><tr><td id=case-567>
+</td><td id=case-567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]\
 [Магазин из стикеров][g] [@stanmikolajczyk](c/567.md)
@@ -1560,11 +1604,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]\
 [Сделать интерактивный каталог деталей R34][g] [@kawasaki_aic](c/566.md)
-</td><td id=case-565>
+</td></tr><tr><td id=case-565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]\
 [Показать вид из ресторана по месту и времени][g] [@fsm_shimizu](c/565.md)
-</td></tr><tr><td id=case-564>
+</td><td id=case-564>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]\
 [Отражённый свет][g] [@fsm_shimizu](c/564.md)
@@ -1572,11 +1616,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]\
 [Кольцо фокуса][g] [@stanmikolajczyk](c/563.md)
-</td><td id=case-561>
+</td></tr><tr><td id=case-561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]\
 [Синхронизировать кадры Canvas с прокруткой][g] [@dawei38](c/561.md)
-</td></tr><tr><td id=case-560>
+</td><td id=case-560>
 
 [<img src=assets/nb3/560.jpg width=276>\
 Сайт о шоколаде][g] [@viktoroddy](c/560.md)
@@ -1584,11 +1628,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]\
 [Прозрачный скролл][g] [@himanshubuildss](c/559.md)
-</td><td id=case-555>
+</td></tr><tr><td id=case-555>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]\
 [Десять частей SVG][g] [@husky\_\_create](c/555.md)
-</td></tr><tr><td id=case-474>
+</td><td id=case-474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]\
 [От круассана к лапше Шаньси][g] [@Tao100086](c/474.md)
@@ -1596,11 +1640,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]\
 [Живые открытки][g] [@DDJCXX](c/417.md)
-</td><td id=case-366>
+</td></tr><tr><td id=case-366>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]\
 [Восемь интерфейсов][g] [@sunset_evm](c/366.md)
-</td></tr><tr><td id=case-347>
+</td><td id=case-347>
 
 [<img src=assets/nb3/347.jpg width=276>\
 Прозрачные иконки для редизайна сайта][g] [@LucianoMattica](c/347.md)
@@ -1608,11 +1652,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]\
 [Пряничный дом][g] [@MiraOnCode](c/345.md)
-</td><td id=case-328>
+</td></tr><tr><td id=case-328>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]\
 [Редактор холста с открытым кодом][g] [@codyschneider](c/328.md)
-</td></tr><tr><td id=case-287>
+</td><td id=case-287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]\
 [Интерактивные обои для lo-rain][g] [@LockerzLBR](usecases/287.md)
@@ -1620,11 +1664,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]\
 [Внутри сумки][g] [@chanelluuh](usecases/282.md)
-</td><td id=case-271>
+</td></tr><tr><td id=case-271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]\
 [Сцена из текстур][g] [@exitcode0dev](usecases/271.md)
-</td></tr><tr><td id=case-266>
+</td><td id=case-266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]\
 [Бренд в 3D из двух фото][g] [@zazzygfx](usecases/266.md)
@@ -1632,11 +1676,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]\
 [Товарный скролл][g] [@brunosolenne](usecases/264.md)
-</td><td id=case-245>
+</td></tr><tr><td id=case-245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]\
 [Три фотодемо][g] [@Infoxicador](usecases/245.md)
-</td></tr><tr><td id=case-209>
+</td><td id=case-209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]\
 [Три интерактивных макета][g] [@dhruvalgolakiya](usecases/209.md)
@@ -1644,11 +1688,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]\
 [Свет по картам материалов][g] [@jie_taka25956](usecases/207.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [Подземелье в браузере][g] [@akokoi1](usecases/182.md)
-</td></tr><tr><td id=case-181>
+</td><td id=case-181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]\
 [Веб-демо с Nano Banana 3 и Gemini 4 Neon][g] [@guanmo_ai](usecases/181.md)
@@ -1656,11 +1700,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]\
 [Создание работающего сайта по макету с Claude][g] [@amananimates](usecases/179.md)
-</td><td id=case-178>
+</td></tr><tr><td id=case-178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [Сцена 2,5D][g] [@yixiang6688](usecases/178.md)
-</td></tr><tr><td id=case-177>
+</td><td id=case-177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [Свет на арке Вашингтон-сквер][g] [@koraykv](usecases/177.md)
@@ -1668,11 +1712,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [Анимация слоёв иллюстрации в WebGL][g] [@kumi0708](usecases/173.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 Аватар KomaRig][g] [@iamai_omni](usecases/171.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [Интерактивная Live2D-модель кита DeepSeek][g] [@evanpunk2077](usecases/170.md)
@@ -1680,11 +1724,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [Лицевая анимация персонажа из 47 частей][g] [@misakagogogo](usecases/169.md)
-</td><td id=case-116>
+</td></tr><tr><td id=case-116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]\
 [Интерактивный адвент-календарь][g] [@fofrAI](usecases/116.md)
-</td></tr><tr><td id=case-113>
+</td><td id=case-113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]\
 [Итеративная доработка веб-страницы в Antigravity][g] [@thtbee\_](usecases/113.md)
@@ -1692,11 +1736,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]\
 [Объём комнаты][g] [@Angaisb\_](usecases/112.md)
-</td><td id=case-109>
+</td></tr><tr><td id=case-109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]\
 [Сайт о выпечке][g] [@viktoroddy](usecases/109.md)
-</td></tr><tr><td id=case-106>
+</td><td id=case-106>
 
 [<img src=assets/nb3/106.jpg width=276>\
 Сайт с агентом][g] [@Voxyz_ai](usecases/106.md)
@@ -1704,11 +1748,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]\
 [Панорама в сети][g] [@Angaisb\_](usecases/104.md)
-</td><td id=case-101>
+</td></tr><tr><td id=case-101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [Смена света по картам][g] [@sunset_evm](usecases/101.md)
-</td></tr><tr><td id=case-99>
+</td><td id=case-99>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]\
 [Анимация сцены в браузере с Three.js][g] [@SnooptyX](usecases/99.md)
@@ -1716,11 +1760,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [Риг ассетов на чистом HTML и JavaScript][g] [@dextune](usecases/98.md)
-</td><td id=case-97>
+</td></tr><tr><td id=case-97>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [Двенадцать интерактивных веб-сцен][g] [@boringmarketer](usecases/97.md)
-</td></tr><tr><td id=case-95>
+</td><td id=case-95>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]\
 [Интерактивный сайт по концепту в браузере][g] [@Layton_Gott](usecases/95.md)
@@ -1728,15 +1772,15 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [Альфа спрайтов][g] [@fofrAI](usecases/88.md)
-</td><td id=case-87>
+</td></tr><tr><td id=case-87>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [Свет в браузере][g] [@xikhar](usecases/87.md)
-</td></tr><tr><td id=case-23>
+</td><td id=case-23>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
 [Свет в джаз-баре][g] [@m4lkxx](c/23.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -1744,7 +1788,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 ### 🎮 Разработка игр
 
-[Спрайты и атласы](#game-sprites) (86) · [Игры, в которые можно играть](#game-playable) (74) · [Сцены и другие игровые ресурсы](#game-scenes) (84)
+[Спрайты и атласы](#game-sprites) (86) · [Игры, в которые можно играть](#game-playable) (74) · [Сцены и другие игровые ресурсы](#game-scenes) (87)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="Игры от сообщества (28 с)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Игры от сообщества (28 с)</a></sub></td></tr>
@@ -1789,7 +1833,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 Пиксельные герои][g] [@nexenjago-pixel](c/2024.md)
 </td><td id=case-1913>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d1f372e5.jpg width=276>\
+[<img src=assets/nb3/1913.jpg width=276>\
 Листы персонажей · SplitGeo][g] [@konstantinesanikidze1-stack](c/1913.md)
 </td></tr><tr><td id=case-1914>
 
@@ -1809,7 +1853,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Раскадровка · Three.js][g] [@kevin_t_ngo](c/1770.md)
 </td><td id=case-1771>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/176fca6cb5.jpg width=276>\
+[<img src=assets/nb3/1771.jpg width=276>\
 Листы персонажей · Aether Arcade][g] [@AREEB-AZHAR](c/1771.md)
 </td><td id=case-1772>
 
@@ -1829,7 +1873,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Девять фаз посадки робота-утёнка][g] [@SaschaHeyer](c/1718.md)
 </td></tr><tr><td id=case-1719>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2d452998d.jpg width=276>\
+[<img src=assets/nb3/1719.jpg width=276>\
 Кадры встряхивания шейкера в чайной][g] [@egonsung](c/1719.md)
 </td><td id=case-1671>
 
@@ -1837,11 +1881,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Сто предметов для RPG на десяти листах][g] [@FiniYang](c/1671.md)
 </td><td id=case-1672>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f44a918b9.jpg width=276>\
+[<img src=assets/nb3/1672.jpg width=276>\
 Три пиксельные позы лунатика][g] [@egonsung](c/1672.md)
 </td></tr><tr><td id=case-1673>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6f037c136.jpg width=276>\
+[<img src=assets/nb3/1673.jpg width=276>\
 Улики и локации для детектива][g] [@OHoln](c/1673.md)
 </td><td id=case-1561>
 
@@ -1849,11 +1893,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Восемь ракурсов на одном листе][g] [@Cayden970207](c/1561.md)
 </td><td id=case-1562>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed6a23ea1c.jpg width=276>\
+[<img src=assets/nb3/1562.jpg width=276>\
 Стрелок против Няня][g] [@luyuan-cpp](c/1562.md)
 </td></tr><tr><td id=case-1649>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b47871c4.jpg width=276>\
+[<img src=assets/nb3/1649.jpg width=276>\
 Пиратский корабль с разных сторон][g] [@realBreezyBee](c/1649.md)
 </td><td id=case-1433>
 
@@ -2133,7 +2177,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Игровой прототип · Godot][g] [@honordevs](c/1916.md)
 </td></tr><tr><td id=case-1917>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db10fd8b1e.jpg width=276>\
+[<img src=assets/nb3/1917.jpg width=276>\
 Игровой прототип · Bladestorm Arena][g] [@enderify](c/1917.md)
 </td><td id=case-1918>
 
@@ -2161,7 +2205,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 Обстановка грибного домика наклейками][g] [@bjartelund](c/1720.md)
 </td><td id=case-1721>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a7fab71a.jpg width=276>\
+[<img src=assets/nb3/1721.jpg width=276>\
 Карточная игра в пяти загадочных местах][g] [@curt-ko](c/1721.md)
 </td><td id=case-1723>
 
@@ -2411,15 +2455,27 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 #### Сцены и другие игровые ресурсы
 
 <table><tbody valign=top>
-<tr><td id=case-2131 width=33%>
+<tr><td id=case-2276 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f51ccf129.gif width=276>][g]\
+[Ночной город][g] [@YorusDevs](usecases/nb3-2276.md)
+</td><td id=case-2315 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b30db60244.gif width=276>][g]\
+[Эскизы сцен][g] [@don56palmer](usecases/nb3-2315.md)
+</td><td id=case-2329 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2f4ea805f.gif width=276>][g]\
+[Эскизы сцен][g] [@majidmanzarpour](usecases/nb3-2329.md)
+</td></tr><tr><td id=case-2131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34750bbaef.jpg width=276>\
 Текстуры поверхности · Three.js][g] [@CzidorImre](usecases/nb3-2131.md)
-</td><td id=case-2132 width=33%>
+</td><td id=case-2132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12286a82b9.jpg width=276>\
 Значки интерфейса · 2K][g] [@AJMZBXS](usecases/nb3-2132.md)
-</td><td id=case-2133 width=33%>
+</td><td id=case-2133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35c638209f.jpg width=276>\
 Листы персонажей · 16][g] [@ZAIBITECH12](usecases/nb3-2133.md)
@@ -2469,7 +2525,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 Иллюстрация · Title][g] [@sulan195](c/2033.md)
 </td><td id=case-1920>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/786e2120a9.jpg width=276>\
+[<img src=assets/nb3/1920.jpg width=276>\
 Эскизы сцен · Blender][g] [@mukuro_shiki](c/1920.md)
 </td></tr><tr><td id=case-1921>
 
@@ -2497,7 +2553,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Эскизы сцен · Pacific Court][g] [@techhalla](c/1830.md)
 </td></tr><tr><td id=case-1861>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fb7d64e29.jpg width=276>\
+[<img src=assets/nb3/1861.jpg width=276>\
 Эскизы сцен · AGY][g] [@gtanczyk](c/1861.md)
 </td><td id=case-1862>
 
@@ -2533,7 +2589,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Варианты интерфейса по одному скриншоту][g] [@chazm_ball](c/1679.md)
 </td></tr><tr><td id=case-1563>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06ff9bf86c.jpg width=276>\
+[<img src=assets/nb3/1563.jpg width=276>\
 Праздник на карте из гексов][g] [@luyuan-cpp](c/1563.md)
 </td><td id=case-1564>
 
@@ -2755,7 +2811,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 ### 🧊 3D-текстуры и Blender
 
 <table><tbody valign=top>
-<tr><td id=case-2137 width=33%>
+<tr><td id=case-2341 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ee9007a74.jpg width=276>\
+Сопоставление лица в 3D][g] [@BOT81630755](usecases/nb3-2341.md)
+</td><td id=case-2137 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4474450328.gif width=276>][g]\
 [Текстуры поверхности · Blender][g] [@ailker](usecases/nb3-2137.md)
@@ -2763,11 +2823,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg width=276>\
 Разные ракурсы · Boar][g] [@ctacquet](usecases/nb3-2138.md)
-</td><td id=case-2139 width=33%>
+</td></tr><tr><td id=case-2139>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c6b15b5e.jpg width=276>\
 Текстуры поверхности · Petalwake][g] [@jjcm](usecases/nb3-2139.md)
-</td></tr><tr><td id=case-2172>
+</td><td id=case-2172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65b908cf.gif width=276>][g]\
 [Разные ракурсы · 24][g] [@fxmqs](usecases/nb3-2172.md)
@@ -2775,11 +2835,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29747b5a27.gif width=276>][g]\
 [Разные ракурсы · Ashen][g] [@embw_l0x](usecases/nb3-2234.md)
-</td><td id=case-2239>
+</td></tr><tr><td id=case-2239>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ece9e711d7.gif width=276>][g]\
 [Разные ракурсы · Blender][g] [@marsekujo](usecases/nb3-2239.md)
-</td></tr><tr><td id=case-2252>
+</td><td id=case-2252>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24e535ccc5.gif width=276>][g]\
 [Смена освещения · C++17][g] [@sai25](usecases/nb3-2252.md)
@@ -2787,11 +2847,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/234fee3c86.gif width=276>][g]\
 [Карты нормалей · Moritsu][g] [@tangelov_1989](c/2034.md)
-</td><td id=case-2035>
+</td></tr><tr><td id=case-2035>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1b9066a6.gif width=276>][g]\
 [Карты нормалей · Opus][g] [@yskim_3271](c/2035.md)
-</td></tr><tr><td id=case-2036>
+</td><td id=case-2036>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
 [Трекинг лица · 3DGS][g] [@koukiwf](c/2036.md)
@@ -2799,11 +2859,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a08eb80b6.gif width=276>][g]\
 [Разные ракурсы · Kong][g] [@xwyAdam](c/2037.md)
-</td><td id=case-2038>
+</td></tr><tr><td id=case-2038>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/236eb31afd.jpg width=276>\
 Образцы поз · T][g] [@wyzga](c/2038.md)
-</td></tr><tr><td id=case-2039>
+</td><td id=case-2039>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aed719945b.jpg width=276>\
 Разные ракурсы · Phantom][g] [@RayanYousef](c/2039.md)
@@ -2811,11 +2871,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/899fd60284.jpg width=276>\
 Текстуры поверхности · Voxel][g] [@bahrs_trench](c/2040.md)
-</td><td id=case-2041>
+</td></tr><tr><td id=case-2041>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaaf4cabf4.jpg width=276>\
 Разные ракурсы · Blender][g] [@tyw_3d](c/2041.md)
-</td></tr><tr><td id=case-2042>
+</td><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
 Образцы поз · Tripo][g] [@eta1ia](c/2042.md)
@@ -2823,11 +2883,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
 [Монтаж по сходству · Blender][g] [@ponzponz15](c/2043.md)
-</td><td id=case-1923>
+</td></tr><tr><td id=case-1923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg width=276>\
 Текстуры поверхности · TSL][g] [@togethermisaka-ctrl](c/1923.md)
-</td></tr><tr><td id=case-1924>
+</td><td id=case-1924>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d93eeb38d7.gif width=276>][g]\
 [UV-развёртка пальто · R15][g] [@YorusDevs](c/1924.md)
@@ -2835,11 +2895,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb92dec299.gif width=276>][g]\
 [Симуляция снега · Kyoto][g] [@KanaWorks_AI](c/1925.md)
-</td><td id=case-1926>
+</td></tr><tr><td id=case-1926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21d0f9c023.gif width=276>][g]\
 [Карты нормалей · Opus][g] [@gamemangaanime](c/1926.md)
-</td></tr><tr><td id=case-1927>
+</td><td id=case-1927>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0993f460bb.gif width=276>][g]\
 [Разделение на слои · T-pose][g] [@solurilab](c/1927.md)
@@ -2847,47 +2907,47 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86e62b0f06.gif width=276>][g]\
 [Разные ракурсы · Tripo][g] [@Xu88084202](c/1928.md)
-</td><td id=case-1929>
+</td></tr><tr><td id=case-1929>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32b1f11cba.gif width=276>][g]\
 [Листы персонажей · Blender][g] [@kuromame_buchi](c/1929.md)
-</td></tr><tr><td id=case-1930>
+</td><td id=case-1930>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0f924788a.jpg width=276>\
+[<img src=assets/nb3/1930.jpg width=276>\
 Разделение на слои · Tripo][g] [@koshian_to](c/1930.md)
 </td><td id=case-1931>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23c31ef9fb.gif width=276>][g]\
 [Подгонка прядей · Yura][g] [@hii_studio_jp](c/1931.md)
-</td><td id=case-1932>
+</td></tr><tr><td id=case-1932>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b260b6b8b.gif width=276>][g]\
 [Эскизы сцен · TRELLIS.2][g] [@j_h_h_3](c/1932.md)
-</td></tr><tr><td id=case-1933>
+</td><td id=case-1933>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37a3b8c4f.jpg width=276>\
+[<img src=assets/nb3/1933.jpg width=276>\
 Разные ракурсы · Opus][g] [@ForgotTheSnare](c/1933.md)
 </td><td id=case-1934>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/877566c694.jpg width=276>\
+[<img src=assets/nb3/1934.jpg width=276>\
 Сравнение изображений · Neon][g] [@slot_asuna_ai](c/1934.md)
-</td><td id=case-2008>
+</td></tr><tr><td id=case-2008>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eb5a5a905.gif width=276>][g]\
 [Риг персонажа · Opus][g] [@seiichi3141](c/2008.md)
-</td></tr><tr><td id=case-2009>
+</td><td id=case-2009>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/434486255d.gif width=276>][g]\
 [Слои лица · Opus][g] [@ineongo](c/2009.md)
 </td><td id=case-1774>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/304cac7fdc.jpg width=276>\
+[<img src=assets/nb3/1774.jpg width=276>\
 Текстуры поверхности · Blender][g] [@itsalexrf](c/1774.md)
-</td><td id=case-1775>
+</td></tr><tr><td id=case-1775>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef1579d33c.jpg width=276>\
+[<img src=assets/nb3/1775.jpg width=276>\
 Подгонка прядей][g] [@slot_asuna_ai](c/1775.md)
-</td></tr><tr><td id=case-1776>
+</td><td id=case-1776>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233e632818.gif width=276>][g]\
 [Эскизы сцен · Blender][g] [@EZheng66099](c/1776.md)
@@ -2895,23 +2955,23 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c660b9ae0f.gif width=276>][g]\
 [Эскизы сцен · Cycles][g] [@hAru_mAki_ch](c/1777.md)
-</td><td id=case-1778>
+</td></tr><tr><td id=case-1778>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd3b1ba18.jpg width=276>\
 Разные ракурсы · Dust][g] [@hAru_mAki_ch](c/1778.md)
-</td></tr><tr><td id=case-1780>
+</td><td id=case-1780>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f985a07bf.jpg width=276>\
+[<img src=assets/nb3/1780.jpg width=276>\
 Разные ракурсы · Meshy][g] [@scottstts](c/1780.md)
 </td><td id=case-1815>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/779a161f0b.gif width=276>][g]\
 [Риг персонажа · NPC][g] [@TeleGamesAI](c/1815.md)
-</td><td id=case-1816>
+</td></tr><tr><td id=case-1816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2bab50a3.gif width=276>][g]\
 [Смена костюмов · Python][g] [@AlpaguYavuz](c/1816.md)
-</td></tr><tr><td id=case-1726>
+</td><td id=case-1726>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a8b367df.gif width=276>][g]\
 [Реконструкция порта по четырём картам][g] [@abiao1073258791-ship-it](c/1726.md)
@@ -2919,50 +2979,46 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif width=276>][g]\
 [Четыре карты для освещения стола часовщика][g] [@vipi-n](c/1680.md)
-</td><td id=case-1681>
+</td></tr><tr><td id=case-1681>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d274142176.jpg width=276>\
 Из одного изображения бани в 24 материала][g] [@gokayfem](c/1681.md)
-</td></tr><tr><td id=case-1682>
+</td><td id=case-1682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c70e456ee3.jpg width=276>\
 Сверка сцены Blender с исходным эскизом][g] [@hjlld](c/1682.md)
 </td><td id=case-1683>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e370d63647.jpg width=276>\
+[<img src=assets/nb3/1683.jpg width=276>\
 Модульные барельефы для пагоды на одном столбе][g] [@duongnq2798](c/1683.md)
-</td><td id=case-1684>
+</td></tr><tr><td id=case-1684>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49189de57b.gif width=276>][g]\
 [Модель в Blender по трём проекциям][g] [@Francesco149](c/1684.md)
-</td></tr><tr><td id=case-1568>
+</td><td id=case-1568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]\
 [Две сетки фонаря эпохи Сун][g] [@fxmqs](c/1568.md)
 </td><td id=case-1569>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>\
+[<img src=assets/nb3/1569.jpg width=276>\
 Десять PBR-материалов в Cycles][g] [@daniil_barash](c/1569.md)
-</td><td id=case-1570>
+</td></tr><tr><td id=case-1570>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]\
 [Разные причёски на одной модели][g] [@fe_yukichi](c/1570.md)
-</td></tr><tr><td id=case-1571>
+</td><td id=case-1571>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]\
 [Процедурная модель по рисунку][g] [@asuka\_\_create](c/1571.md)
 </td><td id=case-1572>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>\
+[<img src=assets/nb3/1572.jpg width=276>\
 Искажения при повороте головы][g] [@nightmare313646](c/1572.md)
-</td><td id=case-1573>
+</td></tr><tr><td id=case-1573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]\
 [Сверка вращения с видом спереди][g] [@stevenke1981](c/1573.md)
-</td></tr><tr><td id=case-1574>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>\
-Модули коридора ECHO-9][g] [@Fausting777](c/1574.md)
 </td><td id=case-1575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]\
@@ -2997,7 +3053,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Пудун в 3D][g] [@andrewsun74](c/1642.md)
 </td></tr><tr><td id=case-1463>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>\
+[<img src=assets/nb3/1463.jpg width=276>\
 Материалы PBR][g] [@layer_ai](c/1463.md)
 </td><td id=case-1464>
 
@@ -3021,7 +3077,7 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 [Первый кадр][g] [@AmirMushich](c/1468.md)
 </td></tr><tr><td id=case-1470>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>\
+[<img src=assets/nb3/1470.jpg width=276>\
 Копия офиса][g] [@lubos_volkov](c/1470.md)
 </td><td id=case-1356>
 
@@ -3313,94 +3369,114 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 ### 🎨 Профессиональный дизайн
 
-[Брендинг и реклама](#branding) (50) · [Товары и мокапы](#ecommerce) (59) · [Плакаты и графика](#posters) (61)
+[Брендинг и реклама](#branding) (55) · [Товары и мокапы](#ecommerce) (60) · [Плакаты и графика](#posters) (65)
 
-[Плакаты и карточки 2,5D](#poster-25d) (43) · [Герои и иллюстрации](#illustration) (152) · [Фото и ретушь](#photography) (180)
+[Плакаты и карточки 2,5D](#poster-25d) (43) · [Герои и иллюстрации](#illustration) (161) · [Фото и ретушь](#photography) (184)
 
-[Раскадровка и анимация](#storyboards) (175) · [Инфографика](#data-viz) (38) · [Архитектура и интерьеры](#architecture) (35)
+[Раскадровка и анимация](#storyboards) (185) · [Инфографика](#data-viz) (40) · [Архитектура и интерьеры](#architecture) (37)
 
 <a id="branding"></a>
 
 #### Брендинг и реклама
 
 <table><tbody valign=top>
-<tr><td id=case-2140 width=33%>
+<tr><td id=case-2291 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9bed33600.jpg width=276>\
+Обложка сайта][g] [@HarrisonAlexander](usecases/nb3-2291.md)
+</td><td id=case-2292 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18a6f6b7a3.jpg width=276>\
+Значки интерфейса][g] [@JPTranter](usecases/nb3-2292.md)
+</td><td id=case-2293 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f5475c9.jpg width=276>\
+Значок приложения][g] [@Mastersonic544](usecases/nb3-2293.md)
+</td></tr><tr><td id=case-2295>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05644ca3db.jpg width=276>\
+Сеть зарядки][g] [@miyako](usecases/nb3-2295.md)
+</td><td id=case-2297>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cac501461.jpg width=276>\
+Обложка альбома][g] [@rollecode](usecases/nb3-2297.md)
+</td><td id=case-2140>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7669e30f5a.jpg width=276>\
 Леттеринг · discord.blood][g] [@RimunAce](usecases/nb3-2140.md)
-</td><td id=case-2182 width=33%>
+</td></tr><tr><td id=case-2182>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg width=276>\
 Леттеринг · 2×2][g] [@Gdgtify](usecases/nb3-2182.md)
-</td><td id=case-2054 width=33%>
+</td><td id=case-2054>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47e4c9606a.jpg width=276>\
 Иллюстрация · 4:5][g] [@ZacxDev](c/2054.md)
-</td></tr><tr><td id=case-1939>
+</td><td id=case-1939>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24321194d5.jpg width=276>\
+[<img src=assets/nb3/1939.jpg width=276>\
 Значок приложения · Bloody][g] [@onurceri](c/1939.md)
-</td><td id=case-1994>
+</td></tr><tr><td id=case-1994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85db2608d7.jpg width=276>\
 Леттеринг][g] [@cyankittyrayna](c/1994.md)
 </td><td id=case-1805>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6134f252dd.jpg width=276>\
+[<img src=assets/nb3/1805.jpg width=276>\
 Фирменный стиль · Torno][g] [@carnedasosa](c/1805.md)
-</td></tr><tr><td id=case-1806>
+</td><td id=case-1806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72232d8638.jpg width=276>\
 Фирменный стиль · Maracu][g] [@iago-swi](c/1806.md)
-</td><td id=case-1724>
+</td></tr><tr><td id=case-1724>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b9aae1163.jpg width=276>\
+[<img src=assets/nb3/1724.jpg width=276>\
 Золотой дракон на значке приложения][g] [@qoqosz](c/1724.md)
 </td><td id=case-1734>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51ff0d1ca.jpg width=276>\
 Расширение шатра для письма][g] [@FelipeArt22](c/1734.md)
-</td></tr><tr><td id=case-1690>
+</td><td id=case-1690>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4b51bd114.jpg width=276>\
+[<img src=assets/nb3/1690.jpg width=276>\
 Главная иллюстрация приложения для рисования][g] [@Strongfabandrepair](c/1690.md)
-</td><td id=case-1691>
+</td></tr><tr><td id=case-1691>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1baf93874f.jpg width=276>\
 Почему фактура бумаги не помогла][g] [@hasaneyldrm](c/1691.md)
 </td><td id=case-1443>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>\
+[<img src=assets/nb3/1443.jpg width=276>\
 Логотип уборщика][g] [@anefzaoui](c/1443.md)
-</td></tr><tr><td id=case-1444>
+</td><td id=case-1444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>\
 Шапка Hermes][g] [@AndrewMason7](c/1444.md)
-</td><td id=case-1445>
+</td></tr><tr><td id=case-1445>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>\
+[<img src=assets/nb3/1445.jpg width=276>\
 Баннер VibeBridge][g] [@buckster123](c/1445.md)
 </td><td id=case-1489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]\
 [Стиль бистро][g] [@lukasersil](c/1489.md)
-</td></tr><tr><td id=case-1499>
+</td><td id=case-1499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]\
 [Семь постов][g] [@nunes_zee](c/1499.md)
-</td><td id=case-1540>
+</td></tr><tr><td id=case-1540>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>\
+[<img src=assets/nb3/1540.jpg width=276>\
 Варианты аватара][g] [@maxxu33](c/1540.md)
 </td><td id=case-1340>
 
 [<img src=assets/nb3/1340.jpg width=276>\
 Конверт сингла в духе 1983 года][g] [@Hitanorain](c/1340.md)
-</td></tr><tr><td id=case-1410>
+</td><td id=case-1410>
 
 [<img src=assets/nb3/1410.jpg width=276>\
 Логотип с тиснением][g] [@AmirMushich](c/1410.md)
-</td><td id=case-1282>
+</td></tr><tr><td id=case-1282>
 
 [<img src=assets/nb3/1282.jpg width=276>\
 Концепт рекламы обуви][g] [@Phatlines\_](c/1282.md)
@@ -3408,11 +3484,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/1283.jpg width=276>\
 Рекламный персонаж][g] [@OgarakuOny39593](c/1283.md)
-</td></tr><tr><td id=case-1285>
+</td><td id=case-1285>
 
 [<img src=assets/nb3/1285.jpg width=276>\
 Четыре вымышленных бренда][g] [@AdventureGenAI](c/1285.md)
-</td><td id=case-1286>
+</td></tr><tr><td id=case-1286>
 
 [<img src=assets/nb3/1286.jpg width=276>\
 Графика Kayen][g] [@tahoorsiddiqui786](c/1286.md)
@@ -3420,11 +3496,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/1204.jpg width=276>\
 Адаптивный значок][g] [@FachrulCH](c/1204.md)
-</td></tr><tr><td id=case-1205>
+</td><td id=case-1205>
 
 [<img src=assets/nb3/1205.jpg width=276>\
 Логотип и меню игры][g] [@Nosperad](c/1205.md)
-</td><td id=case-1038>
+</td></tr><tr><td id=case-1038>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>\
 Четыре бренда][g] [@Gdgtify](c/1038.md)
@@ -3432,11 +3508,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/1057.jpg width=276>\
 Эскиз автомобиля][g] [@maxescu](c/1057.md)
-</td></tr><tr><td id=case-1079>
+</td><td id=case-1079>
 
 [<img src=assets/nb3/1079.jpg width=276>\
 Личная ливрея][g] [@abhiness](c/1079.md)
-</td><td id=case-1084>
+</td></tr><tr><td id=case-1084>
 
 [<img src=assets/nb3/1084.jpg width=276>\
 Дизайн плеера][g] [@amlinarev](c/1084.md)
@@ -3444,11 +3520,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/1092.jpg width=276>\
 Реклама портала][g] [@rg5353070](c/1092.md)
-</td></tr><tr><td id=case-914>
+</td><td id=case-914>
 
 [<img src=assets/nb3/914.jpg width=276>\
 Реклама десерта][g] [@heygasatrya](c/914.md)
-</td><td id=case-915>
+</td></tr><tr><td id=case-915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]\
 [Реклама спортивного костюма][g] [@jeremyrholst](c/915.md)
@@ -3456,11 +3532,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]\
 [Сменный бренд в видео][g] [@AmirMushich](c/471.md)
-</td></tr><tr><td id=case-243>
+</td><td id=case-243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]\
 [Слои логотипа][g] [@SRKDAN](usecases/243.md)
-</td><td id=case-676>
+</td></tr><tr><td id=case-676>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]\
 [Разделить рекламу духов на пять элементов][g] [@okumuratakashix](c/676.md)
@@ -3468,11 +3544,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]\
 [Пересборка рекламы][g] [@nikopo545](c/771.md)
-</td></tr><tr><td id=case-765>
+</td><td id=case-765>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]\
 [Реклама сока][g] [@su_nagomi](c/765.md)
-</td><td id=case-687>
+</td></tr><tr><td id=case-687>
 
 [<img src=assets/nb3/687.jpg width=276>\
 Промдетали в рекламе][g] [@antonyaigc](c/687.md)
@@ -3480,11 +3556,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/658.jpg width=276>\
 Превратить товар в фирменную одежду][g] [@Gdgtify](c/658.md)
-</td></tr><tr><td id=case-437>
+</td><td id=case-437>
 
 [<img src=assets/nb3/437.jpg width=276>\
 Два пародийных дизайна сигаретных пачек][g] [@xxxxxyy313](c/437.md)
-</td><td id=case-414>
+</td></tr><tr><td id=case-414>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]\
 [Закуска в Flow][g] [@dmgerbino](c/414.md)
@@ -3492,11 +3568,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/393.jpg width=276>\
 Несколько вариантов логотипа Gemini][g] [@pyzoman1](c/393.md)
-</td></tr><tr><td id=case-332>
+</td><td id=case-332>
 
 [<img src=assets/nb3/332.jpg width=276>\
 Айдентика для туристического бренда][g] [@NouraAbraham](c/332.md)
-</td><td id=case-308>
+</td></tr><tr><td id=case-308>
 
 [<img src=assets/nb3/308.jpg width=276>\
 Четыре рекламы][g] [@spect3ral](usecases/308.md)
@@ -3504,11 +3580,11 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/294.jpg width=276>\
 Рекламное изображение для бренда кемперов][g] [@tomidelu\_](usecases/294.md)
-</td></tr><tr><td id=case-267>
+</td><td id=case-267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]\
 [Разделение рекламы на редактируемые слои][g] [@kairogen_ai](usecases/267.md)
-</td><td id=case-248>
+</td></tr><tr><td id=case-248>
 
 [<img src=assets/nb3/248.jpg width=276>\
 Четыре рекламные правки одного изображения][g] [@HeyOz_AI](usecases/248.md)
@@ -3516,15 +3592,15 @@ MiniDV из шести кадров][g] [@Pulsar_K_AI](c/989.md)
 
 [<img src=assets/nb3/235.jpg width=276>\
 Коллаж с обувью в стиле Y2K по референсам][g] [@ayaboch](c/235.md)
-</td></tr><tr><td id=case-9>
+</td><td id=case-9>
 
 [<img src=assets/nb3/9.jpg width=276>\
 QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
-</td><td id=case-1>
+</td></tr><tr><td id=case-1>
 
 [<img src=assets/nb3/1.jpg width=276>\
 Постановка макрофото товара][g] [@AmirMushich](c/1.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -3532,7 +3608,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Товары и мокапы
 
 <table><tbody valign=top>
-<tr><td id=case-2224 width=33%>
+<tr><td id=case-2333 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecfe94f0d9.jpg width=276>\
+Фото товара][g] [@opsycul](usecases/nb3-2333.md)
+</td><td id=case-2224 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa1f5f051e.gif width=276>][g]\
 [Фото товара · 🎧][g] [@TTAPI_io](usecases/nb3-2224.md)
@@ -3540,11 +3620,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10ebbfc873.gif width=276>][g]\
 [Фото товара · PV][g] [@ohagi_ai_kobo](usecases/nb3-2228.md)
-</td><td id=case-2048 width=33%>
+</td></tr><tr><td id=case-2048>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/303f4f25e7.jpg width=276>\
 Фото товара · Vitrine][g] [@sylvnco](c/2048.md)
-</td></tr><tr><td id=case-2049>
+</td><td id=case-2049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06c9f0e48e.gif width=276>][g]\
 [Фото товара · 7×][g] [@qwertyu_alex](c/2049.md)
@@ -3552,11 +3632,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8c19c0362.gif width=276>][g]\
 [Раскадровка · 3×][g] [@beatapiHQ](c/2050.md)
-</td><td id=case-2051>
+</td></tr><tr><td id=case-2051>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afcd974f23.jpg width=276>\
 Фото товара · 4×][g] [@Faeiz4Ai](c/2051.md)
-</td></tr><tr><td id=case-2052>
+</td><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
 [Раскадровка · Firefly][g] [@MO_IAI](c/2052.md)
@@ -3564,23 +3644,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9f8b10f00.jpg width=276>\
 Фото товара · PNG][g] [@MohammadAbuSalamah](c/2053.md)
-</td><td id=case-1995>
+</td></tr><tr><td id=case-1995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/844a97e65e.jpg width=276>\
 Фото товара · 4][g] [@celinemadethis](c/1995.md)
-</td></tr><tr><td id=case-1807>
+</td><td id=case-1807>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cce316df3.jpg width=276>\
+[<img src=assets/nb3/1807.jpg width=276>\
 Фото товара · Aurelle][g] [@mcodog](c/1807.md)
 </td><td id=case-1828>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b49f9f5d8.gif width=276>][g]\
 [Фото товара · Souvre][g] [@mike_escanor](c/1828.md)
-</td><td id=case-1829>
+</td></tr><tr><td id=case-1829>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48211b497c.gif width=276>][g]\
 [Фото товара · 3D][g] [@SirGlavan\_](c/1829.md)
-</td></tr><tr><td id=case-1864>
+</td><td id=case-1864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a9400833.gif width=276>][g]\
 [Раскадровка · Velora][g] [@lufei130](c/1864.md)
@@ -3588,11 +3668,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6461bad6d.gif width=276>][g]\
 [Две конфеты в девяти рекламных кадрах][g] [@CagWorks66](c/1732.md)
-</td><td id=case-1733>
+</td></tr><tr><td id=case-1733>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbe5ec3c55.jpg width=276>\
+[<img src=assets/nb3/1733.jpg width=276>\
 Всплески за банками с напитками][g] [@matheusc17h](c/1733.md)
-</td></tr><tr><td id=case-1685>
+</td><td id=case-1685>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b91ab4a29e.gif width=276>][g]\
 [Этикетки в движущемся кадре][g] [@gokayfem](c/1685.md)
@@ -3600,23 +3680,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29b56baa2.gif width=276>][g]\
 [Смена языка панели стиральной машины][g] [@gokayfem](c/1686.md)
-</td><td id=case-1687>
+</td></tr><tr><td id=case-1687>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99f12d3876.jpg width=276>\
 Кроссовки и рекламная сцена][g] [@mkrosz](c/1687.md)
-</td></tr><tr><td id=case-1688>
+</td><td id=case-1688>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16c0cb2acb.jpg width=276>\
+[<img src=assets/nb3/1688.jpg width=276>\
 Образцы одежды для примерки изменений][g] [@ribocomu-lab](c/1688.md)
 </td><td id=case-1605>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>\
+[<img src=assets/nb3/1605.jpg width=276>\
 Одна бутылка в четырёх рекламах][g] [@socialwithaayan](c/1605.md)
-</td><td id=case-1657>
+</td></tr><tr><td id=case-1657>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]\
 [От беспорядка к рекламе][g] [@SaulPuican](c/1657.md)
-</td></tr><tr><td id=case-1488>
+</td><td id=case-1488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]\
 [Белый флакон][g] [@EntrepreneursAI](c/1488.md)
@@ -3624,35 +3704,35 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]\
 [Лого и текст][g] [@jbedu_cg](c/1501.md)
-</td><td id=case-1504>
+</td></tr><tr><td id=case-1504>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]\
 [Люкс в кадре][g] [@Kanojiyaaakash1](c/1504.md)
-</td></tr><tr><td id=case-1509>
+</td><td id=case-1509>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]\
 [Реклама ухода][g] [@DiamondAicreate](c/1509.md)
 </td><td id=case-1527>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>\
+[<img src=assets/nb3/1527.jpg width=276>\
 Шесть реклам][g] [@asdhmagency](c/1527.md)
-</td><td id=case-1533>
+</td></tr><tr><td id=case-1533>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>\
+[<img src=assets/nb3/1533.jpg width=276>\
 Бургер в разрезе][g] [@Rakel076](c/1533.md)
-</td></tr><tr><td id=case-1544>
+</td><td id=case-1544>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>\
+[<img src=assets/nb3/1544.jpg width=276>\
 Кошелёк с экраном][g] [@amlinarev](c/1544.md)
 </td><td id=case-1338>
 
 [<img src=assets/nb3/1338.jpg width=276>\
 Мобильное меню бургеров][g] [@sydhmwd031-sys](c/1338.md)
-</td><td id=case-1341>
+</td></tr><tr><td id=case-1341>
 
 [<img src=assets/nb3/1341.jpg width=276>\
 Карточки пряностей][g] [@Akismo](c/1341.md)
-</td></tr><tr><td id=case-1382>
+</td><td id=case-1382>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]\
 [Крем в утреннем свете][g] [@tripleaforai](c/1382.md)
@@ -3660,11 +3740,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]\
 [Первый кадр рекламы свечи][g] [@AdventureGenAI](c/1383.md)
-</td><td id=case-1284>
+</td></tr><tr><td id=case-1284>
 
 [<img src=assets/nb3/1284.jpg width=276>\
 Четыре стиля съёмки][g] [@heygasatrya](c/1284.md)
-</td></tr><tr><td id=case-1143>
+</td><td id=case-1143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]\
 [22 изображения свечи][g] [@EvoLinkAi](c/1143.md)
@@ -3672,11 +3752,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1144.jpg width=276>\
 Праздничная кампания][g] [@EvoLinkAi](c/1144.md)
-</td><td id=case-1145>
+</td></tr><tr><td id=case-1145>
 
 [<img src=assets/nb3/1145.jpg width=276>\
 Карусель десертов][g] [@heygasatrya](c/1145.md)
-</td></tr><tr><td id=case-1146>
+</td><td id=case-1146>
 
 [<img src=assets/nb3/1146.jpg width=276>\
 Парящий свитер][g] [@Rakel076](c/1146.md)
@@ -3684,11 +3764,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1147.jpg width=276>\
 Девять снимков товара][g] [@Vosikkk](c/1147.md)
-</td><td id=case-1175>
+</td></tr><tr><td id=case-1175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]\
 [От одежды к магазину][g] [@figmaweave](c/1175.md)
-</td></tr><tr><td id=case-1101>
+</td><td id=case-1101>
 
 [<img src=assets/nb3/1101.jpg width=276>\
 Смена обивки с картой отличий][g] [@Sam1983Aing](c/1101.md)
@@ -3696,11 +3776,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]\
 [Четыре ракурса][g] [@adamuchigabriel](c/1040.md)
-</td><td id=case-910>
+</td></tr><tr><td id=case-910>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]\
 [100 мокапов][g] [@jacknonstop](c/910.md)
-</td></tr><tr><td id=case-911>
+</td><td id=case-911>
 
 [<img src=assets/nb3/911.jpg width=276>\
 Вырезание одежды][g] [@Meacham2022](c/911.md)
@@ -3708,11 +3788,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]\
 [Текст на сгибах][g] [@Hugh96Mh](c/912.md)
-</td><td id=case-913>
+</td></tr><tr><td id=case-913>
 
 [<img src=assets/nb3/913.jpg width=276>\
 Кепка сзади][g] [@heathergreen](c/913.md)
-</td></tr><tr><td id=case-488>
+</td><td id=case-488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]\
 [Макет с 3D-телефоном][g] [@rahulbhadoriiya](c/488.md)
@@ -3720,11 +3800,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>\
 Студийное фото товара][g] [@heygasatrya](c/690.md)
-</td><td id=case-370>
+</td></tr><tr><td id=case-370>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]\
 [Руки и телефон][g] [@nikosolenne](c/370.md)
-</td></tr><tr><td id=case-689>
+</td><td id=case-689>
 
 [<img src=assets/nb3/689.jpg width=276>\
 Сделать серию снимков для запуска продукта][g] [@menrva33](c/689.md)
@@ -3732,11 +3812,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]\
 [Девять товаров][g] [@CiJianchao](c/627.md)
-</td><td id=case-448>
+</td></tr><tr><td id=case-448>
 
 [<img src=assets/nb3/448.jpg width=276>\
 Слои банки][g] [@zhangweigt4](c/448.md)
-</td></tr><tr><td id=case-416>
+</td><td id=case-416>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]\
 [Выбор PNG и SVG для последующих правок][g] [@FalconG_J](c/416.md)
@@ -3744,11 +3824,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]\
 [Корейский текст][g] [@Shtihmas11](usecases/307.md)
-</td><td id=case-279>
+</td></tr><tr><td id=case-279>
 
 [<img src=assets/nb3/279.jpg width=276>\
 Правки вокруг товара без его перерисовки][g] [@mosegaard](usecases/279.md)
-</td></tr><tr><td id=case-262>
+</td><td id=case-262>
 
 [<img src=assets/nb3/262.jpg width=276>\
 Цвет кружки][g] [@BrandonCoatesAI](usecases/262.md)
@@ -3756,11 +3836,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>\
 Виртуальная примерка по фотографиям одежды][g] [@chicageek](usecases/257.md)
-</td><td id=case-228>
+</td></tr><tr><td id=case-228>
 
 [<img src=assets/nb3/228.jpg width=276>\
 Чужой промпт][g] [@acream_1](usecases/228.md)
-</td></tr><tr><td id=case-70>
+</td><td id=case-70>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]\
 [Замена надписи на товаре после генерации][g] [@alexmichael](usecases/70.md)
@@ -3768,7 +3848,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/5.jpg width=276>\
 Карточка подлинности в стиле бренда][g] [@AmirMushich](c/5.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -3776,31 +3856,47 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Плакаты и графика
 
 <table><tbody valign=top>
-<tr><td id=case-2145 width=33%>
+<tr><td id=case-2284 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b857fb341f.jpg width=276>\
+Объёмные буквы][g] [@iamsoulAI](usecases/nb3-2284.md)
+</td><td id=case-2306 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26755ba2ed.jpg width=276>\
+Дизайн плаката][g] [@createwithabs](usecases/nb3-2306.md)
+</td><td id=case-2312 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/826c2222db.jpg width=276>\
+Дизайн плаката][g] [@endangered_ai](usecases/nb3-2312.md)
+</td></tr><tr><td id=case-2342>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cecc31e9c0.jpg width=276>\
+Рождественская открытка][g] [@NodCosmos](usecases/nb3-2342.md)
+</td><td id=case-2145>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdc51444dc.jpg width=276>\
 Дизайн плаката · Hamster Haymaker][g] [@nzagros](usecases/nb3-2145.md)
-</td><td id=case-2168 width=33%>
+</td><td id=case-2168>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5dfba9787.jpg width=276>\
 Праздничная открытка · ❄][g] [@HaraKazuo](usecases/nb3-2168.md)
-</td><td id=case-2177 width=33%>
+</td></tr><tr><td id=case-2177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd36d73c7d.jpg width=276>\
 Дизайн плаката · 🎬][g] [@Colorinmyspirit](usecases/nb3-2177.md)
-</td></tr><tr><td id=case-2055>
+</td><td id=case-2055>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2a67c0bbf.jpg width=276>\
 Дизайн плаката · 🎄][g] [@Sinmilonge](c/2055.md)
 </td><td id=case-1944>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/581b602646.jpg width=276>\
+[<img src=assets/nb3/1944.jpg width=276>\
 Дизайн плаката · 35 mm][g] [@necrophosalpha](c/1944.md)
-</td><td id=case-1986>
+</td></tr><tr><td id=case-1986>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a24ce3b6d5.jpg width=276>\
 Дизайн плаката · Homelab][g] [@Bruno_FIBRE](c/1986.md)
-</td></tr><tr><td id=case-1812>
+</td><td id=case-1812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98495ee62c.gif width=276>][g]\
 [Дизайн плаката · Runpoint][g] [@rogersterling](c/1812.md)
@@ -3808,59 +3904,59 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bfa48f4c.gif width=276>][g]\
 [Дизайн плаката · Raccoon][g] [@rahamthebuilder](c/1831.md)
-</td><td id=case-1845>
+</td></tr><tr><td id=case-1845>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14497990d2.jpg width=276>\
+[<img src=assets/nb3/1845.jpg width=276>\
 Плакат о дожде · Let It Rain][g] [@Just_sharon7](c/1845.md)
-</td></tr><tr><td id=case-1846>
+</td><td id=case-1846>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078ae9a481.jpg width=276>\
 Дизайн плаката · Photo × Illustration][g] [@Just_sharon7](c/1846.md)
 </td><td id=case-1847>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3dbfb2f533.jpg width=276>\
+[<img src=assets/nb3/1847.jpg width=276>\
 Вторая тень][g] [@Just_sharon7](c/1847.md)
-</td><td id=case-1848>
+</td></tr><tr><td id=case-1848>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85234a5c20.jpg width=276>\
+[<img src=assets/nb3/1848.jpg width=276>\
 Сюрреалистический диптих · 2][g] [@Just_sharon7](c/1848.md)
-</td></tr><tr><td id=case-1849>
+</td><td id=case-1849>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b87bf2b2bd.jpg width=276>\
+[<img src=assets/nb3/1849.jpg width=276>\
 Сюрреалистический диптих · JSON][g] [@Noray1\_](c/1849.md)
 </td><td id=case-1850>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb2c13d800.jpg width=276>\
+[<img src=assets/nb3/1850.jpg width=276>\
 Еда и типографика][g] [@Just_sharon7](c/1850.md)
-</td><td id=case-1863>
+</td></tr><tr><td id=case-1863>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3efa892bc.jpg width=276>\
 Дизайн плаката · Affinity][g] [@motchygames](c/1863.md)
-</td></tr><tr><td id=case-1869>
+</td><td id=case-1869>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565e8d9e24.jpg width=276>\
+[<img src=assets/nb3/1869.jpg width=276>\
 Дизайн плаката · Elan][g] [@Ozayrr_irl](c/1869.md)
 </td><td id=case-1870>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d83b0f9011.jpg width=276>\
+[<img src=assets/nb3/1870.jpg width=276>\
 Дизайн плаката · Freedom][g] [@Ozayrr_irl](c/1870.md)
-</td><td id=case-1647>
+</td></tr><tr><td id=case-1647>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>\
 Типографика Peace Aid][g] [@DamienService](c/1647.md)
-</td></tr><tr><td id=case-1446>
+</td><td id=case-1446>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d7dc37cd.jpg width=276>\
+[<img src=assets/nb3/1446.jpg width=276>\
 20 баннеров][g] [@suke9800](c/1446.md)
 </td><td id=case-1535>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec7933b3d.jpg width=276>\
+[<img src=assets/nb3/1535.jpg width=276>\
 Пять строк][g] [@createwithabs](c/1535.md)
-</td><td id=case-1389>
+</td></tr><tr><td id=case-1389>
 
 [<img src=assets/nb3/1389.jpg width=276>\
 Миниатюра города на обложке][g] [@boss_leo_liu](c/1389.md)
-</td></tr><tr><td id=case-1308>
+</td><td id=case-1308>
 
 [<img src=assets/nb3/1308.jpg width=276>\
 Городская типографика][g] [@Gdgtify](c/1308.md)
@@ -3868,11 +3964,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc1b682f25.jpg width=276>\
 Телеграфика семидесятых][g] [@Gdgtify](c/1310.md)
-</td><td id=case-1033>
+</td></tr><tr><td id=case-1033>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26170548b4.jpg width=276>\
 Афиша с героем][g] [@watermoonstudio](c/1033.md)
-</td></tr><tr><td id=case-1035>
+</td><td id=case-1035>
 
 [<img src=assets/nb3/1035.jpg width=276>\
 Плакат на стекле][g] [@endangered_ai](c/1035.md)
@@ -3880,11 +3976,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1036.jpg width=276>\
 Коллаж путешествия][g] [@iamsoulAI](c/1036.md)
-</td><td id=case-1037>
+</td></tr><tr><td id=case-1037>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c873d47add.gif width=276>][g]\
 [Слои обложки игры][g] [@NEIGHBOR_MONKEY](c/1037.md)
-</td></tr><tr><td id=case-1060>
+</td><td id=case-1060>
 
 [<img src=assets/nb3/1060.jpg width=276>\
 Вёрстка обложки][g] [@antonyaigc](c/1060.md)
@@ -3892,11 +3988,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/125055b224.gif width=276>][g]\
 [Обложка по тексту песни][g] [@Ohki](c/916.md)
-</td><td id=case-917>
+</td></tr><tr><td id=case-917>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e51e984428.jpg width=276>\
 Школьная афиша][g] [@Shadowsync2070s](c/917.md)
-</td></tr><tr><td id=case-80>
+</td><td id=case-80>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab6bebda96.gif width=276>][g]\
 [Смена цвета мотоцикла][g] [@direkturcrypto](usecases/80.md)
@@ -3904,11 +4000,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/881b087cf3.gif width=276>][g]\
 [Оцифровка бумажного скетчбука][g] [@crtvTeknologist](c/386.md)
-</td><td id=case-74>
+</td></tr><tr><td id=case-74>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5dcbac2a4.gif width=276>][g]\
 [Японский шрифт][g] [@ctgptlb](usecases/74.md)
-</td></tr><tr><td id=case-787>
+</td><td id=case-787>
 
 [<img src=assets/nb3/787.jpg width=276>\
 Обложки Udemy][g] [@bushdog](c/787.md)
@@ -3916,11 +4012,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/769.jpg width=276>\
 Слои плаката Киото][g] [@tekitoo_T_cher](c/769.md)
-</td><td id=case-630>
+</td></tr><tr><td id=case-630>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276>\
 Спрятать читаемые слова внутри фотографий][g] [@nateherk](c/630.md)
-</td></tr><tr><td id=case-629>
+</td><td id=case-629>
 
 [<img src=assets/nb3/629.jpg width=276>\
 Добавить свет, сохранив вёрстку текста][g] [@iibu_jp](c/629.md)
@@ -3928,11 +4024,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96103fd964.gif width=276>][g]\
 [Три баннера][g] [@satomi112504](c/626.md)
-</td><td id=case-624>
+</td></tr><tr><td id=case-624>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b83f1636ba.gif width=276>][g]\
 [Текст анонса][g] [@isshy_ai_life](c/624.md)
-</td></tr><tr><td id=case-551>
+</td><td id=case-551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a1aa4b7fd.gif width=276>][g]\
 [Правки афиши][g] [@bhushanpawar_ai](c/551.md)
@@ -3940,11 +4036,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/550.jpg width=276>\
 Сверстать сцену из «Гамлета» как постер][g] [@emollick](c/550.md)
-</td><td id=case-495>
+</td></tr><tr><td id=case-495>
 
 [<img src=assets/nb3/495.jpg width=276>\
 Семья шпионов][g] [@PotatoCrusaderV](c/495.md)
-</td></tr><tr><td id=case-457>
+</td><td id=case-457>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a54f24ee3.jpg width=276>\
 Повышение резкости баннера и доработка кота][g] [@PleistosceneLyf](c/457.md)
@@ -3952,11 +4048,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dfbd9d248.gif width=276>][g]\
 [Изменение даты концерта и цены билета в SVG][g] [@Bezalel_X](c/433.md)
-</td><td id=case-422>
+</td></tr><tr><td id=case-422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec0903928b.gif width=276>][g]\
 [Замена одного цветка и надписи логотипа][g] [@konmari_tweet](c/422.md)
-</td></tr><tr><td id=case-420>
+</td><td id=case-420>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df06989c6d.gif width=276>][g]\
 [Изменение одной цены на листовке ресторана][g] [@kicdcry](c/420.md)
@@ -3964,11 +4060,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9fe050a24.jpg width=276>\
 Японский журнальный разворот с текстом][g] [@toshikaz55](c/397.md)
-</td><td id=case-391>
+</td></tr><tr><td id=case-391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07d56b1bd1.gif width=276>][g]\
 [Листовка урока][g] [@TheValues](c/391.md)
-</td></tr><tr><td id=case-390>
+</td><td id=case-390>
 
 [<img src=assets/nb3/390.jpg width=276>\
 Корешки книг][g] [@aimikoda](c/390.md)
@@ -3976,11 +4072,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e93a9aa683.gif width=276>][g]\
 [Текст за силуэтом][g] [@RBLabQ](c/383.md)
-</td><td id=case-381>
+</td></tr><tr><td id=case-381>
 
 [<img src=assets/nb3/381.jpg width=276>\
 Плотный японский набор][g] [@DaysHakuba](c/381.md)
-</td></tr><tr><td id=case-302>
+</td><td id=case-302>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5564683ce0.gif width=276>][g]\
 [Правка текста обложки в экспортированном SVG][g] [@NirDiamantAI](usecases/302.md)
@@ -3988,11 +4084,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/273.jpg width=276>\
 Слои ракеты][g] [@dasfacc](usecases/273.md)
-</td><td id=case-255>
+</td></tr><tr><td id=case-255>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f390c3608.gif width=276>][g]\
 [Управление надписью кинотитров с панели][g] [@soumyadesign](usecases/255.md)
-</td></tr><tr><td id=case-242>
+</td><td id=case-242>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef4ff2e199.gif width=276>][g]\
 [Анимация неона][g] [@gcduncombe](usecases/242.md)
@@ -4000,11 +4096,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/129.jpg width=276>\
 Мелкий текст, вывески и прозрачные ассеты][g] [@nayuengin](usecases/129.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bef38e658a.gif width=276>][g]\
 [Прозрачность SVG][g] [@DynamicWebPaige](usecases/61.md)
-</td></tr><tr><td id=case-35>
+</td><td id=case-35>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b84d2f60c8.jpg width=276>\
 Создание готических букв с кружевным узором][g] [@nmatares](c/35.md)
@@ -4012,15 +4108,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/31.jpg width=276>\
 Создание рекурсивной обложки винила][g] [@fofrAI](c/31.md)
-</td><td id=case-25>
+</td></tr><tr><td id=case-25>
 
 [<img src=assets/nb3/25.jpg width=276>\
 Серебристый флаер в стиле брутализма][g] [@blueemi99](c/25.md)
-</td></tr><tr><td id=case-8>
+</td><td id=case-8>
 
 [<img src=assets/nb3/8.jpg width=276>\
 Страницы вымышленного фотоальбома][g] [@fofrAI](c/8.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="poster-25d"></a>
@@ -4208,15 +4304,51 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Герои и иллюстрации
 
 <table><tbody valign=top>
-<tr><td id=case-2144 width=33%>
+<tr><td id=case-2281 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af5ae8e938.jpg width=276>\
+Иллюстрация][g] [@createwithabs](usecases/nb3-2281.md)
+</td><td id=case-2285 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46474d7f79.jpg width=276>\
+Перенос стиля][g] [@CoachdeeNG](usecases/nb3-2285.md)
+</td><td id=case-2299 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/306c5f0d68.jpg width=276>\
+Иллюстрации к курсу][g] [@yeriksinggalen](usecases/nb3-2299.md)
+</td></tr><tr><td id=case-2330>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb31f894.jpg width=276>\
+Иллюстрация][g] [@tenkei0715](usecases/nb3-2330.md)
+</td><td id=case-2334>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/611b78ecc0.jpg width=276>\
+Мир животных][g] [@ka7style](usecases/nb3-2334.md)
+</td><td id=case-2335>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc96309a5.jpg width=276>\
+Цветокоррекция][g] [@bpc_ai](usecases/nb3-2335.md)
+</td></tr><tr><td id=case-2336>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7959b3a4a2.jpg width=276>\
+Мир животных][g] [@ad_fortes](usecases/nb3-2336.md)
+</td><td id=case-2338>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dc7ea4a6e.jpg width=276>\
+Масштаб робота][g] [@7iJ7t7EpWD53057](usecases/nb3-2338.md)
+</td><td id=case-2343>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0b304a75.jpg width=276>\
+Руки в краске][g] [@TatekinTV](usecases/nb3-2343.md)
+</td></tr><tr><td id=case-2144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a9a4e5346.jpg width=276>\
 Листы персонажей · A Christmas Carol][g] [@kingspledu](usecases/nb3-2144.md)
-</td><td id=case-2149 width=33%>
+</td><td id=case-2149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d2ae8fc4.jpg width=276>\
 Иллюстрация · 🥐][g] [@zlg525614-dot](usecases/nb3-2149.md)
-</td><td id=case-2150 width=33%>
+</td><td id=case-2150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5948bb6fed.jpg width=276>\
 Иллюстрация · 🛋][g] [@zlg525614-dot](usecases/nb3-2150.md)
@@ -4338,7 +4470,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Иллюстрация · Tarnwick][g] [@dynapictures](c/1938.md)
 </td><td id=case-1941>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/718ae91382.jpg width=276>\
+[<img src=assets/nb3/1941.jpg width=276>\
 Обои · The First Seed][g] [@crueber](c/1941.md)
 </td></tr><tr><td id=case-1942>
 
@@ -4350,7 +4482,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Обои · Stoic Maxims][g] [@crueber](c/1943.md)
 </td><td id=case-1945>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa38e21ff.jpg width=276>\
+[<img src=assets/nb3/1945.jpg width=276>\
 Разные ракурсы · Melty Calamity][g] [@Ryopi_CHANNEL](c/1945.md)
 </td></tr><tr><td id=case-1982>
 
@@ -4386,7 +4518,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Бумажная модель · Merin][g] [@saitec](c/1810.md)
 </td><td id=case-1811>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b1d423f57e.jpg width=276>\
+[<img src=assets/nb3/1811.jpg width=276>\
 Эскизы сцен · Imaginavit][g] [@rodgco](c/1811.md)
 </td></tr><tr><td id=case-1832>
 
@@ -4394,15 +4526,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Дизайн плаката · Belarus][g] [@Colorinmyspirit](c/1832.md)
 </td><td id=case-1833>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b79c8e209.jpg width=276>\
+[<img src=assets/nb3/1833.jpg width=276>\
 Иллюстрация с лисой][g] [@Rakel076](c/1833.md)
 </td><td id=case-1851>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f523d94819.jpg width=276>\
+[<img src=assets/nb3/1851.jpg width=276>\
 Лыжная трасса в кофе][g] [@BobLf9jc](c/1851.md)
 </td></tr><tr><td id=case-1852>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbb43a5af5.jpg width=276>\
+[<img src=assets/nb3/1852.jpg width=276>\
 Огромная собака][g] [@BobLf9jc](c/1852.md)
 </td><td id=case-1853>
 
@@ -4422,11 +4554,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Соперничество ИИ на боксёрском ринге][g] [@Yoer_GF](c/1729.md)
 </td><td id=case-1705>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa4f13fd14.jpg width=276>\
+[<img src=assets/nb3/1705.jpg width=276>\
 Силуэты кораблей в разных масштабах][g] [@vqt123](c/1705.md)
 </td></tr><tr><td id=case-1706>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/180c317fd9.jpg width=276>\
+[<img src=assets/nb3/1706.jpg width=276>\
 От ростового рисунка к заданной композиции][g] [@quartz2pm0905](c/1706.md)
 </td><td id=case-1707>
 
@@ -4434,11 +4566,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Шестнадцать стикеров с лошадкой][g] [@hasami_ojisan](c/1707.md)
 </td><td id=case-1708>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ab7524f7.jpg width=276>\
+[<img src=assets/nb3/1708.jpg width=276>\
 Хрустальная лиса у ледяного фонаря][g] [@Ankon_boss](c/1708.md)
 </td></tr><tr><td id=case-1709>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b6a93ef8.jpg width=276>\
+[<img src=assets/nb3/1709.jpg width=276>\
 Рождественский колпак для придорожной статуи][g] [@eien_no_matoAA](c/1709.md)
 </td><td id=case-1592>
 
@@ -4446,19 +4578,19 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Коллаж с иглу][g] [@LoganWorkmanArt](c/1592.md)
 </td><td id=case-1599>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>\
+[<img src=assets/nb3/1599.jpg width=276>\
 Инопланетный дипломат][g] [@Alaryn_Heart](c/1599.md)
 </td></tr><tr><td id=case-1607>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>\
+[<img src=assets/nb3/1607.jpg width=276>\
 Поезд KiHa 185][g] [@katsumoto_ukyou](c/1607.md)
 </td><td id=case-1610>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>\
+[<img src=assets/nb3/1610.jpg width=276>\
 Киберперсонаж][g] [@7iJ7t7EpWD53057](c/1610.md)
 </td><td id=case-1611>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>\
+[<img src=assets/nb3/1611.jpg width=276>\
 Группа на пляже][g] [@yuto01403093](c/1611.md)
 </td></tr><tr><td id=case-1616>
 
@@ -4470,7 +4602,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Глен в трёх ракурсах][g] [@tisch_eins](c/1619.md)
 </td><td id=case-1626>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>\
+[<img src=assets/nb3/1626.jpg width=276>\
 Искажения миниатюрных героев][g] [@7iJ7t7EpWD53057](c/1626.md)
 </td></tr><tr><td id=case-1645>
 
@@ -4478,7 +4610,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 [Золото на потрескавшемся гипсе][g] [@churvikv](c/1645.md)
 </td><td id=case-1652>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>\
+[<img src=assets/nb3/1652.jpg width=276>\
 Криогенный дрон][g] [@RockGrokAI](c/1652.md)
 </td><td id=case-1656>
 
@@ -4486,23 +4618,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Палитра Юки][g] [@0xMrWzrd](c/1656.md)
 </td></tr><tr><td id=case-1442>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>\
+[<img src=assets/nb3/1442.jpg width=276>\
 Двойные обои][g] [@1thomasalan](c/1442.md)
 </td><td id=case-1507>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>\
+[<img src=assets/nb3/1507.jpg width=276>\
 Рисунок в фигурку][g] [@StarLibra07](c/1507.md)
 </td><td id=case-1511>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>\
+[<img src=assets/nb3/1511.jpg width=276>\
 Таро с питомцем][g] [@Rito15](c/1511.md)
 </td></tr><tr><td id=case-1514>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>\
+[<img src=assets/nb3/1514.jpg width=276>\
 Эскиз обуви][g] [@Airijinpei](c/1514.md)
 </td><td id=case-1528>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>\
+[<img src=assets/nb3/1528.jpg width=276>\
 Стиль линий][g] [@nobtan_x25](c/1528.md)
 </td><td id=case-1541>
 
@@ -4510,7 +4642,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Калейдоскоп][g] [@kaleido_color](c/1541.md)
 </td></tr><tr><td id=case-1550>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>\
+[<img src=assets/nb3/1550.jpg width=276>\
 Звёздный дождь][g] [@createwithabs](c/1550.md)
 </td><td id=case-1339>
 
@@ -4824,19 +4956,35 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Фото и ретушь
 
 <table><tbody valign=top>
-<tr><td id=case-2146 width=33%>
+<tr><td id=case-2278 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d8a7cb521.jpg width=276>\
+Рождественские портреты][g] [@summertimeog](usecases/nb3-2278.md)
+</td><td id=case-2303 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/701ce9dc25.jpg width=276>\
+Ракурс камеры][g] [@Faeiz4Ai](usecases/nb3-2303.md)
+</td><td id=case-2304 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa3bf158c4.jpg width=276>\
+Мода на природе][g] [@pictsbyai](usecases/nb3-2304.md)
+</td></tr><tr><td id=case-2310>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a5c2d110.jpg width=276>\
+Латунный планетарий][g] [@createwithabs](usecases/nb3-2310.md)
+</td><td id=case-2146>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f05e66a45.jpg width=276>\
 Портрет · Wedding][g] [@tabot1971-ux](usecases/nb3-2146.md)
-</td><td id=case-2176 width=33%>
+</td><td id=case-2176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6c78e8c5.jpg width=276>\
 Модная съёмка · Navy][g] [@pictsbyai](usecases/nb3-2176.md)
-</td><td id=case-2178 width=33%>
+</td></tr><tr><td id=case-2178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg width=276>\
 Фактура ткани · 3:4][g] [@createwithabs](usecases/nb3-2178.md)
-</td></tr><tr><td id=case-2181>
+</td><td id=case-2181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcbec1e421.jpg width=276>\
 Портрет в пальто · ❄][g] [@iamrealsnow](usecases/nb3-2181.md)
@@ -4844,11 +4992,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/133a8b2f08.jpg width=276>\
 Портрет в пальто · 🌲][g] [@iamsoulAI](usecases/nb3-2183.md)
-</td><td id=case-2186>
+</td></tr><tr><td id=case-2186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/365dc05023.jpg width=276>\
 Портрет · 85 mm][g] [@nansolooo](usecases/nb3-2186.md)
-</td></tr><tr><td id=case-2197>
+</td><td id=case-2197>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d4355b8d2.jpg width=276>\
 Студийный портрет · 🔵][g] [@iamsoulAI](usecases/nb3-2197.md)
@@ -4856,11 +5004,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79f96af0a9.jpg width=276>\
 Ночные портреты · 3:4][g] [@Faeiz4Ai](usecases/nb3-2211.md)
-</td><td id=case-2221>
+</td></tr><tr><td id=case-2221>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43b24b48fa.jpg width=276>\
 Портрет · CG][g] [@John3hdx](usecases/nb3-2221.md)
-</td></tr><tr><td id=case-2232>
+</td><td id=case-2232>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2deb2863ec.jpg width=276>\
 Студийный портрет · 🇸🇦][g] [@Faeiz4Ai](usecases/nb3-2232.md)
@@ -4868,11 +5016,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/957a5b8655.jpg width=276>\
 Портрет · 3×1][g] [@harboriis](usecases/nb3-2240.md)
-</td><td id=case-2243>
+</td></tr><tr><td id=case-2243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif width=276>][g]\
 [Портрет · 🖥][g] [@rafaelcaricio](usecases/nb3-2243.md)
-</td></tr><tr><td id=case-2064>
+</td><td id=case-2064>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/048f588fdb.jpg width=276>\
 Портрет · Fan][g] [@rocksun](c/2064.md)
@@ -4880,11 +5028,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe70405a7b.jpg width=276>\
 Фактура ткани · Café][g] [@rocksun](c/2065.md)
-</td><td id=case-2066>
+</td></tr><tr><td id=case-2066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2459359b8.jpg width=276>\
 Фактура ткани · Satin][g] [@rocksun](c/2066.md)
-</td></tr><tr><td id=case-2067>
+</td><td id=case-2067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7dc7ab4cb4.jpg width=276>\
 Чёрно-белый портрет · Bedford Falls][g] [@heathergreen](c/2067.md)
@@ -4892,11 +5040,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af55533e5a.jpg width=276>\
 Студийный портрет · Ruby][g] [@meng_dagg695](c/2068.md)
-</td><td id=case-2069>
+</td></tr><tr><td id=case-2069>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7651c0ce41.jpg width=276>\
 Модная съёмка · Srinagar][g] [@iamsoulAI](c/2069.md)
-</td></tr><tr><td id=case-2070>
+</td><td id=case-2070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3726803ca8.jpg width=276>\
 Деловой портрет · 4:5][g] [@pictsbyai](c/2070.md)
@@ -4904,11 +5052,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ec095abf8.jpg width=276>\
 Ночные портреты · 3:4][g] [@iamsoulAI](c/2071.md)
-</td><td id=case-2072>
+</td></tr><tr><td id=case-2072>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b65c84c33.jpg width=276>\
 Портрет · 📚][g] [@Ozayrr_irl](c/2072.md)
-</td></tr><tr><td id=case-2073>
+</td><td id=case-2073>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a10c8e4ae.jpg width=276>\
 Портрет в пальто · 9:16][g] [@nansolooo](c/2073.md)
@@ -4916,11 +5064,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f424b6ceb8.jpg width=276>\
 Модная съёмка · Agbada][g] [@createwithabs](c/2074.md)
-</td><td id=case-2075>
+</td></tr><tr><td id=case-2075>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bf5d6de39.jpg width=276>\
 Модная съёмка · Burgundy][g] [@AaqibVx](c/2075.md)
-</td></tr><tr><td id=case-1968>
+</td><td id=case-1968>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7eb0ad2c93.gif width=276>][g]\
 [Эскизы сцен · Three.js][g] [@rourke_heath](c/1968.md)
@@ -4928,11 +5076,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c9bdec08f.jpg width=276>\
 Портрет][g] [@Ziha_ai](c/1969.md)
-</td><td id=case-1970>
+</td></tr><tr><td id=case-1970>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58edd06e37.jpg width=276>\
 Селфи в зеркале][g] [@kumo0x](c/1970.md)
-</td></tr><tr><td id=case-1972>
+</td><td id=case-1972>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9be6906ae2.jpg width=276>\
 Портрет · Magnific][g] [@lugarzen](c/1972.md)
@@ -4940,11 +5088,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb30064afa.jpg width=276>\
 Иллюстрация][g] [@luchoporlalocha](c/1974.md)
-</td><td id=case-1975>
+</td></tr><tr><td id=case-1975>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa5e8447b.jpg width=276>\
 Деловой портрет][g] [@iamsoulAI](c/1975.md)
-</td></tr><tr><td id=case-1977>
+</td><td id=case-1977>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca5620aa94.jpg width=276>\
 Модная съёмка · 3:4][g] [@pictsbyai](c/1977.md)
@@ -4952,11 +5100,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21bf61b05b.jpg width=276>\
 Чёрно-белый портрет][g] [@Aiwitholiviaa](c/1979.md)
-</td><td id=case-1981>
+</td></tr><tr><td id=case-1981>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f059259008.jpg width=276>\
 Ночные портреты][g] [@harboriis](c/1981.md)
-</td></tr><tr><td id=case-1983>
+</td><td id=case-1983>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5bc5baf60.jpg width=276>\
 Модная съёмка][g] [@createwithabs](c/1983.md)
@@ -4964,251 +5112,251 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0377ae7cc2.jpg width=276>\
 Образцы поз][g] [@shizuto_yana](c/1787.md)
-</td><td id=case-1865>
+</td></tr><tr><td id=case-1865>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc43a4a9d8.jpg width=276>\
+[<img src=assets/nb3/1865.jpg width=276>\
 Смена освещения · Athena][g] [@ThePoseidan](c/1865.md)
-</td></tr><tr><td id=case-1871>
+</td><td id=case-1871>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4440c16e5f.jpg width=276>\
+[<img src=assets/nb3/1871.jpg width=276>\
 Студийный портрет · 8K][g] [@Ziha_ai](c/1871.md)
 </td><td id=case-1872>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/724cf13f2a.jpg width=276>\
+[<img src=assets/nb3/1872.jpg width=276>\
 Студийный портрет · 3D][g] [@aniyaintel](c/1872.md)
-</td><td id=case-1873>
+</td></tr><tr><td id=case-1873>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e63243f78e.jpg width=276>\
 Портрет · JSON][g] [@heyitskevinai](c/1873.md)
-</td></tr><tr><td id=case-1874>
+</td><td id=case-1874>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c96004989.jpg width=276>\
+[<img src=assets/nb3/1874.jpg width=276>\
 Портрет в пальто · 3 × 4][g] [@pictsbyai](c/1874.md)
 </td><td id=case-1875>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/daf2dea2fb.jpg width=276>\
+[<img src=assets/nb3/1875.jpg width=276>\
 Портрет · Knit][g] [@Ziha_ai](c/1875.md)
-</td><td id=case-1876>
+</td></tr><tr><td id=case-1876>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1498fe893a.jpg width=276>\
+[<img src=assets/nb3/1876.jpg width=276>\
 Эскизы сцен · JSON][g] [@nullbytestack](c/1876.md)
-</td></tr><tr><td id=case-1877>
+</td><td id=case-1877>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d720c84d4b.jpg width=276>\
+[<img src=assets/nb3/1877.jpg width=276>\
 Селфи в зеркале][g] [@Airijinpei](c/1877.md)
 </td><td id=case-1878>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/776daf6e99.jpg width=276>\
+[<img src=assets/nb3/1878.jpg width=276>\
 Образцы поз · 4 × 5][g] [@iamsoulAI](c/1878.md)
-</td><td id=case-1879>
+</td></tr><tr><td id=case-1879>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40706d8508.jpg width=276>\
+[<img src=assets/nb3/1879.jpg width=276>\
 Портрет на вокзале · Agbada][g] [@createwithabs](c/1879.md)
-</td></tr><tr><td id=case-1880>
+</td><td id=case-1880>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif width=276>][g]\
 [Модная съёмка · JSON][g] [@summertimeog](c/1880.md)
 </td><td id=case-1882>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4879324b4.jpg width=276>\
+[<img src=assets/nb3/1882.jpg width=276>\
 Свет у реки][g] [@nansolooo](c/1882.md)
-</td><td id=case-1883>
+</td></tr><tr><td id=case-1883>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74940eb354.jpg width=276>\
+[<img src=assets/nb3/1883.jpg width=276>\
 Зелёная кожа][g] [@iamsoulAI](c/1883.md)
-</td></tr><tr><td id=case-1884>
+</td><td id=case-1884>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b1c4a9592.jpg width=276>\
+[<img src=assets/nb3/1884.jpg width=276>\
 Модная съёмка · Noël][g] [@Ozayrr_irl](c/1884.md)
 </td><td id=case-1885>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8a912aa66.jpg width=276>\
+[<img src=assets/nb3/1885.jpg width=276>\
 Портрет в пальто · 45°][g] [@pictsbyai](c/1885.md)
-</td><td id=case-1886>
+</td></tr><tr><td id=case-1886>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/672bed0cdc.jpg width=276>\
+[<img src=assets/nb3/1886.jpg width=276>\
 Модная съёмка · 9 × 16][g] [@iamsoulAI](c/1886.md)
-</td></tr><tr><td id=case-1887>
+</td><td id=case-1887>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7680e28249.jpg width=276>\
+[<img src=assets/nb3/1887.jpg width=276>\
 Сумерки у моря][g] [@nansolooo](c/1887.md)
 </td><td id=case-1888>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d189ccbf2e.jpg width=276>\
+[<img src=assets/nb3/1888.jpg width=276>\
 Модная съёмка · Emerald][g] [@AaqibVx](c/1888.md)
-</td><td id=case-1889>
+</td></tr><tr><td id=case-1889>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b5a3b8f1.jpg width=276>\
+[<img src=assets/nb3/1889.jpg width=276>\
 Змей на крыше][g] [@createwithabs](c/1889.md)
-</td></tr><tr><td id=case-1890>
+</td><td id=case-1890>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a403d6cef.jpg width=276>\
+[<img src=assets/nb3/1890.jpg width=276>\
 Снимок на пляже · Bondi][g] [@jerrod_lew](c/1890.md)
 </td><td id=case-1891>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238ee2feb8.jpg width=276>\
+[<img src=assets/nb3/1891.jpg width=276>\
 Модный коллаж][g] [@iamsoulAI](c/1891.md)
-</td><td id=case-1892>
+</td></tr><tr><td id=case-1892>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/076a5c8e69.jpg width=276>\
+[<img src=assets/nb3/1892.jpg width=276>\
 Деловой портрет][g] [@iamsoulAI](c/1892.md)
-</td></tr><tr><td id=case-1893>
+</td><td id=case-1893>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19bc92e951.jpg width=276>\
+[<img src=assets/nb3/1893.jpg width=276>\
 Дальний план][g] [@lugarzen](c/1893.md)
 </td><td id=case-1894>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/023099dcb0.jpg width=276>\
+[<img src=assets/nb3/1894.jpg width=276>\
 Зимнее утро][g] [@nansolooo](c/1894.md)
-</td><td id=case-1895>
+</td></tr><tr><td id=case-1895>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89955240e7.jpg width=276>\
+[<img src=assets/nb3/1895.jpg width=276>\
 Трамвай на фоне][g] [@createwithabs](c/1895.md)
-</td></tr><tr><td id=case-1896>
+</td><td id=case-1896>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d733edd961.jpg width=276>\
+[<img src=assets/nb3/1896.jpg width=276>\
 Чёрно-белый портрет][g] [@iamsoulAI](c/1896.md)
 </td><td id=case-1897>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01423b6e70.jpg width=276>\
+[<img src=assets/nb3/1897.jpg width=276>\
 После дождя][g] [@nansolooo](c/1897.md)
-</td><td id=case-1898>
+</td></tr><tr><td id=case-1898>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948d9b3dd6.jpg width=276>\
+[<img src=assets/nb3/1898.jpg width=276>\
 Образцы поз · Magnific][g] [@lugarzen](c/1898.md)
-</td></tr><tr><td id=case-1899>
+</td><td id=case-1899>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ef8984688.jpg width=276>\
+[<img src=assets/nb3/1899.jpg width=276>\
 Портрет в пальто · 3 × 4 · 45°][g] [@pictsbyai](c/1899.md)
 </td><td id=case-1900>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8e1819ab1.jpg width=276>\
+[<img src=assets/nb3/1900.jpg width=276>\
 Уличная съёмка · Paris][g] [@iamsoulAI](c/1900.md)
-</td><td id=case-1901>
+</td></tr><tr><td id=case-1901>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb703b5a91.jpg width=276>\
+[<img src=assets/nb3/1901.jpg width=276>\
 Модная съёмка · Agbada][g] [@createwithabs](c/1901.md)
-</td></tr><tr><td id=case-1902>
+</td><td id=case-1902>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f688525298.jpg width=276>\
+[<img src=assets/nb3/1902.jpg width=276>\
 Смена костюмов · Satin][g] [@MarioSchijf](c/1902.md)
 </td><td id=case-1727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg width=276>\
 Слово, спрятанное в пейзаже][g] [@fofrAI](c/1727.md)
-</td><td id=case-1728>
+</td></tr><tr><td id=case-1728>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg width=276>\
+[<img src=assets/nb3/1728.jpg width=276>\
 Портрет в кожаной куртке на лестнице][g] [@pictsbyai](c/1728.md)
-</td></tr><tr><td id=case-1710>
+</td><td id=case-1710>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/526ce63eb5.jpg width=276>\
+[<img src=assets/nb3/1710.jpg width=276>\
 Солнечный свет и фактура селфи в машине][g] [@pixclipper](c/1710.md)
 </td><td id=case-1583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>\
 Слайд у бассейна][g] [@ChordRacer](c/1583.md)
-</td><td id=case-1601>
+</td></tr><tr><td id=case-1601>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>\
+[<img src=assets/nb3/1601.jpg width=276>\
 Оранжевый костюм под аркой][g] [@createwithabs](c/1601.md)
-</td></tr><tr><td id=case-1602>
+</td><td id=case-1602>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>\
+[<img src=assets/nb3/1602.jpg width=276>\
 Шёлк в утреннем свете][g] [@Baizhou_AI](c/1602.md)
 </td><td id=case-1604>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>\
+[<img src=assets/nb3/1604.jpg width=276>\
 Портрет на графитовом фоне][g] [@iamsoulAI](c/1604.md)
-</td><td id=case-1612>
+</td></tr><tr><td id=case-1612>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>\
+[<img src=assets/nb3/1612.jpg width=276>\
 Мода в пурпурных тонах][g] [@iamsoulAI](c/1612.md)
-</td></tr><tr><td id=case-1613>
+</td><td id=case-1613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>\
 Свет в скрипичной мастерской][g] [@nansolooo](c/1613.md)
 </td><td id=case-1623>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>\
+[<img src=assets/nb3/1623.jpg width=276>\
 Янтарный студийный свет][g] [@Ozayrr_irl](c/1623.md)
-</td><td id=case-1624>
+</td></tr><tr><td id=case-1624>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>\
+[<img src=assets/nb3/1624.jpg width=276>\
 Блики на стразах маникюра][g] [@Rakel076](c/1624.md)
-</td></tr><tr><td id=case-1630>
+</td><td id=case-1630>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>\
+[<img src=assets/nb3/1630.jpg width=276>\
 Наклон на 45 градусов][g] [@pictsbyai](c/1630.md)
 </td><td id=case-1644>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>\
+[<img src=assets/nb3/1644.jpg width=276>\
 Портрет у реечной стены][g] [@iamsoulAI](c/1644.md)
-</td><td id=case-1650>
+</td></tr><tr><td id=case-1650>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>\
+[<img src=assets/nb3/1650.jpg width=276>\
 Розовая гарнитура][g] [@Just_sharon7](c/1650.md)
-</td></tr><tr><td id=case-1651>
+</td><td id=case-1651>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>\
+[<img src=assets/nb3/1651.jpg width=276>\
 Поза сидя на пляже][g] [@Just_sharon7](c/1651.md)
 </td><td id=case-1505>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>\
+[<img src=assets/nb3/1505.jpg width=276>\
 Восемь портретов][g] [@Baizhou_AI](c/1505.md)
-</td><td id=case-1515>
+</td></tr><tr><td id=case-1515>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>\
+[<img src=assets/nb3/1515.jpg width=276>\
 Свет из окна][g] [@krovsax](c/1515.md)
-</td></tr><tr><td id=case-1516>
+</td><td id=case-1516>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>\
+[<img src=assets/nb3/1516.jpg width=276>\
 Розовое платье][g] [@krovsax](c/1516.md)
 </td><td id=case-1517>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>\
+[<img src=assets/nb3/1517.jpg width=276>\
 Жёлтая ткань][g] [@krovsax](c/1517.md)
-</td><td id=case-1519>
+</td></tr><tr><td id=case-1519>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>\
+[<img src=assets/nb3/1519.jpg width=276>\
 Чёрный костюм][g] [@iamsoulAI](c/1519.md)
-</td></tr><tr><td id=case-1520>
+</td><td id=case-1520>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>\
+[<img src=assets/nb3/1520.jpg width=276>\
 Синее пальто][g] [@createwithabs](c/1520.md)
 </td><td id=case-1521>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>\
+[<img src=assets/nb3/1521.jpg width=276>\
 Портрет сверху][g] [@chrisonss](c/1521.md)
-</td><td id=case-1522>
+</td></tr><tr><td id=case-1522>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>\
+[<img src=assets/nb3/1522.jpg width=276>\
 Зимний триптих][g] [@Ziha_ai](c/1522.md)
-</td></tr><tr><td id=case-1523>
+</td><td id=case-1523>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>\
+[<img src=assets/nb3/1523.jpg width=276>\
 Мода для гольфа][g] [@aniyaintel](c/1523.md)
 </td><td id=case-1524>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>\
+[<img src=assets/nb3/1524.jpg width=276>\
 Селфи в авто][g] [@summertimeog](c/1524.md)
-</td><td id=case-1525>
+</td></tr><tr><td id=case-1525>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>\
+[<img src=assets/nb3/1525.jpg width=276>\
 Контраст одежды][g] [@krovsax](c/1525.md)
-</td></tr><tr><td id=case-1546>
+</td><td id=case-1546>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>\
+[<img src=assets/nb3/1546.jpg width=276>\
 Портрет у стены][g] [@pictsbyai](c/1546.md)
 </td><td id=case-1411>
 
 [<img src=assets/nb3/1411.jpg width=276>\
 Портрет со вспышкой на лестнице][g] [@filipugc](c/1411.md)
-</td><td id=case-1412>
+</td></tr><tr><td id=case-1412>
 
 [<img src=assets/nb3/1412.jpg width=276>\
 Портрет на побережье][g] [@chrisonss](c/1412.md)
-</td></tr><tr><td id=case-1413>
+</td><td id=case-1413>
 
 [<img src=assets/nb3/1413.jpg width=276>\
 Прозрачный зонт в неоне][g] [@createwithabs](c/1413.md)
@@ -5216,11 +5364,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1414.jpg width=276>\
 Дневник из четырёх кадров][g] [@Naiknelofar788](c/1414.md)
-</td><td id=case-1415>
+</td></tr><tr><td id=case-1415>
 
 [<img src=assets/nb3/1415.jpg width=276>\
 Малая глубина резкости][g] [@krovsax](c/1415.md)
-</td></tr><tr><td id=case-1416>
+</td><td id=case-1416>
 
 [<img src=assets/nb3/1416.jpg width=276>\
 Зимняя мода][g] [@Ziha_ai](c/1416.md)
@@ -5228,11 +5376,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1417.jpg width=276>\
 Последний поезд в монохроме][g] [@cheoneusin](c/1417.md)
-</td><td id=case-1418>
+</td></tr><tr><td id=case-1418>
 
 [<img src=assets/nb3/1418.jpg width=276>\
 Чёрный глянец][g] [@krovsax](c/1418.md)
-</td></tr><tr><td id=case-1419>
+</td><td id=case-1419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>\
 Портрет сверху на природе][g] [@krovsax](c/1419.md)
@@ -5240,11 +5388,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1420.jpg width=276>\
 Туман над купелью][g] [@nansolooo](c/1420.md)
-</td><td id=case-1421>
+</td></tr><tr><td id=case-1421>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>\
 Портрет в ретрокафе][g] [@dannywayli](c/1421.md)
-</td></tr><tr><td id=case-1311>
+</td><td id=case-1311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>\
 Макросъёмка животных][g] [@Gdgtify](c/1311.md)
@@ -5252,11 +5400,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1312.jpg width=276>\
 Портрет в итальянском кафе][g] [@Naiknelofar788](c/1312.md)
-</td><td id=case-1313>
+</td></tr><tr><td id=case-1313>
 
 [<img src=assets/nb3/1313.jpg width=276>\
 Лаконичный модный сет][g] [@AaqibVx](c/1313.md)
-</td></tr><tr><td id=case-1314>
+</td><td id=case-1314>
 
 [<img src=assets/nb3/1314.jpg width=276>\
 Изумрудная студия][g] [@AaqibVx](c/1314.md)
@@ -5264,11 +5412,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1315.jpg width=276>\
 Уличная мода в белом][g] [@filipugc](c/1315.md)
-</td><td id=case-1316>
+</td></tr><tr><td id=case-1316>
 
 [<img src=assets/nb3/1316.jpg width=276>\
 Янтарный свет в оранжерее][g] [@createwithabs](c/1316.md)
-</td></tr><tr><td id=case-1318>
+</td><td id=case-1318>
 
 [<img src=assets/nb3/1318.jpg width=276>\
 Осенний портрет][g] [@leayaana](c/1318.md)
@@ -5276,11 +5424,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1319.jpg width=276>\
 Селфи в машине][g] [@chrisonss](c/1319.md)
-</td><td id=case-1320>
+</td></tr><tr><td id=case-1320>
 
 [<img src=assets/nb3/1320.jpg width=276>\
 Ракурс сверху][g] [@chrisonss](c/1320.md)
-</td></tr><tr><td id=case-1321>
+</td><td id=case-1321>
 
 [<img src=assets/nb3/1321.jpg width=276>\
 Полумрак ресторана][g] [@chrisonss](c/1321.md)
@@ -5288,11 +5436,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1322.jpg width=276>\
 Белое на тёмном сиденье][g] [@filipugc](c/1322.md)
-</td><td id=case-1323>
+</td></tr><tr><td id=case-1323>
 
 [<img src=assets/nb3/1323.jpg width=276>\
 Зерно плёнки в кафе][g] [@Baizhou_AI](c/1323.md)
-</td></tr><tr><td id=case-1324>
+</td><td id=case-1324>
 
 [<img src=assets/nb3/1324.jpg width=276>\
 Четыре спонтанных портрета][g] [@Jo_Buu0](c/1324.md)
@@ -5300,11 +5448,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>\
 Четыре кадра левитации][g] [@Gdgtify](c/1151.md)
-</td><td id=case-1152>
+</td></tr><tr><td id=case-1152>
 
 [<img src=assets/nb3/1152.jpg width=276>\
 Портрет на ветру][g] [@oye_samia](c/1152.md)
-</td></tr><tr><td id=case-1153>
+</td><td id=case-1153>
 
 [<img src=assets/nb3/1153.jpg width=276>\
 Селфи в тёплом свете][g] [@krovsax](c/1153.md)
@@ -5312,11 +5460,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1154.jpg width=276>\
 Прямая вспышка ночью][g] [@filipugc](c/1154.md)
-</td><td id=case-1155>
+</td></tr><tr><td id=case-1155>
 
 [<img src=assets/nb3/1155.jpg width=276>\
 Портрет в кафе][g] [@Ziha_ai](c/1155.md)
-</td></tr><tr><td id=case-1156>
+</td><td id=case-1156>
 
 [<img src=assets/nb3/1156.jpg width=276>\
 Позы на стуле][g] [@AaqibVx](c/1156.md)
@@ -5324,11 +5472,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1157.jpg width=276>\
 Офисный свет][g] [@krovsax](c/1157.md)
-</td><td id=case-1158>
+</td></tr><tr><td id=case-1158>
 
 [<img src=assets/nb3/1158.jpg width=276>\
 Алая рубашка][g] [@Fujimoto_hina](c/1158.md)
-</td></tr><tr><td id=case-1159>
+</td><td id=case-1159>
 
 [<img src=assets/nb3/1159.jpg width=276>\
 Мода в четырёх кадрах][g] [@Naiknelofar788](c/1159.md)
@@ -5336,11 +5484,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1160.jpg width=276>\
 Портрет за ужином][g] [@aniyaintel](c/1160.md)
-</td><td id=case-1184>
+</td></tr><tr><td id=case-1184>
 
 [<img src=assets/nb3/1184.jpg width=276>\
 Свет и материалы][g] [@TheCREAVIET](c/1184.md)
-</td></tr><tr><td id=case-1193>
+</td><td id=case-1193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]\
 [Два кадра для статьи][g] [@ToXMon](c/1193.md)
@@ -5348,11 +5496,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>\
 Портрет животного][g] [@Gdgtify](c/1034.md)
-</td><td id=case-1081>
+</td></tr><tr><td id=case-1081>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>\
 Раскраска фото][g] [@Stephwck](c/1081.md)
-</td></tr><tr><td id=case-1085>
+</td><td id=case-1085>
 
 [<img src=assets/nb3/1085.jpg width=276>\
 Четыре кадра осени][g] [@Naiknelofar788](c/1085.md)
@@ -5360,11 +5508,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1088.jpg width=276>\
 Улица сверху][g] [@Aqsahere\_](c/1088.md)
-</td><td id=case-1089>
+</td></tr><tr><td id=case-1089>
 
 [<img src=assets/nb3/1089.jpg width=276>\
 Портрет у моря][g] [@Aqsahere\_](c/1089.md)
-</td></tr><tr><td id=case-1091>
+</td><td id=case-1091>
 
 [<img src=assets/nb3/1091.jpg width=276>\
 Лыжный портрет][g] [@Goodmanprotocol](c/1091.md)
@@ -5372,11 +5520,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1093.jpg width=276>\
 Наряд в четырёх местах][g] [@danielsomijie](c/1093.md)
-</td><td id=case-928>
+</td></tr><tr><td id=case-928>
 
 [<img src=assets/nb3/928.jpg width=276>\
 Портрет с веснушками][g] [@Goodmanprotocol](c/928.md)
-</td></tr><tr><td id=case-929>
+</td><td id=case-929>
 
 [<img src=assets/nb3/929.jpg width=276>\
 Портрет в лодке][g] [@Aqsahere\_](c/929.md)
@@ -5384,11 +5532,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/930.jpg width=276>\
 Снимок на телефон][g] [@filipugc](c/930.md)
-</td><td id=case-931>
+</td></tr><tr><td id=case-931>
 
 [<img src=assets/nb3/931.jpg width=276>\
 Вертикальный коллаж][g] [@Naiknelofar788](c/931.md)
-</td></tr><tr><td id=case-932>
+</td><td id=case-932>
 
 [<img src=assets/nb3/932.jpg width=276>\
 Капли на коже][g] [@Ozayrr_irl](c/932.md)
@@ -5396,11 +5544,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/933.jpg width=276>\
 Изумрудная мода][g] [@AaqibVx](c/933.md)
-</td><td id=case-934>
+</td></tr><tr><td id=case-934>
 
 [<img src=assets/nb3/934.jpg width=276>\
 Ночной портрет][g] [@weiinberg](c/934.md)
-</td></tr><tr><td id=case-935>
+</td><td id=case-935>
 
 [<img src=assets/nb3/935.jpg width=276>\
 Игла и пластинка][g] [@AlexYuts](c/935.md)
@@ -5408,11 +5556,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/936.jpg width=276>\
 Макро радужки][g] [@AlexYuts](c/936.md)
-</td><td id=case-81>
+</td></tr><tr><td id=case-81>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]\
 [Лицо в уроке][g] [@jasp](usecases/81.md)
-</td></tr><tr><td id=case-133>
+</td><td id=case-133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]\
 [Настройка модного кадра][g] [@thebuggeddev](usecases/133.md)
@@ -5420,11 +5568,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]\
 [Слои фото матча][g] [@lloydhightower](usecases/54.md)
-</td><td id=case-838>
+</td></tr><tr><td id=case-838>
 
 [<img src=assets/nb3/838.jpg width=276>\
 Портрет в маске][g] [@Live_life_style](c/838.md)
-</td></tr><tr><td id=case-835>
+</td><td id=case-835>
 
 [<img src=assets/nb3/835.jpg width=276>\
 Вымышленное фото][g] [@lqiu03](c/835.md)
@@ -5432,11 +5580,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]\
 [Перенос света][g] [@JaynitMakwana](c/831.md)
-</td><td id=case-826>
+</td></tr><tr><td id=case-826>
 
 [<img src=assets/nb3/826.jpg width=276>\
 Зимний портрет][g] [@nansolooo](c/826.md)
-</td></tr><tr><td id=case-823>
+</td><td id=case-823>
 
 [<img src=assets/nb3/823.jpg width=276>\
 Фото и закулисье][g] [@NimEshed](c/823.md)
@@ -5444,11 +5592,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/783.jpg width=276>\
 Замена фигуры][g] [@nonbiri_AI](c/783.md)
-</td><td id=case-782>
+</td></tr><tr><td id=case-782>
 
 [<img src=assets/nb3/782.jpg width=276>\
 Удаление стульев][g] [@coll70000](c/782.md)
-</td></tr><tr><td id=case-773>
+</td><td id=case-773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]\
 [Макияж при разном свете][g] [@fsm_shimizu](c/773.md)
@@ -5456,11 +5604,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/768.jpg width=276>\
 Зимняя мода][g] [@Ziha_ai](c/768.md)
-</td><td id=case-766>
+</td></tr><tr><td id=case-766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]\
 [Виртуальный макияж][g] [@fsm_shimizu](c/766.md)
-</td></tr><tr><td id=case-763>
+</td><td id=case-763>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>\
 Правка аватара][g] [@hoshimiya_shobo](c/763.md)
@@ -5468,11 +5616,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/742.jpg width=276>\
 За кадром портрета][g] [@icreatelife](c/742.md)
-</td><td id=case-736>
+</td></tr><tr><td id=case-736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]\
 [Пять правок][g] [@talakoubali](c/736.md)
-</td></tr><tr><td id=case-727>
+</td><td id=case-727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]\
 [Локальный свет][g] [@XmarxM81831](c/727.md)
@@ -5480,11 +5628,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/677.jpg width=276>\
 Цвет контражура][g] [@Lethobing\_](c/677.md)
-</td><td id=case-485>
+</td></tr><tr><td id=case-485>
 
 [<img src=assets/nb3/485.jpg width=276>\
 Пробный снимок двух человек в помещении][g] [@NotjustRen00](c/485.md)
-</td></tr><tr><td id=case-484>
+</td><td id=case-484>
 
 [<img src=assets/nb3/484.jpg width=276>\
 Портреты героя][g] [@sumire_hanamura](c/484.md)
@@ -5492,11 +5640,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/400.jpg width=276>\
 Снимок из темноты][g] [@inuta2013](c/400.md)
-</td><td id=case-367>
+</td></tr><tr><td id=case-367>
 
 [<img src=assets/nb3/367.jpg width=276>\
 Несколько композиций из одной фотографии][g] [@postzeebr](c/367.md)
-</td></tr><tr><td id=case-330>
+</td><td id=case-330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]\
 [Озеро без шара][g] [@nicdunz](c/330.md)
@@ -5504,11 +5652,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/318.jpg width=276>\
 Портрет с гримасой Эйнштейна][g] [@imzodev](c/318.md)
-</td><td id=case-293>
+</td></tr><tr><td id=case-293>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]\
 [Увеличение портрета с правкой только кожи][g] [@juan_torralbo\_](c/293.md)
-</td></tr><tr><td id=case-283>
+</td><td id=case-283>
 
 [<img src=assets/nb3/283.jpg width=276>\
 Эстетика 35-мм плёнки в трёх кадрах][g] [@kaulabs](usecases/283.md)
@@ -5516,11 +5664,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/281.jpg width=276>\
 Новая мимика][g] [@imzodev](usecases/281.md)
-</td><td id=case-280>
+</td></tr><tr><td id=case-280>
 
 [<img src=assets/nb3/280.jpg width=276>\
 Фрагментированная фигура в свете индиго][g] [@RiiTiiTi](c/280.md)
-</td></tr><tr><td id=case-274>
+</td><td id=case-274>
 
 [<img src=assets/nb3/274.jpg width=276>\
 Смена пола][g] [@marotyan1005](usecases/274.md)
@@ -5528,11 +5676,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/263.jpg width=276>\
 Четырнадцать ракурсов из одного кадра Seedream][g] [@maxescu](usecases/263.md)
-</td><td id=case-126>
+</td></tr><tr><td id=case-126>
 
 [<img src=assets/nb3/126.jpg width=276>\
 Проверка текстуры ткани в 4K][g] [@ayaboch](usecases/126.md)
-</td></tr><tr><td id=case-125>
+</td><td id=case-125>
 
 [<img src=assets/nb3/125.jpg width=276>\
 Проверка эффектов камеры и фотоплёнки][g] [@azed_ai](usecases/125.md)
@@ -5540,11 +5688,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/71.jpg width=276>\
 Разворот направления света в тёмной сцене][g] [@cfryant](usecases/71.md)
-</td><td id=case-67>
+</td></tr><tr><td id=case-67>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>\
 Лицо за 4 правки][g] [@DatBo0i\_](usecases/67.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -5552,19 +5700,59 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Раскадровка и анимация
 
 <table><tbody valign=top>
-<tr><td id=case-2148 width=33%>
+<tr><td id=case-2277 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36cf9fd022.gif width=276>][g]\
+[Листы персонажей][g] [@Nexustechai1](usecases/nb3-2277.md)
+</td><td id=case-2283 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7026aaa4d.gif width=276>][g]\
+[Композиция селфи][g] [@omar_afonso](usecases/nb3-2283.md)
+</td><td id=case-2286 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82a2fd15a3.gif width=276>][g]\
+[Три ракурса][g] [@KrysalidFr](usecases/nb3-2286.md)
+</td></tr><tr><td id=case-2288>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60c205f2be.gif width=276>][g]\
+[Раскадровка][g] [@Hoagie78Ai](usecases/nb3-2288.md)
+</td><td id=case-2289>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/608e061b41.gif width=276>][g]\
+[Клип][g] [@resumerefiner](usecases/nb3-2289.md)
+</td><td id=case-2290>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3b780d66.jpg width=276>\
+Свет в метро][g] [@Foxybotyy](usecases/nb3-2290.md)
+</td></tr><tr><td id=case-2294>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b63d44603.gif width=276>][g]\
+[Два кота][g] [@fanfanliu964-web](usecases/nb3-2294.md)
+</td><td id=case-2301>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3740cc322e.gif width=276>][g]\
+[Раскадровка][g] [@deenukhan](usecases/nb3-2301.md)
+</td><td id=case-2305>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/617ecb934b.gif width=276>][g]\
+[Кадр за кадром][g] [@Lynon_x](usecases/nb3-2305.md)
+</td></tr><tr><td id=case-2316>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e178dc757d.jpg width=276>\
+Первый кадр танца][g] [@justinwtanner](usecases/nb3-2316.md)
+</td><td id=case-2148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3c210e2d3.gif width=276>][g]\
 [Бумажная модель · Seedance][g] [@deenukhan](usecases/nb3-2148.md)
-</td><td id=case-2154 width=33%>
+</td><td id=case-2154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63f2a9352a.gif width=276>][g]\
 [Змей на крыше · Kathputli][g] [@resumerefiner](usecases/nb3-2154.md)
-</td><td id=case-2155 width=33%>
+</td></tr><tr><td id=case-2155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6954a65ce8.gif width=276>][g]\
 [Кадр за кадром · 48][g] [@resumerefiner](usecases/nb3-2155.md)
-</td></tr><tr><td id=case-2156>
+</td><td id=case-2156>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76471b3c01.jpg width=276>\
 Листы персонажей · Gouache][g] [@NateBautista](usecases/nb3-2156.md)
@@ -5572,11 +5760,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c78d0577.gif width=276>][g]\
 [Кадр за кадром · 🤖][g] [@Sleeping_devs](usecases/nb3-2163.md)
-</td><td id=case-2165>
+</td></tr><tr><td id=case-2165>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fecce752f.gif width=276>][g]\
 [Клип · LTX][g] [@Hoagie78Ai](usecases/nb3-2165.md)
-</td></tr><tr><td id=case-2166>
+</td><td id=case-2166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5921798fb1.gif width=276>][g]\
 [Эскизы сцен · Kling][g] [@lopez_gillopez](usecases/nb3-2166.md)
@@ -5584,11 +5772,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c605a1a479.jpg width=276>\
 Раскадровка · 📻][g] [@eigaichiro](usecases/nb3-2167.md)
-</td><td id=case-2169>
+</td></tr><tr><td id=case-2169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d90a6250.gif width=276>][g]\
 [Смена костюмов · Muse][g] [@asuka\_\_create](usecases/nb3-2169.md)
-</td></tr><tr><td id=case-2174>
+</td><td id=case-2174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bb8f02270.gif width=276>][g]\
 [Раскадровка · Muse][g] [@theanurag219](usecases/nb3-2174.md)
@@ -5596,11 +5784,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/031a71fe9d.gif width=276>][g]\
 [Листы персонажей · Mikey][g] [@Don_YE\_](usecases/nb3-2184.md)
-</td><td id=case-2199>
+</td></tr><tr><td id=case-2199>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c783f88ad.gif width=276>][g]\
 [Кадр за кадром · Android][g] [@Lynon_x](usecases/nb3-2199.md)
-</td></tr><tr><td id=case-2202>
+</td><td id=case-2202>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/725a2f626f.jpg width=276>\
 Клип · Veo][g] [@AITRADELABO](usecases/nb3-2202.md)
@@ -5608,11 +5796,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/604a7d2980.gif width=276>][g]\
 [Кадр за кадром · 🌊][g] [@Lynon_x](usecases/nb3-2205.md)
-</td><td id=case-2206>
+</td></tr><tr><td id=case-2206>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca4134d34.gif width=276>][g]\
 [Кадр за кадром · 540][g] [@Lynon_x](usecases/nb3-2206.md)
-</td></tr><tr><td id=case-2230>
+</td><td id=case-2230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a93dfb12fd.gif width=276>][g]\
 [Кадр за кадром · Omni][g] [@kristofcreative](usecases/nb3-2230.md)
@@ -5620,11 +5808,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f1c5da6e.gif width=276>][g]\
 [Кадр за кадром · Opus][g] [@ai_soel44107](usecases/nb3-2244.md)
-</td><td id=case-2248>
+</td></tr><tr><td id=case-2248>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7033f6b94f.gif width=276>][g]\
 [Клип · Three.js][g] [@VARD32r](usecases/nb3-2248.md)
-</td></tr><tr><td id=case-2251>
+</td><td id=case-2251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6338afdda.gif width=276>][g]\
 [Листы персонажей · Muse][g] [@sakatayasha](usecases/nb3-2251.md)
@@ -5632,11 +5820,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e893960b05.gif width=276>][g]\
 [Эскизы сцен · Muse][g] [@lopez_gillopez](usecases/nb3-2259.md)
-</td><td id=case-2076>
+</td></tr><tr><td id=case-2076>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f17eec87.gif width=276>][g]\
 [Фактура ткани · Veo][g] [@RobinaMirbahar](c/2076.md)
-</td></tr><tr><td id=case-2077>
+</td><td id=case-2077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edd05baf5.gif width=276>][g]\
 [Раскадровка · WWII][g] [@MachinaEterna](c/2077.md)
@@ -5644,11 +5832,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
 [Диорама · ☕][g] [@churvikv](c/2078.md)
-</td><td id=case-2079>
+</td></tr><tr><td id=case-2079>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dc2289466.jpg width=276>\
 Листы персонажей · Kling][g] [@DeRonin\_](c/2079.md)
-</td></tr><tr><td id=case-2080>
+</td><td id=case-2080>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8811516ba6.gif width=276>][g]\
 [Эскизы сцен · Family Time][g] [@R3TR0sync](c/2080.md)
@@ -5656,11 +5844,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca416eea19.gif width=276>][g]\
 [Эскизы сцен · Train Car][g] [@R3TR0sync](c/2081.md)
-</td><td id=case-2082>
+</td></tr><tr><td id=case-2082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0808c142d5.gif width=276>][g]\
 [Раскадровка · HappyWan][g] [@Colorinmyspirit](c/2082.md)
-</td></tr><tr><td id=case-2083>
+</td><td id=case-2083>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e9875cb95.gif width=276>][g]\
 [Листы персонажей · The Last Bowl][g] [@pankajkumar_dev](c/2083.md)
@@ -5668,11 +5856,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/746b655f38.gif width=276>][g]\
 [Раскадровка · 🚗][g] [@OfficialEchoith](c/2084.md)
-</td><td id=case-2085>
+</td></tr><tr><td id=case-2085>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483430ffd1.jpg width=276>\
 Модная съёмка · CapCut][g] [@Just_sharon7](c/2085.md)
-</td></tr><tr><td id=case-2086>
+</td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
 [Монтаж по сходству · Tama][g] [@takeyou_ai](c/2086.md)
@@ -5680,11 +5868,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e6b5e639c.jpg width=276>\
 Листы персонажей · ❄][g] [@Just_sharon7](c/2087.md)
-</td><td id=case-2088>
+</td></tr><tr><td id=case-2088>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/982709dd6c.jpg width=276>\
 Эскизы сцен · Muse][g] [@jeshxyz](c/2088.md)
-</td></tr><tr><td id=case-2089>
+</td><td id=case-2089>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg width=276>\
 Иллюстрация · Velvet Chrome][g] [@jey_jey_Japa](c/2089.md)
@@ -5692,11 +5880,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b2897ecf.gif width=276>][g]\
 [Эскизы сцен · Moon Harvest][g] [@Lynon_x](c/2090.md)
-</td><td id=case-2091>
+</td></tr><tr><td id=case-2091>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0c083b2a.gif width=276>][g]\
 [Раскадровка · Kling][g] [@husky\_\_create](c/2091.md)
-</td></tr><tr><td id=case-1946>
+</td><td id=case-1946>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e7b052b80.gif width=276>][g]\
 [Клип · 4:42][g] [@Rnouveau2020](c/1946.md)
@@ -5704,11 +5892,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09687dad49.gif width=276>][g]\
 [Клип · Version 3.0][g] [@SLT_OFFICIAL_JP](c/1947.md)
-</td><td id=case-1948>
+</td></tr><tr><td id=case-1948>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44325f3133.jpg width=276>\
 Образцы поз · Mumu][g] [@BandProtocol](c/1948.md)
-</td></tr><tr><td id=case-1949>
+</td><td id=case-1949>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2dcae300.jpg width=276>\
 Зашить небо][g] [@szounft](c/1949.md)
@@ -5716,11 +5904,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2aa87b5a37.gif width=276>][g]\
 [Раскадровка · Winter Never Kneels][g] [@indrawan_ape](c/1950.md)
-</td><td id=case-1951>
+</td></tr><tr><td id=case-1951>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e87f6b2c.gif width=276>][g]\
 [Раскадровка · Muse][g] [@Tonysmile_1](c/1951.md)
-</td></tr><tr><td id=case-1952>
+</td><td id=case-1952>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1a7d63b35.gif width=276>][g]\
 [Эскизы сцен · Belarus][g] [@Colorinmyspirit](c/1952.md)
@@ -5728,11 +5916,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/677fe2695d.gif width=276>][g]\
 [Эскизы сцен · Omni Flash][g] [@Colorinmyspirit](c/1953.md)
-</td><td id=case-1954>
+</td></tr><tr><td id=case-1954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ac0e2db6d.gif width=276>][g]\
 [Раскадровка · HappyWan][g] [@indrawan_ape](c/1954.md)
-</td></tr><tr><td id=case-1955>
+</td><td id=case-1955>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c394c47c65.gif width=276>][g]\
 [Эскизы сцен · Kling 4.5][g] [@ErenDurgunlu](c/1955.md)
@@ -5740,23 +5928,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif width=276>][g]\
 [Четыре кадра · Seedance][g] [@churvikv](c/2005.md)
-</td><td id=case-2010>
+</td></tr><tr><td id=case-2010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1429e6ccc6.gif width=276>][g]\
 [Перекладная анимация · LTX 2.5][g] [@Hoagie78Ai](c/2010.md)
-</td></tr><tr><td id=case-1781>
+</td><td id=case-1781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4281dddf21.gif width=276>][g]\
 [Кадр за кадром · 671][g] [@YukinoYura](c/1781.md)
 </td><td id=case-1813>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39855fc77c.jpg width=276>\
+[<img src=assets/nb3/1813.jpg width=276>\
 Раскадровка · SADRE][g] [@iocarry](c/1813.md)
-</td><td id=case-1820>
+</td></tr><tr><td id=case-1820>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7a331ee5.gif width=276>][g]\
 [Раскадровка · Seedance][g] [@QiangBao86](c/1820.md)
-</td></tr><tr><td id=case-1821>
+</td><td id=case-1821>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07ecb2100c.gif width=276>][g]\
 [Раскадровка · 4 × 4][g] [@AIiswonder](c/1821.md)
@@ -5764,11 +5952,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1abdd9f7.gif width=276>][g]\
 [Листы персонажей · 360°][g] [@MayorKingAI](c/1822.md)
-</td><td id=case-1823>
+</td></tr><tr><td id=case-1823>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aebbe9aecf.gif width=276>][g]\
 [Пластилиновые герои · MAGI-2][g] [@jkcreator](c/1823.md)
-</td></tr><tr><td id=case-1824>
+</td><td id=case-1824>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9911853588.jpg width=276>\
 Листы персонажей · Band][g] [@wawasensei](c/1824.md)
@@ -5776,71 +5964,71 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fbe16334.gif width=276>][g]\
 [Листы персонажей · Muse][g] [@JustAC4t](c/1825.md)
-</td><td id=case-1826>
+</td></tr><tr><td id=case-1826>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd53d22ee.gif width=276>][g]\
 [Эскизы сцен · HappyWan][g] [@sharathknair](c/1826.md)
-</td></tr><tr><td id=case-1827>
+</td><td id=case-1827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a864d88d60.gif width=276>][g]\
 [Раскадровка · Omni][g] [@FocusTony88](c/1827.md)
 </td><td id=case-1858>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d0e8a02963.jpg width=276>\
+[<img src=assets/nb3/1858.jpg width=276>\
 Раскадровка · 8][g] [@HeyAbhishek](c/1858.md)
-</td><td id=case-1859>
+</td></tr><tr><td id=case-1859>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b835848dba.jpg width=276>\
+[<img src=assets/nb3/1859.jpg width=276>\
 Разные ракурсы · 3][g] [@abxxai](c/1859.md)
-</td></tr><tr><td id=case-1860>
+</td><td id=case-1860>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815c475a72.jpg width=276>\
+[<img src=assets/nb3/1860.jpg width=276>\
 Листы персонажей · JSON][g] [@summertimeog](c/1860.md)
 </td><td id=case-1735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif width=276>][g]\
 [От листа персонажа до ведущей][g] [@HeyAbhishek](c/1735.md)
-</td><td id=case-1736>
+</td></tr><tr><td id=case-1736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5332187b.gif width=276>][g]\
 [Образ Руби и ключевые кадры клипа][g] [@MBrezauckis](c/1736.md)
-</td></tr><tr><td id=case-1737>
+</td><td id=case-1737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d514b0a0a.gif width=276>][g]\
 [От кадра с примулами к видео][g] [@kou2020](c/1737.md)
 </td><td id=case-1738>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95c90ee267.jpg width=276>\
+[<img src=assets/nb3/1738.jpg width=276>\
 Крупный план кисти и разрез сустава][g] [@aiwithfz](c/1738.md)
-</td><td id=case-1739>
+</td></tr><tr><td id=case-1739>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5052bdbd8.jpg width=276>\
+[<img src=assets/nb3/1739.jpg width=276>\
 Монтаж по совпадающим дугам Уханя][g] [@reyno2012-sudo](c/1739.md)
-</td></tr><tr><td id=case-1740>
+</td><td id=case-1740>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c144fecbf0.jpg width=276>\
+[<img src=assets/nb3/1740.jpg width=276>\
 Единый облик коридора в Time Capsule][g] [@yongmmin](c/1740.md)
 </td><td id=case-1696>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3672380730.jpg width=276>\
 Живописные кадры для клипа с текстом][g] [@sakshamj0304](c/1696.md)
-</td><td id=case-1703>
+</td></tr><tr><td id=case-1703>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53b63138e9.gif width=276>][g]\
 [Одна кукла для трёх роликов][g] [@alexkoumpas](c/1703.md)
-</td></tr><tr><td id=case-1704>
+</td><td id=case-1704>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccbb91a177.jpg width=276>\
+[<img src=assets/nb3/1704.jpg width=276>\
 Первый кадр битвы в пустыне][g] [@mihomiho2025](c/1704.md)
 </td><td id=case-1585>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]\
 [Один удар барабана][g] [@hii_studio_jp](c/1585.md)
-</td><td id=case-1587>
+</td></tr><tr><td id=case-1587>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]\
 [Робот тушью в трёх планах][g] [@itsLilyexe](c/1587.md)
-</td></tr><tr><td id=case-1595>
+</td><td id=case-1595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]\
 [Титаны в городе][g] [@abacusai](c/1595.md)
@@ -5848,11 +6036,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>\
 Свет холодильника][g] [@AdventureGenAI](c/1596.md)
-</td><td id=case-1598>
+</td></tr><tr><td id=case-1598>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]\
 [Грим матрёшкой][g] [@RBLabQ](c/1598.md)
-</td></tr><tr><td id=case-1600>
+</td><td id=case-1600>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>\
 Интерьеры и мимика][g] [@gensoFX](c/1600.md)
@@ -5860,11 +6048,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]\
 [Первый короткий фильм в Flow][g] [@UserJourneys](c/1621.md)
-</td><td id=case-1633>
+</td></tr><tr><td id=case-1633>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]\
 [Четыре сцены из статичных кадров][g] [@trezalabs](c/1633.md)
-</td></tr><tr><td id=case-1634>
+</td><td id=case-1634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]\
 [Тонкая коробка для пиццы][g] [@denart_ai](c/1634.md)
@@ -5872,11 +6060,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]\
 [Сравнение заставок Caesar III][g] [@Alex_TCTR](c/1648.md)
-</td><td id=case-1654>
+</td></tr><tr><td id=case-1654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]\
 [Сфинкс уходит][g] [@blackbear_room](c/1654.md)
-</td></tr><tr><td id=case-1655>
+</td><td id=case-1655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]\
 [Брошенный кролик][g] [@Adele_AI_Studio](c/1655.md)
@@ -5884,11 +6072,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]\
 [Реклама колы][g] [@takeyou_ai](c/1473.md)
-</td><td id=case-1474>
+</td></tr><tr><td id=case-1474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]\
 [Ролик Arc Film][g] [@KeWai386772](c/1474.md)
-</td></tr><tr><td id=case-1478>
+</td><td id=case-1478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]\
 [Аниме из эскиза][g] [@mikewty](c/1478.md)
@@ -5896,11 +6084,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]\
 [Герои для Kling][g] [@sara_nmt](c/1490.md)
-</td><td id=case-1491>
+</td></tr><tr><td id=case-1491>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]\
 [Стрижка к празднику][g] [@AdventureGenAI](c/1491.md)
-</td></tr><tr><td id=case-1493>
+</td><td id=case-1493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]\
 [Кадры клипа][g] [@shanghuang41971](c/1493.md)
@@ -5908,11 +6096,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]\
 [Герои с репликами][g] [@AdventureGenAI](c/1495.md)
-</td><td id=case-1497>
+</td></tr><tr><td id=case-1497>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]\
 [Скафандр][g] [@Isam_Abdullla](c/1497.md)
-</td></tr><tr><td id=case-1510>
+</td><td id=case-1510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]\
 [Дневник пса][g] [@jongbeomi1](c/1510.md)
@@ -5920,11 +6108,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]\
 [Девять ракурсов][g] [@lufei130](c/1512.md)
-</td><td id=case-1377>
+</td></tr><tr><td id=case-1377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]\
 [Восемь стилей на одном движке][g] [@claudenciaga](c/1377.md)
-</td></tr><tr><td id=case-1378>
+</td><td id=case-1378>
 
 [<img src=assets/nb3/1378.jpg width=276>\
 Персонаж для погони][g] [@EvaGlitchAI](c/1378.md)
@@ -5932,11 +6120,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]\
 [Слёзы из одного кадра][g] [@Aurexelle_X](c/1379.md)
-</td><td id=case-1380>
+</td></tr><tr><td id=case-1380>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]\
 [Персонаж баскетбольного аниме][g] [@muku_sns](c/1380.md)
-</td></tr><tr><td id=case-1381>
+</td><td id=case-1381>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]\
 [Музыкальные образы Шэньчжэня][g] [@MannaAGI](c/1381.md)
@@ -5944,11 +6132,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]\
 [Движения певца в студии][g] [@DalinHuang](c/1384.md)
-</td><td id=case-1385>
+</td></tr><tr><td id=case-1385>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]\
 [Затопленная железная дорога][g] [@My_dar4m](c/1385.md)
-</td></tr><tr><td id=case-1386>
+</td><td id=case-1386>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]\
 [Восемь поз барабанщика][g] [@LumiStageGame](c/1386.md)
@@ -5956,11 +6144,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]\
 [Танец на крыше][g] [@hii_studio_jp](c/1265.md)
-</td><td id=case-1266>
+</td></tr><tr><td id=case-1266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]\
 [Восемь кадров с китом][g] [@roughneckactual](c/1266.md)
-</td></tr><tr><td id=case-1267>
+</td><td id=case-1267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]\
 [Один персонаж в трёх сценах][g] [@trezalabs](c/1267.md)
@@ -5968,11 +6156,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]\
 [Клип с бугенвиллией][g] [@kazema1208](c/1268.md)
-</td><td id=case-1269>
+</td></tr><tr><td id=case-1269>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]\
 [Движение в комиксе][g] [@DumbApe18](c/1269.md)
-</td></tr><tr><td id=case-1270>
+</td><td id=case-1270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>\
 Эпическая раскадровка][g] [@mentuur_x](c/1270.md)
@@ -5980,11 +6168,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]\
 [Два кадра для вокала][g] [@DalinHuang](c/1271.md)
-</td><td id=case-1272>
+</td></tr><tr><td id=case-1272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]\
 [Слои для трейлера][g] [@Rnouveau2020](c/1272.md)
-</td></tr><tr><td id=case-1149>
+</td><td id=case-1149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]\
 [Два образа чудовищ][g] [@Cupang1997](c/1149.md)
@@ -5992,11 +6180,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]\
 [Два способа анимации][g] [@finkrishna](c/1195.md)
-</td><td id=case-1199>
+</td></tr><tr><td id=case-1199>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]\
 [Реклама с параллаксом][g] [@RNGLILO02](c/1199.md)
-</td></tr><tr><td id=case-1200>
+</td><td id=case-1200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]\
 [Сцена в Каппадокии][g] [@avenoxai](c/1200.md)
@@ -6004,11 +6192,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]\
 [Шесть фильмов из бумажных фигур][g] [@oguzhan-yildirim](c/1100.md)
-</td><td id=case-1042>
+</td></tr><tr><td id=case-1042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]\
 [Четыре ключевых кадра][g] [@fastgridtrader](c/1042.md)
-</td></tr><tr><td id=case-1043>
+</td><td id=case-1043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]\
 [36 деталей клипа][g] [@k_matsumaru](c/1043.md)
@@ -6016,11 +6204,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]\
 [3D-раскадровка][g] [@ShinobuFujimoto](c/1044.md)
-</td><td id=case-1045>
+</td></tr><tr><td id=case-1045>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]\
 [Правка кадров][g] [@AIWarper](c/1045.md)
-</td></tr><tr><td id=case-1046>
+</td><td id=case-1046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]\
 [Кадры для текста песни][g] [@kabumaru555](c/1046.md)
@@ -6028,11 +6216,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]\
 [Только зелёный][g] [@atsu_mada](c/1047.md)
-</td><td id=case-1048>
+</td></tr><tr><td id=case-1048>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]\
 [Музыкальный клип][g] [@marulimoai](c/1048.md)
-</td></tr><tr><td id=case-1049>
+</td><td id=case-1049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]\
 [Войлочная сказка][g] [@neco1751662](c/1049.md)
@@ -6040,11 +6228,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]\
 [Зимний чай][g] [@rinko_ai_lab](c/1050.md)
-</td><td id=case-1051>
+</td></tr><tr><td id=case-1051>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]\
 [Оживление кадров][g] [@opener_ai](c/1051.md)
-</td></tr><tr><td id=case-897>
+</td><td id=case-897>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]\
 [Блики светофора][g] [@hii_studio_jp](c/897.md)
@@ -6052,11 +6240,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]\
 [Клип из слоёв][g] [@WBK_SZ](c/898.md)
-</td><td id=case-899>
+</td></tr><tr><td id=case-899>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]\
 [Семь сцен из одного кадра][g] [@nikopo545](c/899.md)
-</td></tr><tr><td id=case-900>
+</td><td id=case-900>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]\
 [Прогулка по Кабуки-тё][g] [@tetumemo](c/900.md)
@@ -6064,11 +6252,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]\
 [Герои клипа][g] [@Opi](c/901.md)
-</td><td id=case-902>
+</td></tr><tr><td id=case-902>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>\
 Раскадровка AIReel][g] [@AIReelofficial](c/902.md)
-</td></tr><tr><td id=case-903>
+</td><td id=case-903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]\
 [Промоклип][g] [@Multi_Serio_Ai](c/903.md)
@@ -6076,11 +6264,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]\
 [Кадры для заставки][g] [@Xi_Xih6](c/904.md)
-</td><td id=case-905>
+</td></tr><tr><td id=case-905>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]\
 [Четыре плана][g] [@Phatlines\_](c/905.md)
-</td></tr><tr><td id=case-923>
+</td><td id=case-923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]\
 [Прыжок кошки][g] [@megyo9](c/923.md)
@@ -6088,11 +6276,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]\
 [Два образа для ремейка][g] [@leaf_sanren](c/472.md)
-</td><td id=case-466>
+</td></tr><tr><td id=case-466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]\
 [Реалистичная короткометражка с HappyWan][g] [@D_studioproject](c/466.md)
-</td></tr><tr><td id=case-494>
+</td><td id=case-494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]\
 [Создание киносцены с помощью двух моделей][g] [@YaseenK7212](c/494.md)
@@ -6100,11 +6288,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]\
 [Монтаж клипа][g] [@lukmanfebrianto](c/839.md)
-</td><td id=case-837>
+</td></tr><tr><td id=case-837>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]\
 [Фантастические существа][g] [@blackright0](c/837.md)
-</td></tr><tr><td id=case-833>
+</td><td id=case-833>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]\
 [Концепт RoboHome][g] [@DustinRing](c/833.md)
@@ -6112,11 +6300,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]\
 [Танцевальные позы][g] [@khangnguyen_ai](c/830.md)
-</td><td id=case-821>
+</td></tr><tr><td id=case-821>
 
 [<img src=assets/nb3/821.jpg width=276>\
 Три референса][g] [@HosseinBit88](c/821.md)
-</td></tr><tr><td id=case-806>
+</td><td id=case-806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]\
 [Свадебная раскадровка][g] [@nesaivideo](c/806.md)
@@ -6124,11 +6312,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]\
 [Анимация кадра GPT][g] [@1banana2546](c/802.md)
-</td><td id=case-796>
+</td></tr><tr><td id=case-796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]\
 [Восьмирукий бариста][g] [@VincentShipsIt](c/796.md)
-</td></tr><tr><td id=case-791>
+</td><td id=case-791>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]\
 [Танцевальный цикл][g] [@sep_is_heim](c/791.md)
@@ -6136,11 +6324,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]\
 [Физика движения][g] [@ouyzme](c/772.md)
-</td><td id=case-759>
+</td></tr><tr><td id=case-759>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]\
 [Оживший Дотонбори][g] [@HarutaGenAI](c/759.md)
-</td></tr><tr><td id=case-751>
+</td><td id=case-751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]\
 [Дракон из черепицы][g] [@blackbear_room](c/751.md)
@@ -6148,11 +6336,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]\
 [Редактируемый цвет][g] [@gcduncombe](c/749.md)
-</td><td id=case-688>
+</td></tr><tr><td id=case-688>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]\
 [Добавить прозрачного дракона в сцену Unreal][g] [@limingyanglove](c/688.md)
-</td></tr><tr><td id=case-625>
+</td><td id=case-625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]\
 [Три GIF][g] [@Jiro_Dev](c/625.md)
@@ -6160,11 +6348,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]\
 [Декорации манги][g] [@G8k9jrh5T580304](c/597.md)
-</td><td id=case-594>
+</td></tr><tr><td id=case-594>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]\
 [Сделать пять фонов для короткой анимации][g] [@cryptoninjanime](c/594.md)
-</td></tr><tr><td id=case-593>
+</td><td id=case-593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]\
 [Сделать мультфильм в одном SVG][g] [@Toshi_nyaruo_AI](c/593.md)
@@ -6172,11 +6360,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]\
 [Переполох с тортом][g] [@oggii_0](c/493.md)
-</td><td id=case-492>
+</td></tr><tr><td id=case-492>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]\
 [Дуэт в GIF][g] [@Luna11054](c/492.md)
-</td></tr><tr><td id=case-487>
+</td><td id=case-487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]\
 [Сочетание сгенерированных изображений с Neon][g] [@eliza_huang](c/487.md)
@@ -6184,11 +6372,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]\
 [Воин и его кошмар][g] [@oggii_0](c/475.md)
-</td><td id=case-469>
+</td></tr><tr><td id=case-469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]\
 [Создание фантастической сцены в CapCut][g] [@sophiaparkerr\_](c/469.md)
-</td></tr><tr><td id=case-438>
+</td><td id=case-438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]\
 [Быстрый эксперимент с анимацией танца][g] [@kodama_aiojisan](c/438.md)
@@ -6196,11 +6384,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]\
 [Сборка из частей][g] [@keitowebai](c/430.md)
-</td><td id=case-423>
+</td></tr><tr><td id=case-423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]\
 [Анимация отдельного слоя и сборка кадра][g] [@nakazakifam](c/423.md)
-</td></tr><tr><td id=case-398>
+</td><td id=case-398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]\
 [Покадровое создание аниме-боя][g] [@akartit](c/398.md)
@@ -6208,11 +6396,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]\
 [Клип из слоёв со звуком][g] [@korodesign](c/394.md)
-</td><td id=case-362>
+</td></tr><tr><td id=case-362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]\
 [Движения кошки в анимированном GIF][g] [@megyo9](c/362.md)
-</td></tr><tr><td id=case-359>
+</td><td id=case-359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]\
 [Анимация иллюстрации наездницы в GIF][g] [@rodeojet](c/359.md)
@@ -6220,11 +6408,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]\
 [Банановый ролик на Майами-Бич][g] [@bykyleford](c/353.md)
-</td><td id=case-335>
+</td></tr><tr><td id=case-335>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]\
 [Замена только рта в рисованной анимации][g] [@hii_studio_jp](c/335.md)
-</td></tr><tr><td id=case-321>
+</td><td id=case-321>
 
 [<img src=assets/nb3/321.jpg width=276>\
 Новый ракурс из одного кадра][g] [@HBCoop\_](usecases/321.md)
@@ -6232,11 +6420,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]\
 [Кадр в HappyWan][g] [@KscYusuf](usecases/275.md)
-</td><td id=case-272>
+</td></tr><tr><td id=case-272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]\
 [Семь планов][g] [@QloveDudu](usecases/272.md)
-</td></tr><tr><td id=case-259>
+</td><td id=case-259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]\
 [Аниме из слоёв][g] [@a1254766624](usecases/259.md)
@@ -6244,15 +6432,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]\
 [Листы референсов персонажей для экшен-сцен][g] [@Saccc_c](usecases/221.md)
-</td><td id=case-120>
+</td></tr><tr><td id=case-120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]\
 [Постановка новогодней фотосессии в Figma Weave][g] [@gizakdag](usecases/120.md)
-</td></tr><tr><td id=case-118>
+</td><td id=case-118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]\
 [Проверка GIF][g] [@nayuengin](usecases/118.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -6260,71 +6448,79 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Инфографика
 
 <table><tbody valign=top>
-<tr><td id=case-2142 width=33%>
+<tr><td id=case-2331 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/743f395a0e.jpg width=276>\
+Диаграмма происхождения][g] [@lloydhightower](usecases/nb3-2331.md)
+</td><td id=case-2337 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24886b3b75.jpg width=276>\
+Инфографика][g] [@akuls13y](usecases/nb3-2337.md)
+</td><td id=case-2142 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/de936b0a5b.jpg width=276>\
 Научные схемы · 4×][g] [@Yueooliang](usecases/nb3-2142.md)
-</td><td id=case-2143 width=33%>
+</td></tr><tr><td id=case-2143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cedf5b23.jpg width=276>\
 Иллюстрация · 4×4][g] [@htoo-eain-lwin](usecases/nb3-2143.md)
-</td><td id=case-2212 width=33%>
+</td><td id=case-2212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42833723db.jpg width=276>\
 Научные схемы · Watchdog][g] [@negi](usecases/nb3-2212.md)
-</td></tr><tr><td id=case-1940>
+</td><td id=case-1940>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b242ef0ea1.jpg width=276>\
 Сравнение изображений · bloodflow][g] [@wojteksacewicz](c/1940.md)
-</td><td id=case-1962>
+</td></tr><tr><td id=case-1962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/150607ebf1.gif width=276>][g]\
 [Научные схемы · research-visuals][g] [@\_philschmid](c/1962.md)
 </td><td id=case-1963>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90fb2b20fb.jpg width=276>\
+[<img src=assets/nb3/1963.jpg width=276>\
 Научные схемы][g] [@8a2m](c/1963.md)
-</td></tr><tr><td id=case-1855>
+</td><td id=case-1855>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg width=276>\
 Четыре сцены из истории][g] [@Gdgtify](c/1855.md)
-</td><td id=case-1856>
+</td></tr><tr><td id=case-1856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0bcb704da.jpg width=276>\
 Научные схемы][g] [@Gdgtify](c/1856.md)
 </td><td id=case-1694>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e699044da.jpg width=276>\
+[<img src=assets/nb3/1694.jpg width=276>\
 Серый макет слайда из четырёх шагов][g] [@yumi966](c/1694.md)
-</td></tr><tr><td id=case-1584>
+</td><td id=case-1584>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]\
 [Как взвешивают скот][g] [@lucasscognamiglio9](c/1584.md)
-</td><td id=case-1608>
+</td></tr><tr><td id=case-1608>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b74f043e45.jpg width=276>\
+[<img src=assets/nb3/1608.jpg width=276>\
 Схема дообучения][g] [@Suba_X1](c/1608.md)
 </td><td id=case-1447>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5d0c3febba.jpg width=276>\
+[<img src=assets/nb3/1447.jpg width=276>\
 Схемы теста][g] [@amphibians-o](c/1447.md)
-</td></tr><tr><td id=case-1476>
+</td><td id=case-1476>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac19eb8efd.jpg width=276>\
+[<img src=assets/nb3/1476.jpg width=276>\
 Карты для учёбы][g] [@Nivesh_724](c/1476.md)
-</td><td id=case-1548>
+</td></tr><tr><td id=case-1548>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2313cd85d9.jpg width=276>\
+[<img src=assets/nb3/1548.jpg width=276>\
 Четыре механизма][g] [@Gdgtify](c/1548.md)
 </td><td id=case-1334>
 
 [<img src=assets/nb3/1334.jpg width=276>\
 Интерфейс, API и хранилище][g] [@Yurii201811](c/1334.md)
-</td></tr><tr><td id=case-1408>
+</td><td id=case-1408>
 
 [<img src=assets/nb3/1408.jpg width=276>\
 Схема гипотезы Била][g] [@Lacoude](c/1408.md)
-</td><td id=case-1260>
+</td></tr><tr><td id=case-1260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]\
 [Иллюстрации к задачам][g] [@why42socratica](c/1260.md)
@@ -6332,11 +6528,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1261.jpg width=276>\
 Введение в Go и Rust][g] [@neko3cs](c/1261.md)
-</td></tr><tr><td id=case-1148>
+</td><td id=case-1148>
 
 [<img src=assets/nb3/1148.jpg width=276>\
 Ошибочное выделение столбца][g] [@natsuken1](c/1148.md)
-</td><td id=case-924>
+</td></tr><tr><td id=case-924>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>\
 Четыре схемы][g] [@shota7180](c/924.md)
@@ -6344,11 +6540,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/925.jpg width=276>\
 Привычки со смартфоном][g] [@hainare_eng](c/925.md)
-</td></tr><tr><td id=case-926>
+</td><td id=case-926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]\
 [Карта с озвучкой][g] [@KALAgm3](c/926.md)
-</td><td id=case-927>
+</td></tr><tr><td id=case-927>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]\
 [Родословная][g] [@KALAgm3](c/927.md)
@@ -6356,11 +6552,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]\
 [Дневник похода][g] [@nickfromlater](c/380.md)
-</td></tr><tr><td id=case-363>
+</td><td id=case-363>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]\
 [Викторина на основе научной схемы][g] [@nokkun_teacher](c/363.md)
-</td><td id=case-602>
+</td></tr><tr><td id=case-602>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]\
 [Оживить разнесённую схему с Python][g] [@randy_epiccat](c/602.md)
@@ -6368,11 +6564,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/840.jpg width=276>\
 Карточки шести видов][g] [@DeepBlueX0](c/840.md)
-</td></tr><tr><td id=case-809>
+</td><td id=case-809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]\
 [Детали доспехов][g] [@KALAgm3](c/809.md)
-</td><td id=case-807>
+</td></tr><tr><td id=case-807>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>\
 Японская инфографика][g] [@tetumemo](c/807.md)
@@ -6380,11 +6576,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>\
 Блюдо в четырёх кадрах][g] [@Gdgtify](c/731.md)
-</td></tr><tr><td id=case-659>
+</td><td id=case-659>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>\
 Промпты инфографики][g] [@Gdgtify](c/659.md)
-</td><td id=case-634>
+</td></tr><tr><td id=case-634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]\
 [Разрез замка][g] [@KALAgm3](c/634.md)
@@ -6392,11 +6588,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/419.jpg width=276>\
 Разнесённая схема с японскими подписями][g] [@billyfscd](c/419.md)
-</td></tr><tr><td id=case-411>
+</td><td id=case-411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>\
 Образ фразы][g] [@educate_ko](c/411.md)
-</td><td id=case-309>
+</td></tr><tr><td id=case-309>
 
 [<img src=assets/nb3/309.jpg width=276>\
 Модель рисует инфографику о себе][g] [@damiande](usecases/309.md)
@@ -6404,15 +6600,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>\
 Визуальная сводка по публикации о запуске][g] [@fofrAI](usecases/136.md)
-</td></tr><tr><td id=case-121>
+</td><td id=case-121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>\
 Плотный набор текста в поясняющей графике][g] [@Majin_AppSheet](usecases/121.md)
-</td><td id=case-64>
+</td></tr><tr><td id=case-64>
 
 [<img src=assets/nb3/64.jpg width=276>\
 Проверка точечной правки на диаграмме][g] [@AdamHoltererer](usecases/64.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -6420,71 +6616,79 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Архитектура и интерьеры
 
 <table><tbody valign=top>
-<tr><td id=case-2141 width=33%>
+<tr><td id=case-2296 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6dc67e736.jpg width=276>\
+Бумажные здания][g] [@miyako](usecases/nb3-2296.md)
+</td><td id=case-2308 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8770ac3959.jpg width=276>\
+Архитектурный эскиз][g] [@technoauth](usecases/nb3-2308.md)
+</td><td id=case-2141 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e552dc728.jpg width=276>\
 Дизайн интерьера · Roomcove][g] [@SmartPlugins](usecases/nb3-2141.md)
-</td><td id=case-2238 width=33%>
+</td></tr><tr><td id=case-2238>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c096858e1.jpg width=276>\
 Трамвай на фоне · 京都][g] [@uirusutan_kr](usecases/nb3-2238.md)
-</td><td id=case-2250 width=33%>
+</td><td id=case-2250>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c37de8f3.gif width=276>][g]\
 [Смена освещения · ☀][g] [@Xiemaimai610](usecases/nb3-2250.md)
-</td></tr><tr><td id=case-2046>
+</td><td id=case-2046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif width=276>][g]\
 [Архитектурный эскиз · Blender][g] [@Aykutuces](c/2046.md)
-</td><td id=case-2047>
+</td></tr><tr><td id=case-2047>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
 Архитектурный эскиз · 4:5][g] [@necrophosalpha](c/2047.md)
 </td><td id=case-1936>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb37c21f0.jpg width=276>\
+[<img src=assets/nb3/1936.jpg width=276>\
 Архитектурный эскиз · SpyBox][g] [@welcometothenextlevel](c/1936.md)
-</td></tr><tr><td id=case-1937>
+</td><td id=case-1937>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c22ccda694.gif width=276>][g]\
 [Архитектурный эскиз · Grasshopper][g] [@shion_takk](c/1937.md)
-</td><td id=case-1801>
+</td></tr><tr><td id=case-1801>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3be0a719e5.jpg width=276>\
+[<img src=assets/nb3/1801.jpg width=276>\
 Бумажная модель][g] [@sirayuki_mei](c/1801.md)
 </td><td id=case-1802>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d72ce8e863.jpg width=276>\
+[<img src=assets/nb3/1802.jpg width=276>\
 Архитектурный эскиз][g] [@Ganjuwuyun03](c/1802.md)
-</td></tr><tr><td id=case-1803>
+</td><td id=case-1803>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83db652922.jpg width=276>\
+[<img src=assets/nb3/1803.jpg width=276>\
 Архитектурный эскиз · Jeeimy Pierre][g] [@RojasPierre](c/1803.md)
-</td><td id=case-1804>
+</td></tr><tr><td id=case-1804>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f54f9ece02.gif width=276>][g]\
 [Архитектурный эскиз · Chęciny][g] [@AdrianGozdera1](c/1804.md)
 </td><td id=case-1844>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7bc8503f0.jpg width=276>\
+[<img src=assets/nb3/1844.jpg width=276>\
 Миниатюры зданий][g] [@egeberkina](c/1844.md)
-</td></tr><tr><td id=case-1689>
+</td><td id=case-1689>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/469e544f33.jpg width=276>\
+[<img src=assets/nb3/1689.jpg width=276>\
 Предпросмотр мебели в комнате][g] [@akash-k-cs](c/1689.md)
-</td><td id=case-1594>
+</td></tr><tr><td id=case-1594>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f2607851.jpg width=276>\
+[<img src=assets/nb3/1594.jpg width=276>\
 Дубовая отделка лестницы][g] [@yuzheng132323](c/1594.md)
 </td><td id=case-1631>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]\
 [Повседневная архитектура][g] [@RickDT](c/1631.md)
-</td></tr><tr><td id=case-1481>
+</td><td id=case-1481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>\
 Дома-гаджеты][g] [@Gdgtify](c/1481.md)
-</td><td id=case-1531>
+</td></tr><tr><td id=case-1531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>\
 Макет игры][g] [@nobtan_x25](c/1531.md)
@@ -6492,11 +6696,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>\
 Макет башни][g] [@nobtan_x25](c/1532.md)
-</td></tr><tr><td id=case-1248>
+</td><td id=case-1248>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]\
 [Мебель на плане][g] [@FeFreitasIA](c/1248.md)
-</td><td id=case-1274>
+</td></tr><tr><td id=case-1274>
 
 [<img src=assets/nb3/1274.jpg width=276>\
 Из карты в изометрию][g] [@laobaishare](c/1274.md)
@@ -6504,11 +6708,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>\
 Древний Комплутум][g] [@ozelopez](c/1192.md)
-</td></tr><tr><td id=case-69>
+</td><td id=case-69>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]\
 [Перенос лампы][g] [@alexmichael](usecases/69.md)
-</td><td id=case-481>
+</td></tr><tr><td id=case-481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]\
 [Объект без фона][g] [@ai_for_success](c/481.md)
@@ -6516,11 +6720,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]\
 [Резная панель][g] [@KanaWorks_AI](c/777.md)
-</td></tr><tr><td id=case-775>
+</td><td id=case-775>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]\
 [Интерьеры в Flow][g] [@mezdez](c/775.md)
-</td><td id=case-758>
+</td></tr><tr><td id=case-758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]\
 [Примерка мебели][g] [@mascotfurniture](c/758.md)
@@ -6528,11 +6732,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]\
 [Сменить сезон, сохранив положение домика][g] [@Mrzxy91](c/671.md)
-</td></tr><tr><td id=case-412>
+</td><td id=case-412>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]\
 [Гостиная по слоям][g] [@statztl](c/412.md)
-</td><td id=case-401>
+</td></tr><tr><td id=case-401>
 
 [<img src=assets/nb3/401.jpg width=276>\
 Одно парижское кафе при разной погоде][g] [@MachgenAI](c/401.md)
@@ -6540,11 +6744,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/365.jpg width=276>\
 Памятник на этапе стройки][g] [@Preda2005](c/365.md)
-</td></tr><tr><td id=case-364>
+</td><td id=case-364>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>\
 Изображение башни Авала по ссылке на карту][g] [@GoranMitic](c/364.md)
-</td><td id=case-337>
+</td></tr><tr><td id=case-337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]\
 [Домик в разных сезонах и ракурсах][g] [@PolulinaP](c/337.md)
@@ -6552,15 +6756,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]\
 [Пять правок на фотографии фасада в Анкаре][g] [@Frknsrdrgl](usecases/251.md)
-</td></tr><tr><td id=case-214>
+</td><td id=case-214>
 
 [<img src=assets/nb3/214.jpg width=276>\
 Визуализация плитки по плану ванной][g] [@naroh](usecases/214.md)
-</td><td id=case-128>
+</td></tr><tr><td id=case-128>
 
 [<img src=assets/nb3/128.jpg width=276>\
 Дизайн вымышленной штаб-квартиры в Токио][g] [@AnikaCodes](usecases/128.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -6568,15 +6772,27 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 ### 💬 Комиксы
 
 <table><tbody valign=top>
-<tr><td id=case-2227 width=33%>
+<tr><td id=case-2309 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a431dc58.jpg width=276>\
+Четыре кадра][g] [@jey_jey_Japa](usecases/nb3-2309.md)
+</td><td id=case-2339 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3dcd1e7cf.jpg width=276>\
+Две реакции][g] [@NovelRead3](usecases/nb3-2339.md)
+</td><td id=case-2340 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eb9e5f105.jpg width=276>\
+Комикс о легенде][g] [@Ryubi_3594](usecases/nb3-2340.md)
+</td></tr><tr><td id=case-2227>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717b149231.jpg width=276>\
 Кадры комикса · 🏰][g] [@shimaji98521086](usecases/nb3-2227.md)
-</td><td id=case-2229 width=33%>
+</td><td id=case-2229>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b7ae5ce62c.jpg width=276>\
 Четыре кадра · 📓][g] [@haru_ai_numa](usecases/nb3-2229.md)
-</td><td id=case-2236 width=33%>
+</td><td id=case-2236>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15df99bea.jpg width=276>\
 Четыре кадра · 🎨][g] [@nyanpuku_story](usecases/nb3-2236.md)
@@ -6594,7 +6810,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 [Кадры комикса · Omni 1.2][g] [@freeman1266](c/1956.md)
 </td></tr><tr><td id=case-1957>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632c2bf534.jpg width=276>\
+[<img src=assets/nb3/1957.jpg width=276>\
 Кадры комикса][g] [@miss_maid_san](c/1957.md)
 </td><td id=case-1834>
 
@@ -6602,7 +6818,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 Кадры комикса][g] [@sotrud_nik](c/1834.md)
 </td><td id=case-1835>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2685056906.jpg width=276>\
+[<img src=assets/nb3/1835.jpg width=276>\
 Кадры комикса · Cake][g] [@tokiwaism](c/1835.md)
 </td></tr><tr><td id=case-1836>
 
@@ -6610,15 +6826,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 [Четыре кадра · Curry][g] [@minudalien](c/1836.md)
 </td><td id=case-1837>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8bee9368f.jpg width=276>\
+[<img src=assets/nb3/1837.jpg width=276>\
 Четыре кадра · Billiards][g] [@tamanisshi](c/1837.md)
 </td><td id=case-1741>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15634fdf38.jpg width=276>\
+[<img src=assets/nb3/1741.jpg width=276>\
 Зонт в бильярдной][g] [@tamanisshi](c/1741.md)
 </td></tr><tr><td id=case-1742>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a0846de60.jpg width=276>\
+[<img src=assets/nb3/1742.jpg width=276>\
 От главы романа к вертикальному комиксу][g] [@nnnarendra](c/1742.md)
 </td><td id=case-1603>
 
@@ -6879,16 +7095,20 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 ### 🛠️ Возможности
 
-[Восприятие изображений](#perception) (90) · [Разбивка на слои](#layers) (59)
+[Восприятие изображений](#perception) (91) · [Разбивка на слои](#layers) (59)
 
-[Редактируемый SVG](#svg) (17) · [Локальные и поэтапные правки](#editing) (100)
+[Редактируемый SVG](#svg) (17) · [Локальные и поэтапные правки](#editing) (105)
 
 <a id="perception"></a>
 
 #### Восприятие изображений
 
 <table><tbody valign=top>
-<tr><td id=case-2215 width=33%>
+<tr><td id=case-2279 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e061f82f1.jpg width=276>\
+Ошибки в тексте][g] [@aronhouyu](usecases/nb3-2279.md)
+</td><td id=case-2215 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2092a586c2.gif width=276>][g]\
 [Сравнение изображений · 5×][g] [@rickorphen](usecases/nb3-2215.md)
@@ -6896,11 +7116,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2764bf8a.jpg width=276>\
 Сравнение изображений · PNG][g] [@NextTrendAR](c/2100.md)
-</td><td id=case-1964 width=33%>
+</td></tr><tr><td id=case-1964>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a673131a7.gif width=276>][g]\
 [Маски правки · 112][g] [@LearnOpenCV](c/1964.md)
-</td></tr><tr><td id=case-1993>
+</td><td id=case-1993>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bcdedec93.jpg width=276>\
 Сравнение изображений · Titanic][g] [@ad_fortes](c/1993.md)
@@ -6908,11 +7128,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5f673d181.gif width=276>][g]\
 [Соотношение размеров · 14][g] [@koh_terai](c/1782.md)
-</td><td id=case-1788>
+</td></tr><tr><td id=case-1788>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569266cd1a.jpg width=276>\
 Соотношение размеров][g] [@00_hasu_00](c/1788.md)
-</td></tr><tr><td id=case-1526>
+</td><td id=case-1526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>\
 Семь лиц][g] [@Poyom_f](c/1526.md)
@@ -6920,11 +7140,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]\
 [Нормали стекла][g] [@vgabeur](c/1371.md)
-</td><td id=case-1372>
+</td></tr><tr><td id=case-1372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]\
 [Человек или сумка?][g] [@LearnOpenCV](c/1372.md)
-</td></tr><tr><td id=case-1257>
+</td><td id=case-1257>
 
 [<img src=assets/nb3/1257.jpg width=276>\
 По стеклянному потолку][g] [@nobtan_x25](c/1257.md)
@@ -6932,11 +7152,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]\
 [К Элизе на проводах][g] [@gcduncombe](c/1258.md)
-</td><td id=case-1259>
+</td></tr><tr><td id=case-1259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]\
 [Вывески на урду][g] [@mat_een](c/1259.md)
-</td></tr><tr><td id=case-1264>
+</td><td id=case-1264>
 
 [<img src=assets/nb3/1264.jpg width=276>\
 Повторная оценка масок][g] [@nagabu](c/1264.md)
@@ -6944,11 +7164,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]\
 [Пять тестов масок][g] [@LearnOpenCV](c/1132.md)
-</td><td id=case-1136>
+</td></tr><tr><td id=case-1136>
 
 [<img src=assets/nb3/1136.jpg width=276>\
 Новый ракурс][g] [@ippanorc](c/1136.md)
-</td></tr><tr><td id=case-1201>
+</td><td id=case-1201>
 
 [<img src=assets/nb3/1201.jpg width=276>\
 Маски оползней][g] [@CristinaMarsh](c/1201.md)
@@ -6956,11 +7176,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1020.jpg width=276>\
 Разделение звука][g] [@Pulsar_K_AI](c/1020.md)
-</td><td id=case-1021>
+</td></tr><tr><td id=case-1021>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]\
 [Рисунок звука][g] [@realtornikeo](c/1021.md)
-</td></tr><tr><td id=case-1031>
+</td><td id=case-1031>
 
 [<img src=assets/nb3/1031.jpg width=276>\
 Вид сквозь стекло][g] [@nobtan_x25](c/1031.md)
@@ -6968,11 +7188,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>\
 Париж по координатам][g] [@asd03521822](c/943.md)
-</td><td id=case-944>
+</td></tr><tr><td id=case-944>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>\
 Чанъань по координатам][g] [@Kkvsb6](c/944.md)
-</td></tr><tr><td id=case-945>
+</td><td id=case-945>
 
 [<img src=assets/nb3/945.jpg width=276>\
 Салвадор в 1926 году][g] [@everaldoSRN](c/945.md)
@@ -6980,11 +7200,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>\
 Лишний иероглиф][g] [@Romsord](c/946.md)
-</td><td id=case-418>
+</td></tr><tr><td id=case-418>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]\
 [Параллакс в видео][g] [@maobao_ai](c/418.md)
-</td></tr><tr><td id=case-460>
+</td><td id=case-460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]\
 [Фонари под дождём][g] [@KanaWorks_AI](c/460.md)
@@ -6992,11 +7212,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]\
 [Сцена в Open Scenes][g] [@egeozin](c/480.md)
-</td><td id=case-815>
+</td></tr><tr><td id=case-815>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]\
 [Из спектра в WAV][g] [@ChiuChildren](c/815.md)
-</td></tr><tr><td id=case-786>
+</td><td id=case-786>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]\
 [Звук из изображения][g] [@gojiteji](c/786.md)
@@ -7004,11 +7224,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>\
 Место и дата][g] [@xerias_x](c/748.md)
-</td><td id=case-747>
+</td></tr><tr><td id=case-747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]\
 [Декодирование масок][g] [@skalskip92](c/747.md)
-</td></tr><tr><td id=case-733>
+</td><td id=case-733>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>\
 Сцена 626 года][g] [@jimzhang7](c/733.md)
@@ -7016,11 +7236,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]\
 [Вырезание по клику][g] [@BowieHole](c/730.md)
-</td><td id=case-728>
+</td></tr><tr><td id=case-728>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]\
 [Банка и крышка][g] [@vgabeur](c/728.md)
-</td></tr><tr><td id=case-704>
+</td><td id=case-704>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]\
 [Глубина и нормали][g] [@LidaMidorin](c/704.md)
@@ -7028,11 +7248,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]\
 [Управление светом][g] [@AurelienSacaze](c/675.md)
-</td><td id=case-674>
+</td></tr><tr><td id=case-674>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]\
 [Переосветить иллюстрацию из пяти слоёв][g] [@Tojimarumarun](c/674.md)
-</td></tr><tr><td id=case-661>
+</td><td id=case-661>
 
 [<img src=assets/nb3/661.jpg width=276>\
 Проверить карты глубины и нормалей для VFX][g] [@studio_veco](c/661.md)
@@ -7040,11 +7260,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]\
 [Сцена по картам][g] [@VizardAgent](c/655.md)
-</td><td id=case-632>
+</td></tr><tr><td id=case-632>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]\
 [Шесть огней][g] [@kisenhz98](c/632.md)
-</td></tr><tr><td id=case-631>
+</td><td id=case-631>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]\
 [Переосветить мастерскую старинных часов][g] [@maro_ai_note](c/631.md)
@@ -7052,11 +7272,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]\
 [Свет по картам][g] [@kcno2](c/588.md)
-</td><td id=case-587>
+</td></tr><tr><td id=case-587>
 
 [<img src=assets/nb3/587.jpg width=276>\
 Получить совмещённые маски и карту глубины][g] [@slavoartist](c/587.md)
-</td></tr><tr><td id=case-586>
+</td><td id=case-586>
 
 [<img src=assets/nb3/586.jpg width=276>\
 Свитшот по точкам][g] [@skalskip92](c/586.md)
@@ -7064,11 +7284,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]\
 [Маски Roboflow][g] [@skalskip92](c/585.md)
-</td><td id=case-584>
+</td></tr><tr><td id=case-584>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>\
 Четыре теста глубины][g] [@atasrb](c/584.md)
-</td></tr><tr><td id=case-583>
+</td><td id=case-583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]\
 [Убрать тон 3,4 кГц через изображение STFT][g] [@Pulsar_K_AI](c/583.md)
@@ -7076,11 +7296,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]\
 [Слои стекла][g] [@cobley_ben](c/479.md)
-</td><td id=case-459>
+</td></tr><tr><td id=case-459>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]\
 [Акихабара 13 лет назад][g] [@guanyuhan426](c/459.md)
-</td></tr><tr><td id=case-454>
+</td><td id=case-454>
 
 [<img src=assets/nb3/454.jpg width=276>\
 Проверка примера практической сегментации][g] [@from_host](c/454.md)
@@ -7088,11 +7308,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]\
 [Совмещение материалов][g] [@aertascom](c/441.md)
-</td><td id=case-427>
+</td></tr><tr><td id=case-427>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]\
 [Средневековый рельеф][g] [@MueangChiangMai](c/427.md)
-</td></tr><tr><td id=case-385>
+</td><td id=case-385>
 
 [<img src=assets/nb3/385.jpg width=276>\
 Четыре прохода рендера в PixVerse Canvas][g] [@tea_story_hoshi](c/385.md)
@@ -7100,11 +7320,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]\
 [Фонари за курсором][g] [@nameleesAi](c/378.md)
-</td><td id=case-375>
+</td></tr><tr><td id=case-375>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]\
 [Применение карт нормалей и глубины в демо][g] [@snejink](c/375.md)
-</td></tr><tr><td id=case-374>
+</td><td id=case-374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]\
 [Голоса зверей][g] [@quasa0](c/374.md)
@@ -7112,11 +7332,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]\
 [Сложные маски][g] [@skalskip92](c/361.md)
-</td><td id=case-360>
+</td></tr><tr><td id=case-360>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]\
 [Симуляция сиропа на сгенерированной вафле][g] [@gcduncombe](c/360.md)
-</td></tr><tr><td id=case-358>
+</td><td id=case-358>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]\
 [Снег, оседающий внутри фотографии][g] [@harslan_ai](c/358.md)
@@ -7124,11 +7344,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]\
 [Четыре теста зрения][g] [@gota_bara](c/351.md)
-</td><td id=case-327>
+</td></tr><tr><td id=case-327>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]\
 [3D по картам][g] [@OhChadol](c/327.md)
-</td></tr><tr><td id=case-324>
+</td><td id=case-324>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]\
 [Объём по карте глубины][g] [@AmirMushich](c/324.md)
@@ -7136,11 +7356,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>\
 Рельеф по фото][g] [@NawafAi\_](usecases/323.md)
-</td><td id=case-311>
+</td></tr><tr><td id=case-311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]\
 [Дождь в Киото][g] [@neviannn](usecases/311.md)
-</td></tr><tr><td id=case-299>
+</td><td id=case-299>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]\
 [Свет в призрачном зале][g] [@manigupta630](usecases/299.md)
@@ -7148,11 +7368,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]\
 [Фокус на балконе][g] [@BrianCChao](usecases/297.md)
-</td><td id=case-268>
+</td></tr><tr><td id=case-268>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]\
 [Карты эффектов][g] [@acroqube](usecases/268.md)
-</td></tr><tr><td id=case-252>
+</td><td id=case-252>
 
 [<img src=assets/nb3/252.jpg width=276>\
 Пять инструментов][g] [@dao_npc](usecases/252.md)
@@ -7160,11 +7380,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>\
 Свет в кабине][g] [@ALSK_ai](c/250.md)
-</td><td id=case-237>
+</td></tr><tr><td id=case-237>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>\
 Сегментация, глубина и нормали по промпту][g] [@GoogleAIStudio](usecases/237.md)
-</td></tr><tr><td id=case-220>
+</td><td id=case-220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]\
 [Вода в гостиной][g] [@anthod0](usecases/220.md)
@@ -7172,11 +7392,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/198.jpg width=276>\
 Урок зрения от DeepMind][g] [@fofrAI](usecases/198.md)
-</td><td id=case-197>
+</td></tr><tr><td id=case-197>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]\
 [Анализ снимка][g] [@songyoupeng](usecases/197.md)
-</td></tr><tr><td id=case-196>
+</td><td id=case-196>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]\
 [Карты глубины Сибуи][g] [@koltregaskes](usecases/196.md)
@@ -7184,11 +7404,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]\
 [Пиксели и нормали][g] [@0x0funky](usecases/192.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [Сцена 2,5D][g] [@yixiang6688](usecases/178.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [Свет на арке Вашингтон-сквер][g] [@koraykv](usecases/177.md)
@@ -7196,11 +7416,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/140.jpg width=276>\
 Тест масок][g] [@skalskip92](usecases/140.md)
-</td><td id=case-127>
+</td></tr><tr><td id=case-127>
 
 [<img src=assets/nb3/127.jpg width=276>\
 Создание разных оптических иллюзий][g] [@dingchilling](usecases/127.md)
-</td></tr><tr><td id=case-117>
+</td><td id=case-117>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]\
 [Из метрической карты глубины в облако точек][g] [@vgabeur](usecases/117.md)
@@ -7208,11 +7428,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [Рабочие процессы Nano Banana 3 в ComfyUI][g] [@ComfyUI](usecases/114.md)
-</td><td id=case-103>
+</td></tr><tr><td id=case-103>
 
 [<img src=assets/nb3/103.jpg width=276>\
 Нормали по фото][g] [@WrongNebula](usecases/103.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [Смена света по картам][g] [@sunset_evm](usecases/101.md)
@@ -7220,11 +7440,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]\
 [Карты глубины, нормалей и глянца][g] [@NathanielRedmon](usecases/100.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [Двенадцать интерактивных веб-сцен][g] [@boringmarketer](usecases/97.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [Свет в браузере][g] [@xikhar](usecases/87.md)
@@ -7232,11 +7452,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [От правки к экспорту][g] [@crlaze](usecases/82.md)
-</td><td id=case-75>
+</td></tr><tr><td id=case-75>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>\
 Бинарное аниме][g] [@GianMattya](usecases/75.md)
-</td></tr><tr><td id=case-62>
+</td><td id=case-62>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]\
 [Правка звука][g] [@rikard_io](usecases/62.md)
@@ -7244,11 +7464,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>\
 Пейзаж по инвертированной карте глубины][g] [@fofrAI](c/7.md)
-</td><td id=case-3>
+</td></tr><tr><td id=case-3>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>\
 Выделение позы, глубины, одежды и фона][g] [@riddi0908](c/3.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -7294,15 +7514,15 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 [Смена формата с сохранением исходного видео][g] [@RazerberryLee](c/1693.md)
 </td></tr><tr><td id=case-1578>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>\
+[<img src=assets/nb3/1578.jpg width=276>\
 Извлечение и разделение][g] [@mimiyori_kobo](c/1578.md)
 </td><td id=case-1579>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>\
+[<img src=assets/nb3/1579.jpg width=276>\
 Цветовые маски BananaSeg][g] [@Hirabayashi_Lab](c/1579.md)
 </td><td id=case-1580>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>\
+[<img src=assets/nb3/1580.jpg width=276>\
 Редактируемые слои в Tauri][g] [@suifei](c/1580.md)
 </td></tr><tr><td id=case-1581>
 
@@ -7502,7 +7722,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 <table><tbody valign=top>
 <tr><td id=case-1961 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a4fa8e865.jpg width=276>\
+[<img src=assets/nb3/1961.jpg width=276>\
 Повторная правка · Illustrator][g] [@minnano_design](c/1961.md)
 </td><td id=case-1800 width=33%>
 
@@ -7514,7 +7734,7 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 [Схема в SVG][g] [@manishkumar_dev](c/1475.md)
 </td></tr><tr><td id=case-1538>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf8748ae09.jpg width=276>\
+[<img src=assets/nb3/1538.jpg width=276>\
 Имя в SVG][g] [@mydesignsio](c/1538.md)
 </td><td id=case-1255>
 
@@ -7576,23 +7796,43 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 #### Локальные и поэтапные правки
 
 <table><tbody valign=top>
-<tr><td id=case-2162 width=33%>
+<tr><td id=case-2282 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52578ed48c.gif width=276>][g]\
+[Разница пикселей][g] [@PanangMr](usecases/nb3-2282.md)
+</td><td id=case-2287 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/053a08bbe5.gif width=276>][g]\
+[Картинка в картинке][g] [@rickorphen](usecases/nb3-2287.md)
+</td><td id=case-2307 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/789c466a9e.jpg width=276>\
+Локальная правка][g] [@pglmhHi3rn21096](usecases/nb3-2307.md)
+</td></tr><tr><td id=case-2314>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/622a4ccd44.jpg width=276>\
+Смена костюмов][g] [@munou_ac](usecases/nb3-2314.md)
+</td><td id=case-2332>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99c3327ee2.jpg width=276>\
+Повторная правка][g] [@MatthewAxe](usecases/nb3-2332.md)
+</td><td id=case-2162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a52adc85a5.jpg width=276>\
 Образцы поз · 🥷][g] [@Watari_toppa](usecases/nb3-2162.md)
-</td><td id=case-2170 width=33%>
+</td></tr><tr><td id=case-2170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01b536aa4e.jpg width=276>\
 Маски правки · UEFN][g] [@ever_cloudy](usecases/nb3-2170.md)
-</td><td id=case-2171 width=33%>
+</td><td id=case-2171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6736354e92.gif width=276>][g]\
 [Кадр за кадром · Qwen][g] [@YuLin807](usecases/nb3-2171.md)
-</td></tr><tr><td id=case-2173>
+</td><td id=case-2173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72cc28b519.jpg width=276>\
 Миниатюры зданий · 3D][g] [@iamsoulAI](usecases/nb3-2173.md)
-</td><td id=case-2195>
+</td></tr><tr><td id=case-2195>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa3c560c34.jpg width=276>\
 Повторная правка · 🎧][g] [@xiping_ai](usecases/nb3-2195.md)
@@ -7600,11 +7840,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a1a8262d1.jpg width=276>\
 Фактура ткани · 🧶][g] [@zhuolinnn](usecases/nb3-2198.md)
-</td></tr><tr><td id=case-2203>
+</td><td id=case-2203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e8eda28e9.gif width=276>][g]\
 [Портрет · ✈][g] [@retentionsensei](usecases/nb3-2203.md)
-</td><td id=case-2207>
+</td></tr><tr><td id=case-2207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8d8612c51.jpg width=276>\
 Повторная правка · 🤖][g] [@b8SBM075GZ24633](usecases/nb3-2207.md)
@@ -7612,11 +7852,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8547eb980.gif width=276>][g]\
 [Маски правки · ⚡][g] [@Ilsimsung1](usecases/nb3-2210.md)
-</td></tr><tr><td id=case-2218>
+</td><td id=case-2218>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12363827ff.gif width=276>][g]\
 [Смена костюмов · 🎅][g] [@akiyoshisan](usecases/nb3-2218.md)
-</td><td id=case-2233>
+</td></tr><tr><td id=case-2233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa4e05199b.jpg width=276>\
 Смена костюмов · 🐒][g] [@iamthoufic](usecases/nb3-2233.md)
@@ -7624,11 +7864,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6099b556f8.jpg width=276>\
 Повторная правка · Aa][g] [@justinbrazeau](usecases/nb3-2235.md)
-</td></tr><tr><td id=case-2245>
+</td><td id=case-2245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8231803d84.gif width=276>][g]\
 [Маски правки · ☕][g] [@niravbond](usecases/nb3-2245.md)
-</td><td id=case-2254>
+</td></tr><tr><td id=case-2254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da9b223573.gif width=276>][g]\
 [Повторная правка · ☕][g] [@haru_ai_numa](usecases/nb3-2254.md)
@@ -7636,11 +7876,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f831369ef9.jpg width=276>\
 Портрет · 2×][g] [@0xdominus](usecases/nb3-2268.md)
-</td></tr><tr><td id=case-2096>
+</td><td id=case-2096>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5994f11ab4.jpg width=276>\
 Смена костюмов][g] [@elle_elle_e](c/2096.md)
-</td><td id=case-2097>
+</td></tr><tr><td id=case-2097>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569f2b2df4.jpg width=276>\
 Повторная правка · 🍜][g] [@android_nok](c/2097.md)
@@ -7648,11 +7888,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba52b00d9.jpg width=276>\
 Исправление рук][g] [@o_tamon](c/2098.md)
-</td></tr><tr><td id=case-2099>
+</td><td id=case-2099>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1ae7851b1.jpg width=276>\
 Повторная правка · 🐘][g] [@kosdakos](c/2099.md)
-</td><td id=case-1960>
+</td></tr><tr><td id=case-1960>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c16a85ce6.jpg width=276>\
 Повторная правка][g] [@palette_decolo](c/1960.md)
@@ -7660,11 +7900,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dd3e5142.jpg width=276>\
 Маски правки · fal][g] [@design_Eff_labo](c/1965.md)
-</td></tr><tr><td id=case-1967>
+</td><td id=case-1967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84c2e4f208.jpg width=276>\
 Повторная правка][g] [@haru_ai_numa](c/1967.md)
-</td><td id=case-1978>
+</td></tr><tr><td id=case-1978>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29cbe0b06.jpg width=276>\
 Повторная правка][g] [@hanaponodata](c/1978.md)
@@ -7672,11 +7912,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg width=276>\
 Кот в снежном шаре][g] [@wakariayai](c/1989.md)
-</td></tr><tr><td id=case-1997>
+</td><td id=case-1997>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7dd19d2b3.jpg width=276>\
 Образцы поз · Niji 8][g] [@cyberprix_x](c/1997.md)
-</td><td id=case-2006>
+</td></tr><tr><td id=case-2006>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6073b05001.jpg width=276>\
 Повторная правка · Gemini][g] [@krasiki78](c/2006.md)
@@ -7684,11 +7924,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86cad45c96.gif width=276>][g]\
 [Смена освещения · Slipstream Relay][g] [@MengTo](c/1761.md)
-</td></tr><tr><td id=case-1783>
+</td><td id=case-1783>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/109b9fa3df.gif width=276>][g]\
 [Повторная правка][g] [@koh_terai](c/1783.md)
-</td><td id=case-1784>
+</td></tr><tr><td id=case-1784>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f17c5321b0.jpg width=276>\
 Маски правки][g] [@shion_takk](c/1784.md)
@@ -7696,35 +7936,35 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7d46296.gif width=276>][g]\
 [Исправление рук · Kling][g] [@Thallo19070520](c/1785.md)
-</td></tr><tr><td id=case-1786>
+</td><td id=case-1786>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b5ec9eff.jpg width=276>\
+[<img src=assets/nb3/1786.jpg width=276>\
 Портрет · GNM][g] [@ErwanSoumhi](c/1786.md)
-</td><td id=case-1818>
+</td></tr><tr><td id=case-1818>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/314aae7db2.jpg width=276>\
+[<img src=assets/nb3/1818.jpg width=276>\
 Портрет · 9 × 16][g] [@adanvecindad](c/1818.md)
 </td><td id=case-1819>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6246333fe.jpg width=276>\
+[<img src=assets/nb3/1819.jpg width=276>\
 Текстуры поверхности · JSON][g] [@timedoctor_nft](c/1819.md)
-</td></tr><tr><td id=case-1730>
+</td><td id=case-1730>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135c5bea7b.jpg width=276>\
 Выражения лица и свет в одном портрете][g] [@nobtan_x25](c/1730.md)
-</td><td id=case-1731>
+</td></tr><tr><td id=case-1731>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ae36edb5e.jpg width=276>\
 Шесть попыток выровнять оборки манжет][g] [@ArcBlanc_Lab](c/1731.md)
 </td><td id=case-1700>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea05a606c1.jpg width=276>\
+[<img src=assets/nb3/1700.jpg width=276>\
 Семь локальных правок в одном кафе][g] [@yuuu_lazylife](c/1700.md)
-</td></tr><tr><td id=case-1701>
+</td><td id=case-1701>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4073d573a5.jpg width=276>\
+[<img src=assets/nb3/1701.jpg width=276>\
 Коррекция черт стилизованного портрета][g] [@xpg0970](c/1701.md)
-</td><td id=case-1582>
+</td></tr><tr><td id=case-1582>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]\
 [Текстура дерева под чашкой][g] [@tailwind_8](c/1582.md)
@@ -7732,11 +7972,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]\
 [Маска для последнего кадра][g] [@Fujimoto_hina](c/1597.md)
-</td></tr><tr><td id=case-1620>
+</td><td id=case-1620>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e94a877f5.jpg width=276>\
+[<img src=assets/nb3/1620.jpg width=276>\
 Аватар из двух фото][g] [@RoiAzari](c/1620.md)
-</td><td id=case-1635>
+</td></tr><tr><td id=case-1635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]\
 [Лицо и собака сохранены][g] [@Jackdicksonx](c/1635.md)
@@ -7744,23 +7984,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]\
 [Смена наряда до анимации][g] [@husky\_\_create](c/1640.md)
-</td></tr><tr><td id=case-1643>
+</td><td id=case-1643>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/116ca9fd89.jpg width=276>\
+[<img src=assets/nb3/1643.jpg width=276>\
 Замена лица в кадре][g] [@KsunnyWazowski](c/1643.md)
-</td><td id=case-1653>
+</td></tr><tr><td id=case-1653>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91685932bf.jpg width=276>\
+[<img src=assets/nb3/1653.jpg width=276>\
 От эскиза к пляжному фото][g] [@Felix_sgll](c/1653.md)
 </td><td id=case-1484>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b85116bf44.jpg width=276>\
+[<img src=assets/nb3/1484.jpg width=276>\
 Ретушь кухни][g] [@sattoga](c/1484.md)
-</td></tr><tr><td id=case-1485>
+</td><td id=case-1485>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]\
 [Текст превью][g] [@gucci0915](c/1485.md)
-</td><td id=case-1496>
+</td></tr><tr><td id=case-1496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]\
 [Фон за фигурой][g] [@vincedsb](c/1496.md)
@@ -7768,23 +8008,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]\
 [Наряды собаки][g] [@husky\_\_create](c/1498.md)
-</td></tr><tr><td id=case-1502>
+</td><td id=case-1502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]\
 [Старая опечатка][g] [@jbedu_cg](c/1502.md)
-</td><td id=case-1536>
+</td></tr><tr><td id=case-1536>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49e1e50a81.jpg width=276>\
+[<img src=assets/nb3/1536.jpg width=276>\
 Улица из кубиков][g] [@moconya](c/1536.md)
 </td><td id=case-1537>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>\
 Жёлтая кабина][g] [@haru_ai_numa](c/1537.md)
-</td></tr><tr><td id=case-1549>
+</td><td id=case-1549>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3db4ebd30.jpg width=276>\
+[<img src=assets/nb3/1549.jpg width=276>\
 Авто ночью][g] [@omnyphil](c/1549.md)
-</td><td id=case-1337>
+</td></tr><tr><td id=case-1337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>\
 Пакетная реставрация фото][g] [@jpfranca-br](c/1337.md)
@@ -7792,11 +8032,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]\
 [Ошибка на обложке подкаста][g] [@yigithanyaramis](c/1373.md)
-</td></tr><tr><td id=case-1374>
+</td><td id=case-1374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]\
 [Из красной кружки в синюю][g] [@wntediluvian](c/1374.md)
-</td><td id=case-1375>
+</td></tr><tr><td id=case-1375>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]\
 [Коралловая куртка][g] [@gucci0915](c/1375.md)
@@ -7804,11 +8044,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]\
 [Листовка о показе дома][g] [@sattoga](c/1376.md)
-</td></tr><tr><td id=case-1407>
+</td><td id=case-1407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]\
 [Четыре правки за раз][g] [@Rakutano_App_AI](c/1407.md)
-</td><td id=case-1249>
+</td></tr><tr><td id=case-1249>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]\
 [Интерактивный свет][g] [@OhadZa](c/1249.md)
@@ -7816,11 +8056,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]\
 [Правка нескольких зон][g] [@vectary](c/1252.md)
-</td></tr><tr><td id=case-1253>
+</td><td id=case-1253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]\
 [Удаление одним словом][g] [@Jackdicksonx](c/1253.md)
-</td><td id=case-1262>
+</td></tr><tr><td id=case-1262>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]\
 [Обувь и логотип][g] [@aibiceps](c/1262.md)
@@ -7828,11 +8068,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>\
 Ошибки в мелком шрифте][g] [@Hugh96Mh](c/1137.md)
-</td></tr><tr><td id=case-1138>
+</td><td id=case-1138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]\
 [Перекраска чашки][g] [@tailwind_8](c/1138.md)
-</td><td id=case-1139>
+</td></tr><tr><td id=case-1139>
 
 [<img src=assets/nb3/1139.jpg width=276>\
 Синяя косынка][g] [@aidaoboro](c/1139.md)
@@ -7840,11 +8080,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]\
 [Замена предметов натюрморта][g] [@YouArtStudio](c/1140.md)
-</td></tr><tr><td id=case-1176>
+</td><td id=case-1176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>\
 Текст и цвет вывески][g] [@Appsclavitud](c/1176.md)
-</td><td id=case-1183>
+</td></tr><tr><td id=case-1183>
 
 [<img src=assets/nb3/1183.jpg width=276>\
 Удаление веснушек][g] [@KsunnyWazowski](c/1183.md)
@@ -7852,11 +8092,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1025.jpg width=276>\
 Серия правок][g] [@Ethan87859640](c/1025.md)
-</td></tr><tr><td id=case-1026>
+</td><td id=case-1026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]\
 [Зеркальные отражения][g] [@PixVerse_JP](c/1026.md)
-</td><td id=case-1027>
+</td></tr><tr><td id=case-1027>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]\
 [Смена даты][g] [@WEBMARKS2](c/1027.md)
@@ -7864,11 +8104,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1028.jpg width=276>\
 Три правки кафе][g] [@ulprompts](c/1028.md)
-</td></tr><tr><td id=case-1029>
+</td><td id=case-1029>
 
 [<img src=assets/nb3/1029.jpg width=276>\
 Правки краба][g] [@DiogoNunes9528](c/1029.md)
-</td><td id=case-1030>
+</td></tr><tr><td id=case-1030>
 
 [<img src=assets/nb3/1030.jpg width=276>\
 Перевод макета][g] [@Hatzhuang](c/1030.md)
@@ -7876,11 +8116,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1032.jpg width=276>\
 Проба печати 8K][g] [@0Narasan](c/1032.md)
-</td></tr><tr><td id=case-947>
+</td><td id=case-947>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>\
 Вид спереди][g] [@daikawan](c/947.md)
-</td><td id=case-948>
+</td></tr><tr><td id=case-948>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]\
 [Правка выделенного текста][g] [@isshy_ai_life](c/948.md)
@@ -7888,11 +8128,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/949.jpg width=276>\
 Только смена позы][g] [@yuuu_lazylife](c/949.md)
-</td></tr><tr><td id=case-950>
+</td><td id=case-950>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]\
 [Погасить один фонарь][g] [@AI_bakuchi](c/950.md)
-</td><td id=case-84>
+</td></tr><tr><td id=case-84>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]\
 [Перемещение и перекраска элементов в Google Flow][g] [@FlowbyGoogle](usecases/84.md)
@@ -7900,11 +8140,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]\
 [Создать веб-редактор изображений на Nano Banana 3][g] [@ai_for_success](c/623.md)
-</td></tr><tr><td id=case-77>
+</td><td id=case-77>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]\
 [За границей правки][g] [@juliencdt](usecases/77.md)
-</td><td id=case-836>
+</td></tr><tr><td id=case-836>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]\
 [Локальная правка][g] [@hs48games](c/836.md)
@@ -7912,11 +8152,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]\
 [Семь правок фото кота][g] [@EugenioFierro3](c/803.md)
-</td></tr><tr><td id=case-656>
+</td><td id=case-656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]\
 [Переставить четыре предмета без замены][g] [@nicdunz](c/656.md)
-</td><td id=case-578>
+</td></tr><tr><td id=case-578>
 
 [<img src=assets/nb3/578.jpg width=276>\
 Отредактировать скрытую крышку отсека Atari][g] [@benjedwards](c/578.md)
@@ -7924,11 +8164,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]\
 [Звук из пикселей][g] [@KobinFlow](c/504.md)
-</td></tr><tr><td id=case-350>
+</td><td id=case-350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]\
 [Редактирование изображения GPT в Nano Banana][g] [@tas_buppan](c/350.md)
-</td><td id=case-329>
+</td></tr><tr><td id=case-329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]\
 [Правки с телефона][g] [@mervbrnc](c/329.md)
@@ -7936,11 +8176,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>\
 Три теста локального редактирования в Gemini][g] [@Nianhog](c/325.md)
-</td></tr><tr><td id=case-232>
+</td><td id=case-232>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]\
 [Тест редактирования Nano Banana 3 в Google Flow][g] [@amjustadam](usecases/232.md)
-</td><td id=case-208>
+</td></tr><tr><td id=case-208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]\
 [Разница пикселей][g] [@HypedotStudio](usecases/208.md)
@@ -7948,11 +8188,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [Рабочие процессы Nano Banana 3 в ComfyUI][g] [@ComfyUI](usecases/114.md)
-</td></tr><tr><td id=case-83>
+</td><td id=case-83>
 
 [<img src=assets/nb3/83.jpg width=276>\
 Итерации агента][g] [@thtbee\_](usecases/83.md)
-</td><td id=case-79>
+</td></tr><tr><td id=case-79>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]\
 [Nano Banana 3 в процессе Intelligence][g] [@Intelligence_ai](usecases/79.md)
@@ -7960,11 +8200,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/78.jpg width=276>\
 Детали после правки][g] [@egeberkina](usecases/78.md)
-</td></tr><tr><td id=case-66>
+</td><td id=case-66>
 
 [<img src=assets/nb3/66.jpg width=276>\
 Замена мелких деталей и фона на фото][g] [@guilippert_v4](usecases/66.md)
-</td><td id=case-65>
+</td></tr><tr><td id=case-65>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]\
 [Итог 20 правок][g] [@seiiiiiiiiiiru](usecases/65.md)
@@ -7972,11 +8212,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]\
 [50 правок][g] [@alecwilcock](usecases/63.md)
-</td></tr><tr><td id=case-11>
+</td><td id=case-11>
 
 [<img src=assets/nb3/11.jpg width=276>\
 Надпись на банане][g] [@fofrAI](c/11.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -7984,23 +8224,79 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 ### 🧪 Сравнения и ограничения
 
 <table><tbody valign=top>
-<tr><td id=case-2147 width=33%>
+<tr><td id=case-2280 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8abd7243ba.jpg width=276>\
+Уличная съёмка][g] [@0xProspector](usecases/nb3-2280.md)
+</td><td id=case-2311 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075d948386.jpg width=276>\
+Обложки для соцсетей][g] [@Gonnector](usecases/nb3-2311.md)
+</td><td id=case-2313 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecbfce0f0a.jpg width=276>\
+Сравнение изображений][g] [@signedbywill](usecases/nb3-2313.md)
+</td></tr><tr><td id=case-2317>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/578227c01e.jpg width=276>\
+Сравнение изображений][g] [@DataSuperNerd](usecases/nb3-2317.md)
+</td><td id=case-2319>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/811409f7b5.jpg width=276>\
+Свет в спальне · 1][g] [@punkhuri1](usecases/nb3-2319.md)
+</td><td id=case-2320>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c18b5807de.jpg width=276>\
+Свет в спальне · 2][g] [@punkhuri1](usecases/nb3-2320.md)
+</td></tr><tr><td id=case-2321>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8a1f0dd8.jpg width=276>\
+Свет в спальне · 3][g] [@punkhuri1](usecases/nb3-2321.md)
+</td><td id=case-2322>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d47e7da672.jpg width=276>\
+Портрет на балконе][g] [@punkhuri1](usecases/nb3-2322.md)
+</td><td id=case-2323>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6aea656.jpg width=276>\
+Рождественские портреты · 1][g] [@punkhuri1](usecases/nb3-2323.md)
+</td></tr><tr><td id=case-2324>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8098d77e9.jpg width=276>\
+Рождественские портреты · 2][g] [@punkhuri1](usecases/nb3-2324.md)
+</td><td id=case-2325>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7768eb05b.jpg width=276>\
+Портрет в море][g] [@punkhuri1](usecases/nb3-2325.md)
+</td><td id=case-2326>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ff600b33.jpg width=276>\
+Ткань в воде][g] [@punkhuri1](usecases/nb3-2326.md)
+</td></tr><tr><td id=case-2327>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b7256771b.jpg width=276>\
+Упаковка подарка][g] [@punkhuri1](usecases/nb3-2327.md)
+</td><td id=case-2328>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68e48fada0.jpg width=276>\
+Утренний свет][g] [@jiraiyaai](usecases/nb3-2328.md)
+</td><td id=case-2147>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/477942bf72.jpg width=276>\
 Сравнение изображений · Sunburst][g] [@weichenyangg](usecases/nb3-2147.md)
-</td><td id=case-2157 width=33%>
+</td></tr><tr><td id=case-2157>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ac7fa00b5.jpg width=276>\
 Сравнение изображений · 🕯][g] [@ElevenCreative](usecases/nb3-2157.md)
-</td><td id=case-2158 width=33%>
+</td><td id=case-2158>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b504b6d36d.jpg width=276>\
 Снимок на пляже · Grok][g] [@jiraiyaai](usecases/nb3-2158.md)
-</td></tr><tr><td id=case-2159>
+</td><td id=case-2159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24f96b48c.jpg width=276>\
 Модная съёмка · 🐈‍⬛][g] [@punkhuri1](usecases/nb3-2159.md)
-</td><td id=case-2160>
+</td></tr><tr><td id=case-2160>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d611c22c2.jpg width=276>\
 Фактура ткани · 🎄][g] [@punkhuri1](usecases/nb3-2160.md)
@@ -8008,11 +8304,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6d6d1b51.jpg width=276>\
 Портрет · GPT][g] [@0xHeishu](usecases/nb3-2164.md)
-</td></tr><tr><td id=case-2175>
+</td><td id=case-2175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0629a127cd.jpg width=276>\
 Портрет · 2.1][g] [@claire44](usecases/nb3-2175.md)
-</td><td id=case-2179>
+</td></tr><tr><td id=case-2179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4219250ff8.jpg width=276>\
 Маски правки · 5×6][g] [@AlloyPress](usecases/nb3-2179.md)
@@ -8020,11 +8316,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ace4b747d8.jpg width=276>\
 Чёрно-белый портрет · 1→5][g] [@AnonymaticaSRL](usecases/nb3-2180.md)
-</td></tr><tr><td id=case-2187>
+</td><td id=case-2187>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8856af2ba.jpg width=276>\
 Сравнение изображений · 🎄][g] [@punkhuri1](usecases/nb3-2187.md)
-</td><td id=case-2188>
+</td></tr><tr><td id=case-2188>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8d31a4842.jpg width=276>\
 Модная съёмка · 🏊][g] [@punkhuri1](usecases/nb3-2188.md)
@@ -8032,11 +8328,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58c3fb7cd0.jpg width=276>\
 Модная съёмка · 🪻][g] [@punkhuri1](usecases/nb3-2189.md)
-</td></tr><tr><td id=case-2190>
+</td><td id=case-2190>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10eaf1fb7.jpg width=276>\
 Портрет · 🎁][g] [@punkhuri1](usecases/nb3-2190.md)
-</td><td id=case-2191>
+</td></tr><tr><td id=case-2191>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1648cb46b9.jpg width=276>\
 Сравнение изображений · 🏇][g] [@punkhuri1](usecases/nb3-2191.md)
@@ -8044,11 +8340,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5be7370e5c.jpg width=276>\
 Снимок на пляже · 🌊][g] [@punkhuri1](usecases/nb3-2192.md)
-</td></tr><tr><td id=case-2193>
+</td><td id=case-2193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bc85c6aa9.jpg width=276>\
 Снимок на пляже · 🕶][g] [@punkhuri1](usecases/nb3-2193.md)
-</td><td id=case-2217>
+</td></tr><tr><td id=case-2217>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c899578a66.jpg width=276>\
 Дизайн интерьера · 16][g] [@Everypixelcom](usecases/nb3-2217.md)
@@ -8056,11 +8352,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4096b7cc44.jpg width=276>\
 Снимок на пляже · Muse][g] [@heyitskevinai](usecases/nb3-2219.md)
-</td></tr><tr><td id=case-2222>
+</td><td id=case-2222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cedead49.jpg width=276>\
 Портрет · 🎄][g] [@punkhuri1](usecases/nb3-2222.md)
-</td><td id=case-2223>
+</td></tr><tr><td id=case-2223>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf59e1d3e7.jpg width=276>\
 Сравнение изображений · Nicki][g] [@ccstars\_](usecases/nb3-2223.md)
@@ -8068,11 +8364,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3add58533.jpg width=276>\
 Кадры комикса · 6][g] [@anie_creative](usecases/nb3-2225.md)
-</td></tr><tr><td id=case-2226>
+</td><td id=case-2226>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e43dff5ce.jpg width=276>\
 Ночные портреты · 🎅][g] [@punkhuri1](usecases/nb3-2226.md)
-</td><td id=case-2231>
+</td></tr><tr><td id=case-2231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f75d890b.jpg width=276>\
 Сравнение изображений · 24·16·8][g] [@koltregaskes](usecases/nb3-2231.md)
@@ -8080,11 +8376,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab2a2a489a.jpg width=276>\
 Разделение на слои · 6 vs 14][g] [@suimondou](usecases/nb3-2242.md)
-</td></tr><tr><td id=case-2246>
+</td><td id=case-2246>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/966748e854.jpg width=276>\
 Иллюстрация · 🌕][g] [@DeepBlueX0](usecases/nb3-2246.md)
-</td><td id=case-2247>
+</td></tr><tr><td id=case-2247>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2960f7f3.jpg width=276>\
 Четыре сцены из истории · 2×2][g] [@Gdgtify](usecases/nb3-2247.md)
@@ -8092,11 +8388,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif width=276>][g]\
 [Разделение на слои · 🚲][g] [@Poseidon_5555](usecases/nb3-2255.md)
-</td></tr><tr><td id=case-2257>
+</td><td id=case-2257>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2df270dd92.jpg width=276>\
 Сравнение изображений · 🏖][g] [@Officially_Dev\_](usecases/nb3-2257.md)
-</td><td id=case-2263>
+</td></tr><tr><td id=case-2263>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62f7a42ca6.jpg width=276>\
 Иллюстрация · Muse · Grok][g] [@quadra_Sora](usecases/nb3-2263.md)
@@ -8104,11 +8400,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2306e4530.jpg width=276>\
 Студийный портрет · 4×][g] [@luxaios](usecases/nb3-2267.md)
-</td></tr><tr><td id=case-2101>
+</td><td id=case-2101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb73cf7657.jpg width=276>\
 Модная съёмка · Gold][g] [@punkhuri1](c/2101.md)
-</td><td id=case-2102>
+</td></tr><tr><td id=case-2102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887039240c.jpg width=276>\
 Модная съёмка · Ivy][g] [@punkhuri1](c/2102.md)
@@ -8116,11 +8412,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b02cffdd1.jpg width=276>\
 Модная съёмка · Ivory][g] [@punkhuri1](c/2103.md)
-</td></tr><tr><td id=case-2104>
+</td><td id=case-2104>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9dea571a6.jpg width=276>\
 Модная съёмка · Sunset][g] [@punkhuri1](c/2104.md)
-</td><td id=case-2105>
+</td></tr><tr><td id=case-2105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e54972f07.jpg width=276>\
 Модная съёмка · Amber][g] [@punkhuri1](c/2105.md)
@@ -8128,11 +8424,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e043ed1e2.jpg width=276>\
 Сравнение изображений · CCTV][g] [@nxrskyz](c/2106.md)
-</td></tr><tr><td id=case-2107>
+</td><td id=case-2107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
 Сравнение изображений · 📚][g] [@rocksun](c/2107.md)
-</td><td id=case-2108>
+</td></tr><tr><td id=case-2108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
 Объём волос · 4×][g] [@NgelCreates](c/2108.md)
@@ -8140,23 +8436,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f79c9870a0.jpg width=276>\
 Ночные портреты · DJ][g] [@Gdgtify](c/2109.md)
-</td></tr><tr><td id=case-2110>
+</td><td id=case-2110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/335e4a05d1.jpg width=276>\
 Сравнение изображений · 9:16][g] [@DeepBlueX0](c/2110.md)
-</td><td id=case-1935>
+</td></tr><tr><td id=case-1935>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d7e93a9f.jpg width=276>\
+[<img src=assets/nb3/1935.jpg width=276>\
 Сравнение изображений · 3D][g] [@Hikari-A](c/1935.md)
 </td><td id=case-1966>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45ac686e7c.jpg width=276>\
 Фото товара · 5 × 2][g] [@rickorphen](c/1966.md)
-</td></tr><tr><td id=case-1971>
+</td><td id=case-1971>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d6520fd3.jpg width=276>\
 Листы персонажей · 4][g] [@DeepBlueX0](c/1971.md)
-</td><td id=case-1973>
+</td></tr><tr><td id=case-1973>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfc0dd03f7.jpg width=276>\
 Сравнение изображений · 4 + 3][g] [@DeepBlueX0](c/1973.md)
@@ -8164,11 +8460,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20603b7d5f.jpg width=276>\
 Портрет · Flare][g] [@MrDasCreates](c/1976.md)
-</td></tr><tr><td id=case-1980>
+</td><td id=case-1980>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bfa73dd16.jpg width=276>\
 Сравнение изображений · Muse 2.0][g] [@Gdgtify](c/1980.md)
-</td><td id=case-1984>
+</td></tr><tr><td id=case-1984>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e67ae4d75.jpg width=276>\
 Сравнение изображений · GPT Image 2.6][g] [@cyril5am](c/1984.md)
@@ -8176,11 +8472,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/743192fb1f.jpg width=276>\
 Сравнение изображений · Nano Banana 2][g] [@alannnfx](c/1985.md)
-</td></tr><tr><td id=case-1992>
+</td><td id=case-1992>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87ccf54689.jpg width=276>\
 Значок приложения · WeChat][g] [@panguan4](c/1992.md)
-</td><td id=case-1998>
+</td></tr><tr><td id=case-1998>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3126d515a4.jpg width=276>\
 Фактура ткани · Qwen][g] [@rocksun](c/1998.md)
@@ -8188,11 +8484,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fedae72cad.jpg width=276>\
 Уличная съёмка · Montmartre][g] [@rocksun](c/1999.md)
-</td></tr><tr><td id=case-2000>
+</td><td id=case-2000>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea5eaf045a.jpg width=276>\
 Фото товара][g] [@rocksun](c/2000.md)
-</td><td id=case-2001>
+</td></tr><tr><td id=case-2001>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a76d6879b.jpg width=276>\
 Фактура ткани · Krea 2][g] [@rocksun](c/2001.md)
@@ -8200,11 +8496,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3f2a28a0e.jpg width=276>\
 Сравнение изображений · FLUX.2][g] [@rocksun](c/2002.md)
-</td></tr><tr><td id=case-2003>
+</td><td id=case-2003>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0821d7f2a4.jpg width=276>\
 Портрет · Qwen][g] [@rocksun](c/2003.md)
-</td><td id=case-2004>
+</td></tr><tr><td id=case-2004>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/376b77a68d.jpg width=276>\
 Сравнение изображений · GPT][g] [@Fuckin_G_2GB](c/2004.md)
@@ -8212,23 +8508,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10158f78e1.jpg width=276>\
 Карты нормалей][g] [@vgabeur](c/1779.md)
-</td></tr><tr><td id=case-1789>
+</td><td id=case-1789>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9a2d4aaa.jpg width=276>\
+[<img src=assets/nb3/1789.jpg width=276>\
 Витраж][g] [@endangered_ai](c/1789.md)
-</td><td id=case-1790>
+</td></tr><tr><td id=case-1790>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5da5b42924.jpg width=276>\
 Сравнение изображений · 3 → 23][g] [@learnwire](c/1790.md)
 </td><td id=case-1791>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/458f6ec977.jpg width=276>\
+[<img src=assets/nb3/1791.jpg width=276>\
 Сравнение изображений · 10][g] [@BrandGen_AI](c/1791.md)
-</td></tr><tr><td id=case-1792>
+</td><td id=case-1792>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/828df62666.jpg width=276>\
 Листы персонажей · ChatGPT][g] [@jhilemo](c/1792.md)
-</td><td id=case-1793>
+</td></tr><tr><td id=case-1793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ddf9378c58.jpg width=276>\
 Сравнение изображений · Grok Imagine][g] [@rhedak1](c/1793.md)
@@ -8236,35 +8532,35 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d5d4ec6d5.jpg width=276>\
 Сравнение изображений · Galata][g] [@gozdekcr](c/1794.md)
-</td></tr><tr><td id=case-1795>
+</td><td id=case-1795>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f1926927f.jpg width=276>\
+[<img src=assets/nb3/1795.jpg width=276>\
 Фото товара][g] [@FluxoKit](c/1795.md)
-</td><td id=case-1838>
+</td></tr><tr><td id=case-1838>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc2c4088ef.jpg width=276>\
 Сравнение изображений · 2.1 × 3][g] [@nansolooo](c/1838.md)
 </td><td id=case-1839>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4623200ba7.jpg width=276>\
+[<img src=assets/nb3/1839.jpg width=276>\
 Сравнение изображений · GPT 2.6][g] [@Histriaenegcio1](c/1839.md)
-</td></tr><tr><td id=case-1840>
+</td><td id=case-1840>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59d0bc2065.jpg width=276>\
+[<img src=assets/nb3/1840.jpg width=276>\
 Портрет · Grok × GPT][g] [@SophieNavarrett](c/1840.md)
-</td><td id=case-1841>
+</td></tr><tr><td id=case-1841>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a052d51b7.jpg width=276>\
+[<img src=assets/nb3/1841.jpg width=276>\
 Бокал до краёв][g] [@swiat_ai](c/1841.md)
 </td><td id=case-1842>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414b1edaa9.jpg width=276>\
+[<img src=assets/nb3/1842.jpg width=276>\
 Уличная съёмка · 1990s][g] [@swiat_ai](c/1842.md)
-</td></tr><tr><td id=case-1843>
+</td><td id=case-1843>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c47beb1bb.jpg width=276>\
 Четыре кадра · GPT 2.6][g] [@Gdgtify](c/1843.md)
-</td><td id=case-1866>
+</td></tr><tr><td id=case-1866>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69b2a9391b.jpg width=276>\
 Сравнение изображений · UI][g] [@cristinmilites](c/1866.md)
@@ -8272,143 +8568,143 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8b322bcde.jpg width=276>\
 Листы персонажей · Mayjen Fuad][g] [@nxrskyz](c/1867.md)
-</td></tr><tr><td id=case-1868>
+</td><td id=case-1868>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93137f3691.jpg width=276>\
+[<img src=assets/nb3/1868.jpg width=276>\
 Сравнение изображений · Seblak][g] [@nxrskyz](c/1868.md)
-</td><td id=case-1881>
+</td></tr><tr><td id=case-1881>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/375d8a8eb2.jpg width=276>\
+[<img src=assets/nb3/1881.jpg width=276>\
 Сравнение изображений · Sunburst][g] [@Alaryn_Heart](c/1881.md)
 </td><td id=case-1743>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3fdbf29e7.jpg width=276>\
 Два варианта старинного патентного чертежа][g] [@Gen_Evg](c/1743.md)
-</td></tr><tr><td id=case-1744>
+</td><td id=case-1744>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b73caceb4f.jpg width=276>\
 Зал суда глазами трёх моделей][g] [@Gen_Evg](c/1744.md)
-</td><td id=case-1698>
+</td></tr><tr><td id=case-1698>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d7266061f.jpg width=276>\
+[<img src=assets/nb3/1698.jpg width=276>\
 Четыре модели разбирают составные референсы][g] [@zi_xun38721](c/1698.md)
 </td><td id=case-1699>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fb971d035.jpg width=276>\
+[<img src=assets/nb3/1699.jpg width=276>\
 Сохранение позы в пяти кадрах][g] [@consumerxai](c/1699.md)
-</td></tr><tr><td id=case-1589>
+</td><td id=case-1589>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]\
 [Неон с увеличением 3×][g] [@biznissmon](c/1589.md)
-</td><td id=case-1593>
+</td></tr><tr><td id=case-1593>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8411ffff.jpg width=276>\
+[<img src=assets/nb3/1593.jpg width=276>\
 Летящий кот со вспышкой][g] [@Hyunsuk](c/1593.md)
 </td><td id=case-1606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]\
 [Один старт для Flow и Muse][g] [@KeoKeoZ](c/1606.md)
-</td></tr><tr><td id=case-1609>
+</td><td id=case-1609>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9660fe8ff.jpg width=276>\
+[<img src=assets/nb3/1609.jpg width=276>\
 Три стиля аниме][g] [@iwashima202508](c/1609.md)
-</td><td id=case-1615>
+</td></tr><tr><td id=case-1615>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9bde07e7.jpg width=276>\
+[<img src=assets/nb3/1615.jpg width=276>\
 Лёгкий сдвиг бедра][g] [@mentuur_x](c/1615.md)
 </td><td id=case-1617>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c467f842d3.jpg width=276>\
+[<img src=assets/nb3/1617.jpg width=276>\
 Сравнение пальцев ног][g] [@Katze_lover](c/1617.md)
-</td></tr><tr><td id=case-1622>
+</td><td id=case-1622>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>\
 Кратос в двух поколениях][g] [@KentVigilante](c/1622.md)
-</td><td id=case-1625>
+</td></tr><tr><td id=case-1625>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2c7ccd06.jpg width=276>\
+[<img src=assets/nb3/1625.jpg width=276>\
 Освещение в спортзале][g] [@CandyTravelight](c/1625.md)
 </td><td id=case-1628>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10cae247a1.jpg width=276>\
+[<img src=assets/nb3/1628.jpg width=276>\
 Решётки радиатора Skyline][g] [@fratoko](c/1628.md)
-</td></tr><tr><td id=case-1629>
+</td><td id=case-1629>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>\
 Сиба и кошка у святилища][g] [@okagedog7](c/1629.md)
-</td><td id=case-1636>
+</td></tr><tr><td id=case-1636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>\
 Схемы для термомозаики][g] [@Waver22Happy](c/1636.md)
 </td><td id=case-1637>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e46ed15a95.jpg width=276>\
+[<img src=assets/nb3/1637.jpg width=276>\
 Кольца и блики][g] [@Sprcube](c/1637.md)
-</td></tr><tr><td id=case-1639>
+</td><td id=case-1639>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62c5bebf4f.jpg width=276>\
+[<img src=assets/nb3/1639.jpg width=276>\
 Костюм в фас][g] [@asheem01](c/1639.md)
-</td><td id=case-1646>
+</td></tr><tr><td id=case-1646>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/394589c51d.jpg width=276>\
+[<img src=assets/nb3/1646.jpg width=276>\
 Четыре портрета на телефон][g] [@Live_life_style](c/1646.md)
 </td><td id=case-1658>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d711f6c1e3.jpg width=276>\
+[<img src=assets/nb3/1658.jpg width=276>\
 Танцовщица во дворце][g] [@punkhuri1](c/1658.md)
-</td></tr><tr><td id=case-1659>
+</td><td id=case-1659>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33947d50cc.jpg width=276>\
+[<img src=assets/nb3/1659.jpg width=276>\
 Заснеженная рождественская улица][g] [@punkhuri1](c/1659.md)
-</td><td id=case-1660>
+</td></tr><tr><td id=case-1660>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c35d925aa.jpg width=276>\
+[<img src=assets/nb3/1660.jpg width=276>\
 Портрет в тени][g] [@punkhuri1](c/1660.md)
 </td><td id=case-1661>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f9e610f2.jpg width=276>\
+[<img src=assets/nb3/1661.jpg width=276>\
 Крыша в сумерках][g] [@punkhuri1](c/1661.md)
-</td></tr><tr><td id=case-1662>
+</td><td id=case-1662>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cdcd65fd.jpg width=276>\
+[<img src=assets/nb3/1662.jpg width=276>\
 Светлое бельё на солнце][g] [@punkhuri1](c/1662.md)
-</td><td id=case-1663>
+</td></tr><tr><td id=case-1663>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2164578f4f.jpg width=276>\
+[<img src=assets/nb3/1663.jpg width=276>\
 Ёлка при свечах][g] [@punkhuri1](c/1663.md)
 </td><td id=case-1664>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/468e93ef4b.jpg width=276>\
+[<img src=assets/nb3/1664.jpg width=276>\
 Каменная стена виллы][g] [@punkhuri1](c/1664.md)
-</td></tr><tr><td id=case-1430>
+</td><td id=case-1430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>\
 Риги Zou][g] [@OwlEnglishLab](c/1430.md)
-</td><td id=case-1448>
+</td></tr><tr><td id=case-1448>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f29ae0d020.jpg width=276>\
+[<img src=assets/nb3/1448.jpg width=276>\
 39 тестов][g] [@tong0619453646-dev](c/1448.md)
 </td><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]\
 [Вид со спины][g] [@Dain0x](c/1469.md)
-</td></tr><tr><td id=case-1479>
+</td><td id=case-1479>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>\
 Дата и место][g] [@AurelienSacaze](c/1479.md)
-</td><td id=case-1480>
+</td></tr><tr><td id=case-1480>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>\
 Выбор обложки][g] [@brotherdannyboy](c/1480.md)
 </td><td id=case-1482>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63736c69e.jpg width=276>\
+[<img src=assets/nb3/1482.jpg width=276>\
 Боковой свет][g] [@mentuur_x](c/1482.md)
-</td></tr><tr><td id=case-1483>
+</td><td id=case-1483>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8452b25d18.jpg width=276>\
+[<img src=assets/nb3/1483.jpg width=276>\
 Тест Muse][g] [@ImageGardener](c/1483.md)
-</td><td id=case-1487>
+</td></tr><tr><td id=case-1487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]\
 [Тест Timely][g] [@reallygood83](c/1487.md)
@@ -8416,47 +8712,47 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]\
 [Две медузы][g] [@KazeAI_official](c/1494.md)
-</td></tr><tr><td id=case-1500>
+</td><td id=case-1500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]\
 [Мелкий шрифт][g] [@jbedu_cg](c/1500.md)
-</td><td id=case-1503>
+</td></tr><tr><td id=case-1503>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5ea974eb1.jpg width=276>\
+[<img src=assets/nb3/1503.jpg width=276>\
 Портрет в кафе][g] [@Live_life_style](c/1503.md)
 </td><td id=case-1506>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8af16596.jpg width=276>\
+[<img src=assets/nb3/1506.jpg width=276>\
 Селфи из JSON][g] [@chrisonss](c/1506.md)
-</td></tr><tr><td id=case-1508>
+</td><td id=case-1508>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0bf916ff.jpg width=276>\
+[<img src=assets/nb3/1508.jpg width=276>\
 Кот у прилавка][g] [@zzyran123](c/1508.md)
-</td><td id=case-1513>
+</td></tr><tr><td id=case-1513>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ab04fdf6e.jpg width=276>\
+[<img src=assets/nb3/1513.jpg width=276>\
 Мутная линза][g] [@asheem01](c/1513.md)
 </td><td id=case-1518>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c395f7e5.jpg width=276>\
+[<img src=assets/nb3/1518.jpg width=276>\
 Балет в зале][g] [@asheem01](c/1518.md)
-</td></tr><tr><td id=case-1529>
+</td><td id=case-1529>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d60420c68e.jpg width=276>\
+[<img src=assets/nb3/1529.jpg width=276>\
 Селфи на улице][g] [@Live_life_style](c/1529.md)
-</td><td id=case-1530>
+</td></tr><tr><td id=case-1530>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95bad6a6e2.jpg width=276>\
+[<img src=assets/nb3/1530.jpg width=276>\
 Портрет в зеркале][g] [@Live_life_style](c/1530.md)
 </td><td id=case-1534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>\
 Плёночный тест][g] [@hugecoolcn](c/1534.md)
-</td></tr><tr><td id=case-1539>
+</td><td id=case-1539>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>\
 Дорога домой][g] [@qoo_kantoku](c/1539.md)
-</td><td id=case-1542>
+</td></tr><tr><td id=case-1542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>\
 Тест поворота][g] [@AetherWu](c/1542.md)
@@ -8464,23 +8760,23 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>\
 Цены на рамен][g] [@sammyo_official](c/1543.md)
-</td></tr><tr><td id=case-1545>
+</td><td id=case-1545>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d4d6836d.jpg width=276>\
+[<img src=assets/nb3/1545.jpg width=276>\
 Маскоты новостей][g] [@Gdgtify](c/1545.md)
-</td><td id=case-1547>
+</td></tr><tr><td id=case-1547>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/816fb02c1d.jpg width=276>\
+[<img src=assets/nb3/1547.jpg width=276>\
 Феникс из текста][g] [@chinagt1](c/1547.md)
 </td><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>\
 Стили приложения для пиклбола][g] [@avebuilds](c/1391.md)
-</td></tr><tr><td id=case-1392>
+</td><td id=case-1392>
 
 [<img src=assets/nb3/1392.jpg width=276>\
 Четыре первых варианта][g] [@gazspam55](c/1392.md)
-</td><td id=case-1393>
+</td></tr><tr><td id=case-1393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>\
 Сравнение карикатур][g] [@Gdgtify](c/1393.md)
@@ -8488,11 +8784,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1394.jpg width=276>\
 Пять портретов в атласе][g] [@Just_sharon7](c/1394.md)
-</td></tr><tr><td id=case-1395>
+</td><td id=case-1395>
 
 [<img src=assets/nb3/1395.jpg width=276>\
 Слепой тест портретов][g] [@ianodad_dev](c/1395.md)
-</td><td id=case-1396>
+</td></tr><tr><td id=case-1396>
 
 [<img src=assets/nb3/1396.jpg width=276>\
 Девять правок архитектуры][g] [@formas_ai](c/1396.md)
@@ -8500,11 +8796,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>\
 Две групповые сцены][g] [@sushantbnz](c/1397.md)
-</td></tr><tr><td id=case-1398>
+</td><td id=case-1398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]\
 [Сравнение сцен с рисом][g] [@HitPawJapan](c/1398.md)
-</td><td id=case-1399>
+</td></tr><tr><td id=case-1399>
 
 [<img src=assets/nb3/1399.jpg width=276>\
 Цифры и лишний текст][g] [@pensercorp](c/1399.md)
@@ -8512,11 +8808,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1400.jpg width=276>\
 Плотная композиция плаката][g] [@jasonyiji](c/1400.md)
-</td></tr><tr><td id=case-1401>
+</td><td id=case-1401>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>\
 Инструкции в картинках][g] [@zero_sekoufuryo](c/1401.md)
-</td><td id=case-1402>
+</td></tr><tr><td id=case-1402>
 
 [<img src=assets/nb3/1402.jpg width=276>\
 Один запрос в двух поколениях][g] [@corre1310](c/1402.md)
@@ -8524,11 +8820,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>\
 Пять версий пиксельной сцены][g] [@auriga_channel](c/1403.md)
-</td></tr><tr><td id=case-1404>
+</td><td id=case-1404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>\
 Два ракурса кухни][g] [@impossibuild\_](c/1404.md)
-</td><td id=case-1406>
+</td></tr><tr><td id=case-1406>
 
 [<img src=assets/nb3/1406.jpg width=276>\
 От плаката к персонажу][g] [@nobtan_x25](c/1406.md)
@@ -8536,11 +8832,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1275.jpg width=276>\
 Перерисовка старого героя][g] [@CrazyAriesX](c/1275.md)
-</td></tr><tr><td id=case-1289>
+</td><td id=case-1289>
 
 [<img src=assets/nb3/1289.jpg width=276>\
 Пять образцов цвета][g] [@RockGrokAI](c/1289.md)
-</td><td id=case-1290>
+</td></tr><tr><td id=case-1290>
 
 [<img src=assets/nb3/1290.jpg width=276>\
 Плакат ко дню рождения][g] [@mentuur_x](c/1290.md)
@@ -8548,11 +8844,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]\
 [Пропорции плаката][g] [@Wayjetaiall](c/1291.md)
-</td></tr><tr><td id=case-1292>
+</td><td id=case-1292>
 
 [<img src=assets/nb3/1292.jpg width=276>\
 Памятники учёным][g] [@Gdgtify](c/1292.md)
-</td><td id=case-1293>
+</td></tr><tr><td id=case-1293>
 
 [<img src=assets/nb3/1293.jpg width=276>\
 Зерно на улице Эдо][g] [@deweytn](c/1293.md)
@@ -8560,11 +8856,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1294.jpg width=276>\
 Реализм трёх моделей][g] [@sammyXXIV](c/1294.md)
-</td></tr><tr><td id=case-1295>
+</td><td id=case-1295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]\
 [Заменить только чашку][g] [@aibiceps](c/1295.md)
-</td><td id=case-1296>
+</td></tr><tr><td id=case-1296>
 
 [<img src=assets/nb3/1296.jpg width=276>\
 Новогоднее селфи с котом][g] [@AmsterFlow](c/1296.md)
@@ -8572,11 +8868,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1297.jpg width=276>\
 Жёлтое ципао][g] [@tealdog2](c/1297.md)
-</td></tr><tr><td id=case-1298>
+</td><td id=case-1298>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]\
 [Три версии Banana][g] [@koh_terai](c/1298.md)
-</td><td id=case-1299>
+</td></tr><tr><td id=case-1299>
 
 [<img src=assets/nb3/1299.jpg width=276>\
 Сравнение кадров драмы][g] [@\_GiftK](c/1299.md)
@@ -8584,11 +8880,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1300.jpg width=276>\
 Печенье маслом][g] [@blueemi99](c/1300.md)
-</td></tr><tr><td id=case-1301>
+</td><td id=case-1301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]\
 [Стены лабиринта][g] [@rutinelabo](c/1301.md)
-</td><td id=case-1302>
+</td></tr><tr><td id=case-1302>
 
 [<img src=assets/nb3/1302.jpg width=276>\
 Одно фото, две модели][g] [@abs_crea8or](c/1302.md)
@@ -8596,11 +8892,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1303.jpg width=276>\
 Портрет в пурпурном][g] [@CandyTravelight](c/1303.md)
-</td></tr><tr><td id=case-1304>
+</td><td id=case-1304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>\
 РПГ и неоновая таверна][g] [@WuBistro2](c/1304.md)
-</td><td id=case-1305>
+</td></tr><tr><td id=case-1305>
 
 [<img src=assets/nb3/1305.jpg width=276>\
 Тост в таверне][g] [@wotanecopaw](c/1305.md)
@@ -8608,11 +8904,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1306.jpg width=276>\
 Свет в портрете][g] [@oliverxmedia](c/1306.md)
-</td></tr><tr><td id=case-1307>
+</td><td id=case-1307>
 
 [<img src=assets/nb3/1307.jpg width=276>\
 Реклама хлопьев][g] [@SerhiyTo](c/1307.md)
-</td><td id=case-1162>
+</td></tr><tr><td id=case-1162>
 
 [<img src=assets/nb3/1162.jpg width=276>\
 Ценники под дождём][g] [@huemix777](c/1162.md)
@@ -8620,11 +8916,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>\
 Девять тестов API][g] [@eric2000ai](c/1163.md)
-</td></tr><tr><td id=case-1164>
+</td><td id=case-1164>
 
 [<img src=assets/nb3/1164.jpg width=276>\
 Сравнение этикеток][g] [@mentuur_x](c/1164.md)
-</td><td id=case-1165>
+</td></tr><tr><td id=case-1165>
 
 [<img src=assets/nb3/1165.jpg width=276>\
 Плёночная дымка][g] [@Juntaohello](c/1165.md)
@@ -8632,11 +8928,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1166.jpg width=276>\
 Винтажная открытка][g] [@Goodmanprotocol](c/1166.md)
-</td></tr><tr><td id=case-1167>
+</td><td id=case-1167>
 
 [<img src=assets/nb3/1167.jpg width=276>\
 Пять портретов со вспышкой][g] [@Satori_btc](c/1167.md)
-</td><td id=case-1168>
+</td></tr><tr><td id=case-1168>
 
 [<img src=assets/nb3/1168.jpg width=276>\
 Портреты шести моделей][g] [@franknolanX](c/1168.md)
@@ -8644,11 +8940,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1169.jpg width=276>\
 Сравнение кошачьих лап][g] [@KeiraxAI](c/1169.md)
-</td></tr><tr><td id=case-1170>
+</td><td id=case-1170>
 
 [<img src=assets/nb3/1170.jpg width=276>\
 Тени под обувью][g] [@grind_gurus](c/1170.md)
-</td><td id=case-1171>
+</td></tr><tr><td id=case-1171>
 
 [<img src=assets/nb3/1171.jpg width=276>\
 Лица без ретуши][g] [@mentuur_x](c/1171.md)
@@ -8656,11 +8952,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1172.jpg width=276>\
 Праздничные свитеры][g] [@BandProtocol](c/1172.md)
-</td></tr><tr><td id=case-1173>
+</td><td id=case-1173>
 
 [<img src=assets/nb3/1173.jpg width=276>\
 Сравнение с Recraft][g] [@recraftai](c/1173.md)
-</td><td id=case-1174>
+</td></tr><tr><td id=case-1174>
 
 [<img src=assets/nb3/1174.jpg width=276>\
 Проверка файлов слоёв][g] [@Ivenshao123](c/1174.md)
@@ -8668,11 +8964,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]\
 [Комиксы и наклейки][g] [@ElTestdeTuring](c/1179.md)
-</td></tr><tr><td id=case-1181>
+</td><td id=case-1181>
 
 [<img src=assets/nb3/1181.jpg width=276>\
 Реализм двух версий][g] [@Njasi3](c/1181.md)
-</td><td id=case-1061>
+</td></tr><tr><td id=case-1061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]\
 [Второй проход][g] [@Vena_iart](c/1061.md)
@@ -8680,11 +8976,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1064.jpg width=276>\
 Пять портретов][g] [@claire44](c/1064.md)
-</td></tr><tr><td id=case-1066>
+</td><td id=case-1066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>\
 Диапазон тонов][g] [@mentuur_x](c/1066.md)
-</td><td id=case-1067>
+</td></tr><tr><td id=case-1067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>\
 Лицо после правок][g] [@mentuur_x](c/1067.md)
@@ -8692,11 +8988,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1068.jpg width=276>\
 Волосы и ткань][g] [@mentuur_x](c/1068.md)
-</td></tr><tr><td id=case-1069>
+</td><td id=case-1069>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>\
 Кожа крупно][g] [@mentuur_x](c/1069.md)
-</td><td id=case-1070>
+</td></tr><tr><td id=case-1070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>\
 Два цвета света][g] [@mentuur_x](c/1070.md)
@@ -8704,11 +9000,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1071.jpg width=276>\
 Кот со вспышкой][g] [@aChow_hz](c/1071.md)
-</td></tr><tr><td id=case-1072>
+</td><td id=case-1072>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>\
 Реставрация шкалы][g] [@hamachamps](c/1072.md)
-</td><td id=case-1073>
+</td></tr><tr><td id=case-1073>
 
 [<img src=assets/nb3/1073.jpg width=276>\
 Вспышка в магазине][g] [@aCRRAV](c/1073.md)
@@ -8716,11 +9012,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1074.jpg width=276>\
 Старинное фото][g] [@JuanjoSC](c/1074.md)
-</td></tr><tr><td id=case-1075>
+</td><td id=case-1075>
 
 [<img src=assets/nb3/1075.jpg width=276>\
 Фото бирьяни][g] [@eiji_who](c/1075.md)
-</td><td id=case-1076>
+</td></tr><tr><td id=case-1076>
 
 [<img src=assets/nb3/1076.jpg width=276>\
 Виртуальная примерка][g] [@chinagt1](c/1076.md)
@@ -8728,11 +9024,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1077.jpg width=276>\
 Сравнение Ideogram][g] [@debugsenpai](c/1077.md)
-</td></tr><tr><td id=case-1082>
+</td><td id=case-1082>
 
 [<img src=assets/nb3/1082.jpg width=276>\
 Материал игрушки][g] [@doodlestein](c/1082.md)
-</td><td id=case-1086>
+</td></tr><tr><td id=case-1086>
 
 [<img src=assets/nb3/1086.jpg width=276>\
 Сказочная мода][g] [@punkhuri1](c/1086.md)
@@ -8740,11 +9036,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/1087.jpg width=276>\
 Арт-мода][g] [@punkhuri1](c/1087.md)
-</td></tr><tr><td id=case-1094>
+</td><td id=case-1094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>\
 Сравнение афиш][g] [@KinoviAI](c/1094.md)
-</td><td id=case-956>
+</td></tr><tr><td id=case-956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>\
 Ходьба по стене][g] [@nobtan_x25](c/956.md)
@@ -8752,11 +9048,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/957.jpg width=276>\
 Уличные портреты][g] [@harboriis](c/957.md)
-</td></tr><tr><td id=case-958>
+</td><td id=case-958>
 
 [<img src=assets/nb3/958.jpg width=276>\
 Свет в PixAI][g] [@Chillcy363725](c/958.md)
-</td><td id=case-959>
+</td></tr><tr><td id=case-959>
 
 [<img src=assets/nb3/959.jpg width=276>\
 Фактура портрета][g] [@yang3izc](c/959.md)
@@ -8764,11 +9060,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/960.jpg width=276>\
 Зимняя ночь][g] [@24recommend](c/960.md)
-</td></tr><tr><td id=case-961>
+</td><td id=case-961>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>\
 Сравнение с GPT Image][g] [@pyzoman1](c/961.md)
-</td><td id=case-962>
+</td></tr><tr><td id=case-962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>\
 Сравнение оптики][g] [@deweytn](c/962.md)
@@ -8776,11 +9072,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/963.jpg width=276>\
 Две пары с Muse][g] [@BiancaEzeanodo](c/963.md)
-</td></tr><tr><td id=case-964>
+</td><td id=case-964>
 
 [<img src=assets/nb3/964.jpg width=276>\
 Сравнение карточек][g] [@PochikoAIWorks](c/964.md)
-</td><td id=case-965>
+</td></tr><tr><td id=case-965>
 
 [<img src=assets/nb3/965.jpg width=276>\
 Портрет в опере][g] [@nansolooo](c/965.md)
@@ -8788,11 +9084,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>\
 История по координатам][g] [@albertocardenas](c/825.md)
-</td></tr><tr><td id=case-814>
+</td><td id=case-814>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]\
 [Мост остался красным][g] [@RayFernando1337](c/814.md)
-</td><td id=case-812>
+</td></tr><tr><td id=case-812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]\
 [Сравнение моделей][g] [@linusscales](c/812.md)
@@ -8800,11 +9096,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/810.jpg width=276>\
 Четыре схемы][g] [@MyPassion_M9T](c/810.md)
-</td></tr><tr><td id=case-805>
+</td><td id=case-805>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]\
 [Одиннадцать версий][g] [@cryptoninjanime](c/805.md)
-</td><td id=case-800>
+</td></tr><tr><td id=case-800>
 
 [<img src=assets/nb3/800.jpg width=276>\
 Перерисовка суперкара][g] [@wartech_ari](c/800.md)
@@ -8812,11 +9108,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/797.jpg width=276>\
 Постоянство деталей][g] [@kimmonismus](c/797.md)
-</td></tr><tr><td id=case-792>
+</td><td id=case-792>
 
 [<img src=assets/nb3/792.jpg width=276>\
 Платья с пайетками][g] [@asheem01](c/792.md)
-</td><td id=case-788>
+</td></tr><tr><td id=case-788>
 
 [<img src=assets/nb3/788.jpg width=276>\
 26 иероглифов][g] [@hanxuefei4848](c/788.md)
@@ -8824,11 +9120,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]\
 [Десять портретов][g] [@zawa_c_i](c/781.md)
-</td></tr><tr><td id=case-753>
+</td><td id=case-753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>\
 Три фотокалендаря][g] [@MrDasCreates](c/753.md)
-</td><td id=case-737>
+</td></tr><tr><td id=case-737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]\
 [Семь тестов][g] [@aibiceps](c/737.md)
@@ -8836,11 +9132,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]\
 [Три способа задать ноты][g] [@itsurboyevan](c/735.md)
-</td></tr><tr><td id=case-734>
+</td><td id=case-734>
 
 [<img src=assets/nb3/734.jpg width=276>\
 Неизменённые области][g] [@MayorKingAI](c/734.md)
-</td><td id=case-729>
+</td></tr><tr><td id=case-729>
 
 [<img src=assets/nb3/729.jpg width=276>\
 Турплакаты][g] [@Goodmanprotocol](c/729.md)
@@ -8848,11 +9144,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]\
 [Сравнение клипов][g] [@RealDavidIsrael](c/721.md)
-</td></tr><tr><td id=case-682>
+</td><td id=case-682>
 
 [<img src=assets/nb3/682.jpg width=276>\
 Лицо и свет][g] [@Dlife2026](c/682.md)
-</td><td id=case-679>
+</td></tr><tr><td id=case-679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]\
 [Пять промптов][g] [@chatx_ai](c/679.md)
@@ -8860,11 +9156,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]\
 [Восемь правок павильона][g] [@HBCoop\_](c/678.md)
-</td></tr><tr><td id=case-654>
+</td><td id=case-654>
 
 [<img src=assets/nb3/654.jpg width=276>\
 Сходство в раскадровке][g] [@keitaro_aigc](c/654.md)
-</td><td id=case-652>
+</td></tr><tr><td id=case-652>
 
 [<img src=assets/nb3/652.jpg width=276>\
 Карты героя][g] [@PochikoAIWorks](c/652.md)
@@ -8872,11 +9168,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/633.jpg width=276>\
 Проверить 24 сложные задачи генерации][g] [@padawanjoy](c/633.md)
-</td></tr><tr><td id=case-613>
+</td><td id=case-613>
 
 [<img src=assets/nb3/613.jpg width=276>\
 Убрать отражения с потерей деталей кружева][g] [@tankaru](c/613.md)
-</td><td id=case-612>
+</td></tr><tr><td id=case-612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]\
 [Вслепую сравнить три модели Nano Banana][g] [@JonMacBiz](c/612.md)
@@ -8884,11 +9180,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/611.jpg width=276>\
 Сравнить четыре модели на одном промпте][g] [@architectburak](c/611.md)
-</td></tr><tr><td id=case-610>
+</td><td id=case-610>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]\
 [Четыре фоторедактора][g] [@genel_ai](c/610.md)
-</td><td id=case-609>
+</td></tr><tr><td id=case-609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]\
 [Анимация рамена][g] [@HitPawJapan](c/609.md)
@@ -8896,11 +9192,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/608.jpg width=276>\
 Цвет и вырезка][g] [@aiko_ai_ai](c/608.md)
-</td></tr><tr><td id=case-607>
+</td><td id=case-607>
 
 [<img src=assets/nb3/607.jpg width=276>\
 Текст без правок][g] [@tetumemo](c/607.md)
-</td><td id=case-606>
+</td></tr><tr><td id=case-606>
 
 [<img src=assets/nb3/606.jpg width=276>\
 Сравнить Nano Banana 3 и Pro в 2K][g] [@kreavo_ai](c/606.md)
@@ -8908,11 +9204,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]\
 [Рабочие тесты][g] [@vanchYe](c/605.md)
-</td></tr><tr><td id=case-604>
+</td><td id=case-604>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]\
 [Слои плаката][g] [@atlas_cloud_ai](c/604.md)
-</td><td id=case-577>
+</td></tr><tr><td id=case-577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]\
 [Замерить время трёх моделей при 2K][g] [@PixelDojoAI](c/577.md)
@@ -8920,11 +9216,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/576.jpg width=276>\
 Где делить слои][g] [@kawasaki_aic](c/576.md)
-</td></tr><tr><td id=case-575>
+</td><td id=case-575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>\
 Три лендинга][g] [@MengTo](c/575.md)
-</td><td id=case-574>
+</td></tr><tr><td id=case-574>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>\
 Три модели и иероглифы][g] [@lionman888888](c/574.md)
@@ -8932,11 +9228,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]\
 [Сравнить три модели на 15 промптах][g] [@alin_zone](c/573.md)
-</td></tr><tr><td id=case-572>
+</td><td id=case-572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]\
 [Сравнить 12 сложных вырезов с SAM 3][g] [@LearnOpenCV](c/572.md)
-</td><td id=case-478>
+</td></tr><tr><td id=case-478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]\
 [Сравнение кубика Рубика с его отражением][g] [@TimJayas](c/478.md)
@@ -8944,11 +9240,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/489.jpg width=276>\
 Шум и текстура кожи][g] [@levelsio](c/489.md)
-</td></tr><tr><td id=case-490>
+</td><td id=case-490>
 
 [<img src=assets/nb3/490.jpg width=276>\
 Шесть тестов с картофелем][g] [@argofowl](c/490.md)
-</td><td id=case-482>
+</td></tr><tr><td id=case-482>
 
 [<img src=assets/nb3/482.jpg width=276>\
 Портрет за столом][g] [@maxxmalist](c/482.md)
@@ -8956,11 +9252,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/483.jpg width=276>\
 Портрет и еда][g] [@bidyut_io](c/483.md)
-</td></tr><tr><td id=case-458>
+</td><td id=case-458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]\
 [Бегущая кошка по двум словам][g] [@R2Cdev\_](c/458.md)
-</td><td id=case-456>
+</td></tr><tr><td id=case-456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>\
 Запрос о путешествии][g] [@gabugabu127](c/456.md)
@@ -8968,11 +9264,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/452.jpg width=276>\
 Замена текста на товаре][g] [@Peter05704721](c/452.md)
-</td></tr><tr><td id=case-447>
+</td><td id=case-447>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>\
 Продавец на рынке со складным телефоном][g] [@Kom_ccc](c/447.md)
-</td><td id=case-445>
+</td></tr><tr><td id=case-445>
 
 [<img src=assets/nb3/445.jpg width=276>\
 Уличный рынок][g] [@Wangsj111924](c/445.md)
@@ -8980,11 +9276,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>\
 Сравнение Nano Banana Pro и Nano Banana 3][g] [@AHSEUVOU15](c/443.md)
-</td></tr><tr><td id=case-440>
+</td><td id=case-440>
 
 [<img src=assets/nb3/440.jpg width=276>\
 Сравнение Grok Imagine с одной попыткой Nano Banana 3][g] [@brianisupercool](c/440.md)
-</td><td id=case-439>
+</td></tr><tr><td id=case-439>
 
 [<img src=assets/nb3/439.jpg width=276>\
 Проверка нижнего ракурса на четырёх моделях][g] [@PICARIN3739](c/439.md)
@@ -8992,11 +9288,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/434.jpg width=276>\
 Три модели на одном промпте][g] [@BeyondVector](c/434.md)
-</td></tr><tr><td id=case-432>
+</td><td id=case-432>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>\
 Результаты Nano Banana 3 и GPT][g] [@aronhouyu](c/432.md)
-</td><td id=case-431>
+</td></tr><tr><td id=case-431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>\
 Обложки статей][g] [@sep_is_heim](c/431.md)
@@ -9004,11 +9300,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]\
 [Стиль и точность][g] [@Gal_Zajc](c/426.md)
-</td></tr><tr><td id=case-425>
+</td><td id=case-425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]\
 [Семь тестов двух моделей][g] [@masahirochaen](c/425.md)
-</td><td id=case-415>
+</td></tr><tr><td id=case-415>
 
 [<img src=assets/nb3/415.jpg width=276>\
 Уличная мода][g] [@wheelchair_jap](c/415.md)
@@ -9016,11 +9312,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/413.jpg width=276>\
 Кино и Midjourney 9][g] [@trbdrk](c/413.md)
-</td></tr><tr><td id=case-409>
+</td><td id=case-409>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>\
 Сэндвич и кофе][g] [@n7wb1l](c/409.md)
-</td><td id=case-407>
+</td></tr><tr><td id=case-407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>\
 Ограничения доступа и экспорта в Flow][g] [@yabaishimarisu](c/407.md)
@@ -9028,11 +9324,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>\
 20 фигур][g] [@tatsumoto2222](c/404.md)
-</td></tr><tr><td id=case-392>
+</td><td id=case-392>
 
 [<img src=assets/nb3/392.jpg width=276>\
 Девять тестов][g] [@qianshuixia2026](c/392.md)
-</td><td id=case-389>
+</td></tr><tr><td id=case-389>
 
 [<img src=assets/nb3/389.jpg width=276>\
 Портреты и GPT][g] [@AdventureGenAI](c/389.md)
@@ -9040,11 +9336,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>\
 Свой стиль и оригинал][g] [@ImageGardener](c/379.md)
-</td></tr><tr><td id=case-377>
+</td><td id=case-377>
 
 [<img src=assets/nb3/377.jpg width=276>\
 Выбор тату][g] [@cesswhite\_](c/377.md)
-</td><td id=case-373>
+</td></tr><tr><td id=case-373>
 
 [<img src=assets/nb3/373.jpg width=276>\
 Сравнение четырёх 3D-иконок танков в 2K][g] [@ahmetmertugrul](c/373.md)
@@ -9052,11 +9348,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>\
 Четыре миниатюры][g] [@AutoIntelliMode](c/372.md)
-</td></tr><tr><td id=case-368>
+</td><td id=case-368>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>\
 Сравнение четырёх образов девочки-скелета][g] [@hone_sns](c/368.md)
-</td><td id=case-357>
+</td></tr><tr><td id=case-357>
 
 [<img src=assets/nb3/357.jpg width=276>\
 Скидка на японской листовке][g] [@\_Ta_tsu\_](c/357.md)
@@ -9064,11 +9360,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>\
 Сравнение Midjourney V9 и Nano Banana 3][g] [@ItsCuthulhu](c/355.md)
-</td></tr><tr><td id=case-346>
+</td><td id=case-346>
 
 [<img src=assets/nb3/346.jpg width=276>\
 Цвет за пять правок][g] [@yukky_lucky_3](c/346.md)
-</td><td id=case-343>
+</td></tr><tr><td id=case-343>
 
 [<img src=assets/nb3/343.jpg width=276>\
 Судебные рисунки][g] [@pdavisjones](c/343.md)
@@ -9076,11 +9372,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]\
 [Nano Banana 3 в рейтинге Artificial Analysis][g] [@ArtificialAnlys](c/342.md)
-</td></tr><tr><td id=case-336>
+</td><td id=case-336>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>\
 Сравнение прозрачных краёв волос и хромакея][g] [@hii_studio_jp](c/336.md)
-</td><td id=case-320>
+</td></tr><tr><td id=case-320>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]\
 [26 правок][g] [@altryne](usecases/320.md)
@@ -9088,11 +9384,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/317.jpg width=276>\
 Первые портреты][g] [@After_Dark_AI](usecases/317.md)
-</td></tr><tr><td id=case-314>
+</td><td id=case-314>
 
 [<img src=assets/nb3/314.jpg width=276>\
 Сравнение GPT Image, Nano Banana и Qwen][g] [@Earth_1729](usecases/314.md)
-</td><td id=case-305>
+</td></tr><tr><td id=case-305>
 
 [<img src=assets/nb3/305.jpg width=276>\
 Сравнение Nano Banana 3 и GPT на одном промпте][g] [@hijustsilvia](usecases/305.md)
@@ -9100,11 +9396,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>\
 Разделение героев][g] [@xhannimx](c/303.md)
-</td></tr><tr><td id=case-291>
+</td><td id=case-291>
 
 [<img src=assets/nb3/291.jpg width=276>\
 Сцены в Рио с ChatGPT и Nano Banana 3][g] [@kairogen_ai](usecases/291.md)
-</td><td id=case-289>
+</td></tr><tr><td id=case-289>
 
 [<img src=assets/nb3/289.jpg width=276>\
 Сравнение пропорций с GPT 2.5][g] [@guidolac](usecases/289.md)
@@ -9112,11 +9408,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/286.jpg width=276>\
 Броня в неоне][g] [@jeff_brito](c/286.md)
-</td></tr><tr><td id=case-285>
+</td><td id=case-285>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]\
 [Слои рекламы духов][g] [@Whiskyxmph](usecases/285.md)
-</td><td id=case-276>
+</td></tr><tr><td id=case-276>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>\
 Сравнение изображений Wan и Nano Banana 3][g] [@BigAbdulWeb3](usecases/276.md)
@@ -9124,11 +9420,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>\
 Реализм Midjourney][g] [@wartech_ari](c/260.md)
-</td></tr><tr><td id=case-258>
+</td><td id=case-258>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>\
 Сравнение результатов Sunburst и Nano Banana 3][g] [@cryptowithORO](usecases/258.md)
-</td><td id=case-256>
+</td></tr><tr><td id=case-256>
 
 [<img src=assets/nb3/256.jpg width=276>\
 42 сравнения][g] [@\_halshin](usecases/256.md)
@@ -9136,11 +9432,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/254.jpg width=276>\
 Четыре модели и два фотографических брифа][g] [@kalamimi27](c/254.md)
-</td></tr><tr><td id=case-253>
+</td><td id=case-253>
 
 [<img src=assets/nb3/253.jpg width=276>\
 Сравнение Gemini и ChatGPT на одинаковых промптах][g] [@redataoualdzn](usecases/253.md)
-</td><td id=case-249>
+</td></tr><tr><td id=case-249>
 
 [<img src=assets/nb3/249.jpg width=276>\
 Тест жестов и отражений в двух моделях][g] [@Solivagant7777](c/249.md)
@@ -9148,11 +9444,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/246.jpg width=276>\
 Тест стереограммы со скрытым словом][g] [@UFO2002616](usecases/246.md)
-</td></tr><tr><td id=case-241>
+</td><td id=case-241>
 
 [<img src=assets/nb3/241.jpg width=276>\
 Повтор промптов][g] [@alicehan_ai](usecases/241.md)
-</td><td id=case-239>
+</td></tr><tr><td id=case-239>
 
 [<img src=assets/nb3/239.jpg width=276>\
 Сравнение двух изображений на тему McDonald’s][g] [@ciaoalfi](c/239.md)
@@ -9160,11 +9456,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/238.jpg width=276>\
 Сравнение результатов трёх моделей в Krea][g] [@WolfRiccardo](usecases/238.md)
-</td></tr><tr><td id=case-236>
+</td><td id=case-236>
 
 [<img src=assets/nb3/236.jpg width=276>\
 Сравнение Nano Banana 3, 2 и Pro][g] [@heybrettbell](usecases/236.md)
-</td><td id=case-233>
+</td></tr><tr><td id=case-233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]\
 [Пять задач с фото][g] [@figmaweave](usecases/233.md)
@@ -9172,11 +9468,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>\
 Один промпт для семи моделей изображений][g] [@TheOatmilkFan](usecases/231.md)
-</td></tr><tr><td id=case-225>
+</td><td id=case-225>
 
 [<img src=assets/nb3/225.jpg width=276>\
 Сравнение трёх версий Nano Banana в Flow][g] [@sion41754400](usecases/225.md)
-</td><td id=case-219>
+</td></tr><tr><td id=case-219>
 
 [<img src=assets/nb3/219.jpg width=276>\
 Сравнение освещения портрета в зимнем кафе][g] [@liyue_ai](c/219.md)
@@ -9184,11 +9480,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]\
 [Проверка фона][g] [@softreviewed](usecases/213.md)
-</td></tr><tr><td id=case-212>
+</td><td id=case-212>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>\
 Сравнение трёх моделей для стикеров LINE][g] [@CartonnageArt_Y](c/212.md)
-</td><td id=case-210>
+</td></tr><tr><td id=case-210>
 
 [<img src=assets/nb3/210.jpg width=276>\
 Предметы и GPT][g] [@rrmdp](usecases/210.md)
@@ -9196,11 +9492,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>\
 Шесть моделей на одном портретном промпте][g] [@xulijian1994](c/12.md)
-</td></tr><tr><td id=case-13>
+</td><td id=case-13>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>\
 Школьники после уроков на рубеже веков][g] [@wanxubo](c/13.md)
-</td><td id=case-14>
+</td></tr><tr><td id=case-14>
 
 [<img src=assets/nb3/14.jpg width=276>\
 Две модели в девяти визуальных сценариях][g] [@ZondarkAI](c/14.md)
@@ -9208,11 +9504,11 @@ QR-код на рекламе в метро][g] [@fofrAI](c/9.md)
 
 [<img src=assets/nb3/15.jpg width=276>\
 Портреты в сумерках][g] [@simonecanciello](c/15.md)
-</td></tr><tr><td id=case-16>
+</td><td id=case-16>
 
 [<img src=assets/nb3/16.jpg width=276>\
 Портреты в игровой комнате в двух версиях][g] [@Just_sharon7](c/16.md)
-</td><td id=case-17>
+</td></tr><tr><td id=case-17>
 
 [<img src=assets/nb3/17.jpg width=276>\
 UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
@@ -9220,11 +9516,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>\
 Кадр Minecraft][g] [@Angaisb\_](c/18.md)
-</td></tr><tr><td id=case-19>
+</td><td id=case-19>
 
 [<img src=assets/nb3/19.jpg width=276>\
 Семь чашек кофе][g] [@ozansihay](c/19.md)
-</td><td id=case-20>
+</td></tr><tr><td id=case-20>
 
 [<img src=assets/nb3/20.jpg width=276>\
 Четыре модели с одним референсом внешности][g] [@ozansihay](c/20.md)
@@ -9232,11 +9528,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=assets/nb3/21.jpg width=276>\
 Руки и три чашки][g] [@ozansihay](c/21.md)
-</td></tr><tr><td id=case-22>
+</td><td id=case-22>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>\
 Сравнение сцены с часовщиком по 21 критерию][g] [@Inmerson](c/22.md)
-</td><td id=case-26>
+</td></tr><tr><td id=case-26>
 
 [<img src=assets/nb3/26.jpg width=276>\
 Фото на скамейке][g] [@sulfursz](c/26.md)
@@ -9244,11 +9540,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=assets/nb3/27.jpg width=276>\
 Макро часов][g] [@maxxmalist](c/27.md)
-</td></tr><tr><td id=case-28>
+</td><td id=case-28>
 
 [<img src=assets/nb3/28.jpg width=276>\
 Сравнение ночных селфи на заднем сиденье][g] [@Octoberry](c/28.md)
-</td><td id=case-29>
+</td></tr><tr><td id=case-29>
 
 [<img src=assets/nb3/29.jpg width=276>\
 Сравнение ночных портретов в ресторане][g] [@katedeyneka](c/29.md)
@@ -9256,11 +9552,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=assets/nb3/32.jpg width=276>\
 Селфи дома][g] [@Bhavani_00007](c/32.md)
-</td></tr><tr><td id=case-33>
+</td><td id=case-33>
 
 [<img src=assets/nb3/33.jpg width=276>\
 Город в карманных часах][g] [@RezAIT00](c/33.md)
-</td><td id=case-34>
+</td></tr><tr><td id=case-34>
 
 [<img src=assets/nb3/34.jpg width=276>\
 Сходство в стиле 70-х][g] [@SahilPanhotra](c/34.md)
@@ -9268,11 +9564,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=assets/nb3/137.jpg width=276>\
 Проверка отражения кубика Рубика][g] [@AcerFur](usecases/137.md)
-</td></tr><tr><td id=case-138>
+</td><td id=case-138>
 
 [<img src=assets/nb3/138.jpg width=276>\
 Решение одного лабиринта двумя моделями][g] [@ishuagra02](usecases/138.md)
-</td><td id=case-139>
+</td></tr><tr><td id=case-139>
 
 [<img src=assets/nb3/139.jpg width=276>\
 Сравнение деталей портрета у двух моделей][g] [@masahirochaen](usecases/139.md)
@@ -9280,11 +9576,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]\
 [Правки в Sunburst][g] [@relferreira](usecases/141.md)
-</td></tr><tr><td id=case-143>
+</td><td id=case-143>
 
 [<img src=assets/nb3/143.jpg width=276>\
 Сохранение стиля по референсу SDXL][g] [@funifuni365](usecases/143.md)
-</td><td id=case-144>
+</td></tr><tr><td id=case-144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>\
 Один герой, две модели][g] [@dokken92047824](usecases/144.md)
@@ -9292,11 +9588,11 @@ UGC в 4 моделях][g] [@DavidRunsAds](c/17.md)
 
 [<img src=assets/nb3/145.jpg width=276>\
 Сравнение двух версий Nano Banana и Grok][g] [@rhedak1](usecases/145.md)
-</td></tr><tr><td id=case-146>
+</td><td id=case-146>
 
 [<img src=assets/nb3/146.jpg width=276>\
 Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukiakari_girl](usecases/146.md)
-</td><td id=case-147>
+</td></tr><tr><td id=case-147>
 
 [<img src=assets/nb3/147.jpg width=276>\
 Сохранение стиля у трёх версий Nano Banana][g] [@barz076](usecases/147.md)
@@ -9304,11 +9600,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=assets/nb3/148.jpg width=276>\
 Один промпт в первой и третьей генерации][g] [@ObsceneSelene](usecases/148.md)
-</td></tr><tr><td id=case-150>
+</td><td id=case-150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>\
 Сравнение моделей на пяти сложных промптах][g] [@leploutos](usecases/150.md)
-</td><td id=case-151>
+</td></tr><tr><td id=case-151>
 
 [<img src=assets/nb3/151.jpg width=276>\
 Две модели в 4K с высоким уровнем рассуждения][g] [@notjazii](usecases/151.md)
@@ -9316,11 +9612,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]\
 [Видео сравнения моделей на 100 промптах][g] [@devdivygoyal](usecases/152.md)
-</td></tr><tr><td id=case-154>
+</td><td id=case-154>
 
 [<img src=assets/nb3/154.jpg width=276>\
 Две модели на одном общем промпте][g] [@jasonugc](usecases/154.md)
-</td><td id=case-155>
+</td></tr><tr><td id=case-155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>\
 Фотореализм и ретушь][g] [@xiangning0](usecases/155.md)
@@ -9328,11 +9624,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=assets/nb3/156.jpg width=276>\
 Восприятие текстуры в разных версиях][g] [@VOID_SwimAIART](usecases/156.md)
-</td></tr><tr><td id=case-157>
+</td><td id=case-157>
 
 [<img src=assets/nb3/157.jpg width=276>\
 Два изображения по одному промпту][g] [@sab8a](usecases/157.md)
-</td><td id=case-158>
+</td></tr><tr><td id=case-158>
 
 [<img src=assets/nb3/158.jpg width=276>\
 Визуальные трактовки одного промпта][g] [@gingerpreneur1](usecases/158.md)
@@ -9340,11 +9636,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>\
 Схема животной клетки][g] [@pigeon\_\_s](usecases/159.md)
-</td></tr><tr><td id=case-160>
+</td><td id=case-160>
 
 [<img src=assets/nb3/160.jpg width=276>\
 Сравнение реализма и цветового оттенка][g] [@Octoberry](usecases/160.md)
-</td><td id=case-161>
+</td></tr><tr><td id=case-161>
 
 [<img src=assets/nb3/161.jpg width=276>\
 Сравнение фотореализма двух моделей][g] [@NovaXCode](usecases/161.md)
@@ -9352,11 +9648,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]\
 [Счёт в Стамбуле][g] [@hakki_alkan](usecases/162.md)
-</td></tr><tr><td id=case-164>
+</td><td id=case-164>
 
 [<img src=assets/nb3/164.jpg width=276>\
 Сравнение предпочтений по реалистичности][g] [@ash_twtz](usecases/164.md)
-</td><td id=case-165>
+</td></tr><tr><td id=case-165>
 
 [<img src=assets/nb3/165.jpg width=276>\
 Сравнение с 2.1][g] [@daveeyyy\_](usecases/165.md)
@@ -9364,11 +9660,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=assets/nb3/166.jpg width=276>\
 Один запрос][g] [@LuminaBench](usecases/166.md)
-</td></tr><tr><td id=case-167>
+</td><td id=case-167>
 
 [<img src=assets/nb3/167.jpg width=276>\
 Два кадра 4K][g] [@Angaisb\_](usecases/167.md)
-</td><td id=case-168>
+</td></tr><tr><td id=case-168>
 
 [<img src=assets/nb3/168.jpg width=276>\
 Апскейл до 8K рядом с GPT Image Sunburst][g] [@pankajkumar_dev](usecases/168.md)
@@ -9376,11 +9672,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=assets/nb3/798.jpg width=276>\
 Четыре стиля Gemini][g] [@sheriff377](c/798.md)
-</td></tr><tr><td id=case-648>
+</td><td id=case-648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]\
 [Стиль часов][g] [@yvchengshanren](c/648.md)
-</td><td id=case-486>
+</td></tr><tr><td id=case-486>
 
 [<img src=assets/nb3/486.jpg width=276>\
 Темы раннего доступа][g] [@IamEmily2050](c/486.md)
@@ -9388,11 +9684,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>\
 Парфе по открытому промпту][g] [@Yusuke_Nakan0](c/455.md)
-</td></tr><tr><td id=case-446>
+</td><td id=case-446>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>\
 Пакетная генерация][g] [@Suzukiphill](c/446.md)
-</td><td id=case-444>
+</td></tr><tr><td id=case-444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>\
 Грядка капусты][g] [@ky0314](c/444.md)
@@ -9400,11 +9696,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]\
 [Шесть сцен на одном редактируемом холсте][g] [@FuzzbucketAI](usecases/292.md)
-</td></tr><tr><td id=case-180>
+</td><td id=case-180>
 
 [<img src=assets/nb3/180.jpg width=276>\
 Критика сгенерированного веб-дизайна][g] [@AdamHoltererer](usecases/180.md)
-</td><td id=case-132>
+</td></tr><tr><td id=case-132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>\
 Генерация образцов в трёх стилях][g] [@orcdev](usecases/132.md)
@@ -9412,11 +9708,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=assets/nb3/131.jpg width=276>\
 Проверка образца в 8K из Magnific][g] [@jerrod_lew](usecases/131.md)
-</td></tr><tr><td id=case-86>
+</td><td id=case-86>
 
 [<img src=assets/nb3/86.jpg width=276>\
 Стиль и кандзи][g] [@studio_yebisu](usecases/86.md)
-</td><td id=case-85>
+</td></tr><tr><td id=case-85>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]\
 [Маски, слои, SVG и масштабирование][g] [@rpnickson](usecases/85.md)
@@ -9424,11 +9720,11 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [От правки к экспорту][g] [@crlaze](usecases/82.md)
-</td></tr><tr><td id=case-76>
+</td><td id=case-76>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]\
 [Бытовые сцены][g] [@seiiiiiiiiiiru](usecases/76.md)
-</td><td id=case-36>
+</td></tr><tr><td id=case-36>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 Запрос на реализм, смену стиля и юмор][g] [@chetaslua](c/36.md)
@@ -9436,19 +9732,19 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
 [Пять промптов в демо Picsart Forge][g] [@Picsart](c/24.md)
-</td></tr><tr><td id=case-10>
+</td><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
 Макет экрана финансового аналитика][g] [@venturetwins](c/10.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Примеры с оригинальными промптами (462)</summary>
+<summary>✍️ Примеры с оригинальными промптами (482)</summary>
 
-[2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1729](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1729](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
+[2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1729](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1729](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -9522,12 +9818,13 @@ Nano Banana 2 Lite, 2.1 и 3 на одной иллюстрации][g] [@tsukia
 
 **Изучите реальные сценарии работы с Nano Banana 3 и оригинальные промпты.**
 
-[Галерея Nano Banana 3](#nano-banana-3-gallery) (2247) · [Галерея промптов Nano Banana 2](#nano-banana-2-gallery) (96)
+[Галерея Nano Banana 3](#nano-banana-3-gallery) (2321) · [Галерея промптов Nano Banana 2](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 Новости
 
+- **December 27, 2026:** В галерею Nano Banana 3 добавили 75 примеров, из них 20 с оригинальными промптами.
 - **December 26, 2026:** В галерею Nano Banana 3 добавили 158 примеров, из них 37 с оригинальными промптами.
 - **December 25, 2026:** В галерею Nano Banana 3 добавили 100 примеров, из них 25 с оригинальными промптами.
 - **December 24, 2026:** В галерею Nano Banana 3 добавили 108 примеров, из них 22 с оригинальными промптами.
