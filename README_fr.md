@@ -79,35 +79,35 @@ Les cinq compétences acceptent [EvoLink MCP](https://evolink.ai/mcp?utm_source=
 <summary>📑 Sommaire</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Galerie Nano Banana 3](#nano-banana-3-gallery) (2091)
-  - [🎭 Live2D · 2D interactive](#live2d) (193)
-  - [🌐 Conception web](#web) (177)
-    - [Sites à effet de parallaxe](#web-parallax) (44)
-    - [Sites interactifs](#web-interactive) (133)
-  - [🎮 Création de jeux vidéo](#game-assets) (229)
-    - [Sprites et planches de sprites](#game-sprites) (80)
-    - [Jeux jouables](#game-playable) (71)
-    - [Décors et autres éléments de jeu](#game-scenes) (78)
-  - [🧊 Textures 3D et Blender](#3d-texture-blender) (131)
-  - [🎨 Design professionnel](#design) (726)
-    - [Identité de marque et publicité](#branding) (48)
-    - [E-commerce et maquettes](#ecommerce) (57)
-    - [Affiches et graphisme](#posters) (58)
+- [🎬 Galerie Nano Banana 3](#nano-banana-3-gallery) (2247)
+  - [🎭 Live2D · 2D interactive](#live2d) (200)
+  - [🌐 Conception web](#web) (185)
+    - [Sites à effet de parallaxe](#web-parallax) (46)
+    - [Sites interactifs](#web-interactive) (139)
+  - [🎮 Création de jeux vidéo](#game-assets) (244)
+    - [Sprites et planches de sprites](#game-sprites) (86)
+    - [Jeux jouables](#game-playable) (74)
+    - [Décors et autres éléments de jeu](#game-scenes) (84)
+  - [🧊 Textures 3D et Blender](#3d-texture-blender) (138)
+  - [🎨 Design professionnel](#design) (793)
+    - [Identité de marque et publicité](#branding) (50)
+    - [E-commerce et maquettes](#ecommerce) (59)
+    - [Affiches et graphisme](#posters) (61)
     - [Affiches et cartes en 2,5D](#poster-25d) (43)
-    - [Personnages et illustration](#illustration) (129)
-    - [Photographie et retouche](#photography) (169)
-    - [Storyboards et graphisme animé](#storyboards) (155)
-    - [Infographies](#data-viz) (35)
-    - [Architecture et aménagement intérieur](#architecture) (32)
-  - [💬 Bande dessinée](#comics) (49)
-  - [🌍 Panoramas à 360° et réalité virtuelle](#panoramas) (20)
-  - [🛠️ Fonctions principales](#capabilities) (249)
-    - [Perception visuelle](#perception) (89)
-    - [Séparation des calques](#layers) (58)
+    - [Personnages et illustration](#illustration) (152)
+    - [Photographie et retouche](#photography) (180)
+    - [Storyboards et graphisme animé](#storyboards) (175)
+    - [Infographies](#data-viz) (38)
+    - [Architecture et aménagement intérieur](#architecture) (35)
+  - [💬 Bande dessinée](#comics) (53)
+  - [🌍 Panoramas à 360° et réalité virtuelle](#panoramas) (21)
+  - [🛠️ Fonctions principales](#capabilities) (266)
+    - [Perception visuelle](#perception) (90)
+    - [Séparation des calques](#layers) (59)
     - [SVG modifiable](#svg) (17)
-    - [Retouche locale et modifications successives](#editing) (85)
-  - [🧪 Comparaisons et limites](#comparisons) (334)
-  - [✍️ Cas avec prompts d’origine](#prompts) (425)
+    - [Retouche locale et modifications successives](#editing) (100)
+  - [🧪 Comparaisons et limites](#comparisons) (364)
+  - [✍️ Cas avec prompts d’origine](#prompts) (462)
 - [🍌 Galerie de prompts Nano Banana 2](#nano-banana-2-gallery) (96)
   - [📸 Photographie de produits](#category-1) (2)
   - [👤 Photoréalisme et portraits](#category-2) (8)
@@ -136,7 +136,7 @@ Les cinq compétences acceptent [EvoLink MCP](https://evolink.ai/mcp?utm_source=
 
 ## 🎬 Galerie Nano Banana 3
 
-2091 cas, dont 425 accompagnés des prompts originaux. Les fiches détaillées sont en anglais.
+2247 cas, dont 462 accompagnés des prompts originaux. Les fiches détaillées sont en anglais.
 
 Cliquez sur le @nom pour lire le cas et voir la source.
 
@@ -153,22 +153,57 @@ Cliquez sur le @nom pour lire le cas et voir la source.
 🎭 Créez le vôtre : [installer le skill Live2D](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-2011 width=33%>
+<tr><td id=case-2111 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif width=276>][g]\
+[Séparation des calques · 46][g]\
+[@hAru_mAki_ch](usecases/nb3-2111.md)
+</td><td id=case-2112 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif width=276>][g]\
+[Expressions · 3×3][g]\
+[@yskim_3271](usecases/nb3-2112.md)
+</td><td id=case-2113 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif width=276>][g]\
+[Modélisation des dents][g]\
+[@yskim_3271](usecases/nb3-2113.md)
+</td></tr><tr><td id=case-2114>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif width=276>][g]\
+[Séparation des calques · PNG][g]\
+[@gemini_ut_lab](usecases/nb3-2114.md)
+</td><td id=case-2115>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63052b144.jpg width=276>\
+Expressions][g]\
+[@CatRick_A](usecases/nb3-2115.md)
+</td><td id=case-2116>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e543e5380.jpg width=276>\
+Expressions · Opus][g]\
+[@saruda_ken](usecases/nb3-2116.md)
+</td></tr><tr><td id=case-2153>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48040b5e71.gif width=276>][g]\
+[Séparation des calques · 4][g]\
+[@makeryinc](usecases/nb3-2153.md)
+</td><td id=case-2011>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c67d709d50.gif width=276>][g]\
 [Séparation des calques · Xianyue][g]\
 [@weixinlll](c/2011.md)
-</td><td id=case-2012 width=33%>
+</td><td id=case-2012>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c7b43a275.jpg width=276>\
 Vues multiples · 3×3][g]\
 [@144151](c/2012.md)
-</td><td id=case-2013 width=33%>
+</td></tr><tr><td id=case-2013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9694e75b34.gif width=276>][g]\
 [Calques du visage · Iris][g]\
 [@yskim_3271](c/2013.md)
-</td></tr><tr><td id=case-2014>
+</td><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
 [Dialogue vocal][g]\
@@ -178,12 +213,12 @@ Vues multiples · 3×3][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eaff77ca4c.jpg width=276>\
 Fiches de personnage · 5×][g]\
 [@hAru_mAki_ch](c/2015.md)
-</td><td id=case-2016>
+</td></tr><tr><td id=case-2016>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fecdbc1ab7.jpg width=276>\
 Vues multiples · ±72°][g]\
 [@jksiuwu-ai](c/2016.md)
-</td></tr><tr><td id=case-1903>
+</td><td id=case-1903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9ece2e0da.jpg width=276>\
 Rig du personnage · Aoi][g]\
@@ -193,12 +228,12 @@ Rig du personnage · Aoi][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41e6fff38c.jpg width=276>\
 Synchronisation labiale · 月蝕綺譚][g]\
 [@IHayato](usecases/nb3-1904.md)
-</td><td id=case-1905>
+</td></tr><tr><td id=case-1905>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/368587d6b0.jpg width=276>\
 Séparation des calques · 6][g]\
 [@gembashift_jp](c/1905.md)
-</td></tr><tr><td id=case-1906>
+</td><td id=case-1906>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f77af5aca.gif width=276>][g]\
 [Rig du personnage · Iki][g]\
@@ -208,12 +243,12 @@ Séparation des calques · 6][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f6c87296b.gif width=276>][g]\
 [Synchronisation labiale · LOGICA v2][g]\
 [@ArcBlanc_Lab](usecases/nb3-1907.md)
-</td><td id=case-1908>
+</td></tr><tr><td id=case-1908>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e7c32dd07.gif width=276>][g]\
 [Rig du personnage · Keshin2D][g]\
 [@rotejin](usecases/nb3-1908.md)
-</td></tr><tr><td id=case-1745>
+</td><td id=case-1745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f8062610c.gif width=276>][g]\
 [Rig du personnage · Cubism][g]\
@@ -223,12 +258,12 @@ Séparation des calques · 6][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e1d5aa00a.jpg width=276>\
 Calques du visage][g]\
 [@FushimiAiko](c/1746.md)
-</td><td id=case-1747>
+</td></tr><tr><td id=case-1747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fea3c251db.gif width=276>][g]\
 [Avatar par webcam · Antigravity][g]\
 [@shinnamo_ai](usecases/nb3-1747.md)
-</td></tr><tr><td id=case-1748>
+</td><td id=case-1748>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64fb3b8ed6.jpg width=276>\
 Aperçu interactif · Aura Motion][g]\
@@ -238,12 +273,12 @@ Aperçu interactif · Aura Motion][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b44a09ac0d.gif width=276>][g]\
 [Double incrustation · KomaRig][g]\
 [@sheepsheepLeo](usecases/nb3-1749.md)
-</td><td id=case-1750>
+</td></tr><tr><td id=case-1750>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24422b369.gif width=276>][g]\
 [Avatar par webcam · See-through][g]\
 [@toracoP](usecases/nb3-1750.md)
-</td></tr><tr><td id=case-1751>
+</td><td id=case-1751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44966c0fd6.jpg width=276>\
 Calques du visage · 5 × 5][g]\
@@ -253,12 +288,12 @@ Calques du visage · 5 × 5][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de66866d3.gif width=276>][g]\
 [Synchronisation labiale · Kling][g]\
 [@nakazakifam](usecases/nb3-1752.md)
-</td><td id=case-1753>
+</td></tr><tr><td id=case-1753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d5cb3d494.gif width=276>][g]\
 [Changements de tenue · Alice][g]\
 [@AIiswonder](usecases/nb3-1753.md)
-</td></tr><tr><td id=case-1754>
+</td><td id=case-1754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c55d8ea7f3.gif width=276>][g]\
 [Clip musical · はるはるふろりあ][g]\
@@ -268,12 +303,12 @@ Calques du visage · 5 × 5][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e157fcb21.jpg width=276>\
 Calques du visage · 8][g]\
 [@onomatoai](usecases/nb3-1755.md)
-</td><td id=case-1711>
+</td></tr><tr><td id=case-1711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5ddf15a50.gif width=276>][g]\
 [Expressions au fil des répliques][g]\
 [@IHayato](usecases/nb3-1711.md)
-</td></tr><tr><td id=case-1712>
+</td><td id=case-1712>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a541797469.gif width=276>][g]\
 [Réglages de l’avatar Muse après découpe][g]\
@@ -283,12 +318,12 @@ Calques du visage · 8][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91282572b.jpg width=276>\
 Baek Sundeok en 46 éléments transparents][g]\
 [@fregmented](usecases/nb3-1713.md)
-</td><td id=case-1665>
+</td></tr><tr><td id=case-1665>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3b3c602a.jpg width=276>\
 Yeux et bouches du narrateur chibi][g]\
 [@studi0_HaO](usecases/nb3-1665.md)
-</td></tr><tr><td id=case-1666>
+</td><td id=case-1666>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/798a8cc77a.jpg width=276>\
 Défauts des calques des yeux et de la jupe][g]\
@@ -298,12 +333,12 @@ Défauts des calques des yeux et de la jupe][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif width=276>][g]\
 [Kirie conserve la position des éléments][g]\
 [@Francesco149](c/1668.md)
-</td><td id=case-1551>
+</td></tr><tr><td id=case-1551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]\
 [Fille baleine en 27 pièces][g]\
 [@HermitST_Art](usecases/nb3-1551.md)
-</td></tr><tr><td id=case-1552>
+</td><td id=case-1552>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]\
 [27 consignes et un carillon][g]\
@@ -313,12 +348,12 @@ Défauts des calques des yeux et de la jupe][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]\
 [Calques Live2D en un clic][g]\
 [@mengmengair](usecases/nb3-1553.md)
-</td><td id=case-1554>
+</td></tr><tr><td id=case-1554>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46849ff97d.jpg width=276>\
 Liserés blancs des boucles][g]\
 [@yamae_rigger](usecases/nb3-1554.md)
-</td></tr><tr><td id=case-1555>
+</td><td id=case-1555>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a847df5b3.jpg width=276>\
 Calques pour Rive][g]\
@@ -328,12 +363,12 @@ Calques pour Rive][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]\
 [Synchronisation labiale de Sakuya][g]\
 [@cryptoninjanime](usecases/nb3-1556.md)
-</td><td id=case-1422>
+</td></tr><tr><td id=case-1422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]\
 [Concert dans le navigateur][g]\
 [@gaogao_1192](usecases/nb3-1422.md)
-</td></tr><tr><td id=case-1423>
+</td><td id=case-1423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]\
 [Photo anniversaire de NOA][g]\
@@ -343,72 +378,72 @@ Calques pour Rive][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]\
 [Huit éléments animés][g]\
 [@onomatoai](usecases/nb3-1424.md)
-</td><td id=case-1425>
+</td></tr><tr><td id=case-1425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]\
 [Rig à partir de deux vues][g]\
 [@SushiNFTart](usecases/nb3-1425.md)
-</td></tr><tr><td id=case-1426>
+</td><td id=case-1426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]\
 [Six calques et quatre expressions][g]\
 [@VFXDESK](usecases/nb3-1426.md)
 </td><td id=case-1427>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b589ba39ea.jpg width=276>\
+[<img src=assets/nb3/1427.jpg width=276>\
 Cinq avatars en chinois][g]\
 [@Sonata1015](usecases/nb3-1427.md)
-</td><td id=case-1428>
+</td></tr><tr><td id=case-1428>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>\
 Quatre avatars américains][g]\
 [@Sonata1015](usecases/nb3-1428.md)
-</td></tr><tr><td id=case-1429>
+</td><td id=case-1429>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d8bef2ec.jpg width=276>\
+[<img src=assets/nb3/1429.jpg width=276>\
 Trois formes de bouche pour Leo][g]\
 [@qhgksdlrrj24-cyber](usecases/nb3-1429.md)
 </td><td id=case-1432>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7038af421.jpg width=276>\
+[<img src=assets/nb3/1432.jpg width=276>\
 Portrait pour Muse][g]\
 [@riddi0908](usecases/nb3-1432.md)
-</td><td id=case-1449>
+</td></tr><tr><td id=case-1449>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]\
 [NOA en 2D et 3D][g]\
 [@CANINGUM](usecases/nb3-1449.md)
-</td></tr><tr><td id=case-1325>
+</td><td id=case-1325>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c2b5857566.jpg width=276>\
+[<img src=assets/nb3/1325.jpg width=276>\
 De 32 pièces à 51 calques][g]\
 [@Fenglin-Maple](usecases/nb3-1325.md)
 </td><td id=case-1327>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a56f52377.jpg width=276>\
+[<img src=assets/nb3/1327.jpg width=276>\
 Mahiro en quatre passes][g]\
 [@DarkTama](usecases/nb3-1327.md)
-</td><td id=case-1328>
+</td></tr><tr><td id=case-1328>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7fdd2fc271.jpg width=276>\
+[<img src=assets/nb3/1328.jpg width=276>\
 Mini marin en uniforme][g]\
 [@guxixi278](usecases/nb3-1328.md)
-</td></tr><tr><td id=case-1329>
+</td><td id=case-1329>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a7470c002.jpg width=276>\
+[<img src=assets/nb3/1329.jpg width=276>\
 Béret et tresse de Qianwen][g]\
 [@guxixi278](usecases/nb3-1329.md)
 </td><td id=case-1330>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28e8075127.jpg width=276>\
+[<img src=assets/nb3/1330.jpg width=276>\
 Avatar baleine en pied][g]\
 [@guxixi278](usecases/nb3-1330.md)
-</td><td id=case-1207>
+</td></tr><tr><td id=case-1207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]\
 [Le regard précède la rotation][g]\
 [@TqMiracle18260](c/1207.md)
-</td></tr><tr><td id=case-1208>
+</td><td id=case-1208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]\
 [Joues gonflées du renard][g]\
@@ -418,42 +453,42 @@ Avatar baleine en pied][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]\
 [Mouvement décalé du ruban][g]\
 [@shinshin86](usecases/nb3-1209.md)
-</td><td id=case-1210>
+</td></tr><tr><td id=case-1210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]\
 [Pincement et éclairage][g]\
 [@AlexTanbz](usecases/nb3-1210.md)
-</td></tr><tr><td id=case-1211>
+</td><td id=case-1211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]\
 [Profondeur en mouvement][g]\
 [@PSueoka55133](usecases/nb3-1211.md)
 </td><td id=case-1212>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf26997914.jpg width=276>\
+[<img src=assets/nb3/1212.jpg width=276>\
 Références d’expression][g]\
 [@RUsaginee3](usecases/nb3-1212.md)
-</td><td id=case-1213>
+</td></tr><tr><td id=case-1213>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a13f83da70.jpg width=276>\
+[<img src=assets/nb3/1213.jpg width=276>\
 Profondeur et éclairage][g]\
 [@duramirmagus](usecases/nb3-1213.md)
-</td></tr><tr><td id=case-1214>
+</td><td id=case-1214>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac50b19988.jpg width=276>\
+[<img src=assets/nb3/1214.jpg width=276>\
 Jingjing en 48 calques][g]\
 [@Hidcote](usecases/nb3-1214.md)
 </td><td id=case-1215>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/583bac01f4.jpg width=276>\
+[<img src=assets/nb3/1215.jpg width=276>\
 KKY en 50 pièces][g]\
 [@InaniPupp](usecases/nb3-1215.md)
-</td><td id=case-1102>
+</td></tr><tr><td id=case-1102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]\
 [43 calques et 58 commandes][g]\
 [@DreamErislia](usecases/nb3-1102.md)
-</td></tr><tr><td id=case-1103>
+</td><td id=case-1103>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]\
 [Synchronisation labiale de profil][g]\
@@ -463,12 +498,12 @@ KKY en 50 pièces][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]\
 [Clignement en huit secondes][g]\
 [@TqMiracle18260](c/1104.md)
-</td><td id=case-1105>
+</td></tr><tr><td id=case-1105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]\
 [Mouvement des oreilles et de la queue][g]\
 [@PSueoka55133](usecases/nb3-1105.md)
-</td></tr><tr><td id=case-1106>
+</td><td id=case-1106>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]\
 [Avatar en direct][g]\
@@ -478,12 +513,12 @@ KKY en 50 pièces][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]\
 [Théâtre d’ombres][g]\
 [@yihui_indie](usecases/nb3-1107.md)
-</td><td id=case-1185>
+</td></tr><tr><td id=case-1185>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a8263a18.jpg width=276>\
+[<img src=assets/nb3/1185.jpg width=276>\
 Lily en 38 calques][g]\
 [@vivianhaydon](usecases/nb3-1185.md)
-</td></tr><tr><td id=case-1186>
+</td><td id=case-1186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]\
 [Capuche et lanterne][g]\
@@ -493,12 +528,12 @@ Lily en 38 calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]\
 [Clignement en neuf étapes][g]\
 [@HGNICK](usecases/nb3-1187.md)
-</td><td id=case-966>
+</td></tr><tr><td id=case-966>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]\
 [77 pièces sur mobile][g]\
 [@hiyori_oshilife](usecases/nb3-966.md)
-</td></tr><tr><td id=case-967>
+</td><td id=case-967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]\
 [Clignement sur iPhone][g]\
@@ -508,12 +543,12 @@ Lily en 38 calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]\
 [18 calques animés][g]\
 [@ryuyen316](usecases/nb3-968.md)
-</td><td id=case-969>
+</td></tr><tr><td id=case-969>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]\
 [Export VTube Studio][g]\
 [@shino_ojisan](usecases/nb3-969.md)
-</td></tr><tr><td id=case-970>
+</td><td id=case-970>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]\
 [14 mimiques sur OBS][g]\
@@ -523,12 +558,12 @@ Lily en 38 calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]\
 [Suivi des mains][g]\
 [@jjjContinue](usecases/nb3-971.md)
-</td><td id=case-972>
+</td></tr><tr><td id=case-972>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]\
 [Tableau parlant][g]\
 [@yuru_Ai_kun1](usecases/nb3-972.md)
-</td></tr><tr><td id=case-973>
+</td><td id=case-973>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]\
 [Avatar reconstruit][g]\
@@ -538,27 +573,27 @@ Lily en 38 calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]\
 [Du PSD à WebGL2][g]\
 [@TJJ_Investing](usecases/nb3-974.md)
-</td><td id=case-975>
+</td></tr><tr><td id=case-975>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]\
 [Cubism automatisé][g]\
 [@lnkiai](usecases/nb3-975.md)
-</td></tr><tr><td id=case-976>
+</td><td id=case-976>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]\
 [Deux avatars web][g]\
 [@cyhhuan](usecases/nb3-976.md)
 </td><td id=case-977>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16e798ed54.jpg width=276>\
+[<img src=assets/nb3/977.jpg width=276>\
 Bouches superposées][g]\
 [@mitkusa](usecases/nb3-977.md)
-</td><td id=case-978>
+</td></tr><tr><td id=case-978>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]\
 [Synchro labiale][g]\
 [@violette_lrn](usecases/nb3-978.md)
-</td></tr><tr><td id=case-979>
+</td><td id=case-979>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]\
 [Bras déformé][g]\
@@ -568,12 +603,12 @@ Bouches superposées][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>\
 Cadrage du visage][g]\
 [@Neko_ai_p](usecases/nb3-980.md)
-</td><td id=case-981>
+</td></tr><tr><td id=case-981>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]\
 [Boucle à 78 calques][g]\
 [@Shin0Asta](usecases/nb3-981.md)
-</td></tr><tr><td id=case-982>
+</td><td id=case-982>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]\
 [Éclairage bilatéral][g]\
@@ -583,27 +618,27 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]\
 [Éclairage par normales][g]\
 [@MAIOproject05](usecases/nb3-983.md)
-</td><td id=case-984>
+</td></tr><tr><td id=case-984>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]\
 [Ombre de frange][g]\
 [@MAIOproject05](usecases/nb3-984.md)
-</td></tr><tr><td id=case-985>
+</td><td id=case-985>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]\
 [Compagnon de bureau][g]\
 [@hhxk233](usecases/nb3-985.md)
 </td><td id=case-986>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1421055dfc.jpg width=276>\
+[<img src=assets/nb3/986.jpg width=276>\
 Éléments du visage][g]\
 [@CatRick_A](usecases/nb3-986.md)
-</td><td id=case-841>
+</td></tr><tr><td id=case-841>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]\
 [Avatar en 22 pièces][g]\
 [@myuzezee](usecases/nb3-841.md)
-</td></tr><tr><td id=case-842>
+</td><td id=case-842>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]\
 [Avatar WebGL à 14 calques][g]\
@@ -613,12 +648,12 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]\
 [Des découpes au clip][g]\
 [@hxhsandy](usecases/nb3-843.md)
-</td><td id=case-844>
+</td></tr><tr><td id=case-844>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]\
 [Bouche pilotée par le volume][g]\
 [@jjjContinue](usecases/nb3-844.md)
-</td></tr><tr><td id=case-845>
+</td><td id=case-845>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]\
 [Personnage en WebGL][g]\
@@ -628,12 +663,12 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]\
 [Cheveux et regard][g]\
 [@SushiNFTart](usecases/nb3-846.md)
-</td><td id=case-847>
+</td></tr><tr><td id=case-847>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]\
 [Découpe pour Live2D][g]\
 [@noeffortx](usecases/nb3-847.md)
-</td></tr><tr><td id=case-848>
+</td><td id=case-848>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]\
 [Avatar sur mobile][g]\
@@ -643,12 +678,12 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]\
 [Hôtesse virtuelle][g]\
 [@uzumakichangam](usecases/nb3-849.md)
-</td><td id=case-850>
+</td></tr><tr><td id=case-850>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]\
 [Compagnon vocal WebGL][g]\
 [@RajanMCP](usecases/nb3-850.md)
-</td></tr><tr><td id=case-851>
+</td><td id=case-851>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]\
 [Mascotte de bureau][g]\
@@ -658,12 +693,12 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]\
 [Essai de VTuber][g]\
 [@UNfukashigi](usecases/nb3-852.md)
-</td><td id=case-853>
+</td></tr><tr><td id=case-853>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]\
 [Animation en boucle][g]\
 [@anemoia0409](usecases/nb3-853.md)
-</td></tr><tr><td id=case-854>
+</td><td id=case-854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]\
 [Avatar à partir d’un dessin][g]\
@@ -673,12 +708,12 @@ Cadrage du visage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]\
 [Limites du rig][g]\
 [@OKAI_inin](usecases/nb3-855.md)
-</td><td id=case-819>
+</td></tr><tr><td id=case-819>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f528ea53c7.jpg width=276>\
+[<img src=assets/nb3/819.jpg width=276>\
 Réparer deux calques][g]\
 [@somiya_621](usecases/nb3-819.md)
-</td></tr><tr><td id=case-816>
+</td><td id=case-816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]\
 [Expressions manquantes][g]\
@@ -688,12 +723,12 @@ Réparer deux calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]\
 [Expressions 3D][g]\
 [@DrawnDoDrama](usecases/nb3-789.md)
-</td><td id=case-785>
+</td></tr><tr><td id=case-785>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]\
 [Cheveux et gravité][g]\
 [@hii_studio_jp](usecases/nb3-785.md)
-</td></tr><tr><td id=case-762>
+</td><td id=case-762>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]\
 [Chronologie des expressions][g]\
@@ -703,42 +738,42 @@ Réparer deux calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]\
 [Personnage doublé][g]\
 [@nanaisaaaan](usecases/nb3-741.md)
-</td><td id=case-739>
+</td></tr><tr><td id=case-739>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]\
 [Accueil en 3DGS][g]\
 [@ogawakyo](usecases/nb3-739.md)
-</td></tr><tr><td id=case-724>
+</td><td id=case-724>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34646aaa00.jpg width=276>\
+[<img src=assets/nb3/724.jpg width=276>\
 Déformation d’avatar][g]\
 [@serenamutsuki](usecases/nb3-724.md)
 </td><td id=case-723>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48cbf26167.jpg width=276>\
+[<img src=assets/nb3/723.jpg width=276>\
 Quatre pièces à la fois][g]\
 [@EnigmA61060363](usecases/nb3-723.md)
-</td><td id=case-722>
+</td></tr><tr><td id=case-722>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]\
 [Boucle avec Astra][g]\
 [@kokushing](usecases/nb3-722.md)
-</td></tr><tr><td id=case-716>
+</td><td id=case-716>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]\
 [Recaler le casque][g]\
 [@similarmet26508](usecases/nb3-716.md)
 </td><td id=case-715>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/336e06230a.jpg width=276>\
+[<img src=assets/nb3/715.jpg width=276>\
 Journal de rig][g]\
 [@sep_is_heim](usecases/nb3-715.md)
-</td><td id=case-714>
+</td></tr><tr><td id=case-714>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]\
 [Animation avec Iki][g]\
 [@ryoma_dq](usecases/nb3-714.md)
-</td></tr><tr><td id=case-713>
+</td><td id=case-713>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]\
 [Essai d’avatar][g]\
@@ -748,12 +783,12 @@ Journal de rig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]\
 [Boucle de 12 secondes][g]\
 [@makeryinc](c/710.md)
-</td><td id=case-709>
+</td></tr><tr><td id=case-709>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]\
 [Essai Live2D][g]\
 [@gongqing\_](usecases/nb3-709.md)
-</td></tr><tr><td id=case-708>
+</td><td id=case-708>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]\
 [Interpolation des lèvres][g]\
@@ -763,12 +798,12 @@ Journal de rig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]\
 [Animation avec Claude Code][g]\
 [@Bianca_AIart_mu](usecases/nb3-707.md)
-</td><td id=case-706>
+</td></tr><tr><td id=case-706>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]\
 [Expressions au toucher][g]\
 [@piyoroppi](usecases/nb3-706.md)
-</td></tr><tr><td id=case-705>
+</td><td id=case-705>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]\
 [Suivi facial en HTML][g]\
@@ -778,12 +813,12 @@ Journal de rig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]\
 [Rig à partir d’une image][g]\
 [@coffeecake6124](usecases/nb3-702.md)
-</td><td id=case-701>
+</td></tr><tr><td id=case-701>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]\
 [Roman visuel doublé][g]\
 [@214Hh3](usecases/nb3-701.md)
-</td></tr><tr><td id=case-694>
+</td><td id=case-694>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]\
 [Deux animations de cheveux][g]\
@@ -793,27 +828,27 @@ Journal de rig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]\
 [Éclairage sur 44 calques][g]\
 [@pengx17](usecases/nb3-693.md)
-</td><td id=case-692>
+</td></tr><tr><td id=case-692>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]\
 [Neuf directions du regard][g]\
 [@Multi_Serio_Ai](usecases/nb3-692.md)
-</td></tr><tr><td id=case-691>
+</td><td id=case-691>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]\
 [Suivi facial WebGL2][g]\
 [@vonzoxo](c/691.md)
 </td><td id=case-665>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3495b60a60.jpg width=276>\
+[<img src=assets/nb3/665.jpg width=276>\
 Préparer les ressources d’un avatar avec suivi de la tête][g]\
 [@ZziorizZz](usecases/665.md)
-</td><td id=case-664>
+</td></tr><tr><td id=case-664>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]\
 [Créer un avatar VTuber pour des vidéos explicatives][g]\
 [@kyokoapplab](usecases/664.md)
-</td></tr><tr><td id=case-663>
+</td><td id=case-663>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]\
 [Animer une illustration en calques dans une visionneuse créée avec Claude][g]\
@@ -823,12 +858,12 @@ Préparer les ressources d’un avatar avec suivi de la tête][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]\
 [Créer un rig Live2D de 14 calques dans le navigateur][g]\
 [@ZYmvh](usecases/662.md)
-</td><td id=case-639>
+</td></tr><tr><td id=case-639>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]\
 [Animer un portrait avec Nano Banana et Antigravity][g]\
 [@ShangW39731](usecases/639.md)
-</td></tr><tr><td id=case-638>
+</td><td id=case-638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]\
 [Tester un avatar avec suivi facial en temps réel][g]\
@@ -838,12 +873,12 @@ Préparer les ressources d’un avatar avec suivi de la tête][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]\
 [Remplacer les yeux fermés et les formes de bouche dans un rig][g]\
 [@yukidaruma05329](usecases/637.md)
-</td><td id=case-636>
+</td></tr><tr><td id=case-636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]\
 [Riguer Xi Weiyang, un avatar original de baleine][g]\
 [@MarkBaii](usecases/636.md)
-</td></tr><tr><td id=case-635>
+</td><td id=case-635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]\
 [Créer un avatar interactif avec la compétence Live2D d’EvoLink][g]\
@@ -853,12 +888,12 @@ Préparer les ressources d’un avatar avec suivi de la tête][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]\
 [Décomposer un portrait en calques pour créer un avatar qui cligne des yeux][g]\
 [@ojigineko_tips](usecases/596.md)
-</td><td id=case-595>
+</td></tr><tr><td id=case-595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]\
 [Découper les pièces Live2D avec des requêtes Gemini distinctes][g]\
 [@sep_is_heim](usecases/595.md)
-</td></tr><tr><td id=case-531>
+</td><td id=case-531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]\
 [Décomposer une illustration locale pour le suivi facial en temps réel][g]\
@@ -868,14 +903,14 @@ Préparer les ressources d’un avatar avec suivi de la tête][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]\
 [Riguer des ressources 2D en HTML et JavaScript natifs][g]\
 [@21stSellout](usecases/530.md)
-</td><td id=case-529>
+</td></tr><tr><td id=case-529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]\
 [Riguer un avatar virtuel avec Codex][g]\
 [@koresukidayou](usecases/529.md)
-</td></tr><tr><td id=case-528>
+</td><td id=case-528>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c04602ff0.jpg width=276>\
+[<img src=assets/nb3/528.jpg width=276>\
 Préparer les calques Live2D et terminer le rig à la main][g]\
 [@sylanko](usecases/528.md)
 </td><td id=case-527>
@@ -883,12 +918,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]\
 [Animer un avatar à partir de quatre images dans un seul fichier HTML][g]\
 [@nekomenboost](usecases/527.md)
-</td><td id=case-526>
+</td></tr><tr><td id=case-526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]\
 [Riguer un personnage de jeu en avatar Live2D][g]\
 [@takashikiso](usecases/526.md)
-</td></tr><tr><td id=case-525>
+</td><td id=case-525>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]\
 [Créer un avatar avec synchronisation labiale dans Antigravity][g]\
@@ -898,12 +933,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]\
 [Donner une voix à un VTuber en calques avec ElevenLabs][g]\
 [@niramayo2096](usecases/524.md)
-</td><td id=case-523>
+</td></tr><tr><td id=case-523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]\
 [Créer un atelier d’avatars dans le navigateur avec export d’autocollants][g]\
 [@yunfei_liu0216](usecases/523.md)
-</td></tr><tr><td id=case-522>
+</td><td id=case-522>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]\
 [Faire pivoter le museau d’un avatar de renard][g]\
@@ -913,12 +948,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]\
 [Mettre à jour la mascotte de bureau d’un agent avec une illustration en calques][g]\
 [@ai_edisonZ](usecases/521.md)
-</td><td id=case-520>
+</td></tr><tr><td id=case-520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]\
 [Décomposer un avatar en 25 pièces RGBA][g]\
 [@jiao_jian71924](usecases/520.md)
-</td></tr><tr><td id=case-519>
+</td><td id=case-519>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]\
 [Riguer un avatar 4K avec suivi par webcam][g]\
@@ -928,12 +963,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]\
 [Recréer un studio Live2D pour une pose extrême][g]\
 [@Felixlmjz](usecases/518.md)
-</td><td id=case-517>
+</td></tr><tr><td id=case-517>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]\
 [Animer un avatar de 44 pièces avec une webcam][g]\
 [@jjjContinue](usecases/517.md)
-</td></tr><tr><td id=case-516>
+</td><td id=case-516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]\
 [Caler les calques Live2D sur les coordonnées du personnage][g]\
@@ -943,12 +978,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]\
 [Séparer un personnage Live2D en 34 pièces par zone][g]\
 [@videoai_otaku](c/509.md)
-</td><td id=case-508>
+</td></tr><tr><td id=case-508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]\
 [Animer un personnage d’anime rétro dans Godot avec 29 pièces PNG][g]\
 [@KanaWorks_AI](usecases/508.md)
-</td></tr><tr><td id=case-507>
+</td><td id=case-507>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]\
 [Automatiser la préparation et la séparation des calques Live2D][g]\
@@ -958,12 +993,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]\
 [Créer un avatar WebGL de 28 pièces à partir d’une référence][g]\
 [@Mulight](usecases/506.md)
-</td><td id=case-502>
+</td></tr><tr><td id=case-502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]\
 [Tester le détourage du personnage dans des poses complexes][g]\
 [@AiQLee](usecases/502.md)
-</td></tr><tr><td id=case-501>
+</td><td id=case-501>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]\
 [Vérifier 18 pièces dans un outil de préparation Live2D][g]\
@@ -973,12 +1008,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]\
 [Animer la bouche SVG selon le volume de l’audio][g]\
 [@piyoroppi](usecases/500.md)
-</td><td id=case-499>
+</td></tr><tr><td id=case-499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]\
 [Animer un personnage de jeu en calques avec WebGL][g]\
 [@haiz_ai](usecases/499.md)
-</td></tr><tr><td id=case-498>
+</td><td id=case-498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]\
 [Créer une présentation parlée avec 14 calques][g]\
@@ -988,12 +1023,12 @@ Préparer les calques Live2D et terminer le rig à la main][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]\
 [Rigger des calques de personnage dans Cubism Editor][g]\
 [@naoyuki_okada](usecases/497.md)
-</td><td id=case-496>
+</td></tr><tr><td id=case-496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]\
 [Ajouter le suivi par webcam à un avatar][g]\
 [@de_nier_ai](usecases/496.md)
-</td></tr><tr><td id=case-463>
+</td><td id=case-463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>\
 Créer un avatar pour enregistrer des tutoriels dans OBS][g]\
@@ -1003,14 +1038,14 @@ Créer un avatar pour enregistrer des tutoriels dans OBS][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]\
 [Animer un avatar à partir de plus de trente calques][g]\
 [@AIiswonder](usecases/473.md)
-</td><td id=case-450>
+</td></tr><tr><td id=case-450>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]\
 [Articuler un personnage interactif de théâtre d’ombres][g]\
 [@eliza_huang](usecases/450.md)
-</td></tr><tr><td id=case-429>
+</td><td id=case-429>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b700ebac87.jpg width=276>\
+[<img src=assets/nb3/429.jpg width=276>\
 Préparer les parties masquées d’un personnage pour Live2D][g]\
 [@sayaka_aiart](usecases/429.md)
 </td><td id=case-424>
@@ -1018,12 +1053,12 @@ Préparer les parties masquées d’un personnage pour Live2D][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]\
 [Préparer un portrait animé pour un jeu][g]\
 [@IHayato](usecases/424.md)
-</td><td id=case-399>
+</td></tr><tr><td id=case-399>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]\
 [Créer une animation d’attente à partir de calques séparés][g]\
 [@rororoAIrororo](usecases/399.md)
-</td></tr><tr><td id=case-301>
+</td><td id=case-301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]\
 [Animer une reine des abeilles cybernétique sur dix calques][g]\
@@ -1033,14 +1068,14 @@ Préparer les parties masquées d’un personnage pour Live2D][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>\
 Animation de style Live2D avec physique des pétales][g]\
 [@jorgecif](usecases/290.md)
-</td><td id=case-284>
+</td></tr><tr><td id=case-284>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]\
 [Tester un grand mouvement de tête dans un rig web][g]\
 [@snakeseas](usecases/284.md)
-</td></tr><tr><td id=case-215>
+</td><td id=case-215>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14270dde12.jpg width=276>\
+[<img src=assets/nb3/215.jpg width=276>\
 Créer un avatar de mascotte à quatre calques en HTML][g]\
 [@sotongshi](usecases/215.md)
 </td><td id=case-169>
@@ -1048,12 +1083,12 @@ Créer un avatar de mascotte à quatre calques en HTML][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [Animer un personnage en 47 pièces par capture faciale][g]\
 [@misakagogogo](usecases/169.md)
-</td><td id=case-170>
+</td></tr><tr><td id=case-170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [Animer la baleine de DeepSeek en Live2D interactif][g]\
 [@evanpunk2077](usecases/170.md)
-</td></tr><tr><td id=case-171>
+</td><td id=case-171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
@@ -1063,12 +1098,12 @@ Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]\
 [Articuler automatiquement un personnage 2D avec LivLiv-R3-NB][g]\
 [@yeko_L](usecases/172.md)
-</td><td id=case-37>
+</td></tr><tr><td id=case-37>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]\
 [Préparer une illustration en avatar de type Live2D][g]\
 [@de_nier_ai](usecases/37.md)
-</td></tr><tr><td id=case-173>
+</td><td id=case-173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [Animer les calques d’une illustration avec WebGL][g]\
@@ -1078,12 +1113,12 @@ Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [Préparer des éléments générés pour les animer en HTML et JavaScript seuls][g]\
 [@dextune](usecases/98.md)
-</td><td id=case-41>
+</td></tr><tr><td id=case-41>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]\
 [Créer un avatar dans Gemini Tasks][g]\
 [@tetumemo](usecases/41.md)
-</td></tr><tr><td id=case-40>
+</td><td id=case-40>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]\
 [Créer une animation de type Live2D à partir de l’image d’un personnage][g]\
@@ -1093,12 +1128,12 @@ Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]\
 [Animer un personnage avec des effets électriques sur sa tenue][g]\
 [@nemumusitocha](usecases/43.md)
-</td><td id=case-174>
+</td></tr><tr><td id=case-174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]\
 [Animer avec Muse des éléments de personnage générés séparément][g]\
 [@momotomo1](usecases/174.md)
-</td></tr><tr><td id=case-175>
+</td><td id=case-175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]\
 [Relier un avatar animé au chat Muse et à la synthèse vocale][g]\
@@ -1108,24 +1143,24 @@ Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]\
 [Extraire 17 calques d’un personnage en deux requêtes][g]\
 [@rickye55](usecases/38.md)
-</td><td id=case-42>
+</td></tr><tr><td id=case-42>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d060aa8e.jpg width=276>\
+[<img src=assets/nb3/42.jpg width=276>\
 Séparer les effets d’un personnage][g]\
 [@GianMattya](usecases/42.md)
-</td></tr><tr><td id=case-47>
+</td><td id=case-47>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]\
 [Séparer les parties d’un personnage en un seul appel API][g]\
 [@yugen_matuni](usecases/47.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 Conception web
 
-[Sites à effet de parallaxe](#web-parallax) (44) · [Sites interactifs](#web-interactive) (133)
+[Sites à effet de parallaxe](#web-parallax) (46) · [Sites interactifs](#web-interactive) (139)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="Sites de la communauté (30 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Sites de la communauté (30 s)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="Le skill de parallaxe (34 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ Le skill de parallaxe (34 s)</a></sub></td></tr>
@@ -1151,27 +1186,37 @@ La génération d’images utilise `EVOLINK_API_KEY` ou une connexion à EvoLink
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-2018 width=33%>
+<tr><td id=case-2117 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0908bd8645.gif width=276>][g]\
+[Parallaxe · 冰城纪][g]\
+[@fng958075918031](usecases/nb3-2117.md)
+</td><td id=case-2216 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/444bbd3d21.gif width=276>][g]\
+[Parallaxe · 21][g]\
+[@ponzponz15](usecases/nb3-2216.md)
+</td><td id=case-2018 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c39b39341a.gif width=276>][g]\
 [Séparation des calques · ☕][g]\
 [@jaiatecontar](c/2018.md)
-</td><td id=case-2019 width=33%>
+</td></tr><tr><td id=case-2019>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
 Parallaxe · First Light][g]\
 [@tylerprogramming](c/2019.md)
-</td><td id=case-2020 width=33%>
+</td><td id=case-2020>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dca20a883c.jpg width=276>\
 Étude architecturale · Vermare][g]\
 [@kanada9832-droid](c/2020.md)
-</td></tr><tr><td id=case-1909>
+</td><td id=case-1909>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153bbd1a96.jpg width=276>\
 Séparation des calques · Moonlit Village][g]\
 [@svilotti-od](usecases/nb3-1909.md)
-</td><td id=case-1759>
+</td></tr><tr><td id=case-1759>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/216b43899d.jpg width=276>\
 Séparation des calques · ATLAS][g]\
@@ -1181,12 +1226,12 @@ Séparation des calques · ATLAS][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20ad90e84c.gif width=276>][g]\
 [Carte de profondeur · Weave][g]\
 [@MengTo](c/1760.md)
-</td></tr><tr><td id=case-1796>
+</td><td id=case-1796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c278d1561.gif width=276>][g]\
 [Train dans les nuages][g]\
 [@evanpunk2077](usecases/nb3-1796.md)
-</td><td id=case-1817>
+</td></tr><tr><td id=case-1817>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33ff496be5.gif width=276>][g]\
 [Carte de profondeur · Gemini Neon][g]\
@@ -1196,12 +1241,12 @@ Séparation des calques · ATLAS][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14c66789c0.jpg width=276>\
 Trois plans au défilement du site de jeux][g]\
 [@Suiten728](usecases/nb3-1714.md)
-</td></tr><tr><td id=case-1669>
+</td><td id=case-1669>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dcbe4ed3c5.gif width=276>][g]\
 [Veste fixe sur un paysage défilant][g]\
 [@FLX-357](usecases/nb3-1669.md)
-</td><td id=case-1557>
+</td></tr><tr><td id=case-1557>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/910ccac911.jpg width=276>\
 Galerie qui suit le regard][g]\
@@ -1211,12 +1256,12 @@ Galerie qui suit le regard][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>\
 Café au fil du défilement][g]\
 [@eshaan-eshaan](usecases/nb3-1439.md)
-</td></tr><tr><td id=case-1332>
+</td><td id=case-1332>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>\
 Récolte du makhana en défilement][g]\
 [@ashlex21](usecases/nb3-1332.md)
-</td><td id=case-1342>
+</td></tr><tr><td id=case-1342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]\
 [Titre derrière le sujet][g]\
@@ -1226,12 +1271,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]\
 [Image au défilement][g]\
 [@taiyaki_ai3](usecases/nb3-1344.md)
-</td></tr><tr><td id=case-1345>
+</td><td id=case-1345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]\
 [Cristal en charge][g]\
 [@aibiceps](usecases/nb3-1345.md)
-</td><td id=case-1216>
+</td></tr><tr><td id=case-1216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]\
 [Parallaxe au défilement][g]\
@@ -1241,12 +1286,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]\
 [Portfolio en calques][g]\
 [@thebrandonmbest](usecases/nb3-1108.md)
-</td></tr><tr><td id=case-1114>
+</td><td id=case-1114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]\
 [Aquarium de bureau][g]\
 [@FiniYang](usecases/nb3-1114.md)
-</td><td id=case-987>
+</td></tr><tr><td id=case-987>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]\
 [Rouleau nocturne][g]\
@@ -1256,12 +1301,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]\
 [Éclaté au défilement][g]\
 [@husky\_\_create](usecases/nb3-858.md)
-</td></tr><tr><td id=case-698>
+</td><td id=case-698>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]\
 [Site à 15 plans][g]\
 [@sunset_evm](usecases/nb3-698.md)
-</td><td id=case-717>
+</td></tr><tr><td id=case-717>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]\
 [Titre derrière le modèle][g]\
@@ -1271,12 +1316,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]\
 [Faire défiler une mer de nuages en six calques][g]\
 [@wad0427](usecases/510.md)
-</td></tr><tr><td id=case-718>
+</td><td id=case-718>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]\
 [Page défilante][g]\
 [@himanshubuildss](usecases/nb3-718.md)
-</td><td id=case-711>
+</td></tr><tr><td id=case-711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]\
 [Textures au défilement][g]\
@@ -1286,12 +1331,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]\
 [Restaurer une fenêtre][g]\
 [@CodeQuest_work](usecases/nb3-699.md)
-</td></tr><tr><td id=case-618>
+</td><td id=case-618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]\
 [Créer un site produit avec une profondeur interactive][g]\
 [@WANGLIAO256442](usecases/618.md)
-</td><td id=case-562>
+</td></tr><tr><td id=case-562>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]\
 [Créer une page avec parallaxe à partir d’une instruction d’une seule phrase][g]\
@@ -1301,12 +1346,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]\
 [Créer des sites animés au défilement avec une compétence d’agent ouverte][g]\
 [@amananimates](usecases/558.md)
-</td></tr><tr><td id=case-557>
+</td><td id=case-557>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]\
 [Créer un site avec parallaxe à partir d’une photo de maison][g]\
 [@mandy_mandex](usecases/557.md)
-</td><td id=case-556>
+</td></tr><tr><td id=case-556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]\
 [Créer une page interactive d’éclairage à quatre calques][g]\
@@ -1316,12 +1361,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]\
 [Faire réagir les calques d’une photo au défilement d’une page d’atterrissage][g]\
 [@tobiadonadon\_](usecases/554.md)
-</td></tr><tr><td id=case-553>
+</td><td id=case-553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]\
 [Créer un bandeau CSS à cinq calques animé au défilement][g]\
 [@Moblacksoil](usecases/553.md)
-</td><td id=case-511>
+</td></tr><tr><td id=case-511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]\
 [Placer le titre d’une page entre deux plans de profondeur][g]\
@@ -1331,12 +1376,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]\
 [Faire passer un en-tête en parallaxe du jour à la nuit][g]\
 [@morion4000](usecases/334.md)
-</td></tr><tr><td id=case-316>
+</td><td id=case-316>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]\
 [Parcourir au défilement une photo décomposée en calques][g]\
 [@AlenS0910](usecases/316.md)
-</td><td id=case-312>
+</td></tr><tr><td id=case-312>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]\
 [Dévoiler les pièces d’un casque audio au défilement][g]\
@@ -1346,12 +1391,12 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]\
 [Site en parallaxe sur l’encens de la dynastie Song][g]\
 [@BojklL8928](usecases/265.md)
-</td></tr><tr><td id=case-211>
+</td><td id=case-211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]\
 [Créer un site au défilement cinématographique avec des calques transparents][g]\
 [@viktoroddy](usecases/211.md)
-</td><td id=case-176>
+</td></tr><tr><td id=case-176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]\
 [Créer un effet de parallaxe au défilement avec des calques transparents][g]\
@@ -1361,17 +1406,17 @@ Récolte du makhana en défilement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]\
 [Créer une page animée au défilement avec l’outil de parallaxe][g]\
 [@woleswoosh](usecases/115.md)
-</td></tr><tr><td id=case-96>
+</td><td id=case-96>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]\
 [Créer une parallaxe au défilement avec des éléments transparents][g]\
 [@genevieve\_\_h](usecases/96.md)
-</td><td id=case-94>
+</td></tr><tr><td id=case-94>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]\
 [Séparer une photo pour créer une parallaxe au défilement][g]\
 [@nateherk](usecases/94.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -1379,17 +1424,47 @@ Récolte du makhana en défilement][g]\
 #### Sites interactifs
 
 <table><tbody valign=top>
-<tr><td id=case-2017 width=33%>
+<tr><td id=case-2118 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd188f7a5.jpg width=276>\
+Rééclairage · Cabin][g]\
+[@cadmusthefounder](usecases/nb3-2118.md)
+</td><td id=case-2119 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a81bd26e3.jpg width=276>\
+Rééclairage · Hangar][g]\
+[@dominonotesexpert](usecases/nb3-2119.md)
+</td><td id=case-2120 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a57917c83.jpg width=276>\
+Aperçu interactif · Jingle Globe][g]\
+[@SlizerTheChosen](usecases/nb3-2120.md)
+</td></tr><tr><td id=case-2121>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/976090771a.jpg width=276>\
+Étude architecturale · Aurora][g]\
+[@denysovski](usecases/nb3-2121.md)
+</td><td id=case-2122>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b00efc513.jpg width=276>\
+Fond d’écran · City Pop][g]\
+[@Rozendecade](usecases/nb3-2122.md)
+</td><td id=case-2213>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ac643b221.jpg width=276>\
+Fond d’écran · HEX][g]\
+[@caomaowang1](usecases/nb3-2213.md)
+</td></tr><tr><td id=case-2017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0555d1f7f6.gif width=276>][g]\
 [Rééclairage · Pagoda][g]\
 [@BeyondTheBoxCN](c/2017.md)
-</td><td id=case-2021 width=33%>
+</td><td id=case-2021>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce72fd3c86.jpg width=276>\
 Échelle relative · ⚓][g]\
 [@idvorkin-ai-tools](c/2021.md)
-</td><td id=case-2022 width=33%>
+</td><td id=case-2022>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg width=276>\
 Illustrations de carte · 江南][g]\
@@ -1496,12 +1571,12 @@ Visuels du site Age of Colonials][g]\
 [@AI_swwww](c/1331.md)
 </td><td id=case-1333>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4df0d83fc0.jpg width=276>\
+[<img src=assets/nb3/1333.jpg width=276>\
 Trois parcours du portfolio][g]\
 [@HatoSei03](usecases/nb3-1333.md)
 </td></tr><tr><td id=case-1336>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d42875c1ad.jpg width=276>\
+[<img src=assets/nb3/1336.jpg width=276>\
 Forêt au rythme du son][g]\
 [@AljGe](usecases/nb3-1336.md)
 </td><td id=case-1343>
@@ -1551,7 +1626,7 @@ Forêt au rythme du son][g]\
 [@DarkFactorr](usecases/nb3-1223.md)
 </td><td id=case-1287>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7233cda894.jpg width=276>\
+[<img src=assets/nb3/1287.jpg width=276>\
 Visuel du portfolio][g]\
 [@ululbiasaajaa](usecases/nb3-1287.md)
 </td><td id=case-1288>
@@ -1606,12 +1681,12 @@ Sept lumières réglables][g]\
 [@jasondu](usecases/nb3-1189.md)
 </td></tr><tr><td id=case-1197>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a7c6e4e1.jpg width=276>\
+[<img src=assets/nb3/1197.jpg width=276>\
 Bijoux de jour et de nuit][g]\
 [@luchoia](usecases/nb3-1197.md)
 </td><td id=case-1097>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/603b97fac3.jpg width=276>\
+[<img src=assets/nb3/1097.jpg width=276>\
 Éclairer un portrait au curseur][g]\
 [@Druchiii](c/1097.md)
 </td><td id=case-988>
@@ -1621,7 +1696,7 @@ Bijoux de jour et de nuit][g]\
 [@Jonathan360](c/988.md)
 </td></tr><tr><td id=case-989>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20541fce38.jpg width=276>\
+[<img src=assets/nb3/989.jpg width=276>\
 MiniDV en six vues][g]\
 [@Pulsar_K_AI](usecases/nb3-989.md)
 </td><td id=case-990>
@@ -1656,7 +1731,7 @@ MiniDV en six vues][g]\
 [@OrmosBen](usecases/nb3-995.md)
 </td><td id=case-1059>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab806057bf.jpg width=276>\
+[<img src=assets/nb3/1059.jpg width=276>\
 Personnage Muse][g]\
 [@star_rinrinrin](usecases/nb3-1059.md)
 </td><td id=case-856>
@@ -1741,7 +1816,7 @@ Personnage Muse][g]\
 [@0xGoldTooth](usecases/nb3-811.md)
 </td></tr><tr><td id=case-801>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e157a6e9.jpg width=276>\
+[<img src=assets/nb3/801.jpg width=276>\
 Tableau à deux thèmes][g]\
 [@rowans_planet](usecases/nb3-801.md)
 </td><td id=case-780>
@@ -1846,7 +1921,7 @@ Tableau à deux thèmes][g]\
 [@dawei38](usecases/561.md)
 </td></tr><tr><td id=case-560>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d7ea5185.jpg width=276>\
+[<img src=assets/nb3/560.jpg width=276>\
 Créer un site de chocolats en ligne animé au défilement][g]\
 [@viktoroddy](usecases/560.md)
 </td><td id=case-559>
@@ -1876,7 +1951,7 @@ Créer un site de chocolats en ligne animé au défilement][g]\
 [@sunset_evm](usecases/366.md)
 </td></tr><tr><td id=case-347>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71dc7dab3d.jpg width=276>\
+[<img src=assets/nb3/347.jpg width=276>\
 Générer des icônes transparentes pour la refonte d’un site][g]\
 [@LucianoMattica](usecases/347.md)
 </td><td id=case-345>
@@ -1996,7 +2071,7 @@ Créer un avatar interactif à partir d’une illustration avec KomaRig][g]\
 [@viktoroddy](usecases/109.md)
 </td></tr><tr><td id=case-106>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3cbe054b2.jpg width=276>\
+[<img src=assets/nb3/106.jpg width=276>\
 Utiliser un agent pour réaliser un concept de page web généré][g]\
 [@Voxyz_ai](usecases/106.md)
 </td><td id=case-104>
@@ -2052,7 +2127,7 @@ Utiliser un agent pour réaliser un concept de page web généré][g]\
 
 ### 🎮 Création de jeux vidéo
 
-[Sprites et planches de sprites](#game-sprites) (80) · [Jeux jouables](#game-playable) (71) · [Décors et autres éléments de jeu](#game-scenes) (78)
+[Sprites et planches de sprites](#game-sprites) (86) · [Jeux jouables](#game-playable) (74) · [Décors et autres éléments de jeu](#game-scenes) (84)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="Jeux de la communauté (28 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Jeux de la communauté (28 s)</a></sub></td></tr>
@@ -2063,17 +2138,47 @@ Utiliser un agent pour réaliser un concept de page web généré][g]\
 #### Sprites et planches de sprites
 
 <table><tbody valign=top>
-<tr><td id=case-2023 width=33%>
+<tr><td id=case-2123 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/341bc28bbc.jpg width=276>\
+Planche de sprites · 9 → 16][g]\
+[@realBreezyBee](usecases/nb3-2123.md)
+</td><td id=case-2124 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d2719133.jpg width=276>\
+Personnages en pixel art · 160×180][g]\
+[@KingofKnockout\_](usecases/nb3-2124.md)
+</td><td id=case-2125 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16dd73b8bc.jpg width=276>\
+Planche de sprites · Cursor Pet][g]\
+[@Ndqitisme](usecases/nb3-2125.md)
+</td></tr><tr><td id=case-2126>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ac4a9d970.jpg width=276>\
+Planche de sprites · Slider][g]\
+[@zbryant2011](usecases/nb3-2126.md)
+</td><td id=case-2127>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4497b80c2f.gif width=276>][g]\
+[Fiches de personnage · Pixelcraft][g]\
+[@Cayden970207](usecases/nb3-2127.md)
+</td><td id=case-2214>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/723474c3b5.jpg width=276>\
+Textures de surface · 🎮][g]\
+[@lucianlamp](usecases/nb3-2214.md)
+</td></tr><tr><td id=case-2023>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b265a4ec5.jpg width=276>\
 Guides de pose · Blue Candy][g]\
 [@NoctisBellator\_](c/2023.md)
-</td><td id=case-2024 width=33%>
+</td><td id=case-2024>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2317d33d01.jpg width=276>\
 Personnages en pixel art][g]\
 [@nexenjago-pixel](c/2024.md)
-</td><td id=case-1913 width=33%>
+</td><td id=case-1913>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d1f372e5.jpg width=276>\
 Fiches de personnage · SplitGeo][g]\
@@ -2165,7 +2270,7 @@ Vues d’un bateau pirate][g]\
 [@ulgerang](c/1433.md)
 </td><td id=case-1434>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5d216aebb.jpg width=276>\
+[<img src=assets/nb3/1434.jpg width=276>\
 Armes et portraits de Lletrabonk][g]\
 [@Filojoan](usecases/nb3-1434.md)
 </td></tr><tr><td id=case-1438>
@@ -2215,7 +2320,7 @@ Mains en mouvement dans Godot][g]\
 [@mr_mods_yg](usecases/nb3-1348.md)
 </td></tr><tr><td id=case-1349>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb2ec55b8c.jpg width=276>\
+[<img src=assets/nb3/1349.jpg width=276>\
 Portraits de Bloomless][g]\
 [@masiegames](usecases/nb3-1349.md)
 </td><td id=case-1351>
@@ -2240,7 +2345,7 @@ Portraits de Bloomless][g]\
 [@Cayden970207](usecases/nb3-1224.md)
 </td><td id=case-1225>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37fc852f5.jpg width=276>\
+[<img src=assets/nb3/1225.jpg width=276>\
 Alignement des pixels][g]\
 [@the0ryu](usecases/nb3-1225.md)
 </td></tr><tr><td id=case-1227>
@@ -2250,7 +2355,7 @@ Huit angles][g]\
 [@Garyumaru](usecases/nb3-1227.md)
 </td><td id=case-1238>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940f6020fa.jpg width=276>\
+[<img src=assets/nb3/1238.jpg width=276>\
 Poses de Richa][g]\
 [@Qualityinfo](usecases/nb3-1238.md)
 </td><td id=case-1117>
@@ -2270,12 +2375,12 @@ Poses de Richa][g]\
 [@cayden970207](c/1095.md)
 </td><td id=case-1000>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923523c0a2.jpg width=276>\
+[<img src=assets/nb3/1000.jpg width=276>\
 Marche vue de dos][g]\
 [@CmUWe6Ayha7pSC0](usecases/nb3-1000.md)
 </td></tr><tr><td id=case-1001>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe5091b784.jpg width=276>\
+[<img src=assets/nb3/1001.jpg width=276>\
 Transfert de pose][g]\
 [@gt_eros](usecases/nb3-1001.md)
 </td><td id=case-1002>
@@ -2330,7 +2435,7 @@ Lots de sprites de PNJ][g]\
 [@JackWoth98](usecases/537.md)
 </td><td id=case-653>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9029d90edd.jpg width=276>\
+[<img src=assets/nb3/653.jpg width=276>\
 Produire quatre sprites à partir de repères de poses squelettiques][g]\
 [@akakuma0219](usecases/653.md)
 </td></tr><tr><td id=case-646>
@@ -2380,7 +2485,7 @@ Produire quatre sprites à partir de repères de poses squelettiques][g]\
 [@BrentLynch](usecases/341.md)
 </td></tr><tr><td id=case-315>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a4143cc.jpg width=276>\
+[<img src=assets/nb3/315.jpg width=276>\
 Aligner une image générée sur une grille de pixels nette][g]\
 [@gamebert0](usecases/315.md)
 </td><td id=case-313>
@@ -2400,7 +2505,7 @@ Aligner une image générée sur une grille de pixels nette][g]\
 [@fofrAI](c/261.md)
 </td><td id=case-234>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b155229ea6.jpg width=276>\
+[<img src=assets/nb3/234.jpg width=276>\
 Ressources en pixel art pour les jeux][g]\
 [@aramh4ck](usecases/234.md)
 </td><td id=case-192>
@@ -2420,7 +2525,7 @@ Générer des éléments graphiques pour un jeu avec Neon][g]\
 [@aiiii498](usecases/186.md)
 </td><td id=case-184>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d8b1af84.jpg width=276>\
+[<img src=assets/nb3/184.jpg width=276>\
 Créer une animation en pixel art en une seule génération][g]\
 [@MozeTech](usecases/184.md)
 </td></tr><tr><td id=case-183>
@@ -2430,12 +2535,12 @@ Créer une animation en pixel art en une seule génération][g]\
 [@solotop999](usecases/183.md)
 </td><td id=case-153>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d76947831.jpg width=276>\
+[<img src=assets/nb3/153.jpg width=276>\
 Tester le pixel art sur la même grille de référence][g]\
 [@Angaisb\_](usecases/153.md)
 </td><td id=case-149>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99a35eaee2.jpg width=276>\
+[<img src=assets/nb3/149.jpg width=276>\
 Comparer un même exercice de pixel art néon][g]\
 [@blueemi99](usecases/149.md)
 </td></tr><tr><td id=case-108>
@@ -2450,7 +2555,7 @@ Comparer un même exercice de pixel art néon][g]\
 [@nayuengin](usecases/107.md)
 </td><td id=case-102>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5355f5b73f.jpg width=276>\
+[<img src=assets/nb3/102.jpg width=276>\
 Remplir une grille avec des modèles en voxels][g]\
 [@Angaisb\_](usecases/102.md)
 </td></tr><tr><td id=case-89>
@@ -2471,17 +2576,32 @@ Remplir une grille avec des modèles en voxels][g]\
 #### Jeux jouables
 
 <table><tbody valign=top>
-<tr><td id=case-2025 width=33%>
+<tr><td id=case-2128 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d89f7ca28c.gif width=276>][g]\
+[Personnages en pixel art · Pixel Valley][g]\
+[@Cayden970207](usecases/nb3-2128.md)
+</td><td id=case-2129 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/732bf1f6e3.jpg width=276>\
+Prototype jouable · TaperTou][g]\
+[@loicdelaunay](usecases/nb3-2129.md)
+</td><td id=case-2130 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09257c10d1.jpg width=276>\
+Illustration · Cheeky Cabinet][g]\
+[@samrahimi](usecases/nb3-2130.md)
+</td></tr><tr><td id=case-2025>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b817962eef.gif width=276>][g]\
 [Cartes de normales · Thornbeak][g]\
 [@tangelov_1989](c/2025.md)
-</td><td id=case-1915 width=33%>
+</td><td id=case-1915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94e1312a53.gif width=276>][g]\
 [Prototype jouable · 寒灯雪驿][g]\
 [@ChrisHKAI](usecases/nb3-1915.md)
-</td><td id=case-1916 width=33%>
+</td><td id=case-1916>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/099346f2d7.gif width=276>][g]\
 [Prototype jouable · Godot][g]\
@@ -2588,7 +2708,7 @@ Sauvetage du chou dans Unity][g]\
 [@That1AiGuy](usecases/nb3-1460.md)
 </td><td id=case-1335>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53774092aa.jpg width=276>\
+[<img src=assets/nb3/1335.jpg width=276>\
 Énigmes de Noël dans le dépôt][g]\
 [@CharlyCastrejon](usecases/nb3-1335.md)
 </td></tr><tr><td id=case-1353>
@@ -2633,7 +2753,7 @@ Sauvetage du chou dans Unity][g]\
 [@\_\_orderandchaos](usecases/nb3-1234.md)
 </td><td id=case-1239>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec96194f37.jpg width=276>\
+[<img src=assets/nb3/1239.jpg width=276>\
 Expressions à l’auberge][g]\
 [@byronzen](usecases/nb3-1239.md)
 </td></tr><tr><td id=case-1119>
@@ -2683,7 +2803,7 @@ Un avion en papier survole les Andes][g]\
 [@soyukke_game](usecases/nb3-884.md)
 </td></tr><tr><td id=case-885>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9cc376128.jpg width=276>\
+[<img src=assets/nb3/885.jpg width=276>\
 Jeu de coloriage][g]\
 [@antonyaigc](usecases/nb3-885.md)
 </td><td id=case-886>
@@ -2834,22 +2954,57 @@ Créer le prototype du jeu Cyber Steel][g]\
 #### Décors et autres éléments de jeu
 
 <table><tbody valign=top>
-<tr><td id=case-2026 width=33%>
+<tr><td id=case-2131 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34750bbaef.jpg width=276>\
+Textures de surface · Three.js][g]\
+[@CzidorImre](usecases/nb3-2131.md)
+</td><td id=case-2132 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12286a82b9.jpg width=276>\
+Icônes d’interface · 2K][g]\
+[@AJMZBXS](usecases/nb3-2132.md)
+</td><td id=case-2133 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35c638209f.jpg width=276>\
+Fiches de personnage · 16][g]\
+[@ZAIBITECH12](usecases/nb3-2133.md)
+</td></tr><tr><td id=case-2134>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3b832ba03.jpg width=276>\
+Découpage · 16:9][g]\
+[@yoonzzi-hi](usecases/nb3-2134.md)
+</td><td id=case-2135>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dba8ab572.jpg width=276>\
+Icônes d’interface · Crust &amp; Crumb][g]\
+[@fareza777](usecases/nb3-2135.md)
+</td><td id=case-2136>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11d7caee8a.jpg width=276>\
+Icônes d’interface · Dune Caravan][g]\
+[@fareza777](usecases/nb3-2136.md)
+</td></tr><tr><td id=case-2253>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcb0c3ebd7.jpg width=276>\
+Illustration · ❄][g]\
+[@O3FLynMfpm1TW3N](usecases/nb3-2253.md)
+</td><td id=case-2026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f3471c076.gif width=276>][g]\
 [Études de décor · WWII][g]\
 [@markksantos](c/2026.md)
-</td><td id=case-2027 width=33%>
+</td><td id=case-2027>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/223e7c668e.gif width=276>][g]\
 [Études de décor · 🛵][g]\
 [@Abdulsalam32x](c/2027.md)
-</td><td id=case-2028 width=33%>
+</td></tr><tr><td id=case-2028>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f922bce16.gif width=276>][g]\
 [Études de décor · 🐋][g]\
 [@Cayden970207](c/2028.md)
-</td></tr><tr><td id=case-2029>
+</td><td id=case-2029>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2590ce57e1.jpg width=276>\
 Vues multiples · ⚽][g]\
@@ -2859,11 +3014,6 @@ Vues multiples · ⚽][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb61724a00.jpg width=276>\
 Études de décor · Workshop][g]\
 [@fareza777](c/2030.md)
-</td><td id=case-2031>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06c7bf29e9.jpg width=276>\
-Affiche · You Again][g]\
-[@groseljgal](c/2031.md)
 </td></tr><tr><td id=case-2032>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9380e48ac.jpg width=276>\
@@ -3016,7 +3166,7 @@ Trois ambiances au village][g]\
 [@littlelilis](usecases/nb3-1237.md)
 </td></tr><tr><td id=case-1240>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bbf55aca7.jpg width=276>\
+[<img src=assets/nb3/1240.jpg width=276>\
 Sceau de cire][g]\
 [@sculptuscode](usecases/nb3-1240.md)
 </td><td id=case-1118>
@@ -3051,12 +3201,12 @@ Décors de forteresse][g]\
 [@JustinCarmony](usecases/nb3-1196.md)
 </td><td id=case-1198>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecba5f3ef6.jpg width=276>\
+[<img src=assets/nb3/1198.jpg width=276>\
 Refonte de l’interface][g]\
 [@SoCal-AI-Labs](usecases/nb3-1198.md)
 </td><td id=case-1099>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b77f2ce04.jpg width=276>\
+[<img src=assets/nb3/1099.jpg width=276>\
 Décors et portrait pour Embervale][g]\
 [@amongusDoes](usecases/nb3-1099.md)
 </td></tr><tr><td id=case-998>
@@ -3071,12 +3221,12 @@ Décors et portrait pour Embervale][g]\
 [@soidasoidakenvx](usecases/nb3-999.md)
 </td><td id=case-1004>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9f090a436.jpg width=276>\
+[<img src=assets/nb3/1004.jpg width=276>\
 Portraits de dirigeants][g]\
 [@NickEMoran](usecases/nb3-1004.md)
 </td></tr><tr><td id=case-1005>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ba8c5768.jpg width=276>\
+[<img src=assets/nb3/1005.jpg width=276>\
 Concept de jeu][g]\
 [@orcdev](usecases/nb3-1005.md)
 </td><td id=case-1006>
@@ -3116,7 +3266,7 @@ Décors par texte][g]\
 [@szounft](usecases/nb3-891.md)
 </td><td id=case-892>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e548e2885.jpg width=276>\
+[<img src=assets/nb3/892.jpg width=276>\
 Chèvre de jeu][g]\
 [@gt_eros](usecases/nb3-892.md)
 </td></tr><tr><td id=case-894>
@@ -3151,7 +3301,7 @@ Cartes en pixel art][g]\
 [@YorusDevs](usecases/649.md)
 </td></tr><tr><td id=case-540>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ed8817b2.jpg width=276>\
+[<img src=assets/nb3/540.jpg width=276>\
 Transformer une fiche de personnage en ressources de jeu][g]\
 [@rhizanthemum](usecases/540.md)
 </td><td id=case-535>
@@ -3186,12 +3336,12 @@ Décomposer un écran de jeu en six calques][g]\
 [@toorigin](usecases/296.md)
 </td><td id=case-288>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b6011cf.jpg width=276>\
+[<img src=assets/nb3/288.jpg width=276>\
 Générer des ressources de jeu et ajuster leurs dimensions][g]\
 [@Fushimirio](usecases/288.md)
 </td><td id=case-194>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5b4cf1337.jpg width=276>\
+[<img src=assets/nb3/194.jpg width=276>\
 Préparer des images pour la modélisation 3D dans Tripo][g]\
 [@LidaMidorin](usecases/194.md)
 </td></tr><tr><td id=case-188>
@@ -3211,17 +3361,17 @@ Créer des logos vectoriels et des éléments 2D avec Savi dans Spawn][g]\
 [@OdinLovis](usecases/93.md)
 </td></tr><tr><td id=case-92>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50a9746251.jpg width=276>\
+[<img src=assets/nb3/92.jpg width=276>\
 Créer un modèle Tripo à partir de dessins générés en trois vues][g]\
 [@de_nier_ai](usecases/92.md)
 </td><td id=case-45>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd8fab58b0.jpg width=276>\
+[<img src=assets/nb3/45.jpg width=276>\
 Préserver le style d’une illustration sur une planche à trois vues][g]\
 [@npressoworks](usecases/45.md)
 </td><td id=case-6>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a3e97e2c5.jpg width=276>\
+[<img src=assets/nb3/6.jpg width=276>\
 Transformer un repère de carte en monument isométrique][g]\
 [@tetumemo](c/6.md)
 </td></tr>
@@ -3232,22 +3382,57 @@ Transformer un repère de carte en monument isométrique][g]\
 ### 🧊 Textures 3D et Blender
 
 <table><tbody valign=top>
-<tr><td id=case-2034 width=33%>
+<tr><td id=case-2137 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4474450328.gif width=276>][g]\
+[Textures de surface · Blender][g]\
+[@ailker](usecases/nb3-2137.md)
+</td><td id=case-2138 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg width=276>\
+Vues multiples · Boar][g]\
+[@ctacquet](usecases/nb3-2138.md)
+</td><td id=case-2139 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c6b15b5e.jpg width=276>\
+Textures de surface · Petalwake][g]\
+[@jjcm](usecases/nb3-2139.md)
+</td></tr><tr><td id=case-2172>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65b908cf.gif width=276>][g]\
+[Vues multiples · 24][g]\
+[@fxmqs](usecases/nb3-2172.md)
+</td><td id=case-2234>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29747b5a27.gif width=276>][g]\
+[Vues multiples · Ashen][g]\
+[@embw_l0x](usecases/nb3-2234.md)
+</td><td id=case-2239>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ece9e711d7.gif width=276>][g]\
+[Vues multiples · Blender][g]\
+[@marsekujo](usecases/nb3-2239.md)
+</td></tr><tr><td id=case-2252>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24e535ccc5.gif width=276>][g]\
+[Rééclairage · C++17][g]\
+[@sai25](usecases/nb3-2252.md)
+</td><td id=case-2034>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/234fee3c86.gif width=276>][g]\
 [Cartes de normales · Moritsu][g]\
 [@tangelov_1989](c/2034.md)
-</td><td id=case-2035 width=33%>
+</td><td id=case-2035>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1b9066a6.gif width=276>][g]\
 [Cartes de normales · Opus][g]\
 [@yskim_3271](c/2035.md)
-</td><td id=case-2036 width=33%>
+</td></tr><tr><td id=case-2036>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
 [Suivi du visage · 3DGS][g]\
 [@koukiwf](c/2036.md)
-</td></tr><tr><td id=case-2037>
+</td><td id=case-2037>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a08eb80b6.gif width=276>][g]\
 [Vues multiples · Kong][g]\
@@ -3257,12 +3442,12 @@ Transformer un repère de carte en monument isométrique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/236eb31afd.jpg width=276>\
 Guides de pose · T][g]\
 [@wyzga](c/2038.md)
-</td><td id=case-2039>
+</td></tr><tr><td id=case-2039>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aed719945b.jpg width=276>\
 Vues multiples · Phantom][g]\
 [@RayanYousef](c/2039.md)
-</td></tr><tr><td id=case-2040>
+</td><td id=case-2040>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/899fd60284.jpg width=276>\
 Textures de surface · Voxel][g]\
@@ -3272,12 +3457,12 @@ Textures de surface · Voxel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaaf4cabf4.jpg width=276>\
 Vues multiples · Blender][g]\
 [@tyw_3d](c/2041.md)
-</td><td id=case-2042>
+</td></tr><tr><td id=case-2042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
 Guides de pose · Tripo][g]\
 [@eta1ia](c/2042.md)
-</td></tr><tr><td id=case-2043>
+</td><td id=case-2043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
 [Raccords visuels · Blender][g]\
@@ -3287,12 +3472,12 @@ Guides de pose · Tripo][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg width=276>\
 Textures de surface · TSL][g]\
 [@togethermisaka-ctrl](c/1923.md)
-</td><td id=case-1924>
+</td></tr><tr><td id=case-1924>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d93eeb38d7.gif width=276>][g]\
 [Dépliage UV du manteau · R15][g]\
 [@YorusDevs](usecases/nb3-1924.md)
-</td></tr><tr><td id=case-1925>
+</td><td id=case-1925>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb92dec299.gif width=276>][g]\
 [Simulation de neige · Kyoto][g]\
@@ -3302,12 +3487,12 @@ Textures de surface · TSL][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21d0f9c023.gif width=276>][g]\
 [Cartes de normales · Opus][g]\
 [@gamemangaanime](usecases/nb3-1926.md)
-</td><td id=case-1927>
+</td></tr><tr><td id=case-1927>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0993f460bb.gif width=276>][g]\
 [Séparation des calques · T-pose][g]\
 [@solurilab](usecases/nb3-1927.md)
-</td></tr><tr><td id=case-1928>
+</td><td id=case-1928>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86e62b0f06.gif width=276>][g]\
 [Vues multiples · Tripo][g]\
@@ -3317,12 +3502,12 @@ Textures de surface · TSL][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32b1f11cba.gif width=276>][g]\
 [Fiches de personnage · Blender][g]\
 [@kuromame_buchi](usecases/nb3-1929.md)
-</td><td id=case-1930>
+</td></tr><tr><td id=case-1930>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0f924788a.jpg width=276>\
 Séparation des calques · Tripo][g]\
 [@koshian_to](usecases/nb3-1930.md)
-</td></tr><tr><td id=case-1931>
+</td><td id=case-1931>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23c31ef9fb.gif width=276>][g]\
 [Ajustement des mèches · Yura][g]\
@@ -3332,12 +3517,12 @@ Séparation des calques · Tripo][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b260b6b8b.gif width=276>][g]\
 [Études de décor · TRELLIS.2][g]\
 [@j_h_h_3](usecases/nb3-1932.md)
-</td><td id=case-1933>
+</td></tr><tr><td id=case-1933>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d37a3b8c4f.jpg width=276>\
 Vues multiples · Opus][g]\
 [@ForgotTheSnare](usecases/nb3-1933.md)
-</td></tr><tr><td id=case-1934>
+</td><td id=case-1934>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/877566c694.jpg width=276>\
 Comparaison visuelle · Neon][g]\
@@ -3347,12 +3532,12 @@ Comparaison visuelle · Neon][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eb5a5a905.gif width=276>][g]\
 [Rig du personnage · Opus][g]\
 [@seiichi3141](c/2008.md)
-</td><td id=case-2009>
+</td></tr><tr><td id=case-2009>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/434486255d.gif width=276>][g]\
 [Calques du visage · Opus][g]\
 [@ineongo](c/2009.md)
-</td></tr><tr><td id=case-1774>
+</td><td id=case-1774>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/304cac7fdc.jpg width=276>\
 Textures de surface · Blender][g]\
@@ -3362,12 +3547,12 @@ Textures de surface · Blender][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef1579d33c.jpg width=276>\
 Ajustement des mèches][g]\
 [@slot_asuna_ai](usecases/nb3-1775.md)
-</td><td id=case-1776>
+</td></tr><tr><td id=case-1776>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233e632818.gif width=276>][g]\
 [Études de décor · Blender][g]\
 [@EZheng66099](usecases/nb3-1776.md)
-</td></tr><tr><td id=case-1777>
+</td><td id=case-1777>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c660b9ae0f.gif width=276>][g]\
 [Études de décor · Cycles][g]\
@@ -3377,12 +3562,12 @@ Ajustement des mèches][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd3b1ba18.jpg width=276>\
 Vues multiples · Dust][g]\
 [@hAru_mAki_ch](usecases/nb3-1778.md)
-</td><td id=case-1780>
+</td></tr><tr><td id=case-1780>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f985a07bf.jpg width=276>\
 Vues multiples · Meshy][g]\
 [@scottstts](usecases/nb3-1780.md)
-</td></tr><tr><td id=case-1815>
+</td><td id=case-1815>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/779a161f0b.gif width=276>][g]\
 [Rig du personnage · NPC][g]\
@@ -3392,12 +3577,12 @@ Vues multiples · Meshy][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2bab50a3.gif width=276>][g]\
 [Changements de tenue · Python][g]\
 [@AlpaguYavuz](c/1816.md)
-</td><td id=case-1726>
+</td></tr><tr><td id=case-1726>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a8b367df.gif width=276>][g]\
 [Quatre cartes pour reconstruire un port][g]\
 [@abiao1073258791-ship-it](c/1726.md)
-</td></tr><tr><td id=case-1680>
+</td><td id=case-1680>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif width=276>][g]\
 [Quatre cartes pour éclairer un établi d’horloger][g]\
@@ -3407,12 +3592,12 @@ Vues multiples · Meshy][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d274142176.jpg width=276>\
 Une image de bains pour 24 matériaux réutilisables][g]\
 [@gokayfem](usecases/nb3-1681.md)
-</td><td id=case-1682>
+</td></tr><tr><td id=case-1682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c70e456ee3.jpg width=276>\
 Reconstituer une scène dans Blender à partir du dessin][g]\
 [@hjlld](usecases/nb3-1682.md)
-</td></tr><tr><td id=case-1683>
+</td><td id=case-1683>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e370d63647.jpg width=276>\
 Reliefs modulaires pour la pagode au pilier unique][g]\
@@ -3422,12 +3607,12 @@ Reliefs modulaires pour la pagode au pilier unique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49189de57b.gif width=276>][g]\
 [Trois vues pour modéliser dans Blender][g]\
 [@Francesco149](usecases/nb3-1684.md)
-</td><td id=case-1568>
+</td></tr><tr><td id=case-1568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]\
 [Deux maillages de lanterne Song][g]\
 [@fxmqs](usecases/nb3-1568.md)
-</td></tr><tr><td id=case-1569>
+</td><td id=case-1569>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef8f4eec9.jpg width=276>\
 Dix matériaux PBR dans Cycles][g]\
@@ -3437,12 +3622,12 @@ Dix matériaux PBR dans Cycles][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]\
 [Plusieurs coiffures sur un modèle][g]\
 [@fe_yukichi](usecases/nb3-1570.md)
-</td><td id=case-1571>
+</td></tr><tr><td id=case-1571>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]\
 [Corps procédural d’après dessin][g]\
 [@asuka\_\_create](usecases/nb3-1571.md)
-</td></tr><tr><td id=case-1572>
+</td><td id=case-1572>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05d80c649.jpg width=276>\
 Visage instable en rotation][g]\
@@ -3452,12 +3637,12 @@ Visage instable en rotation][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]\
 [Rotation comparée à la vue de face][g]\
 [@stevenke1981](usecases/nb3-1573.md)
-</td><td id=case-1574>
+</td></tr><tr><td id=case-1574>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8933554a0c.jpg width=276>\
 Kit de couloir ECHO-9][g]\
 [@Fausting777](usecases/nb3-1574.md)
-</td></tr><tr><td id=case-1575>
+</td><td id=case-1575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]\
 [Dioramas sur fonds vierges][g]\
@@ -3467,12 +3652,12 @@ Kit de couloir ECHO-9][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]\
 [Miniature en gaussiennes][g]\
 [@sunset_evm](usecases/nb3-1576.md)
-</td><td id=case-1577>
+</td></tr><tr><td id=case-1577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]\
 [Pierres du bassin aux cerisiers][g]\
 [@evanpunk2077](usecases/nb3-1577.md)
-</td></tr><tr><td id=case-1618>
+</td><td id=case-1618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]\
 [Personnage sans Tripo][g]\
@@ -3482,12 +3667,12 @@ Kit de couloir ECHO-9][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]\
 [Décor stylisé sous Unreal][g]\
 [@rollacode](usecases/nb3-1627.md)
-</td><td id=case-1632>
+</td></tr><tr><td id=case-1632>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]\
 [Douze pièces d’échecs][g]\
 [@SpenserFX](usecases/nb3-1632.md)
-</td></tr><tr><td id=case-1638>
+</td><td id=case-1638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]\
 [Profondeur derrière la danse][g]\
@@ -3497,12 +3682,12 @@ Kit de couloir ECHO-9][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]\
 [Pudong en 3D][g]\
 [@andrewsun74](usecases/nb3-1642.md)
-</td><td id=case-1463>
+</td></tr><tr><td id=case-1463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5061934eed.jpg width=276>\
 Surfaces PBR peintes][g]\
 [@layer_ai](usecases/nb3-1463.md)
-</td></tr><tr><td id=case-1464>
+</td><td id=case-1464>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]\
 [Texture du maillage Tripo][g]\
@@ -3512,12 +3697,12 @@ Surfaces PBR peintes][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]\
 [Dans Kyoto sous la neige][g]\
 [@mizugame_22](usecases/nb3-1465.md)
-</td><td id=case-1466>
+</td></tr><tr><td id=case-1466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]\
 [Animation par passes de rendu][g]\
 [@YuLin807](usecases/nb3-1466.md)
-</td></tr><tr><td id=case-1467>
+</td><td id=case-1467>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]\
 [Du portrait au modèle Tripo][g]\
@@ -3527,12 +3712,12 @@ Surfaces PBR peintes][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]\
 [De Blender à la première image][g]\
 [@AmirMushich](usecases/nb3-1468.md)
-</td><td id=case-1470>
+</td></tr><tr><td id=case-1470>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238aab2ef4.jpg width=276>\
 Reconstitution du bureau][g]\
 [@lubos_volkov](usecases/nb3-1470.md)
-</td></tr><tr><td id=case-1356>
+</td><td id=case-1356>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]\
 [Transfert des yeux vers VRM][g]\
@@ -3542,72 +3727,72 @@ Reconstitution du bureau][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]\
 [Des vues à Blender][g]\
 [@supertommy](usecases/nb3-1357.md)
-</td><td id=case-1358>
+</td></tr><tr><td id=case-1358>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8a7448f2d.jpg width=276>\
+[<img src=assets/nb3/1358.jpg width=276>\
 Bâtiment en cinq images][g]\
 [@snaggyuk](usecases/nb3-1358.md)
-</td></tr><tr><td id=case-1359>
+</td><td id=case-1359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]\
 [Des volumes à la ville][g]\
 [@suemaruuuuuuX](usecases/nb3-1359.md)
 </td><td id=case-1360>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d51056bba.jpg width=276>\
+[<img src=assets/nb3/1360.jpg width=276>\
 Pièce dans Unreal][g]\
 [@jmtdev0](usecases/nb3-1360.md)
-</td><td id=case-1361>
+</td></tr><tr><td id=case-1361>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]\
 [Une coiffure, trois vues][g]\
 [@AlpaguYavuz](c/1361.md)
-</td></tr><tr><td id=case-1362>
+</td><td id=case-1362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]\
 [Tête en niveaux de gris][g]\
 [@slot_asuna_ai](usecases/nb3-1362.md)
 </td><td id=case-1363>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25441e824d.jpg width=276>\
+[<img src=assets/nb3/1363.jpg width=276>\
 Vues de voitures vers la CAO][g]\
 [@hAru_mAki_ch](usecases/nb3-1363.md)
-</td><td id=case-1364>
+</td></tr><tr><td id=case-1364>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d158a66362.jpg width=276>\
+[<img src=assets/nb3/1364.jpg width=276>\
 Découpe du modèle][g]\
 [@KcMan74](usecases/nb3-1364.md)
-</td></tr><tr><td id=case-1367>
+</td><td id=case-1367>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]\
 [Masques vers Cryptomatte][g]\
 [@slavoartist](usecases/nb3-1367.md)
 </td><td id=case-1241>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/882f840af0.jpg width=276>\
+[<img src=assets/nb3/1241.jpg width=276>\
 Textures Blender][g]\
 [@Mockapapella](usecases/nb3-1241.md)
-</td><td id=case-1242>
+</td></tr><tr><td id=case-1242>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b61379dd41.jpg width=276>\
+[<img src=assets/nb3/1242.jpg width=276>\
 Reconstitution en trois photos][g]\
 [@GaryWales](usecases/nb3-1242.md)
-</td></tr><tr><td id=case-1243>
+</td><td id=case-1243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]\
 [Tête en argile][g]\
 [@YouMiurakKRF](usecases/nb3-1243.md)
 </td><td id=case-1244>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e6ceb1658.jpg width=276>\
+[<img src=assets/nb3/1244.jpg width=276>\
 Cuisine en WebXR][g]\
 [@spinorama](usecases/nb3-1244.md)
-</td><td id=case-1245>
+</td></tr><tr><td id=case-1245>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e34331b3f6.jpg width=276>\
+[<img src=assets/nb3/1245.jpg width=276>\
 Texture de feuille d’érable][g]\
 [@richardanaya](usecases/nb3-1245.md)
-</td></tr><tr><td id=case-1127>
+</td><td id=case-1127>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]\
 [Textures en quatre vues][g]\
@@ -3617,14 +3802,14 @@ Texture de feuille d’érable][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]\
 [Parallaxe cosmique][g]\
 [@rsensui](usecases/nb3-1128.md)
-</td><td id=case-1129>
+</td></tr><tr><td id=case-1129>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]\
 [Canevas Unreal][g]\
 [@UnrealSensei](usecases/nb3-1129.md)
-</td></tr><tr><td id=case-1178>
+</td><td id=case-1178>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e513cd5476.jpg width=276>\
+[<img src=assets/nb3/1178.jpg width=276>\
 Cartes de nuit alignées][g]\
 [@a1254766624](usecases/nb3-1178.md)
 </td><td id=case-1191>
@@ -3632,12 +3817,12 @@ Cartes de nuit alignées][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>\
 Chalet en réalité virtuelle][g]\
 [@jmbherbert](usecases/nb3-1191.md)
-</td><td id=case-1203>
+</td></tr><tr><td id=case-1203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>\
 De quatre vues au squelette][g]\
 [@byronzen](usecases/nb3-1203.md)
-</td></tr><tr><td id=case-1008>
+</td><td id=case-1008>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]\
 [Référence 3D][g]\
@@ -3647,12 +3832,12 @@ De quatre vues au squelette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]\
 [Aligner les cheveux][g]\
 [@kabuco_h](usecases/nb3-1009.md)
-</td><td id=case-1010>
+</td></tr><tr><td id=case-1010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]\
 [Textures sous-marines][g]\
 [@Split82](usecases/nb3-1010.md)
-</td></tr><tr><td id=case-1011>
+</td><td id=case-1011>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]\
 [Alsace au crépuscule][g]\
@@ -3662,12 +3847,12 @@ De quatre vues au squelette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]\
 [Pose en T sous trois angles][g]\
 [@fe_yukichi](usecases/nb3-1012.md)
-</td><td id=case-1013>
+</td></tr><tr><td id=case-1013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]\
 [Ruelle Blender][g]\
 [@sankakuten91256](usecases/nb3-1013.md)
-</td></tr><tr><td id=case-1014>
+</td><td id=case-1014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]\
 [Monde en valise][g]\
@@ -3677,27 +3862,27 @@ De quatre vues au squelette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]\
 [Pièce en six photos][g]\
 [@AndrewM_Webb](usecases/nb3-1016.md)
-</td><td id=case-1017>
+</td></tr><tr><td id=case-1017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>\
 Matières forestières][g]\
 [@piyoroppi](usecases/nb3-1017.md)
-</td></tr><tr><td id=case-1018>
+</td><td id=case-1018>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>\
 Du dessin aux objets][g]\
 [@Maoku](usecases/nb3-1018.md)
 </td><td id=case-1019>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b0f96afd1.jpg width=276>\
+[<img src=assets/nb3/1019.jpg width=276>\
 Compléter un angle][g]\
 [@ippanorc](usecases/nb3-1019.md)
-</td><td id=case-857>
+</td></tr><tr><td id=case-857>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]\
 [Éclairage avant rendu][g]\
 [@leozanee](usecases/nb3-857.md)
-</td></tr><tr><td id=case-869>
+</td><td id=case-869>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]\
 [Fond animé en relief][g]\
@@ -3707,12 +3892,12 @@ Compléter un angle][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]\
 [Trois cartes d’un dessin][g]\
 [@AndreFrelicot](usecases/nb3-870.md)
-</td><td id=case-871>
+</td></tr><tr><td id=case-871>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]\
 [Projection nocturne][g]\
 [@aratamadao](usecases/nb3-871.md)
-</td></tr><tr><td id=case-872>
+</td><td id=case-872>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]\
 [Limites de profondeur][g]\
@@ -3722,27 +3907,27 @@ Compléter un angle][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]\
 [Gris ou normales][g]\
 [@Dstudio_ai](usecases/nb3-873.md)
-</td><td id=case-874>
+</td></tr><tr><td id=case-874>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]\
 [Balade à Séoul][g]\
 [@yesvanrein](c/874.md)
-</td></tr><tr><td id=case-875>
+</td><td id=case-875>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628b23a62f.jpg width=276>\
+[<img src=assets/nb3/875.jpg width=276>\
 Recolorer un modèle][g]\
 [@KcMan74](usecases/nb3-875.md)
 </td><td id=case-876>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1da35ad7.jpg width=276>\
+[<img src=assets/nb3/876.jpg width=276>\
 Des ombres aux normales][g]\
 [@0x4149_6f6e6c79](usecases/nb3-876.md)
-</td><td id=case-877>
+</td></tr><tr><td id=case-877>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]\
 [Couleur et hauteur de 22 pièces][g]\
 [@pipe_render_sub](usecases/nb3-877.md)
-</td></tr><tr><td id=case-878>
+</td><td id=case-878>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]\
 [Matériau à cinq cartes][g]\
@@ -3752,12 +3937,12 @@ Des ombres aux normales][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]\
 [Textures Blender][g]\
 [@Atomic0111](usecases/nb3-743.md)
-</td><td id=case-756>
+</td></tr><tr><td id=case-756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]\
 [Hôpital abandonné][g]\
 [@akakuma0219](usecases/nb3-756.md)
-</td></tr><tr><td id=case-569>
+</td><td id=case-569>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]\
 [Texturer un modèle de médecin de la peste dans Blender][g]\
@@ -3767,12 +3952,12 @@ Des ombres aux normales][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]\
 [Textures de décor][g]\
 [@luta_ai](usecases/nb3-774.md)
-</td><td id=case-767>
+</td></tr><tr><td id=case-767>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]\
 [Ville au bord de l’eau][g]\
 [@parumezan6](c/767.md)
-</td></tr><tr><td id=case-744>
+</td><td id=case-744>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]\
 [Île flottante][g]\
@@ -3782,12 +3967,12 @@ Des ombres aux normales][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>\
 Créer des textures de sol forestier et d’écorce pour un jeu][g]\
 [@arcwrightengine](usecases/686.md)
-</td><td id=case-651>
+</td></tr><tr><td id=case-651>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>\
 Concevoir l’interface d’un plugin musical avec Blender][g]\
 [@BusyWorksBeats](usecases/651.md)
-</td></tr><tr><td id=case-642>
+</td><td id=case-642>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]\
 [Donner une profondeur mécanique apparente à un plan dans Blender][g]\
@@ -3797,14 +3982,14 @@ Concevoir l’interface d’un plugin musical avec Blender][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]\
 [Tester la retouche des textures UV d’un personnage][g]\
 [@ivy432hz](usecases/617.md)
-</td><td id=case-616>
+</td></tr><tr><td id=case-616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]\
 [Comparer des textures générées pour des modèles de jeu][g]\
 [@YorusDevs](usecases/616.md)
-</td></tr><tr><td id=case-571>
+</td><td id=case-571>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ca0047f3e.jpg width=276>\
+[<img src=assets/nb3/571.jpg width=276>\
 Modifier directement une texture UV existante][g]\
 [@koguGameDev](usecases/571.md)
 </td><td id=case-570>
@@ -3812,29 +3997,29 @@ Modifier directement une texture UV existante][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]\
 [Texturer une impression 3D sans déplier les UV][g]\
 [@ElectronDev](usecases/570.md)
-</td><td id=case-542>
+</td></tr><tr><td id=case-542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]\
 [Générer des décalcomanies pour des jeux dans Fabrika][g]\
 [@acroqube](usecases/542.md)
-</td></tr><tr><td id=case-532>
+</td><td id=case-532>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]\
 [Créer un MetaHuman riggé dans Unreal à partir d’un portrait][g]\
 [@Stefan_3D_AI](usecases/532.md)
 </td><td id=case-477>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbf78a5405.jpg width=276>\
+[<img src=assets/nb3/477.jpg width=276>\
 Générer des matériaux de jeu et des décalques transparents répétables][g]\
 [@ozmant](usecases/477.md)
-</td><td id=case-461>
+</td></tr><tr><td id=case-461>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]\
 [Transformer un croquis en terrain 3D à explorer][g]\
 [@xikhar](usecases/461.md)
-</td></tr><tr><td id=case-449>
+</td><td id=case-449>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41180bde42.jpg width=276>\
+[<img src=assets/nb3/449.jpg width=276>\
 Transformer une prévisualisation Blender en storyboard photoréaliste][g]\
 [@PhantysseyAI](usecases/449.md)
 </td><td id=case-369>
@@ -3842,12 +4027,12 @@ Transformer une prévisualisation Blender en storyboard photoréaliste][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]\
 [Texturer directement un dépliage UV à partir d’un prompt][g]\
 [@RealAstropulse](usecases/369.md)
-</td><td id=case-339>
+</td></tr><tr><td id=case-339>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]\
 [Texturer des champignons procéduraux avec des cartes UV générées][g]\
 [@JungleSilicon](usecases/339.md)
-</td></tr><tr><td id=case-306>
+</td><td id=case-306>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]\
 [Transformer une illustration urbaine en quartier dans Blender][g]\
@@ -3857,12 +4042,12 @@ Transformer une prévisualisation Blender en storyboard photoréaliste][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]\
 [Créer des matériaux en parallaxe dans Blender à partir d’un plan][g]\
 [@Atomic0111](usecases/278.md)
-</td><td id=case-226>
+</td></tr><tr><td id=case-226>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]\
 [Refaire les textures de la scène YamiMart][g]\
 [@JagTheHero](usecases/226.md)
-</td></tr><tr><td id=case-195>
+</td><td id=case-195>
 
 [Créer des éléments transparents et des cartes PBR pour des jeux Three.js][g]\
 [@majidmanzarpour](usecases/195.md)
@@ -3871,12 +4056,12 @@ Transformer une prévisualisation Blender en storyboard photoréaliste][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]\
 [Texturer des rochers générés de façon procédurale][g]\
 [@JungleSilicon](usecases/193.md)
-</td><td id=case-185>
+</td></tr><tr><td id=case-185>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]\
 [Générer les images d’une texture d’œil animée][g]\
 [@JungleSilicon](usecases/185.md)
-</td></tr><tr><td id=case-119>
+</td><td id=case-119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]\
 [Transformer un croquis de lampe en objet imprimé en 3D][g]\
@@ -3886,45 +4071,55 @@ Transformer une prévisualisation Blender en storyboard photoréaliste][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]\
 [Prototyper un générateur de textures PBR][g]\
 [@Ben\_\_Springer](usecases/91.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ### 🎨 Design professionnel
 
-[Identité de marque et publicité](#branding) (48) · [E-commerce et maquettes](#ecommerce) (57) · [Affiches et graphisme](#posters) (58)
+[Identité de marque et publicité](#branding) (50) · [E-commerce et maquettes](#ecommerce) (59) · [Affiches et graphisme](#posters) (61)
 
-[Affiches et cartes en 2,5D](#poster-25d) (43) · [Personnages et illustration](#illustration) (129) · [Photographie et retouche](#photography) (169)
+[Affiches et cartes en 2,5D](#poster-25d) (43) · [Personnages et illustration](#illustration) (152) · [Photographie et retouche](#photography) (180)
 
-[Storyboards et graphisme animé](#storyboards) (155) · [Infographies](#data-viz) (35) · [Architecture et aménagement intérieur](#architecture) (32)
+[Storyboards et graphisme animé](#storyboards) (175) · [Infographies](#data-viz) (38) · [Architecture et aménagement intérieur](#architecture) (35)
 
 <a id="branding"></a>
 
 #### Identité de marque et publicité
 
 <table><tbody valign=top>
-<tr><td id=case-2054 width=33%>
+<tr><td id=case-2140 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7669e30f5a.jpg width=276>\
+Lettrage · discord.blood][g]\
+[@RimunAce](usecases/nb3-2140.md)
+</td><td id=case-2182 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg width=276>\
+Lettrage · 2×2][g]\
+[@Gdgtify](usecases/nb3-2182.md)
+</td><td id=case-2054 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47e4c9606a.jpg width=276>\
 Illustration · 4:5][g]\
 [@ZacxDev](c/2054.md)
-</td><td id=case-1939 width=33%>
+</td></tr><tr><td id=case-1939>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24321194d5.jpg width=276>\
 Icône d’application · Bloody][g]\
 [@onurceri](usecases/nb3-1939.md)
-</td><td id=case-1994 width=33%>
+</td><td id=case-1994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85db2608d7.jpg width=276>\
 Lettrage][g]\
 [@cyankittyrayna](usecases/nb3-1994.md)
-</td></tr><tr><td id=case-1805>
+</td><td id=case-1805>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6134f252dd.jpg width=276>\
 Identité visuelle · Torno][g]\
 [@carnedasosa](usecases/nb3-1805.md)
-</td><td id=case-1806>
+</td></tr><tr><td id=case-1806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72232d8638.jpg width=276>\
 Identité visuelle · Maracu][g]\
@@ -3934,12 +4129,12 @@ Identité visuelle · Maracu][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b9aae1163.jpg width=276>\
 Un dragon doré comme icône][g]\
 [@qoqosz](usecases/nb3-1724.md)
-</td></tr><tr><td id=case-1734>
+</td><td id=case-1734>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51ff0d1ca.jpg width=276>\
 Agrandir le chapiteau pour un courriel][g]\
 [@FelipeArt22](usecases/nb3-1734.md)
-</td><td id=case-1690>
+</td></tr><tr><td id=case-1690>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4b51bd114.jpg width=276>\
 Visuel d’accueil d’une application de dessin][g]\
@@ -3949,12 +4144,12 @@ Visuel d’accueil d’une application de dessin][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1baf93874f.jpg width=276>\
 Pourquoi le grain du papier a échoué][g]\
 [@hasaneyldrm](usecases/nb3-1691.md)
-</td></tr><tr><td id=case-1443>
+</td><td id=case-1443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d668fe5f.jpg width=276>\
 Logo de Mister Cleaner][g]\
 [@anefzaoui](usecases/nb3-1443.md)
-</td><td id=case-1444>
+</td></tr><tr><td id=case-1444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>\
 Bandeau de Hermes Studio][g]\
@@ -3964,12 +4159,12 @@ Bandeau de Hermes Studio][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0f3a82aa.jpg width=276>\
 Bannière VibeBridge][g]\
 [@buckster123](usecases/nb3-1445.md)
-</td></tr><tr><td id=case-1489>
+</td><td id=case-1489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]\
 [Identité d’un bistrot tchèque][g]\
 [@lukasersil](usecases/nb3-1489.md)
-</td><td id=case-1499>
+</td></tr><tr><td id=case-1499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]\
 [Sept visuels par semaine][g]\
@@ -3979,44 +4174,44 @@ Bannière VibeBridge][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d26eaea27.jpg width=276>\
 Variantes d’avatar][g]\
 [@maxxu33](usecases/nb3-1540.md)
-</td></tr><tr><td id=case-1340>
+</td><td id=case-1340>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67fa869e34.jpg width=276>\
+[<img src=assets/nb3/1340.jpg width=276>\
 Pochette de 45 tours de 1983][g]\
 [@Hitanorain](usecases/nb3-1340.md)
-</td><td id=case-1410>
+</td></tr><tr><td id=case-1410>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f5bad7234.jpg width=276>\
+[<img src=assets/nb3/1410.jpg width=276>\
 Gros plan de logo métallisé][g]\
 [@AmirMushich](c/1410.md)
 </td><td id=case-1282>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4253dffa1e.jpg width=276>\
+[<img src=assets/nb3/1282.jpg width=276>\
 Campagne de chaussures][g]\
 [@Phatlines\_](usecases/nb3-1282.md)
-</td></tr><tr><td id=case-1283>
+</td><td id=case-1283>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be61f90a12.jpg width=276>\
+[<img src=assets/nb3/1283.jpg width=276>\
 Personnage publicitaire][g]\
 [@OgarakuOny39593](usecases/nb3-1283.md)
-</td><td id=case-1285>
+</td></tr><tr><td id=case-1285>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f9dc6b067.jpg width=276>\
+[<img src=assets/nb3/1285.jpg width=276>\
 Quatre marques fictives][g]\
 [@AdventureGenAI](c/1285.md)
 </td><td id=case-1286>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e47b1214cb.jpg width=276>\
+[<img src=assets/nb3/1286.jpg width=276>\
 Visuels Kayen][g]\
 [@tahoorsiddiqui786](usecases/nb3-1286.md)
-</td></tr><tr><td id=case-1204>
+</td><td id=case-1204>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6a51f2995.jpg width=276>\
+[<img src=assets/nb3/1204.jpg width=276>\
 Icône adaptative][g]\
 [@FachrulCH](usecases/nb3-1204.md)
-</td><td id=case-1205>
+</td></tr><tr><td id=case-1205>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e273f733f.jpg width=276>\
+[<img src=assets/nb3/1205.jpg width=276>\
 Logo et menu][g]\
 [@Nosperad](usecases/nb3-1205.md)
 </td><td id=case-1038>
@@ -4024,29 +4219,29 @@ Logo et menu][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>\
 Quatre marques][g]\
 [@Gdgtify](c/1038.md)
-</td></tr><tr><td id=case-1057>
+</td><td id=case-1057>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51a4225a71.jpg width=276>\
+[<img src=assets/nb3/1057.jpg width=276>\
 Concept automobile][g]\
 [@maxescu](usecases/nb3-1057.md)
-</td><td id=case-1079>
+</td></tr><tr><td id=case-1079>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ded724200c.jpg width=276>\
+[<img src=assets/nb3/1079.jpg width=276>\
 Livrée personnalisée][g]\
 [@abhiness](usecases/nb3-1079.md)
 </td><td id=case-1084>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffb61dc898.jpg width=276>\
+[<img src=assets/nb3/1084.jpg width=276>\
 Baladeur revisité][g]\
 [@amlinarev](usecases/nb3-1084.md)
-</td></tr><tr><td id=case-1092>
+</td><td id=case-1092>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b71f6ad2.jpg width=276>\
+[<img src=assets/nb3/1092.jpg width=276>\
 Campagne du portail][g]\
 [@rg5353070](usecases/nb3-1092.md)
-</td><td id=case-914>
+</td></tr><tr><td id=case-914>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50427a0b6.jpg width=276>\
+[<img src=assets/nb3/914.jpg width=276>\
 Publicité de dessert][g]\
 [@heygasatrya](usecases/nb3-914.md)
 </td><td id=case-915>
@@ -4054,12 +4249,12 @@ Publicité de dessert][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]\
 [Publicité de survêtement][g]\
 [@jeremyrholst](usecases/nb3-915.md)
-</td></tr><tr><td id=case-471>
+</td><td id=case-471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]\
 [Créer un film vertical en changeant le nom de marque][g]\
 [@AmirMushich](c/471.md)
-</td><td id=case-243>
+</td></tr><tr><td id=case-243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]\
 [Décomposer un logo aplati en calques modifiables][g]\
@@ -4069,29 +4264,29 @@ Publicité de dessert][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]\
 [Décomposer une publicité de parfum en cinq éléments][g]\
 [@okumuratakashix](usecases/676.md)
-</td></tr><tr><td id=case-771>
+</td><td id=case-771>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]\
 [Recomposer une publicité][g]\
 [@nikopo545](c/771.md)
-</td><td id=case-765>
+</td></tr><tr><td id=case-765>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]\
 [Publicité de jus][g]\
 [@su_nagomi](usecases/nb3-765.md)
 </td><td id=case-687>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3da9be7c24.jpg width=276>\
+[<img src=assets/nb3/687.jpg width=276>\
 Créer des pièces industrielles détaillées pour une publicité][g]\
 [@antonyaigc](usecases/687.md)
-</td></tr><tr><td id=case-658>
+</td><td id=case-658>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3156e11c8.jpg width=276>\
+[<img src=assets/nb3/658.jpg width=276>\
 Décliner un produit en vêtements et accessoires de marque][g]\
 [@Gdgtify](usecases/658.md)
-</td><td id=case-437>
+</td></tr><tr><td id=case-437>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f23c87e1a.jpg width=276>\
+[<img src=assets/nb3/437.jpg width=276>\
 Créer deux parodies de paquets de cigarettes][g]\
 [@xxxxxyy313](usecases/437.md)
 </td><td id=case-414>
@@ -4099,52 +4294,52 @@ Créer deux parodies de paquets de cigarettes][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]\
 [Animer dans Flow l’image générée d’un en-cas][g]\
 [@dmgerbino](usecases/414.md)
-</td></tr><tr><td id=case-393>
+</td><td id=case-393>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e82a65064.jpg width=276>\
+[<img src=assets/nb3/393.jpg width=276>\
 Explorer plusieurs propositions de logo pour Gemini][g]\
 [@pyzoman1](usecases/393.md)
-</td><td id=case-332>
+</td></tr><tr><td id=case-332>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a947cb67d3.jpg width=276>\
+[<img src=assets/nb3/332.jpg width=276>\
 Créer l’identité visuelle d’une marque de randonnée][g]\
 [@NouraAbraham](usecases/332.md)
 </td><td id=case-308>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582eb6b512.jpg width=276>\
+[<img src=assets/nb3/308.jpg width=276>\
 Créer quatre variantes publicitaires par retouches ciblées][g]\
 [@spect3ral](usecases/308.md)
-</td></tr><tr><td id=case-294>
+</td><td id=case-294>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee210a40a7.jpg width=276>\
+[<img src=assets/nb3/294.jpg width=276>\
 Créer un visuel publicitaire pour une marque de camping-cars][g]\
 [@tomidelu\_](usecases/294.md)
-</td><td id=case-267>
+</td></tr><tr><td id=case-267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]\
 [Décomposer une publicité aplatie en calques modifiables][g]\
 [@kairogen_ai](usecases/267.md)
 </td><td id=case-248>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee21f147f1.jpg width=276>\
+[<img src=assets/nb3/248.jpg width=276>\
 Décliner un visuel produit en quatre retouches publicitaires][g]\
 [@HeyOz_AI](usecases/248.md)
-</td></tr><tr><td id=case-235>
+</td><td id=case-235>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85777ac4fb.jpg width=276>\
+[<img src=assets/nb3/235.jpg width=276>\
 Collage de chaussures Y2K à partir de photos de référence][g]\
 [@ayaboch](c/235.md)
-</td><td id=case-9>
+</td></tr><tr><td id=case-9>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4efa172d87.jpg width=276>\
+[<img src=assets/nb3/9.jpg width=276>\
 Ajouter un code QR à une publicité du métro][g]\
 [@fofrAI](c/9.md)
 </td><td id=case-1>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8c88866cb.jpg width=276>\
+[<img src=assets/nb3/1.jpg width=276>\
 Diriger une photo macro de produit][g]\
 [@AmirMushich](c/1.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -4152,27 +4347,37 @@ Diriger une photo macro de produit][g]\
 #### E-commerce et maquettes
 
 <table><tbody valign=top>
-<tr><td id=case-2048 width=33%>
+<tr><td id=case-2224 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa1f5f051e.gif width=276>][g]\
+[Photos de produit · 🎧][g]\
+[@TTAPI_io](usecases/nb3-2224.md)
+</td><td id=case-2228 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10ebbfc873.gif width=276>][g]\
+[Photos de produit · PV][g]\
+[@ohagi_ai_kobo](usecases/nb3-2228.md)
+</td><td id=case-2048 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/303f4f25e7.jpg width=276>\
 Photos de produit · Vitrine][g]\
 [@sylvnco](c/2048.md)
-</td><td id=case-2049 width=33%>
+</td></tr><tr><td id=case-2049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06c9f0e48e.gif width=276>][g]\
 [Photos de produit · 7×][g]\
 [@qwertyu_alex](c/2049.md)
-</td><td id=case-2050 width=33%>
+</td><td id=case-2050>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8c19c0362.gif width=276>][g]\
 [Découpage · 3×][g]\
 [@beatapiHQ](c/2050.md)
-</td></tr><tr><td id=case-2051>
+</td><td id=case-2051>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afcd974f23.jpg width=276>\
 Photos de produit · 4×][g]\
 [@Faeiz4Ai](c/2051.md)
-</td><td id=case-2052>
+</td></tr><tr><td id=case-2052>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/845589ce02.gif width=276>][g]\
 [Découpage · Firefly][g]\
@@ -4182,12 +4387,12 @@ Photos de produit · 4×][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9f8b10f00.jpg width=276>\
 Photos de produit · PNG][g]\
 [@MohammadAbuSalamah](c/2053.md)
-</td></tr><tr><td id=case-1995>
+</td><td id=case-1995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/844a97e65e.jpg width=276>\
 Photos de produit · 4][g]\
 [@celinemadethis](usecases/nb3-1995.md)
-</td><td id=case-1807>
+</td></tr><tr><td id=case-1807>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cce316df3.jpg width=276>\
 Photos de produit · Aurelle][g]\
@@ -4197,12 +4402,12 @@ Photos de produit · Aurelle][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b49f9f5d8.gif width=276>][g]\
 [Photos de produit · Souvre][g]\
 [@mike_escanor](usecases/nb3-1828.md)
-</td></tr><tr><td id=case-1829>
+</td><td id=case-1829>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48211b497c.gif width=276>][g]\
 [Photos de produit · 3D][g]\
 [@SirGlavan\_](usecases/nb3-1829.md)
-</td><td id=case-1864>
+</td></tr><tr><td id=case-1864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a9400833.gif width=276>][g]\
 [Découpage · Velora][g]\
@@ -4212,12 +4417,12 @@ Photos de produit · Aurelle][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6461bad6d.gif width=276>][g]\
 [Deux chocolats en neuf plans publicitaires][g]\
 [@CagWorks66](usecases/nb3-1732.md)
-</td></tr><tr><td id=case-1733>
+</td><td id=case-1733>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbe5ec3c55.jpg width=276>\
 Éclaboussures derrière les canettes][g]\
 [@matheusc17h](c/1733.md)
-</td><td id=case-1685>
+</td></tr><tr><td id=case-1685>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b91ab4a29e.gif width=276>][g]\
 [Étiquettes qui suivent la caméra][g]\
@@ -4227,12 +4432,12 @@ Photos de produit · Aurelle][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29b56baa2.gif width=276>][g]\
 [Panneau de lave-linge bilingue][g]\
 [@gokayfem](c/1686.md)
-</td></tr><tr><td id=case-1687>
+</td><td id=case-1687>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99f12d3876.jpg width=276>\
 Chaussure de course et visuel publicitaire][g]\
 [@mkrosz](usecases/nb3-1687.md)
-</td><td id=case-1688>
+</td></tr><tr><td id=case-1688>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16c0cb2acb.jpg width=276>\
 Vêtements témoins pour simuler des retouches][g]\
@@ -4242,12 +4447,12 @@ Vêtements témoins pour simuler des retouches][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3ebfd8efb.jpg width=276>\
 Une bouteille, quatre pubs][g]\
 [@socialwithaayan](usecases/nb3-1605.md)
-</td></tr><tr><td id=case-1657>
+</td><td id=case-1657>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa7d1ecfa7.gif width=276>][g]\
 [Du désordre à la publicité][g]\
 [@SaulPuican](usecases/nb3-1657.md)
-</td><td id=case-1488>
+</td></tr><tr><td id=case-1488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25bc476bfe.gif width=276>][g]\
 [Flacon blanc de shampoing][g]\
@@ -4257,12 +4462,12 @@ Une bouteille, quatre pubs][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/801b32cb3a.gif width=276>][g]\
 [Logo et microtexte][g]\
 [@jbedu_cg](usecases/nb3-1501.md)
-</td></tr><tr><td id=case-1504>
+</td><td id=case-1504>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c6744427c.gif width=276>][g]\
 [Visuel de luxe][g]\
 [@Kanojiyaaakash1](usecases/nb3-1504.md)
-</td><td id=case-1509>
+</td></tr><tr><td id=case-1509>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d75f9e5f2.gif width=276>][g]\
 [Publicité de soin][g]\
@@ -4272,27 +4477,27 @@ Une bouteille, quatre pubs][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f478a63c93.jpg width=276>\
 Six publicités de snacks][g]\
 [@asdhmagency](usecases/nb3-1527.md)
-</td></tr><tr><td id=case-1533>
+</td><td id=case-1533>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae82e99901.jpg width=276>\
 Burger en coupe][g]\
 [@Rakel076](c/1533.md)
-</td><td id=case-1544>
+</td></tr><tr><td id=case-1544>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a3992b082.jpg width=276>\
 Portefeuille à encre électronique][g]\
 [@amlinarev](usecases/nb3-1544.md)
 </td><td id=case-1338>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63af0db96.jpg width=276>\
+[<img src=assets/nb3/1338.jpg width=276>\
 Menu de burgers sur mobile][g]\
 [@sydhmwd031-sys](usecases/nb3-1338.md)
-</td></tr><tr><td id=case-1341>
+</td><td id=case-1341>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/012d280bd7.jpg width=276>\
+[<img src=assets/nb3/1341.jpg width=276>\
 Fiches des épices][g]\
 [@Akismo](usecases/nb3-1341.md)
-</td><td id=case-1382>
+</td></tr><tr><td id=case-1382>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0787980a22.gif width=276>][g]\
 [Crème solaire au soleil][g]\
@@ -4302,44 +4507,44 @@ Fiches des épices][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ae383363.gif width=276>][g]\
 [Première image de publicité pour bougie][g]\
 [@AdventureGenAI](c/1383.md)
-</td></tr><tr><td id=case-1284>
+</td><td id=case-1284>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/073654c422.jpg width=276>\
+[<img src=assets/nb3/1284.jpg width=276>\
 Quatre styles de produit][g]\
 [@heygasatrya](usecases/nb3-1284.md)
-</td><td id=case-1143>
+</td></tr><tr><td id=case-1143>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a35dcf1564.gif width=276>][g]\
 [22 visuels de bougie][g]\
 [@EvoLinkAi](usecases/nb3-1143.md)
 </td><td id=case-1144>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4fb8f1dc.jpg width=276>\
+[<img src=assets/nb3/1144.jpg width=276>\
 Campagne de Noël][g]\
 [@EvoLinkAi](usecases/nb3-1144.md)
-</td></tr><tr><td id=case-1145>
+</td><td id=case-1145>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e402e2c777.jpg width=276>\
+[<img src=assets/nb3/1145.jpg width=276>\
 Carrousel de desserts][g]\
 [@heygasatrya](usecases/nb3-1145.md)
-</td><td id=case-1146>
+</td></tr><tr><td id=case-1146>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ba42fcddf.jpg width=276>\
+[<img src=assets/nb3/1146.jpg width=276>\
 Pull en lévitation][g]\
 [@Rakel076](c/1146.md)
 </td><td id=case-1147>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a57e4bc3f.jpg width=276>\
+[<img src=assets/nb3/1147.jpg width=276>\
 Neuf photos de produit][g]\
 [@Vosikkk](usecases/nb3-1147.md)
-</td></tr><tr><td id=case-1175>
+</td><td id=case-1175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde2c55d59.gif width=276>][g]\
 [De la tenue à la boutique][g]\
 [@figmaweave](usecases/nb3-1175.md)
-</td><td id=case-1101>
+</td></tr><tr><td id=case-1101>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89d44f468f.jpg width=276>\
+[<img src=assets/nb3/1101.jpg width=276>\
 Comparer les tissus d’un fauteuil par différence][g]\
 [@Sam1983Aing](c/1101.md)
 </td><td id=case-1040>
@@ -4347,14 +4552,14 @@ Comparer les tissus d’un fauteuil par différence][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88c512f90a.gif width=276>][g]\
 [Produit sous quatre angles][g]\
 [@adamuchigabriel](usecases/nb3-1040.md)
-</td></tr><tr><td id=case-910>
+</td><td id=case-910>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1914c71d1c.gif width=276>][g]\
 [100 maquettes][g]\
 [@jacknonstop](usecases/nb3-910.md)
-</td><td id=case-911>
+</td></tr><tr><td id=case-911>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b04921c6e.jpg width=276>\
+[<img src=assets/nb3/911.jpg width=276>\
 Détourage de vêtements][g]\
 [@Meacham2022](usecases/nb3-911.md)
 </td><td id=case-912>
@@ -4362,12 +4567,12 @@ Détourage de vêtements][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49da0de72e.gif width=276>][g]\
 [Texte sur des plis][g]\
 [@Hugh96Mh](usecases/nb3-912.md)
-</td></tr><tr><td id=case-913>
+</td><td id=case-913>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6e3ac7fc2.jpg width=276>\
+[<img src=assets/nb3/913.jpg width=276>\
 Dos de casquette][g]\
 [@heathergreen](c/913.md)
-</td><td id=case-488>
+</td></tr><tr><td id=case-488>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57735dd2ba.gif width=276>][g]\
 [Créer une maquette de marque modifiable avec une pose et un téléphone 3D][g]\
@@ -4377,14 +4582,14 @@ Dos de casquette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>\
 Transformer une photo de produit de petite entreprise en clichés de studio][g]\
 [@heygasatrya](usecases/690.md)
-</td></tr><tr><td id=case-370>
+</td><td id=case-370>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57da3accfc.gif width=276>][g]\
 [Isoler les mains pour une maquette de smartphone en calques][g]\
 [@nikosolenne](usecases/370.md)
-</td><td id=case-689>
+</td></tr><tr><td id=case-689>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200c787dbf.jpg width=276>\
+[<img src=assets/nb3/689.jpg width=276>\
 Créer une série de photos pour le lancement d’un produit][g]\
 [@menrva33](usecases/689.md)
 </td><td id=case-627>
@@ -4392,12 +4597,12 @@ Créer une série de photos pour le lancement d’un produit][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d3af64f46.gif width=276>][g]\
 [Isoler neuf éléments d’une photo de produits prise du dessus][g]\
 [@CiJianchao](usecases/627.md)
-</td></tr><tr><td id=case-448>
+</td><td id=case-448>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f5dde07fa.jpg width=276>\
+[<img src=assets/nb3/448.jpg width=276>\
 Décomposer en calques la photo d’un bocal et retoucher des détails][g]\
 [@zhangweigt4](usecases/448.md)
-</td><td id=case-416>
+</td></tr><tr><td id=case-416>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4314c74a4.gif width=276>][g]\
 [Choisir les formats PNG et SVG pour des retouches ultérieures][g]\
@@ -4407,14 +4612,14 @@ Décomposer en calques la photo d’un bocal et retoucher des détails][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8a41cca8b.gif width=276>][g]\
 [Remplacer le texte d’un emballage par du coréen][g]\
 [@Shtihmas11](usecases/307.md)
-</td></tr><tr><td id=case-279>
+</td><td id=case-279>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4503531241.jpg width=276>\
+[<img src=assets/nb3/279.jpg width=276>\
 Tester des retouches autour d’un produit sans le redessiner][g]\
 [@mosegaard](usecases/279.md)
-</td><td id=case-262>
+</td></tr><tr><td id=case-262>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9974859d2e.jpg width=276>\
+[<img src=assets/nb3/262.jpg width=276>\
 Recolorer une tasse sans toucher à son environnement][g]\
 [@BrandonCoatesAI](usecases/262.md)
 </td><td id=case-257>
@@ -4422,22 +4627,22 @@ Recolorer une tasse sans toucher à son environnement][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>\
 Essayer des tenues virtuellement à partir de photos produit][g]\
 [@chicageek](usecases/257.md)
-</td></tr><tr><td id=case-228>
+</td><td id=case-228>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51a541860.jpg width=276>\
+[<img src=assets/nb3/228.jpg width=276>\
 Appliquer une consigne publiée à sa propre création][g]\
 [@acream_1](usecases/228.md)
-</td><td id=case-70>
+</td></tr><tr><td id=case-70>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f9160cdf6.gif width=276>][g]\
 [Remplacer le texte sur un produit après la génération][g]\
 [@alexmichael](usecases/70.md)
 </td><td id=case-5>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d17c8588.jpg width=276>\
+[<img src=assets/nb3/5.jpg width=276>\
 Générer une carte d’authenticité pour une marque][g]\
 [@AmirMushich](c/5.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="posters"></a>
@@ -4445,17 +4650,32 @@ Générer une carte d’authenticité pour une marque][g]\
 #### Affiches et graphisme
 
 <table><tbody valign=top>
-<tr><td id=case-2055 width=33%>
+<tr><td id=case-2145 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdc51444dc.jpg width=276>\
+Affiche · Hamster Haymaker][g]\
+[@nzagros](usecases/nb3-2145.md)
+</td><td id=case-2168 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5dfba9787.jpg width=276>\
+Carte de vœux · ❄][g]\
+[@HaraKazuo](usecases/nb3-2168.md)
+</td><td id=case-2177 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd36d73c7d.jpg width=276>\
+Affiche · 🎬][g]\
+[@Colorinmyspirit](usecases/nb3-2177.md)
+</td></tr><tr><td id=case-2055>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2a67c0bbf.jpg width=276>\
 Affiche · 🎄][g]\
 [@Sinmilonge](c/2055.md)
-</td><td id=case-1944 width=33%>
+</td><td id=case-1944>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/581b602646.jpg width=276>\
 Affiche · 35 mm][g]\
 [@necrophosalpha](c/1944.md)
-</td><td id=case-1986 width=33%>
+</td><td id=case-1986>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a24ce3b6d5.jpg width=276>\
 Affiche · Homelab][g]\
@@ -4532,12 +4752,12 @@ Affiche en cinq lignes][g]\
 [@createwithabs](usecases/nb3-1535.md)
 </td><td id=case-1389>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f97e3cd594.jpg width=276>\
+[<img src=assets/nb3/1389.jpg width=276>\
 Couverture de ville miniature][g]\
 [@boss_leo_liu](c/1389.md)
 </td></tr><tr><td id=case-1308>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50b54ffcbc.jpg width=276>\
+[<img src=assets/nb3/1308.jpg width=276>\
 Typographie urbaine][g]\
 [@Gdgtify](c/1308.md)
 </td><td id=case-1310>
@@ -4552,12 +4772,12 @@ Affiche de personnage][g]\
 [@watermoonstudio](usecases/nb3-1033.md)
 </td></tr><tr><td id=case-1035>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b8ada59db1.jpg width=276>\
+[<img src=assets/nb3/1035.jpg width=276>\
 Affiche sur verre][g]\
 [@endangered_ai](usecases/nb3-1035.md)
 </td><td id=case-1036>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/295afeeb2a.jpg width=276>\
+[<img src=assets/nb3/1036.jpg width=276>\
 Collage de voyage][g]\
 [@iamsoulAI](c/1036.md)
 </td><td id=case-1037>
@@ -4567,7 +4787,7 @@ Collage de voyage][g]\
 [@NEIGHBOR_MONKEY](usecases/nb3-1037.md)
 </td></tr><tr><td id=case-1060>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8310c687d9.jpg width=276>\
+[<img src=assets/nb3/1060.jpg width=276>\
 Titres de couverture][g]\
 [@antonyaigc](c/1060.md)
 </td><td id=case-916>
@@ -4597,12 +4817,12 @@ Affiche scolaire][g]\
 [@ctgptlb](usecases/74.md)
 </td></tr><tr><td id=case-787>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ebfffc6532.jpg width=276>\
+[<img src=assets/nb3/787.jpg width=276>\
 Bannières Udemy][g]\
 [@bushdog](usecases/nb3-787.md)
 </td><td id=case-769>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e900d0de73.jpg width=276>\
+[<img src=assets/nb3/769.jpg width=276>\
 Détourage à Kyoto][g]\
 [@tekitoo_T_cher](usecases/nb3-769.md)
 </td><td id=case-630>
@@ -4612,7 +4832,7 @@ Dissimuler des mots lisibles dans des photos][g]\
 [@nateherk](c/630.md)
 </td></tr><tr><td id=case-629>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a418aacda.jpg width=276>\
+[<img src=assets/nb3/629.jpg width=276>\
 Ajouter de la lumière en préservant la mise en page du texte][g]\
 [@iibu_jp](c/629.md)
 </td><td id=case-626>
@@ -4632,12 +4852,12 @@ Ajouter de la lumière en préservant la mise en page du texte][g]\
 [@bhushanpawar_ai](usecases/551.md)
 </td><td id=case-550>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e43e3efd1.jpg width=276>\
+[<img src=assets/nb3/550.jpg width=276>\
 Mettre en page une scène de Hamlet sous forme d’affiche][g]\
 [@emollick](c/550.md)
 </td><td id=case-495>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4bd017894.jpg width=276>\
+[<img src=assets/nb3/495.jpg width=276>\
 Réinterpréter l’affiche d’une famille d’espions][g]\
 [@PotatoCrusaderV](usecases/495.md)
 </td></tr><tr><td id=case-457>
@@ -4672,7 +4892,7 @@ Générer une double page de magazine avec du texte japonais][g]\
 [@TheValues](usecases/391.md)
 </td></tr><tr><td id=case-390>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c675f74399.jpg width=276>\
+[<img src=assets/nb3/390.jpg width=276>\
 Générer des dos de livres verticaux à partir d’affiches d’anime][g]\
 [@aimikoda](c/390.md)
 </td><td id=case-383>
@@ -4682,7 +4902,7 @@ Générer des dos de livres verticaux à partir d’affiches d’anime][g]\
 [@RBLabQ](usecases/383.md)
 </td><td id=case-381>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61fdfd1d0d.jpg width=276>\
+[<img src=assets/nb3/381.jpg width=276>\
 Vérifier une typographie japonaise dense dans des images générées][g]\
 [@DaysHakuba](usecases/381.md)
 </td></tr><tr><td id=case-302>
@@ -4692,7 +4912,7 @@ Vérifier une typographie japonaise dense dans des images générées][g]\
 [@NirDiamantAI](usecases/302.md)
 </td><td id=case-273>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a37a28aa.jpg width=276>\
+[<img src=assets/nb3/273.jpg width=276>\
 Décomposer une affiche de fusée en éléments transparents][g]\
 [@dasfacc](usecases/273.md)
 </td><td id=case-255>
@@ -4707,7 +4927,7 @@ Décomposer une affiche de fusée en éléments transparents][g]\
 [@gcduncombe](usecases/242.md)
 </td><td id=case-129>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5beb4ea9.jpg width=276>\
+[<img src=assets/nb3/129.jpg width=276>\
 Tester les petits caractères, la signalétique et les éléments transparents][g]\
 [@nayuengin](usecases/129.md)
 </td><td>
@@ -4722,17 +4942,17 @@ Créer des lettrages gothiques en dentelle ornementale][g]\
 [@nmatares](c/35.md)
 </td><td id=case-31>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5034e449b.jpg width=276>\
+[<img src=assets/nb3/31.jpg width=276>\
 Générer une pochette de disque récursive][g]\
 [@fofrAI](c/31.md)
 </td><td id=case-25>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d3238177.jpg width=276>\
+[<img src=assets/nb3/25.jpg width=276>\
 Créer un flyer argenté de style brutaliste][g]\
 [@blueemi99](c/25.md)
 </td></tr><tr><td id=case-8>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bb76dc30d.jpg width=276>\
+[<img src=assets/nb3/8.jpg width=276>\
 Créer les pages d’un livre de photos imaginaire][g]\
 [@fofrAI](c/8.md)
 </td><td></td><td></td></tr>
@@ -4790,7 +5010,7 @@ Trois images pour un plan de phare][g]\
 [@maobao_ai](usecases/nb3-1247.md)
 </td></tr><tr><td id=case-1130>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bec99fe283.jpg width=276>\
+[<img src=assets/nb3/1130.jpg width=276>\
 Caméra entre les calques][g]\
 [@llz0072](usecases/nb3-1130.md)
 </td><td id=case-1039>
@@ -4966,27 +5186,142 @@ Caméra entre les calques][g]\
 #### Personnages et illustration
 
 <table><tbody valign=top>
-<tr><td id=case-2056 width=33%>
+<tr><td id=case-2144 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a9a4e5346.jpg width=276>\
+Fiches de personnage · A Christmas Carol][g]\
+[@kingspledu](usecases/nb3-2144.md)
+</td><td id=case-2149 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d2ae8fc4.jpg width=276>\
+Illustration · 🥐][g]\
+[@zlg525614-dot](usecases/nb3-2149.md)
+</td><td id=case-2150 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5948bb6fed.jpg width=276>\
+Illustration · 🛋][g]\
+[@zlg525614-dot](usecases/nb3-2150.md)
+</td></tr><tr><td id=case-2151>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f1bf57a5a.jpg width=276>\
+Illustration · 🎂][g]\
+[@zlg525614-dot](usecases/nb3-2151.md)
+</td><td id=case-2152>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bac9b94bb5.jpg width=276>\
+Illustration · ☕][g]\
+[@zlg525614-dot](usecases/nb3-2152.md)
+</td><td id=case-2161>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2278e775ee.jpg width=276>\
+Illustration · Jeanne][g]\
+[@gigafelon](usecases/nb3-2161.md)
+</td></tr><tr><td id=case-2185>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eea8f4a37d.jpg width=276>\
+Illustration · Ink Plush][g]\
+[@jey_jey_Japa](usecases/nb3-2185.md)
+</td><td id=case-2196>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e7a80d6b5.jpg width=276>\
+Fiches de personnage · ComfyUI][g]\
+[@2jicul](usecases/nb3-2196.md)
+</td><td id=case-2200>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83611416e8.jpg width=276>\
+Vues multiples · 🖋][g]\
+[@yapsdotgg](usecases/nb3-2200.md)
+</td></tr><tr><td id=case-2204>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/679bb0c623.jpg width=276>\
+Une autre ombre][g]\
+[@createwithabs](usecases/nb3-2204.md)
+</td><td id=case-2208>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46b137cfc.jpg width=276>\
+Carte de vœux · 🐭][g]\
+[@lunar_noire](usecases/nb3-2208.md)
+</td><td id=case-2209>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/167fa81273.jpg width=276>\
+Changements de tenue · 4][g]\
+[@xc5\_](usecases/nb3-2209.md)
+</td></tr><tr><td id=case-2220>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e108f7fd0.jpg width=276>\
+Changements de tenue · Eula][g]\
+[@Wasmachineman](usecases/nb3-2220.md)
+</td><td id=case-2237>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0c46fde44.gif width=276>][g]\
+[Illustration · 🐼][g]\
+[@nhirolab0205](usecases/nb3-2237.md)
+</td><td id=case-2241>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97839f04c1.jpg width=276>\
+Illustration · ✏][g]\
+[@weiinberg](usecases/nb3-2241.md)
+</td></tr><tr><td id=case-2256>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd76928b5f.jpg width=276>\
+Carte de vœux · ✨][g]\
+[@mooremoonmoo](usecases/nb3-2256.md)
+</td><td id=case-2258>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/78b250b337.jpg width=276>\
+Illustration · ⛰][g]\
+[@NobleDemonTim](usecases/nb3-2258.md)
+</td><td id=case-2260>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f7e002c.jpg width=276>\
+Guides de pose · 祭][g]\
+[@buzzzz1970](usecases/nb3-2260.md)
+</td></tr><tr><td id=case-2261>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7961053b7b.jpg width=276>\
+Vues multiples · ⚔][g]\
+[@cyberprix_x](usecases/nb3-2261.md)
+</td><td id=case-2262>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea681fc01.jpg width=276>\
+Vues multiples · VW Samba][g]\
+[@alfacevedoa](usecases/nb3-2262.md)
+</td><td id=case-2264>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e53278bb36.jpg width=276>\
+Illustration · 🎁][g]\
+[@Firekind13](usecases/nb3-2264.md)
+</td></tr><tr><td id=case-2265>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fae021ba30.jpg width=276>\
+Changements de tenue · ❄][g]\
+[@Ludwig_lim](usecases/nb3-2265.md)
+</td><td id=case-2266>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3059b6ea7.jpg width=276>\
+Fiches de personnage · 4][g]\
+[@taqoyaki](usecases/nb3-2266.md)
+</td><td id=case-2056>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6eac36297c.jpg width=276>\
 Fond d’écran][g]\
 [@danielsebesta](c/2056.md)
-</td><td id=case-2057 width=33%>
+</td></tr><tr><td id=case-2057>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72c9c2589f.jpg width=276>\
 Schémas scientifiques · 🎄][g]\
 [@TomohiroCh12856](c/2057.md)
-</td><td id=case-2058 width=33%>
+</td><td id=case-2058>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e5bb5510.jpg width=276>\
 Illustration · 🐋][g]\
 [@ka7style](c/2058.md)
-</td></tr><tr><td id=case-2059>
+</td><td id=case-2059>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a4bd24f7b.jpg width=276>\
 Illustration · 🎄][g]\
 [@Dogstalk1](c/2059.md)
-</td><td id=case-2060>
+</td></tr><tr><td id=case-2060>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd5a4bf98b.gif width=276>][g]\
 [Texture du tissu · ❄][g]\
@@ -4996,12 +5331,12 @@ Illustration · 🎄][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
 Illustration · ❄][g]\
 [@DeepBlueX0](c/2061.md)
-</td></tr><tr><td id=case-2062>
+</td><td id=case-2062>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d034a67ef5.jpg width=276>\
 Illustration · 📺][g]\
 [@createwithabs](c/2062.md)
-</td><td id=case-2063>
+</td></tr><tr><td id=case-2063>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2444a0bcad.jpg width=276>\
 Guides de pose · 桜][g]\
@@ -5011,12 +5346,12 @@ Guides de pose · 桜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f21b868351.jpg width=276>\
 Illustration · Tarnwick][g]\
 [@dynapictures](usecases/nb3-1938.md)
-</td></tr><tr><td id=case-1941>
+</td><td id=case-1941>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/718ae91382.jpg width=276>\
 Fond d’écran · The First Seed][g]\
 [@crueber](usecases/nb3-1941.md)
-</td><td id=case-1942>
+</td></tr><tr><td id=case-1942>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0975d3177.jpg width=276>\
 Fond d’écran · Badlands Echoes][g]\
@@ -5026,12 +5361,12 @@ Fond d’écran · Badlands Echoes][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96b4bd78fc.jpg width=276>\
 Fond d’écran · Stoic Maxims][g]\
 [@crueber](usecases/nb3-1943.md)
-</td></tr><tr><td id=case-1945>
+</td><td id=case-1945>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa38e21ff.jpg width=276>\
 Vues multiples · Melty Calamity][g]\
 [@Ryopi_CHANNEL](usecases/nb3-1945.md)
-</td><td id=case-1982>
+</td></tr><tr><td id=case-1982>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f6e7bd7b3.jpg width=276>\
 Une autre ombre][g]\
@@ -5041,12 +5376,12 @@ Une autre ombre][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ad9cbe473.gif width=276>][g]\
 [Croquis du métro · 2D][g]\
 [@vamsibatchuk](usecases/nb3-1987.md)
-</td></tr><tr><td id=case-1988>
+</td><td id=case-1988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee3a8e5b92.gif width=276>][g]\
 [Croquis du métro · NYC][g]\
 [@vamsibatchuk](usecases/nb3-1988.md)
-</td><td id=case-1990>
+</td></tr><tr><td id=case-1990>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf7d20673e.gif width=276>][g]\
 [Fond d’écran · macOS][g]\
@@ -5056,12 +5391,12 @@ Une autre ombre][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc5f2795f5.jpg width=276>\
 Illustration][g]\
 [@createwithabs](usecases/nb3-1991.md)
-</td></tr><tr><td id=case-1996>
+</td><td id=case-1996>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c75b59d8d5.jpg width=276>\
 Fiches de personnage · 3][g]\
 [@nobtan_x25](usecases/nb3-1996.md)
-</td><td id=case-1809>
+</td></tr><tr><td id=case-1809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f339601ab9.jpg width=276>\
 Maquette en papier · Paper Launcher][g]\
@@ -5071,12 +5406,12 @@ Maquette en papier · Paper Launcher][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a956ef9c90.jpg width=276>\
 Maquette en papier · Merin][g]\
 [@saitec](usecases/nb3-1810.md)
-</td></tr><tr><td id=case-1811>
+</td><td id=case-1811>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b1d423f57e.jpg width=276>\
 Études de décor · Imaginavit][g]\
 [@rodgco](usecases/nb3-1811.md)
-</td><td id=case-1832>
+</td></tr><tr><td id=case-1832>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81d8424f2e.jpg width=276>\
 Affiche · Belarus][g]\
@@ -5086,12 +5421,12 @@ Affiche · Belarus][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b79c8e209.jpg width=276>\
 Illustration de renard][g]\
 [@Rakel076](usecases/nb3-1833.md)
-</td></tr><tr><td id=case-1851>
+</td><td id=case-1851>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f523d94819.jpg width=276>\
 Piste de ski dans le café][g]\
 [@BobLf9jc](c/1851.md)
-</td><td id=case-1852>
+</td></tr><tr><td id=case-1852>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbb43a5af5.jpg width=276>\
 Chien géant][g]\
@@ -5101,12 +5436,12 @@ Chien géant][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964caa619f.jpg width=276>\
 Illustration de renard · Magnific][g]\
 [@heathergreen](c/1853.md)
-</td></tr><tr><td id=case-1854>
+</td><td id=case-1854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8315c0c6.jpg width=276>\
 Affiche · Santa][g]\
 [@heathergreen](c/1854.md)
-</td><td id=case-1857>
+</td></tr><tr><td id=case-1857>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10b577696b.jpg width=276>\
 Quatre cases][g]\
@@ -5116,12 +5451,12 @@ Quatre cases][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c0a9e76c.jpg width=276>\
 La rivalité des IA sur le ring][g]\
 [@Yoer_GF](usecases/nb3-1729.md)
-</td></tr><tr><td id=case-1705>
+</td><td id=case-1705>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa4f13fd14.jpg width=276>\
 Silhouettes de vaisseaux à différentes échelles][g]\
 [@vqt123](usecases/nb3-1705.md)
-</td><td id=case-1706>
+</td></tr><tr><td id=case-1706>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/180c317fd9.jpg width=276>\
 Du personnage en pied à la composition][g]\
@@ -5131,12 +5466,12 @@ Du personnage en pied à la composition][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3059a4b8e1.jpg width=276>\
 Seize réactions d’un cheval en autocollants][g]\
 [@hasami_ojisan](usecases/nb3-1707.md)
-</td></tr><tr><td id=case-1708>
+</td><td id=case-1708>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ab7524f7.jpg width=276>\
 Renard de cristal et lanterne de glace][g]\
 [@Ankon_boss](usecases/nb3-1708.md)
-</td><td id=case-1709>
+</td></tr><tr><td id=case-1709>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b6a93ef8.jpg width=276>\
 Un bonnet de Noël pour la statue du chemin][g]\
@@ -5146,12 +5481,12 @@ Un bonnet de Noël pour la statue du chemin][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>\
 Collage d’igloo][g]\
 [@LoganWorkmanArt](usecases/nb3-1592.md)
-</td></tr><tr><td id=case-1599>
+</td><td id=case-1599>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7370f270c5.jpg width=276>\
 Diplomate extraterrestre][g]\
 [@Alaryn_Heart](c/1599.md)
-</td><td id=case-1607>
+</td></tr><tr><td id=case-1607>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e109cea29.jpg width=276>\
 Train KiHa 185][g]\
@@ -5161,12 +5496,12 @@ Train KiHa 185][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f379cd67a.jpg width=276>\
 Mascotte cybernétique][g]\
 [@7iJ7t7EpWD53057](usecases/nb3-1610.md)
-</td></tr><tr><td id=case-1611>
+</td><td id=case-1611>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25b3b540c0.jpg width=276>\
 Groupe à la plage][g]\
 [@yuto01403093](usecases/nb3-1611.md)
-</td><td id=case-1616>
+</td></tr><tr><td id=case-1616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]\
 [Autocollants animés d’animaux][g]\
@@ -5176,12 +5511,12 @@ Groupe à la plage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>\
 Trois vues de Glen][g]\
 [@tisch_eins](usecases/nb3-1619.md)
-</td></tr><tr><td id=case-1626>
+</td><td id=case-1626>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a2fecd742.jpg width=276>\
 Défauts des petits personnages][g]\
 [@7iJ7t7EpWD53057](usecases/nb3-1626.md)
-</td><td id=case-1645>
+</td></tr><tr><td id=case-1645>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]\
 [Or sur plâtre fissuré][g]\
@@ -5191,12 +5526,12 @@ Défauts des petits personnages][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75fba4e2cf.jpg width=276>\
 Drone cryogénique][g]\
 [@RockGrokAI](usecases/nb3-1652.md)
-</td></tr><tr><td id=case-1656>
+</td><td id=case-1656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>\
 Palette de Yuki][g]\
 [@0xMrWzrd](usecases/nb3-1656.md)
-</td><td id=case-1442>
+</td></tr><tr><td id=case-1442>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28c2fd55d7.jpg width=276>\
 Un fond pour deux écrans][g]\
@@ -5206,12 +5541,12 @@ Un fond pour deux écrans][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/630e7d013c.jpg width=276>\
 Du dessin à la figurine][g]\
 [@StarLibra07](usecases/nb3-1507.md)
-</td></tr><tr><td id=case-1511>
+</td><td id=case-1511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c527e7c93a.jpg width=276>\
 Animal façon tarot][g]\
 [@Rito15](usecases/nb3-1511.md)
-</td><td id=case-1514>
+</td></tr><tr><td id=case-1514>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/231c22b5e3.jpg width=276>\
 Croquis de chaussures][g]\
@@ -5221,12 +5556,12 @@ Croquis de chaussures][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa0ac4ae9.jpg width=276>\
 Préserver le trait][g]\
 [@nobtan_x25](c/1528.md)
-</td></tr><tr><td id=case-1541>
+</td><td id=case-1541>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>\
 Référence kaléidoscopique][g]\
 [@kaleido_color](usecases/nb3-1541.md)
-</td><td id=case-1550>
+</td></tr><tr><td id=case-1550>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d441bff5f1.jpg width=276>\
 Pluie d’étoiles][g]\
@@ -5236,14 +5571,14 @@ Pluie d’étoiles][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>\
 Dix styles en 2K][g]\
 [@solplum](usecases/nb3-1339.md)
-</td></tr><tr><td id=case-1388>
+</td><td id=case-1388>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7b92f5bd7.jpg width=276>\
+[<img src=assets/nb3/1388.jpg width=276>\
 Relais de création du personnage][g]\
 [@nobtan_x25](usecases/nb3-1388.md)
-</td><td id=case-1390>
+</td></tr><tr><td id=case-1390>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9daaf21442.jpg width=276>\
+[<img src=assets/nb3/1390.jpg width=276>\
 Planche de tenue annotée][g]\
 [@Rakel076](c/1390.md)
 </td><td id=case-1409>
@@ -5251,29 +5586,29 @@ Planche de tenue annotée][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>\
 Une île prospère][g]\
 [@im_compounding](usecases/nb3-1409.md)
-</td></tr><tr><td id=case-1273>
+</td><td id=case-1273>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08ad2baccf.jpg width=276>\
+[<img src=assets/nb3/1273.jpg width=276>\
 Palettes japonaises anciennes][g]\
 [@\_jaydeepkarale](usecases/nb3-1273.md)
-</td><td id=case-1278>
+</td></tr><tr><td id=case-1278>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4db88609a2.jpg width=276>\
+[<img src=assets/nb3/1278.jpg width=276>\
 Décor du Grand Canyon][g]\
 [@dai_miyabi\_](usecases/nb3-1278.md)
 </td><td id=case-1279>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a687360bd6.jpg width=276>\
+[<img src=assets/nb3/1279.jpg width=276>\
 Reprise d’anciens dessins][g]\
 [@MenkyoAnimes](usecases/nb3-1279.md)
-</td></tr><tr><td id=case-1280>
+</td><td id=case-1280>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16828898de.jpg width=276>\
+[<img src=assets/nb3/1280.jpg width=276>\
 Fiche de mascotte][g]\
 [@supremeUAA](usecases/nb3-1280.md)
-</td><td id=case-1281>
+</td></tr><tr><td id=case-1281>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/831a598db0.jpg width=276>\
+[<img src=assets/nb3/1281.jpg width=276>\
 Cohérence du profil][g]\
 [@aidaoboro](usecases/nb3-1281.md)
 </td><td id=case-1309>
@@ -5281,29 +5616,29 @@ Cohérence du profil][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>\
 Croisements de films][g]\
 [@Gdgtify](c/1309.md)
-</td></tr><tr><td id=case-1317>
+</td><td id=case-1317>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/912642cb82.jpg width=276>\
+[<img src=assets/nb3/1317.jpg width=276>\
 Tacos de Noël][g]\
 [@JasonHeatony7](c/1317.md)
-</td><td id=case-1150>
+</td></tr><tr><td id=case-1150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>\
 Page de coloriage][g]\
 [@heathergreen](c/1150.md)
 </td><td id=case-1161>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d48ba24f6a.jpg width=276>\
+[<img src=assets/nb3/1161.jpg width=276>\
 Proportions chibi][g]\
 [@nobtan_x25](usecases/nb3-1161.md)
-</td></tr><tr><td id=case-1182>
+</td><td id=case-1182>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4663ca4d3.jpg width=276>\
+[<img src=assets/nb3/1182.jpg width=276>\
 Créateur de personnages][g]\
 [@cyberprix_x](usecases/nb3-1182.md)
-</td><td id=case-1202>
+</td></tr><tr><td id=case-1202>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414d038752.jpg width=276>\
+[<img src=assets/nb3/1202.jpg width=276>\
 Illustrations de livre web][g]\
 [@Seong-Park](usecases/nb3-1202.md)
 </td><td id=case-1052>
@@ -5311,14 +5646,14 @@ Illustrations de livre web][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>\
 Abstractions][g]\
 [@hanaponodata](c/1052.md)
-</td></tr><tr><td id=case-1053>
+</td><td id=case-1053>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>\
 Métaphore visuelle][g]\
 [@hanaponodata](c/1053.md)
-</td><td id=case-1054>
+</td></tr><tr><td id=case-1054>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2dfb05ecc.jpg width=276>\
+[<img src=assets/nb3/1054.jpg width=276>\
 Raton maximaliste][g]\
 [@hanaponodata](c/1054.md)
 </td><td id=case-1055>
@@ -5326,59 +5661,59 @@ Raton maximaliste][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]\
 [Phrase en GIF][g]\
 [@hanaponodata](c/1055.md)
-</td></tr><tr><td id=case-1056>
+</td><td id=case-1056>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>\
 Portrait fleuri][g]\
 [@Poyom_f](usecases/nb3-1056.md)
-</td><td id=case-1058>
+</td></tr><tr><td id=case-1058>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1970b939.jpg width=276>\
+[<img src=assets/nb3/1058.jpg width=276>\
 Autocollants][g]\
 [@christchisato](usecases/nb3-1058.md)
 </td><td id=case-1078>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd1f0847cd.jpg width=276>\
+[<img src=assets/nb3/1078.jpg width=276>\
 Balcon isométrique][g]\
 [@NekDenis](c/1078.md)
-</td></tr><tr><td id=case-1080>
+</td><td id=case-1080>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5899991d6.jpg width=276>\
+[<img src=assets/nb3/1080.jpg width=276>\
 Timbres du Nouvel An][g]\
 [@yuzuirocreate](usecases/nb3-1080.md)
-</td><td id=case-1083>
+</td></tr><tr><td id=case-1083>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2982cbce7f.jpg width=276>\
+[<img src=assets/nb3/1083.jpg width=276>\
 Photo et dessin][g]\
 [@Goodmanprotocol](c/1083.md)
 </td><td id=case-1090>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f8bc8c205.jpg width=276>\
+[<img src=assets/nb3/1090.jpg width=276>\
 Croquis urbains][g]\
 [@nisha_gowdaa](usecases/nb3-1090.md)
-</td></tr><tr><td id=case-918>
+</td><td id=case-918>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/abe201ae82.jpg width=276>\
+[<img src=assets/nb3/918.jpg width=276>\
 16 autocollants LINE][g]\
 [@hukuly](usecases/nb3-918.md)
-</td><td id=case-919>
+</td></tr><tr><td id=case-919>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7b33087.jpg width=276>\
+[<img src=assets/nb3/919.jpg width=276>\
 Textes de stickers][g]\
 [@hana_diversity](usecases/nb3-919.md)
 </td><td id=case-920>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72ea7f77e4.jpg width=276>\
+[<img src=assets/nb3/920.jpg width=276>\
 Pieds de Curupira][g]\
 [@nardeli03](c/920.md)
-</td></tr><tr><td id=case-921>
+</td><td id=case-921>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34ca52789b.jpg width=276>\
+[<img src=assets/nb3/921.jpg width=276>\
 Fiches de personnages][g]\
 [@CreatedByTosin](usecases/nb3-921.md)
-</td><td id=case-922>
+</td></tr><tr><td id=case-922>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/868cf579c3.jpg width=276>\
+[<img src=assets/nb3/922.jpg width=276>\
 Pixels sous Weft][g]\
 [@ogdouble_d](usecases/nb3-922.md)
 </td><td id=case-834>
@@ -5386,29 +5721,29 @@ Pixels sous Weft][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]\
 [Fiche de fitness][g]\
 [@ArmandasPuckus](usecases/nb3-834.md)
-</td></tr><tr><td id=case-53>
+</td><td id=case-53>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]\
 [Récupérer les parties masquées en décomposant une illustration][g]\
 [@midori_tatsuta](usecases/53.md)
-</td><td id=case-2>
+</td></tr><tr><td id=case-2>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]\
 [Séparer un personnage et créer des tenues de rechange][g]\
 [@notoro_ai](c/2.md)
 </td><td id=case-829>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d6fca309b.jpg width=276>\
+[<img src=assets/nb3/829.jpg width=276>\
 Scène de goûter][g]\
 [@Canario19XX](usecases/nb3-829.md)
-</td></tr><tr><td id=case-827>
+</td><td id=case-827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]\
 [Lévitation en points][g]\
 [@Heyotter666](usecases/nb3-827.md)
-</td><td id=case-822>
+</td></tr><tr><td id=case-822>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2cd9fd63.jpg width=276>\
+[<img src=assets/nb3/822.jpg width=276>\
 Portrait extraterrestre][g]\
 [@VilasMagare5](usecases/nb3-822.md)
 </td><td id=case-818>
@@ -5416,27 +5751,27 @@ Portrait extraterrestre][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>\
 Cours préhistorique][g]\
 [@kurou_nekomaru](usecases/nb3-818.md)
-</td></tr><tr><td id=case-817>
+</td><td id=case-817>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa53ed18dc.jpg width=276>\
+[<img src=assets/nb3/817.jpg width=276>\
 Six autocollants][g]\
 [@officialvikinga](c/817.md)
-</td><td id=case-804>
+</td></tr><tr><td id=case-804>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]\
 [Art des camions][g]\
 [@mat_een](usecases/nb3-804.md)
 </td><td id=case-794>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de542e8e6.jpg width=276>\
+[<img src=assets/nb3/794.jpg width=276>\
 Six vues][g]\
 [@brestho](c/794.md)
-</td></tr><tr><td id=case-793>
+</td><td id=case-793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>\
 Coursier au néon][g]\
 [@RockGrokAI](c/793.md)
-</td><td id=case-764>
+</td></tr><tr><td id=case-764>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>\
 Fiche de personnage][g]\
@@ -5446,117 +5781,117 @@ Fiche de personnage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>\
 Mème de quatre bots][g]\
 [@Kyujin_d](c/755.md)
-</td></tr><tr><td id=case-746>
+</td><td id=case-746>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9af5b9f234.jpg width=276>\
+[<img src=assets/nb3/746.jpg width=276>\
 Costumes de chaîne][g]\
 [@FriskJunky](usecases/nb3-746.md)
-</td><td id=case-738>
+</td></tr><tr><td id=case-738>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55494c3d46.jpg width=276>\
+[<img src=assets/nb3/738.jpg width=276>\
 Remplacer le personnage][g]\
 [@nullbytestack](c/738.md)
 </td><td id=case-657>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbbbd85028.jpg width=276>\
+[<img src=assets/nb3/657.jpg width=276>\
 Appliquer un style d’illustration enregistré à une scène de fées][g]\
 [@heathergreen](usecases/657.md)
-</td></tr><tr><td id=case-628>
+</td><td id=case-628>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]\
 [Changer la tenue d’un personnage avec des calques alignés][g]\
 [@AIGENTRA_X](usecases/628.md)
-</td><td id=case-491>
+</td></tr><tr><td id=case-491>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44e9e3a9a4.jpg width=276>\
+[<img src=assets/nb3/491.jpg width=276>\
 Dessiner des personnages avec des traits de couleur][g]\
 [@tkm_hmng8](usecases/491.md)
 </td><td id=case-451>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65838f15f9.jpg width=276>\
+[<img src=assets/nb3/451.jpg width=276>\
 Appliquer un style d’illustration à une scène de cavaliers][g]\
 [@ttywisp](c/451.md)
-</td></tr><tr><td id=case-436>
+</td><td id=case-436>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>\
 Transformer un autoportrait en hamster hacker][g]\
 [@aprilwright](usecases/436.md)
-</td><td id=case-435>
+</td></tr><tr><td id=case-435>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ef7b8a843.jpg width=276>\
+[<img src=assets/nb3/435.jpg width=276>\
 Produire des illustrations transparentes réutilisables][g]\
 [@rika\_\_illust](usecases/435.md)
 </td><td id=case-428>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dd2017f4.jpg width=276>\
+[<img src=assets/nb3/428.jpg width=276>\
 Explorer des compositions d’art contemporain][g]\
 [@TenTenBoh](usecases/428.md)
-</td></tr><tr><td id=case-405>
+</td><td id=case-405>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db78065a26.jpg width=276>\
+[<img src=assets/nb3/405.jpg width=276>\
 Varier les poses et les angles de vue d’un personnage][g]\
 [@star_flow_ai](usecases/405.md)
-</td><td id=case-402>
+</td></tr><tr><td id=case-402>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>\
 Créer des visuels d’une mascotte hivernale et un autocollant transparent][g]\
 [@hssyuu1500](usecases/402.md)
 </td><td id=case-388>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14e099b7fb.jpg width=276>\
+[<img src=assets/nb3/388.jpg width=276>\
 Donner une apparence 3D à un avatar personnel][g]\
 [@u16tanaka](usecases/388.md)
-</td></tr><tr><td id=case-384>
+</td><td id=case-384>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d84902eb81.jpg width=276>\
+[<img src=assets/nb3/384.jpg width=276>\
 Recréer Gravity Falls en dessin animé et en prises de vues réelles][g]\
 [@vovkasolovev](usecases/384.md)
-</td><td id=case-382>
+</td></tr><tr><td id=case-382>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c0a66c2a7.jpg width=276>\
+[<img src=assets/nb3/382.jpg width=276>\
 Illustrer un événement en reprenant la tenue de son hôte][g]\
 [@281haruka](usecases/382.md)
 </td><td id=case-371>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc48bda4a.jpg width=276>\
+[<img src=assets/nb3/371.jpg width=276>\
 Restituer l’aspect des autocollants dans un exercice d’atelier][g]\
 [@youmecosme](usecases/371.md)
-</td></tr><tr><td id=case-340>
+</td><td id=case-340>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f763752c9c.jpg width=276>\
+[<img src=assets/nb3/340.jpg width=276>\
 Ajouter la queue manquante à un personnage][g]\
 [@ComikeMaster](usecases/340.md)
-</td><td id=case-319>
+</td></tr><tr><td id=case-319>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>\
 Personnage de jeu invité dans une arène de combat][g]\
 [@chenmeng61](usecases/319.md)
 </td><td id=case-310>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83f034f248.jpg width=276>\
+[<img src=assets/nb3/310.jpg width=276>\
 Grenouille de verre turquoise sur fond blanc][g]\
 [@DylanBishopX](c/310.md)
-</td></tr><tr><td id=case-222>
+</td><td id=case-222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]\
 [Recomposer une illustration à partir de deux calques][g]\
 [@HypedotStudio](usecases/222.md)
-</td><td id=case-218>
+</td></tr><tr><td id=case-218>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dfefb3884.jpg width=276>\
+[<img src=assets/nb3/218.jpg width=276>\
 Papillon illustré aux crayons de couleur][g]\
 [@boss_leo_liu](c/218.md)
 </td><td id=case-216>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b45c1a34.jpg width=276>\
+[<img src=assets/nb3/216.jpg width=276>\
 Transformer une image en illustration des années 1930][g]\
 [@MSalimDin](usecases/216.md)
-</td></tr><tr><td id=case-206>
+</td><td id=case-206>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4545bd699a.jpg width=276>\
+[<img src=assets/nb3/206.jpg width=276>\
 Planche d’autocollants de personnages illustrés][g]\
 [@798145343h](usecases/206.md)
-</td><td id=case-130>
+</td></tr><tr><td id=case-130>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>\
 Combiner plusieurs dessins en une composition][g]\
@@ -5566,52 +5901,52 @@ Combiner plusieurs dessins en une composition][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>\
 Cacher un avatar dans une illustration de cherche et trouve][g]\
 [@alvarombt](usecases/124.md)
-</td></tr><tr><td id=case-122>
+</td><td id=case-122>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9301bfe26e.jpg width=276>\
+[<img src=assets/nb3/122.jpg width=276>\
 Garder des stickers LINE cohérents au fil des retouches][g]\
 [@tetumemo](usecases/122.md)
-</td><td id=case-73>
+</td></tr><tr><td id=case-73>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>\
 Transformer un rendu photographique en illustration d’anime][g]\
 [@iriomote_ai](usecases/73.md)
 </td><td id=case-68>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3ac7b1168.jpg width=276>\
+[<img src=assets/nb3/68.jpg width=276>\
 Vérifier si le style de l’œuvre de référence est conservé][g]\
 [@studiomasakaki](usecases/68.md)
-</td></tr><tr><td id=case-59>
+</td><td id=case-59>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]\
 [Essayer la décomposition en calques][g]\
 [@AI_masaou](usecases/59.md)
-</td><td id=case-50>
+</td></tr><tr><td id=case-50>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8db3147720.jpg width=276>\
+[<img src=assets/nb3/50.jpg width=276>\
 Réorganiser les éléments d’une œuvre originale][g]\
 [@gizakdag](usecases/50.md)
 </td><td id=case-48>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/021a0d0c30.jpg width=276>\
+[<img src=assets/nb3/48.jpg width=276>\
 Créer des expressions après avoir séparé une illustration][g]\
 [@vexsrol](usecases/48.md)
-</td></tr><tr><td id=case-46>
+</td><td id=case-46>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f41ff5e1d7.jpg width=276>\
+[<img src=assets/nb3/46.jpg width=276>\
 Examiner les contours des cheveux et des oreilles après séparation du personnage][g]\
 [@88probs](usecases/46.md)
-</td><td id=case-44>
+</td></tr><tr><td id=case-44>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
 [Extraire les calques matriciels d’un personnage avec Claude Code][g]\
 [@grmchn4ai](usecases/44.md)
 </td><td id=case-4>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f03c33bfa.jpg width=276>\
+[<img src=assets/nb3/4.jpg width=276>\
 Séparer une illustration avec une instruction en japonais][g]\
 [@notoro_ai](c/4.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -5619,17 +5954,77 @@ Séparer une illustration avec une instruction en japonais][g]\
 #### Photographie et retouche
 
 <table><tbody valign=top>
-<tr><td id=case-2064 width=33%>
+<tr><td id=case-2146 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f05e66a45.jpg width=276>\
+Portrait · Wedding][g]\
+[@tabot1971-ux](usecases/nb3-2146.md)
+</td><td id=case-2176 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6c78e8c5.jpg width=276>\
+Éditorial de mode · Navy][g]\
+[@pictsbyai](usecases/nb3-2176.md)
+</td><td id=case-2178 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg width=276>\
+Texture du tissu · 3:4][g]\
+[@createwithabs](usecases/nb3-2178.md)
+</td></tr><tr><td id=case-2181>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcbec1e421.jpg width=276>\
+Portrait en manteau · ❄][g]\
+[@iamrealsnow](usecases/nb3-2181.md)
+</td><td id=case-2183>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/133a8b2f08.jpg width=276>\
+Portrait en manteau · 🌲][g]\
+[@iamsoulAI](usecases/nb3-2183.md)
+</td><td id=case-2186>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/365dc05023.jpg width=276>\
+Portrait · 85 mm][g]\
+[@nansolooo](usecases/nb3-2186.md)
+</td></tr><tr><td id=case-2197>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d4355b8d2.jpg width=276>\
+Portrait en studio · 🔵][g]\
+[@iamsoulAI](usecases/nb3-2197.md)
+</td><td id=case-2211>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79f96af0a9.jpg width=276>\
+Portraits de nuit · 3:4][g]\
+[@Faeiz4Ai](usecases/nb3-2211.md)
+</td><td id=case-2221>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43b24b48fa.jpg width=276>\
+Portrait · CG][g]\
+[@John3hdx](usecases/nb3-2221.md)
+</td></tr><tr><td id=case-2232>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2deb2863ec.jpg width=276>\
+Portrait en studio · 🇸🇦][g]\
+[@Faeiz4Ai](usecases/nb3-2232.md)
+</td><td id=case-2240>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/957a5b8655.jpg width=276>\
+Portrait · 3×1][g]\
+[@harboriis](usecases/nb3-2240.md)
+</td><td id=case-2243>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif width=276>][g]\
+[Portrait · 🖥][g]\
+[@rafaelcaricio](usecases/nb3-2243.md)
+</td></tr><tr><td id=case-2064>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/048f588fdb.jpg width=276>\
 Portrait · Fan][g]\
 [@rocksun](c/2064.md)
-</td><td id=case-2065 width=33%>
+</td><td id=case-2065>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe70405a7b.jpg width=276>\
 Texture du tissu · Café][g]\
 [@rocksun](c/2065.md)
-</td><td id=case-2066 width=33%>
+</td><td id=case-2066>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2459359b8.jpg width=276>\
 Texture du tissu · Satin][g]\
@@ -5734,17 +6129,12 @@ Portraits de nuit][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0377ae7cc2.jpg width=276>\
 Guides de pose][g]\
 [@shizuto_yana](c/1787.md)
-</td><td id=case-1808>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/174768c787.jpg width=276>\
-Guides de pose · 30][g]\
-[@mustafarec](usecases/nb3-1808.md)
-</td></tr><tr><td id=case-1865>
+</td><td id=case-1865>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc43a4a9d8.jpg width=276>\
 Rééclairage · Athena][g]\
 [@ThePoseidan](usecases/nb3-1865.md)
-</td><td id=case-1871>
+</td></tr><tr><td id=case-1871>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4440c16e5f.jpg width=276>\
 Portrait en studio · 8K][g]\
@@ -5754,12 +6144,12 @@ Portrait en studio · 8K][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/724cf13f2a.jpg width=276>\
 Portrait en studio · 3D][g]\
 [@aniyaintel](c/1872.md)
-</td></tr><tr><td id=case-1873>
+</td><td id=case-1873>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e63243f78e.jpg width=276>\
 Portrait · JSON][g]\
 [@heyitskevinai](c/1873.md)
-</td><td id=case-1874>
+</td></tr><tr><td id=case-1874>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c96004989.jpg width=276>\
 Portrait en manteau · 3 × 4][g]\
@@ -5769,12 +6159,12 @@ Portrait en manteau · 3 × 4][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/daf2dea2fb.jpg width=276>\
 Portrait · Knit][g]\
 [@Ziha_ai](c/1875.md)
-</td></tr><tr><td id=case-1876>
+</td><td id=case-1876>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1498fe893a.jpg width=276>\
 Études de décor · JSON][g]\
 [@nullbytestack](c/1876.md)
-</td><td id=case-1877>
+</td></tr><tr><td id=case-1877>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d720c84d4b.jpg width=276>\
 Autoportrait au miroir][g]\
@@ -5784,12 +6174,12 @@ Autoportrait au miroir][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/776daf6e99.jpg width=276>\
 Guides de pose · 4 × 5][g]\
 [@iamsoulAI](c/1878.md)
-</td></tr><tr><td id=case-1879>
+</td><td id=case-1879>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40706d8508.jpg width=276>\
 Portrait en gare · Agbada][g]\
 [@createwithabs](c/1879.md)
-</td><td id=case-1880>
+</td></tr><tr><td id=case-1880>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif width=276>][g]\
 [Éditorial de mode · JSON][g]\
@@ -5799,12 +6189,12 @@ Portrait en gare · Agbada][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4879324b4.jpg width=276>\
 Lumière sur la rive][g]\
 [@nansolooo](c/1882.md)
-</td></tr><tr><td id=case-1883>
+</td><td id=case-1883>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74940eb354.jpg width=276>\
 Cuir vert][g]\
 [@iamsoulAI](c/1883.md)
-</td><td id=case-1884>
+</td></tr><tr><td id=case-1884>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b1c4a9592.jpg width=276>\
 Éditorial de mode · Noël][g]\
@@ -5814,12 +6204,12 @@ Cuir vert][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8a912aa66.jpg width=276>\
 Portrait en manteau · 45°][g]\
 [@pictsbyai](c/1885.md)
-</td></tr><tr><td id=case-1886>
+</td><td id=case-1886>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/672bed0cdc.jpg width=276>\
 Éditorial de mode · 9 × 16][g]\
 [@iamsoulAI](c/1886.md)
-</td><td id=case-1887>
+</td></tr><tr><td id=case-1887>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7680e28249.jpg width=276>\
 Heure bleue en bord de mer][g]\
@@ -5829,12 +6219,12 @@ Heure bleue en bord de mer][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d189ccbf2e.jpg width=276>\
 Éditorial de mode · Emerald][g]\
 [@AaqibVx](c/1888.md)
-</td></tr><tr><td id=case-1889>
+</td><td id=case-1889>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b5a3b8f1.jpg width=276>\
 Cerf-volant sur le toit][g]\
 [@createwithabs](c/1889.md)
-</td><td id=case-1890>
+</td></tr><tr><td id=case-1890>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a403d6cef.jpg width=276>\
 Instantané de plage · Bondi][g]\
@@ -5844,12 +6234,12 @@ Instantané de plage · Bondi][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/238ee2feb8.jpg width=276>\
 Collage de mode][g]\
 [@iamsoulAI](c/1891.md)
-</td></tr><tr><td id=case-1892>
+</td><td id=case-1892>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/076a5c8e69.jpg width=276>\
 Portrait professionnel][g]\
 [@iamsoulAI](c/1892.md)
-</td><td id=case-1893>
+</td></tr><tr><td id=case-1893>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19bc92e951.jpg width=276>\
 Plan de grand ensemble][g]\
@@ -5859,12 +6249,12 @@ Plan de grand ensemble][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/023099dcb0.jpg width=276>\
 Matin d’hiver][g]\
 [@nansolooo](c/1894.md)
-</td></tr><tr><td id=case-1895>
+</td><td id=case-1895>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89955240e7.jpg width=276>\
 Tramway en arrière-plan][g]\
 [@createwithabs](c/1895.md)
-</td><td id=case-1896>
+</td></tr><tr><td id=case-1896>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d733edd961.jpg width=276>\
 Portrait monochrome][g]\
@@ -5874,12 +6264,12 @@ Portrait monochrome][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01423b6e70.jpg width=276>\
 Après la pluie][g]\
 [@nansolooo](c/1897.md)
-</td></tr><tr><td id=case-1898>
+</td><td id=case-1898>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/948d9b3dd6.jpg width=276>\
 Guides de pose · Magnific][g]\
 [@lugarzen](c/1898.md)
-</td><td id=case-1899>
+</td></tr><tr><td id=case-1899>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ef8984688.jpg width=276>\
 Portrait en manteau · 3 × 4 · 45°][g]\
@@ -5889,12 +6279,12 @@ Portrait en manteau · 3 × 4 · 45°][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a8e1819ab1.jpg width=276>\
 Photo de rue · Paris][g]\
 [@iamsoulAI](c/1900.md)
-</td></tr><tr><td id=case-1901>
+</td><td id=case-1901>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb703b5a91.jpg width=276>\
 Éditorial de mode · Agbada][g]\
 [@createwithabs](c/1901.md)
-</td><td id=case-1902>
+</td></tr><tr><td id=case-1902>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f688525298.jpg width=276>\
 Changements de tenue · Satin][g]\
@@ -5904,12 +6294,12 @@ Changements de tenue · Satin][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg width=276>\
 Un mot caché dans le paysage][g]\
 [@fofrAI](c/1727.md)
-</td></tr><tr><td id=case-1728>
+</td><td id=case-1728>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f60109e22.jpg width=276>\
 Portrait en cuir dans un escalier courbe][g]\
 [@pictsbyai](c/1728.md)
-</td><td id=case-1710>
+</td></tr><tr><td id=case-1710>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/526ce63eb5.jpg width=276>\
 Lumière et grain d’un autoportrait en voiture][g]\
@@ -5919,12 +6309,12 @@ Lumière et grain d’un autoportrait en voiture][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>\
 Diapositive à la piscine][g]\
 [@ChordRacer](c/1583.md)
-</td></tr><tr><td id=case-1601>
+</td><td id=case-1601>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43bbe38fe0.jpg width=276>\
 Costume orange sous le marbre][g]\
 [@createwithabs](c/1601.md)
-</td><td id=case-1602>
+</td></tr><tr><td id=case-1602>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf521117ba.jpg width=276>\
 Soie au petit matin][g]\
@@ -5934,12 +6324,12 @@ Soie au petit matin][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44756aa8b9.jpg width=276>\
 Portrait sur fond anthracite][g]\
 [@iamsoulAI](c/1604.md)
-</td></tr><tr><td id=case-1612>
+</td><td id=case-1612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e4b3353af.jpg width=276>\
 Mode pourpre][g]\
 [@iamsoulAI](c/1612.md)
-</td><td id=case-1613>
+</td></tr><tr><td id=case-1613>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>\
 Lumière chez le luthier][g]\
@@ -5949,12 +6339,12 @@ Lumière chez le luthier][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dacb408865.jpg width=276>\
 Lumière ambrée en studio][g]\
 [@Ozayrr_irl](c/1623.md)
-</td></tr><tr><td id=case-1624>
+</td><td id=case-1624>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4aec506db3.jpg width=276>\
 Reflets sur les ongles][g]\
 [@Rakel076](c/1624.md)
-</td><td id=case-1630>
+</td></tr><tr><td id=case-1630>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17a332a72e.jpg width=276>\
 Inclinaison à 45 degrés][g]\
@@ -5964,12 +6354,12 @@ Inclinaison à 45 degrés][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e61967316.jpg width=276>\
 Portrait devant des lattes][g]\
 [@iamsoulAI](c/1644.md)
-</td></tr><tr><td id=case-1650>
+</td><td id=case-1650>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1313541ace.jpg width=276>\
 Casque de jeu rose][g]\
 [@Just_sharon7](c/1650.md)
-</td><td id=case-1651>
+</td></tr><tr><td id=case-1651>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b70d6b3b7a.jpg width=276>\
 Pose assise sur la plage][g]\
@@ -5979,12 +6369,12 @@ Pose assise sur la plage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a9bdaccff.jpg width=276>\
 Huit portraits en maille][g]\
 [@Baizhou_AI](c/1505.md)
-</td></tr><tr><td id=case-1515>
+</td><td id=case-1515>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da1f4d4eb0.jpg width=276>\
 Blanc près de la fenêtre][g]\
 [@krovsax](c/1515.md)
-</td><td id=case-1516>
+</td></tr><tr><td id=case-1516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba70b49252.jpg width=276>\
 Robe rose en extérieur][g]\
@@ -5994,12 +6384,12 @@ Robe rose en extérieur][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ad355ae33.jpg width=276>\
 Détail de tissu jaune][g]\
 [@krovsax](c/1517.md)
-</td></tr><tr><td id=case-1519>
+</td><td id=case-1519>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afd94b514f.jpg width=276>\
 Costume en noir et blanc][g]\
 [@iamsoulAI](c/1519.md)
-</td><td id=case-1520>
+</td></tr><tr><td id=case-1520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5f3b40593.jpg width=276>\
 Manteau bleu sous les colonnes][g]\
@@ -6009,12 +6399,12 @@ Manteau bleu sous les colonnes][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0149c42ad8.jpg width=276>\
 Portrait en plongée][g]\
 [@chrisonss](c/1521.md)
-</td></tr><tr><td id=case-1522>
+</td><td id=case-1522>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7024742f5.jpg width=276>\
 Triptyque d’hiver][g]\
 [@Ziha_ai](c/1522.md)
-</td><td id=case-1523>
+</td></tr><tr><td id=case-1523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f816a4fbe6.jpg width=276>\
 Mode sur le green][g]\
@@ -6024,134 +6414,134 @@ Mode sur le green][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d5702327.jpg width=276>\
 Angles de selfie en voiture][g]\
 [@summertimeog](c/1524.md)
-</td></tr><tr><td id=case-1525>
+</td><td id=case-1525>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfd41f5124.jpg width=276>\
 Tenue sombre sur mur clair][g]\
 [@krovsax](c/1525.md)
-</td><td id=case-1546>
+</td></tr><tr><td id=case-1546>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cf2abdad.jpg width=276>\
 Portrait devant un mur de briques][g]\
 [@pictsbyai](c/1546.md)
 </td><td id=case-1411>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ea9de55e.jpg width=276>\
+[<img src=assets/nb3/1411.jpg width=276>\
 Flash dans l’escalier][g]\
 [@filipugc](c/1411.md)
-</td></tr><tr><td id=case-1412>
+</td><td id=case-1412>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4227d08153.jpg width=276>\
+[<img src=assets/nb3/1412.jpg width=276>\
 Portrait sur la route côtière][g]\
 [@chrisonss](c/1412.md)
-</td><td id=case-1413>
+</td></tr><tr><td id=case-1413>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c861a0cdb5.jpg width=276>\
+[<img src=assets/nb3/1413.jpg width=276>\
 Parapluie sous les néons][g]\
 [@createwithabs](c/1413.md)
 </td><td id=case-1414>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d34a83570.jpg width=276>\
+[<img src=assets/nb3/1414.jpg width=276>\
 Journal mobile en quatre photos][g]\
 [@Naiknelofar788](c/1414.md)
-</td></tr><tr><td id=case-1415>
+</td><td id=case-1415>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28b50aa2f9.jpg width=276>\
+[<img src=assets/nb3/1415.jpg width=276>\
 Portrait intérieur à fond flou][g]\
 [@krovsax](c/1415.md)
-</td><td id=case-1416>
+</td></tr><tr><td id=case-1416>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a6149b82.jpg width=276>\
+[<img src=assets/nb3/1416.jpg width=276>\
 Mode hivernale][g]\
 [@Ziha_ai](c/1416.md)
 </td><td id=case-1417>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f71a8c59.jpg width=276>\
+[<img src=assets/nb3/1417.jpg width=276>\
 Dernier train monochrome][g]\
 [@cheoneusin](c/1417.md)
-</td></tr><tr><td id=case-1418>
+</td><td id=case-1418>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a0a6c456.jpg width=276>\
+[<img src=assets/nb3/1418.jpg width=276>\
 Matière noire brillante][g]\
 [@krovsax](c/1418.md)
-</td><td id=case-1419>
+</td></tr><tr><td id=case-1419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>\
 Portrait en plongée à la campagne][g]\
 [@krovsax](c/1419.md)
 </td><td id=case-1420>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86ce0f409d.jpg width=276>\
+[<img src=assets/nb3/1420.jpg width=276>\
 Brume sur le bain en cèdre][g]\
 [@nansolooo](c/1420.md)
-</td></tr><tr><td id=case-1421>
+</td><td id=case-1421>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>\
 Portrait au café rétro][g]\
 [@dannywayli](usecases/nb3-1421.md)
-</td><td id=case-1311>
+</td></tr><tr><td id=case-1311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>\
 Faune en macro][g]\
 [@Gdgtify](c/1311.md)
 </td><td id=case-1312>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2557054b7b.jpg width=276>\
+[<img src=assets/nb3/1312.jpg width=276>\
 Portrait au café italien][g]\
 [@Naiknelofar788](c/1312.md)
-</td></tr><tr><td id=case-1313>
+</td><td id=case-1313>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4237c86d37.jpg width=276>\
+[<img src=assets/nb3/1313.jpg width=276>\
 Mode minimaliste][g]\
 [@AaqibVx](c/1313.md)
-</td><td id=case-1314>
+</td></tr><tr><td id=case-1314>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/431615d83e.jpg width=276>\
+[<img src=assets/nb3/1314.jpg width=276>\
 Studio émeraude][g]\
 [@AaqibVx](c/1314.md)
 </td><td id=case-1315>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9231c8a767.jpg width=276>\
+[<img src=assets/nb3/1315.jpg width=276>\
 Mode urbaine en blanc][g]\
 [@filipugc](c/1315.md)
-</td></tr><tr><td id=case-1316>
+</td><td id=case-1316>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/88f0bb1970.jpg width=276>\
+[<img src=assets/nb3/1316.jpg width=276>\
 Lumière ambrée en serre][g]\
 [@createwithabs](c/1316.md)
-</td><td id=case-1318>
+</td></tr><tr><td id=case-1318>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d4456d6b2.jpg width=276>\
+[<img src=assets/nb3/1318.jpg width=276>\
 Portrait d’automne][g]\
 [@leayaana](c/1318.md)
 </td><td id=case-1319>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/67abf97725.jpg width=276>\
+[<img src=assets/nb3/1319.jpg width=276>\
 Selfie en voiture][g]\
 [@chrisonss](c/1319.md)
-</td></tr><tr><td id=case-1320>
+</td><td id=case-1320>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0438958761.jpg width=276>\
+[<img src=assets/nb3/1320.jpg width=276>\
 Cadrage en plongée][g]\
 [@chrisonss](c/1320.md)
-</td><td id=case-1321>
+</td></tr><tr><td id=case-1321>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4abd8da404.jpg width=276>\
+[<img src=assets/nb3/1321.jpg width=276>\
 Restaurant en lumière tamisée][g]\
 [@chrisonss](c/1321.md)
 </td><td id=case-1322>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c146f4cb69.jpg width=276>\
+[<img src=assets/nb3/1322.jpg width=276>\
 Blanc sur siège sombre][g]\
 [@filipugc](c/1322.md)
-</td></tr><tr><td id=case-1323>
+</td><td id=case-1323>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/131080af3d.jpg width=276>\
+[<img src=assets/nb3/1323.jpg width=276>\
 Grain argentique au café][g]\
 [@Baizhou_AI](c/1323.md)
-</td><td id=case-1324>
+</td></tr><tr><td id=case-1324>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c4661ed18.jpg width=276>\
+[<img src=assets/nb3/1324.jpg width=276>\
 Quatre portraits spontanés][g]\
 [@Jo_Buu0](usecases/nb3-1324.md)
 </td><td id=case-1151>
@@ -6159,57 +6549,57 @@ Quatre portraits spontanés][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>\
 Quatre lévitations][g]\
 [@Gdgtify](c/1151.md)
-</td></tr><tr><td id=case-1152>
+</td><td id=case-1152>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9e8b946a.jpg width=276>\
+[<img src=assets/nb3/1152.jpg width=276>\
 Portrait au vent][g]\
 [@oye_samia](c/1152.md)
-</td><td id=case-1153>
+</td></tr><tr><td id=case-1153>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/456cc493ef.jpg width=276>\
+[<img src=assets/nb3/1153.jpg width=276>\
 Autoportrait en lumière chaude][g]\
 [@krovsax](c/1153.md)
 </td><td id=case-1154>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0084d6de5.jpg width=276>\
+[<img src=assets/nb3/1154.jpg width=276>\
 Flash nocturne][g]\
 [@filipugc](c/1154.md)
-</td></tr><tr><td id=case-1155>
+</td><td id=case-1155>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964e19e30e.jpg width=276>\
+[<img src=assets/nb3/1155.jpg width=276>\
 Portrait au café][g]\
 [@Ziha_ai](c/1155.md)
-</td><td id=case-1156>
+</td></tr><tr><td id=case-1156>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37ed48c446.jpg width=276>\
+[<img src=assets/nb3/1156.jpg width=276>\
 Poses sur une chaise][g]\
 [@AaqibVx](c/1156.md)
 </td><td id=case-1157>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dec218f912.jpg width=276>\
+[<img src=assets/nb3/1157.jpg width=276>\
 Éclairage de bureau][g]\
 [@krovsax](c/1157.md)
-</td></tr><tr><td id=case-1158>
+</td><td id=case-1158>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7223484448.jpg width=276>\
+[<img src=assets/nb3/1158.jpg width=276>\
 Chemise écarlate][g]\
 [@Fujimoto_hina](c/1158.md)
-</td><td id=case-1159>
+</td></tr><tr><td id=case-1159>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03dcb220f7.jpg width=276>\
+[<img src=assets/nb3/1159.jpg width=276>\
 Mode en quatre vues][g]\
 [@Naiknelofar788](c/1159.md)
 </td><td id=case-1160>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5126501f74.jpg width=276>\
+[<img src=assets/nb3/1160.jpg width=276>\
 Portrait au dîner][g]\
 [@aniyaintel](c/1160.md)
-</td></tr><tr><td id=case-1184>
+</td><td id=case-1184>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105269ffcd.jpg width=276>\
+[<img src=assets/nb3/1184.jpg width=276>\
 Lumière et matières][g]\
 [@TheCREAVIET](usecases/nb3-1184.md)
-</td><td id=case-1193>
+</td></tr><tr><td id=case-1193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]\
 [Deux photos éditoriales][g]\
@@ -6219,87 +6609,87 @@ Lumière et matières][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>\
 Portrait animalier][g]\
 [@Gdgtify](c/1034.md)
-</td></tr><tr><td id=case-1081>
+</td><td id=case-1081>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>\
 Photo colorisée][g]\
 [@Stephwck](usecases/nb3-1081.md)
-</td><td id=case-1085>
+</td></tr><tr><td id=case-1085>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d2049c2fc.jpg width=276>\
+[<img src=assets/nb3/1085.jpg width=276>\
 Quatre vues d’automne][g]\
 [@Naiknelofar788](c/1085.md)
 </td><td id=case-1088>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ff1eae9fb.jpg width=276>\
+[<img src=assets/nb3/1088.jpg width=276>\
 Rue en plongée][g]\
 [@Aqsahere\_](c/1088.md)
-</td></tr><tr><td id=case-1089>
+</td><td id=case-1089>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/941a429680.jpg width=276>\
+[<img src=assets/nb3/1089.jpg width=276>\
 Portrait côtier][g]\
 [@Aqsahere\_](c/1089.md)
-</td><td id=case-1091>
+</td></tr><tr><td id=case-1091>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3055a42802.jpg width=276>\
+[<img src=assets/nb3/1091.jpg width=276>\
 Ski au fisheye][g]\
 [@Goodmanprotocol](c/1091.md)
 </td><td id=case-1093>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6e5c00b34.jpg width=276>\
+[<img src=assets/nb3/1093.jpg width=276>\
 Une tenue, quatre lieux][g]\
 [@danielsomijie](usecases/nb3-1093.md)
-</td></tr><tr><td id=case-928>
+</td><td id=case-928>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5763e7c2fe.jpg width=276>\
+[<img src=assets/nb3/928.jpg width=276>\
 Portrait aux taches de rousseur][g]\
 [@Goodmanprotocol](c/928.md)
-</td><td id=case-929>
+</td></tr><tr><td id=case-929>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69601015f.jpg width=276>\
+[<img src=assets/nb3/929.jpg width=276>\
 Portrait en barque][g]\
 [@Aqsahere\_](c/929.md)
 </td><td id=case-930>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6feca8130d.jpg width=276>\
+[<img src=assets/nb3/930.jpg width=276>\
 Portrait au téléphone][g]\
 [@filipugc](c/930.md)
-</td></tr><tr><td id=case-931>
+</td><td id=case-931>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5585959633.jpg width=276>\
+[<img src=assets/nb3/931.jpg width=276>\
 Collage vertical][g]\
 [@Naiknelofar788](c/931.md)
-</td><td id=case-932>
+</td></tr><tr><td id=case-932>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37b3641446.jpg width=276>\
+[<img src=assets/nb3/932.jpg width=276>\
 Rosée sur la peau][g]\
 [@Ozayrr_irl](c/932.md)
 </td><td id=case-933>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2327056f00.jpg width=276>\
+[<img src=assets/nb3/933.jpg width=276>\
 Mode émeraude][g]\
 [@AaqibVx](c/933.md)
-</td></tr><tr><td id=case-934>
+</td><td id=case-934>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0c59aedf.jpg width=276>\
+[<img src=assets/nb3/934.jpg width=276>\
 Portrait de nuit][g]\
 [@weiinberg](c/934.md)
-</td><td id=case-935>
+</td></tr><tr><td id=case-935>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12ee99a52c.jpg width=276>\
+[<img src=assets/nb3/935.jpg width=276>\
 Pointe et vinyle][g]\
 [@AlexYuts](usecases/nb3-935.md)
 </td><td id=case-936>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d4044d6a.jpg width=276>\
+[<img src=assets/nb3/936.jpg width=276>\
 Iris en macro][g]\
 [@AlexYuts](usecases/nb3-936.md)
-</td></tr><tr><td id=case-81>
+</td><td id=case-81>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]\
 [Suivre un même visage dans un tutoriel de retouche en espagnol][g]\
 [@jasp](usecases/81.md)
-</td><td id=case-133>
+</td></tr><tr><td id=case-133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]\
 [Tester les réglages créatifs sur une image de mode][g]\
@@ -6309,14 +6699,14 @@ Iris en macro][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]\
 [Séparer une vieille photo de football en calques transparents][g]\
 [@lloydhightower](usecases/54.md)
-</td></tr><tr><td id=case-838>
+</td><td id=case-838>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f428a13360.jpg width=276>\
+[<img src=assets/nb3/838.jpg width=276>\
 Portrait masqué][g]\
 [@Live_life_style](c/838.md)
-</td><td id=case-835>
+</td></tr><tr><td id=case-835>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3e4415db2.jpg width=276>\
+[<img src=assets/nb3/835.jpg width=276>\
 Photo fictive][g]\
 [@lqiu03](usecases/nb3-835.md)
 </td><td id=case-831>
@@ -6324,147 +6714,147 @@ Photo fictive][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]\
 [Déplacer la lumière][g]\
 [@JaynitMakwana](usecases/nb3-831.md)
-</td></tr><tr><td id=case-826>
+</td><td id=case-826>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aaad3df1.jpg width=276>\
+[<img src=assets/nb3/826.jpg width=276>\
 Portrait d’hiver][g]\
 [@nansolooo](c/826.md)
-</td><td id=case-823>
+</td></tr><tr><td id=case-823>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eacbe63c.jpg width=276>\
+[<img src=assets/nb3/823.jpg width=276>\
 Photo et coulisses][g]\
 [@NimEshed](usecases/nb3-823.md)
 </td><td id=case-783>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dbc93faa9.jpg width=276>\
+[<img src=assets/nb3/783.jpg width=276>\
 Remplacer la personne][g]\
 [@nonbiri_AI](usecases/nb3-783.md)
-</td></tr><tr><td id=case-782>
+</td><td id=case-782>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05f29945d1.jpg width=276>\
+[<img src=assets/nb3/782.jpg width=276>\
 Retirer les chaises][g]\
 [@coll70000](usecases/nb3-782.md)
-</td><td id=case-773>
+</td></tr><tr><td id=case-773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]\
 [Maquillage et lumière][g]\
 [@fsm_shimizu](usecases/nb3-773.md)
 </td><td id=case-768>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90de09e210.jpg width=276>\
+[<img src=assets/nb3/768.jpg width=276>\
 Mode hivernale][g]\
 [@Ziha_ai](c/768.md)
-</td></tr><tr><td id=case-766>
+</td><td id=case-766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]\
 [Maquillage virtuel][g]\
 [@fsm_shimizu](usecases/nb3-766.md)
-</td><td id=case-763>
+</td></tr><tr><td id=case-763>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>\
 Retouche d’avatar][g]\
 [@hoshimiya_shobo](usecases/nb3-763.md)
 </td><td id=case-742>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9287307be0.jpg width=276>\
+[<img src=assets/nb3/742.jpg width=276>\
 Coulisses du portrait][g]\
 [@icreatelife](c/742.md)
-</td></tr><tr><td id=case-736>
+</td><td id=case-736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]\
 [Cinq retouches][g]\
 [@talakoubali](usecases/nb3-736.md)
-</td><td id=case-727>
+</td></tr><tr><td id=case-727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]\
 [Éclairage ciblé][g]\
 [@XmarxM81831](usecases/nb3-727.md)
 </td><td id=case-677>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/628fd880fe.jpg width=276>\
+[<img src=assets/nb3/677.jpg width=276>\
 Recolorer des vêtements sur une photo difficile à contre-jour][g]\
 [@Lethobing\_](usecases/677.md)
-</td></tr><tr><td id=case-485>
+</td><td id=case-485>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bbc381a0ea.jpg width=276>\
+[<img src=assets/nb3/485.jpg width=276>\
 Tester un portrait à deux en intérieur][g]\
 [@NotjustRen00](usecases/485.md)
-</td><td id=case-484>
+</td></tr><tr><td id=case-484>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0900e632fa.jpg width=276>\
+[<img src=assets/nb3/484.jpg width=276>\
 Renouveler les portraits d’un personnage virtuel][g]\
 [@sumire_hanamura](usecases/484.md)
 </td><td id=case-400>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bf71ce1f4.jpg width=276>\
+[<img src=assets/nb3/400.jpg width=276>\
 Restaurer une capture sombre à l’aide de références de visages][g]\
 [@inuta2013](usecases/400.md)
-</td></tr><tr><td id=case-367>
+</td><td id=case-367>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c8877cc4c.jpg width=276>\
+[<img src=assets/nb3/367.jpg width=276>\
 Créer quatre compositions à partir d’une seule photo][g]\
 [@postzeebr](usecases/367.md)
-</td><td id=case-330>
+</td></tr><tr><td id=case-330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]\
 [Retirer un ballon et reconstituer le décor d’un lac de cratère][g]\
 [@nicdunz](usecases/330.md)
 </td><td id=case-318>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bd3f10c16.jpg width=276>\
+[<img src=assets/nb3/318.jpg width=276>\
 Donner à un portrait l’expression d’Einstein tirant la langue][g]\
 [@imzodev](c/318.md)
-</td></tr><tr><td id=case-293>
+</td><td id=case-293>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]\
 [Agrandir un portrait en retouchant uniquement la peau][g]\
 [@juan_torralbo\_](c/293.md)
-</td><td id=case-283>
+</td></tr><tr><td id=case-283>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a86192d3c3.jpg width=276>\
+[<img src=assets/nb3/283.jpg width=276>\
 Rendu pellicule 35 mm sur trois images][g]\
 [@kaulabs](usecases/283.md)
 </td><td id=case-281>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c2edd323d.jpg width=276>\
+[<img src=assets/nb3/281.jpg width=276>\
 Modifier l’expression en préservant les traits du visage][g]\
 [@imzodev](usecases/281.md)
-</td></tr><tr><td id=case-280>
+</td><td id=case-280>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/766192d78d.jpg width=276>\
+[<img src=assets/nb3/280.jpg width=276>\
 Figure fragmentée sous un éclairage photographique indigo][g]\
 [@RiiTiiTi](c/280.md)
-</td><td id=case-274>
+</td></tr><tr><td id=case-274>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0760cce742.jpg width=276>\
+[<img src=assets/nb3/274.jpg width=276>\
 Transformer une femme en homme dans un portrait][g]\
 [@marotyan1005](usecases/274.md)
 </td><td id=case-263>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/61e262577a.jpg width=276>\
+[<img src=assets/nb3/263.jpg width=276>\
 Recadrer une image Seedream sous quatorze angles][g]\
 [@maxescu](usecases/263.md)
-</td></tr><tr><td id=case-126>
+</td><td id=case-126>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06b79a4957.jpg width=276>\
+[<img src=assets/nb3/126.jpg width=276>\
 Examiner la texture d’un tissu en 4K][g]\
 [@ayaboch](usecases/126.md)
-</td><td id=case-125>
+</td></tr><tr><td id=case-125>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ac06f9d75.jpg width=276>\
+[<img src=assets/nb3/125.jpg width=276>\
 Tester des rendus de caméra et de pellicule][g]\
 [@azed_ai](usecases/125.md)
 </td><td id=case-71>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1e740b5e9.jpg width=276>\
+[<img src=assets/nb3/71.jpg width=276>\
 Inverser la direction de la lumière dans une scène sombre][g]\
 [@cfryant](usecases/71.md)
-</td></tr><tr><td id=case-67>
+</td><td id=case-67>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>\
 Suivre l’identité au fil de quatre retouches photo][g]\
 [@DatBo0i\_](usecases/67.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -6472,27 +6862,127 @@ Suivre l’identité au fil de quatre retouches photo][g]\
 #### Storyboards et graphisme animé
 
 <table><tbody valign=top>
-<tr><td id=case-2076 width=33%>
+<tr><td id=case-2148 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3c210e2d3.gif width=276>][g]\
+[Maquette en papier · Seedance][g]\
+[@deenukhan](usecases/nb3-2148.md)
+</td><td id=case-2154 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63f2a9352a.gif width=276>][g]\
+[Cerf-volant sur le toit · Kathputli][g]\
+[@resumerefiner](usecases/nb3-2154.md)
+</td><td id=case-2155 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6954a65ce8.gif width=276>][g]\
+[Image par image · 48][g]\
+[@resumerefiner](usecases/nb3-2155.md)
+</td></tr><tr><td id=case-2156>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76471b3c01.jpg width=276>\
+Fiches de personnage · Gouache][g]\
+[@NateBautista](usecases/nb3-2156.md)
+</td><td id=case-2163>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c78d0577.gif width=276>][g]\
+[Image par image · 🤖][g]\
+[@Sleeping_devs](usecases/nb3-2163.md)
+</td><td id=case-2165>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fecce752f.gif width=276>][g]\
+[Clip musical · LTX][g]\
+[@Hoagie78Ai](usecases/nb3-2165.md)
+</td></tr><tr><td id=case-2166>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5921798fb1.gif width=276>][g]\
+[Études de décor · Kling][g]\
+[@lopez_gillopez](usecases/nb3-2166.md)
+</td><td id=case-2167>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c605a1a479.jpg width=276>\
+Découpage · 📻][g]\
+[@eigaichiro](usecases/nb3-2167.md)
+</td><td id=case-2169>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d90a6250.gif width=276>][g]\
+[Changements de tenue · Muse][g]\
+[@asuka\_\_create](usecases/nb3-2169.md)
+</td></tr><tr><td id=case-2174>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bb8f02270.gif width=276>][g]\
+[Découpage · Muse][g]\
+[@theanurag219](usecases/nb3-2174.md)
+</td><td id=case-2184>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/031a71fe9d.gif width=276>][g]\
+[Fiches de personnage · Mikey][g]\
+[@Don_YE\_](usecases/nb3-2184.md)
+</td><td id=case-2199>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c783f88ad.gif width=276>][g]\
+[Image par image · Android][g]\
+[@Lynon_x](usecases/nb3-2199.md)
+</td></tr><tr><td id=case-2202>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/725a2f626f.jpg width=276>\
+Clip musical · Veo][g]\
+[@AITRADELABO](usecases/nb3-2202.md)
+</td><td id=case-2205>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/604a7d2980.gif width=276>][g]\
+[Image par image · 🌊][g]\
+[@Lynon_x](usecases/nb3-2205.md)
+</td><td id=case-2206>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca4134d34.gif width=276>][g]\
+[Image par image · 540][g]\
+[@Lynon_x](usecases/nb3-2206.md)
+</td></tr><tr><td id=case-2230>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a93dfb12fd.gif width=276>][g]\
+[Image par image · Omni][g]\
+[@kristofcreative](usecases/nb3-2230.md)
+</td><td id=case-2244>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f1c5da6e.gif width=276>][g]\
+[Image par image · Opus][g]\
+[@ai_soel44107](usecases/nb3-2244.md)
+</td><td id=case-2248>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7033f6b94f.gif width=276>][g]\
+[Clip musical · Three.js][g]\
+[@VARD32r](usecases/nb3-2248.md)
+</td></tr><tr><td id=case-2251>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6338afdda.gif width=276>][g]\
+[Fiches de personnage · Muse][g]\
+[@sakatayasha](usecases/nb3-2251.md)
+</td><td id=case-2259>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e893960b05.gif width=276>][g]\
+[Études de décor · Muse][g]\
+[@lopez_gillopez](usecases/nb3-2259.md)
+</td><td id=case-2076>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f17eec87.gif width=276>][g]\
 [Texture du tissu · Veo][g]\
 [@RobinaMirbahar](c/2076.md)
-</td><td id=case-2077 width=33%>
+</td></tr><tr><td id=case-2077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edd05baf5.gif width=276>][g]\
 [Découpage · WWII][g]\
 [@MachinaEterna](c/2077.md)
-</td><td id=case-2078 width=33%>
+</td><td id=case-2078>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
 [Diorama · ☕][g]\
 [@churvikv](c/2078.md)
-</td></tr><tr><td id=case-2079>
+</td><td id=case-2079>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dc2289466.jpg width=276>\
 Fiches de personnage · Kling][g]\
 [@DeRonin\_](c/2079.md)
-</td><td id=case-2080>
+</td></tr><tr><td id=case-2080>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8811516ba6.gif width=276>][g]\
 [Études de décor · Family Time][g]\
@@ -6502,12 +6992,12 @@ Fiches de personnage · Kling][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca416eea19.gif width=276>][g]\
 [Études de décor · Train Car][g]\
 [@R3TR0sync](c/2081.md)
-</td></tr><tr><td id=case-2082>
+</td><td id=case-2082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0808c142d5.gif width=276>][g]\
 [Découpage · HappyWan][g]\
 [@Colorinmyspirit](c/2082.md)
-</td><td id=case-2083>
+</td></tr><tr><td id=case-2083>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e9875cb95.gif width=276>][g]\
 [Fiches de personnage · The Last Bowl][g]\
@@ -6517,12 +7007,12 @@ Fiches de personnage · Kling][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/746b655f38.gif width=276>][g]\
 [Découpage · 🚗][g]\
 [@OfficialEchoith](c/2084.md)
-</td></tr><tr><td id=case-2085>
+</td><td id=case-2085>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483430ffd1.jpg width=276>\
 Éditorial de mode · CapCut][g]\
 [@Just_sharon7](c/2085.md)
-</td><td id=case-2086>
+</td></tr><tr><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
 [Raccords visuels · Tama][g]\
@@ -6532,12 +7022,12 @@ Fiches de personnage · Kling][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e6b5e639c.jpg width=276>\
 Fiches de personnage · ❄][g]\
 [@Just_sharon7](c/2087.md)
-</td></tr><tr><td id=case-2088>
+</td><td id=case-2088>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/982709dd6c.jpg width=276>\
 Études de décor · Muse][g]\
 [@jeshxyz](c/2088.md)
-</td><td id=case-2089>
+</td></tr><tr><td id=case-2089>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg width=276>\
 Illustration · Velvet Chrome][g]\
@@ -6547,12 +7037,12 @@ Illustration · Velvet Chrome][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b2897ecf.gif width=276>][g]\
 [Études de décor · Moon Harvest][g]\
 [@Lynon_x](c/2090.md)
-</td></tr><tr><td id=case-2091>
+</td><td id=case-2091>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0c083b2a.gif width=276>][g]\
 [Découpage · Kling][g]\
 [@husky\_\_create](c/2091.md)
-</td><td id=case-1946>
+</td></tr><tr><td id=case-1946>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e7b052b80.gif width=276>][g]\
 [Clip musical · 4:42][g]\
@@ -6562,12 +7052,12 @@ Illustration · Velvet Chrome][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09687dad49.gif width=276>][g]\
 [Clip musical · Version 3.0][g]\
 [@SLT_OFFICIAL_JP](usecases/nb3-1947.md)
-</td></tr><tr><td id=case-1948>
+</td><td id=case-1948>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44325f3133.jpg width=276>\
 Guides de pose · Mumu][g]\
 [@BandProtocol](usecases/nb3-1948.md)
-</td><td id=case-1949>
+</td></tr><tr><td id=case-1949>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2dcae300.jpg width=276>\
 Recoudre le ciel][g]\
@@ -6577,12 +7067,12 @@ Recoudre le ciel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2aa87b5a37.gif width=276>][g]\
 [Découpage · Winter Never Kneels][g]\
 [@indrawan_ape](usecases/nb3-1950.md)
-</td></tr><tr><td id=case-1951>
+</td><td id=case-1951>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e87f6b2c.gif width=276>][g]\
 [Découpage · Muse][g]\
 [@Tonysmile_1](usecases/nb3-1951.md)
-</td><td id=case-1952>
+</td></tr><tr><td id=case-1952>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1a7d63b35.gif width=276>][g]\
 [Études de décor · Belarus][g]\
@@ -6592,12 +7082,12 @@ Recoudre le ciel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/677fe2695d.gif width=276>][g]\
 [Études de décor · Omni Flash][g]\
 [@Colorinmyspirit](usecases/nb3-1953.md)
-</td></tr><tr><td id=case-1954>
+</td><td id=case-1954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ac0e2db6d.gif width=276>][g]\
 [Découpage · HappyWan][g]\
 [@indrawan_ape](usecases/nb3-1954.md)
-</td><td id=case-1955>
+</td></tr><tr><td id=case-1955>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c394c47c65.gif width=276>][g]\
 [Études de décor · Kling 4.5][g]\
@@ -6607,12 +7097,12 @@ Recoudre le ciel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif width=276>][g]\
 [Quatre cases · Seedance][g]\
 [@churvikv](c/2005.md)
-</td></tr><tr><td id=case-2010>
+</td><td id=case-2010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1429e6ccc6.gif width=276>][g]\
 [Animation en papier découpé · LTX 2.5][g]\
 [@Hoagie78Ai](c/2010.md)
-</td><td id=case-1781>
+</td></tr><tr><td id=case-1781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4281dddf21.gif width=276>][g]\
 [Image par image · 671][g]\
@@ -6622,12 +7112,12 @@ Recoudre le ciel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39855fc77c.jpg width=276>\
 Découpage · SADRE][g]\
 [@iocarry](c/1813.md)
-</td></tr><tr><td id=case-1820>
+</td><td id=case-1820>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7a331ee5.gif width=276>][g]\
 [Découpage · Seedance][g]\
 [@QiangBao86](usecases/nb3-1820.md)
-</td><td id=case-1821>
+</td></tr><tr><td id=case-1821>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07ecb2100c.gif width=276>][g]\
 [Découpage · 4 × 4][g]\
@@ -6637,12 +7127,12 @@ Découpage · SADRE][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1abdd9f7.gif width=276>][g]\
 [Fiches de personnage · 360°][g]\
 [@MayorKingAI](usecases/nb3-1822.md)
-</td></tr><tr><td id=case-1823>
+</td><td id=case-1823>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aebbe9aecf.gif width=276>][g]\
 [Personnages en pâte à modeler · MAGI-2][g]\
 [@jkcreator](usecases/nb3-1823.md)
-</td><td id=case-1824>
+</td></tr><tr><td id=case-1824>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9911853588.jpg width=276>\
 Fiches de personnage · Band][g]\
@@ -6652,12 +7142,12 @@ Fiches de personnage · Band][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fbe16334.gif width=276>][g]\
 [Fiches de personnage · Muse][g]\
 [@JustAC4t](usecases/nb3-1825.md)
-</td></tr><tr><td id=case-1826>
+</td><td id=case-1826>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd53d22ee.gif width=276>][g]\
 [Études de décor · HappyWan][g]\
 [@sharathknair](usecases/nb3-1826.md)
-</td><td id=case-1827>
+</td></tr><tr><td id=case-1827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a864d88d60.gif width=276>][g]\
 [Découpage · Omni][g]\
@@ -6667,12 +7157,12 @@ Fiches de personnage · Band][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d0e8a02963.jpg width=276>\
 Découpage · 8][g]\
 [@HeyAbhishek](c/1858.md)
-</td></tr><tr><td id=case-1859>
+</td><td id=case-1859>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b835848dba.jpg width=276>\
 Vues multiples · 3][g]\
 [@abxxai](c/1859.md)
-</td><td id=case-1860>
+</td></tr><tr><td id=case-1860>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815c475a72.jpg width=276>\
 Fiches de personnage · JSON][g]\
@@ -6682,12 +7172,12 @@ Fiches de personnage · JSON][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif width=276>][g]\
 [De la fiche de personnage à la présentatrice][g]\
 [@HeyAbhishek](c/1735.md)
-</td></tr><tr><td id=case-1736>
+</td><td id=case-1736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5332187b.gif width=276>][g]\
 [Fiche de Ruby et images clés du clip][g]\
 [@MBrezauckis](usecases/nb3-1736.md)
-</td><td id=case-1737>
+</td></tr><tr><td id=case-1737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d514b0a0a.gif width=276>][g]\
 [D’une image de primevères à la vidéo][g]\
@@ -6697,12 +7187,12 @@ Fiches de personnage · JSON][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95c90ee267.jpg width=276>\
 Main en gros plan et coupe articulaire][g]\
 [@aiwithfz](usecases/nb3-1738.md)
-</td></tr><tr><td id=case-1739>
+</td><td id=case-1739>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5052bdbd8.jpg width=276>\
 Raccords sur les courbes de Wuhan][g]\
 [@reyno2012-sudo](c/1739.md)
-</td><td id=case-1740>
+</td></tr><tr><td id=case-1740>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c144fecbf0.jpg width=276>\
 Continuité du couloir dans Time Capsule][g]\
@@ -6712,12 +7202,12 @@ Continuité du couloir dans Time Capsule][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3672380730.jpg width=276>\
 Tableaux pour une vidéo de paroles][g]\
 [@sakshamj0304](usecases/nb3-1696.md)
-</td></tr><tr><td id=case-1703>
+</td><td id=case-1703>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53b63138e9.gif width=276>][g]\
 [Une marionnette de référence pour trois clips][g]\
 [@alexkoumpas](usecases/nb3-1703.md)
-</td><td id=case-1704>
+</td></tr><tr><td id=case-1704>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccbb91a177.jpg width=276>\
 Première image d’une bataille dans le désert][g]\
@@ -6727,12 +7217,12 @@ Première image d’une bataille dans le désert][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]\
 [Un coup de tambour][g]\
 [@hii_studio_jp](usecases/nb3-1585.md)
-</td></tr><tr><td id=case-1587>
+</td><td id=case-1587>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]\
 [Robot à l’encre en trois plans][g]\
 [@itsLilyexe](usecases/nb3-1587.md)
-</td><td id=case-1595>
+</td></tr><tr><td id=case-1595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]\
 [Titans en ville][g]\
@@ -6742,12 +7232,12 @@ Première image d’une bataille dans le désert][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>\
 Lueur du réfrigérateur][g]\
 [@AdventureGenAI](usecases/nb3-1596.md)
-</td></tr><tr><td id=case-1598>
+</td><td id=case-1598>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]\
 [Maquillage emboîté][g]\
 [@RBLabQ](usecases/nb3-1598.md)
-</td><td id=case-1600>
+</td></tr><tr><td id=case-1600>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>\
 Décors et expressions][g]\
@@ -6757,12 +7247,12 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]\
 [Premier court dans Flow][g]\
 [@UserJourneys](usecases/nb3-1621.md)
-</td></tr><tr><td id=case-1633>
+</td><td id=case-1633>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]\
 [Quatre plans à partir de photos][g]\
 [@trezalabs](usecases/nb3-1633.md)
-</td><td id=case-1634>
+</td></tr><tr><td id=case-1634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]\
 [Boîte à pizza sans déformation][g]\
@@ -6772,12 +7262,12 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]\
 [Comparaison du générique de Caesar III][g]\
 [@Alex_TCTR](usecases/nb3-1648.md)
-</td></tr><tr><td id=case-1654>
+</td><td id=case-1654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]\
 [Le sphinx se met en marche][g]\
 [@blackbear_room](usecases/nb3-1654.md)
-</td><td id=case-1655>
+</td></tr><tr><td id=case-1655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]\
 [Lapin abandonné][g]\
@@ -6787,12 +7277,12 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]\
 [Pub de soda en code][g]\
 [@takeyou_ai](usecases/nb3-1473.md)
-</td></tr><tr><td id=case-1474>
+</td><td id=case-1474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]\
 [Séquence Arc Film][g]\
 [@KeWai386772](usecases/nb3-1474.md)
-</td><td id=case-1478>
+</td></tr><tr><td id=case-1478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]\
 [Des personnages au court métrage][g]\
@@ -6802,12 +7292,12 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]\
 [Distribution pour Kling][g]\
 [@sara_nmt](usecases/nb3-1490.md)
-</td></tr><tr><td id=case-1491>
+</td><td id=case-1491>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]\
 [Coupe de Noël surprise][g]\
 [@AdventureGenAI](c/1491.md)
-</td><td id=case-1493>
+</td></tr><tr><td id=case-1493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]\
 [Images clés du clip][g]\
@@ -6817,12 +7307,12 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]\
 [Personnages de Noël parlants][g]\
 [@AdventureGenAI](c/1495.md)
-</td></tr><tr><td id=case-1497>
+</td><td id=case-1497>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]\
 [Combinaison spatiale en mouvement][g]\
 [@Isam_Abdullla](usecases/nb3-1497.md)
-</td><td id=case-1510>
+</td></tr><tr><td id=case-1510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]\
 [Journal sportif du chien][g]\
@@ -6832,14 +7322,14 @@ Décors et expressions][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]\
 [Neuf vues pour une pub verticale][g]\
 [@lufei130](c/1512.md)
-</td></tr><tr><td id=case-1377>
+</td><td id=case-1377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]\
 [Huit styles, un moteur][g]\
 [@claudenciaga](usecases/nb3-1377.md)
-</td><td id=case-1378>
+</td></tr><tr><td id=case-1378>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/613a6fd97b.jpg width=276>\
+[<img src=assets/nb3/1378.jpg width=276>\
 Vues pour une poursuite][g]\
 [@EvaGlitchAI](usecases/nb3-1378.md)
 </td><td id=case-1379>
@@ -6847,12 +7337,12 @@ Vues pour une poursuite][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]\
 [Larmes à partir d’une image][g]\
 [@Aurexelle_X](usecases/nb3-1379.md)
-</td></tr><tr><td id=case-1380>
+</td><td id=case-1380>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]\
 [Fiche de personnage de basket][g]\
 [@muku_sns](usecases/nb3-1380.md)
-</td><td id=case-1381>
+</td></tr><tr><td id=case-1381>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]\
 [Clip sur Shenzhen][g]\
@@ -6862,12 +7352,12 @@ Vues pour une poursuite][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]\
 [Essai de chant en studio][g]\
 [@DalinHuang](usecases/nb3-1384.md)
-</td></tr><tr><td id=case-1385>
+</td><td id=case-1385>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]\
 [Séquence de voie inondée][g]\
 [@My_dar4m](usecases/nb3-1385.md)
-</td><td id=case-1386>
+</td></tr><tr><td id=case-1386>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]\
 [Huit poses de batteur][g]\
@@ -6877,12 +7367,12 @@ Vues pour une poursuite][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]\
 [Danse sur le toit][g]\
 [@hii_studio_jp](usecases/nb3-1265.md)
-</td></tr><tr><td id=case-1266>
+</td><td id=case-1266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]\
 [Huit plans de la baleine][g]\
 [@roughneckactual](usecases/nb3-1266.md)
-</td><td id=case-1267>
+</td></tr><tr><td id=case-1267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]\
 [Une créature, trois décors][g]\
@@ -6892,12 +7382,12 @@ Vues pour une poursuite][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]\
 [Clip de bougainvillées][g]\
 [@kazema1208](usecases/nb3-1268.md)
-</td></tr><tr><td id=case-1269>
+</td><td id=case-1269>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]\
 [Mouvement de bande dessinée][g]\
 [@DumbApe18](usecases/nb3-1269.md)
-</td><td id=case-1270>
+</td></tr><tr><td id=case-1270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>\
 Découpage épique][g]\
@@ -6907,12 +7397,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]\
 [Deux références de chant][g]\
 [@DalinHuang](usecases/nb3-1271.md)
-</td></tr><tr><td id=case-1272>
+</td><td id=case-1272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]\
 [Plans de bande-annonce][g]\
 [@Rnouveau2020](usecases/nb3-1272.md)
-</td><td id=case-1149>
+</td></tr><tr><td id=case-1149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]\
 [Deux monstres][g]\
@@ -6922,12 +7412,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]\
 [Deux techniques d’animation][g]\
 [@finkrishna](usecases/nb3-1195.md)
-</td></tr><tr><td id=case-1199>
+</td><td id=case-1199>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]\
 [Publicité en parallaxe][g]\
 [@RNGLILO02](usecases/nb3-1199.md)
-</td><td id=case-1200>
+</td></tr><tr><td id=case-1200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]\
 [Séquence en Cappadoce][g]\
@@ -6937,12 +7427,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]\
 [Six courts métrages en papier découpé][g]\
 [@oguzhan-yildirim](usecases/nb3-1100.md)
-</td></tr><tr><td id=case-1042>
+</td><td id=case-1042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]\
 [Quatre images clés][g]\
 [@fastgridtrader](usecases/nb3-1042.md)
-</td><td id=case-1043>
+</td></tr><tr><td id=case-1043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]\
 [36 éléments de clip][g]\
@@ -6952,12 +7442,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]\
 [Storyboard 3D][g]\
 [@ShinobuFujimoto](usecases/nb3-1044.md)
-</td></tr><tr><td id=case-1045>
+</td><td id=case-1045>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]\
 [Retouche des images][g]\
 [@AIWarper](usecases/nb3-1045.md)
-</td><td id=case-1046>
+</td></tr><tr><td id=case-1046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]\
 [Visuels de paroles][g]\
@@ -6967,12 +7457,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]\
 [Vert sélectif][g]\
 [@atsu_mada](usecases/nb3-1047.md)
-</td></tr><tr><td id=case-1048>
+</td><td id=case-1048>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]\
 [Clip collectif][g]\
 [@marulimoai](usecases/nb3-1048.md)
-</td><td id=case-1049>
+</td></tr><tr><td id=case-1049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]\
 [Noël en feutre][g]\
@@ -6982,12 +7472,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]\
 [Thé en hiver][g]\
 [@rinko_ai_lab](usecases/nb3-1050.md)
-</td></tr><tr><td id=case-1051>
+</td><td id=case-1051>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]\
 [Animer les images][g]\
 [@opener_ai](usecases/nb3-1051.md)
-</td><td id=case-897>
+</td></tr><tr><td id=case-897>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]\
 [Reflets du signal][g]\
@@ -6997,12 +7487,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]\
 [Clip en calques][g]\
 [@WBK_SZ](usecases/nb3-898.md)
-</td></tr><tr><td id=case-899>
+</td><td id=case-899>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]\
 [Sept plans d’une image][g]\
 [@nikopo545](c/899.md)
-</td><td id=case-900>
+</td></tr><tr><td id=case-900>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]\
 [Balade à Kabukicho][g]\
@@ -7012,12 +7502,12 @@ Découpage épique][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]\
 [Personnages de clip][g]\
 [@Opi](usecases/nb3-901.md)
-</td></tr><tr><td id=case-902>
+</td><td id=case-902>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>\
 Storyboard AIReel][g]\
 [@AIReelofficial](usecases/nb3-902.md)
-</td><td id=case-903>
+</td></tr><tr><td id=case-903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]\
 [Clip promotionnel][g]\
@@ -7027,12 +7517,12 @@ Storyboard AIReel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]\
 [Images de générique][g]\
 [@Xi_Xih6](usecases/nb3-904.md)
-</td></tr><tr><td id=case-905>
+</td><td id=case-905>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]\
 [Quatre plans][g]\
 [@Phatlines\_](usecases/nb3-905.md)
-</td><td id=case-923>
+</td></tr><tr><td id=case-923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]\
 [Saut de chat][g]\
@@ -7042,12 +7532,12 @@ Storyboard AIReel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]\
 [Comparer deux portraits de référence avant de recréer un court métrage][g]\
 [@leaf_sanren](usecases/472.md)
-</td></tr><tr><td id=case-466>
+</td><td id=case-466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]\
 [Créer un court métrage réaliste avec HappyWan][g]\
 [@D_studioproject](usecases/466.md)
-</td><td id=case-494>
+</td></tr><tr><td id=case-494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]\
 [Créer une scène de cinéma avec Nano Banana 3 et HappyWan][g]\
@@ -7057,12 +7547,12 @@ Storyboard AIReel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]\
 [Montage musical][g]\
 [@lukmanfebrianto](usecases/nb3-839.md)
-</td></tr><tr><td id=case-837>
+</td><td id=case-837>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]\
 [Créatures fantastiques][g]\
 [@blackright0](usecases/nb3-837.md)
-</td><td id=case-833>
+</td></tr><tr><td id=case-833>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]\
 [Concept RoboHome][g]\
@@ -7072,12 +7562,12 @@ Storyboard AIReel][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]\
 [Poses de danse][g]\
 [@khangnguyen_ai](usecases/nb3-830.md)
-</td></tr><tr><td id=case-821>
+</td><td id=case-821>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8d7694be4.jpg width=276>\
+[<img src=assets/nb3/821.jpg width=276>\
 Trois références][g]\
 [@HosseinBit88](usecases/nb3-821.md)
-</td><td id=case-806>
+</td></tr><tr><td id=case-806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]\
 [Storyboard de mariage][g]\
@@ -7087,12 +7577,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]\
 [Animer une image GPT][g]\
 [@1banana2546](usecases/nb3-802.md)
-</td></tr><tr><td id=case-796>
+</td><td id=case-796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]\
 [Barista à huit bras][g]\
 [@VincentShipsIt](usecases/nb3-796.md)
-</td><td id=case-791>
+</td></tr><tr><td id=case-791>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]\
 [Boucle de danse][g]\
@@ -7102,12 +7592,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]\
 [Plan avec simulation][g]\
 [@ouyzme](usecases/nb3-772.md)
-</td></tr><tr><td id=case-759>
+</td><td id=case-759>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]\
 [Dotonbori animé][g]\
 [@HarutaGenAI](usecases/nb3-759.md)
-</td><td id=case-751>
+</td></tr><tr><td id=case-751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]\
 [Le dragon de tuiles][g]\
@@ -7117,12 +7607,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]\
 [Étalonnage modifiable][g]\
 [@gcduncombe](usecases/nb3-749.md)
-</td></tr><tr><td id=case-688>
+</td><td id=case-688>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]\
 [Intégrer un dragon sur fond transparent à une scène Unreal][g]\
 [@limingyanglove](usecases/688.md)
-</td><td id=case-625>
+</td></tr><tr><td id=case-625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]\
 [Assembler trois GIF générés en un récit continu][g]\
@@ -7132,12 +7622,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]\
 [Mettre en scène une bande dessinée dans des décors d’anime en calques][g]\
 [@G8k9jrh5T580304](usecases/597.md)
-</td></tr><tr><td id=case-594>
+</td><td id=case-594>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]\
 [Créer cinq décors pour un court métrage d’animation][g]\
 [@cryptoninjanime](usecases/594.md)
-</td><td id=case-593>
+</td></tr><tr><td id=case-593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]\
 [Créer un dessin animé autonome en SVG][g]\
@@ -7147,12 +7637,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]\
 [Créer un retournement final autour d’un gâteau d’anniversaire][g]\
 [@oggii_0](usecases/493.md)
-</td></tr><tr><td id=case-492>
+</td><td id=case-492>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]\
 [Animer en GIF une illustration à deux personnages][g]\
 [@Luna11054](usecases/492.md)
-</td><td id=case-487>
+</td></tr><tr><td id=case-487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]\
 [Associer des images générées à Neon][g]\
@@ -7162,12 +7652,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]\
 [Mettre en scène un guerrier face à son cauchemar][g]\
 [@oggii_0](usecases/475.md)
-</td></tr><tr><td id=case-469>
+</td><td id=case-469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]\
 [Créer une scène de science-fiction dans CapCut][g]\
 [@sophiaparkerr\_](usecases/469.md)
-</td><td id=case-438>
+</td></tr><tr><td id=case-438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]\
 [Tester une animation de danse rapide][g]\
@@ -7177,12 +7667,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]\
 [Composer une œuvre à partir d’éléments générés séparément][g]\
 [@keitowebai](usecases/430.md)
-</td></tr><tr><td id=case-423>
+</td><td id=case-423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]\
 [Animer un seul calque puis recomposer la scène][g]\
 [@nakazakifam](usecases/423.md)
-</td><td id=case-398>
+</td></tr><tr><td id=case-398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]\
 [Générer un combat d’anime image par image][g]\
@@ -7192,12 +7682,12 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]\
 [Créer un clip avec bande-son à partir d’une image décomposée en calques][g]\
 [@korodesign](usecases/394.md)
-</td></tr><tr><td id=case-362>
+</td><td id=case-362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]\
 [Illustrer le mouvement d’un chat dans un GIF animé][g]\
 [@megyo9](usecases/362.md)
-</td><td id=case-359>
+</td></tr><tr><td id=case-359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]\
 [Animer en GIF l’illustration d’une cavalière de rodéo][g]\
@@ -7207,14 +7697,14 @@ Trois références][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]\
 [Assurer la direction artistique d’un spot sur le thème de la banane à Miami Beach][g]\
 [@bykyleford](usecases/353.md)
-</td></tr><tr><td id=case-335>
+</td><td id=case-335>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]\
 [Remplacer uniquement la bouche dans une animation sur cellulo][g]\
 [@hii_studio_jp](usecases/335.md)
-</td><td id=case-321>
+</td></tr><tr><td id=case-321>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd814bfe93.jpg width=276>\
+[<img src=assets/nb3/321.jpg width=276>\
 Essayer un autre angle de caméra à partir d’une image][g]\
 [@HBCoop\_](usecases/321.md)
 </td><td id=case-275>
@@ -7222,12 +7712,12 @@ Essayer un autre angle de caméra à partir d’une image][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]\
 [Animer avec HappyWan une image générée][g]\
 [@KscYusuf](usecases/275.md)
-</td></tr><tr><td id=case-272>
+</td><td id=case-272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]\
 [Sept plans de storyboard pour un remake][g]\
 [@QloveDudu](usecases/272.md)
-</td><td id=case-259>
+</td></tr><tr><td id=case-259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]\
 [Créer un court-métrage d’animation par calques sans modèle vidéo][g]\
@@ -7237,17 +7727,17 @@ Essayer un autre angle de caméra à partir d’une image][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]\
 [Planches de référence de personnages pour des scènes d’action][g]\
 [@Saccc_c](usecases/221.md)
-</td></tr><tr><td id=case-120>
+</td><td id=case-120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]\
 [Diriger une séance photo du Nouvel An dans Figma Weave][g]\
 [@gizakdag](usecases/120.md)
-</td><td id=case-118>
+</td></tr><tr><td id=case-118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]\
 [Examiner un GIF animé issu d’un flux de traitement d’images][g]\
 [@nayuengin](usecases/118.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -7255,17 +7745,32 @@ Essayer un autre angle de caméra à partir d’une image][g]\
 #### Infographies
 
 <table><tbody valign=top>
-<tr><td id=case-1940 width=33%>
+<tr><td id=case-2142 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/de936b0a5b.jpg width=276>\
+Schémas scientifiques · 4×][g]\
+[@Yueooliang](usecases/nb3-2142.md)
+</td><td id=case-2143 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cedf5b23.jpg width=276>\
+Illustration · 4×4][g]\
+[@htoo-eain-lwin](usecases/nb3-2143.md)
+</td><td id=case-2212 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42833723db.jpg width=276>\
+Schémas scientifiques · Watchdog][g]\
+[@negi](usecases/nb3-2212.md)
+</td></tr><tr><td id=case-1940>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b242ef0ea1.jpg width=276>\
 Comparaison visuelle · bloodflow][g]\
 [@wojteksacewicz](usecases/nb3-1940.md)
-</td><td id=case-1962 width=33%>
+</td><td id=case-1962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/150607ebf1.gif width=276>][g]\
 [Schémas scientifiques · research-visuals][g]\
 [@\_philschmid](usecases/nb3-1962.md)
-</td><td id=case-1963 width=33%>
+</td><td id=case-1963>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90fb2b20fb.jpg width=276>\
 Schémas scientifiques][g]\
@@ -7312,12 +7817,12 @@ Quatre machines décomposées][g]\
 [@Gdgtify](c/1548.md)
 </td><td id=case-1334>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05938f0f7e.jpg width=276>\
+[<img src=assets/nb3/1334.jpg width=276>\
 Interface, API et stockage][g]\
 [@Yurii201811](usecases/nb3-1334.md)
 </td></tr><tr><td id=case-1408>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91988b22d.jpg width=276>\
+[<img src=assets/nb3/1408.jpg width=276>\
 Schéma de la conjecture de Beal][g]\
 [@Lacoude](usecases/nb3-1408.md)
 </td><td id=case-1260>
@@ -7327,12 +7832,12 @@ Schéma de la conjecture de Beal][g]\
 [@why42socratica](usecases/nb3-1260.md)
 </td><td id=case-1261>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b7b3a1beb.jpg width=276>\
+[<img src=assets/nb3/1261.jpg width=276>\
 Guides Go et Rust][g]\
 [@neko3cs](usecases/nb3-1261.md)
 </td></tr><tr><td id=case-1148>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e6f638d0.jpg width=276>\
+[<img src=assets/nb3/1148.jpg width=276>\
 Mauvaise barre en évidence][g]\
 [@natsuken1](usecases/nb3-1148.md)
 </td><td id=case-924>
@@ -7342,7 +7847,7 @@ Quatre diagrammes][g]\
 [@shota7180](c/924.md)
 </td><td id=case-925>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c5b8ccdb.jpg width=276>\
+[<img src=assets/nb3/925.jpg width=276>\
 Usage du téléphone][g]\
 [@hainare_eng](usecases/nb3-925.md)
 </td></tr><tr><td id=case-926>
@@ -7372,7 +7877,7 @@ Usage du téléphone][g]\
 [@randy_epiccat](usecases/602.md)
 </td><td id=case-840>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/968b02a9b3.jpg width=276>\
+[<img src=assets/nb3/840.jpg width=276>\
 Six fiches d’espèces][g]\
 [@DeepBlueX0](c/840.md)
 </td></tr><tr><td id=case-809>
@@ -7402,7 +7907,7 @@ Tester des instructions structurées pour des infographies][g]\
 [@KALAgm3](usecases/634.md)
 </td><td id=case-419>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ab67d04f4.jpg width=276>\
+[<img src=assets/nb3/419.jpg width=276>\
 Dessiner une vue éclatée avec des annotations en japonais][g]\
 [@billyfscd](usecases/419.md)
 </td></tr><tr><td id=case-411>
@@ -7412,7 +7917,7 @@ Illustrer une phrase abstraite en anglais][g]\
 [@educate_ko](c/411.md)
 </td><td id=case-309>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/101ad6383c.jpg width=276>\
+[<img src=assets/nb3/309.jpg width=276>\
 Demander au modèle de s’illustrer lui-même][g]\
 [@damiande](usecases/309.md)
 </td><td id=case-136>
@@ -7427,7 +7932,7 @@ Tester une typographie dense dans un visuel explicatif][g]\
 [@Majin_AppSheet](usecases/121.md)
 </td><td id=case-64>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ce8341926.jpg width=276>\
+[<img src=assets/nb3/64.jpg width=276>\
 Examiner une modification ciblée sur un graphique][g]\
 [@AdamHoltererer](usecases/64.md)
 </td><td></td></tr>
@@ -7438,17 +7943,32 @@ Examiner une modification ciblée sur un graphique][g]\
 #### Architecture et aménagement intérieur
 
 <table><tbody valign=top>
-<tr><td id=case-2046 width=33%>
+<tr><td id=case-2141 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e552dc728.jpg width=276>\
+Nouvel intérieur · Roomcove][g]\
+[@SmartPlugins](usecases/nb3-2141.md)
+</td><td id=case-2238 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c096858e1.jpg width=276>\
+Tramway en arrière-plan · 京都][g]\
+[@uirusutan_kr](usecases/nb3-2238.md)
+</td><td id=case-2250 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c37de8f3.gif width=276>][g]\
+[Rééclairage · ☀][g]\
+[@Xiemaimai610](usecases/nb3-2250.md)
+</td></tr><tr><td id=case-2046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif width=276>][g]\
 [Étude architecturale · Blender][g]\
 [@Aykutuces](c/2046.md)
-</td><td id=case-2047 width=33%>
+</td><td id=case-2047>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
 Étude architecturale · 4:5][g]\
 [@necrophosalpha](c/2047.md)
-</td><td id=case-1936 width=33%>
+</td><td id=case-1936>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb37c21f0.jpg width=276>\
 Étude architecturale · SpyBox][g]\
@@ -7520,7 +8040,7 @@ Maquette de tour][g]\
 [@FeFreitasIA](usecases/nb3-1248.md)
 </td><td id=case-1274>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b6b2b1ac2.jpg width=276>\
+[<img src=assets/nb3/1274.jpg width=276>\
 De la carte à l’isométrie][g]\
 [@laobaishare](c/1274.md)
 </td><td id=case-1192>
@@ -7565,12 +8085,12 @@ Complutum antique][g]\
 [@statztl](usecases/412.md)
 </td><td id=case-401>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/898ee8ed1e.jpg width=276>\
+[<img src=assets/nb3/401.jpg width=276>\
 Conserver le même café parisien sous quatre météos différentes][g]\
 [@MachgenAI](usecases/401.md)
 </td><td id=case-365>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3877416240.jpg width=276>\
+[<img src=assets/nb3/365.jpg width=276>\
 Reconstituer un monument en cours de construction][g]\
 [@Preda2005](c/365.md)
 </td></tr><tr><td id=case-364>
@@ -7590,12 +8110,12 @@ Générer une image de la tour d’Avala à partir d’un lien cartographique][g
 [@Frknsrdrgl](usecases/251.md)
 </td></tr><tr><td id=case-214>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a335a12c7f.jpg width=276>\
+[<img src=assets/nb3/214.jpg width=276>\
 Prévisualiser le carrelage d’une salle de bain à partir des plans][g]\
 [@naroh](usecases/214.md)
 </td><td id=case-128>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ce69ed312.jpg width=276>\
+[<img src=assets/nb3/128.jpg width=276>\
 Concevoir un siège imaginaire à Tokyo][g]\
 [@AnikaCodes](usecases/128.md)
 </td><td></td></tr>
@@ -7606,22 +8126,42 @@ Concevoir un siège imaginaire à Tokyo][g]\
 ### 💬 Bande dessinée
 
 <table><tbody valign=top>
-<tr><td id=case-2092 width=33%>
+<tr><td id=case-2227 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717b149231.jpg width=276>\
+Cases de BD · 🏰][g]\
+[@shimaji98521086](usecases/nb3-2227.md)
+</td><td id=case-2229 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b7ae5ce62c.jpg width=276>\
+Quatre cases · 📓][g]\
+[@haru_ai_numa](usecases/nb3-2229.md)
+</td><td id=case-2236 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15df99bea.jpg width=276>\
+Quatre cases · 🎨][g]\
+[@nyanpuku_story](usecases/nb3-2236.md)
+</td></tr><tr><td id=case-2249>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b831139e.jpg width=276>\
+Cases de BD · 📷][g]\
+[@satoshiki5](usecases/nb3-2249.md)
+</td><td id=case-2092>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89efd8ebf3.gif width=276>][g]\
 [Cases de BD · Captain Broke][g]\
 [@resumerefiner](c/2092.md)
-</td><td id=case-1956 width=33%>
+</td><td id=case-1956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/329405bb40.gif width=276>][g]\
 [Cases de BD · Omni 1.2][g]\
 [@freeman1266](usecases/nb3-1956.md)
-</td><td id=case-1957 width=33%>
+</td></tr><tr><td id=case-1957>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632c2bf534.jpg width=276>\
 Cases de BD][g]\
 [@miss_maid_san](usecases/nb3-1957.md)
-</td></tr><tr><td id=case-1834>
+</td><td id=case-1834>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9a71078c0.jpg width=276>\
 Cases de BD][g]\
@@ -7631,12 +8171,12 @@ Cases de BD][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2685056906.jpg width=276>\
 Cases de BD · Cake][g]\
 [@tokiwaism](usecases/nb3-1835.md)
-</td><td id=case-1836>
+</td></tr><tr><td id=case-1836>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/161c5e3faf.gif width=276>][g]\
 [Quatre cases · Curry][g]\
 [@minudalien](usecases/nb3-1836.md)
-</td></tr><tr><td id=case-1837>
+</td><td id=case-1837>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8bee9368f.jpg width=276>\
 Quatre cases · Billiards][g]\
@@ -7646,29 +8186,29 @@ Quatre cases · Billiards][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15634fdf38.jpg width=276>\
 Un parapluie au billard][g]\
 [@tamanisshi](usecases/nb3-1741.md)
-</td><td id=case-1742>
+</td></tr><tr><td id=case-1742>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a0846de60.jpg width=276>\
 Du chapitre de roman à la BD verticale][g]\
 [@nnnarendra](c/1742.md)
-</td></tr><tr><td id=case-1603>
+</td><td id=case-1603>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>\
 Accélération de l’IA en BD][g]\
 [@SATAHGO_NOGO](usecases/nb3-1603.md)
 </td><td id=case-1387>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df4dd81f37.jpg width=276>\
+[<img src=assets/nb3/1387.jpg width=276>\
 Manga avant et après][g]\
 [@kei31](usecases/nb3-1387.md)
-</td><td id=case-1276>
+</td></tr><tr><td id=case-1276>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f01c8b6c1.jpg width=276>\
+[<img src=assets/nb3/1276.jpg width=276>\
 Anecdote en quatre cases][g]\
 [@masaya_chonan](usecases/nb3-1276.md)
-</td></tr><tr><td id=case-1277>
+</td><td id=case-1277>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8dfd4de5b.jpg width=276>\
+[<img src=assets/nb3/1277.jpg width=276>\
 Coquilles dans les bulles][g]\
 [@shimaji98521086](usecases/nb3-1277.md)
 </td><td id=case-1180>
@@ -7676,29 +8216,29 @@ Coquilles dans les bulles][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c3e78ada1.gif width=276>][g]\
 [Manga interactif][g]\
 [@thebuggeddev](usecases/nb3-1180.md)
-</td><td id=case-1062>
+</td></tr><tr><td id=case-1062>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bbd8eb47a.jpg width=276>\
+[<img src=assets/nb3/1062.jpg width=276>\
 Corriger une bulle][g]\
 [@carbo_twt](usecases/nb3-1062.md)
-</td></tr><tr><td id=case-1063>
+</td><td id=case-1063>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863f488d6e.jpg width=276>\
+[<img src=assets/nb3/1063.jpg width=276>\
 Trois styles de BD][g]\
 [@komatoko_app](usecases/nb3-1063.md)
 </td><td id=case-937>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4daa7ebfff.jpg width=276>\
+[<img src=assets/nb3/937.jpg width=276>\
 Du storyboard au manga][g]\
 [@ImageGardener](usecases/nb3-937.md)
-</td><td id=case-938>
+</td></tr><tr><td id=case-938>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/602425eb20.jpg width=276>\
+[<img src=assets/nb3/938.jpg width=276>\
 Quatre cases][g]\
 [@kawainao3](c/938.md)
-</td></tr><tr><td id=case-939>
+</td><td id=case-939>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0429ea9f09.jpg width=276>\
+[<img src=assets/nb3/939.jpg width=276>\
 Retouche par case][g]\
 [@yuuri_aimanga](usecases/nb3-939.md)
 </td><td id=case-940>
@@ -7706,29 +8246,29 @@ Retouche par case][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08365c2e11.jpg width=276>\
 Dessin de presse][g]\
 [@Gdgtify](c/940.md)
-</td><td id=case-941>
+</td></tr><tr><td id=case-941>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/806a93bfde.jpg width=276>\
 Continuité des personnages][g]\
 [@quartzh](usecases/nb3-941.md)
-</td></tr><tr><td id=case-824>
+</td><td id=case-824>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc5ca3e364.jpg width=276>\
+[<img src=assets/nb3/824.jpg width=276>\
 Croquis de couverture][g]\
 [@BeeatriceAI](usecases/nb3-824.md)
 </td><td id=case-790>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64bd7f37ce.jpg width=276>\
+[<img src=assets/nb3/790.jpg width=276>\
 Colorisation de BD][g]\
 [@miyatomopixiv](usecases/nb3-790.md)
-</td><td id=case-784>
+</td></tr><tr><td id=case-784>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d18ab6df.jpg width=276>\
+[<img src=assets/nb3/784.jpg width=276>\
 BD historique][g]\
 [@Yktknj](c/784.md)
-</td></tr><tr><td id=case-757>
+</td><td id=case-757>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8db955e6.jpg width=276>\
+[<img src=assets/nb3/757.jpg width=276>\
 Changer de personnage][g]\
 [@yukky_lucky_3](c/757.md)
 </td><td id=case-684>
@@ -7736,27 +8276,27 @@ Changer de personnage][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41831dd13.gif width=276>][g]\
 [Mettre à jour un plugin de livres illustrés avec Nano Banana 3][g]\
 [@Ali_F_Dev](usecases/684.md)
-</td><td id=case-681>
+</td></tr><tr><td id=case-681>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2d4d2ce0e.gif width=276>][g]\
 [Adapter une case de bande dessinée en animation verticale][g]\
 [@hiromi_sound](usecases/681.md)
-</td></tr><tr><td id=case-582>
+</td><td id=case-582>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20d16ba9d9.gif width=276>][g]\
 [Tester la conversion d’un livre blanc technique en bande dessinée][g]\
 [@moranweb3](usecases/582.md)
 </td><td id=case-581>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570d1c6904.jpg width=276>\
+[<img src=assets/nb3/581.jpg width=276>\
 Modifier des détails précis d’une bande dessinée sur Kochi][g]\
 [@hashimura55](usecases/581.md)
-</td><td id=case-580>
+</td></tr><tr><td id=case-580>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02810083a0.jpg width=276>\
+[<img src=assets/nb3/580.jpg width=276>\
 Générer une bande dessinée à partir d’une référence dessinée à la main][g]\
 [@yoshiya_448](usecases/580.md)
-</td></tr><tr><td id=case-579>
+</td><td id=case-579>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/054fb84245.jpg width=276>\
 Transformer un long article en pages de bande dessinée][g]\
@@ -7766,12 +8306,12 @@ Transformer un long article en pages de bande dessinée][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7274e8995.gif width=276>][g]\
 [Adapter des planches de manga en court métrage au rendu réaliste][g]\
 [@adilinthewild](usecases/465.md)
-</td><td id=case-453>
+</td></tr><tr><td id=case-453>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c02ca8492.jpg width=276>\
+[<img src=assets/nb3/453.jpg width=276>\
 Créer une BD en quatre cases sur des brioches vapeur][g]\
 [@zukkymm](usecases/453.md)
-</td></tr><tr><td id=case-442>
+</td><td id=case-442>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93befcf59d.gif width=276>][g]\
 [Préparer un storyboard d’animation en style manga à l’encre][g]\
@@ -7781,59 +8321,59 @@ Créer une BD en quatre cases sur des brioches vapeur][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acb64690c3.jpg width=276>\
 Créer un manga à partir de fiches et de croquis de personnages][g]\
 [@amjustadam](usecases/406.md)
-</td><td id=case-396>
+</td></tr><tr><td id=case-396>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664f27a51.jpg width=276>\
 Transformer des notes d’examen en BD de révision][g]\
 [@SprytCrpt33](usecases/396.md)
-</td></tr><tr><td id=case-387>
+</td><td id=case-387>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caf9dcf52b.jpg width=276>\
 Adapter des notes d’histoire en BD pédagogique][g]\
 [@cvamarosa](usecases/387.md)
 </td><td id=case-300>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1eb382a96.jpg width=276>\
+[<img src=assets/nb3/300.jpg width=276>\
 Retoucher une fiche de personnage pour une BD quotidienne][g]\
 [@jiro_favorite](usecases/300.md)
-</td><td id=case-134>
+</td></tr><tr><td id=case-134>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/582f7a47cd.gif width=276>][g]\
 [Transformer des notes de carnet en cases de BD modifiables][g]\
 [@Gemini_Notebook](usecases/134.md)
-</td></tr><tr><td id=case-123>
+</td><td id=case-123>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff11880f7e.jpg width=276>\
 Transformer un débat antique en bande dessinée de cinq cases][g]\
 [@joshwoodward](usecases/123.md)
 </td><td id=case-199>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd917b6f1.jpg width=276>\
+[<img src=assets/nb3/199.jpg width=276>\
 Refaire une BD sans doublons ni omissions dans les dialogues][g]\
 [@Akeiu6b3](usecases/199.md)
-</td><td id=case-200>
+</td></tr><tr><td id=case-200>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ed494f10.jpg width=276>\
+[<img src=assets/nb3/200.jpg width=276>\
 Séquence de BD réalisée avec Nano Banana 3][g]\
 [@XMihura](usecases/200.md)
-</td></tr><tr><td id=case-201>
+</td><td id=case-201>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b08be727b.jpg width=276>\
+[<img src=assets/nb3/201.jpg width=276>\
 Créer et retoucher un manga avec de longues instructions][g]\
 [@hiyodorixxxx](usecases/201.md)
 </td><td id=case-202>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0fef5a3e3.jpg width=276>\
+[<img src=assets/nb3/202.jpg width=276>\
 Comparer la signature avant et après la retouche d’une illustration][g]\
 [@Luna11054](usecases/202.md)
-</td><td id=case-142>
+</td></tr><tr><td id=case-142>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21f83e01d6.jpg width=276>\
 Comparer la colorisation d’un manga au dessin original][g]\
 [@amjustadam](usecases/142.md)
-</td></tr><tr><td id=case-163>
+</td><td id=case-163>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a35da58f.jpg width=276>\
+[<img src=assets/nb3/163.jpg width=276>\
 Répéter un benchmark d’illustration de page][g]\
 [@daromeon](usecases/163.md)
 </td><td id=case-203>
@@ -7841,17 +8381,17 @@ Répéter un benchmark d’illustration de page][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>\
 Redessiner uniquement les figurants d’une scène en images de synthèse][g]\
 [@kyuukanba](usecases/203.md)
-</td><td id=case-204>
+</td></tr><tr><td id=case-204>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edcd570d59.jpg width=276>\
+[<img src=assets/nb3/204.jpg width=276>\
 Décomposer une case de manga et compléter les zones masquées][g]\
 [@Luna11054](usecases/204.md)
-</td></tr><tr><td id=case-72>
+</td><td id=case-72>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4316852d67.jpg width=276>\
 Recréer une scène de BD sous forme de décor en feutre][g]\
 [@kimmonismus](usecases/72.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="panoramas"></a>
@@ -7859,7 +8399,12 @@ Recréer une scène de BD sous forme de décor en feutre][g]\
 ### 🌍 Panoramas à 360° et réalité virtuelle
 
 <table><tbody valign=top>
-<tr><td id=case-2093 width=33%>
+<tr><td id=case-2201 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab49b9c36.gif width=276>][g]\
+[Panorama · 360°][g]\
+[@googlejapan](usecases/nb3-2201.md)
+</td><td id=case-2093 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58b3acb940.gif width=276>][g]\
 [Panorama · 360°][g]\
@@ -7869,27 +8414,27 @@ Recréer une scène de BD sous forme de décor en feutre][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ed8fef08d.gif width=276>][g]\
 [Vues multiples · Iris360 Pro][g]\
 [@Chickenfuturee](usecases/nb3-1958.md)
-</td><td id=case-1492 width=33%>
+</td></tr><tr><td id=case-1492>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2be19f52ce.gif width=276>][g]\
 [Cadrage extrême de 8 sur 1][g]\
 [@koh_terai](usecases/nb3-1492.md)
-</td></tr><tr><td id=case-1246>
+</td><td id=case-1246>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/010daebd75.jpg width=276>\
+[<img src=assets/nb3/1246.jpg width=276>\
 Décalage de la cour][g]\
 [@Smallvillers](usecases/nb3-1246.md)
 </td><td id=case-1256>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1867836fb.jpg width=276>\
+[<img src=assets/nb3/1256.jpg width=276>\
 Quatre vues d’une pièce][g]\
 [@Raedchen\_](usecases/nb3-1256.md)
-</td><td id=case-1142>
+</td></tr><tr><td id=case-1142>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cb41abd36.gif width=276>][g]\
 [Profondeur panoramique][g]\
 [@rainbowsazaki](usecases/nb3-1142.md)
-</td></tr><tr><td id=case-1041>
+</td><td id=case-1041>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1aef2223a.gif width=276>][g]\
 [Suite panoramique][g]\
@@ -7899,12 +8444,12 @@ Quatre vues d’une pièce][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97454f9790.gif width=276>][g]\
 [Pièce dans Quest][g]\
 [@Msfs2000J](usecases/nb3-895.md)
-</td><td id=case-896>
+</td></tr><tr><td id=case-896>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62cbe50456.gif width=276>][g]\
 [Images clés panoramiques][g]\
 [@G8k9jrh5T580304](usecases/nb3-896.md)
-</td></tr><tr><td id=case-752>
+</td><td id=case-752>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46a19d43ad.gif width=276>][g]\
 [Pièce à 360°][g]\
@@ -7914,12 +8459,12 @@ Quatre vues d’une pièce][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/091af042dc.gif width=276>][g]\
 [Utiliser des images équirectangulaires dans une visite immobilière virtuelle][g]\
 [@BlueStarOasis](usecases/668.md)
-</td><td id=case-667>
+</td></tr><tr><td id=case-667>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50e9cef453.gif width=276>][g]\
 [Créer une visionneuse panoramique dans Muse][g]\
 [@kishiwadapeople](usecases/667.md)
-</td></tr><tr><td id=case-666>
+</td><td id=case-666>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22f1d50d16.gif width=276>][g]\
 [Convertir plusieurs vues générées en un nuage de points][g]\
@@ -7929,12 +8474,12 @@ Quatre vues d’une pièce][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873c588226.gif width=276>][g]\
 [Prévisualiser des images à 360° générées dans une visionneuse][g]\
 [@plane_frontier](usecases/592.md)
-</td><td id=case-591>
+</td></tr><tr><td id=case-591>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d2431842d.gif width=276>][g]\
 [Tester les raccords d’un panorama et rééclairer une scène à 360°][g]\
 [@kanta13jp1](usecases/591.md)
-</td></tr><tr><td id=case-590>
+</td><td id=case-590>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31eaa64107.gif width=276>][g]\
 [Générer un panorama sans raccord visible pour des décors de manga][g]\
@@ -7944,12 +8489,12 @@ Quatre vues d’une pièce][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56f48d6f9a.gif width=276>][g]\
 [Générer un jeu de passes réutilisables pour des panoramas 8K][g]\
 [@RyanSael](usecases/589.md)
-</td><td id=case-240>
+</td></tr><tr><td id=case-240>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55955bb7df.jpg width=276>\
+[<img src=assets/nb3/240.jpg width=276>\
 Comparer les formats d’image ultralarges][g]\
 [@kazu_over4](usecases/240.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]\
 [Afficher un panorama généré dans le navigateur][g]\
@@ -7959,23 +8504,28 @@ Comparer les formats d’image ultralarges][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2aba99395.gif width=276>][g]\
 [Transformer un panorama 8K en vue stéréoscopique pour la réalité virtuelle][g]\
 [@RyanSael](usecases/205.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="capabilities"></a>
 
 ### 🛠️ Fonctions principales
 
-[Perception visuelle](#perception) (89) · [Séparation des calques](#layers) (58)
+[Perception visuelle](#perception) (90) · [Séparation des calques](#layers) (59)
 
-[SVG modifiable](#svg) (17) · [Retouche locale et modifications successives](#editing) (85)
+[SVG modifiable](#svg) (17) · [Retouche locale et modifications successives](#editing) (100)
 
 <a id="perception"></a>
 
 #### Perception visuelle
 
 <table><tbody valign=top>
-<tr><td id=case-2100 width=33%>
+<tr><td id=case-2215 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2092a586c2.gif width=276>][g]\
+[Comparaison visuelle · 5×][g]\
+[@rickorphen](usecases/nb3-2215.md)
+</td><td id=case-2100 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2764bf8a.jpg width=276>\
 Comparaison visuelle · PNG][g]\
@@ -7985,12 +8535,12 @@ Comparaison visuelle · PNG][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a673131a7.gif width=276>][g]\
 [Masques de retouche · 112][g]\
 [@LearnOpenCV](usecases/nb3-1964.md)
-</td><td id=case-1993 width=33%>
+</td></tr><tr><td id=case-1993>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bcdedec93.jpg width=276>\
 Comparaison visuelle · Titanic][g]\
 [@ad_fortes](usecases/nb3-1993.md)
-</td></tr><tr><td id=case-1782>
+</td><td id=case-1782>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5f673d181.gif width=276>][g]\
 [Échelle relative · 14][g]\
@@ -8000,12 +8550,12 @@ Comparaison visuelle · Titanic][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569266cd1a.jpg width=276>\
 Échelle relative][g]\
 [@00_hasu_00](c/1788.md)
-</td><td id=case-1526>
+</td></tr><tr><td id=case-1526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>\
 Sept visages au bureau][g]\
 [@Poyom_f](c/1526.md)
-</td></tr><tr><td id=case-1371>
+</td><td id=case-1371>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]\
 [Normales du verre][g]\
@@ -8015,12 +8565,12 @@ Sept visages au bureau][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]\
 [Personne ou sac ?][g]\
 [@LearnOpenCV](usecases/nb3-1372.md)
-</td><td id=case-1257>
+</td></tr><tr><td id=case-1257>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b3a85d0.jpg width=276>\
+[<img src=assets/nb3/1257.jpg width=276>\
 Sur le plafond de verre][g]\
 [@nobtan_x25](usecases/nb3-1257.md)
-</td></tr><tr><td id=case-1258>
+</td><td id=case-1258>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]\
 [Lettre à Élise sur des fils][g]\
@@ -8030,29 +8580,29 @@ Sur le plafond de verre][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]\
 [Enseignes en ourdou][g]\
 [@mat_een](usecases/nb3-1259.md)
-</td><td id=case-1264>
+</td></tr><tr><td id=case-1264>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c722544619.jpg width=276>\
+[<img src=assets/nb3/1264.jpg width=276>\
 Évaluation des masques][g]\
 [@nagabu](c/1264.md)
-</td></tr><tr><td id=case-1132>
+</td><td id=case-1132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]\
 [Cinq tests de masques][g]\
 [@LearnOpenCV](usecases/nb3-1132.md)
 </td><td id=case-1136>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/209a8558cf.jpg width=276>\
+[<img src=assets/nb3/1136.jpg width=276>\
 Nouvel angle de vue][g]\
 [@ippanorc](usecases/nb3-1136.md)
-</td><td id=case-1201>
+</td></tr><tr><td id=case-1201>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a4b0f3a26.jpg width=276>\
+[<img src=assets/nb3/1201.jpg width=276>\
 Masques de glissements de terrain][g]\
 [@CristinaMarsh](usecases/nb3-1201.md)
-</td></tr><tr><td id=case-1020>
+</td><td id=case-1020>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7498449f7d.jpg width=276>\
+[<img src=assets/nb3/1020.jpg width=276>\
 Séparation sonore][g]\
 [@Pulsar_K_AI](usecases/nb3-1020.md)
 </td><td id=case-1021>
@@ -8060,12 +8610,12 @@ Séparation sonore][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]\
 [Dessiner un son][g]\
 [@realtornikeo](usecases/nb3-1021.md)
-</td><td id=case-1031>
+</td></tr><tr><td id=case-1031>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4192774400.jpg width=276>\
+[<img src=assets/nb3/1031.jpg width=276>\
 Vue sous verre][g]\
 [@nobtan_x25](usecases/nb3-1031.md)
-</td></tr><tr><td id=case-943>
+</td><td id=case-943>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>\
 Paris par coordonnées][g]\
@@ -8075,12 +8625,12 @@ Paris par coordonnées][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>\
 Chang’an par coordonnées][g]\
 [@Kkvsb6](c/944.md)
-</td><td id=case-945>
+</td></tr><tr><td id=case-945>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43afd3f241.jpg width=276>\
+[<img src=assets/nb3/945.jpg width=276>\
 Salvador en 1926][g]\
 [@everaldoSRN](c/945.md)
-</td></tr><tr><td id=case-946>
+</td><td id=case-946>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>\
 Kanji intrus][g]\
@@ -8090,12 +8640,12 @@ Kanji intrus][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]\
 [Créer une vidéo avec effet de parallaxe à partir d’une image fixe][g]\
 [@maobao_ai](usecases/418.md)
-</td><td id=case-460>
+</td></tr><tr><td id=case-460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]\
 [Éteindre un à un les lampadaires d’une ruelle sous la pluie][g]\
 [@KanaWorks_AI](c/460.md)
-</td></tr><tr><td id=case-480>
+</td><td id=case-480>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]\
 [Transformer une image en scène interactive avec Open Scenes][g]\
@@ -8105,12 +8655,12 @@ Kanji intrus][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]\
 [Spectrogramme vers WAV][g]\
 [@ChiuChildren](usecases/nb3-815.md)
-</td><td id=case-786>
+</td></tr><tr><td id=case-786>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]\
 [Son à partir d’image][g]\
 [@gojiteji](usecases/nb3-786.md)
-</td></tr><tr><td id=case-748>
+</td><td id=case-748>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>\
 Lieu et date][g]\
@@ -8120,12 +8670,12 @@ Lieu et date][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]\
 [Décoder les masques][g]\
 [@skalskip92](usecases/nb3-747.md)
-</td><td id=case-733>
+</td></tr><tr><td id=case-733>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>\
 Scène de l’an 626][g]\
 [@jimzhang7](c/733.md)
-</td></tr><tr><td id=case-730>
+</td><td id=case-730>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]\
 [Découpe au clic][g]\
@@ -8135,12 +8685,12 @@ Scène de l’an 626][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]\
 [Masques du pot et du couvercle][g]\
 [@vgabeur](usecases/nb3-728.md)
-</td><td id=case-704>
+</td></tr><tr><td id=case-704>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]\
 [Profondeur et normales][g]\
 [@LidaMidorin](usecases/nb3-704.md)
-</td></tr><tr><td id=case-675>
+</td><td id=case-675>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]\
 [Créer un éclairage interactif à partir d’une scène en calques][g]\
@@ -8150,12 +8700,12 @@ Scène de l’an 626][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]\
 [Rééclairer une illustration de cinq calques][g]\
 [@Tojimarumarun](usecases/674.md)
-</td><td id=case-661>
+</td></tr><tr><td id=case-661>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41423b2452.jpg width=276>\
+[<img src=assets/nb3/661.jpg width=276>\
 Tester des cartes de profondeur et de normales pour les VFX][g]\
 [@studio_veco](usecases/661.md)
-</td></tr><tr><td id=case-655>
+</td><td id=case-655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]\
 [Reconstruire une scène à partir de la profondeur et des normales d’une image][g]\
@@ -8165,27 +8715,27 @@ Tester des cartes de profondeur et de normales pour les VFX][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]\
 [Contrôler six lumières sur un quai de gare sous la pluie][g]\
 [@kisenhz98](usecases/632.md)
-</td><td id=case-631>
+</td></tr><tr><td id=case-631>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]\
 [Rééclairer un atelier d’horlogerie ancienne][g]\
 [@maro_ai_note](usecases/631.md)
-</td></tr><tr><td id=case-588>
+</td><td id=case-588>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]\
 [Rééclairer un portrait avec des cartes de profondeur et de normales générées][g]\
 [@kcno2](usecases/588.md)
 </td><td id=case-587>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91dfd8d13d.jpg width=276>\
+[<img src=assets/nb3/587.jpg width=276>\
 Obtenir des masques alignés et une passe de profondeur][g]\
 [@slavoartist](usecases/587.md)
-</td><td id=case-586>
+</td></tr><tr><td id=case-586>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d92437649.jpg width=276>\
+[<img src=assets/nb3/586.jpg width=276>\
 Isoler un sweat-shirt avec des points positifs et négatifs][g]\
 [@skalskip92](usecases/586.md)
-</td></tr><tr><td id=case-585>
+</td><td id=case-585>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]\
 [Annoter automatiquement des masques d’instance dans Roboflow][g]\
@@ -8195,12 +8745,12 @@ Isoler un sweat-shirt avec des points positifs et négatifs][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>\
 Tester la segmentation et la profondeur sur quatre exemples][g]\
 [@atasrb](usecases/584.md)
-</td><td id=case-583>
+</td></tr><tr><td id=case-583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]\
 [Supprimer une tonalité de 3,4 kHz à partir d’une image STFT][g]\
 [@Pulsar_K_AI](usecases/583.md)
-</td></tr><tr><td id=case-479>
+</td><td id=case-479>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]\
 [Simuler des effets optiques avec des calques de verre semi-transparent][g]\
@@ -8210,12 +8760,12 @@ Tester la segmentation et la profondeur sur quatre exemples][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]\
 [Reconstituer Akihabara à partir de photos vieilles de treize ans][g]\
 [@guanyuhan426](usecases/459.md)
-</td><td id=case-454>
+</td></tr><tr><td id=case-454>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0fd089771d.jpg width=276>\
+[<img src=assets/nb3/454.jpg width=276>\
 Examiner un exemple de segmentation issu d’un test][g]\
 [@from_host](usecases/454.md)
-</td></tr><tr><td id=case-441>
+</td><td id=case-441>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]\
 [Tester l’alignement des pixels entre variantes de matériaux][g]\
@@ -8225,12 +8775,12 @@ Examiner un exemple de segmentation issu d’un test][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]\
 [Reconstituer une ville médiévale à partir d’un relief satellite][g]\
 [@MueangChiangMai](usecases/427.md)
-</td><td id=case-385>
+</td></tr><tr><td id=case-385>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e479f27a8e.jpg width=276>\
+[<img src=assets/nb3/385.jpg width=276>\
 Demander quatre passes de rendu dans PixVerse Canvas][g]\
 [@tea_story_hoshi](c/385.md)
-</td></tr><tr><td id=case-378>
+</td><td id=case-378>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]\
 [Allumer les lampadaires d’une rue générée au passage du curseur][g]\
@@ -8240,12 +8790,12 @@ Demander quatre passes de rendu dans PixVerse Canvas][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]\
 [Utiliser des cartes de normales et de profondeur dans une démo][g]\
 [@snejink](usecases/375.md)
-</td><td id=case-374>
+</td></tr><tr><td id=case-374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]\
 [Dessiner des spectrogrammes pour les sons d’animaux animés][g]\
 [@quasa0](usecases/374.md)
-</td></tr><tr><td id=case-361>
+</td><td id=case-361>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]\
 [Tester les masques de segmentation sur des cas difficiles][g]\
@@ -8255,12 +8805,12 @@ Demander quatre passes de rendu dans PixVerse Canvas][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]\
 [Simuler le versement de sirop sur une gaufre générée][g]\
 [@gcduncombe](usecases/360.md)
-</td><td id=case-358>
+</td></tr><tr><td id=case-358>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]\
 [Simuler l’accumulation et la fonte de la neige dans une photo][g]\
 [@harslan_ai](usecases/358.md)
-</td></tr><tr><td id=case-351>
+</td><td id=case-351>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]\
 [Tester la perception visuelle pilotée par prompt sur quatre cas difficiles][g]\
@@ -8270,12 +8820,12 @@ Demander quatre passes de rendu dans PixVerse Canvas][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]\
 [Créer un modèle 3D à partir de cartes extraites d’images][g]\
 [@OhChadol](usecases/327.md)
-</td><td id=case-324>
+</td></tr><tr><td id=case-324>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]\
 [Explorer la géométrie de profondeur d’une image dans le navigateur][g]\
 [@AmirMushich](usecases/324.md)
-</td></tr><tr><td id=case-323>
+</td><td id=case-323>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>\
 Générer des cartes de profondeur et de normales à partir d’une image][g]\
@@ -8285,12 +8835,12 @@ Générer des cartes de profondeur et de normales à partir d’une image][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]\
 [Rééclairer de façon interactive une rue pluvieuse de Kyoto][g]\
 [@neviannn](usecases/311.md)
-</td><td id=case-299>
+</td></tr><tr><td id=case-299>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]\
 [Rééclairer un coffre fantôme à partir d’une seule image][g]\
 [@manigupta630](usecases/299.md)
-</td></tr><tr><td id=case-297>
+</td><td id=case-297>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]\
 [Ajuster la mise au point d’un balcon avec des cartes de profondeur][g]\
@@ -8300,12 +8850,12 @@ Générer des cartes de profondeur et de normales à partir d’une image][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]\
 [Piloter un effet avec des cartes auxiliaires générées][g]\
 [@acroqube](usecases/268.md)
-</td><td id=case-252>
+</td></tr><tr><td id=case-252>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6393e193cf.jpg width=276>\
+[<img src=assets/nb3/252.jpg width=276>\
 Cinq ateliers interactifs de l’image][g]\
 [@dao_npc](usecases/252.md)
-</td></tr><tr><td id=case-250>
+</td><td id=case-250>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>\
 Cartes et rééclairage d’un cockpit spatial][g]\
@@ -8315,14 +8865,14 @@ Cartes et rééclairage d’un cockpit spatial][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>\
 Extraire segmentation, profondeur et normales par consigne][g]\
 [@GoogleAIStudio](usecases/237.md)
-</td><td id=case-220>
+</td></tr><tr><td id=case-220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]\
 [Inonder un salon avec des cartes de profondeur générées][g]\
 [@anthod0](usecases/220.md)
-</td></tr><tr><td id=case-198>
+</td><td id=case-198>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/923e358646.jpg width=276>\
+[<img src=assets/nb3/198.jpg width=276>\
 Guide sur la perception visuelle partagé par un membre de Google DeepMind][g]\
 [@fofrAI](usecases/198.md)
 </td><td id=case-197>
@@ -8330,12 +8880,12 @@ Guide sur la perception visuelle partagé par un membre de Google DeepMind][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]\
 [Décrire des tâches de perception visuelle en langage naturel][g]\
 [@songyoupeng](usecases/197.md)
-</td><td id=case-196>
+</td></tr><tr><td id=case-196>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]\
 [Extraire profondeur, normales et poses d’une photo de Shibuya][g]\
 [@koltregaskes](usecases/196.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]\
 [Générer du pixel art aligné sur la grille et des cartes de normales][g]\
@@ -8345,42 +8895,42 @@ Guide sur la perception visuelle partagé par un membre de Google DeepMind][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [Créer une scène 2,5D interactive à partir de cartes de profondeur et de normales][g]\
 [@yixiang6688](usecases/178.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [Rééclairer l’arc de Washington Square avec cinq plans de profondeur][g]\
 [@koraykv](usecases/177.md)
-</td></tr><tr><td id=case-140>
+</td><td id=case-140>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c965c905ff.jpg width=276>\
+[<img src=assets/nb3/140.jpg width=276>\
 Évaluer les masques de segmentation dans un benchmark de vision][g]\
 [@skalskip92](usecases/140.md)
 </td><td id=case-127>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea2d271b03.jpg width=276>\
+[<img src=assets/nb3/127.jpg width=276>\
 Générer différentes illusions d’optique][g]\
 [@dingchilling](usecases/127.md)
-</td><td id=case-117>
+</td></tr><tr><td id=case-117>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]\
 [Convertir une carte de profondeur métrique en nuage de points][g]\
 [@vgabeur](usecases/117.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [Ouvrir des flux Nano Banana 3 dans ComfyUI][g]\
 [@ComfyUI](usecases/114.md)
 </td><td id=case-103>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98ed5a2952.jpg width=276>\
+[<img src=assets/nb3/103.jpg width=276>\
 Estimer la profondeur et les normales à partir d’une photo][g]\
 [@WrongNebula](usecases/103.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [Utiliser des cartes générées pour rééclairer en temps réel][g]\
 [@sunset_evm](usecases/101.md)
-</td></tr><tr><td id=case-100>
+</td><td id=case-100>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]\
 [Générer des cartes de profondeur, de normales et de brillance][g]\
@@ -8390,12 +8940,12 @@ Estimer la profondeur et les normales à partir d’une photo][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [Créer douze scènes web interactives][g]\
 [@boringmarketer](usecases/97.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [Rééclairer une scène à partir d’une seule image dans le navigateur][g]\
 [@xikhar](usecases/87.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [Explorer des flux documentés de création, de retouche et d’export][g]\
@@ -8405,12 +8955,12 @@ Estimer la profondeur et les normales à partir d’une photo][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>\
 Convertir une illustration d’anime en image binaire][g]\
 [@GianMattya](usecases/75.md)
-</td><td id=case-62>
+</td></tr><tr><td id=case-62>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]\
 [Modifier indirectement un son via un spectrogramme][g]\
 [@rikard_io](usecases/62.md)
-</td></tr><tr><td id=case-7>
+</td><td id=case-7>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>\
 Créer un paysage avec une carte de profondeur inversée][g]\
@@ -8420,7 +8970,7 @@ Créer un paysage avec une carte de profondeur inversée][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>\
 Extraire la pose, la profondeur, les vêtements et le fond][g]\
 [@riddi0908](c/3.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -8428,7 +8978,12 @@ Extraire la pose, la profondeur, les vêtements et le fond][g]\
 #### Séparation des calques
 
 <table><tbody valign=top>
-<tr><td id=case-2094 width=33%>
+<tr><td id=case-2194 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif width=276>][g]\
+[Séparation des calques · 🧴][g]\
+[@sairahul1](usecases/nb3-2194.md)
+</td><td id=case-2094 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a710ff0ab.gif width=276>][g]\
 [Étude architecturale][g]\
@@ -8438,12 +8993,12 @@ Extraire la pose, la profondeur, les vêtements et le fond][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b12eec6737.gif width=276>][g]\
 [Lettrage][g]\
 [@jaiatecontar](c/2095.md)
-</td><td id=case-1959 width=33%>
+</td></tr><tr><td id=case-1959>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e7fb2b14c.gif width=276>][g]\
 [Séparation des calques · 199 → 168][g]\
 [@Pang26989586](usecases/nb3-1959.md)
-</td></tr><tr><td id=case-2007>
+</td><td id=case-2007>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0acf092f7e.jpg width=276>\
 Séparation des calques · 130][g]\
@@ -8453,12 +9008,12 @@ Séparation des calques · 130][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/144d8dbb03.gif width=276>][g]\
 [Séparation des calques · Android][g]\
 [@BeyondtheApex](c/1797.md)
-</td><td id=case-1798>
+</td></tr><tr><td id=case-1798>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae8207d3c2.gif width=276>][g]\
 [Séparation des calques · Higgsfield][g]\
 [@jessperate](usecases/nb3-1798.md)
-</td></tr><tr><td id=case-1799>
+</td><td id=case-1799>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d5867b2e.jpg width=276>\
 Séparation des calques · Skill][g]\
@@ -8468,12 +9023,12 @@ Séparation des calques · Skill][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif width=276>][g]\
 [Recadrer sans redessiner la vidéo][g]\
 [@RazerberryLee](c/1693.md)
-</td><td id=case-1578>
+</td></tr><tr><td id=case-1578>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af53f8887a.jpg width=276>\
 Extraction ou découpage][g]\
 [@mimiyori_kobo](usecases/nb3-1578.md)
-</td></tr><tr><td id=case-1579>
+</td><td id=case-1579>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81fd1326f0.jpg width=276>\
 Masques couleur BananaSeg][g]\
@@ -8483,12 +9038,12 @@ Masques couleur BananaSeg][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a25fdaf54.jpg width=276>\
 Calques modifiables dans Tauri][g]\
 [@suifei](usecases/nb3-1580.md)
-</td><td id=case-1581>
+</td></tr><tr><td id=case-1581>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]\
 [Affiche de café en six calques][g]\
 [@tailwind_8](c/1581.md)
-</td></tr><tr><td id=case-1431>
+</td><td id=case-1431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]\
 [Calques PSD pour Spine][g]\
@@ -8498,14 +9053,14 @@ Calques modifiables dans Tauri][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]\
 [Une image, plusieurs retouches][g]\
 [@Synergy_Cafe](usecases/nb3-1477.md)
-</td><td id=case-1486>
+</td></tr><tr><td id=case-1486>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]\
 [Éléments transparents et couleur][g]\
 [@Pjourney92](usecases/nb3-1486.md)
-</td></tr><tr><td id=case-1368>
+</td><td id=case-1368>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca6b69eb32.jpg width=276>\
+[<img src=assets/nb3/1368.jpg width=276>\
 Bureau enneigé en quatre calques][g]\
 [@coosyinc](usecases/nb3-1368.md)
 </td><td id=case-1369>
@@ -8513,12 +9068,12 @@ Bureau enneigé en quatre calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]\
 [Le mur derrière le chevalier][g]\
 [@quadcode_ai](usecases/nb3-1369.md)
-</td><td id=case-1370>
+</td></tr><tr><td id=case-1370>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]\
 [Tunnel en 26 calques][g]\
 [@ciaoalfi](usecases/nb3-1370.md)
-</td></tr><tr><td id=case-1405>
+</td><td id=case-1405>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]\
 [Tutoriel de changement de tenue][g]\
@@ -8528,12 +9083,12 @@ Bureau enneigé en quatre calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]\
 [Maillot du Brésil][g]\
 [@JoshMellor\_](usecases/nb3-1250.md)
-</td><td id=case-1251>
+</td></tr><tr><td id=case-1251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]\
 [Homard décalé][g]\
 [@gucci0915](usecases/nb3-1251.md)
-</td></tr><tr><td id=case-1254>
+</td><td id=case-1254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]\
 [Calques en rythme][g]\
@@ -8543,12 +9098,12 @@ Bureau enneigé en quatre calques][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]\
 [Devanture en cinq calques][g]\
 [@SKYEVAL_AI](c/1131.md)
-</td><td id=case-1133>
+</td></tr><tr><td id=case-1133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>\
 Câbles décalés][g]\
 [@muvi_ai](usecases/nb3-1133.md)
-</td></tr><tr><td id=case-1134>
+</td><td id=case-1134>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]\
 [Baleine dans le ciel][g]\
@@ -8558,27 +9113,27 @@ Câbles décalés][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]\
 [Atelier de calques][g]\
 [@aseemwangoo](usecases/nb3-1135.md)
-</td><td id=case-1141>
+</td></tr><tr><td id=case-1141>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29cc9f74da.jpg width=276>\
+[<img src=assets/nb3/1141.jpg width=276>\
 Illustration en pièces][g]\
 [@ccc2024mad](usecases/nb3-1141.md)
-</td></tr><tr><td id=case-1194>
+</td><td id=case-1194>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad2a720283.jpg width=276>\
+[<img src=assets/nb3/1194.jpg width=276>\
 Livre d’autocollants][g]\
 [@FeeChain](usecases/nb3-1194.md)
 </td><td id=case-1206>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12cdb41e75.jpg width=276>\
+[<img src=assets/nb3/1206.jpg width=276>\
 Détourage en studio][g]\
 [@kker4m](usecases/nb3-1206.md)
-</td><td id=case-1022>
+</td></tr><tr><td id=case-1022>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ce7cf8a3d.jpg width=276>\
+[<img src=assets/nb3/1022.jpg width=276>\
 Flacon et étiquette][g]\
 [@uyui_ai](c/1022.md)
-</td></tr><tr><td id=case-1023>
+</td><td id=case-1023>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]\
 [Jambes cachées][g]\
@@ -8588,12 +9143,12 @@ Flacon et étiquette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]\
 [Acrylique transparent][g]\
 [@BP3GM17P03JXGxF](usecases/nb3-1024.md)
-</td><td id=case-942>
+</td></tr><tr><td id=case-942>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]\
 [Test PNG][g]\
 [@AIProdInsights](usecases/nb3-942.md)
-</td></tr><tr><td id=case-953>
+</td><td id=case-953>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]\
 [Peinture par couleur][g]\
@@ -8603,12 +9158,12 @@ Flacon et étiquette][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]\
 [Visages après découpe][g]\
 [@LanLeaper](usecases/nb3-954.md)
-</td><td id=case-955>
+</td></tr><tr><td id=case-955>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb935828.jpg width=276>\
+[<img src=assets/nb3/955.jpg width=276>\
 Découpes pour diapos][g]\
 [@ATPzGYU](usecases/nb3-955.md)
-</td></tr><tr><td id=case-49>
+</td><td id=case-49>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]\
 [Décomposer une image en 16 calques modifiables][g]\
@@ -8618,12 +9173,12 @@ Découpes pour diapos][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]\
 [Réorganiser les calques d’une image dans un flux de création][g]\
 [@TheMattBerman](usecases/57.md)
-</td><td id=case-51>
+</td></tr><tr><td id=case-51>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]\
 [Isoler des objets dans une scène de rue générée][g]\
 [@nikhilbhima](usecases/51.md)
-</td></tr><tr><td id=case-832>
+</td><td id=case-832>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>\
 Calques et typographie][g]\
@@ -8633,42 +9188,42 @@ Calques et typographie][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]\
 [Extraire des calques modifiables d’un JPG aplati][g]\
 [@sulfursz](usecases/643.md)
-</td><td id=case-603>
+</td></tr><tr><td id=case-603>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]\
 [Retoucher une affiche aplatie dans Lumenfix Layer Studio][g]\
 [@ios_1261142602](usecases/603.md)
-</td></tr><tr><td id=case-421>
+</td><td id=case-421>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]\
 [Comparer l’original avec la première séparation en calques][g]\
 [@Nerumamoru](usecases/421.md)
 </td><td id=case-403>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574f666edd.jpg width=276>\
+[<img src=assets/nb3/403.jpg width=276>\
 Isoler la vapeur translucide dans un calque réutilisable][g]\
 [@makoji_poikatsu](usecases/403.md)
-</td><td id=case-356>
+</td></tr><tr><td id=case-356>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6bbd49c2.jpg width=276>\
+[<img src=assets/nb3/356.jpg width=276>\
 Ajouter la sortie PNG transparente de Nano Banana à Geno][g]\
 [@GoranMitic](usecases/356.md)
-</td></tr><tr><td id=case-304>
+</td><td id=case-304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]\
 [Décomposer une image dans l’éditeur Acrylic][g]\
 [@acrylic_so](usecases/304.md)
 </td><td id=case-244>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46dc64daa2.jpg width=276>\
+[<img src=assets/nb3/244.jpg width=276>\
 Isoler les éléments de référence sur des calques distincts][g]\
 [@doe_naps](usecases/244.md)
-</td><td id=case-230>
+</td></tr><tr><td id=case-230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>\
 Vérifier la transparence réelle d’un PNG généré][g]\
 [@kassadin_brad](usecases/230.md)
-</td></tr><tr><td id=case-229>
+</td><td id=case-229>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]\
 [Tester l’extension et la séparation RGBA sur une photo][g]\
@@ -8678,27 +9233,27 @@ Vérifier la transparence réelle d’un PNG généré][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]\
 [Calques transparents des objets sur une table][g]\
 [@yrzhe_top](usecases/217.md)
-</td><td id=case-190>
+</td></tr><tr><td id=case-190>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fb2f4617.jpg width=276>\
+[<img src=assets/nb3/190.jpg width=276>\
 Générer des PNG sur fond transparent][g]\
 [@GUNNSMART](usecases/190.md)
-</td></tr><tr><td id=case-135>
+</td><td id=case-135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]\
 [Utiliser un espace de création à calques dans Figma Weave][g]\
 [@figmaweave](usecases/135.md)
 </td><td id=case-111>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33d76c580d.jpg width=276>\
+[<img src=assets/nb3/111.jpg width=276>\
 Exploiter la transparence de Nano Banana 3 via l’AI SDK][g]\
 [@aisdk](usecases/111.md)
-</td><td id=case-60>
+</td></tr><tr><td id=case-60>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]\
 [Examiner la séparation en calques à partir d’une brève instruction][g]\
 [@kazuya_bros](usecases/60.md)
-</td></tr><tr><td id=case-58>
+</td><td id=case-58>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]\
 [Utiliser les calques et la rotation dans Adobe Firefly][g]\
@@ -8708,17 +9263,17 @@ Exploiter la transparence de Nano Banana 3 via l’AI SDK][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]\
 [Tester les commandes de calques de façon interactive][g]\
 [@timourxyz](usecases/56.md)
-</td><td id=case-52>
+</td></tr><tr><td id=case-52>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
 [Convertir une image générée en calques][g]\
 [@kristofcreative](usecases/52.md)
-</td></tr><tr><td id=case-30>
+</td><td id=case-30>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
 [Séparer une image de mode complexe en quatre calques][g]\
 [@ximanuki](c/30.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -8753,7 +9308,7 @@ Nom en calque SVG][g]\
 [@aibiceps](usecases/nb3-1255.md)
 </td><td id=case-1263>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e4f8f5b.jpg width=276>\
+[<img src=assets/nb3/1263.jpg width=276>\
 Texte courbe modifiable][g]\
 [@lahirumaramba](usecases/nb3-1263.md)
 </td></tr><tr><td id=case-951>
@@ -8783,17 +9338,17 @@ Texte courbe modifiable][g]\
 [@GoogleDeepMind](usecases/224.md)
 </td><td id=case-467>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a58acf973.jpg width=276>\
+[<img src=assets/nb3/467.jpg width=276>\
 Décomposer une image en calques modifiables dans Flow][g]\
 [@linlin454136](usecases/467.md)
 </td></tr><tr><td id=case-348>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a0604535.jpg width=276>\
+[<img src=assets/nb3/348.jpg width=276>\
 Tester les calques et SVG modifiables via l’API][g]\
 [@deskrex](usecases/348.md)
 </td><td id=case-344>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887c3ecb53.jpg width=276>\
+[<img src=assets/nb3/344.jpg width=276>\
 Examiner les objets séparés dans un SVG natif][g]\
 [@extrapolatorai](usecases/344.md)
 </td><td id=case-189>
@@ -8819,17 +9374,92 @@ Examiner les objets séparés dans un SVG natif][g]\
 #### Retouche locale et modifications successives
 
 <table><tbody valign=top>
-<tr><td id=case-2096 width=33%>
+<tr><td id=case-2162 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a52adc85a5.jpg width=276>\
+Guides de pose · 🥷][g]\
+[@Watari_toppa](usecases/nb3-2162.md)
+</td><td id=case-2170 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01b536aa4e.jpg width=276>\
+Masques de retouche · UEFN][g]\
+[@ever_cloudy](usecases/nb3-2170.md)
+</td><td id=case-2171 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6736354e92.gif width=276>][g]\
+[Image par image · Qwen][g]\
+[@YuLin807](usecases/nb3-2171.md)
+</td></tr><tr><td id=case-2173>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72cc28b519.jpg width=276>\
+Monuments miniatures · 3D][g]\
+[@iamsoulAI](usecases/nb3-2173.md)
+</td><td id=case-2195>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa3c560c34.jpg width=276>\
+Retouches successives · 🎧][g]\
+[@xiping_ai](usecases/nb3-2195.md)
+</td><td id=case-2198>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a1a8262d1.jpg width=276>\
+Texture du tissu · 🧶][g]\
+[@zhuolinnn](usecases/nb3-2198.md)
+</td></tr><tr><td id=case-2203>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e8eda28e9.gif width=276>][g]\
+[Portrait · ✈][g]\
+[@retentionsensei](usecases/nb3-2203.md)
+</td><td id=case-2207>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8d8612c51.jpg width=276>\
+Retouches successives · 🤖][g]\
+[@b8SBM075GZ24633](usecases/nb3-2207.md)
+</td><td id=case-2210>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8547eb980.gif width=276>][g]\
+[Masques de retouche · ⚡][g]\
+[@Ilsimsung1](usecases/nb3-2210.md)
+</td></tr><tr><td id=case-2218>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12363827ff.gif width=276>][g]\
+[Changements de tenue · 🎅][g]\
+[@akiyoshisan](usecases/nb3-2218.md)
+</td><td id=case-2233>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa4e05199b.jpg width=276>\
+Changements de tenue · 🐒][g]\
+[@iamthoufic](usecases/nb3-2233.md)
+</td><td id=case-2235>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6099b556f8.jpg width=276>\
+Retouches successives · Aa][g]\
+[@justinbrazeau](usecases/nb3-2235.md)
+</td></tr><tr><td id=case-2245>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8231803d84.gif width=276>][g]\
+[Masques de retouche · ☕][g]\
+[@niravbond](usecases/nb3-2245.md)
+</td><td id=case-2254>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da9b223573.gif width=276>][g]\
+[Retouches successives · ☕][g]\
+[@haru_ai_numa](usecases/nb3-2254.md)
+</td><td id=case-2268>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f831369ef9.jpg width=276>\
+Portrait · 2×][g]\
+[@0xdominus](usecases/nb3-2268.md)
+</td></tr><tr><td id=case-2096>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5994f11ab4.jpg width=276>\
 Changements de tenue][g]\
 [@elle_elle_e](c/2096.md)
-</td><td id=case-2097 width=33%>
+</td><td id=case-2097>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569f2b2df4.jpg width=276>\
 Retouches successives · 🍜][g]\
 [@android_nok](c/2097.md)
-</td><td id=case-2098 width=33%>
+</td><td id=case-2098>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba52b00d9.jpg width=276>\
 Retouche des mains][g]\
@@ -9066,7 +9696,7 @@ Erreurs en petits caractères][g]\
 [@tailwind_8](usecases/nb3-1138.md)
 </td><td id=case-1139>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b8299645c.jpg width=276>\
+[<img src=assets/nb3/1139.jpg width=276>\
 Bandana bleu][g]\
 [@aidaoboro](c/1139.md)
 </td><td id=case-1140>
@@ -9081,12 +9711,12 @@ Texte et couleur de l’enseigne][g]\
 [@Appsclavitud](usecases/nb3-1176.md)
 </td><td id=case-1183>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00496c7747.jpg width=276>\
+[<img src=assets/nb3/1183.jpg width=276>\
 Retrait des taches de rousseur][g]\
 [@KsunnyWazowski](usecases/nb3-1183.md)
 </td><td id=case-1025>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a88ea5502.jpg width=276>\
+[<img src=assets/nb3/1025.jpg width=276>\
 Retouches en série][g]\
 [@Ethan87859640](usecases/nb3-1025.md)
 </td></tr><tr><td id=case-1026>
@@ -9101,22 +9731,22 @@ Retouches en série][g]\
 [@WEBMARKS2](usecases/nb3-1027.md)
 </td><td id=case-1028>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9c0a09f3b.jpg width=276>\
+[<img src=assets/nb3/1028.jpg width=276>\
 Trois retouches au café][g]\
 [@ulprompts](usecases/nb3-1028.md)
 </td></tr><tr><td id=case-1029>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be3838df8f.jpg width=276>\
+[<img src=assets/nb3/1029.jpg width=276>\
 Retouche du crabe][g]\
 [@DiogoNunes9528](usecases/nb3-1029.md)
 </td><td id=case-1030>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/038e6bea30.jpg width=276>\
+[<img src=assets/nb3/1030.jpg width=276>\
 Traduction en place][g]\
 [@Hatzhuang](usecases/nb3-1030.md)
 </td><td id=case-1032>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c76277a61.jpg width=276>\
+[<img src=assets/nb3/1032.jpg width=276>\
 Essai 8K][g]\
 [@0Narasan](usecases/nb3-1032.md)
 </td></tr><tr><td id=case-947>
@@ -9131,7 +9761,7 @@ Vue de face][g]\
 [@isshy_ai_life](usecases/nb3-948.md)
 </td><td id=case-949>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56e8ef1694.jpg width=276>\
+[<img src=assets/nb3/949.jpg width=276>\
 Modifier la pose][g]\
 [@yuuu_lazylife](c/949.md)
 </td></tr><tr><td id=case-950>
@@ -9171,7 +9801,7 @@ Modifier la pose][g]\
 [@nicdunz](usecases/656.md)
 </td><td id=case-578>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab574c6f5f.jpg width=276>\
+[<img src=assets/nb3/578.jpg width=276>\
 Modifier la trappe d’une cartouche Atari partiellement masquée][g]\
 [@benjedwards](c/578.md)
 </td><td id=case-504>
@@ -9211,7 +9841,7 @@ Trois essais de retouches locales dans Gemini][g]\
 [@ComfyUI](usecases/114.md)
 </td></tr><tr><td id=case-83>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e5de4637c.jpg width=276>\
+[<img src=assets/nb3/83.jpg width=276>\
 Affiner la génération d’images avec un agent][g]\
 [@thtbee\_](usecases/83.md)
 </td><td id=case-79>
@@ -9221,12 +9851,12 @@ Affiner la génération d’images avec un agent][g]\
 [@Intelligence_ai](usecases/79.md)
 </td><td id=case-78>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34fda6b9e.jpg width=276>\
+[<img src=assets/nb3/78.jpg width=276>\
 Vérifier la préservation des détails après retouche][g]\
 [@egeberkina](usecases/78.md)
 </td></tr><tr><td id=case-66>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64c2cc165e.jpg width=276>\
+[<img src=assets/nb3/66.jpg width=276>\
 Modifier de petits détails et le fond d’une photo][g]\
 [@guilippert_v4](usecases/66.md)
 </td><td id=case-65>
@@ -9241,7 +9871,7 @@ Modifier de petits détails et le fond d’une photo][g]\
 [@alecwilcock](usecases/63.md)
 </td></tr><tr><td id=case-11>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e095d3eaa.jpg width=276>\
+[<img src=assets/nb3/11.jpg width=276>\
 Ajouter une inscription manuscrite sur une banane parmi trois][g]\
 [@fofrAI](c/11.md)
 </td><td></td><td></td></tr>
@@ -9252,17 +9882,167 @@ Ajouter une inscription manuscrite sur une banane parmi trois][g]\
 ### 🧪 Comparaisons et limites
 
 <table><tbody valign=top>
-<tr><td id=case-2101 width=33%>
+<tr><td id=case-2147 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/477942bf72.jpg width=276>\
+Comparaison visuelle · Sunburst][g]\
+[@weichenyangg](usecases/nb3-2147.md)
+</td><td id=case-2157 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ac7fa00b5.jpg width=276>\
+Comparaison visuelle · 🕯][g]\
+[@ElevenCreative](usecases/nb3-2157.md)
+</td><td id=case-2158 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b504b6d36d.jpg width=276>\
+Instantané de plage · Grok][g]\
+[@jiraiyaai](usecases/nb3-2158.md)
+</td></tr><tr><td id=case-2159>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24f96b48c.jpg width=276>\
+Éditorial de mode · 🐈‍⬛][g]\
+[@punkhuri1](usecases/nb3-2159.md)
+</td><td id=case-2160>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d611c22c2.jpg width=276>\
+Texture du tissu · 🎄][g]\
+[@punkhuri1](usecases/nb3-2160.md)
+</td><td id=case-2164>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6d6d1b51.jpg width=276>\
+Portrait · GPT][g]\
+[@0xHeishu](usecases/nb3-2164.md)
+</td></tr><tr><td id=case-2175>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0629a127cd.jpg width=276>\
+Portrait · 2.1][g]\
+[@claire44](usecases/nb3-2175.md)
+</td><td id=case-2179>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4219250ff8.jpg width=276>\
+Masques de retouche · 5×6][g]\
+[@AlloyPress](usecases/nb3-2179.md)
+</td><td id=case-2180>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ace4b747d8.jpg width=276>\
+Portrait monochrome · 1→5][g]\
+[@AnonymaticaSRL](usecases/nb3-2180.md)
+</td></tr><tr><td id=case-2187>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8856af2ba.jpg width=276>\
+Comparaison visuelle · 🎄][g]\
+[@punkhuri1](usecases/nb3-2187.md)
+</td><td id=case-2188>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8d31a4842.jpg width=276>\
+Éditorial de mode · 🏊][g]\
+[@punkhuri1](usecases/nb3-2188.md)
+</td><td id=case-2189>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58c3fb7cd0.jpg width=276>\
+Éditorial de mode · 🪻][g]\
+[@punkhuri1](usecases/nb3-2189.md)
+</td></tr><tr><td id=case-2190>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10eaf1fb7.jpg width=276>\
+Portrait · 🎁][g]\
+[@punkhuri1](usecases/nb3-2190.md)
+</td><td id=case-2191>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1648cb46b9.jpg width=276>\
+Comparaison visuelle · 🏇][g]\
+[@punkhuri1](usecases/nb3-2191.md)
+</td><td id=case-2192>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5be7370e5c.jpg width=276>\
+Instantané de plage · 🌊][g]\
+[@punkhuri1](usecases/nb3-2192.md)
+</td></tr><tr><td id=case-2193>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bc85c6aa9.jpg width=276>\
+Instantané de plage · 🕶][g]\
+[@punkhuri1](usecases/nb3-2193.md)
+</td><td id=case-2217>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c899578a66.jpg width=276>\
+Nouvel intérieur · 16][g]\
+[@Everypixelcom](usecases/nb3-2217.md)
+</td><td id=case-2219>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4096b7cc44.jpg width=276>\
+Instantané de plage · Muse][g]\
+[@heyitskevinai](usecases/nb3-2219.md)
+</td></tr><tr><td id=case-2222>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cedead49.jpg width=276>\
+Portrait · 🎄][g]\
+[@punkhuri1](usecases/nb3-2222.md)
+</td><td id=case-2223>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf59e1d3e7.jpg width=276>\
+Comparaison visuelle · Nicki][g]\
+[@ccstars\_](usecases/nb3-2223.md)
+</td><td id=case-2225>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3add58533.jpg width=276>\
+Cases de BD · 6][g]\
+[@anie_creative](usecases/nb3-2225.md)
+</td></tr><tr><td id=case-2226>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e43dff5ce.jpg width=276>\
+Portraits de nuit · 🎅][g]\
+[@punkhuri1](usecases/nb3-2226.md)
+</td><td id=case-2231>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f75d890b.jpg width=276>\
+Comparaison visuelle · 24·16·8][g]\
+[@koltregaskes](usecases/nb3-2231.md)
+</td><td id=case-2242>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab2a2a489a.jpg width=276>\
+Séparation des calques · 6 vs 14][g]\
+[@suimondou](usecases/nb3-2242.md)
+</td></tr><tr><td id=case-2246>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/966748e854.jpg width=276>\
+Illustration · 🌕][g]\
+[@DeepBlueX0](usecases/nb3-2246.md)
+</td><td id=case-2247>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2960f7f3.jpg width=276>\
+Quatre scènes historiques · 2×2][g]\
+[@Gdgtify](usecases/nb3-2247.md)
+</td><td id=case-2255>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif width=276>][g]\
+[Séparation des calques · 🚲][g]\
+[@Poseidon_5555](usecases/nb3-2255.md)
+</td></tr><tr><td id=case-2257>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2df270dd92.jpg width=276>\
+Comparaison visuelle · 🏖][g]\
+[@Officially_Dev\_](usecases/nb3-2257.md)
+</td><td id=case-2263>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62f7a42ca6.jpg width=276>\
+Illustration · Muse · Grok][g]\
+[@quadra_Sora](usecases/nb3-2263.md)
+</td><td id=case-2267>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2306e4530.jpg width=276>\
+Portrait en studio · 4×][g]\
+[@luxaios](usecases/nb3-2267.md)
+</td></tr><tr><td id=case-2101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb73cf7657.jpg width=276>\
 Éditorial de mode · Gold][g]\
 [@punkhuri1](c/2101.md)
-</td><td id=case-2102 width=33%>
+</td><td id=case-2102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887039240c.jpg width=276>\
 Éditorial de mode · Ivy][g]\
 [@punkhuri1](c/2102.md)
-</td><td id=case-2103 width=33%>
+</td><td id=case-2103>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b02cffdd1.jpg width=276>\
 Éditorial de mode · Ivory][g]\
@@ -9719,7 +10499,7 @@ Identités de pickleball][g]\
 [@avebuilds](usecases/nb3-1391.md)
 </td></tr><tr><td id=case-1392>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65bb65e2.jpg width=276>\
+[<img src=assets/nb3/1392.jpg width=276>\
 Quatre premiers essais][g]\
 [@gazspam55](usecases/nb3-1392.md)
 </td><td id=case-1393>
@@ -9729,17 +10509,17 @@ Comparatif de dessins de presse][g]\
 [@Gdgtify](c/1393.md)
 </td><td id=case-1394>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/981d334e88.jpg width=276>\
+[<img src=assets/nb3/1394.jpg width=276>\
 Cinq portraits en satin][g]\
 [@Just_sharon7](c/1394.md)
 </td></tr><tr><td id=case-1395>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f0e5f8a44.jpg width=276>\
+[<img src=assets/nb3/1395.jpg width=276>\
 Portraits à l’aveugle][g]\
 [@ianodad_dev](usecases/nb3-1395.md)
 </td><td id=case-1396>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acdfce5384.jpg width=276>\
+[<img src=assets/nb3/1396.jpg width=276>\
 Neuf retouches architecturales][g]\
 [@formas_ai](usecases/nb3-1396.md)
 </td><td id=case-1397>
@@ -9754,12 +10534,12 @@ Deux scènes de groupe][g]\
 [@HitPawJapan](usecases/nb3-1398.md)
 </td><td id=case-1399>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22129a6681.jpg width=276>\
+[<img src=assets/nb3/1399.jpg width=276>\
 Chiffres et texte ajouté][g]\
 [@pensercorp](usecases/nb3-1399.md)
 </td><td id=case-1400>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8210e6419e.jpg width=276>\
+[<img src=assets/nb3/1400.jpg width=276>\
 Affiches très détaillées][g]\
 [@jasonyiji](usecases/nb3-1400.md)
 </td></tr><tr><td id=case-1401>
@@ -9769,7 +10549,7 @@ Consignes illustrées][g]\
 [@zero_sekoufuryo](usecases/nb3-1401.md)
 </td><td id=case-1402>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85689bdb9d.jpg width=276>\
+[<img src=assets/nb3/1402.jpg width=276>\
 Même consigne sur deux générations][g]\
 [@corre1310](usecases/nb3-1402.md)
 </td><td id=case-1403>
@@ -9784,22 +10564,22 @@ Deux cadrages de cuisine][g]\
 [@impossibuild\_](usecases/nb3-1404.md)
 </td><td id=case-1406>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77a9808874.jpg width=276>\
+[<img src=assets/nb3/1406.jpg width=276>\
 De l’affiche à la fiche][g]\
 [@nobtan_x25](usecases/nb3-1406.md)
 </td><td id=case-1275>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49756b2f06.jpg width=276>\
+[<img src=assets/nb3/1275.jpg width=276>\
 Redessiner un personnage][g]\
 [@CrazyAriesX](usecases/nb3-1275.md)
 </td></tr><tr><td id=case-1289>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/30ad419a29.jpg width=276>\
+[<img src=assets/nb3/1289.jpg width=276>\
 Cinq échantillons][g]\
 [@RockGrokAI](c/1289.md)
 </td><td id=case-1290>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f2ed4836c.jpg width=276>\
+[<img src=assets/nb3/1290.jpg width=276>\
 Affiche d’anniversaire][g]\
 [@mentuur_x](usecases/nb3-1290.md)
 </td><td id=case-1291>
@@ -9809,17 +10589,17 @@ Affiche d’anniversaire][g]\
 [@Wayjetaiall](usecases/nb3-1291.md)
 </td></tr><tr><td id=case-1292>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc1cf63fc3.jpg width=276>\
+[<img src=assets/nb3/1292.jpg width=276>\
 Monuments de scientifiques][g]\
 [@Gdgtify](c/1292.md)
 </td><td id=case-1293>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/baa705552e.jpg width=276>\
+[<img src=assets/nb3/1293.jpg width=276>\
 Grain dans les rues d’Edo][g]\
 [@deweytn](c/1293.md)
 </td><td id=case-1294>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7591f904d6.jpg width=276>\
+[<img src=assets/nb3/1294.jpg width=276>\
 Réalisme de trois modèles][g]\
 [@sammyXXIV](usecases/nb3-1294.md)
 </td></tr><tr><td id=case-1295>
@@ -9829,12 +10609,12 @@ Réalisme de trois modèles][g]\
 [@aibiceps](usecases/nb3-1295.md)
 </td><td id=case-1296>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a5f303de4.jpg width=276>\
+[<img src=assets/nb3/1296.jpg width=276>\
 Selfie de Noël avec un chat][g]\
 [@AmsterFlow](c/1296.md)
 </td><td id=case-1297>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/834c340b1c.jpg width=276>\
+[<img src=assets/nb3/1297.jpg width=276>\
 Qipao jaune][g]\
 [@tealdog2](c/1297.md)
 </td></tr><tr><td id=case-1298>
@@ -9844,12 +10624,12 @@ Qipao jaune][g]\
 [@koh_terai](usecases/nb3-1298.md)
 </td><td id=case-1299>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6c8a72e.jpg width=276>\
+[<img src=assets/nb3/1299.jpg width=276>\
 Plans de fiction][g]\
 [@\_GiftK](usecases/nb3-1299.md)
 </td><td id=case-1300>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cd80bccc0.jpg width=276>\
+[<img src=assets/nb3/1300.jpg width=276>\
 Biscuits à l’huile][g]\
 [@blueemi99](usecases/nb3-1300.md)
 </td></tr><tr><td id=case-1301>
@@ -9859,12 +10639,12 @@ Biscuits à l’huile][g]\
 [@rutinelabo](c/1301.md)
 </td><td id=case-1302>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38596672bc.jpg width=276>\
+[<img src=assets/nb3/1302.jpg width=276>\
 Une photo, deux modèles][g]\
 [@abs_crea8or](usecases/nb3-1302.md)
 </td><td id=case-1303>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08a7233047.jpg width=276>\
+[<img src=assets/nb3/1303.jpg width=276>\
 Portrait magenta][g]\
 [@CandyTravelight](usecases/nb3-1303.md)
 </td></tr><tr><td id=case-1304>
@@ -9874,22 +10654,22 @@ RPG ou taverne néon][g]\
 [@WuBistro2](usecases/nb3-1304.md)
 </td><td id=case-1305>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a18345951.jpg width=276>\
+[<img src=assets/nb3/1305.jpg width=276>\
 Toast à la taverne][g]\
 [@wotanecopaw](c/1305.md)
 </td><td id=case-1306>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99b2fd2245.jpg width=276>\
+[<img src=assets/nb3/1306.jpg width=276>\
 Éclairage de portrait][g]\
 [@oliverxmedia](usecases/nb3-1306.md)
 </td></tr><tr><td id=case-1307>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1702d76428.jpg width=276>\
+[<img src=assets/nb3/1307.jpg width=276>\
 Campagne de céréales][g]\
 [@SerhiyTo](c/1307.md)
 </td><td id=case-1162>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3e7afcb5.jpg width=276>\
+[<img src=assets/nb3/1162.jpg width=276>\
 Étiquettes sous la pluie][g]\
 [@huemix777](c/1162.md)
 </td><td id=case-1163>
@@ -9899,57 +10679,57 @@ Neuf essais API][g]\
 [@eric2000ai](usecases/nb3-1163.md)
 </td></tr><tr><td id=case-1164>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60dc33ea72.jpg width=276>\
+[<img src=assets/nb3/1164.jpg width=276>\
 Test des étiquettes][g]\
 [@mentuur_x](usecases/nb3-1164.md)
 </td><td id=case-1165>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933e74ce53.jpg width=276>\
+[<img src=assets/nb3/1165.jpg width=276>\
 Brume argentique][g]\
 [@Juntaohello](c/1165.md)
 </td><td id=case-1166>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e95841d4.jpg width=276>\
+[<img src=assets/nb3/1166.jpg width=276>\
 Carte de Noël rétro][g]\
 [@Goodmanprotocol](c/1166.md)
 </td></tr><tr><td id=case-1167>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6489f91f.jpg width=276>\
+[<img src=assets/nb3/1167.jpg width=276>\
 Cinq portraits au flash][g]\
 [@Satori_btc](c/1167.md)
 </td><td id=case-1168>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1a29c0076.jpg width=276>\
+[<img src=assets/nb3/1168.jpg width=276>\
 Six modèles de portrait][g]\
 [@franknolanX](c/1168.md)
 </td><td id=case-1169>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba611d3696.jpg width=276>\
+[<img src=assets/nb3/1169.jpg width=276>\
 Test des pattes de chat][g]\
 [@KeiraxAI](usecases/nb3-1169.md)
 </td></tr><tr><td id=case-1170>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59ef6930df.jpg width=276>\
+[<img src=assets/nb3/1170.jpg width=276>\
 Ombres des chaussures][g]\
 [@grind_gurus](usecases/nb3-1170.md)
 </td><td id=case-1171>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7872e563b9.jpg width=276>\
+[<img src=assets/nb3/1171.jpg width=276>\
 Visages sans retouche][g]\
 [@mentuur_x](usecases/nb3-1171.md)
 </td><td id=case-1172>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/447c980ffb.jpg width=276>\
+[<img src=assets/nb3/1172.jpg width=276>\
 Pulls de Noël][g]\
 [@BandProtocol](usecases/nb3-1172.md)
 </td></tr><tr><td id=case-1173>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e56c3a6316.jpg width=276>\
+[<img src=assets/nb3/1173.jpg width=276>\
 Comparaison avec Recraft][g]\
 [@recraftai](usecases/nb3-1173.md)
 </td><td id=case-1174>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89cb5fca2a.jpg width=276>\
+[<img src=assets/nb3/1174.jpg width=276>\
 Inspection des calques][g]\
 [@Ivenshao123](usecases/nb3-1174.md)
 </td><td id=case-1179>
@@ -9959,7 +10739,7 @@ Inspection des calques][g]\
 [@ElTestdeTuring](usecases/nb3-1179.md)
 </td></tr><tr><td id=case-1181>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39fda7c264.jpg width=276>\
+[<img src=assets/nb3/1181.jpg width=276>\
 Réalisme des deux versions][g]\
 [@Njasi3](usecases/nb3-1181.md)
 </td><td id=case-1061>
@@ -9969,7 +10749,7 @@ Réalisme des deux versions][g]\
 [@Vena_iart](usecases/nb3-1061.md)
 </td><td id=case-1064>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10d4512e9.jpg width=276>\
+[<img src=assets/nb3/1064.jpg width=276>\
 Cinq portraits][g]\
 [@claire44](c/1064.md)
 </td></tr><tr><td id=case-1066>
@@ -9984,7 +10764,7 @@ Visage après trois retouches][g]\
 [@mentuur_x](usecases/nb3-1067.md)
 </td><td id=case-1068>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/219d970f73.jpg width=276>\
+[<img src=assets/nb3/1068.jpg width=276>\
 Coiffure et tissu][g]\
 [@mentuur_x](usecases/nb3-1068.md)
 </td></tr><tr><td id=case-1069>
@@ -9999,7 +10779,7 @@ Lumière bicolore][g]\
 [@mentuur_x](usecases/nb3-1070.md)
 </td><td id=case-1071>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7843bbaf1d.jpg width=276>\
+[<img src=assets/nb3/1071.jpg width=276>\
 Chat au flash][g]\
 [@aChow_hz](c/1071.md)
 </td></tr><tr><td id=case-1072>
@@ -10009,42 +10789,42 @@ Restaurer un cadran][g]\
 [@hamachamps](usecases/nb3-1072.md)
 </td><td id=case-1073>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd5f434ea7.jpg width=276>\
+[<img src=assets/nb3/1073.jpg width=276>\
 Flash en magasin][g]\
 [@aCRRAV](usecases/nb3-1073.md)
 </td><td id=case-1074>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/15d15fcc08.jpg width=276>\
+[<img src=assets/nb3/1074.jpg width=276>\
 Photo centenaire][g]\
 [@JuanjoSC](c/1074.md)
 </td></tr><tr><td id=case-1075>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa29859811.jpg width=276>\
+[<img src=assets/nb3/1075.jpg width=276>\
 Photo de biryani][g]\
 [@eiji_who](usecases/nb3-1075.md)
 </td><td id=case-1076>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46f6a6bc1.jpg width=276>\
+[<img src=assets/nb3/1076.jpg width=276>\
 Essayage virtuel][g]\
 [@chinagt1](c/1076.md)
 </td><td id=case-1077>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8b6ad0ae1.jpg width=276>\
+[<img src=assets/nb3/1077.jpg width=276>\
 Comparer Ideogram][g]\
 [@debugsenpai](usecases/nb3-1077.md)
 </td></tr><tr><td id=case-1082>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949dfc5e7d.jpg width=276>\
+[<img src=assets/nb3/1082.jpg width=276>\
 Matière du jouet][g]\
 [@doodlestein](c/1082.md)
 </td><td id=case-1086>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1815e7ff2e.jpg width=276>\
+[<img src=assets/nb3/1086.jpg width=276>\
 Mode fantastique][g]\
 [@punkhuri1](c/1086.md)
 </td><td id=case-1087>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29ba88cb0d.jpg width=276>\
+[<img src=assets/nb3/1087.jpg width=276>\
 Mode artistique][g]\
 [@punkhuri1](c/1087.md)
 </td></tr><tr><td id=case-1094>
@@ -10059,22 +10839,22 @@ Marche sur un mur][g]\
 [@nobtan_x25](usecases/nb3-956.md)
 </td><td id=case-957>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a997f7dc3.jpg width=276>\
+[<img src=assets/nb3/957.jpg width=276>\
 Portraits de rue][g]\
 [@harboriis](c/957.md)
 </td></tr><tr><td id=case-958>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4195d5ae05.jpg width=276>\
+[<img src=assets/nb3/958.jpg width=276>\
 Éclairage et PixAI][g]\
 [@Chillcy363725](usecases/nb3-958.md)
 </td><td id=case-959>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d294d0ce8.jpg width=276>\
+[<img src=assets/nb3/959.jpg width=276>\
 Texture des portraits][g]\
 [@yang3izc](usecases/nb3-959.md)
 </td><td id=case-960>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa99e54368.jpg width=276>\
+[<img src=assets/nb3/960.jpg width=276>\
 Retouche hivernale][g]\
 [@24recommend](c/960.md)
 </td></tr><tr><td id=case-961>
@@ -10089,17 +10869,17 @@ Optique et Midjourney][g]\
 [@deweytn](usecases/nb3-962.md)
 </td><td id=case-963>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5597da5f0b.jpg width=276>\
+[<img src=assets/nb3/963.jpg width=276>\
 Deux paires avec Muse][g]\
 [@BiancaEzeanodo](usecases/nb3-963.md)
 </td></tr><tr><td id=case-964>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2559538b.jpg width=276>\
+[<img src=assets/nb3/964.jpg width=276>\
 Comparaison de cartes][g]\
 [@PochikoAIWorks](usecases/nb3-964.md)
 </td><td id=case-965>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2230f3fbd.jpg width=276>\
+[<img src=assets/nb3/965.jpg width=276>\
 Portrait à l’opéra][g]\
 [@nansolooo](usecases/nb3-965.md)
 </td><td id=case-825>
@@ -10119,7 +10899,7 @@ Histoire et coordonnées][g]\
 [@linusscales](usecases/nb3-812.md)
 </td><td id=case-810>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b7a5fb0c2.jpg width=276>\
+[<img src=assets/nb3/810.jpg width=276>\
 Quatre dispositions][g]\
 [@MyPassion_M9T](c/810.md)
 </td></tr><tr><td id=case-805>
@@ -10129,22 +10909,22 @@ Quatre dispositions][g]\
 [@cryptoninjanime](usecases/nb3-805.md)
 </td><td id=case-800>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d61212f1f.jpg width=276>\
+[<img src=assets/nb3/800.jpg width=276>\
 Réinterpréter une supercar][g]\
 [@wartech_ari](c/800.md)
 </td><td id=case-797>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c298b2a739.jpg width=276>\
+[<img src=assets/nb3/797.jpg width=276>\
 Continuité des sourcils][g]\
 [@kimmonismus](usecases/nb3-797.md)
 </td></tr><tr><td id=case-792>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74a2a42663.jpg width=276>\
+[<img src=assets/nb3/792.jpg width=276>\
 Robes à sequins][g]\
 [@asheem01](c/792.md)
 </td><td id=case-788>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d64a25b9e.jpg width=276>\
+[<img src=assets/nb3/788.jpg width=276>\
 26 caractères chinois][g]\
 [@hanxuefei4848](usecases/nb3-788.md)
 </td><td id=case-781>
@@ -10169,12 +10949,12 @@ Trois calendriers][g]\
 [@itsurboyevan](usecases/nb3-735.md)
 </td></tr><tr><td id=case-734>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f4e1865bc.jpg width=276>\
+[<img src=assets/nb3/734.jpg width=276>\
 Zones intactes][g]\
 [@MayorKingAI](usecases/nb3-734.md)
 </td><td id=case-729>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cac7d52c40.jpg width=276>\
+[<img src=assets/nb3/729.jpg width=276>\
 Affiches de voyage][g]\
 [@Goodmanprotocol](c/729.md)
 </td><td id=case-721>
@@ -10184,7 +10964,7 @@ Affiches de voyage][g]\
 [@RealDavidIsrael](usecases/nb3-721.md)
 </td></tr><tr><td id=case-682>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5919efea47.jpg width=276>\
+[<img src=assets/nb3/682.jpg width=276>\
 Tester les détails d’un visage avec des changements d’éclairage difficiles][g]\
 [@Dlife2026](usecases/682.md)
 </td><td id=case-679>
@@ -10199,22 +10979,22 @@ Tester les détails d’un visage avec des changements d’éclairage difficiles
 [@HBCoop\_](usecases/678.md)
 </td></tr><tr><td id=case-654>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b387034c6d.jpg width=276>\
+[<img src=assets/nb3/654.jpg width=276>\
 Comparer la continuité du personnage entre les vignettes d’un storyboard][g]\
 [@keitaro_aigc](usecases/654.md)
 </td><td id=case-652>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8e842afc7.jpg width=276>\
+[<img src=assets/nb3/652.jpg width=276>\
 Comparer des cartes à collectionner de fans à partir d’un personnage][g]\
 [@PochikoAIWorks](usecases/652.md)
 </td><td id=case-633>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/492bf2d1ee.jpg width=276>\
+[<img src=assets/nb3/633.jpg width=276>\
 Tester 24 tâches d’image difficiles][g]\
 [@padawanjoy](usecases/633.md)
 </td></tr><tr><td id=case-613>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e547f2d292.jpg width=276>\
+[<img src=assets/nb3/613.jpg width=276>\
 Supprimer les reflets au prix des détails de la dentelle][g]\
 [@tankaru](usecases/613.md)
 </td><td id=case-612>
@@ -10224,7 +11004,7 @@ Supprimer les reflets au prix des détails de la dentelle][g]\
 [@JonMacBiz](usecases/612.md)
 </td><td id=case-611>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d42590d22.jpg width=276>\
+[<img src=assets/nb3/611.jpg width=276>\
 Comparer quatre modèles d’image avec la même instruction][g]\
 [@architectburak](usecases/611.md)
 </td></tr><tr><td id=case-610>
@@ -10239,17 +11019,17 @@ Comparer quatre modèles d’image avec la même instruction][g]\
 [@HitPawJapan](usecases/609.md)
 </td><td id=case-608>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0a24f5bc.jpg width=276>\
+[<img src=assets/nb3/608.jpg width=276>\
 Comparer les changements de couleur ciblés et la séparation des calques][g]\
 [@aiko_ai_ai](usecases/608.md)
 </td></tr><tr><td id=case-607>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4fc23ff95a.jpg width=276>\
+[<img src=assets/nb3/607.jpg width=276>\
 Tester des retouches ciblées en conservant le texte][g]\
 [@tetumemo](usecases/607.md)
 </td><td id=case-606>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43cd83bbb2.jpg width=276>\
+[<img src=assets/nb3/606.jpg width=276>\
 Comparer Nano Banana 3 et Pro en 2K][g]\
 [@kreavo_ai](usecases/606.md)
 </td><td id=case-605>
@@ -10269,7 +11049,7 @@ Comparer Nano Banana 3 et Pro en 2K][g]\
 [@PixelDojoAI](usecases/577.md)
 </td><td id=case-576>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f2b3513a4.jpg width=276>\
+[<img src=assets/nb3/576.jpg width=276>\
 Comparer la séparation des calques dans le cloud et en local][g]\
 [@kawasaki_aic](usecases/576.md)
 </td></tr><tr><td id=case-575>
@@ -10299,22 +11079,22 @@ Comparer trois modèles sur des tâches de design en chinois][g]\
 [@TimJayas](usecases/478.md)
 </td><td id=case-489>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a3d819cb1.jpg width=276>\
+[<img src=assets/nb3/489.jpg width=276>\
 Examiner le bruit et la texture de la peau en gros plan][g]\
 [@levelsio](usecases/489.md)
 </td></tr><tr><td id=case-490>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21a9c84101.jpg width=276>\
+[<img src=assets/nb3/490.jpg width=276>\
 Comparer deux modèles sur six exercices de pommes de terre][g]\
 [@argofowl](c/490.md)
 </td><td id=case-482>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0b9d2fd6f.jpg width=276>\
+[<img src=assets/nb3/482.jpg width=276>\
 Comparer deux portraits au restaurant avec la même consigne][g]\
 [@maxxmalist](usecases/482.md)
 </td><td id=case-483>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aec971a35.jpg width=276>\
+[<img src=assets/nb3/483.jpg width=276>\
 Comparer les détails des portraits et des aliments][g]\
 [@bidyut_io](usecases/483.md)
 </td></tr><tr><td id=case-458>
@@ -10329,7 +11109,7 @@ Comparer les résultats d’un prompt simple d’illustration de voyage][g]\
 [@gabugabu127](c/456.md)
 </td><td id=case-452>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e654768298.jpg width=276>\
+[<img src=assets/nb3/452.jpg width=276>\
 Comparer la suppression et le remplacement de texte sur des visuels e-commerce][g]\
 [@Peter05704721](usecases/452.md)
 </td></tr><tr><td id=case-447>
@@ -10339,7 +11119,7 @@ Comparer des portraits d’un vendeur au marché avec un téléphone pliable][g]
 [@Kom_ccc](c/447.md)
 </td><td id=case-445>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d21e248fb.jpg width=276>\
+[<img src=assets/nb3/445.jpg width=276>\
 Comparer deux images d’un marché de rue][g]\
 [@Wangsj111924](usecases/445.md)
 </td><td id=case-443>
@@ -10349,17 +11129,17 @@ Comparer Nano Banana Pro et Nano Banana 3][g]\
 [@AHSEUVOU15](usecases/443.md)
 </td></tr><tr><td id=case-440>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee9ffcfe40.jpg width=276>\
+[<img src=assets/nb3/440.jpg width=276>\
 Comparer Grok Imagine à un seul essai de Nano Banana 3][g]\
 [@brianisupercool](usecases/440.md)
 </td><td id=case-439>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e230003467.jpg width=276>\
+[<img src=assets/nb3/439.jpg width=276>\
 Comparer les compositions en contre-plongée de quatre modèles][g]\
 [@PICARIN3739](usecases/439.md)
 </td><td id=case-434>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1e92c15af.jpg width=276>\
+[<img src=assets/nb3/434.jpg width=276>\
 Comparer trois modèles avec le même prompt][g]\
 [@BeyondVector](usecases/434.md)
 </td></tr><tr><td id=case-432>
@@ -10384,12 +11164,12 @@ Comparer la fidélité aux références sur des couvertures d’articles][g]\
 [@masahirochaen](usecases/425.md)
 </td><td id=case-415>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc4a5eeaf8.jpg width=276>\
+[<img src=assets/nb3/415.jpg width=276>\
 Comparer des photos de mode en extérieur de trois modèles][g]\
 [@wheelchair_jap](usecases/415.md)
 </td><td id=case-413>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d41d799b21.jpg width=276>\
+[<img src=assets/nb3/413.jpg width=276>\
 Comparer les images cinématographiques de Midjourney 9 et Nano Banana][g]\
 [@trbdrk](usecases/413.md)
 </td></tr><tr><td id=case-409>
@@ -10409,12 +11189,12 @@ Tester une composition à vingt personnes et une sortie transparente][g]\
 [@tatsumoto2222](usecases/404.md)
 </td></tr><tr><td id=case-392>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3907d9ba40.jpg width=276>\
+[<img src=assets/nb3/392.jpg width=276>\
 Neuf tests de ressources de jeu et de retouche d’images][g]\
 [@qianshuixia2026](usecases/392.md)
 </td><td id=case-389>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/072b632dd7.jpg width=276>\
+[<img src=assets/nb3/389.jpg width=276>\
 Comparer les portraits pris sur le vif de Nano Banana et GPT][g]\
 [@AdventureGenAI](c/389.md)
 </td><td id=case-379>
@@ -10424,12 +11204,12 @@ Comparer un même prompt avec et sans style personnalisé][g]\
 [@ImageGardener](usecases/379.md)
 </td></tr><tr><td id=case-377>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd8d227bd.jpg width=276>\
+[<img src=assets/nb3/377.jpg width=276>\
 Choisir un modèle pour des tatouages en comparant un même prompt][g]\
 [@cesswhite\_](usecases/377.md)
 </td><td id=case-373>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0164cf8ed4.jpg width=276>\
+[<img src=assets/nb3/373.jpg width=276>\
 Comparer quatre icônes 3D de char en 2K][g]\
 [@ahmetmertugrul](usecases/373.md)
 </td><td id=case-372>
@@ -10444,7 +11224,7 @@ Comparer quatre interprétations d’une fille squelette][g]\
 [@hone_sns](c/368.md)
 </td><td id=case-357>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1389dcd1a2.jpg width=276>\
+[<img src=assets/nb3/357.jpg width=276>\
 Comparer la typographie et la retouche des remises sur des prospectus japonais][g]\
 [@\_Ta_tsu\_](usecases/357.md)
 </td><td id=case-355>
@@ -10454,12 +11234,12 @@ Comparer Midjourney V9 et Nano Banana 3][g]\
 [@ItsCuthulhu](usecases/355.md)
 </td></tr><tr><td id=case-346>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bc4158e70.jpg width=276>\
+[<img src=assets/nb3/346.jpg width=276>\
 Comparer la stabilité des couleurs après cinq retouches successives][g]\
 [@yukky_lucky_3](usecases/346.md)
 </td><td id=case-343>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d58a19978.jpg width=276>\
+[<img src=assets/nb3/343.jpg width=276>\
 Comparer les images générées pour des exemples de litiges][g]\
 [@pdavisjones](usecases/343.md)
 </td><td id=case-342>
@@ -10479,17 +11259,17 @@ Comparer le détourage des cheveux à un fond vert][g]\
 [@altryne](usecases/320.md)
 </td><td id=case-317>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a107302c50.jpg width=276>\
+[<img src=assets/nb3/317.jpg width=276>\
 Comparer des portraits du premier essai avec une même consigne][g]\
 [@After_Dark_AI](usecases/317.md)
 </td></tr><tr><td id=case-314>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/acbe4bc757.jpg width=276>\
+[<img src=assets/nb3/314.jpg width=276>\
 Comparer GPT Image, Nano Banana et Qwen][g]\
 [@Earth_1729](usecases/314.md)
 </td><td id=case-305>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b86d58528b.jpg width=276>\
+[<img src=assets/nb3/305.jpg width=276>\
 Comparer Nano Banana 3 et GPT avec la même consigne][g]\
 [@hijustsilvia](usecases/305.md)
 </td><td id=case-303>
@@ -10499,17 +11279,17 @@ Séparer des personnages superposés avec une seule consigne][g]\
 [@xhannimx](c/303.md)
 </td></tr><tr><td id=case-291>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dde2a2fc5.jpg width=276>\
+[<img src=assets/nb3/291.jpg width=276>\
 Comparer des lieux emblématiques de Rio avec ChatGPT et NB3][g]\
 [@kairogen_ai](usecases/291.md)
 </td><td id=case-289>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24d6c3349.jpg width=276>\
+[<img src=assets/nb3/289.jpg width=276>\
 Comparer les proportions d’image avec GPT 2.5][g]\
 [@guidolac](usecases/289.md)
 </td><td id=case-286>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6ea1c9365.jpg width=276>\
+[<img src=assets/nb3/286.jpg width=276>\
 Comparer des portraits en armure rétro éclairés au néon][g]\
 [@jeff_brito](c/286.md)
 </td></tr><tr><td id=case-285>
@@ -10534,47 +11314,47 @@ Comparer les résultats de Sunburst et de Nano Banana 3][g]\
 [@cryptowithORO](usecases/258.md)
 </td><td id=case-256>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713db993ef.jpg width=276>\
+[<img src=assets/nb3/256.jpg width=276>\
 Examiner 42 tests avec des curseurs de comparaison][g]\
 [@\_halshin](usecases/256.md)
 </td><td id=case-254>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d4e1971d7.jpg width=276>\
+[<img src=assets/nb3/254.jpg width=276>\
 Tester quatre modèles sur deux briefs photographiques][g]\
 [@kalamimi27](c/254.md)
 </td></tr><tr><td id=case-253>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74c9275171.jpg width=276>\
+[<img src=assets/nb3/253.jpg width=276>\
 Comparer des consignes identiques dans Gemini et ChatGPT][g]\
 [@redataoualdzn](usecases/253.md)
 </td><td id=case-249>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6bafd46ea0.jpg width=276>\
+[<img src=assets/nb3/249.jpg width=276>\
 Tester les poses des mains et les reflets avec deux modèles][g]\
 [@Solivagant7777](c/249.md)
 </td><td id=case-246>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff2532a614.jpg width=276>\
+[<img src=assets/nb3/246.jpg width=276>\
 Test de stéréogramme à mot caché][g]\
 [@UFO2002616](usecases/246.md)
 </td></tr><tr><td id=case-241>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bef27fd01.jpg width=276>\
+[<img src=assets/nb3/241.jpg width=276>\
 Rejouer des consignes connues avec Nano Banana 3][g]\
 [@alicehan_ai](usecases/241.md)
 </td><td id=case-239>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff044863f.jpg width=276>\
+[<img src=assets/nb3/239.jpg width=276>\
 Comparer deux versions d’une image McDonald’s][g]\
 [@ciaoalfi](c/239.md)
 </td><td id=case-238>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4479933c72.jpg width=276>\
+[<img src=assets/nb3/238.jpg width=276>\
 Comparer trois modes de génération d’images dans Krea][g]\
 [@WolfRiccardo](usecases/238.md)
 </td></tr><tr><td id=case-236>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/775498a8c0.jpg width=276>\
+[<img src=assets/nb3/236.jpg width=276>\
 Comparer Nano Banana 3, 2 et Pro][g]\
 [@heybrettbell](usecases/236.md)
 </td><td id=case-233>
@@ -10589,12 +11369,12 @@ Comparer sept modèles d’image avec une même consigne][g]\
 [@TheOatmilkFan](usecases/231.md)
 </td></tr><tr><td id=case-225>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68f72ffffb.jpg width=276>\
+[<img src=assets/nb3/225.jpg width=276>\
 Comparer trois générations de Nano Banana dans Flow][g]\
 [@sion41754400](usecases/225.md)
 </td><td id=case-219>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5a6eb495a.jpg width=276>\
+[<img src=assets/nb3/219.jpg width=276>\
 Comparer l’éclairage d’un portrait dans un café en hiver][g]\
 [@liyue_ai](c/219.md)
 </td><td id=case-213>
@@ -10609,7 +11389,7 @@ Comparer trois modèles pour créer des autocollants LINE][g]\
 [@CartonnageArt_Y](c/212.md)
 </td><td id=case-210>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8b392827b.jpg width=276>\
+[<img src=assets/nb3/210.jpg width=276>\
 Comparer les visuels produit de Nano Banana 3 et de GPT][g]\
 [@rrmdp](usecases/210.md)
 </td><td id=case-12>
@@ -10624,22 +11404,22 @@ Recréer une sortie d’école au tournant du siècle][g]\
 [@wanxubo](c/13.md)
 </td><td id=case-14>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fa0e9eff0.jpg width=276>\
+[<img src=assets/nb3/14.jpg width=276>\
 Comparer deux modèles sur neuf scénarios visuels][g]\
 [@ZondarkAI](c/14.md)
 </td><td id=case-15>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f18280d59d.jpg width=276>\
+[<img src=assets/nb3/15.jpg width=276>\
 Comparer des portraits au crépuscule au coût par image indiqué][g]\
 [@simonecanciello](c/15.md)
 </td></tr><tr><td id=case-16>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbb521d16d.jpg width=276>\
+[<img src=assets/nb3/16.jpg width=276>\
 Comparer des portraits en salle de jeu entre deux versions][g]\
 [@Just_sharon7](c/16.md)
 </td><td id=case-17>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94b197b0ff.jpg width=276>\
+[<img src=assets/nb3/17.jpg width=276>\
 Comparer le réalisme de quatre modèles sur des portraits de type UGC][g]\
 [@DavidRunsAds](c/17.md)
 </td><td id=case-18>
@@ -10649,17 +11429,17 @@ Examiner les détails d’une capture générée dans le style Minecraft][g]\
 [@Angaisb\_](c/18.md)
 </td></tr><tr><td id=case-19>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c76c03c6ea.jpg width=276>\
+[<img src=assets/nb3/19.jpg width=276>\
 Compter sept tasses de café turc et vérifier leur position][g]\
 [@ozansihay](c/19.md)
 </td><td id=case-20>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54b871ffc0.jpg width=276>\
+[<img src=assets/nb3/20.jpg width=276>\
 Comparer quatre modèles avec une même référence d’identité][g]\
 [@ozansihay](c/20.md)
 </td><td id=case-21>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9c33cc4a7.jpg width=276>\
+[<img src=assets/nb3/21.jpg width=276>\
 Vérifier les mains qui tiennent deux tasses et en remplissent une troisième][g]\
 [@ozansihay](c/21.md)
 </td></tr><tr><td id=case-22>
@@ -10669,52 +11449,52 @@ Comparer une scène d’horlogerie selon 21 critères][g]\
 [@Inmerson](c/22.md)
 </td><td id=case-26>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11588bf12d.jpg width=276>\
+[<img src=assets/nb3/26.jpg width=276>\
 Comparer des photos de vie quotidienne sur un banc de parc][g]\
 [@sulfursz](c/26.md)
 </td><td id=case-27>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35eac1288d.jpg width=276>\
+[<img src=assets/nb3/27.jpg width=276>\
 Comparer des vues macro d’une montre ajourée][g]\
 [@maxxmalist](c/27.md)
 </td></tr><tr><td id=case-28>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fdee4190a.jpg width=276>\
+[<img src=assets/nb3/28.jpg width=276>\
 Comparer des selfies de nuit sur la banquette arrière][g]\
 [@Octoberry](c/28.md)
 </td><td id=case-29>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea785ecbbb.jpg width=276>\
+[<img src=assets/nb3/29.jpg width=276>\
 Comparer un portrait de nuit au restaurant][g]\
 [@katedeyneka](c/29.md)
 </td><td id=case-32>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd331e4c1.jpg width=276>\
+[<img src=assets/nb3/32.jpg width=276>\
 Comparer les résultats d’un prompt de selfie en intérieur][g]\
 [@Bhavani_00007](c/32.md)
 </td></tr><tr><td id=case-33>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f101a8730c.jpg width=276>\
+[<img src=assets/nb3/33.jpg width=276>\
 Comparer une ville miniature dans une montre à gousset][g]\
 [@RezAIT00](c/33.md)
 </td><td id=case-34>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7887e9e7e8.jpg width=276>\
+[<img src=assets/nb3/34.jpg width=276>\
 Préserver l’identité d’un personnage dans un portrait des années 1970][g]\
 [@SahilPanhotra](c/34.md)
 </td><td id=case-137>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1a37388e.jpg width=276>\
+[<img src=assets/nb3/137.jpg width=276>\
 Vérifier le reflet d’un Rubik’s Cube][g]\
 [@AcerFur](usecases/137.md)
 </td></tr><tr><td id=case-138>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ead462a81.jpg width=276>\
+[<img src=assets/nb3/138.jpg width=276>\
 Résoudre le même labyrinthe avec deux modèles d’image][g]\
 [@ishuagra02](usecases/138.md)
 </td><td id=case-139>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3531ba605.jpg width=276>\
+[<img src=assets/nb3/139.jpg width=276>\
 Comparer les détails de portraits entre deux modèles d’image][g]\
 [@masahirochaen](usecases/139.md)
 </td><td id=case-141>
@@ -10724,7 +11504,7 @@ Comparer les détails de portraits entre deux modèles d’image][g]\
 [@relferreira](usecases/141.md)
 </td></tr><tr><td id=case-143>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7b4ad0ff.jpg width=276>\
+[<img src=assets/nb3/143.jpg width=276>\
 Tester la préservation du style avec une référence SDXL][g]\
 [@funifuni365](usecases/143.md)
 </td><td id=case-144>
@@ -10734,22 +11514,22 @@ Donner la même fiche de personnage et la même consigne à deux modèles][g]\
 [@dokken92047824](usecases/144.md)
 </td><td id=case-145>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9bc53ec1d.jpg width=276>\
+[<img src=assets/nb3/145.jpg width=276>\
 Comparer deux versions de Nano Banana et Grok][g]\
 [@rhedak1](usecases/145.md)
 </td></tr><tr><td id=case-146>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0ac181a2a.jpg width=276>\
+[<img src=assets/nb3/146.jpg width=276>\
 Comparer Nano Banana 2 Lite, 2.1 et 3 sur une illustration][g]\
 [@tsukiakari_girl](usecases/146.md)
 </td><td id=case-147>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d500d57b8.jpg width=276>\
+[<img src=assets/nb3/147.jpg width=276>\
 Comparer la fidélité au style de trois versions de Nano Banana][g]\
 [@barz076](usecases/147.md)
 </td><td id=case-148>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1299f1a5c0.jpg width=276>\
+[<img src=assets/nb3/148.jpg width=276>\
 Répéter un prompt fixe dans les première et troisième générations][g]\
 [@ObsceneSelene](usecases/148.md)
 </td></tr><tr><td id=case-150>
@@ -10759,7 +11539,7 @@ Comparer des modèles d’image sur cinq prompts difficiles][g]\
 [@leploutos](usecases/150.md)
 </td><td id=case-151>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7703de54d3.jpg width=276>\
+[<img src=assets/nb3/151.jpg width=276>\
 Comparer deux modèles d’image en 4K avec un raisonnement poussé][g]\
 [@notjazii](usecases/151.md)
 </td><td id=case-152>
@@ -10769,7 +11549,7 @@ Comparer deux modèles d’image en 4K avec un raisonnement poussé][g]\
 [@devdivygoyal](usecases/152.md)
 </td></tr><tr><td id=case-154>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/277ae15c02.jpg width=276>\
+[<img src=assets/nb3/154.jpg width=276>\
 Soumettre le même prompt à deux modèles d’image][g]\
 [@jasonugc](usecases/154.md)
 </td><td id=case-155>
@@ -10779,17 +11559,17 @@ Comparer le rendu photoréaliste et la retouche locale][g]\
 [@xiangning0](usecases/155.md)
 </td><td id=case-156>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7a8aee3e5.jpg width=276>\
+[<img src=assets/nb3/156.jpg width=276>\
 Comparer la texture perçue entre les versions][g]\
 [@VOID_SwimAIART](usecases/156.md)
 </td></tr><tr><td id=case-157>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/094f5eccda.jpg width=276>\
+[<img src=assets/nb3/157.jpg width=276>\
 Examiner deux images générées avec le même prompt][g]\
 [@sab8a](usecases/157.md)
 </td><td id=case-158>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19d07f6fcf.jpg width=276>\
+[<img src=assets/nb3/158.jpg width=276>\
 Comparer l’interprétation visuelle d’un même prompt][g]\
 [@gingerpreneur1](usecases/158.md)
 </td><td id=case-159>
@@ -10799,12 +11579,12 @@ Tester les légendes d’une cellule animale et le raisonnement spatial][g]\
 [@pigeon\_\_s](usecases/159.md)
 </td></tr><tr><td id=case-160>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0661287deb.jpg width=276>\
+[<img src=assets/nb3/160.jpg width=276>\
 Comparer le réalisme et la dominante de couleur][g]\
 [@Octoberry](usecases/160.md)
 </td><td id=case-161>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5b9964f3c.jpg width=276>\
+[<img src=assets/nb3/161.jpg width=276>\
 Examiner le photoréalisme en comparant deux modèles][g]\
 [@NovaXCode](usecases/161.md)
 </td><td id=case-162>
@@ -10814,32 +11594,32 @@ Examiner le photoréalisme en comparant deux modèles][g]\
 [@hakki_alkan](usecases/162.md)
 </td></tr><tr><td id=case-164>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d792d8e49.jpg width=276>\
+[<img src=assets/nb3/164.jpg width=276>\
 Comparer les préférences en matière de réalisme][g]\
 [@ash_twtz](usecases/164.md)
 </td><td id=case-165>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6f9124015.jpg width=276>\
+[<img src=assets/nb3/165.jpg width=276>\
 Placer le nouveau résultat à côté d’une image antérieure de 2.1][g]\
 [@daveeyyy\_](usecases/165.md)
 </td><td id=case-166>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1656f78907.jpg width=276>\
+[<img src=assets/nb3/166.jpg width=276>\
 Comparer les choix stylistiques avec un seul prompt][g]\
 [@LuminaBench](usecases/166.md)
 </td></tr><tr><td id=case-167>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d32116683.jpg width=276>\
+[<img src=assets/nb3/167.jpg width=276>\
 Comparer deux résultats en 4K selon les libellés de l’auteur][g]\
 [@Angaisb\_](usecases/167.md)
 </td><td id=case-168>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a2a86b915a.jpg width=276>\
+[<img src=assets/nb3/168.jpg width=276>\
 Examiner une image agrandie en 8K à côté de GPT Image Sunburst][g]\
 [@pankajkumar_dev](usecases/168.md)
 </td><td id=case-798>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c21c23b78a.jpg width=276>\
+[<img src=assets/nb3/798.jpg width=276>\
 Quatre styles Gemini][g]\
 [@sheriff377](usecases/nb3-798.md)
 </td></tr><tr><td id=case-648>
@@ -10849,7 +11629,7 @@ Quatre styles Gemini][g]\
 [@yvchengshanren](usecases/648.md)
 </td><td id=case-486>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58e730b10d.jpg width=276>\
+[<img src=assets/nb3/486.jpg width=276>\
 Tester plusieurs sujets en accès anticipé][g]\
 [@IamEmily2050](usecases/486.md)
 </td><td id=case-455>
@@ -10874,7 +11654,7 @@ Générer un potager de choux aux variations naturelles][g]\
 [@FuzzbucketAI](usecases/292.md)
 </td></tr><tr><td id=case-180>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f913d22e26.jpg width=276>\
+[<img src=assets/nb3/180.jpg width=276>\
 Retour critique sur une maquette web générée][g]\
 [@AdamHoltererer](usecases/180.md)
 </td><td id=case-132>
@@ -10884,12 +11664,12 @@ Générer des exemples dans trois styles][g]\
 [@orcdev](usecases/132.md)
 </td><td id=case-131>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11a341f99d.jpg width=276>\
+[<img src=assets/nb3/131.jpg width=276>\
 Examiner un exemple en 8K créé dans Magnific][g]\
 [@jerrod_lew](usecases/131.md)
 </td></tr><tr><td id=case-86>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99225f1f89.jpg width=276>\
+[<img src=assets/nb3/86.jpg width=276>\
 Tester le texte japonais, l’illustration et un style de référence][g]\
 [@studio_yebisu](usecases/86.md)
 </td><td id=case-85>
@@ -10928,9 +11708,9 @@ Générer un écran fictif d’analyse financière][g]\
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Cas avec prompts d’origine (425)</summary>
+<summary>✍️ Cas avec prompts d’origine (462)</summary>
 
-[2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
+[2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -11004,12 +11784,13 @@ Générer un écran fictif d’analyse financière][g]\
 
 **Explorez des méthodes de travail réelles et des prompts originaux de Nano Banana 3.**
 
-[Galerie Nano Banana 3](#nano-banana-3-gallery) (2091) · [Galerie de prompts Nano Banana 2](#nano-banana-2-gallery) (96)
+[Galerie Nano Banana 3](#nano-banana-3-gallery) (2247) · [Galerie de prompts Nano Banana 2](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 Nouveautés
 
+- **December 26, 2026:** La galerie Nano Banana 3 s’enrichit de 158 nouveaux cas, dont 37 avec leur prompt d’origine.
 - **December 25, 2026:** La galerie Nano Banana 3 s’enrichit de 100 nouveaux cas, dont 25 avec leur prompt d’origine.
 - **December 24, 2026:** La galerie Nano Banana 3 s’enrichit de 108 nouveaux cas, dont 22 avec leur prompt d’origine.
 - **December 23, 2026:** La galerie Nano Banana 3 s’enrichit de 158 nouveaux cas, dont 64 avec leur prompt d’origine.

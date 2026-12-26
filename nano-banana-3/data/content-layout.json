@@ -36505,26 +36505,6 @@
       "subcategory": "ecommerce"
     },
     {
-      "number": 1808,
-      "category": "design",
-      "slug": "nb3-1808",
-      "source": "https://github.com/mustafarec/Estetik-Poz",
-      "author": "https://github.com/mustafarec",
-      "handle": "mustafarec",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/174768c787.jpg",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-23/gh-mustafarec/image-1.jpg",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-23/gh-mustafarec/image-1.jpg",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-23/gh-mustafarec/image-2.png",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-23/gh-mustafarec/image-3.jpg"
-      ],
-      "type": "Demo",
-      "date": "2026-12-22",
-      "prompt_sha256": null,
-      "subcategory": "photography"
-    },
-    {
       "number": 1809,
       "category": "design",
       "slug": "nb3-1809",
@@ -40920,27 +40900,6 @@
       "subcategory": "game-scenes"
     },
     {
-      "number": 2031,
-      "category": "game-assets",
-      "slug": "nb3-2031",
-      "source": "https://github.com/groseljgal/you-again",
-      "author": "https://github.com/groseljgal",
-      "handle": "groseljgal",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/06c7bf29e9.jpg",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-25/gh-groseljgal/image-1.webp",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-25/gh-groseljgal/image-1.webp",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-25/gh-groseljgal/image-2.webp",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-25/gh-groseljgal/image-3.webp",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-25/gh-groseljgal/image-4.webp"
-      ],
-      "type": "Demo",
-      "date": "2026-12-24",
-      "prompt_sha256": null,
-      "subcategory": "game-scenes"
-    },
-    {
       "number": 2032,
       "category": "game-assets",
       "slug": "nb3-2032",
@@ -42495,6 +42454,3163 @@
       "type": "Demo",
       "date": "2026-12-24",
       "prompt_sha256": "db3a049648e24d058bd3bd3eec8ca57bcaba3019aa505176758d18848bc7c018"
+    },
+    {
+      "number": 2111,
+      "category": "live2d",
+      "slug": "nb3-2111",
+      "source": "https://x.com/hAru_mAki_ch/status/2136424331454582817",
+      "author": "https://x.com/hAru_mAki_ch",
+      "handle": "hAru_mAki_ch",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136424331454582817/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136424331454582817/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136424331454582817/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "fec91fc5ea396064bff68dac9a4c8380a83dc87564e1c48c85e66c2d825a4d9c"
+    },
+    {
+      "number": 2112,
+      "category": "live2d",
+      "slug": "nb3-2112",
+      "source": "https://x.com/yskim_3271/status/2136314177094619410",
+      "author": "https://x.com/yskim_3271",
+      "handle": "yskim_3271",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314177094619410/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314177094619410/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314177094619410/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2113,
+      "category": "live2d",
+      "slug": "nb3-2113",
+      "source": "https://x.com/yskim_3271/status/2136643059677106556",
+      "author": "https://x.com/yskim_3271",
+      "handle": "yskim_3271",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136643059677106556/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136643059677106556/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136643059677106556/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2114,
+      "category": "live2d",
+      "slug": "nb3-2114",
+      "source": "https://x.com/gemini_ut_lab/status/2136272499176607992",
+      "author": "https://x.com/gemini_ut_lab",
+      "handle": "gemini_ut_lab",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136272499176607992/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136272499176607992/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136272499176607992/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "0f06bd9c035381274e4fe57ef4a6d132ac55ef7e55b11c80038d7bb5f68ba032"
+    },
+    {
+      "number": 2115,
+      "category": "live2d",
+      "slug": "nb3-2115",
+      "source": "https://x.com/CatRick_A/status/2136441538842640627",
+      "author": "https://x.com/CatRick_A",
+      "handle": "CatRick_A",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63052b144.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136441538842640627/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136441538842640627/image-1.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2116,
+      "category": "live2d",
+      "slug": "nb3-2116",
+      "source": "https://x.com/saruda_ken/status/2136432337135210835",
+      "author": "https://x.com/saruda_ken",
+      "handle": "saruda_ken",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e543e5380.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136432337135210835/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136432337135210835/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2117,
+      "category": "web",
+      "slug": "nb3-2117",
+      "source": "https://x.com/fng958075918031/status/2136501518132253155",
+      "author": "https://x.com/fng958075918031",
+      "handle": "fng958075918031",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0908bd8645.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136501518132253155/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136501518132253155/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136501518132253155/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2118,
+      "category": "web",
+      "slug": "nb3-2118",
+      "source": "https://github.com/cadmusthefounder/xmas-cozy",
+      "author": "https://github.com/cadmusthefounder",
+      "handle": "cadmusthefounder",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd188f7a5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-cadmusthefounder/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-cadmusthefounder/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-cadmusthefounder/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-cadmusthefounder/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-cadmusthefounder/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2119,
+      "category": "web",
+      "slug": "nb3-2119",
+      "source": "https://github.com/dominonotesexpert/pixel-sandstorm-mech-hangar",
+      "author": "https://github.com/dominonotesexpert",
+      "handle": "dominonotesexpert",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a81bd26e3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-dominonotesexpert_pixel-sandstorm-mech-hangar/image-6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2120,
+      "category": "web",
+      "slug": "nb3-2120",
+      "source": "https://github.com/SlizerTheChosen/jingleglobe",
+      "author": "https://github.com/SlizerTheChosen",
+      "handle": "SlizerTheChosen",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a57917c83.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SlizerTheChosen/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SlizerTheChosen/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SlizerTheChosen/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SlizerTheChosen/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SlizerTheChosen/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2121,
+      "category": "web",
+      "slug": "nb3-2121",
+      "source": "https://github.com/denysovski/Aurora",
+      "author": "https://github.com/denysovski",
+      "handle": "denysovski",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/976090771a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-denysovski/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-denysovski/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-denysovski/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-denysovski/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-denysovski/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2122,
+      "category": "web",
+      "slug": "nb3-2122",
+      "source": "https://github.com/Rozendecade/antigravity-citypop-gemini-theme",
+      "author": "https://github.com/Rozendecade",
+      "handle": "Rozendecade",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b00efc513.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Rozendecade/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Rozendecade/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Rozendecade/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Rozendecade/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2123,
+      "category": "game-assets",
+      "slug": "nb3-2123",
+      "source": "https://x.com/realBreezyBee/status/2136610222890516894",
+      "author": "https://x.com/realBreezyBee",
+      "handle": "realBreezyBee",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/341bc28bbc.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136610222890516894/image-6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2124,
+      "category": "game-assets",
+      "slug": "nb3-2124",
+      "source": "https://x.com/KingofKnockout_/status/2136585751529947440",
+      "author": "https://x.com/KingofKnockout_",
+      "handle": "KingofKnockout_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d2719133.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136585751529947440/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136585751529947440/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2125,
+      "category": "game-assets",
+      "slug": "nb3-2125",
+      "source": "https://github.com/Ndqitisme/MyCursorPet",
+      "author": "https://github.com/Ndqitisme",
+      "handle": "Ndqitisme",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16dd73b8bc.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Ndqitisme/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Ndqitisme/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Ndqitisme/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Ndqitisme/image-3.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2126,
+      "category": "game-assets",
+      "slug": "nb3-2126",
+      "source": "https://github.com/zbryant2011/slider-game",
+      "author": "https://github.com/zbryant2011",
+      "handle": "zbryant2011",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ac4a9d970.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zbryant2011/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zbryant2011/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zbryant2011/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zbryant2011/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zbryant2011/image-4.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2127,
+      "category": "game-assets",
+      "slug": "nb3-2127",
+      "source": "https://x.com/Cayden970207/status/2136284015082749979",
+      "author": "https://x.com/Cayden970207",
+      "handle": "Cayden970207",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4497b80c2f.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136284015082749979/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136284015082749979/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136284015082749979/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2128,
+      "category": "game-assets",
+      "slug": "nb3-2128",
+      "source": "https://x.com/Cayden970207/status/2136624960001159479",
+      "author": "https://x.com/Cayden970207",
+      "handle": "Cayden970207",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d89f7ca28c.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136624960001159479/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136624960001159479/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136624960001159479/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2129,
+      "category": "game-assets",
+      "slug": "nb3-2129",
+      "source": "https://github.com/loicdelaunay/TaperTou",
+      "author": "https://github.com/loicdelaunay",
+      "handle": "loicdelaunay",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/732bf1f6e3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-loicdelaunay/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-loicdelaunay/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-loicdelaunay/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-loicdelaunay/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-loicdelaunay/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2130,
+      "category": "game-assets",
+      "slug": "nb3-2130",
+      "source": "https://github.com/samrahimi/cheeky-cabinet",
+      "author": "https://github.com/samrahimi",
+      "handle": "samrahimi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09257c10d1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-samrahimi/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-samrahimi/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-samrahimi/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-samrahimi/image-3.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2131,
+      "category": "game-assets",
+      "slug": "nb3-2131",
+      "source": "https://github.com/CzidorImre/Multi_Flight",
+      "author": "https://github.com/CzidorImre",
+      "handle": "CzidorImre",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34750bbaef.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-4.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-CzidorImre/image-5.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2132,
+      "category": "game-assets",
+      "slug": "nb3-2132",
+      "source": "https://github.com/AJMZBXS/stellaris-hd-ui-fix",
+      "author": "https://github.com/AJMZBXS",
+      "handle": "AJMZBXS",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12286a82b9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-AJMZBXS/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-AJMZBXS/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-AJMZBXS/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-AJMZBXS/image-3.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2133,
+      "category": "game-assets",
+      "slug": "nb3-2133",
+      "source": "https://github.com/ZAIBITECH12/pick-your-ll",
+      "author": "https://github.com/ZAIBITECH12",
+      "handle": "ZAIBITECH12",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35c638209f.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ZAIBITECH12/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ZAIBITECH12/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ZAIBITECH12/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ZAIBITECH12/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ZAIBITECH12/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2134,
+      "category": "game-assets",
+      "slug": "nb3-2134",
+      "source": "https://github.com/yoonzzi-hi/defense-academy",
+      "author": "https://github.com/yoonzzi-hi",
+      "handle": "yoonzzi-hi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3b832ba03.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-yoonzzi-hi/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-yoonzzi-hi/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-yoonzzi-hi/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-yoonzzi-hi/image-3.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2135,
+      "category": "game-assets",
+      "slug": "nb3-2135",
+      "source": "https://github.com/fareza777/crust-and-crumb-artisan-bakery-3d",
+      "author": "https://github.com/fareza777",
+      "handle": "fareza777",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dba8ab572.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_crust-and-crumb-artisan-bakery-3d/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_crust-and-crumb-artisan-bakery-3d/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_crust-and-crumb-artisan-bakery-3d/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_crust-and-crumb-artisan-bakery-3d/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_crust-and-crumb-artisan-bakery-3d/image-4.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2136,
+      "category": "game-assets",
+      "slug": "nb3-2136",
+      "source": "https://github.com/fareza777/dune-caravan-sandship-convoy",
+      "author": "https://github.com/fareza777",
+      "handle": "fareza777",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11d7caee8a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_dune-caravan-sandship-convoy/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_dune-caravan-sandship-convoy/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_dune-caravan-sandship-convoy/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-fareza777_dune-caravan-sandship-convoy/image-3.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2137,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2137",
+      "source": "https://x.com/ailker/status/2136600480377721158",
+      "author": "https://x.com/ailker",
+      "handle": "ailker",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4474450328.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136600480377721158/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136600480377721158/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136600480377721158/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2138,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2138",
+      "source": "https://github.com/ctacquet/forge",
+      "author": "https://github.com/ctacquet",
+      "handle": "ctacquet",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-ctacquet/image-6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "70e2f3a498f149fbadd2e1d6b1479cd21b6378e9973760e40332ecebcddaa303"
+    },
+    {
+      "number": 2139,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2139",
+      "source": "https://github.com/jjcm/petalwake2",
+      "author": "https://github.com/jjcm",
+      "handle": "jjcm",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c6b15b5e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-jjcm/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-jjcm/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-jjcm/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-jjcm/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-jjcm/image-4.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2140,
+      "category": "design",
+      "slug": "nb3-2140",
+      "source": "https://github.com/RimunAce/discord.blood",
+      "author": "https://github.com/RimunAce",
+      "handle": "RimunAce",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7669e30f5a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-RimunAce/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-RimunAce/image-1.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "branding"
+    },
+    {
+      "number": 2141,
+      "category": "design",
+      "slug": "nb3-2141",
+      "source": "https://github.com/SmartPlugins/roomcove",
+      "author": "https://github.com/SmartPlugins",
+      "handle": "SmartPlugins",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e552dc728.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SmartPlugins/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SmartPlugins/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SmartPlugins/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SmartPlugins/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-SmartPlugins/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "architecture"
+    },
+    {
+      "number": 2142,
+      "category": "design",
+      "slug": "nb3-2142",
+      "source": "https://github.com/Yueooliang/narrative-workbench",
+      "author": "https://github.com/Yueooliang",
+      "handle": "Yueooliang",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/de936b0a5b.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Yueooliang/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Yueooliang/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Yueooliang/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Yueooliang/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-Yueooliang/image-4.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "data-viz"
+    },
+    {
+      "number": 2143,
+      "category": "design",
+      "slug": "nb3-2143",
+      "source": "https://github.com/htoo-eain-lwin/mythai",
+      "author": "https://github.com/htoo-eain-lwin",
+      "handle": "htoo-eain-lwin",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cedf5b23.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-htoo-eain-lwin/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-htoo-eain-lwin/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-htoo-eain-lwin/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-htoo-eain-lwin/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-htoo-eain-lwin/image-4.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "data-viz"
+    },
+    {
+      "number": 2144,
+      "category": "design",
+      "slug": "nb3-2144",
+      "source": "https://github.com/kingspledu/christmas-carol-reader",
+      "author": "https://github.com/kingspledu",
+      "handle": "kingspledu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a9a4e5346.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-kingspledu/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-kingspledu/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-kingspledu/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-kingspledu/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-kingspledu/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2145,
+      "category": "design",
+      "slug": "nb3-2145",
+      "source": "https://github.com/nzagros/hamster-haymaker",
+      "author": "https://github.com/nzagros",
+      "handle": "nzagros",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdc51444dc.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-nzagros/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-nzagros/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-nzagros/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-nzagros/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-nzagros/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "posters"
+    },
+    {
+      "number": 2146,
+      "category": "design",
+      "slug": "nb3-2146",
+      "source": "https://github.com/tabot1971-ux/svadebnyj-fotograf",
+      "author": "https://github.com/tabot1971-ux",
+      "handle": "tabot1971-ux",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f05e66a45.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-tabot1971-ux/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-tabot1971-ux/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-tabot1971-ux/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-tabot1971-ux/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "photography"
+    },
+    {
+      "number": 2147,
+      "category": "comparisons",
+      "slug": "nb3-2147",
+      "source": "https://github.com/weichenyangg/dsh-image-checkpoint",
+      "author": "https://github.com/weichenyangg",
+      "handle": "weichenyangg",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/477942bf72.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-3.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-4.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-5.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-weichenyangg/image-6.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2148,
+      "category": "design",
+      "slug": "nb3-2148",
+      "source": "https://github.com/deenukhan/deenu-paper-animation",
+      "author": "https://github.com/deenukhan",
+      "handle": "deenukhan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3c210e2d3.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-deenukhan_deenu-paper-animation/image-1.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-deenukhan_deenu-paper-animation/image-1.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-deenukhan_deenu-paper-animation/image-2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-deenukhan_deenu-paper-animation/image-3.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2149,
+      "category": "design",
+      "slug": "nb3-2149",
+      "source": "https://github.com/zlg525614-dot/cat-bakery-20261225",
+      "author": "https://github.com/zlg525614-dot",
+      "handle": "zlg525614-dot",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d2ae8fc4.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_cat-bakery-20261225/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_cat-bakery-20261225/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2150,
+      "category": "design",
+      "slug": "nb3-2150",
+      "source": "https://github.com/zlg525614-dot/dog-sofa-20261225",
+      "author": "https://github.com/zlg525614-dot",
+      "handle": "zlg525614-dot",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5948bb6fed.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_dog-sofa-20261225/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_dog-sofa-20261225/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2151,
+      "category": "design",
+      "slug": "nb3-2151",
+      "source": "https://github.com/zlg525614-dot/grandpa-nap-20261225",
+      "author": "https://github.com/zlg525614-dot",
+      "handle": "zlg525614-dot",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f1bf57a5a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_grandpa-nap-20261225/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_grandpa-nap-20261225/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2152,
+      "category": "design",
+      "slug": "nb3-2152",
+      "source": "https://github.com/zlg525614-dot/proud-cat-20261225",
+      "author": "https://github.com/zlg525614-dot",
+      "handle": "zlg525614-dot",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bac9b94bb5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_proud-cat-20261225/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/gh-zlg525614-dot_proud-cat-20261225/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2153,
+      "category": "live2d",
+      "slug": "nb3-2153",
+      "source": "https://x.com/makeryinc/status/2136397987886837880",
+      "author": "https://x.com/makeryinc",
+      "handle": "makeryinc",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48040b5e71.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136397987886837880/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136397987886837880/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136397987886837880/video-1.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136397987886837880/poster-2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136397987886837880/video-2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2154,
+      "category": "design",
+      "slug": "nb3-2154",
+      "source": "https://x.com/resumerefiner/status/2136634401047908785",
+      "author": "https://x.com/resumerefiner",
+      "handle": "resumerefiner",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63f2a9352a.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136634401047908785/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136634401047908785/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136634401047908785/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2155,
+      "category": "design",
+      "slug": "nb3-2155",
+      "source": "https://x.com/resumerefiner/status/2136617850471133666",
+      "author": "https://x.com/resumerefiner",
+      "handle": "resumerefiner",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6954a65ce8.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136617850471133666/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136617850471133666/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136617850471133666/video-1-cfr.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2156,
+      "category": "design",
+      "slug": "nb3-2156",
+      "source": "https://x.com/NateBautista/status/2136519312177606699",
+      "author": "https://x.com/NateBautista",
+      "handle": "NateBautista",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76471b3c01.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136519312177606699/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136519312177606699/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136519312177606699/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2157,
+      "category": "comparisons",
+      "slug": "nb3-2157",
+      "source": "https://x.com/ElevenCreative/status/2136541282537505001",
+      "author": "https://x.com/ElevenCreative",
+      "handle": "ElevenCreative",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ac7fa00b5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-5.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-7.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-8.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-9.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-10.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-11.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136541282537505001/image-12.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "8a6bdb9c57e184b74ee184857cce415ef23de782be7a018a761f7e2b761f65c8"
+    },
+    {
+      "number": 2158,
+      "category": "comparisons",
+      "slug": "nb3-2158",
+      "source": "https://x.com/jiraiyaai/status/2136591029616726175",
+      "author": "https://x.com/jiraiyaai",
+      "handle": "jiraiyaai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b504b6d36d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136591029616726175/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136591029616726175/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136591029616726175/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "f36523857636fec7eea528374d042041923f5f96d1f30949e0ebaff35a7dcebe"
+    },
+    {
+      "number": 2159,
+      "category": "comparisons",
+      "slug": "nb3-2159",
+      "source": "https://x.com/punkhuri1/status/2136524230749806813",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24f96b48c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136524230749806813/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136524230749806813/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136524230749806813/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136524230749806813/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136524230749806813/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "2336624cf42cbcd184f037dd8fd617632b8343167e31afbcb8470b0b8a8e72dd"
+    },
+    {
+      "number": 2160,
+      "category": "comparisons",
+      "slug": "nb3-2160",
+      "source": "https://x.com/punkhuri1/status/2136520199071465916",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d611c22c2.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136520199071465916/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136520199071465916/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136520199071465916/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136520199071465916/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136520199071465916/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "f0c8ea89b21d97599140428109f5639aa430dd0e402f158d7ad5966b164dd1ed"
+    },
+    {
+      "number": 2161,
+      "category": "design",
+      "slug": "nb3-2161",
+      "source": "https://x.com/gigafelon/status/2136518150237937816",
+      "author": "https://x.com/gigafelon",
+      "handle": "gigafelon",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2278e775ee.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136518150237937816/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136518150237937816/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2162,
+      "category": "capabilities",
+      "slug": "nb3-2162",
+      "source": "https://x.com/Watari_toppa/status/2136672948966821948",
+      "author": "https://x.com/Watari_toppa",
+      "handle": "Watari_toppa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a52adc85a5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136672948966821948/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136672948966821948/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136672948966821948/image-2.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2163,
+      "category": "design",
+      "slug": "nb3-2163",
+      "source": "https://x.com/Sleeping_devs/status/2136517364850028975",
+      "author": "https://x.com/Sleeping_devs",
+      "handle": "Sleeping_devs",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c78d0577.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136517364850028975/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136517364850028975/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136517364850028975/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2164,
+      "category": "comparisons",
+      "slug": "nb3-2164",
+      "source": "https://x.com/0xHeishu/status/2136514091686703204",
+      "author": "https://x.com/0xHeishu",
+      "handle": "0xHeishu",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6d6d1b51.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136514091686703204/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136514091686703204/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2165,
+      "category": "design",
+      "slug": "nb3-2165",
+      "source": "https://x.com/Hoagie78Ai/status/2136300670932414569",
+      "author": "https://x.com/Hoagie78Ai",
+      "handle": "Hoagie78Ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fecce752f.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136300670932414569/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136300670932414569/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136300670932414569/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2166,
+      "category": "design",
+      "slug": "nb3-2166",
+      "source": "https://x.com/lopez_gillopez/status/2136642704708653293",
+      "author": "https://x.com/lopez_gillopez",
+      "handle": "lopez_gillopez",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5921798fb1.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642704708653293/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642704708653293/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642704708653293/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2167,
+      "category": "design",
+      "slug": "nb3-2167",
+      "source": "https://x.com/eigaichiro/status/2136583012301033839",
+      "author": "https://x.com/eigaichiro",
+      "handle": "eigaichiro",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c605a1a479.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136583012301033839/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136583012301033839/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2168,
+      "category": "design",
+      "slug": "nb3-2168",
+      "source": "https://x.com/HaraKazuo/status/2136526736959615261",
+      "author": "https://x.com/HaraKazuo",
+      "handle": "HaraKazuo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5dfba9787.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136526736959615261/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136526736959615261/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "posters"
+    },
+    {
+      "number": 2169,
+      "category": "design",
+      "slug": "nb3-2169",
+      "source": "https://x.com/asuka__create/status/2136407941867770071",
+      "author": "https://x.com/asuka__create",
+      "handle": "asuka__create",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d90a6250.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136407941867770071/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136407941867770071/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136407941867770071/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2170,
+      "category": "capabilities",
+      "slug": "nb3-2170",
+      "source": "https://x.com/ever_cloudy/status/2136485653718139195",
+      "author": "https://x.com/ever_cloudy",
+      "handle": "ever_cloudy",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01b536aa4e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136485653718139195/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136485653718139195/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136485653718139195/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2171,
+      "category": "capabilities",
+      "slug": "nb3-2171",
+      "source": "https://x.com/YuLin807/status/2136647506952138819",
+      "author": "https://x.com/YuLin807",
+      "handle": "YuLin807",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6736354e92.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136647506952138819/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136647506952138819/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136647506952138819/video-1.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136647506952138819/poster-2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136647506952138819/video-2.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2172,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2172",
+      "source": "https://x.com/fxmqs/status/2136448280594923880",
+      "author": "https://x.com/fxmqs",
+      "handle": "fxmqs",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65b908cf.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136448280594923880/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136448280594923880/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136448280594923880/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2173,
+      "category": "capabilities",
+      "slug": "nb3-2173",
+      "source": "https://x.com/iamsoulAI/status/2136495255889531149",
+      "author": "https://x.com/iamsoulAI",
+      "handle": "iamsoulAI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72cc28b519.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136495255889531149/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136495255889531149/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "e94527dcaed5bfc9ab827518d463023d32e57f2b113267a52cf824e0bfea3480",
+      "subcategory": "editing"
+    },
+    {
+      "number": 2174,
+      "category": "design",
+      "slug": "nb3-2174",
+      "source": "https://x.com/theanurag219/status/2136642414974808096",
+      "author": "https://x.com/theanurag219",
+      "handle": "theanurag219",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bb8f02270.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642414974808096/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642414974808096/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136642414974808096/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2175,
+      "category": "comparisons",
+      "slug": "nb3-2175",
+      "source": "https://x.com/claire44/status/2136621162947813407",
+      "author": "https://x.com/claire44",
+      "handle": "claire44",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0629a127cd.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136621162947813407/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136621162947813407/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136621162947813407/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136621162947813407/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "255a5179cd21d5aa7f98df9dd462fd37a6dc1eab41aa634bc3acbdd86fdee112"
+    },
+    {
+      "number": 2176,
+      "category": "design",
+      "slug": "nb3-2176",
+      "source": "https://x.com/pictsbyai/status/2136375896944570700",
+      "author": "https://x.com/pictsbyai",
+      "handle": "pictsbyai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6c78e8c5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136375896944570700/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136375896944570700/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "5af85898e6c136246d230206b6442b85b7e568da1a2b7c19c953f3aa7d63a632",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2177,
+      "category": "design",
+      "slug": "nb3-2177",
+      "source": "https://x.com/Colorinmyspirit/status/2136370819320209895",
+      "author": "https://x.com/Colorinmyspirit",
+      "handle": "Colorinmyspirit",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd36d73c7d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136370819320209895/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136370819320209895/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "1d8323e929cdfe864f9603986ad23324f80c04d59d5b281d67030ada3ec3f4a3",
+      "subcategory": "posters"
+    },
+    {
+      "number": 2178,
+      "category": "design",
+      "slug": "nb3-2178",
+      "source": "https://x.com/createwithabs/status/2136448753955401929",
+      "author": "https://x.com/createwithabs",
+      "handle": "createwithabs",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136448753955401929/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136448753955401929/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "a26362c617ae00fe8a39bdd4cbc4b9829a46cd2f9758b764080ea57f4e4182ad",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2179,
+      "category": "comparisons",
+      "slug": "nb3-2179",
+      "source": "https://x.com/AlloyPress/status/2136440473573323059",
+      "author": "https://x.com/AlloyPress",
+      "handle": "AlloyPress",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4219250ff8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136440473573323059/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136440473573323059/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2180,
+      "category": "comparisons",
+      "slug": "nb3-2180",
+      "source": "https://x.com/AnonymaticaSRL/status/2136507157956931995",
+      "author": "https://x.com/AnonymaticaSRL",
+      "handle": "AnonymaticaSRL",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ace4b747d8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136507157956931995/image-5.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2181,
+      "category": "design",
+      "slug": "nb3-2181",
+      "source": "https://x.com/iamrealsnow/status/2136505225959837872",
+      "author": "https://x.com/iamrealsnow",
+      "handle": "iamrealsnow",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcbec1e421.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136505225959837872/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136505225959837872/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "14611d98e367fd853d3075528050894f75c89aed06804b0a66de218c71ca453b",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2182,
+      "category": "design",
+      "slug": "nb3-2182",
+      "source": "https://x.com/Gdgtify/status/2136492176200921126",
+      "author": "https://x.com/Gdgtify",
+      "handle": "Gdgtify",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136492176200921126/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136492176200921126/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "e44291d139fc6f4db8b2b5c7661d93ba53be2ba40ab94ecf4c4c38f3396c04bb",
+      "subcategory": "branding"
+    },
+    {
+      "number": 2183,
+      "category": "design",
+      "slug": "nb3-2183",
+      "source": "https://x.com/iamsoulAI/status/2136360262861266960",
+      "author": "https://x.com/iamsoulAI",
+      "handle": "iamsoulAI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/133a8b2f08.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136360262861266960/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136360262861266960/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "4da72f84dbb3d3b10cc072654a959d84b084253fe42c8d9966878f9890028e7d",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2184,
+      "category": "design",
+      "slug": "nb3-2184",
+      "source": "https://x.com/Don_YE_/status/2136357404782526480",
+      "author": "https://x.com/Don_YE_",
+      "handle": "Don_YE_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/031a71fe9d.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136357404782526480/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136357404782526480/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136357404782526480/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2185,
+      "category": "design",
+      "slug": "nb3-2185",
+      "source": "https://x.com/jey_jey_Japa/status/2136469621611839900",
+      "author": "https://x.com/jey_jey_Japa",
+      "handle": "jey_jey_Japa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eea8f4a37d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136469621611839900/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136469621611839900/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136469621611839900/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136469621611839900/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136469621611839900/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "a1d9ef7b2320f5b0d94d25f98cf68dc5418ee7aac6e02edd7d8833ef7653cc20",
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2186,
+      "category": "design",
+      "slug": "nb3-2186",
+      "source": "https://x.com/nansolooo/status/2136460976845156405",
+      "author": "https://x.com/nansolooo",
+      "handle": "nansolooo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/365dc05023.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136460976845156405/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136460976845156405/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136460976845156405/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136460976845156405/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136460976845156405/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "7b6e59bec7a20511d43fc450c9f5ecb156e57efefcae9db3e5b4e708fe928300",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2187,
+      "category": "comparisons",
+      "slug": "nb3-2187",
+      "source": "https://x.com/punkhuri1/status/2136489638906982628",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8856af2ba.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136489638906982628/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136489638906982628/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136489638906982628/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136489638906982628/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "44ff57ed1b933cf3300f547d67499384d789ac08470fb7fa08e04c456b285802"
+    },
+    {
+      "number": 2188,
+      "category": "comparisons",
+      "slug": "nb3-2188",
+      "source": "https://x.com/punkhuri1/status/2136428757699191158",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8d31a4842.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136428757699191158/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136428757699191158/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136428757699191158/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136428757699191158/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "fc47a047ecf42af50b46582cf984f1bcadf3969b89e1619fdf9dcf65acc0bbdb"
+    },
+    {
+      "number": 2189,
+      "category": "comparisons",
+      "slug": "nb3-2189",
+      "source": "https://x.com/punkhuri1/status/2136412692357472651",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58c3fb7cd0.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136412692357472651/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136412692357472651/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136412692357472651/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136412692357472651/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "355c12d0a62383b7e5ea968811c568ce2e57bd2807f567686321cf43cba42e81"
+    },
+    {
+      "number": 2190,
+      "category": "comparisons",
+      "slug": "nb3-2190",
+      "source": "https://x.com/punkhuri1/status/2136436545502535897",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10eaf1fb7.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136436545502535897/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136436545502535897/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136436545502535897/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136436545502535897/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136436545502535897/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "e62d33e4ef8c4317c0e3d2d743b403c6718ec951d3faa64a64f6a6f6b959cfbe"
+    },
+    {
+      "number": 2191,
+      "category": "comparisons",
+      "slug": "nb3-2191",
+      "source": "https://x.com/punkhuri1/status/2136358203604517312",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1648cb46b9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136358203604517312/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136358203604517312/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136358203604517312/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136358203604517312/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136358203604517312/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "4230ef29e7cd0877ebcb3242e0152b07fa769b73fb618b82f6e6b849f47ae209"
+    },
+    {
+      "number": 2192,
+      "category": "comparisons",
+      "slug": "nb3-2192",
+      "source": "https://x.com/punkhuri1/status/2136343515928093081",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5be7370e5c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136343515928093081/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136343515928093081/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136343515928093081/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136343515928093081/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136343515928093081/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "460467dcd3df352418ee6f6f480440558c59b445a0350e129c5efa78c183a140"
+    },
+    {
+      "number": 2193,
+      "category": "comparisons",
+      "slug": "nb3-2193",
+      "source": "https://x.com/punkhuri1/status/2136419349439406175",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bc85c6aa9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136419349439406175/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136419349439406175/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136419349439406175/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136419349439406175/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "41a946dac59be01ad9372ca5cd580f08507ae87fe070df356f1a23370a435ce6"
+    },
+    {
+      "number": 2194,
+      "category": "capabilities",
+      "slug": "nb3-2194",
+      "source": "https://x.com/sairahul1/status/2136348094409371970",
+      "author": "https://x.com/sairahul1",
+      "handle": "sairahul1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136348094409371970/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136348094409371970/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136348094409371970/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "layers"
+    },
+    {
+      "number": 2195,
+      "category": "capabilities",
+      "slug": "nb3-2195",
+      "source": "https://x.com/xiping_ai/status/2136421394342695124",
+      "author": "https://x.com/xiping_ai",
+      "handle": "xiping_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa3c560c34.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136421394342695124/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136421394342695124/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136421394342695124/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136421394342695124/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136421394342695124/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "3b8ae73c0087806b2808dd910f0bf62973f9a6d9cd7032e89b7d87c7adc0bf30",
+      "subcategory": "editing"
+    },
+    {
+      "number": 2196,
+      "category": "design",
+      "slug": "nb3-2196",
+      "source": "https://x.com/2jicul/status/2136630070827700545",
+      "author": "https://x.com/2jicul",
+      "handle": "2jicul",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e7a80d6b5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-7.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-8.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136630070827700545/image-9.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2197,
+      "category": "design",
+      "slug": "nb3-2197",
+      "source": "https://x.com/iamsoulAI/status/2136430182185713743",
+      "author": "https://x.com/iamsoulAI",
+      "handle": "iamsoulAI",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d4355b8d2.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136430182185713743/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136430182185713743/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "3dfa14a3c8e0253dbfaac7912ba3d152a065d20f561e105c28ad83fab16aa985",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2198,
+      "category": "capabilities",
+      "slug": "nb3-2198",
+      "source": "https://x.com/zhuolinnn/status/2136490670655471862",
+      "author": "https://x.com/zhuolinnn",
+      "handle": "zhuolinnn",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a1a8262d1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136490670655471862/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136490670655471862/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136490670655471862/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136490670655471862/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136490670655471862/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2199,
+      "category": "design",
+      "slug": "nb3-2199",
+      "source": "https://x.com/Lynon_x/status/2136433210250920003",
+      "author": "https://x.com/Lynon_x",
+      "handle": "Lynon_x",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c783f88ad.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136433210250920003/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136433210250920003/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136433210250920003/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2200,
+      "category": "design",
+      "slug": "nb3-2200",
+      "source": "https://x.com/yapsdotgg/status/2136415985766638023",
+      "author": "https://x.com/yapsdotgg",
+      "handle": "yapsdotgg",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83611416e8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136415985766638023/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136415985766638023/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2201,
+      "category": "panoramas",
+      "slug": "nb3-2201",
+      "source": "https://x.com/googlejapan/status/2136409161386668180",
+      "author": "https://x.com/googlejapan",
+      "handle": "googlejapan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab49b9c36.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136409161386668180/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136409161386668180/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136409161386668180/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "7da8c80fec521ab0a381b9404f12b6b5099a9f2460e0739fe47ef33acceecbca"
+    },
+    {
+      "number": 2202,
+      "category": "design",
+      "slug": "nb3-2202",
+      "source": "https://x.com/AITRADELABO/status/2136485920211886411",
+      "author": "https://x.com/AITRADELABO",
+      "handle": "AITRADELABO",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/725a2f626f.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136485920211886411/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136485920211886411/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2203,
+      "category": "capabilities",
+      "slug": "nb3-2203",
+      "source": "https://x.com/retentionsensei/status/2136496602957099380",
+      "author": "https://x.com/retentionsensei",
+      "handle": "retentionsensei",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e8eda28e9.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136496602957099380/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136496602957099380/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136496602957099380/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2204,
+      "category": "design",
+      "slug": "nb3-2204",
+      "source": "https://x.com/createwithabs/status/2136537760207085966",
+      "author": "https://x.com/createwithabs",
+      "handle": "createwithabs",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/679bb0c623.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136537760207085966/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136537760207085966/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2205,
+      "category": "design",
+      "slug": "nb3-2205",
+      "source": "https://x.com/Lynon_x/status/2136627887356932446",
+      "author": "https://x.com/Lynon_x",
+      "handle": "Lynon_x",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/604a7d2980.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136627887356932446/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136627887356932446/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136627887356932446/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2206,
+      "category": "design",
+      "slug": "nb3-2206",
+      "source": "https://x.com/Lynon_x/status/2136372405706842138",
+      "author": "https://x.com/Lynon_x",
+      "handle": "Lynon_x",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca4134d34.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136372405706842138/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136372405706842138/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136372405706842138/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2207,
+      "category": "capabilities",
+      "slug": "nb3-2207",
+      "source": "https://x.com/b8SBM075GZ24633/status/2136440381198016621",
+      "author": "https://x.com/b8SBM075GZ24633",
+      "handle": "b8SBM075GZ24633",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8d8612c51.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136440381198016621/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136440381198016621/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136440381198016621/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2208,
+      "category": "design",
+      "slug": "nb3-2208",
+      "source": "https://x.com/lunar_noire/status/2136494452008952192",
+      "author": "https://x.com/lunar_noire",
+      "handle": "lunar_noire",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46b137cfc.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136494452008952192/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136494452008952192/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136494452008952192/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136494452008952192/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136494452008952192/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2209,
+      "category": "design",
+      "slug": "nb3-2209",
+      "source": "https://x.com/xc5_/status/2136422919974846809",
+      "author": "https://x.com/xc5_",
+      "handle": "xc5_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/167fa81273.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136422919974846809/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136422919974846809/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2210,
+      "category": "capabilities",
+      "slug": "nb3-2210",
+      "source": "https://x.com/Ilsimsung1/status/2136415361730031733",
+      "author": "https://x.com/Ilsimsung1",
+      "handle": "Ilsimsung1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8547eb980.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136415361730031733/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136415361730031733/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136415361730031733/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2211,
+      "category": "design",
+      "slug": "nb3-2211",
+      "source": "https://x.com/Faeiz4Ai/status/2136478633698967659",
+      "author": "https://x.com/Faeiz4Ai",
+      "handle": "Faeiz4Ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79f96af0a9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136478633698967659/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136478633698967659/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "29acc79a1e9abe6cf6da79cc470bc4ef5781122cea462c8fb1c3b0e08ecc9814",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2212,
+      "category": "design",
+      "slug": "nb3-2212",
+      "source": "https://x.com/negi/status/2136474689455469001",
+      "author": "https://x.com/negi",
+      "handle": "negi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42833723db.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136474689455469001/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136474689455469001/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "data-viz"
+    },
+    {
+      "number": 2213,
+      "category": "web",
+      "slug": "nb3-2213",
+      "source": "https://x.com/caomaowang1/status/2136538262105997495",
+      "author": "https://x.com/caomaowang1",
+      "handle": "caomaowang1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ac643b221.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-7.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-8.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-9.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136538262105997495/image-10.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2214,
+      "category": "game-assets",
+      "slug": "nb3-2214",
+      "source": "https://x.com/lucianlamp/status/2136657789040898236",
+      "author": "https://x.com/lucianlamp",
+      "handle": "lucianlamp",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/723474c3b5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657789040898236/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657789040898236/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657789040898236/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657789040898236/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2215,
+      "category": "capabilities",
+      "slug": "nb3-2215",
+      "source": "https://x.com/rickorphen/status/2136426791745339569",
+      "author": "https://x.com/rickorphen",
+      "handle": "rickorphen",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2092a586c2.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136426791745339569/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136426791745339569/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136426791745339569/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "perception"
+    },
+    {
+      "number": 2216,
+      "category": "web",
+      "slug": "nb3-2216",
+      "source": "https://x.com/ponzponz15/status/2136416285563269603",
+      "author": "https://x.com/ponzponz15",
+      "handle": "ponzponz15",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/444bbd3d21.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136416285563269603/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136416285563269603/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136416285563269603/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2217,
+      "category": "comparisons",
+      "slug": "nb3-2217",
+      "source": "https://x.com/Everypixelcom/status/2136447904982126619",
+      "author": "https://x.com/Everypixelcom",
+      "handle": "Everypixelcom",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c899578a66.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136447904982126619/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136447904982126619/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2218,
+      "category": "capabilities",
+      "slug": "nb3-2218",
+      "source": "https://x.com/akiyoshisan/status/2136276618763243560",
+      "author": "https://x.com/akiyoshisan",
+      "handle": "akiyoshisan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12363827ff.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136276618763243560/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136276618763243560/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136276618763243560/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2219,
+      "category": "comparisons",
+      "slug": "nb3-2219",
+      "source": "https://x.com/heyitskevinai/status/2136529913595539875",
+      "author": "https://x.com/heyitskevinai",
+      "handle": "heyitskevinai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4096b7cc44.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136529913595539875/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136529913595539875/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2220,
+      "category": "design",
+      "slug": "nb3-2220",
+      "source": "https://x.com/Wasmachineman/status/2136266342517112840",
+      "author": "https://x.com/Wasmachineman",
+      "handle": "Wasmachineman",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e108f7fd0.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136266342517112840/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136266342517112840/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "244dfdca78ae6b391946d4b5fd0971f351d1a13bbb0613d20b966937e5a41c88",
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2221,
+      "category": "design",
+      "slug": "nb3-2221",
+      "source": "https://x.com/John3hdx/status/2136457021197332760",
+      "author": "https://x.com/John3hdx",
+      "handle": "John3hdx",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43b24b48fa.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136457021197332760/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136457021197332760/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "6853849087eaa990e49e8a86a18b83f63e8da5db977fe34190d9264b310f1708",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2222,
+      "category": "comparisons",
+      "slug": "nb3-2222",
+      "source": "https://x.com/punkhuri1/status/2136531203406930199",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cedead49.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531203406930199/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531203406930199/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531203406930199/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531203406930199/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531203406930199/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "918ad05242d20cd84b750a2bc269ead810abf269ef26e2324789af16e19ef75c"
+    },
+    {
+      "number": 2223,
+      "category": "comparisons",
+      "slug": "nb3-2223",
+      "source": "https://x.com/ccstars_/status/2136292167739941094",
+      "author": "https://x.com/ccstars_",
+      "handle": "ccstars_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf59e1d3e7.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136292167739941094/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136292167739941094/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136292167739941094/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136292167739941094/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2224,
+      "category": "design",
+      "slug": "nb3-2224",
+      "source": "https://x.com/TTAPI_io/status/2136289069684363358",
+      "author": "https://x.com/TTAPI_io",
+      "handle": "TTAPI_io",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa1f5f051e.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136289069684363358/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136289069684363358/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136289069684363358/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "ecommerce"
+    },
+    {
+      "number": 2225,
+      "category": "comparisons",
+      "slug": "nb3-2225",
+      "source": "https://x.com/anie_creative/status/2136257868290748784",
+      "author": "https://x.com/anie_creative",
+      "handle": "anie_creative",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3add58533.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257868290748784/image-6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2226,
+      "category": "comparisons",
+      "slug": "nb3-2226",
+      "source": "https://x.com/punkhuri1/status/2136456825143005618",
+      "author": "https://x.com/punkhuri1",
+      "handle": "punkhuri1",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e43dff5ce.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136456825143005618/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136456825143005618/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136456825143005618/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136456825143005618/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136456825143005618/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "94883cdbbcf6b2525c029cf567b64f27dda1662de6d082d718ca130f141165a5"
+    },
+    {
+      "number": 2227,
+      "category": "comics",
+      "slug": "nb3-2227",
+      "source": "https://x.com/shimaji98521086/status/2136653064295830012",
+      "author": "https://x.com/shimaji98521086",
+      "handle": "shimaji98521086",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717b149231.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136653064295830012/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136653064295830012/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136653064295830012/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2228,
+      "category": "design",
+      "slug": "nb3-2228",
+      "source": "https://x.com/ohagi_ai_kobo/status/2136049584271192202",
+      "author": "https://x.com/ohagi_ai_kobo",
+      "handle": "ohagi_ai_kobo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10ebbfc873.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136049584271192202/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136049584271192202/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136049584271192202/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null,
+      "subcategory": "ecommerce"
+    },
+    {
+      "number": 2229,
+      "category": "comics",
+      "slug": "nb3-2229",
+      "source": "https://x.com/haru_ai_numa/status/2136288319353094329",
+      "author": "https://x.com/haru_ai_numa",
+      "handle": "haru_ai_numa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b7ae5ce62c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136288319353094329/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136288319353094329/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2230,
+      "category": "design",
+      "slug": "nb3-2230",
+      "source": "https://x.com/kristofcreative/status/2136250999232937997",
+      "author": "https://x.com/kristofcreative",
+      "handle": "kristofcreative",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a93dfb12fd.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136250999232937997/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136250999232937997/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136250999232937997/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2231,
+      "category": "comparisons",
+      "slug": "nb3-2231",
+      "source": "https://x.com/koltregaskes/status/2136531993978667241",
+      "author": "https://x.com/koltregaskes",
+      "handle": "koltregaskes",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f75d890b.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531993978667241/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531993978667241/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136531993978667241/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2232,
+      "category": "design",
+      "slug": "nb3-2232",
+      "source": "https://x.com/Faeiz4Ai/status/2136530421844172847",
+      "author": "https://x.com/Faeiz4Ai",
+      "handle": "Faeiz4Ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2deb2863ec.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136530421844172847/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136530421844172847/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": "61cf3dd24027aaf98532e8e6667233d87752033e36ed446a6af9de9f61727baa",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2233,
+      "category": "capabilities",
+      "slug": "nb3-2233",
+      "source": "https://x.com/iamthoufic/status/2136277181433282844",
+      "author": "https://x.com/iamthoufic",
+      "handle": "iamthoufic",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa4e05199b.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136277181433282844/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136277181433282844/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2234,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2234",
+      "source": "https://x.com/embw_l0x/status/2136257505739133151",
+      "author": "https://x.com/embw_l0x",
+      "handle": "embw_l0x",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29747b5a27.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257505739133151/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257505739133151/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136257505739133151/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2235,
+      "category": "capabilities",
+      "slug": "nb3-2235",
+      "source": "https://x.com/justinbrazeau/status/2136387553871712649",
+      "author": "https://x.com/justinbrazeau",
+      "handle": "justinbrazeau",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6099b556f8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387553871712649/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387553871712649/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387553871712649/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387553871712649/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387553871712649/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2236,
+      "category": "comics",
+      "slug": "nb3-2236",
+      "source": "https://x.com/nyanpuku_story/status/2136662362233119146",
+      "author": "https://x.com/nyanpuku_story",
+      "handle": "nyanpuku_story",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15df99bea.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136662362233119146/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136662362233119146/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2237,
+      "category": "design",
+      "slug": "nb3-2237",
+      "source": "https://x.com/nhirolab0205/status/2136657194728992773",
+      "author": "https://x.com/nhirolab0205",
+      "handle": "nhirolab0205",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0c46fde44.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657194728992773/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657194728992773/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136657194728992773/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2238,
+      "category": "design",
+      "slug": "nb3-2238",
+      "source": "https://x.com/uirusutan_kr/status/2136431279117844566",
+      "author": "https://x.com/uirusutan_kr",
+      "handle": "uirusutan_kr",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c096858e1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136431279117844566/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136431279117844566/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "architecture"
+    },
+    {
+      "number": 2239,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2239",
+      "source": "https://x.com/marsekujo/status/2136603910093914313",
+      "author": "https://x.com/marsekujo",
+      "handle": "marsekujo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ece9e711d7.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136603910093914313/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136603910093914313/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136603910093914313/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2240,
+      "category": "design",
+      "slug": "nb3-2240",
+      "source": "https://x.com/harboriis/status/2136334694618988639",
+      "author": "https://x.com/harboriis",
+      "handle": "harboriis",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/957a5b8655.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136334694618988639/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136334694618988639/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "e5de739a5c20afbb5c7486151857f23a81800f345e2f6cd59bb52fdf207bd890",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2241,
+      "category": "design",
+      "slug": "nb3-2241",
+      "source": "https://x.com/weiinberg/status/2136332343505981523",
+      "author": "https://x.com/weiinberg",
+      "handle": "weiinberg",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97839f04c1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136332343505981523/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136332343505981523/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "36781376c3b8fbad698a0d6190314f51623695b45f6087debd8227f6784236ef",
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2242,
+      "category": "comparisons",
+      "slug": "nb3-2242",
+      "source": "https://x.com/suimondou/status/2136240448293531744",
+      "author": "https://x.com/suimondou",
+      "handle": "suimondou",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab2a2a489a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136240448293531744/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136240448293531744/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136240448293531744/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136240448293531744/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2243,
+      "category": "design",
+      "slug": "nb3-2243",
+      "source": "https://x.com/rafaelcaricio/status/2136331225178513790",
+      "author": "https://x.com/rafaelcaricio",
+      "handle": "rafaelcaricio",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136331225178513790/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136331225178513790/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136331225178513790/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "photography"
+    },
+    {
+      "number": 2244,
+      "category": "design",
+      "slug": "nb3-2244",
+      "source": "https://x.com/ai_soel44107/status/2136605827662487802",
+      "author": "https://x.com/ai_soel44107",
+      "handle": "ai_soel44107",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f1c5da6e.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136605827662487802/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136605827662487802/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136605827662487802/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2245,
+      "category": "capabilities",
+      "slug": "nb3-2245",
+      "source": "https://x.com/niravbond/status/2136318523039178884",
+      "author": "https://x.com/niravbond",
+      "handle": "niravbond",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8231803d84.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523039178884/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523039178884/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523039178884/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2246,
+      "category": "comparisons",
+      "slug": "nb3-2246",
+      "source": "https://x.com/DeepBlueX0/status/2136307474101915789",
+      "author": "https://x.com/DeepBlueX0",
+      "handle": "DeepBlueX0",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/966748e854.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-7.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136307474101915789/image-8.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "404bb29e2d4e2f524ef2d782af9a676089305a4ca58ea078a17efbcf6b33ec40"
+    },
+    {
+      "number": 2247,
+      "category": "comparisons",
+      "slug": "nb3-2247",
+      "source": "https://x.com/Gdgtify/status/2136321538609578214",
+      "author": "https://x.com/Gdgtify",
+      "handle": "Gdgtify",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2960f7f3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136321538609578214/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136321538609578214/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136321538609578214/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": "8656bfeb8726596f2f5619c7781ba88392b320a3161c62df7672af85636ce889"
+    },
+    {
+      "number": 2248,
+      "category": "design",
+      "slug": "nb3-2248",
+      "source": "https://x.com/VARD32r/status/2136459108412985650",
+      "author": "https://x.com/VARD32r",
+      "handle": "VARD32r",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7033f6b94f.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136459108412985650/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136459108412985650/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136459108412985650/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2249,
+      "category": "comics",
+      "slug": "nb3-2249",
+      "source": "https://x.com/satoshiki5/status/2136238088599048703",
+      "author": "https://x.com/satoshiki5",
+      "handle": "satoshiki5",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b831139e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136238088599048703/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136238088599048703/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136238088599048703/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136238088599048703/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136238088599048703/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2250,
+      "category": "design",
+      "slug": "nb3-2250",
+      "source": "https://x.com/Xiemaimai610/status/2136308946361327745",
+      "author": "https://x.com/Xiemaimai610",
+      "handle": "Xiemaimai610",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c37de8f3.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136308946361327745/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136308946361327745/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136308946361327745/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "architecture"
+    },
+    {
+      "number": 2251,
+      "category": "design",
+      "slug": "nb3-2251",
+      "source": "https://x.com/sakatayasha/status/2136324315507544154",
+      "author": "https://x.com/sakatayasha",
+      "handle": "sakatayasha",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6338afdda.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136324315507544154/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136324315507544154/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136324315507544154/video-1.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136324315507544154/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2252,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2252",
+      "source": "https://x.com/sai25/status/2136388251061760142",
+      "author": "https://x.com/sai25",
+      "handle": "sai25",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24e535ccc5.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136388251061760142/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136388251061760142/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136388251061760142/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2253,
+      "category": "game-assets",
+      "slug": "nb3-2253",
+      "source": "https://x.com/O3FLynMfpm1TW3N/status/2136314368317096042",
+      "author": "https://x.com/O3FLynMfpm1TW3N",
+      "handle": "O3FLynMfpm1TW3N",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcb0c3ebd7.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136314368317096042/image-5.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2254,
+      "category": "capabilities",
+      "slug": "nb3-2254",
+      "source": "https://x.com/haru_ai_numa/status/2136387501514477652",
+      "author": "https://x.com/haru_ai_numa",
+      "handle": "haru_ai_numa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da9b223573.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387501514477652/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387501514477652/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136387501514477652/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2255,
+      "category": "comparisons",
+      "slug": "nb3-2255",
+      "source": "https://x.com/Poseidon_5555/status/2136328900041175433",
+      "author": "https://x.com/Poseidon_5555",
+      "handle": "Poseidon_5555",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136328900041175433/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136328900041175433/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136328900041175433/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2256,
+      "category": "design",
+      "slug": "nb3-2256",
+      "source": "https://x.com/mooremoonmoo/status/2136169410868191414",
+      "author": "https://x.com/mooremoonmoo",
+      "handle": "mooremoonmoo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd76928b5f.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-4.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-7.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-8.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-9.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-10.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-11.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136169410868191414/image-12.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2257,
+      "category": "comparisons",
+      "slug": "nb3-2257",
+      "source": "https://x.com/Officially_Dev_/status/2136318523697742066",
+      "author": "https://x.com/Officially_Dev_",
+      "handle": "Officially_Dev_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2df270dd92.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523697742066/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523697742066/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136318523697742066/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2258,
+      "category": "design",
+      "slug": "nb3-2258",
+      "source": "https://x.com/NobleDemonTim/status/2136381110993244418",
+      "author": "https://x.com/NobleDemonTim",
+      "handle": "NobleDemonTim",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/78b250b337.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136381110993244418/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136381110993244418/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2259,
+      "category": "design",
+      "slug": "nb3-2259",
+      "source": "https://x.com/lopez_gillopez/status/2136309663293387101",
+      "author": "https://x.com/lopez_gillopez",
+      "handle": "lopez_gillopez",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e893960b05.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136309663293387101/gallery.gif",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136309663293387101/poster-1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136309663293387101/video-1.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2260,
+      "category": "design",
+      "slug": "nb3-2260",
+      "source": "https://x.com/buzzzz1970/status/2136323662513164545",
+      "author": "https://x.com/buzzzz1970",
+      "handle": "buzzzz1970",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f7e002c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136323662513164545/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136323662513164545/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136323662513164545/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136323662513164545/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136323662513164545/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2261,
+      "category": "design",
+      "slug": "nb3-2261",
+      "source": "https://x.com/cyberprix_x/status/2136391737157587420",
+      "author": "https://x.com/cyberprix_x",
+      "handle": "cyberprix_x",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7961053b7b.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136391737157587420/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136391737157587420/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136391737157587420/image-2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2262,
+      "category": "design",
+      "slug": "nb3-2262",
+      "source": "https://x.com/alfacevedoa/status/2136017962121253083",
+      "author": "https://x.com/alfacevedoa",
+      "handle": "alfacevedoa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea681fc01.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136017962121253083/image-1.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136017962121253083/image-1.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136017962121253083/image-2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136017962121253083/image-3.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136017962121253083/image-4.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2263,
+      "category": "comparisons",
+      "slug": "nb3-2263",
+      "source": "https://x.com/quadra_Sora/status/2136406957590471037",
+      "author": "https://x.com/quadra_Sora",
+      "handle": "quadra_Sora",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62f7a42ca6.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136406957590471037/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136406957590471037/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136406957590471037/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136406957590471037/image-3.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2264,
+      "category": "design",
+      "slug": "nb3-2264",
+      "source": "https://x.com/Firekind13/status/2136478829673603494",
+      "author": "https://x.com/Firekind13",
+      "handle": "Firekind13",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e53278bb36.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136478829673603494/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136478829673603494/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2265,
+      "category": "design",
+      "slug": "nb3-2265",
+      "source": "https://x.com/Ludwig_lim/status/2136395095062823334",
+      "author": "https://x.com/Ludwig_lim",
+      "handle": "Ludwig_lim",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fae021ba30.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136395095062823334/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136395095062823334/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2266,
+      "category": "design",
+      "slug": "nb3-2266",
+      "source": "https://x.com/taqoyaki/status/2136391351709401153",
+      "author": "https://x.com/taqoyaki",
+      "handle": "taqoyaki",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3059b6ea7.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136391351709401153/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136391351709401153/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-25",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2267,
+      "category": "comparisons",
+      "slug": "nb3-2267",
+      "source": "https://x.com/luxaios/status/2136124556876329424",
+      "author": "https://x.com/luxaios",
+      "handle": "luxaios",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2306e4530.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136124556876329424/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136124556876329424/image-1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136124556876329424/image-2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136124556876329424/image-3.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136124556876329424/image-4.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2268,
+      "category": "capabilities",
+      "slug": "nb3-2268",
+      "source": "https://x.com/0xdominus/status/2136098947613479131",
+      "author": "https://x.com/0xdominus",
+      "handle": "0xdominus",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f831369ef9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136098947613479131/image-1.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-26/2136098947613479131/image-1.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null,
+      "subcategory": "editing"
     }
   ],
   "gallery_preview_frame": {
