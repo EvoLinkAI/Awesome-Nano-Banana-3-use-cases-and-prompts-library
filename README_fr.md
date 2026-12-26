@@ -146,6 +146,8 @@ Cliquez sur le @nom pour lire le cas et voir la source.
 
 ### 🎭 Live2D · 2D interactive
 
+▶ **[Essayer Live2D Forge dans le navigateur](https://live2d-forge.pages.dev/stage/?char=oc_celeste&lang=en)** · Démo communautaire par [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-live2d.gif" alt="Cas Live2D de la communauté (27 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Cas Live2D de la communauté (27 s)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/live2d-skill.gif" alt="Le skill Live2D (33 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Le skill Live2D (33 s)</a></sub></td></tr>
 </tbody></table>

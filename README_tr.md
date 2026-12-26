@@ -146,6 +146,8 @@ Ayrıntılar ve kaynak için @ada tıklayın.
 
 ### 🎭 Live2D · Etkileşimli 2D
 
+▶ **[Live2D Forge’u tarayıcıda dene](https://live2d-forge.pages.dev/stage/?char=oc_celeste&lang=en)** · Topluluk demosu · [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-live2d.gif" alt="Topluluktan Live2D örnekleri (27 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Topluluktan Live2D örnekleri (27 sn)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/live2d-skill.gif" alt="Live2D becerisi (33 sn)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Live2D becerisi (33 sn)</a></sub></td></tr>
 </tbody></table>

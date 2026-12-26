@@ -71,6 +71,8 @@
 
 ## 🎭 Live2D · 可交互的 2D
 
+▶ **[在线试玩 Live2D Forge](https://live2d-forge.pages.dev/stage/?char=oc_celeste)** · 社区演示 · [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table><tbody valign=top>
 <tr><td id=case-2111 width=33%>
 

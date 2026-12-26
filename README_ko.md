@@ -146,6 +146,8 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ### 🎭 Live2D · 인터랙티브 2D
 
+▶ **[Live2D Forge 바로 체험하기](https://live2d-forge.pages.dev/stage/?char=oc_celeste&lang=en)** · 커뮤니티 데모 · [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-live2d.gif" alt="커뮤니티 Live2D 사례 (27초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ 커뮤니티 Live2D 사례 (27초)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/live2d-skill.gif" alt="Live2D 스킬 (33초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Live2D 스킬 (33초)</a></sub></td></tr>
 </tbody></table>

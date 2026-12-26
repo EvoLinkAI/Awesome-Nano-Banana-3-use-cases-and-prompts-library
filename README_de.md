@@ -146,6 +146,8 @@ Alle fünf Skills unterstützen [EvoLink MCP](https://evolink.ai/mcp?utm_source=
 
 ### 🎭 Live2D · Interaktives 2D
 
+▶ **[Live2D Forge im Browser ausprobieren](https://live2d-forge.pages.dev/stage/?char=oc_celeste&lang=en)** · Community-Demo von [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-live2d.gif" alt="Live2D-Beispiele aus der Community (27 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-live2d.mp4">▶ Live2D-Beispiele aus der Community (27 s)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/live2d-skill.gif" alt="Der Live2D-Skill (33 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/live2d-skill.mp4">▶ Der Live2D-Skill (33 s)</a></sub></td></tr>
 </tbody></table>

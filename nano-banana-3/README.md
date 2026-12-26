@@ -71,6 +71,8 @@ Select an @name for case details and the original source.
 
 ## 🎭 Live2D · Interactive 2D
 
+▶ **[Try Live2D Forge in your browser](https://live2d-forge.pages.dev/stage/?char=oc_celeste&lang=en)** · Community demo by [@pengx17](https://github.com/pengx17/live2d-forge)
+
 <table><tbody valign=top>
 <tr><td id=case-2111 width=33%>
 
