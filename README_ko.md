@@ -79,35 +79,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 목차</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 갤러리](#nano-banana-3-gallery) (2321)
-  - [🎭 Live2D · 인터랙티브 2D](#live2d) (206)
-  - [🌐 웹 디자인](#web) (190)
+- [🎬 Nano Banana 3 갤러리](#nano-banana-3-gallery) (2415)
+  - [🎭 Live2D · 인터랙티브 2D](#live2d) (208)
+  - [🌐 웹 디자인](#web) (192)
     - [패럴랙스 웹사이트](#web-parallax) (47)
-    - [인터랙티브 웹사이트](#web-interactive) (143)
-  - [🎮 게임 개발](#game-assets) (247)
-    - [스프라이트와 스프라이트 시트](#game-sprites) (86)
-    - [플레이 가능한 게임](#game-playable) (74)
-    - [배경 및 기타 게임 에셋](#game-scenes) (87)
-  - [🧊 3D 텍스처와 Blender](#3d-texture-blender) (138)
-  - [🎨 전문 디자인](#design) (830)
-    - [브랜딩 및 광고](#branding) (55)
-    - [이커머스 및 목업](#ecommerce) (60)
+    - [인터랙티브 웹사이트](#web-interactive) (145)
+  - [🎮 게임 개발](#game-assets) (256)
+    - [스프라이트와 스프라이트 시트](#game-sprites) (91)
+    - [플레이 가능한 게임](#game-playable) (76)
+    - [배경 및 기타 게임 에셋](#game-scenes) (89)
+  - [🧊 3D 텍스처와 Blender](#3d-texture-blender) (149)
+  - [🎨 전문 디자인](#design) (868)
+    - [브랜딩 및 광고](#branding) (57)
+    - [이커머스 및 목업](#ecommerce) (63)
     - [포스터 및 그래픽 디자인](#posters) (65)
     - [2.5D 포스터 및 카드](#poster-25d) (43)
-    - [캐릭터 및 일러스트](#illustration) (161)
-    - [사진 촬영 및 보정](#photography) (184)
-    - [스토리보드 및 모션 디자인](#storyboards) (185)
-    - [인포그래픽](#data-viz) (40)
-    - [건축 및 인테리어](#architecture) (37)
+    - [캐릭터 및 일러스트](#illustration) (171)
+    - [사진 촬영 및 보정](#photography) (188)
+    - [스토리보드 및 모션 디자인](#storyboards) (199)
+    - [인포그래픽](#data-viz) (44)
+    - [건축 및 인테리어](#architecture) (38)
   - [💬 만화](#comics) (56)
   - [🌍 360° 파노라마 및 VR](#panoramas) (21)
-  - [🛠️ 핵심 기능](#capabilities) (272)
-    - [시각 인식](#perception) (91)
+  - [🛠️ 핵심 기능](#capabilities) (281)
+    - [시각 인식](#perception) (93)
     - [레이어 분리](#layers) (59)
     - [편집 가능한 SVG](#svg) (17)
-    - [부분 편집 및 반복 편집](#editing) (105)
-  - [🧪 비교 및 한계](#comparisons) (378)
-  - [✍️ 원문 프롬프트가 있는 사례](#prompts) (482)
+    - [부분 편집 및 반복 편집](#editing) (112)
+  - [🧪 비교 및 한계](#comparisons) (401)
+  - [✍️ 원문 프롬프트가 있는 사례](#prompts) (507)
 - [🍌 Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
   - [📸 제품 사진](#category-1) (2)
   - [👤 사실적 이미지와 인물 사진](#category-2) (8)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 갤러리
 
-사례 2321개 중 482개에 원문 프롬프트가 포함되어 있습니다. 자세한 설명은 영어로 제공됩니다.
+사례 2415개 중 507개에 원문 프롬프트가 포함되어 있습니다. 자세한 설명은 영어로 제공됩니다.
 
 @이름을 누르면 사례 설명과 출처를 볼 수 있습니다.
 
@@ -153,27 +153,37 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 🎭 직접 만들기: [Live2D 스킬 설치](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-2269 width=33%>
+<tr><td id=case-2395 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif width=276>][g]\
+[대기 자세 · 2×2][g]\
+[@hAru_mAki_ch](usecases/nb3-2395.md)
+</td><td id=case-2396 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/934e561fba.gif width=276>][g]\
+[팔 전환][g]\
+[@hAru_mAki_ch](usecases/nb3-2396.md)
+</td><td id=case-2269 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46aa532ec5.gif width=276>][g]\
 [음성 대화][g]\
 [@ushifuto](usecases/nb3-2269.md)
-</td><td id=case-2270 width=33%>
+</td></tr><tr><td id=case-2270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f27c5e5ff.gif width=276>][g]\
 [속눈썹 리깅][g]\
 [@yskim_3271](usecases/nb3-2270.md)
-</td><td id=case-2271 width=33%>
+</td><td id=case-2271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1323f5ca.gif width=276>][g]\
 [이미지 비교][g]\
 [@xueyu1125](usecases/nb3-2271.md)
-</td></tr><tr><td id=case-2272>
+</td><td id=case-2272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/700cf548a8.gif width=276>][g]\
 [캐릭터 리깅 · 5][g]\
 [@hAru_mAki_ch](usecases/nb3-2272.md)
-</td><td id=case-2273>
+</td></tr><tr><td id=case-2273>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cddb192db2.gif width=276>][g]\
 [그림자극][g]\
@@ -183,12 +193,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53f0ac0b2b.gif width=276>][g]\
 [팔 마스크][g]\
 [@rickye55](usecases/nb3-2302.md)
-</td></tr><tr><td id=case-2111>
+</td><td id=case-2111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif width=276>][g]\
 [레이어 분리 · 46][g]\
 [@hAru_mAki_ch](usecases/nb3-2111.md)
-</td><td id=case-2112>
+</td></tr><tr><td id=case-2112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif width=276>][g]\
 [표정 변화 · 3×3][g]\
@@ -198,14 +208,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif width=276>][g]\
 [치아 모델링][g]\
 [@yskim_3271](usecases/nb3-2113.md)
-</td></tr><tr><td id=case-2114>
+</td><td id=case-2114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif width=276>][g]\
 [레이어 분리 · PNG][g]\
 [@gemini_ut_lab](usecases/nb3-2114.md)
-</td><td id=case-2115>
+</td></tr><tr><td id=case-2115>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d63052b144.jpg width=276>\
+[<img src=assets/nb3/2115.jpg width=276>\
 표정 변화][g]\
 [@CatRick_A](usecases/nb3-2115.md)
 </td><td id=case-2116>
@@ -213,42 +223,42 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e543e5380.jpg width=276>\
 표정 변화 · Opus][g]\
 [@saruda_ken](usecases/nb3-2116.md)
-</td></tr><tr><td id=case-2153>
+</td><td id=case-2153>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48040b5e71.gif width=276>][g]\
 [레이어 분리 · 4][g]\
 [@makeryinc](usecases/nb3-2153.md)
-</td><td id=case-2011>
+</td></tr><tr><td id=case-2011>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c67d709d50.gif width=276>][g]\
 [레이어 분리 · Xianyue][g]\
 [@weixinlll](usecases/nb3-2011.md)
 </td><td id=case-2012>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c7b43a275.jpg width=276>\
+[<img src=assets/nb3/2012.jpg width=276>\
 다각도 시점 · 3×3][g]\
 [@144151](c/2012.md)
-</td></tr><tr><td id=case-2013>
+</td><td id=case-2013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9694e75b34.gif width=276>][g]\
 [얼굴 레이어 · Iris][g]\
 [@yskim_3271](usecases/nb3-2013.md)
-</td><td id=case-2014>
+</td></tr><tr><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
 [음성 대화][g]\
 [@takaryo101010](usecases/nb3-2014.md)
 </td><td id=case-2015>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eaff77ca4c.jpg width=276>\
+[<img src=assets/nb3/2015.jpg width=276>\
 캐릭터 설정화 · 5×][g]\
 [@hAru_mAki_ch](c/2015.md)
-</td></tr><tr><td id=case-2016>
+</td><td id=case-2016>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fecdbc1ab7.jpg width=276>\
+[<img src=assets/nb3/2016.jpg width=276>\
 다각도 시점 · ±72°][g]\
 [@jksiuwu-ai](usecases/nb3-2016.md)
-</td><td id=case-1903>
+</td></tr><tr><td id=case-1903>
 
 [<img src=assets/nb3/1903.jpg width=276>\
 캐릭터 리깅 · Aoi][g]\
@@ -258,12 +268,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1904.jpg width=276>\
 립싱크 · 月蝕綺譚][g]\
 [@IHayato](usecases/nb3-1904.md)
-</td></tr><tr><td id=case-1905>
+</td><td id=case-1905>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/368587d6b0.jpg width=276>\
+[<img src=assets/nb3/1905.jpg width=276>\
 레이어 분리 · 6][g]\
 [@gembashift_jp](c/1905.md)
-</td><td id=case-1906>
+</td></tr><tr><td id=case-1906>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f77af5aca.gif width=276>][g]\
 [캐릭터 리깅 · Iki][g]\
@@ -273,12 +283,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f6c87296b.gif width=276>][g]\
 [립싱크 · LOGICA v2][g]\
 [@ArcBlanc_Lab](usecases/nb3-1907.md)
-</td></tr><tr><td id=case-1908>
+</td><td id=case-1908>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e7c32dd07.gif width=276>][g]\
 [캐릭터 리깅 · Keshin2D][g]\
 [@rotejin](usecases/nb3-1908.md)
-</td><td id=case-1745>
+</td></tr><tr><td id=case-1745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f8062610c.gif width=276>][g]\
 [캐릭터 리깅 · Cubism][g]\
@@ -288,12 +298,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1746.jpg width=276>\
 얼굴 레이어][g]\
 [@FushimiAiko](c/1746.md)
-</td></tr><tr><td id=case-1747>
+</td><td id=case-1747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fea3c251db.gif width=276>][g]\
 [웹캠 아바타 · Antigravity][g]\
 [@shinnamo_ai](usecases/nb3-1747.md)
-</td><td id=case-1748>
+</td></tr><tr><td id=case-1748>
 
 [<img src=assets/nb3/1748.jpg width=276>\
 인터랙티브 미리보기 · Aura Motion][g]\
@@ -303,14 +313,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b44a09ac0d.gif width=276>][g]\
 [두 가지 크로마키 · KomaRig][g]\
 [@sheepsheepLeo](usecases/nb3-1749.md)
-</td></tr><tr><td id=case-1750>
+</td><td id=case-1750>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24422b369.gif width=276>][g]\
 [웹캠 아바타 · See-through][g]\
 [@toracoP](usecases/nb3-1750.md)
-</td><td id=case-1751>
+</td></tr><tr><td id=case-1751>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44966c0fd6.jpg width=276>\
+[<img src=assets/nb3/1751.jpg width=276>\
 얼굴 레이어 · 5 × 5][g]\
 [@ibushi_maru](usecases/nb3-1751.md)
 </td><td id=case-1752>
@@ -318,12 +328,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de66866d3.gif width=276>][g]\
 [립싱크 · Kling][g]\
 [@nakazakifam](usecases/nb3-1752.md)
-</td></tr><tr><td id=case-1753>
+</td><td id=case-1753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d5cb3d494.gif width=276>][g]\
 [의상 교체 · Alice][g]\
 [@AIiswonder](usecases/nb3-1753.md)
-</td><td id=case-1754>
+</td></tr><tr><td id=case-1754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c55d8ea7f3.gif width=276>][g]\
 [뮤직비디오 · はるはるふろりあ][g]\
@@ -333,12 +343,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1755.jpg width=276>\
 얼굴 레이어 · 8][g]\
 [@onomatoai](usecases/nb3-1755.md)
-</td></tr><tr><td id=case-1711>
+</td><td id=case-1711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5ddf15a50.gif width=276>][g]\
 [대사에 맞춰 바뀌는 표정][g]\
 [@IHayato](usecases/nb3-1711.md)
-</td><td id=case-1712>
+</td></tr><tr><td id=case-1712>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a541797469.gif width=276>][g]\
 [Muse 아바타 레이어 분리 후 조정][g]\
@@ -348,14 +358,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91282572b.jpg width=276>\
 백순덕의 투명 파츠 46개][g]\
 [@fregmented](usecases/nb3-1713.md)
-</td></tr><tr><td id=case-1665>
+</td><td id=case-1665>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3b3c602a.jpg width=276>\
+[<img src=assets/nb3/1665.jpg width=276>\
 해설 캐릭터의 눈과 입 모양][g]\
 [@studi0_HaO](usecases/nb3-1665.md)
-</td><td id=case-1666>
+</td></tr><tr><td id=case-1666>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/798a8cc77a.jpg width=276>\
+[<img src=assets/nb3/1666.jpg width=276>\
 자동 분리 후 드러난 눈동자와 치맛단 오류][g]\
 [@kirishima_ai5](usecases/nb3-1666.md)
 </td><td id=case-1668>
@@ -363,12 +373,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif width=276>][g]\
 [Kirie로 제자리에서 파츠 분리][g]\
 [@Francesco149](c/1668.md)
-</td></tr><tr><td id=case-1551>
+</td><td id=case-1551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]\
 [고래 소녀 파츠 27개][g]\
 [@HermitST_Art](usecases/nb3-1551.md)
-</td><td id=case-1552>
+</td></tr><tr><td id=case-1552>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]\
 [파츠 분리 지시문 27개와 풍경 시연][g]\
@@ -378,12 +388,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]\
 [원클릭 파츠 분리][g]\
 [@mengmengair](usecases/nb3-1553.md)
-</td></tr><tr><td id=case-1554>
+</td><td id=case-1554>
 
 [<img src=assets/nb3/1554.jpg width=276>\
 귀걸이 흰 테두리][g]\
 [@yamae_rigger](usecases/nb3-1554.md)
-</td><td id=case-1555>
+</td></tr><tr><td id=case-1555>
 
 [<img src=assets/nb3/1555.jpg width=276>\
 분리한 파츠를 Rive로][g]\
@@ -393,12 +403,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]\
 [사쿠야의 코드 립싱크][g]\
 [@cryptoninjanime](usecases/nb3-1556.md)
-</td></tr><tr><td id=case-1422>
+</td><td id=case-1422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]\
 [브라우저 아이돌 콘서트][g]\
 [@gaogao_1192](usecases/nb3-1422.md)
-</td><td id=case-1423>
+</td></tr><tr><td id=case-1423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]\
 [NOA 3주년 단체 사진][g]\
@@ -408,12 +418,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]\
 [8개 파츠 합성][g]\
 [@onomatoai](usecases/nb3-1424.md)
-</td></tr><tr><td id=case-1425>
+</td><td id=case-1425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]\
 [전신과 반신으로 리깅][g]\
 [@SushiNFTart](usecases/nb3-1425.md)
-</td><td id=case-1426>
+</td></tr><tr><td id=case-1426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]\
 [6개 레이어와 표정 4종][g]\
@@ -423,12 +433,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1427.jpg width=276>\
 중국어판 아바타 5종][g]\
 [@Sonata1015](usecases/nb3-1427.md)
-</td></tr><tr><td id=case-1428>
+</td><td id=case-1428>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e619a84a9b.jpg width=276>\
+[<img src=assets/nb3/1428.jpg width=276>\
 미국판 아바타 4종][g]\
 [@Sonata1015](usecases/nb3-1428.md)
-</td><td id=case-1429>
+</td></tr><tr><td id=case-1429>
 
 [<img src=assets/nb3/1429.jpg width=276>\
 레오의 입 모양 3종][g]\
@@ -438,12 +448,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1432.jpg width=276>\
 Muse 아바타 원화][g]\
 [@riddi0908](usecases/nb3-1432.md)
-</td></tr><tr><td id=case-1449>
+</td><td id=case-1449>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]\
 [NOA 2D와 3D 합동 공연][g]\
 [@CANINGUM](usecases/nb3-1449.md)
-</td><td id=case-1325>
+</td></tr><tr><td id=case-1325>
 
 [<img src=assets/nb3/1325.jpg width=276>\
 32개 파츠에서 51개 레이어로][g]\
@@ -453,12 +463,12 @@ Muse 아바타 원화][g]\
 [<img src=assets/nb3/1327.jpg width=276>\
 마히로 4단계 분리][g]\
 [@DarkTama](usecases/nb3-1327.md)
-</td></tr><tr><td id=case-1328>
+</td><td id=case-1328>
 
 [<img src=assets/nb3/1328.jpg width=276>\
 세일러복 꼬마 캐릭터][g]\
 [@guxixi278](usecases/nb3-1328.md)
-</td><td id=case-1329>
+</td></tr><tr><td id=case-1329>
 
 [<img src=assets/nb3/1329.jpg width=276>\
 첸원의 베레모와 땋은 머리][g]\
@@ -468,12 +478,12 @@ Muse 아바타 원화][g]\
 [<img src=assets/nb3/1330.jpg width=276>\
 기본 비율 고래 캐릭터][g]\
 [@guxixi278](usecases/nb3-1330.md)
-</td></tr><tr><td id=case-1207>
+</td><td id=case-1207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]\
 [시선이 앞서는 고개 돌리기][g]\
 [@TqMiracle18260](c/1207.md)
-</td><td id=case-1208>
+</td></tr><tr><td id=case-1208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]\
 [여우 캐릭터의 볼 부풀리기][g]\
@@ -483,12 +493,12 @@ Muse 아바타 원화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]\
 [리본의 지연 동작][g]\
 [@shinshin86](usecases/nb3-1209.md)
-</td></tr><tr><td id=case-1210>
+</td><td id=case-1210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]\
 [볼 당기기와 조명][g]\
 [@AlexTanbz](usecases/nb3-1210.md)
-</td><td id=case-1211>
+</td></tr><tr><td id=case-1211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]\
 [입체감 테스트][g]\
@@ -498,12 +508,12 @@ Muse 아바타 원화][g]\
 [<img src=assets/nb3/1212.jpg width=276>\
 표정 참고 이미지][g]\
 [@RUsaginee3](usecases/nb3-1212.md)
-</td></tr><tr><td id=case-1213>
+</td><td id=case-1213>
 
 [<img src=assets/nb3/1213.jpg width=276>\
 조명용 깊이 맵][g]\
 [@duramirmagus](usecases/nb3-1213.md)
-</td><td id=case-1214>
+</td></tr><tr><td id=case-1214>
 
 [<img src=assets/nb3/1214.jpg width=276>\
 징징의 48개 레이어][g]\
@@ -513,12 +523,12 @@ Muse 아바타 원화][g]\
 [<img src=assets/nb3/1215.jpg width=276>\
 KKY의 50개 파츠][g]\
 [@InaniPupp](usecases/nb3-1215.md)
-</td></tr><tr><td id=case-1102>
+</td><td id=case-1102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]\
 [43개 레이어와 58개 제어값][g]\
 [@DreamErislia](usecases/nb3-1102.md)
-</td><td id=case-1103>
+</td></tr><tr><td id=case-1103>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]\
 [측면 입 모양 동기화][g]\
@@ -528,12 +538,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]\
 [8초 눈 깜박임 반복][g]\
 [@TqMiracle18260](c/1104.md)
-</td></tr><tr><td id=case-1105>
+</td><td id=case-1105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]\
 [귀와 꼬리의 흔들림][g]\
 [@PSueoka55133](usecases/nb3-1105.md)
-</td><td id=case-1106>
+</td></tr><tr><td id=case-1106>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]\
 [방송용 캐릭터 오버레이][g]\
@@ -543,12 +553,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]\
 [마우스 그림자극][g]\
 [@yihui_indie](usecases/nb3-1107.md)
-</td></tr><tr><td id=case-1185>
+</td><td id=case-1185>
 
 [<img src=assets/nb3/1185.jpg width=276>\
 릴리의 38개 레이어][g]\
 [@vivianhaydon](usecases/nb3-1185.md)
-</td><td id=case-1186>
+</td></tr><tr><td id=case-1186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]\
 [후드와 등불][g]\
@@ -558,12 +568,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]\
 [눈 깜박임 9단계][g]\
 [@HGNICK](usecases/nb3-1187.md)
-</td></tr><tr><td id=case-966>
+</td><td id=case-966>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]\
 [모바일 부품 77개][g]\
 [@hiyori_oshilife](usecases/nb3-966.md)
-</td><td id=case-967>
+</td></tr><tr><td id=case-967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]\
 [눈 깜박임 추적][g]\
@@ -573,12 +583,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]\
 [18겹 표정][g]\
 [@ryuyen316](usecases/nb3-968.md)
-</td></tr><tr><td id=case-969>
+</td><td id=case-969>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]\
 [방송 모델 내보내기][g]\
 [@shino_ojisan](usecases/nb3-969.md)
-</td><td id=case-970>
+</td></tr><tr><td id=case-970>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]\
 [OBS 표정 14종][g]\
@@ -588,12 +598,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]\
 [손동작 추적][g]\
 [@jjjContinue](usecases/nb3-971.md)
-</td></tr><tr><td id=case-972>
+</td><td id=case-972>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]\
 [음성 대시보드][g]\
 [@yuru_Ai_kun1](usecases/nb3-972.md)
-</td><td id=case-973>
+</td></tr><tr><td id=case-973>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]\
 [아바타 재구성][g]\
@@ -603,12 +613,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]\
 [PSD에서 WebGL2로][g]\
 [@TJJ_Investing](usecases/nb3-974.md)
-</td></tr><tr><td id=case-975>
+</td><td id=case-975>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]\
 [Cubism 자동화][g]\
 [@lnkiai](usecases/nb3-975.md)
-</td><td id=case-976>
+</td></tr><tr><td id=case-976>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]\
 [두 캐릭터 리깅][g]\
@@ -618,12 +628,12 @@ KKY의 50개 파츠][g]\
 [<img src=assets/nb3/977.jpg width=276>\
 입 모양 합성][g]\
 [@mitkusa](usecases/nb3-977.md)
-</td></tr><tr><td id=case-978>
+</td><td id=case-978>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]\
 [입 모양 보정][g]\
 [@violette_lrn](usecases/nb3-978.md)
-</td><td id=case-979>
+</td></tr><tr><td id=case-979>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]\
 [팔 변형][g]\
@@ -633,12 +643,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>\
 얼굴 확대 비교][g]\
 [@Neko_ai_p](usecases/nb3-980.md)
-</td></tr><tr><td id=case-981>
+</td><td id=case-981>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]\
 [78층 반복 동작][g]\
 [@Shin0Asta](usecases/nb3-981.md)
-</td><td id=case-982>
+</td></tr><tr><td id=case-982>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]\
 [양방향 조명][g]\
@@ -648,12 +658,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]\
 [노멀 맵 조명][g]\
 [@MAIOproject05](usecases/nb3-983.md)
-</td></tr><tr><td id=case-984>
+</td><td id=case-984>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]\
 [앞머리 그림자][g]\
 [@MAIOproject05](usecases/nb3-984.md)
-</td><td id=case-985>
+</td></tr><tr><td id=case-985>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]\
 [바탕화면 펫][g]\
@@ -663,12 +673,12 @@ KKY의 50개 파츠][g]\
 [<img src=assets/nb3/986.jpg width=276>\
 표정 파츠][g]\
 [@CatRick_A](usecases/nb3-986.md)
-</td></tr><tr><td id=case-841>
+</td><td id=case-841>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]\
 [22부위 아바타][g]\
 [@myuzezee](usecases/nb3-841.md)
-</td><td id=case-842>
+</td></tr><tr><td id=case-842>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]\
 [14겹 WebGL 아바타][g]\
@@ -678,12 +688,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]\
 [파츠 분리부터 뮤직비디오까지][g]\
 [@hxhsandy](usecases/nb3-843.md)
-</td></tr><tr><td id=case-844>
+</td><td id=case-844>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]\
 [음량 기반 입 모양][g]\
 [@jjjContinue](usecases/nb3-844.md)
-</td><td id=case-845>
+</td></tr><tr><td id=case-845>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]\
 [WebGL 캐릭터 조립][g]\
@@ -693,12 +703,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]\
 [머리카락과 눈동자][g]\
 [@SushiNFTart](usecases/nb3-846.md)
-</td></tr><tr><td id=case-847>
+</td><td id=case-847>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]\
 [Live2D 파츠 분리][g]\
 [@noeffortx](usecases/nb3-847.md)
-</td><td id=case-848>
+</td></tr><tr><td id=case-848>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]\
 [스마트폰 아바타][g]\
@@ -708,12 +718,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]\
 [가상 술집 주인][g]\
 [@uzumakichangam](usecases/nb3-849.md)
-</td></tr><tr><td id=case-850>
+</td><td id=case-850>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]\
 [대화형 WebGL 캐릭터][g]\
 [@RajanMCP](usecases/nb3-850.md)
-</td><td id=case-851>
+</td></tr><tr><td id=case-851>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]\
 [데스크톱 대화 친구][g]\
@@ -723,12 +733,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]\
 [VTuber 동작 시험][g]\
 [@UNfukashigi](usecases/nb3-852.md)
-</td></tr><tr><td id=case-853>
+</td><td id=case-853>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]\
 [캐릭터 반복 영상][g]\
 [@anemoia0409](usecases/nb3-853.md)
-</td><td id=case-854>
+</td></tr><tr><td id=case-854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]\
 [한 장으로 만든 아바타][g]\
@@ -738,12 +748,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]\
 [리깅의 한계][g]\
 [@OKAI_inin](usecases/nb3-855.md)
-</td></tr><tr><td id=case-819>
+</td><td id=case-819>
 
 [<img src=assets/nb3/819.jpg width=276>\
 손상된 두 레이어 복구][g]\
 [@somiya_621](usecases/nb3-819.md)
-</td><td id=case-816>
+</td></tr><tr><td id=case-816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]\
 [표정 부품 부족][g]\
@@ -753,12 +763,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]\
 [3D 표정 앱][g]\
 [@DrawnDoDrama](usecases/nb3-789.md)
-</td></tr><tr><td id=case-785>
+</td><td id=case-785>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]\
 [중력에 따른 머리카락][g]\
 [@hii_studio_jp](usecases/nb3-785.md)
-</td><td id=case-762>
+</td></tr><tr><td id=case-762>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]\
 [표정 타임라인][g]\
@@ -768,12 +778,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]\
 [음성 캐릭터][g]\
 [@nanaisaaaan](usecases/nb3-741.md)
-</td></tr><tr><td id=case-739>
+</td><td id=case-739>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]\
 [3DGS 안내원][g]\
 [@ogawakyo](usecases/nb3-739.md)
-</td><td id=case-724>
+</td></tr><tr><td id=case-724>
 
 [<img src=assets/nb3/724.jpg width=276>\
 아바타 왜곡][g]\
@@ -783,12 +793,12 @@ KKY의 50개 파츠][g]\
 [<img src=assets/nb3/723.jpg width=276>\
 네 개씩 분리][g]\
 [@EnigmA61060363](usecases/nb3-723.md)
-</td></tr><tr><td id=case-722>
+</td><td id=case-722>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]\
 [Astra 모핑][g]\
 [@kokushing](usecases/nb3-722.md)
-</td><td id=case-716>
+</td></tr><tr><td id=case-716>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]\
 [헤드폰 위치 수정][g]\
@@ -798,12 +808,12 @@ KKY의 50개 파츠][g]\
 [<img src=assets/nb3/715.jpg width=276>\
 리깅 기록][g]\
 [@sep_is_heim](usecases/nb3-715.md)
-</td></tr><tr><td id=case-714>
+</td><td id=case-714>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]\
 [Iki로 부품 구동][g]\
 [@ryoma_dq](usecases/nb3-714.md)
-</td><td id=case-713>
+</td></tr><tr><td id=case-713>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]\
 [개인 아바타 시험][g]\
@@ -813,12 +823,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]\
 [12초 반복 동작][g]\
 [@makeryinc](c/710.md)
-</td></tr><tr><td id=case-709>
+</td><td id=case-709>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]\
 [Live2D 동작 시험][g]\
 [@gongqing\_](usecases/nb3-709.md)
-</td><td id=case-708>
+</td></tr><tr><td id=case-708>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]\
 [입 모양 보간][g]\
@@ -828,12 +838,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]\
 [Claude Code 캐릭터 동작][g]\
 [@Bianca_AIart_mu](usecases/nb3-707.md)
-</td></tr><tr><td id=case-706>
+</td><td id=case-706>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]\
 [터치 표정 전환][g]\
 [@piyoroppi](usecases/nb3-706.md)
-</td><td id=case-705>
+</td></tr><tr><td id=case-705>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]\
 [HTML 얼굴 추적][g]\
@@ -843,12 +853,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]\
 [한 장으로 리깅하기][g]\
 [@coffeecake6124](usecases/nb3-702.md)
-</td></tr><tr><td id=case-701>
+</td><td id=case-701>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]\
 [음성 비주얼 노벨][g]\
 [@214Hh3](usecases/nb3-701.md)
-</td><td id=case-694>
+</td></tr><tr><td id=case-694>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]\
 [머리카락 리깅 비교][g]\
@@ -858,12 +868,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]\
 [44개 레이어의 조명][g]\
 [@pengx17](usecases/nb3-693.md)
-</td></tr><tr><td id=case-692>
+</td><td id=case-692>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]\
 [아홉 방향 시선][g]\
 [@Multi_Serio_Ai](usecases/nb3-692.md)
-</td><td id=case-691>
+</td></tr><tr><td id=case-691>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]\
 [WebGL2 얼굴 추적][g]\
@@ -873,12 +883,12 @@ KKY의 50개 파츠][g]\
 [<img src=assets/nb3/665.jpg width=276>\
 머리 추적 아바타에 필요한 에셋 준비하기][g]\
 [@ZziorizZz](usecases/665.md)
-</td></tr><tr><td id=case-664>
+</td><td id=case-664>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]\
 [설명 영상용 VTuber 아바타 만들기][g]\
 [@kyokoapplab](usecases/664.md)
-</td><td id=case-663>
+</td></tr><tr><td id=case-663>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]\
 [Claude로 만든 뷰어에서 레이어 일러스트 움직이기][g]\
@@ -888,12 +898,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]\
 [레이어 14개로 브라우저용 Live2D 리그 만들기][g]\
 [@ZYmvh](usecases/662.md)
-</td></tr><tr><td id=case-639>
+</td><td id=case-639>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]\
 [Nano Banana와 Antigravity로 캐릭터 일러스트 움직이기][g]\
 [@ShangW39731](usecases/639.md)
-</td><td id=case-638>
+</td></tr><tr><td id=case-638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]\
 [얼굴 추적 아바타 실시간 테스트하기][g]\
@@ -903,12 +913,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]\
 [리그의 감은 눈과 입 모양 교체하기][g]\
 [@yukidaruma05329](usecases/637.md)
-</td></tr><tr><td id=case-636>
+</td><td id=case-636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]\
 [오리지널 고래 아바타 시웨이양 리깅하기][g]\
 [@MarkBaii](usecases/636.md)
-</td><td id=case-635>
+</td></tr><tr><td id=case-635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]\
 [EvoLink Live2D 스킬로 인터랙티브 아바타 만들기][g]\
@@ -918,12 +928,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]\
 [인물 사진을 레이어로 나눠 눈을 깜빡이는 아바타 만들기][g]\
 [@ojigineko_tips](usecases/596.md)
-</td></tr><tr><td id=case-595>
+</td><td id=case-595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]\
 [Gemini에 각 파츠를 따로 요청해 Live2D 소재 분리하기][g]\
 [@sep_is_heim](usecases/595.md)
-</td><td id=case-531>
+</td></tr><tr><td id=case-531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]\
 [로컬 일러스트를 분할해 실시간 얼굴 추적에 연결하기][g]\
@@ -933,12 +943,12 @@ KKY의 50개 파츠][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]\
 [기본 HTML과 JavaScript로 2D 에셋 리깅하기][g]\
 [@21stSellout](usecases/530.md)
-</td></tr><tr><td id=case-529>
+</td><td id=case-529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]\
 [Codex로 가상 아바타 리깅하기][g]\
 [@koresukidayou](usecases/529.md)
-</td><td id=case-528>
+</td></tr><tr><td id=case-528>
 
 [<img src=assets/nb3/528.jpg width=276>\
 Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
@@ -948,12 +958,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]\
 [이미지 4장과 HTML 파일 하나로 아바타 움직이기][g]\
 [@nekomenboost](usecases/527.md)
-</td></tr><tr><td id=case-526>
+</td><td id=case-526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]\
 [게임 캐릭터를 Live2D 아바타로 리깅하기][g]\
 [@takashikiso](usecases/526.md)
-</td><td id=case-525>
+</td></tr><tr><td id=case-525>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]\
 [Antigravity에서 립싱크 아바타 만들기][g]\
@@ -963,12 +973,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]\
 [ElevenLabs로 레이어를 나눈 VTuber에 목소리 입히기][g]\
 [@niramayo2096](usecases/524.md)
-</td></tr><tr><td id=case-523>
+</td><td id=case-523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]\
 [스티커를 내보내는 브라우저 아바타 작업실 만들기][g]\
 [@yunfei_liu0216](usecases/523.md)
-</td><td id=case-522>
+</td></tr><tr><td id=case-522>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]\
 [여우 아바타에 움직이는 코 추가하기][g]\
@@ -978,12 +988,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]\
 [레이어 아트로 에이전트의 데스크톱 펫 개선하기][g]\
 [@ai_edisonZ](usecases/521.md)
-</td></tr><tr><td id=case-520>
+</td><td id=case-520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]\
 [아바타를 25개의 RGBA 파츠로 분리하기][g]\
 [@jiao_jian71924](usecases/520.md)
-</td><td id=case-519>
+</td></tr><tr><td id=case-519>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]\
 [웹캠 얼굴 추적을 지원하는 4K 아바타 리깅하기][g]\
@@ -993,12 +1003,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]\
 [원근감이 강한 포즈로 Live2D 작업 환경 재현하기][g]\
 [@Felixlmjz](usecases/518.md)
-</td></tr><tr><td id=case-517>
+</td><td id=case-517>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]\
 [웹캠으로 44개 파츠 아바타 움직이기][g]\
 [@jjjContinue](usecases/517.md)
-</td><td id=case-516>
+</td></tr><tr><td id=case-516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]\
 [캐릭터 좌표에 Live2D 레이어 맞추기][g]\
@@ -1008,12 +1018,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]\
 [Live2D 캐릭터를 부위별로 34개 파츠로 나누기][g]\
 [@videoai_otaku](c/509.md)
-</td></tr><tr><td id=case-508>
+</td><td id=case-508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]\
 [투명 PNG 29개로 복고풍 애니 캐릭터를 Godot에서 리깅하기][g]\
 [@KanaWorks_AI](usecases/508.md)
-</td><td id=case-507>
+</td></tr><tr><td id=case-507>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]\
 [Live2D 레이어 기획과 분리 자동화하기][g]\
@@ -1023,12 +1033,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]\
 [참조 이미지 한 장으로 28개 파츠 WebGL 아바타 만들기][g]\
 [@Mulight](usecases/506.md)
-</td></tr><tr><td id=case-502>
+</td><td id=case-502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]\
 [복잡한 자세에서 캐릭터 분리 테스트][g]\
 [@AiQLee](usecases/502.md)
-</td><td id=case-501>
+</td></tr><tr><td id=case-501>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]\
 [Live2D 준비 앱에서 18개 파츠 확인][g]\
@@ -1038,12 +1048,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]\
 [오디오 음량으로 SVG 캐릭터 입 모양 구동][g]\
 [@piyoroppi](usecases/500.md)
-</td></tr><tr><td id=case-499>
+</td><td id=case-499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]\
 [WebGL로 분리한 게임 캐릭터의 대기 동작 제작][g]\
 [@haiz_ai](usecases/499.md)
-</td><td id=case-498>
+</td></tr><tr><td id=case-498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]\
 [14개 레이어로 말하는 캐릭터 소개 제작][g]\
@@ -1053,12 +1063,12 @@ Live2D 레이어를 준비하고 리깅을 수작업으로 마무리하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]\
 [Cubism Editor에서 캐릭터 레이어 리깅][g]\
 [@naoyuki_okada](usecases/497.md)
-</td></tr><tr><td id=case-496>
+</td><td id=case-496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]\
 [분리한 아바타에 웹캠 추적 추가][g]\
 [@de_nier_ai](usecases/496.md)
-</td><td id=case-463>
+</td></tr><tr><td id=case-463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>\
 OBS에서 해설을 녹화할 가상 아바타 만들기][g]\
@@ -1068,12 +1078,12 @@ OBS에서 해설을 녹화할 가상 아바타 만들기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]\
 [캐릭터 일러스트를 30개 넘는 레이어로 나눠 아바타 움직이기][g]\
 [@AIiswonder](usecases/473.md)
-</td></tr><tr><td id=case-450>
+</td><td id=case-450>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]\
 [그림자 인형 캐릭터를 조작 가능한 2D 모델로 리깅][g]\
 [@eliza_huang](usecases/450.md)
-</td><td id=case-429>
+</td></tr><tr><td id=case-429>
 
 [<img src=assets/nb3/429.jpg width=276>\
 가려진 부분까지 채우는 Live2D 파츠 분리][g]\
@@ -1083,27 +1093,27 @@ OBS에서 해설을 녹화할 가상 아바타 만들기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]\
 [게임용 움직이는 스탠딩 일러스트 제작][g]\
 [@IHayato](usecases/424.md)
-</td></tr><tr><td id=case-399>
+</td><td id=case-399>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]\
 [분리된 레이어로 대기 모션 제작][g]\
 [@rororoAIrororo](usecases/399.md)
-</td><td id=case-301>
+</td></tr><tr><td id=case-301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]\
 [10개 레이어로 만든 사이버 여왕벌][g]\
 [@Pulsar_K_AI](usecases/301.md)
 </td><td id=case-290>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/949428b6c9.jpg width=276>\
+[<img src=assets/nb3/290.jpg width=276>\
 정지 이미지로 꽃잎 물리 효과를 넣은 Live2D풍 애니메이션 제작][g]\
 [@jorgecif](usecases/290.md)
-</td></tr><tr><td id=case-284>
+</td><td id=case-284>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]\
 [브라우저 캐릭터 리그에서 큰 고개 움직임 테스트][g]\
 [@snakeseas](usecases/284.md)
-</td><td id=case-215>
+</td></tr><tr><td id=case-215>
 
 [<img src=assets/nb3/215.jpg width=276>\
 네 레이어 마스코트를 HTML로 움직이기][g]\
@@ -1113,12 +1123,12 @@ OBS에서 해설을 녹화할 가상 아바타 만들기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [47개 파츠로 나눈 캐릭터에 얼굴 추적 적용][g]\
 [@misakagogogo](usecases/169.md)
-</td></tr><tr><td id=case-170>
+</td><td id=case-170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [DeepSeek 고래를 인터랙티브 Live2D 캐릭터로 만들기][g]\
 [@evanpunk2077](usecases/170.md)
-</td><td id=case-171>
+</td></tr><tr><td id=case-171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
@@ -1128,12 +1138,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]\
 [LivLiv-R3-NB로 2D 캐릭터 자동 리깅][g]\
 [@yeko_L](usecases/172.md)
-</td></tr><tr><td id=case-37>
+</td><td id=case-37>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]\
 [일러스트를 리깅해 Live2D풍 아바타 제작][g]\
 [@de_nier_ai](usecases/37.md)
-</td><td id=case-173>
+</td></tr><tr><td id=case-173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [분리한 일러스트 레이어를 WebGL로 애니메이션화][g]\
@@ -1143,12 +1153,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [순수 HTML·JavaScript로 생성 에셋 리깅][g]\
 [@dextune](usecases/98.md)
-</td></tr><tr><td id=case-41>
+</td><td id=case-41>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]\
 [Gemini Tasks에서 아바타 제작][g]\
 [@tetumemo](usecases/41.md)
-</td><td id=case-40>
+</td></tr><tr><td id=case-40>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]\
 [캐릭터 이미지 한 장으로 Live2D풍 애니메이션 제작][g]\
@@ -1158,12 +1168,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]\
 [전기 효과가 있는 의상의 캐릭터 애니메이션][g]\
 [@nemumusitocha](usecases/43.md)
-</td></tr><tr><td id=case-174>
+</td><td id=case-174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]\
 [각각 생성한 캐릭터 파츠를 Muse로 움직이기][g]\
 [@momotomo1](usecases/174.md)
-</td><td id=case-175>
+</td></tr><tr><td id=case-175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]\
 [움직이는 아바타를 Muse 채팅 및 음성과 연동][g]\
@@ -1173,24 +1183,24 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]\
 [요청 두 번으로 캐릭터 레이어 17개 추출][g]\
 [@rickye55](usecases/38.md)
-</td></tr><tr><td id=case-42>
+</td><td id=case-42>
 
 [<img src=assets/nb3/42.jpg width=276>\
 캐릭터에서 효과만 분리][g]\
 [@GianMattya](usecases/42.md)
-</td><td id=case-47>
+</td></tr><tr><td id=case-47>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]\
 [API 호출 한 번으로 캐릭터 부위 분리][g]\
 [@yugen_matuni](usecases/47.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 웹 디자인
 
-[패럴랙스 웹사이트](#web-parallax) (47) · [인터랙티브 웹사이트](#web-interactive) (143)
+[패럴랙스 웹사이트](#web-parallax) (47) · [인터랙티브 웹사이트](#web-interactive) (145)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="커뮤니티 웹사이트 사례 (30초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ 커뮤니티 웹사이트 사례 (30초)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="패럴랙스 스킬 (34초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ 패럴랙스 스킬 (34초)</a></sub></td></tr>
@@ -1238,12 +1248,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [@jaiatecontar](usecases/nb3-2018.md)
 </td><td id=case-2019>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68d09e2256.jpg width=276>\
+[<img src=assets/nb3/2019.jpg width=276>\
 시차 효과 · First Light][g]\
 [@tylerprogramming](c/2019.md)
 </td><td id=case-2020>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dca20a883c.jpg width=276>\
+[<img src=assets/nb3/2020.jpg width=276>\
 건축 연구 · Vermare][g]\
 [@kanada9832-droid](usecases/nb3-2020.md)
 </td></tr><tr><td id=case-1909>
@@ -1288,7 +1298,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [@Wesley-D5](usecases/nb3-1557.md)
 </td><td id=case-1439>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/863dfdb731.jpg width=276>\
+[<img src=assets/nb3/1439.jpg width=276>\
 커피 스크롤 장면][g]\
 [@eshaan-eshaan](usecases/nb3-1439.md)
 </td></tr><tr><td id=case-1332>
@@ -1459,72 +1469,82 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 인터랙티브 웹사이트
 
 <table><tbody valign=top>
-<tr><td id=case-2275 width=33%>
+<tr><td id=case-2382 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56c26d60d6.gif width=276>][g]\
+[인터랙티브 미리보기 · 2027][g]\
+[@Felixlmjz](usecases/nb3-2382.md)
+</td><td id=case-2411 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1f1eb491.gif width=276>][g]\
+[그림 단어장][g]\
+[@codersoar](usecases/nb3-2411.md)
+</td><td id=case-2275 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7fe2db229.gif width=276>][g]\
 [인터랙티브 미리보기 · 8][g]\
 [@jeffgrimes9](usecases/nb3-2275.md)
-</td><td id=case-2298 width=33%>
+</td></tr><tr><td id=case-2298>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18de19868c.jpg width=276>\
+[<img src=assets/nb3/2298.jpg width=276>\
 일러스트][g]\
 [@tanmayBeginsJourney](usecases/nb3-2298.md)
-</td><td id=case-2300 width=33%>
+</td><td id=case-2300>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666c928297.jpg width=276>\
+[<img src=assets/nb3/2300.jpg width=276>\
 자세 가이드][g]\
 [@vinaydotblog](usecases/nb3-2300.md)
-</td></tr><tr><td id=case-2318>
+</td><td id=case-2318>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204ffbda64.jpg width=276>\
 사무실 지도][g]\
 [@ez110kimo](usecases/nb3-2318.md)
-</td><td id=case-2118>
+</td></tr><tr><td id=case-2118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd188f7a5.jpg width=276>\
 조명 변경 · Cabin][g]\
 [@cadmusthefounder](usecases/nb3-2118.md)
 </td><td id=case-2119>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a81bd26e3.jpg width=276>\
+[<img src=assets/nb3/2119.jpg width=276>\
 조명 변경 · Hangar][g]\
 [@dominonotesexpert](usecases/nb3-2119.md)
-</td></tr><tr><td id=case-2120>
+</td><td id=case-2120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a57917c83.jpg width=276>\
 인터랙티브 미리보기 · Jingle Globe][g]\
 [@SlizerTheChosen](usecases/nb3-2120.md)
-</td><td id=case-2121>
+</td></tr><tr><td id=case-2121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/976090771a.jpg width=276>\
 건축 연구 · Aurora][g]\
 [@denysovski](usecases/nb3-2121.md)
 </td><td id=case-2122>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b00efc513.jpg width=276>\
+[<img src=assets/nb3/2122.jpg width=276>\
 바탕 화면 · City Pop][g]\
 [@Rozendecade](usecases/nb3-2122.md)
-</td></tr><tr><td id=case-2213>
+</td><td id=case-2213>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ac643b221.jpg width=276>\
+[<img src=assets/nb3/2213.jpg width=276>\
 바탕 화면 · HEX][g]\
 [@caomaowang1](usecases/nb3-2213.md)
-</td><td id=case-2017>
+</td></tr><tr><td id=case-2017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0555d1f7f6.gif width=276>][g]\
 [조명 변경 · Pagoda][g]\
 [@BeyondTheBoxCN](usecases/nb3-2017.md)
 </td><td id=case-2021>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce72fd3c86.jpg width=276>\
+[<img src=assets/nb3/2021.jpg width=276>\
 상대 크기 · ⚓][g]\
 [@idvorkin-ai-tools](usecases/nb3-2021.md)
-</td></tr><tr><td id=case-2022>
+</td><td id=case-2022>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg width=276>\
 지도 삽화 · 江南][g]\
 [@sliday](c/2022.md)
-</td><td id=case-1910>
+</td></tr><tr><td id=case-1910>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48038b7825.gif width=276>][g]\
 [종이 공예 · Three.js][g]\
@@ -1534,12 +1554,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0428c4cb.jpg width=276>\
 인터랙티브 미리보기 · Neon][g]\
 [@evanpunk2077](usecases/nb3-1911.md)
-</td></tr><tr><td id=case-1912>
+</td><td id=case-1912>
 
 [<img src=assets/nb3/1912.jpg width=276>\
 지도 삽화][g]\
 [@chltnstlf](usecases/nb3-1912.md)
-</td><td id=case-1756>
+</td></tr><tr><td id=case-1756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/593f4ca268.gif width=276>][g]\
 [캐릭터 리깅 · WebGL 2][g]\
@@ -1549,12 +1569,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf51f7cb6.gif width=276>][g]\
 [드래그로 돌리는 제품 · Gemini Omni][g]\
 [@bgungor44](usecases/nb3-1757.md)
-</td></tr><tr><td id=case-1758>
+</td><td id=case-1758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f53c7af6a1.gif width=276>][g]\
 [레이어 분리 · Espresso][g]\
 [@strapopovic](usecases/nb3-1758.md)
-</td><td id=case-1715>
+</td></tr><tr><td id=case-1715>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6701dec622.jpg width=276>\
 장면을 분리하고 조명 옮기기][g]\
@@ -1564,14 +1584,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1716.jpg width=276>\
 스크롤로 꽃다발을 바꾸는 꽃집][g]\
 [@spohgeboq](usecases/nb3-1716.md)
-</td></tr><tr><td id=case-1670>
+</td><td id=case-1670>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25be0dd508.gif width=276>][g]\
 [스크롤로 보는 묘목장과 너도밤나무의 성장][g]\
 [@FLX-357](usecases/nb3-1670.md)
-</td><td id=case-1692>
+</td></tr><tr><td id=case-1692>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3c6e1db88.jpg width=276>\
+[<img src=assets/nb3/1692.jpg width=276>\
 인물 누끼 세 장과 불이 켜지는 전구][g]\
 [@passerac01-creator](usecases/nb3-1692.md)
 </td><td id=case-1558>
@@ -1579,12 +1599,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]\
 [캐릭터 주변의 모래 입자][g]\
 [@parabell_life](usecases/nb3-1558.md)
-</td></tr><tr><td id=case-1559>
+</td><td id=case-1559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]\
 [AirPods로 조명 제어][g]\
 [@lahiru](usecases/nb3-1559.md)
-</td><td id=case-1560>
+</td></tr><tr><td id=case-1560>
 
 [<img src=assets/nb3/1560.jpg width=276>\
 한 방의 낮과 밤][g]\
@@ -1594,12 +1614,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]\
 [폴란드 밤길][g]\
 [@Greg_GL_87](usecases/nb3-1586.md)
-</td></tr><tr><td id=case-1588>
+</td><td id=case-1588>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]\
 [변신하는 뱀][g]\
 [@thtbee\_](usecases/nb3-1588.md)
-</td><td id=case-1590>
+</td></tr><tr><td id=case-1590>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]\
 [맨발 신발 상품 페이지][g]\
@@ -1609,12 +1629,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>\
 식민지 시대 사이트 삽화][g]\
 [@adriancs2](usecases/nb3-1440.md)
-</td></tr><tr><td id=case-1471>
+</td><td id=case-1471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]\
 [포인터 조명][g]\
 [@gcduncombe](usecases/nb3-1471.md)
-</td><td id=case-1472>
+</td></tr><tr><td id=case-1472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]\
 [검은 헬멧 소개 페이지][g]\
@@ -1624,12 +1644,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]\
 [표정 9개와 의상 7벌][g]\
 [@AI_swwww](c/1331.md)
-</td></tr><tr><td id=case-1333>
+</td><td id=case-1333>
 
 [<img src=assets/nb3/1333.jpg width=276>\
 세 가지 포트폴리오 경로][g]\
 [@HatoSei03](usecases/nb3-1333.md)
-</td><td id=case-1336>
+</td></tr><tr><td id=case-1336>
 
 [<img src=assets/nb3/1336.jpg width=276>\
 소리에 반응하는 잿빛 숲][g]\
@@ -1639,12 +1659,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]\
 [회전하는 비디오 선반][g]\
 [@BuildMotions](usecases/nb3-1343.md)
-</td></tr><tr><td id=case-1346>
+</td><td id=case-1346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]\
 [식물 포트폴리오의 잎 커서][g]\
 [@vamsibatchuk](usecases/nb3-1346.md)
-</td><td id=case-1347>
+</td></tr><tr><td id=case-1347>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]\
 [포장 상품 미리보기][g]\
@@ -1654,12 +1674,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]\
 [고양이 기념 앨범][g]\
 [@SKYEVAL_AI](usecases/nb3-1218.md)
-</td></tr><tr><td id=case-1219>
+</td><td id=case-1219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]\
 [Loopkin 캐릭터][g]\
 [@BuildMotions](usecases/nb3-1219.md)
-</td><td id=case-1220>
+</td></tr><tr><td id=case-1220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]\
 [유니폼 바꾸기][g]\
@@ -1669,12 +1689,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]\
 [연주하는 드럼 머신 사진][g]\
 [@gcduncombe](usecases/nb3-1221.md)
-</td></tr><tr><td id=case-1222>
+</td><td id=case-1222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]\
 [판타지 ASCII 카메라][g]\
 [@uzuki_aoba](usecases/nb3-1222.md)
-</td><td id=case-1223>
+</td></tr><tr><td id=case-1223>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]\
 [1995년 타임스 스퀘어][g]\
@@ -1684,12 +1704,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1287.jpg width=276>\
 포트폴리오 대표 이미지][g]\
 [@ululbiasaajaa](usecases/nb3-1287.md)
-</td></tr><tr><td id=case-1288>
+</td><td id=case-1288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]\
 [헤어라인 강철 배경][g]\
 [@scorpioboyznex](usecases/nb3-1288.md)
-</td><td id=case-1109>
+</td></tr><tr><td id=case-1109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]\
 [인테리어 81가지][g]\
@@ -1699,12 +1719,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]\
 [기울이면 빛나는 시계][g]\
 [@pootlepress](usecases/nb3-1110.md)
-</td></tr><tr><td id=case-1111>
+</td><td id=case-1111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]\
 [고양이 시선 9방향][g]\
 [@YouArtStudio](usecases/nb3-1111.md)
-</td><td id=case-1112>
+</td></tr><tr><td id=case-1112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]\
 [4중 가상 피팅룸][g]\
@@ -1714,12 +1734,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]\
 [WebGL 우주 여행][g]\
 [@Pulsar_K_AI](usecases/nb3-1113.md)
-</td></tr><tr><td id=case-1115>
+</td><td id=case-1115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]\
 [로봇 맞춤 상점][g]\
 [@ai_for_success](usecases/nb3-1115.md)
-</td><td id=case-1116>
+</td></tr><tr><td id=case-1116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]\
 [브라우저 체험 8종][g]\
@@ -1729,12 +1749,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>\
 가로등 7개 개별 조절][g]\
 [@spinorama](usecases/nb3-1188.md)
-</td></tr><tr><td id=case-1189>
+</td><td id=case-1189>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]\
 [손 장신구 착용][g]\
 [@jasondu](usecases/nb3-1189.md)
-</td><td id=case-1197>
+</td></tr><tr><td id=case-1197>
 
 [<img src=assets/nb3/1197.jpg width=276>\
 주얼리 매장의 낮과 밤][g]\
@@ -1744,12 +1764,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1097.jpg width=276>\
 마우스로 인물 사진 조명 바꾸기][g]\
 [@Druchiii](c/1097.md)
-</td></tr><tr><td id=case-988>
+</td><td id=case-988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]\
 [교토 골목 조명][g]\
 [@Jonathan360](c/988.md)
-</td><td id=case-989>
+</td></tr><tr><td id=case-989>
 
 [<img src=assets/nb3/989.jpg width=276>\
 6장으로 만든 MiniDV][g]\
@@ -1759,12 +1779,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]\
 [보석 레이어][g]\
 [@ai_for_success](usecases/nb3-990.md)
-</td></tr><tr><td id=case-991>
+</td><td id=case-991>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]\
 [비단 수묵화][g]\
 [@DerekNee](usecases/nb3-991.md)
-</td><td id=case-992>
+</td></tr><tr><td id=case-992>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]\
 [시안 웹 구현][g]\
@@ -1774,12 +1794,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]\
 [트럭 꾸미기][g]\
 [@ClearWindUS](usecases/nb3-993.md)
-</td></tr><tr><td id=case-994>
+</td><td id=case-994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]\
 [레이어 조합][g]\
 [@PhotoGarrido](usecases/nb3-994.md)
-</td><td id=case-995>
+</td></tr><tr><td id=case-995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]\
 [사진 한 장의 F40][g]\
@@ -1789,12 +1809,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1059.jpg width=276>\
 Muse 채팅 캐릭터][g]\
 [@star_rinrinrin](usecases/nb3-1059.md)
-</td></tr><tr><td id=case-856>
+</td><td id=case-856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]\
 [주얼리 착용][g]\
 [@SuiHuiJi](c/856.md)
-</td><td id=case-859>
+</td></tr><tr><td id=case-859>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]\
 [쇼윈도 옷 입히기][g]\
@@ -1804,12 +1824,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]\
 [인형 뽑기 조명 6개][g]\
 [@Astronaut_1216](c/860.md)
-</td></tr><tr><td id=case-861>
+</td><td id=case-861>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]\
 [촬영 세트 배치][g]\
 [@trillsapp](usecases/nb3-861.md)
-</td><td id=case-862>
+</td></tr><tr><td id=case-862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]\
 [제품 투시 슬라이더][g]\
@@ -1819,12 +1839,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]\
 [터치 일러스트][g]\
 [@ueueueda2002](usecases/nb3-863.md)
-</td></tr><tr><td id=case-864>
+</td><td id=case-864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]\
 [인형의 집 조작][g]\
 [@sanzi_sannzi](usecases/nb3-864.md)
-</td><td id=case-865>
+</td></tr><tr><td id=case-865>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]\
 [Three.js 레이어 뷰어][g]\
@@ -1834,12 +1854,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]\
 [뮤직비디오 탐색][g]\
 [@egebese](usecases/nb3-866.md)
-</td></tr><tr><td id=case-867>
+</td><td id=case-867>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]\
 [분해도 뷰어][g]\
 [@jiangding01](usecases/nb3-867.md)
-</td><td id=case-868>
+</td></tr><tr><td id=case-868>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]\
 [도시 그림을 코드로][g]\
@@ -1849,12 +1869,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]\
 [스크롤 의상 전환][g]\
 [@Scenario_gg](usecases/nb3-828.md)
-</td></tr><tr><td id=case-795>
+</td><td id=case-795>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]\
 [비 오는 밤의 등불][g]\
 [@ahajigu](usecases/nb3-795.md)
-</td><td id=case-808>
+</td></tr><tr><td id=case-808>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]\
 [그림자와 함께 이동][g]\
@@ -1864,12 +1884,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]\
 [촛불 설치 웹사이트][g]\
 [@MatoToushi](usecases/nb3-820.md)
-</td></tr><tr><td id=case-811>
+</td><td id=case-811>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]\
 [시안에서 웹까지][g]\
 [@0xGoldTooth](usecases/nb3-811.md)
-</td><td id=case-801>
+</td></tr><tr><td id=case-801>
 
 [<img src=assets/nb3/801.jpg width=276>\
 테마 전환 화면][g]\
@@ -1879,12 +1899,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]\
 [차 제조 스크롤][g]\
 [@Felixlmjz](usecases/nb3-780.md)
-</td></tr><tr><td id=case-745>
+</td><td id=case-745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]\
 [Three.js 상호작용][g]\
 [@nitishhdesai](usecases/nb3-745.md)
-</td><td id=case-732>
+</td></tr><tr><td id=case-732>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]\
 [고정 구도 제품 조명][g]\
@@ -1894,12 +1914,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]\
 [WebGL 눈 내리기][g]\
 [@currypurin](usecases/nb3-726.md)
-</td></tr><tr><td id=case-719>
+</td><td id=case-719>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]\
 [스크롤 레시피][g]\
 [@PixVerse](usecases/nb3-719.md)
-</td><td id=case-697>
+</td></tr><tr><td id=case-697>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]\
 [입체 카드 편집기][g]\
@@ -1909,12 +1929,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]\
 [사이버펑크 풍경을 웹 앱으로 만들기][g]\
 [@sigmode21](usecases/683.md)
-</td></tr><tr><td id=case-680>
+</td><td id=case-680>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]\
 [브라우저에서 작동하는 그림자 인형극 무대 만들기][g]\
 [@FiniYang](usecases/680.md)
-</td><td id=case-650>
+</td></tr><tr><td id=case-650>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]\
 [Monty와 Three.js로 NASA 사진 재현하기][g]\
@@ -1924,12 +1944,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]\
 [두 번째 방에 인터랙티브 조명 제어 추가하기][g]\
 [@rafiroutes](usecases/622.md)
-</td></tr><tr><td id=case-621>
+</td><td id=case-621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]\
 [Three.js로 미니어처 사이버 마을 탐색하기][g]\
 [@0xTanlang](usecases/621.md)
-</td><td id=case-620>
+</td></tr><tr><td id=case-620>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]\
 [Codex로 인터랙티브 에셋 데모 6개 만들기][g]\
@@ -1939,12 +1959,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]\
 [복고풍 아케이드 랜딩 페이지 만들기][g]\
 [@colerepo](usecases/619.md)
-</td></tr><tr><td id=case-568>
+</td><td id=case-568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]\
 [그림을 탐색 가능한 수수께끼 장면으로 바꾸기][g]\
 [@xiaolongc226](usecases/568.md)
-</td><td id=case-567>
+</td></tr><tr><td id=case-567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]\
 [투명 상품 스티커로 움직이는 상점 만들기][g]\
@@ -1954,12 +1974,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]\
 [R34 자동차 부품 인터랙티브 카탈로그 만들기][g]\
 [@kawasaki_aic](usecases/566.md)
-</td></tr><tr><td id=case-565>
+</td><td id=case-565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]\
 [좌석과 시간대별 레스토랑 전망 미리 보기][g]\
 [@fsm_shimizu](usecases/565.md)
-</td><td id=case-564>
+</td></tr><tr><td id=case-564>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]\
 [실내 간접조명 시뮬레이터 만들기][g]\
@@ -1969,12 +1989,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]\
 [구매 가능한 상품 장면에 초점 링 추가하기][g]\
 [@stanmikolajczyk](usecases/563.md)
-</td></tr><tr><td id=case-561>
+</td><td id=case-561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]\
 [스크롤에 동기화된 프레임으로 Canvas 페이지 움직이기][g]\
 [@dawei38](usecases/561.md)
-</td><td id=case-560>
+</td></tr><tr><td id=case-560>
 
 [<img src=assets/nb3/560.jpg width=276>\
 스크롤 효과가 있는 초콜릿 제품 사이트 만들기][g]\
@@ -1984,12 +2004,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]\
 [투명 이미지를 스크롤 웹사이트 스킬과 결합하기][g]\
 [@himanshubuildss](usecases/559.md)
-</td></tr><tr><td id=case-555>
+</td><td id=case-555>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]\
 [아이소메트릭 웹사이트에서 SVG 파츠 10개 움직이기][g]\
 [@husky\_\_create](usecases/555.md)
-</td><td id=case-474>
+</td></tr><tr><td id=case-474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]\
 [크루아상 스크롤 페이지를 산시성 국수 버전으로 바꾸기][g]\
@@ -1999,12 +2019,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]\
 [투명 이미지로 만드는 인터랙티브 축하 카드][g]\
 [@DDJCXX](usecases/417.md)
-</td></tr><tr><td id=case-366>
+</td><td id=case-366>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]\
 [연주 가능한 악기 8종에 생성한 패널 적용][g]\
 [@sunset_evm](usecases/366.md)
-</td><td id=case-347>
+</td></tr><tr><td id=case-347>
 
 [<img src=assets/nb3/347.jpg width=276>\
 투명 아이콘 에셋으로 웹사이트 개편][g]\
@@ -2014,12 +2034,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]\
 [스크롤에 맞춰 진저브레드 하우스 굽기][g]\
 [@MiraOnCode](usecases/345.md)
-</td></tr><tr><td id=case-328>
+</td><td id=case-328>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]\
 [오픈소스 캔버스 편집기 제작][g]\
 [@codyschneider](usecases/328.md)
-</td><td id=case-287>
+</td></tr><tr><td id=case-287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]\
 [lo-rain용 인터랙티브 배경화면 제작][g]\
@@ -2029,12 +2049,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]\
 [투명 소품 이미지로 가방 속 물건을 보여 주는 웹사이트 제작][g]\
 [@chanelluuh](usecases/282.md)
-</td></tr><tr><td id=case-271>
+</td><td id=case-271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]\
 [생성한 참고 이미지와 텍스처로 장면 구성][g]\
 [@exitcode0dev](usecases/271.md)
-</td><td id=case-266>
+</td></tr><tr><td id=case-266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]\
 [생성 이미지 두 장으로 3D 브랜드 도구 제작][g]\
@@ -2044,12 +2064,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]\
 [스크롤형 랜딩 페이지에 상품 이미지 활용][g]\
 [@brunosolenne](usecases/264.md)
-</td></tr><tr><td id=case-245>
+</td><td id=case-245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]\
 [사진으로 인터랙티브 웹 데모 세 가지 제작][g]\
 [@Infoxicador](usecases/245.md)
-</td><td id=case-209>
+</td></tr><tr><td id=case-209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]\
 [생성 이미지로 인터랙티브 데모 3종 제작][g]\
@@ -2059,12 +2079,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]\
 [생성한 재질 맵으로 인터랙티브 캔버스 재조명][g]\
 [@jie_taka25956](usecases/207.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [생성한 그래픽으로 브라우저 던전 게임 만들기][g]\
 [@akokoi1](usecases/182.md)
-</td><td id=case-181>
+</td></tr><tr><td id=case-181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]\
 [Nano Banana 3와 Gemini 4 Neon을 조합한 웹 데모][g]\
@@ -2074,12 +2094,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]\
 [Claude로 디자인 시안을 실제 웹사이트로 구현][g]\
 [@amananimates](usecases/179.md)
-</td></tr><tr><td id=case-178>
+</td><td id=case-178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [깊이 맵과 노멀 맵으로 인터랙티브 2.5D 장면 만들기][g]\
 [@yixiang6688](usecases/178.md)
-</td><td id=case-177>
+</td></tr><tr><td id=case-177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [5개 깊이 레이어로 워싱턴 스퀘어 아치 조명 바꾸기][g]\
@@ -2089,12 +2109,12 @@ Muse 채팅 캐릭터][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [분리한 일러스트 레이어를 WebGL로 애니메이션화][g]\
 [@kumi0708](usecases/173.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [@iamai_omni](usecases/171.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [DeepSeek 고래를 인터랙티브 Live2D 캐릭터로 만들기][g]\
@@ -2104,12 +2124,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [47개 파츠로 나눈 캐릭터에 얼굴 추적 적용][g]\
 [@misakagogogo](usecases/169.md)
-</td></tr><tr><td id=case-116>
+</td><td id=case-116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]\
 [인터랙티브 어드벤트 캘린더 만들기][g]\
 [@fofrAI](usecases/116.md)
-</td><td id=case-113>
+</td></tr><tr><td id=case-113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]\
 [Antigravity에서 웹페이지를 반복 수정][g]\
@@ -2119,12 +2139,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]\
 [평면 이미지로 인터랙티브 실내 장면 제작][g]\
 [@Angaisb\_](usecases/112.md)
-</td></tr><tr><td id=case-109>
+</td><td id=case-109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]\
 [페이스트리 일러스트를 인터랙티브 웹페이지로 변환][g]\
 [@viktoroddy](usecases/109.md)
-</td><td id=case-106>
+</td></tr><tr><td id=case-106>
 
 [<img src=assets/nb3/106.jpg width=276>\
 에이전트로 생성한 웹페이지 콘셉트 구현][g]\
@@ -2134,12 +2154,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]\
 [생성한 파노라마를 브라우저에서 보기][g]\
 [@Angaisb\_](usecases/104.md)
-</td></tr><tr><td id=case-101>
+</td><td id=case-101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [생성 맵으로 실시간 조명 재구성][g]\
 [@sunset_evm](usecases/101.md)
-</td><td id=case-99>
+</td></tr><tr><td id=case-99>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]\
 [Three.js로 브라우저 장면 애니메이션 제작][g]\
@@ -2149,12 +2169,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [순수 HTML·JavaScript로 생성 에셋 리깅][g]\
 [@dextune](usecases/98.md)
-</td></tr><tr><td id=case-97>
+</td><td id=case-97>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [인터랙티브 웹 장면 12개 제작][g]\
 [@boringmarketer](usecases/97.md)
-</td><td id=case-95>
+</td></tr><tr><td id=case-95>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]\
 [브라우저 콘셉트 이미지로 인터랙티브 웹사이트 제작][g]\
@@ -2164,17 +2184,17 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [참조 이미지로 투명 스프라이트를 만드는 도구][g]\
 [@fofrAI](usecases/88.md)
-</td></tr><tr><td id=case-87>
+</td><td id=case-87>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [브라우저에서 이미지 한 장의 조명 재구성][g]\
 [@xikhar](usecases/87.md)
-</td><td id=case-23>
+</td></tr><tr><td id=case-23>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
 [생성 맵 4종으로 도쿄 재즈 바의 조명 재구성][g]\
 [@m4lkxx](c/23.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -2182,7 +2202,7 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 
 ### 🎮 게임 개발
 
-[스프라이트와 스프라이트 시트](#game-sprites) (86) · [플레이 가능한 게임](#game-playable) (74) · [배경 및 기타 게임 에셋](#game-scenes) (87)
+[스프라이트와 스프라이트 시트](#game-sprites) (91) · [플레이 가능한 게임](#game-playable) (76) · [배경 및 기타 게임 에셋](#game-scenes) (89)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="커뮤니티 게임 사례 (28초)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ 커뮤니티 게임 사례 (28초)</a></sub></td></tr>
@@ -2193,44 +2213,69 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 #### 스프라이트와 스프라이트 시트
 
 <table><tbody valign=top>
-<tr><td id=case-2123 width=33%>
+<tr><td id=case-2344 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/341bc28bbc.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc36396ba5.gif width=276>][g]\
+[자세 가이드 · 2×2][g]\
+[@myriad_games](usecases/nb3-2344.md)
+</td><td id=case-2355 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31bced521e.jpg width=276>\
+스프라이트 시트 · Ronin][g]\
+[@lasombraz](usecases/nb3-2355.md)
+</td><td id=case-2357 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86b508f84f.jpg width=276>\
+스프라이트 시트 · Hamster][g]\
+[@samrahimi](usecases/nb3-2357.md)
+</td></tr><tr><td id=case-2362>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18cf8692c4.jpg width=276>\
+화면 아이콘 · Coffee][g]\
+[@fareza777](usecases/nb3-2362.md)
+</td><td id=case-2364>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91698750f5.jpg width=276>\
+스프라이트 시트 · HUD][g]\
+[@nd-rw](usecases/nb3-2364.md)
+</td><td id=case-2373>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9f4c9ab81.jpg width=276>\
+다각도 시점 · 01][g]\
+[@Author_COTD](usecases/nb3-2373.md)
+</td></tr><tr><td id=case-2123>
+
+[<img src=assets/nb3/2123.jpg width=276>\
 스프라이트 시트 · 9 → 16][g]\
 [@realBreezyBee](usecases/nb3-2123.md)
-</td><td id=case-2124 width=33%>
+</td><td id=case-2124>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d2719133.jpg width=276>\
+[<img src=assets/nb3/2124.jpg width=276>\
 픽셀 캐릭터 · 160×180][g]\
 [@KingofKnockout\_](usecases/nb3-2124.md)
-</td><td id=case-2125 width=33%>
+</td><td id=case-2126>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16dd73b8bc.jpg width=276>\
-스프라이트 시트 · Cursor Pet][g]\
-[@Ndqitisme](usecases/nb3-2125.md)
-</td></tr><tr><td id=case-2126>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ac4a9d970.jpg width=276>\
+[<img src=assets/nb3/2126.jpg width=276>\
 스프라이트 시트 · Slider][g]\
 [@zbryant2011](usecases/nb3-2126.md)
-</td><td id=case-2127>
+</td></tr><tr><td id=case-2127>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4497b80c2f.gif width=276>][g]\
 [캐릭터 설정화 · Pixelcraft][g]\
 [@Cayden970207](usecases/nb3-2127.md)
 </td><td id=case-2214>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/723474c3b5.jpg width=276>\
+[<img src=assets/nb3/2214.jpg width=276>\
 표면 텍스처 · 🎮][g]\
 [@lucianlamp](usecases/nb3-2214.md)
-</td></tr><tr><td id=case-2023>
+</td><td id=case-2023>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4b265a4ec5.jpg width=276>\
+[<img src=assets/nb3/2023.jpg width=276>\
 자세 가이드 · Blue Candy][g]\
 [@NoctisBellator\_](usecases/nb3-2023.md)
-</td><td id=case-2024>
+</td></tr><tr><td id=case-2024>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2317d33d01.jpg width=276>\
+[<img src=assets/nb3/2024.jpg width=276>\
 픽셀 캐릭터][g]\
 [@nexenjago-pixel](usecases/nb3-2024.md)
 </td><td id=case-1913>
@@ -2238,12 +2283,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=assets/nb3/1913.jpg width=276>\
 캐릭터 설정화 · SplitGeo][g]\
 [@konstantinesanikidze1-stack](usecases/nb3-1913.md)
-</td></tr><tr><td id=case-1914>
+</td><td id=case-1914>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b07a3de920.jpg width=276>\
 픽셀 캐릭터 · GPT × Gemini][g]\
 [@marcelinoribon](usecases/nb3-1914.md)
-</td><td id=case-1762>
+</td></tr><tr><td id=case-1762>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c0797cead.gif width=276>][g]\
 [노멀 맵 · HD-2D][g]\
@@ -2253,27 +2298,27 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c4ff24b60.gif width=276>][g]\
 [다각도 시점 · 17][g]\
 [@realBreezyBee](usecases/nb3-1769.md)
-</td></tr><tr><td id=case-1770>
+</td><td id=case-1770>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89383dba59.gif width=276>][g]\
 [스토리보드 · Three.js][g]\
 [@kevin_t_ngo](usecases/nb3-1770.md)
-</td><td id=case-1771>
+</td></tr><tr><td id=case-1771>
 
 [<img src=assets/nb3/1771.jpg width=276>\
 캐릭터 설정화 · Aether Arcade][g]\
 [@AREEB-AZHAR](usecases/nb3-1771.md)
 </td><td id=case-1772>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19c00804da.jpg width=276>\
+[<img src=assets/nb3/1772.jpg width=276>\
 캐릭터 설정화 · Nullshift][g]\
 [@Bytea-TechLab](usecases/nb3-1772.md)
-</td></tr><tr><td id=case-1773>
+</td><td id=case-1773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4732afa8b.jpg width=276>\
 다각도 시점 · Meridiano Cero][g]\
 [@wesppp10](usecases/nb3-1773.md)
-</td><td id=case-1814>
+</td></tr><tr><td id=case-1814>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/315da0c652.gif width=276>][g]\
 [픽셀 캐릭터 · Mothlyn][g]\
@@ -2283,12 +2328,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da7df90173.gif width=276>][g]\
 [로봇 오리의 앉기 동작 9컷][g]\
 [@SaschaHeyer](usecases/nb3-1718.md)
-</td></tr><tr><td id=case-1719>
+</td><td id=case-1719>
 
 [<img src=assets/nb3/1719.jpg width=276>\
 버블티 직원의 컵 흔들기 동작][g]\
 [@egonsung](usecases/nb3-1719.md)
-</td><td id=case-1671>
+</td></tr><tr><td id=case-1671>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89002492c9.gif width=276>][g]\
 [시트 10장에서 RPG 아이템 100개 추출][g]\
@@ -2298,12 +2343,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=assets/nb3/1672.jpg width=276>\
 몽유 캐릭터의 픽셀 동작 세 컷][g]\
 [@egonsung](usecases/nb3-1672.md)
-</td></tr><tr><td id=case-1673>
+</td><td id=case-1673>
 
 [<img src=assets/nb3/1673.jpg width=276>\
 추리 게임 증거물과 장소 시트][g]\
 [@OHoln](usecases/nb3-1673.md)
-</td><td id=case-1561>
+</td></tr><tr><td id=case-1561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27910679aa.gif width=276>][g]\
 [한 장에 담은 8방향 스프라이트][g]\
@@ -2313,12 +2358,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=assets/nb3/1562.jpg width=276>\
 총잡이와 니엔 전투 소재][g]\
 [@luyuan-cpp](usecases/nb3-1562.md)
-</td></tr><tr><td id=case-1649>
+</td><td id=case-1649>
 
 [<img src=assets/nb3/1649.jpg width=276>\
 해적선 다각도 설정화][g]\
 [@realBreezyBee](usecases/nb3-1649.md)
-</td><td id=case-1433>
+</td></tr><tr><td id=case-1433>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e0937d9a0.gif width=276>][g]\
 [해저 상점 UI 키트][g]\
@@ -2328,12 +2373,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=assets/nb3/1434.jpg width=276>\
 무기와 작가 초상][g]\
 [@Filojoan](usecases/nb3-1434.md)
-</td></tr><tr><td id=case-1438>
+</td><td id=case-1438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8df86a549.gif width=276>][g]\
 [게임 행성 곤충 캐릭터][g]\
 [@keremkilic5-eng](c/1438.md)
-</td><td id=case-1450>
+</td></tr><tr><td id=case-1450>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d62bb5d43f.gif width=276>][g]\
 [티라노 두 시점][g]\
@@ -2343,12 +2388,12 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe2cd0fdc4.gif width=276>][g]\
 [타격 효과 키프레임][g]\
 [@kevin_t_ngo](usecases/nb3-1452.md)
-</td></tr><tr><td id=case-1455>
+</td><td id=case-1455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76170f44ff.gif width=276>][g]\
 [제우스 스프라이트 복원][g]\
 [@egormerkushev](usecases/nb3-1455.md)
-</td><td id=case-1456>
+</td></tr><tr><td id=case-1456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00acff030a.gif width=276>][g]\
 [매치 3 화면 분리][g]\
@@ -2358,14 +2403,14 @@ KomaRig으로 일러스트 한 장을 인터랙티브 아바타로 변환][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64305a33e2.gif width=276>][g]\
 [픽셀 쌓기 소재집][g]\
 [@oliviermichon](usecases/nb3-1457.md)
-</td></tr><tr><td id=case-1459>
+</td><td id=case-1459>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dfd53919f.gif width=276>][g]\
 [픽셀 아바타 동작][g]\
 [@lucianlamp](usecases/nb3-1459.md)
-</td><td id=case-1461>
+</td></tr><tr><td id=case-1461>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef79a4d410.jpg width=276>\
+[<img src=assets/nb3/1461.jpg width=276>\
 RPG 만들기 전투 격자][g]\
 [@Inugami_jyun](usecases/nb3-1461.md)
 </td><td id=case-1348>
@@ -2373,12 +2418,12 @@ RPG 만들기 전투 격자][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f515fc5e2f.jpg width=276>\
 Godot 손동작 프레임][g]\
 [@mr_mods_yg](usecases/nb3-1348.md)
-</td></tr><tr><td id=case-1349>
+</td><td id=case-1349>
 
 [<img src=assets/nb3/1349.jpg width=276>\
 황무지 생존 게임 초상화][g]\
 [@masiegames](usecases/nb3-1349.md)
-</td><td id=case-1351>
+</td></tr><tr><td id=case-1351>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e95731a088.gif width=276>][g]\
 [검객 전투 프레임][g]\
@@ -2388,12 +2433,12 @@ Godot 손동작 프레임][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36bc99c138.gif width=276>][g]\
 [부대 스프라이트 제작][g]\
 [@\_\_orderandchaos](usecases/nb3-1352.md)
-</td></tr><tr><td id=case-1355>
+</td><td id=case-1355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/302e85ea3c.gif width=276>][g]\
 [해전 보드게임 함선][g]\
 [@calvincbzhang](usecases/nb3-1355.md)
-</td><td id=case-1224>
+</td></tr><tr><td id=case-1224>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/423cece724.gif width=276>][g]\
 [절벽 자동 타일][g]\
@@ -2403,12 +2448,12 @@ Godot 손동작 프레임][g]\
 [<img src=assets/nb3/1225.jpg width=276>\
 픽셀 격자 정리][g]\
 [@the0ryu](usecases/nb3-1225.md)
-</td></tr><tr><td id=case-1227>
+</td><td id=case-1227>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1da7d3b80c.jpg width=276>\
+[<img src=assets/nb3/1227.jpg width=276>\
 캐릭터 8방향][g]\
 [@Garyumaru](usecases/nb3-1227.md)
-</td><td id=case-1238>
+</td></tr><tr><td id=case-1238>
 
 [<img src=assets/nb3/1238.jpg width=276>\
 Richa 동작][g]\
@@ -2418,12 +2463,12 @@ Richa 동작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f2f3b8f17.gif width=276>][g]\
 [네 방향 픽셀 인형][g]\
 [@evanpunk2077](usecases/nb3-1117.md)
-</td></tr><tr><td id=case-1126>
+</td><td id=case-1126>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c2fd34d7.gif width=276>][g]\
 [옛 스프라이트 복원][g]\
 [@egormerkushev](usecases/nb3-1126.md)
-</td><td id=case-1095>
+</td></tr><tr><td id=case-1095>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/475fc20999.gif width=276>][g]\
 [사이버펑크 캐릭터 걷기 8프레임][g]\
@@ -2433,12 +2478,12 @@ Richa 동작][g]\
 [<img src=assets/nb3/1000.jpg width=276>\
 뒷모습 보행 비교][g]\
 [@CmUWe6Ayha7pSC0](usecases/nb3-1000.md)
-</td></tr><tr><td id=case-1001>
+</td><td id=case-1001>
 
 [<img src=assets/nb3/1001.jpg width=276>\
 자세 전이][g]\
 [@gt_eros](usecases/nb3-1001.md)
-</td><td id=case-1002>
+</td></tr><tr><td id=case-1002>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f5b9f34a.gif width=276>][g]\
 [8프레임 크기][g]\
@@ -2448,12 +2493,12 @@ Richa 동작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/190382a1af.gif width=276>][g]\
 [스프라이트 복원][g]\
 [@seledka_vodka](usecases/nb3-1003.md)
-</td></tr><tr><td id=case-879>
+</td><td id=case-879>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eecfe2d3e3.gif width=276>][g]\
 [8방향 스프라이트][g]\
 [@Cayden970207](usecases/nb3-879.md)
-</td><td id=case-880>
+</td></tr><tr><td id=case-880>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d113791941.gif width=276>][g]\
 [달리기 오류][g]\
@@ -2463,12 +2508,12 @@ Richa 동작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8f57af2d5.gif width=276>][g]\
 [PolySprite 정렬][g]\
 [@VexSta7](usecases/nb3-881.md)
-</td></tr><tr><td id=case-882>
+</td><td id=case-882>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfee605aea.gif width=276>][g]\
 [게임 캐릭터 동작][g]\
 [@kabakabakaba](usecases/nb3-882.md)
-</td><td id=case-883>
+</td></tr><tr><td id=case-883>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3fa323d85c.jpg width=276>\
 픽셀 캐릭터][g]\
@@ -2478,12 +2523,12 @@ Richa 동작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/901aa1fd96.jpg width=276>\
 NPC 스프라이트 제작][g]\
 [@Cayden970207](usecases/nb3-700.md)
-</td></tr><tr><td id=case-536>
+</td><td id=case-536>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac2e103ce2.gif width=276>][g]\
 [스프라이트 발 위치를 맞추고 알파 경계 정리하기][g]\
 [@kajianAI](usecases/536.md)
-</td><td id=case-537>
+</td></tr><tr><td id=case-537>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5401bc192.gif width=276>][g]\
 [Nano Banana 3의 게임 스프라이트 생성 테스트하기][g]\
@@ -2493,12 +2538,12 @@ NPC 스프라이트 제작][g]\
 [<img src=assets/nb3/653.jpg width=276>\
 골격 포즈 가이드로 스프라이트 4개 렌더링하기][g]\
 [@akakuma0219](usecases/653.md)
-</td></tr><tr><td id=case-646>
+</td><td id=case-646>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c363646f21.gif width=276>][g]\
 [연말 스프라이트로 프렌치 불도그 움직이기][g]\
 [@guillaumesimon](usecases/646.md)
-</td><td id=case-645>
+</td></tr><tr><td id=case-645>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c440f36a09.gif width=276>][g]\
 [Gemini 스프라이트로 프레임 애니메이션 테스트하기][g]\
@@ -2508,12 +2553,12 @@ NPC 스프라이트 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b1daa2226.gif width=276>][g]\
 [픽셀 아트 탑에 글리치 반복 애니메이션 넣기][g]\
 [@richellie27](usecases/598.md)
-</td></tr><tr><td id=case-541>
+</td><td id=case-541>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dab3b62c4.gif width=276>][g]\
 [정지 스프라이트 시트를 이어 진화 애니메이션 만들기][g]\
 [@pure_chartist](usecases/541.md)
-</td><td id=case-539>
+</td></tr><tr><td id=case-539>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb0f6c9aa1.gif width=276>][g]\
 [픽셀 아트 애니메이션 20프레임의 정렬 테스트하기][g]\
@@ -2523,12 +2568,12 @@ NPC 스프라이트 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c10a69e6d2.gif width=276>][g]\
 [스프라이트 16프레임을 오디오와 동기화하기][g]\
 [@rikard_io](c/538.md)
-</td></tr><tr><td id=case-514>
+</td><td id=case-514>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/096ee2d63a.gif width=276>][g]\
 [9프레임 스프라이트 시트를 스펙트로그램과 맞추기][g]\
 [@tetumemo](usecases/514.md)
-</td><td id=case-512>
+</td></tr><tr><td id=case-512>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/961795ea85.gif width=276>][g]\
 [픽셀 아트 달리기 애니메이션의 스킨 바꾸기][g]\
@@ -2538,12 +2583,12 @@ NPC 스프라이트 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49763b7520.gif width=276>][g]\
 [자체 도구로 생성 스프라이트 애니메이션 제작][g]\
 [@BrentLynch](usecases/341.md)
-</td></tr><tr><td id=case-315>
+</td><td id=case-315>
 
 [<img src=assets/nb3/315.jpg width=276>\
 생성 이미지를 깔끔한 픽셀 격자로 변환][g]\
 [@gamebert0](usecases/315.md)
-</td><td id=case-313>
+</td></tr><tr><td id=case-313>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba22d520ec.gif width=276>][g]\
 [생성한 게임 스프라이트에서 효과음 디코딩][g]\
@@ -2553,12 +2598,12 @@ NPC 스프라이트 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3591f0beb.gif width=276>][g]\
 [생성한 픽셀 아트 에셋을 Aseprite에서 회전][g]\
 [@artlantiko](usecases/298.md)
-</td></tr><tr><td id=case-261>
+</td><td id=case-261>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed2118a298.gif width=276>][g]\
 [스프라이트 시트와 디코딩 가능한 효과음 동시 생성][g]\
 [@fofrAI](c/261.md)
-</td><td id=case-234>
+</td></tr><tr><td id=case-234>
 
 [<img src=assets/nb3/234.jpg width=276>\
 게임용 픽셀 아트 에셋 생성][g]\
@@ -2568,12 +2613,12 @@ NPC 스프라이트 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]\
 [격자에 맞는 픽셀 아트와 노멀 맵 생성][g]\
 [@0x0funky](usecases/192.md)
-</td></tr><tr><td id=case-191>
+</td><td id=case-191>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601930525d.jpg width=276>\
 Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [@LyalinDotCom](usecases/191.md)
-</td><td id=case-186>
+</td></tr><tr><td id=case-186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df97d5168a.gif width=276>][g]\
 [픽셀 아트를 레이어로 그리고 격자에 맞추기][g]\
@@ -2583,12 +2628,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=assets/nb3/184.jpg width=276>\
 픽셀 아트 애니메이션을 한 번에 생성][g]\
 [@MozeTech](usecases/184.md)
-</td></tr><tr><td id=case-183>
+</td><td id=case-183>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/372a74907f.gif width=276>][g]\
 [프롬프트 하나로 캐릭터 5명의 동작 시퀀스 생성][g]\
 [@solotop999](usecases/183.md)
-</td><td id=case-153>
+</td></tr><tr><td id=case-153>
 
 [<img src=assets/nb3/153.jpg width=276>\
 동일한 참조 격자로 픽셀 아트 테스트][g]\
@@ -2598,12 +2643,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=assets/nb3/149.jpg width=276>\
 동일한 네온 픽셀 아트 과제 비교][g]\
 [@blueemi99](usecases/149.md)
-</td></tr><tr><td id=case-108>
+</td><td id=case-108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/404fa7257d.gif width=276>][g]\
 [공개 게임 아트 실험 모음 살펴보기][g]\
 [@photonstorm](usecases/108.md)
-</td><td id=case-107>
+</td></tr><tr><td id=case-107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3e52f6bca.gif width=276>][g]\
 [픽셀 아트·애니메이션 프레임·3면도 테스트][g]\
@@ -2613,17 +2658,17 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=assets/nb3/102.jpg width=276>\
 격자를 복셀 모델로 채우기][g]\
 [@Angaisb\_](usecases/102.md)
-</td></tr><tr><td id=case-89>
+</td><td id=case-89>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]\
 [스켈레톤 리그에 맞춰 픽셀 아트 고양이 그리기][g]\
 [@gtanczyk](usecases/89.md)
-</td><td id=case-88>
+</td></tr><tr><td id=case-88>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [참조 이미지로 투명 스프라이트를 만드는 도구][g]\
 [@fofrAI](usecases/88.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -2631,27 +2676,37 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 #### 플레이 가능한 게임
 
 <table><tbody valign=top>
-<tr><td id=case-2128 width=33%>
+<tr><td id=case-2378 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddbbc8ad2.gif width=276>][g]\
+[플레이 가능한 시제품 · 01][g]\
+[@Arwfa27](usecases/nb3-2378.md)
+</td><td id=case-2426 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c50c2eba47.gif width=276>][g]\
+[플레이 가능한 시제품 · Moritsu][g]\
+[@tangelov_1989](usecases/nb3-2426.md)
+</td><td id=case-2128 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d89f7ca28c.gif width=276>][g]\
 [픽셀 캐릭터 · Pixel Valley][g]\
 [@Cayden970207](usecases/nb3-2128.md)
-</td><td id=case-2129 width=33%>
+</td></tr><tr><td id=case-2129>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/732bf1f6e3.jpg width=276>\
 플레이 가능한 시제품 · TaperTou][g]\
 [@loicdelaunay](usecases/nb3-2129.md)
-</td><td id=case-2130 width=33%>
+</td><td id=case-2130>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09257c10d1.jpg width=276>\
+[<img src=assets/nb3/2130.jpg width=276>\
 일러스트 · Cheeky Cabinet][g]\
 [@samrahimi](usecases/nb3-2130.md)
-</td></tr><tr><td id=case-2025>
+</td><td id=case-2025>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b817962eef.gif width=276>][g]\
 [노멀 맵 · Thornbeak][g]\
 [@tangelov_1989](usecases/nb3-2025.md)
-</td><td id=case-1915>
+</td></tr><tr><td id=case-1915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94e1312a53.gif width=276>][g]\
 [플레이 가능한 시제품 · 寒灯雪驿][g]\
@@ -2661,12 +2716,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/099346f2d7.gif width=276>][g]\
 [플레이 가능한 시제품 · Godot][g]\
 [@honordevs](usecases/nb3-1916.md)
-</td></tr><tr><td id=case-1917>
+</td><td id=case-1917>
 
 [<img src=assets/nb3/1917.jpg width=276>\
 플레이 가능한 시제품 · Bladestorm Arena][g]\
 [@enderify](usecases/nb3-1917.md)
-</td><td id=case-1918>
+</td></tr><tr><td id=case-1918>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0df00c17f2.gif width=276>][g]\
 [플레이 가능한 시제품 · Three.js][g]\
@@ -2676,12 +2731,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6692bb906.gif width=276>][g]\
 [플레이 가능한 시제품 · Tripo][g]\
 [@luccacerf](usecases/nb3-1919.md)
-</td></tr><tr><td id=case-1766>
+</td><td id=case-1766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d052b9c0.gif width=276>][g]\
 [플레이 가능한 시제품 · Noel Overdrive][g]\
 [@ByteAndBoti](usecases/nb3-1766.md)
-</td><td id=case-1767>
+</td></tr><tr><td id=case-1767>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85073bbfbb.gif width=276>][g]\
 [플레이 가능한 시제품 · Godot 4][g]\
@@ -2691,12 +2746,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbeb586b69.jpg width=276>\
 캐릭터 리깅 · Mixamo][g]\
 [@itaibenamram](usecases/nb3-1768.md)
-</td></tr><tr><td id=case-1720>
+</td><td id=case-1720>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e60d20723.jpg width=276>\
+[<img src=assets/nb3/1720.jpg width=276>\
 스티커로 꾸미는 버섯 집][g]\
 [@bjartelund](c/1720.md)
-</td><td id=case-1721>
+</td></tr><tr><td id=case-1721>
 
 [<img src=assets/nb3/1721.jpg width=276>\
 괴담 현장 다섯 곳을 조사하는 카드 게임][g]\
@@ -2706,27 +2761,27 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2c901ffe.jpg width=276>\
 코딩으로 진행하는 비잔틴 플랫폼 게임][g]\
 [@piotrwolkowski](usecases/nb3-1723.md)
-</td></tr><tr><td id=case-1674>
+</td><td id=case-1674>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b06014aa68.gif width=276>][g]\
 [카드 일러스트와 게임 코드 분업][g]\
 [@ryannoonan5](usecases/nb3-1674.md)
-</td><td id=case-1565>
+</td></tr><tr><td id=case-1565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>\
 민주주의 틀린 그림 찾기][g]\
 [@mattsue1003](usecases/nb3-1565.md)
 </td><td id=case-1566>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e1912b7244.jpg width=276>\
+[<img src=assets/nb3/1566.jpg width=276>\
 그리스 섬의 네 풍선][g]\
 [@detherionx](usecases/nb3-1566.md)
-</td></tr><tr><td id=case-1567>
+</td><td id=case-1567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>\
 화산 경기장 결투][g]\
 [@Py14aK](usecases/nb3-1567.md)
-</td><td id=case-1591>
+</td></tr><tr><td id=case-1591>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]\
 [추억의 모바일 게임][g]\
@@ -2736,12 +2791,12 @@ Neon으로 만들 게임의 그래픽 에셋 생성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]\
 [Godot 마을 PlopTown][g]\
 [@indrazm](usecases/nb3-1614.md)
-</td></tr><tr><td id=case-1435>
+</td><td id=case-1435>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd02e1239.jpg width=276>\
+[<img src=assets/nb3/1435.jpg width=276>\
 숨은 태양 비주얼 노벨][g]\
 [@anpesetskaya](usecases/nb3-1435.md)
-</td><td id=case-1436>
+</td></tr><tr><td id=case-1436>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>\
 Unity 양배추 구출][g]\
@@ -2751,12 +2806,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]\
 [등불지기의 모험][g]\
 [@zyinghai](usecases/nb3-1451.md)
-</td></tr><tr><td id=case-1453>
+</td><td id=case-1453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]\
 [360도 하늘과 썰매][g]\
 [@Atlas3DAI](usecases/nb3-1453.md)
-</td><td id=case-1460>
+</td></tr><tr><td id=case-1460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]\
 [걸어 다니는 픽셀 마을][g]\
@@ -2766,12 +2821,12 @@ Unity 양배추 구출][g]\
 [<img src=assets/nb3/1335.jpg width=276>\
 크리스마스 저장소 퍼즐][g]\
 [@CharlyCastrejon](usecases/nb3-1335.md)
-</td></tr><tr><td id=case-1353>
+</td><td id=case-1353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]\
 [걸어 다니는 픽셀 사무실][g]\
 [@evanpunk2077](usecases/nb3-1353.md)
-</td><td id=case-1228>
+</td></tr><tr><td id=case-1228>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]\
 [로봇 점프 테스트][g]\
@@ -2781,12 +2836,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]\
 [손동작 그림자극][g]\
 [@soloplayer_lee](usecases/nb3-1229.md)
-</td></tr><tr><td id=case-1230>
+</td><td id=case-1230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]\
 [횡스크롤 복도][g]\
 [@joeychilson](c/1230.md)
-</td><td id=case-1231>
+</td></tr><tr><td id=case-1231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]\
 [우키요에 산책][g]\
@@ -2796,12 +2851,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]\
 [공중 화풍 전환][g]\
 [@sunset_evm](usecases/nb3-1232.md)
-</td></tr><tr><td id=case-1233>
+</td><td id=case-1233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]\
 [시바견 보행 참고][g]\
 [@NotInYourFeed](usecases/nb3-1233.md)
-</td><td id=case-1234>
+</td></tr><tr><td id=case-1234>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]\
 [Neon Order 지도][g]\
@@ -2811,12 +2866,12 @@ Unity 양배추 구출][g]\
 [<img src=assets/nb3/1239.jpg width=276>\
 붉은 여관의 표정][g]\
 [@byronzen](usecases/nb3-1239.md)
-</td></tr><tr><td id=case-1119>
+</td><td id=case-1119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]\
 [두 화면의 고양이 검사][g]\
 [@Delroy715](usecases/nb3-1119.md)
-</td><td id=case-1120>
+</td></tr><tr><td id=case-1120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]\
 [횡스크롤 게임 생성기][g]\
@@ -2826,27 +2881,27 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]\
 [미적분 비주얼 노벨][g]\
 [@AlexTanbz](usecases/nb3-1121.md)
-</td></tr><tr><td id=case-1122>
+</td><td id=case-1122>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]\
 [펠리컨 경기장][g]\
 [@zhkepq](usecases/nb3-1122.md)
-</td><td id=case-1125>
+</td></tr><tr><td id=case-1125>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]\
 [크로스 플랫폼 2D 게임][g]\
 [@Pumpnasterr](usecases/nb3-1125.md)
 </td><td id=case-1096>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fd721984b.jpg width=276>\
+[<img src=assets/nb3/1096.jpg width=276>\
 안데스 지붕 위를 나는 종이비행기][g]\
 [@dbanegasl](c/1096.md)
-</td></tr><tr><td id=case-996>
+</td><td id=case-996>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]\
 [플레이 가능한 픽셀 맵][g]\
 [@lucianlamp](usecases/nb3-996.md)
-</td><td id=case-997>
+</td></tr><tr><td id=case-997>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]\
 [횡스크롤 격투][g]\
@@ -2856,12 +2911,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]\
 [360° 탐험 게임][g]\
 [@soyukke_game](usecases/nb3-884.md)
-</td></tr><tr><td id=case-885>
+</td><td id=case-885>
 
 [<img src=assets/nb3/885.jpg width=276>\
 색칠 게임][g]\
 [@antonyaigc](usecases/nb3-885.md)
-</td><td id=case-886>
+</td></tr><tr><td id=case-886>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]\
 [기계 숨은그림찾기][g]\
@@ -2871,12 +2926,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]\
 [걸어 다니는 교토][g]\
 [@adayer\_](usecases/nb3-813.md)
-</td></tr><tr><td id=case-696>
+</td><td id=case-696>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]\
 [6층 횡스크롤 게임][g]\
 [@UT_Codex](c/696.md)
-</td><td id=case-740>
+</td></tr><tr><td id=case-740>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]\
 [세로 게임 6종][g]\
@@ -2886,12 +2941,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]\
 [농장 게임][g]\
 [@0xBakeer](usecases/nb3-799.md)
-</td></tr><tr><td id=case-647>
+</td><td id=case-647>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]\
 [깊이 레이어를 활용해 횡스크롤 게임 만들기][g]\
 [@xiangjun666\_](usecases/647.md)
-</td><td id=case-615>
+</td></tr><tr><td id=case-615>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]\
 [생성한 장면을 3D 에셋으로 바꾸기][g]\
@@ -2901,12 +2956,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]\
 [플레이 가능한 브라우저 전략 게임 스테이지 7개 만들기][g]\
 [@bofindsdaily](usecases/614.md)
-</td></tr><tr><td id=case-545>
+</td><td id=case-545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]\
 [생성 이미지로 2D RPG 만들기][g]\
 [@21stSellout](usecases/545.md)
-</td><td id=case-544>
+</td></tr><tr><td id=case-544>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]\
 [장면 에셋으로 포인트 앤 클릭 어드벤처 만들기][g]\
@@ -2916,12 +2971,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]\
 [책상을 플레이할 수 있는 미니 골프 코스로 바꾸기][g]\
 [@ishuagra02](usecases/543.md)
-</td></tr><tr><td id=case-534>
+</td><td id=case-534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]\
 [Google Flow로 픽셀 액션 게임 만들기][g]\
 [@arito_si](usecases/534.md)
-</td><td id=case-533>
+</td></tr><tr><td id=case-533>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]\
 [생성형 에셋으로 병원을 배경으로 한 아케이드 게임 만들기][g]\
@@ -2931,12 +2986,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]\
 [캐릭터 스프라이트 시트로 미니게임 만들기][g]\
 [@That1AiGuy](usecases/513.md)
-</td></tr><tr><td id=case-503>
+</td><td id=case-503>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]\
 [이미지 에셋으로 플레이 가능한 픽셀 아레나 제작][g]\
 [@kevin_t_ngo](usecases/503.md)
-</td><td id=case-410>
+</td></tr><tr><td id=case-410>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]\
 [생성한 아트로 2.5D 메트로배니아 프로토타입 제작][g]\
@@ -2946,12 +3001,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]\
 [생성 이미지 13장으로 플레이 가능한 스케이트보드 게임 제작][g]\
 [@scottcents](usecases/408.md)
-</td></tr><tr><td id=case-349>
+</td><td id=case-349>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]\
 [픽셀 아트로 파리 횡스크롤 게임 프로토타입 제작][g]\
 [@rnaud](usecases/349.md)
-</td><td id=case-338>
+</td></tr><tr><td id=case-338>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]\
 [콘셉트 이미지 한 장으로 브라우저 RPG 제작][g]\
@@ -2961,12 +3016,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]\
 [생성한 세계 이미지 한 장을 플레이 가능한 게임으로 변환][g]\
 [@Aygramm\_](usecases/331.md)
-</td></tr><tr><td id=case-326>
+</td><td id=case-326>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]\
 [복고풍 사막 RTS 프로토타입 제작][g]\
 [@akartit](usecases/326.md)
-</td><td id=case-295>
+</td></tr><tr><td id=case-295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]\
 [생성 에셋으로 플레이 가능한 사무라이 보스전 제작][g]\
@@ -2976,12 +3031,12 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]\
 [Spawn과 Nano Banana 3로 인디 게임 제작][g]\
 [@Pumpnasterr](usecases/277.md)
-</td></tr><tr><td id=case-270>
+</td><td id=case-270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]\
 [장면 이미지를 플레이 가능한 3D 프로토타입으로 변환][g]\
 [@\_yatharthg](usecases/270.md)
-</td><td id=case-227>
+</td></tr><tr><td id=case-227>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]\
 [Antigravity에서 플레이 가능한 게임 프로토타입 제작][g]\
@@ -2991,17 +3046,17 @@ Unity 양배추 구출][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [생성한 그래픽으로 브라우저 던전 게임 만들기][g]\
 [@akokoi1](usecases/182.md)
-</td></tr><tr><td id=case-105>
+</td><td id=case-105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>\
 Cyber Steel 게임 시제품 제작][g]\
 [@LyalinDotCom](usecases/105.md)
-</td><td id=case-90>
+</td></tr><tr><td id=case-90>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]\
 [이미지 한 장으로 플레이 가능한 게임 시제품 제작][g]\
 [@henrik_gombos](usecases/90.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -3009,57 +3064,67 @@ Cyber Steel 게임 시제품 제작][g]\
 #### 배경 및 기타 게임 에셋
 
 <table><tbody valign=top>
-<tr><td id=case-2276 width=33%>
+<tr><td id=case-2358 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ab716c06e.jpg width=276>\
+배경 콘셉트 · Elmwood Trail][g]\
+[@salaheddine-11](usecases/nb3-2358.md)
+</td><td id=case-2431 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b30144660.jpg width=276>\
+배경 콘셉트 · FPS][g]\
+[@melten](usecases/nb3-2431.md)
+</td><td id=case-2276 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f51ccf129.gif width=276>][g]\
 [밤의 마을][g]\
 [@YorusDevs](usecases/nb3-2276.md)
-</td><td id=case-2315 width=33%>
+</td></tr><tr><td id=case-2315>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b30db60244.gif width=276>][g]\
 [배경 콘셉트][g]\
 [@don56palmer](usecases/nb3-2315.md)
-</td><td id=case-2329 width=33%>
+</td><td id=case-2329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2f4ea805f.gif width=276>][g]\
 [배경 콘셉트][g]\
 [@majidmanzarpour](usecases/nb3-2329.md)
-</td></tr><tr><td id=case-2131>
+</td><td id=case-2131>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/34750bbaef.jpg width=276>\
+[<img src=assets/nb3/2131.jpg width=276>\
 표면 텍스처 · Three.js][g]\
 [@CzidorImre](usecases/nb3-2131.md)
-</td><td id=case-2132>
+</td></tr><tr><td id=case-2132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12286a82b9.jpg width=276>\
 화면 아이콘 · 2K][g]\
 [@AJMZBXS](usecases/nb3-2132.md)
 </td><td id=case-2133>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35c638209f.jpg width=276>\
+[<img src=assets/nb3/2133.jpg width=276>\
 캐릭터 설정화 · 16][g]\
 [@ZAIBITECH12](usecases/nb3-2133.md)
-</td></tr><tr><td id=case-2134>
+</td><td id=case-2134>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3b832ba03.jpg width=276>\
+[<img src=assets/nb3/2134.jpg width=276>\
 스토리보드 · 16:9][g]\
 [@yoonzzi-hi](usecases/nb3-2134.md)
-</td><td id=case-2135>
+</td></tr><tr><td id=case-2135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dba8ab572.jpg width=276>\
 화면 아이콘 · Crust &amp; Crumb][g]\
 [@fareza777](usecases/nb3-2135.md)
 </td><td id=case-2136>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11d7caee8a.jpg width=276>\
+[<img src=assets/nb3/2136.jpg width=276>\
 화면 아이콘 · Dune Caravan][g]\
 [@fareza777](usecases/nb3-2136.md)
-</td></tr><tr><td id=case-2253>
+</td><td id=case-2253>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcb0c3ebd7.jpg width=276>\
+[<img src=assets/nb3/2253.jpg width=276>\
 일러스트 · ❄][g]\
 [@O3FLynMfpm1TW3N](usecases/nb3-2253.md)
-</td><td id=case-2026>
+</td></tr><tr><td id=case-2026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f3471c076.gif width=276>][g]\
 [배경 콘셉트 · WWII][g]\
@@ -3069,29 +3134,29 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/223e7c668e.gif width=276>][g]\
 [배경 콘셉트 · 🛵][g]\
 [@Abdulsalam32x](usecases/nb3-2027.md)
-</td></tr><tr><td id=case-2028>
+</td><td id=case-2028>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f922bce16.gif width=276>][g]\
 [배경 콘셉트 · 🐋][g]\
 [@Cayden970207](usecases/nb3-2028.md)
-</td><td id=case-2029>
+</td></tr><tr><td id=case-2029>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2590ce57e1.jpg width=276>\
 다각도 시점 · ⚽][g]\
 [@wyzga](usecases/nb3-2029.md)
 </td><td id=case-2030>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb61724a00.jpg width=276>\
+[<img src=assets/nb3/2030.jpg width=276>\
 배경 콘셉트 · Workshop][g]\
 [@fareza777](usecases/nb3-2030.md)
-</td></tr><tr><td id=case-2032>
+</td><td id=case-2032>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9380e48ac.jpg width=276>\
+[<img src=assets/nb3/2032.jpg width=276>\
 배경 콘셉트 · Dune][g]\
 [@kvorschk](usecases/nb3-2032.md)
-</td><td id=case-2033>
+</td></tr><tr><td id=case-2033>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6155f2e40.jpg width=276>\
+[<img src=assets/nb3/2033.jpg width=276>\
 일러스트 · Title][g]\
 [@sulan195](usecases/nb3-2033.md)
 </td><td id=case-1920>
@@ -3099,12 +3164,12 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=assets/nb3/1920.jpg width=276>\
 배경 콘셉트 · Blender][g]\
 [@mukuro_shiki](usecases/nb3-1920.md)
-</td></tr><tr><td id=case-1921>
+</td><td id=case-1921>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/853a842099.jpg width=276>\
 표면 텍스처][g]\
 [@tanmay-ai-hash](usecases/nb3-1921.md)
-</td><td id=case-1922>
+</td></tr><tr><td id=case-1922>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6415ac0871.jpg width=276>\
 배경 콘셉트 · Halifax][g]\
@@ -3114,12 +3179,12 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b6ef2873.gif width=276>][g]\
 [노멀 맵 · Godot][g]\
 [@littlelilis](usecases/nb3-1763.md)
-</td></tr><tr><td id=case-1764>
+</td><td id=case-1764>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f352a8014b.gif width=276>][g]\
 [배경 콘셉트 · MiniMax][g]\
 [@HayattiQ](usecases/nb3-1764.md)
-</td><td id=case-1765>
+</td></tr><tr><td id=case-1765>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95fd3e81d5.gif width=276>][g]\
 [배경 콘셉트 · Astra][g]\
@@ -3129,12 +3194,12 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47415b2075.gif width=276>][g]\
 [배경 콘셉트 · Pacific Court][g]\
 [@techhalla](usecases/nb3-1830.md)
-</td></tr><tr><td id=case-1861>
+</td><td id=case-1861>
 
 [<img src=assets/nb3/1861.jpg width=276>\
 배경 콘셉트 · AGY][g]\
 [@gtanczyk](usecases/nb3-1861.md)
-</td><td id=case-1862>
+</td></tr><tr><td id=case-1862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8500de0d93.jpg width=276>\
 배경 콘셉트 · GT2][g]\
@@ -3144,12 +3209,12 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8404a19475.jpg width=276>\
 브롱크스 거리와 격투가 초상화][g]\
 [@paulortpo](usecases/nb3-1722.md)
-</td></tr><tr><td id=case-1725>
+</td><td id=case-1725>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4636bef7d.jpg width=276>\
+[<img src=assets/nb3/1725.jpg width=276>\
 전투에 따라 조명이 바뀌는 경기장][g]\
 [@rrodrig003](usecases/nb3-1725.md)
-</td><td id=case-1675>
+</td></tr><tr><td id=case-1675>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg width=276>\
 고양이 스프라이트 세 장으로 만든 표지][g]\
@@ -3159,12 +3224,12 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d388fd375c.jpg width=276>\
 다 함께 즐기는 축제 마을의 포즈 시트][g]\
 [@alchemyagentic](usecases/nb3-1676.md)
-</td></tr><tr><td id=case-1677>
+</td><td id=case-1677>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c80daee97.gif width=276>][g]\
 [칼 콘셉트에서 1인칭 화면까지][g]\
 [@chazm_ball](usecases/nb3-1677.md)
-</td><td id=case-1678>
+</td></tr><tr><td id=case-1678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f831afcb.gif width=276>][g]\
 [의상이 다양한 NPC 참고화][g]\
@@ -3174,14 +3239,14 @@ Cyber Steel 게임 시제품 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38e869002f.gif width=276>][g]\
 [게임 화면 한 장으로 비교한 UI 시안][g]\
 [@chazm_ball](usecases/nb3-1679.md)
-</td></tr><tr><td id=case-1563>
+</td><td id=case-1563>
 
 [<img src=assets/nb3/1563.jpg width=276>\
 육각 타일 설날 전장][g]\
 [@luyuan-cpp](usecases/nb3-1563.md)
-</td><td id=case-1564>
+</td></tr><tr><td id=case-1564>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e3c74e00d.jpg width=276>\
+[<img src=assets/nb3/1564.jpg width=276>\
 Steelwake 로딩 화면][g]\
 [@fairy-pitta](usecases/nb3-1564.md)
 </td><td id=case-1437>
@@ -3189,12 +3254,12 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>\
 9칸 등각 거리][g]\
 [@cayden970207](usecases/nb3-1437.md)
-</td></tr><tr><td id=case-1454>
+</td><td id=case-1454>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/449de44ebc.jpg width=276>\
+[<img src=assets/nb3/1454.jpg width=276>\
 잠수 게임 콘셉트][g]\
 [@jasteinerman](usecases/nb3-1454.md)
-</td><td id=case-1458>
+</td></tr><tr><td id=case-1458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]\
 [카드 게임 시작 화면][g]\
@@ -3204,12 +3269,12 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]\
 [픽셀 거리 선명화][g]\
 [@eliza_huang](usecases/nb3-1462.md)
-</td></tr><tr><td id=case-1350>
+</td><td id=case-1350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]\
 [여우 길의 네 레이어][g]\
 [@achabuild](usecases/nb3-1350.md)
-</td><td id=case-1354>
+</td></tr><tr><td id=case-1354>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]\
 [게임 예고편의 UI와 텍스처][g]\
@@ -3219,14 +3284,14 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]\
 [픽셀 레코드 바][g]\
 [@Cayden970207](usecases/nb3-1226.md)
-</td></tr><tr><td id=case-1235>
+</td><td id=case-1235>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]\
 [공포 배경의 일관성][g]\
 [@pepper0man](usecases/nb3-1235.md)
-</td><td id=case-1236>
+</td></tr><tr><td id=case-1236>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b2fb24a8a.jpg width=276>\
+[<img src=assets/nb3/1236.jpg width=276>\
 사실적인 게임 참고][g]\
 [@adarshmotion](usecases/nb3-1236.md)
 </td><td id=case-1237>
@@ -3234,12 +3299,12 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>\
 마을의 세 가지 분위기][g]\
 [@littlelilis](usecases/nb3-1237.md)
-</td></tr><tr><td id=case-1240>
+</td><td id=case-1240>
 
 [<img src=assets/nb3/1240.jpg width=276>\
 등불 봉인][g]\
 [@sculptuscode](usecases/nb3-1240.md)
-</td><td id=case-1118>
+</td></tr><tr><td id=case-1118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>\
 마을 부품 48개][g]\
@@ -3249,12 +3314,12 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>\
 산길 코스 설계][g]\
 [@mertcobanov](usecases/nb3-1123.md)
-</td></tr><tr><td id=case-1124>
+</td><td id=case-1124>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]\
 [종이 세계의 시차][g]\
 [@fsm_shimizu](usecases/nb3-1124.md)
-</td><td id=case-1177>
+</td></tr><tr><td id=case-1177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]\
 [레이싱카 4면도][g]\
@@ -3264,12 +3329,12 @@ Steelwake 로딩 화면][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>\
 카트 코스 배경][g]\
 [@rootsglasssupplyco](usecases/nb3-1190.md)
-</td></tr><tr><td id=case-1196>
+</td><td id=case-1196>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>\
 요새 배경][g]\
 [@JustinCarmony](usecases/nb3-1196.md)
-</td><td id=case-1198>
+</td></tr><tr><td id=case-1198>
 
 [<img src=assets/nb3/1198.jpg width=276>\
 게임 화면 개편][g]\
@@ -3279,12 +3344,12 @@ Steelwake 로딩 화면][g]\
 [<img src=assets/nb3/1099.jpg width=276>\
 Embervale 배경과 탐험가 초상화][g]\
 [@amongusDoes](usecases/nb3-1099.md)
-</td></tr><tr><td id=case-998>
+</td><td id=case-998>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]\
 [픽셀 충돌][g]\
 [@Cayden970207](usecases/nb3-998.md)
-</td><td id=case-999>
+</td></tr><tr><td id=case-999>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]\
 [사진 속 걷기][g]\
@@ -3294,27 +3359,27 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=assets/nb3/1004.jpg width=276>\
 전략 게임 초상화][g]\
 [@NickEMoran](usecases/nb3-1004.md)
-</td></tr><tr><td id=case-1005>
+</td><td id=case-1005>
 
 [<img src=assets/nb3/1005.jpg width=276>\
 게임 콘셉트 아트][g]\
 [@orcdev](usecases/nb3-1005.md)
-</td><td id=case-1006>
+</td></tr><tr><td id=case-1006>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>\
 야구 게임 그래픽][g]\
 [@PinstripeDerek](usecases/nb3-1006.md)
 </td><td id=case-1007>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4610e6c9ca.jpg width=276>\
+[<img src=assets/nb3/1007.jpg width=276>\
 텍스트로 그린 배경][g]\
 [@ShinChven](usecases/nb3-1007.md)
-</td></tr><tr><td id=case-887>
+</td><td id=case-887>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]\
 [전투 배경 깊이][g]\
 [@DangoRin](usecases/nb3-887.md)
-</td><td id=case-888>
+</td></tr><tr><td id=case-888>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]\
 [방 안의 손전등][g]\
@@ -3324,12 +3389,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]\
 [기둥 뒤 빛][g]\
 [@ottershrine](usecases/nb3-889.md)
-</td></tr><tr><td id=case-890>
+</td><td id=case-890>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]\
 [판타지 스프라이트][g]\
 [@Cayden970207](usecases/nb3-890.md)
-</td><td id=case-891>
+</td></tr><tr><td id=case-891>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]\
 [퀘스트 그림의 3D화][g]\
@@ -3339,12 +3404,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=assets/nb3/892.jpg width=276>\
 게임용 염소][g]\
 [@gt_eros](usecases/nb3-892.md)
-</td></tr><tr><td id=case-894>
+</td><td id=case-894>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]\
 [픽셀 배경 레이어][g]\
 [@artlantiko](usecases/nb3-894.md)
-</td><td id=case-754>
+</td></tr><tr><td id=case-754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>\
 고밀도 픽셀 맵][g]\
@@ -3354,12 +3419,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]\
 [움직이는 NPC를 게임 장면에 통합하기][g]\
 [@Cayden970207](usecases/660.md)
-</td></tr><tr><td id=case-376>
+</td><td id=case-376>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]\
 [Godot 그레이박스에 맞춰 배경 레이어 교체][g]\
 [@HospitalityMack](usecases/376.md)
-</td><td id=case-720>
+</td></tr><tr><td id=case-720>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]\
 [Spine 몬스터][g]\
@@ -3369,12 +3434,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]\
 [그려 넣은 관절 표시를 Roblox 포즈로 변환하기][g]\
 [@YorusDevs](usecases/649.md)
-</td></tr><tr><td id=case-540>
+</td><td id=case-540>
 
 [<img src=assets/nb3/540.jpg width=276>\
 캐릭터 설정 시트를 게임 에셋으로 만들기][g]\
 [@rhizanthemum](usecases/540.md)
-</td><td id=case-535>
+</td></tr><tr><td id=case-535>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]\
 [미로의 정답을 게임 지도에 직접 그리기][g]\
@@ -3384,12 +3449,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]\
 [절차적으로 생성한 울타리와 풀밭 렌더링하기][g]\
 [@JungleSilicon](usecases/464.md)
-</td></tr><tr><td id=case-395>
+</td><td id=case-395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>\
 포인트 앤 클릭 어드벤처 게임 배경][g]\
 [@javilopen](c/395.md)
-</td><td id=case-352>
+</td></tr><tr><td id=case-352>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>\
 게임 화면을 여섯 레이어로 분리][g]\
@@ -3399,12 +3464,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]\
 [콘셉트 아트로 탐색 가능한 석호 제작][g]\
 [@morsenxxx](usecases/333.md)
-</td></tr><tr><td id=case-296>
+</td><td id=case-296>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]\
 [한 장의 그림을 나눠 게임 스테이지로][g]\
 [@toorigin](usecases/296.md)
-</td><td id=case-288>
+</td></tr><tr><td id=case-288>
 
 [<img src=assets/nb3/288.jpg width=276>\
 게임 에셋 생성과 출력 크기 조정][g]\
@@ -3414,12 +3479,12 @@ Embervale 배경과 탐험가 초상화][g]\
 [<img src=assets/nb3/194.jpg width=276>\
 Tripo 3D 모델링용 이미지 준비][g]\
 [@LidaMidorin](usecases/194.md)
-</td></tr><tr><td id=case-188>
+</td><td id=case-188>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>\
 Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [@spawn](usecases/188.md)
-</td><td id=case-110>
+</td></tr><tr><td id=case-110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]\
 [Google Antigravity에서 게임 에셋 개발][g]\
@@ -3429,12 +3494,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]\
 [캐릭터 시점 이미지 4장을 Tripo 멀티뷰에 입력][g]\
 [@OdinLovis](usecases/93.md)
-</td></tr><tr><td id=case-92>
+</td><td id=case-92>
 
 [<img src=assets/nb3/92.jpg width=276>\
 생성한 3면도를 Tripo 3D 모델로 변환][g]\
 [@de_nier_ai](usecases/92.md)
-</td><td id=case-45>
+</td></tr><tr><td id=case-45>
 
 [<img src=assets/nb3/45.jpg width=276>\
 3면도에서 일러스트 화풍 유지][g]\
@@ -3444,7 +3509,7 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=assets/nb3/6.jpg width=276>\
 지도 핀을 등각 투영 랜드마크로 변환][g]\
 [@tetumemo](c/6.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -3452,27 +3517,82 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 ### 🧊 3D 텍스처와 Blender
 
 <table><tbody valign=top>
-<tr><td id=case-2341 width=33%>
+<tr><td id=case-2345 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ee9007a74.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1302fa464d.gif width=276>][g]\
+[캐릭터 리깅 · 43][g]\
+[@afonsoliveirac](usecases/nb3-2345.md)
+</td><td id=case-2346 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e64cfe26ab.jpg width=276>\
+캐릭터 리깅 · Opus][g]\
+[@FeoMatif](usecases/nb3-2346.md)
+</td><td id=case-2347 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d4a24626.jpg width=276>\
+다각도 시점 · Opus][g]\
+[@theIcreator](usecases/nb3-2347.md)
+</td></tr><tr><td id=case-2356>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9c86c767e.jpg width=276>\
+표면 텍스처 · Three.js][g]\
+[@kenken64](usecases/nb3-2356.md)
+</td><td id=case-2367>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2fa2fb1ea.gif width=276>][g]\
+[표면 텍스처 · 6×6][g]\
+[@fujiahuan0924](usecases/nb3-2367.md)
+</td><td id=case-2368>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b3b37471c.gif width=276>][g]\
+[다각도 시점 · Blender][g]\
+[@okansariirmak](usecases/nb3-2368.md)
+</td></tr><tr><td id=case-2372>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffdc1f4248.gif width=276>][g]\
+[노멀 맵 · 01][g]\
+[@fabdreamai](usecases/nb3-2372.md)
+</td><td id=case-2379>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36838a7c69.gif width=276>][g]\
+[노멀 맵 · 100,000][g]\
+[@nagi_aiwatch](usecases/nb3-2379.md)
+</td><td id=case-2380>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff28ab9789.jpg width=276>\
+노멀 맵 · 02][g]\
+[@piyo621](usecases/nb3-2380.md)
+</td></tr><tr><td id=case-2385>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfb03d8335.jpg width=276>\
+배경 콘셉트 · 1960][g]\
+[@endlesshybrids](usecases/nb3-2385.md)
+</td><td id=case-2403>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48fe6f56a2.gif width=276>][g]\
+[캐릭터 리깅 · Muse][g]\
+[@condzxyz](usecases/nb3-2403.md)
+</td><td id=case-2341>
+
+[<img src=assets/nb3/2341.jpg width=276>\
 3D 얼굴 정렬][g]\
 [@BOT81630755](usecases/nb3-2341.md)
-</td><td id=case-2137 width=33%>
+</td></tr><tr><td id=case-2137>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4474450328.gif width=276>][g]\
 [표면 텍스처 · Blender][g]\
 [@ailker](usecases/nb3-2137.md)
-</td><td id=case-2138 width=33%>
+</td><td id=case-2138>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e290d5f83b.jpg width=276>\
+[<img src=assets/nb3/2138.jpg width=276>\
 다각도 시점 · Boar][g]\
 [@ctacquet](usecases/nb3-2138.md)
-</td></tr><tr><td id=case-2139>
+</td><td id=case-2139>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c6b15b5e.jpg width=276>\
+[<img src=assets/nb3/2139.jpg width=276>\
 표면 텍스처 · Petalwake][g]\
 [@jjcm](usecases/nb3-2139.md)
-</td><td id=case-2172>
+</td></tr><tr><td id=case-2172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb65b908cf.gif width=276>][g]\
 [다각도 시점 · 24][g]\
@@ -3482,12 +3602,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29747b5a27.gif width=276>][g]\
 [다각도 시점 · Ashen][g]\
 [@embw_l0x](usecases/nb3-2234.md)
-</td></tr><tr><td id=case-2239>
+</td><td id=case-2239>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ece9e711d7.gif width=276>][g]\
 [다각도 시점 · Blender][g]\
 [@marsekujo](usecases/nb3-2239.md)
-</td><td id=case-2252>
+</td></tr><tr><td id=case-2252>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24e535ccc5.gif width=276>][g]\
 [조명 변경 · C++17][g]\
@@ -3497,12 +3617,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/234fee3c86.gif width=276>][g]\
 [노멀 맵 · Moritsu][g]\
 [@tangelov_1989](usecases/nb3-2034.md)
-</td></tr><tr><td id=case-2035>
+</td><td id=case-2035>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1b9066a6.gif width=276>][g]\
 [노멀 맵 · Opus][g]\
 [@yskim_3271](usecases/nb3-2035.md)
-</td><td id=case-2036>
+</td></tr><tr><td id=case-2036>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a964b3e2c4.gif width=276>][g]\
 [얼굴 추적 · 3DGS][g]\
@@ -3512,29 +3632,29 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a08eb80b6.gif width=276>][g]\
 [다각도 시점 · Kong][g]\
 [@xwyAdam](usecases/nb3-2037.md)
-</td></tr><tr><td id=case-2038>
+</td><td id=case-2038>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/236eb31afd.jpg width=276>\
+[<img src=assets/nb3/2038.jpg width=276>\
 자세 가이드 · T][g]\
 [@wyzga](usecases/nb3-2038.md)
-</td><td id=case-2039>
+</td></tr><tr><td id=case-2039>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aed719945b.jpg width=276>\
+[<img src=assets/nb3/2039.jpg width=276>\
 다각도 시점 · Phantom][g]\
 [@RayanYousef](usecases/nb3-2039.md)
 </td><td id=case-2040>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/899fd60284.jpg width=276>\
+[<img src=assets/nb3/2040.jpg width=276>\
 표면 텍스처 · Voxel][g]\
 [@bahrs_trench](usecases/nb3-2040.md)
-</td></tr><tr><td id=case-2041>
+</td><td id=case-2041>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaaf4cabf4.jpg width=276>\
+[<img src=assets/nb3/2041.jpg width=276>\
 다각도 시점 · Blender][g]\
 [@tyw_3d](usecases/nb3-2041.md)
-</td><td id=case-2042>
+</td></tr><tr><td id=case-2042>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/840ab7b591.jpg width=276>\
+[<img src=assets/nb3/2042.jpg width=276>\
 자세 가이드 · Tripo][g]\
 [@eta1ia](usecases/nb3-2042.md)
 </td><td id=case-2043>
@@ -3542,12 +3662,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4164b932.gif width=276>][g]\
 [매치 컷 · Blender][g]\
 [@ponzponz15](usecases/nb3-2043.md)
-</td></tr><tr><td id=case-1923>
+</td><td id=case-1923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg width=276>\
 표면 텍스처 · TSL][g]\
 [@togethermisaka-ctrl](c/1923.md)
-</td><td id=case-1924>
+</td></tr><tr><td id=case-1924>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d93eeb38d7.gif width=276>][g]\
 [코트 UV 전개도 · R15][g]\
@@ -3557,12 +3677,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb92dec299.gif width=276>][g]\
 [강설 시뮬레이션 · Kyoto][g]\
 [@KanaWorks_AI](usecases/nb3-1925.md)
-</td></tr><tr><td id=case-1926>
+</td><td id=case-1926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21d0f9c023.gif width=276>][g]\
 [노멀 맵 · Opus][g]\
 [@gamemangaanime](usecases/nb3-1926.md)
-</td><td id=case-1927>
+</td></tr><tr><td id=case-1927>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0993f460bb.gif width=276>][g]\
 [레이어 분리 · T-pose][g]\
@@ -3572,12 +3692,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86e62b0f06.gif width=276>][g]\
 [다각도 시점 · Tripo][g]\
 [@Xu88084202](usecases/nb3-1928.md)
-</td></tr><tr><td id=case-1929>
+</td><td id=case-1929>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32b1f11cba.gif width=276>][g]\
 [캐릭터 설정화 · Blender][g]\
 [@kuromame_buchi](usecases/nb3-1929.md)
-</td><td id=case-1930>
+</td></tr><tr><td id=case-1930>
 
 [<img src=assets/nb3/1930.jpg width=276>\
 레이어 분리 · Tripo][g]\
@@ -3587,12 +3707,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23c31ef9fb.gif width=276>][g]\
 [머리카락 맞춤 · Yura][g]\
 [@hii_studio_jp](usecases/nb3-1931.md)
-</td></tr><tr><td id=case-1932>
+</td><td id=case-1932>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b260b6b8b.gif width=276>][g]\
 [배경 콘셉트 · TRELLIS.2][g]\
 [@j_h_h_3](usecases/nb3-1932.md)
-</td><td id=case-1933>
+</td></tr><tr><td id=case-1933>
 
 [<img src=assets/nb3/1933.jpg width=276>\
 다각도 시점 · Opus][g]\
@@ -3602,12 +3722,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=assets/nb3/1934.jpg width=276>\
 이미지 비교 · Neon][g]\
 [@slot_asuna_ai](usecases/nb3-1934.md)
-</td></tr><tr><td id=case-2008>
+</td><td id=case-2008>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eb5a5a905.gif width=276>][g]\
 [캐릭터 리깅 · Opus][g]\
 [@seiichi3141](usecases/nb3-2008.md)
-</td><td id=case-2009>
+</td></tr><tr><td id=case-2009>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/434486255d.gif width=276>][g]\
 [얼굴 레이어 · Opus][g]\
@@ -3617,12 +3737,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=assets/nb3/1774.jpg width=276>\
 표면 텍스처 · Blender][g]\
 [@itsalexrf](usecases/nb3-1774.md)
-</td></tr><tr><td id=case-1775>
+</td><td id=case-1775>
 
 [<img src=assets/nb3/1775.jpg width=276>\
 머리카락 맞춤][g]\
 [@slot_asuna_ai](usecases/nb3-1775.md)
-</td><td id=case-1776>
+</td></tr><tr><td id=case-1776>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233e632818.gif width=276>][g]\
 [배경 콘셉트 · Blender][g]\
@@ -3632,12 +3752,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c660b9ae0f.gif width=276>][g]\
 [배경 콘셉트 · Cycles][g]\
 [@hAru_mAki_ch](usecases/nb3-1777.md)
-</td></tr><tr><td id=case-1778>
+</td><td id=case-1778>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bd3b1ba18.jpg width=276>\
+[<img src=assets/nb3/1778.jpg width=276>\
 다각도 시점 · Dust][g]\
 [@hAru_mAki_ch](usecases/nb3-1778.md)
-</td><td id=case-1780>
+</td></tr><tr><td id=case-1780>
 
 [<img src=assets/nb3/1780.jpg width=276>\
 다각도 시점 · Meshy][g]\
@@ -3647,12 +3767,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/779a161f0b.gif width=276>][g]\
 [캐릭터 리깅 · NPC][g]\
 [@TeleGamesAI](usecases/nb3-1815.md)
-</td></tr><tr><td id=case-1816>
+</td><td id=case-1816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2bab50a3.gif width=276>][g]\
 [의상 교체 · Python][g]\
 [@AlpaguYavuz](c/1816.md)
-</td><td id=case-1726>
+</td></tr><tr><td id=case-1726>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/28a8b367df.gif width=276>][g]\
 [지도 네 장으로 재구성한 항구][g]\
@@ -3662,12 +3782,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be4086cd9f.gif width=276>][g]\
 [맵 네 장으로 시계 작업대 조명 바꾸기][g]\
 [@vipi-n](c/1680.md)
-</td></tr><tr><td id=case-1681>
+</td><td id=case-1681>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d274142176.jpg width=276>\
+[<img src=assets/nb3/1681.jpg width=276>\
 목욕탕 이미지 한 장에서 추출한 재질 24종][g]\
 [@gokayfem](usecases/nb3-1681.md)
-</td><td id=case-1682>
+</td></tr><tr><td id=case-1682>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c70e456ee3.jpg width=276>\
 원화와 대조하며 복원한 블렌더 장면][g]\
@@ -3677,12 +3797,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=assets/nb3/1683.jpg width=276>\
 한 기둥 사원의 모듈식 부조][g]\
 [@duongnq2798](usecases/nb3-1683.md)
-</td></tr><tr><td id=case-1684>
+</td><td id=case-1684>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49189de57b.gif width=276>][g]\
 [캐릭터 삼면도를 활용한 블렌더 모델링][g]\
 [@Francesco149](usecases/nb3-1684.md)
-</td><td id=case-1568>
+</td></tr><tr><td id=case-1568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3843b23741.gif width=276>][g]\
 [송대 등불의 두 메시][g]\
@@ -3692,12 +3812,12 @@ Spawn의 Savi로 벡터 로고와 2D 에셋 제작][g]\
 [<img src=assets/nb3/1569.jpg width=276>\
 Cycles에서 본 PBR 재질 10종][g]\
 [@daniil_barash](usecases/nb3-1569.md)
-</td></tr><tr><td id=case-1570>
+</td><td id=case-1570>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a57661d36.gif width=276>][g]\
 [한 소체에 여러 헤어스타일][g]\
 [@fe_yukichi](usecases/nb3-1570.md)
-</td><td id=case-1571>
+</td></tr><tr><td id=case-1571>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd561d4e21.gif width=276>][g]\
 [참조화로 만든 절차적 소체][g]\
@@ -3707,12 +3827,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=assets/nb3/1572.jpg width=276>\
 회전할 때 달라진 얼굴][g]\
 [@nightmare313646](usecases/nb3-1572.md)
-</td></tr><tr><td id=case-1573>
+</td><td id=case-1573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc7674d5d.gif width=276>][g]\
 [정면도로 회전 모델 검증][g]\
 [@stevenke1981](usecases/nb3-1573.md)
-</td><td id=case-1575>
+</td></tr><tr><td id=case-1575>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e24649b27.gif width=276>][g]\
 [미니어처와 빈 배경][g]\
@@ -3722,12 +3842,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4a8c80b35.gif width=276>][g]\
 [가우시안 스플래팅 미니어처][g]\
 [@sunset_evm](usecases/nb3-1576.md)
-</td></tr><tr><td id=case-1577>
+</td><td id=case-1577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ff29db2c8.gif width=276>][g]\
 [벚꽃 연못 돌 질감][g]\
 [@evanpunk2077](usecases/nb3-1577.md)
-</td><td id=case-1618>
+</td></tr><tr><td id=case-1618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9d52da592.gif width=276>][g]\
 [Tripo 없이 만든 게임 캐릭터][g]\
@@ -3737,12 +3857,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccefecf62c.gif width=276>][g]\
 [언리얼 스타일 배경][g]\
 [@rollacode](usecases/nb3-1627.md)
-</td></tr><tr><td id=case-1632>
+</td><td id=case-1632>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc44fd2e68.gif width=276>][g]\
 [체스 기물 12개][g]\
 [@SpenserFX](usecases/nb3-1632.md)
-</td><td id=case-1638>
+</td></tr><tr><td id=case-1638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf78c714b4.gif width=276>][g]\
 [춤 배경의 깊이 지도][g]\
@@ -3752,12 +3872,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba03e3859b.gif width=276>][g]\
 [푸둥공항 3D 장면][g]\
 [@andrewsun74](usecases/nb3-1642.md)
-</td></tr><tr><td id=case-1463>
+</td><td id=case-1463>
 
 [<img src=assets/nb3/1463.jpg width=276>\
 손그림 PBR 표면][g]\
 [@layer_ai](usecases/nb3-1463.md)
-</td><td id=case-1464>
+</td></tr><tr><td id=case-1464>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab3c409fb8.gif width=276>][g]\
 [Tripo 메시 텍스처][g]\
@@ -3767,12 +3887,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a063005fc.gif width=276>][g]\
 [눈 내린 교토 속으로][g]\
 [@mizugame_22](usecases/nb3-1465.md)
-</td></tr><tr><td id=case-1466>
+</td><td id=case-1466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6757fee6cd.gif width=276>][g]\
 [렌더 패스로 만든 스톱 모션][g]\
 [@YuLin807](usecases/nb3-1466.md)
-</td><td id=case-1467>
+</td></tr><tr><td id=case-1467>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4867a209e.gif width=276>][g]\
 [원화에서 Tripo 모델로][g]\
@@ -3782,12 +3902,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/942d27e735.gif width=276>][g]\
 [블렌더에서 첫 프레임으로][g]\
 [@AmirMushich](usecases/nb3-1468.md)
-</td></tr><tr><td id=case-1470>
+</td><td id=case-1470>
 
 [<img src=assets/nb3/1470.jpg width=276>\
 사무실 공간 복원][g]\
 [@lubos_volkov](usecases/nb3-1470.md)
-</td><td id=case-1356>
+</td></tr><tr><td id=case-1356>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5cf4f650.gif width=276>][g]\
 [VRM 눈 텍스처 전사][g]\
@@ -3797,12 +3917,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80cd3b4c90.gif width=276>][g]\
 [회전도에서 블렌더로][g]\
 [@supertommy](usecases/nb3-1357.md)
-</td></tr><tr><td id=case-1358>
+</td><td id=case-1358>
 
 [<img src=assets/nb3/1358.jpg width=276>\
 다섯 장으로 건물을 만드는 도구][g]\
 [@snaggyuk](usecases/nb3-1358.md)
-</td><td id=case-1359>
+</td></tr><tr><td id=case-1359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e1bf3777e.gif width=276>][g]\
 [블록아웃에서 거리로][g]\
@@ -3812,12 +3932,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=assets/nb3/1360.jpg width=276>\
 언리얼 방 재현][g]\
 [@jmtdev0](usecases/nb3-1360.md)
-</td></tr><tr><td id=case-1361>
+</td><td id=case-1361>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2875b4563.gif width=276>][g]\
 [한 헤어스타일의 삼면도][g]\
 [@AlpaguYavuz](c/1361.md)
-</td><td id=case-1362>
+</td></tr><tr><td id=case-1362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cb4a3599.gif width=276>][g]\
 [무채색 머리 참조도][g]\
@@ -3827,12 +3947,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=assets/nb3/1363.jpg width=276>\
 차량 다중 시점에서 CAD로][g]\
 [@hAru_mAki_ch](usecases/nb3-1363.md)
-</td></tr><tr><td id=case-1364>
+</td><td id=case-1364>
 
 [<img src=assets/nb3/1364.jpg width=276>\
 모형 분할 설계][g]\
 [@KcMan74](usecases/nb3-1364.md)
-</td><td id=case-1367>
+</td></tr><tr><td id=case-1367>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52a092a633.gif width=276>][g]\
 [마스크를 Cryptomatte로][g]\
@@ -3842,12 +3962,12 @@ Cycles에서 본 PBR 재질 10종][g]\
 [<img src=assets/nb3/1241.jpg width=276>\
 Blender 텍스처][g]\
 [@Mockapapella](usecases/nb3-1241.md)
-</td></tr><tr><td id=case-1242>
+</td><td id=case-1242>
 
 [<img src=assets/nb3/1242.jpg width=276>\
 사진 세 장으로 재구성][g]\
 [@GaryWales](usecases/nb3-1242.md)
-</td><td id=case-1243>
+</td></tr><tr><td id=case-1243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2f1d8451.gif width=276>][g]\
 [점토 두상 다면도][g]\
@@ -3857,12 +3977,12 @@ Blender 텍스처][g]\
 [<img src=assets/nb3/1244.jpg width=276>\
 WebXR 주방 조명][g]\
 [@spinorama](usecases/nb3-1244.md)
-</td></tr><tr><td id=case-1245>
+</td><td id=case-1245>
 
 [<img src=assets/nb3/1245.jpg width=276>\
 단풍잎 재질][g]\
 [@richardanaya](usecases/nb3-1245.md)
-</td><td id=case-1127>
+</td></tr><tr><td id=case-1127>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69043fff97.gif width=276>][g]\
 [네 방향 텍스처 투사][g]\
@@ -3872,12 +3992,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0235687ad.gif width=276>][g]\
 [우주의 시차][g]\
 [@rsensui](usecases/nb3-1128.md)
-</td></tr><tr><td id=case-1129>
+</td><td id=case-1129>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a277a544c4.gif width=276>][g]\
 [언리얼 캔버스][g]\
 [@UnrealSensei](usecases/nb3-1129.md)
-</td><td id=case-1178>
+</td></tr><tr><td id=case-1178>
 
 [<img src=assets/nb3/1178.jpg width=276>\
 야경 맵 정렬][g]\
@@ -3887,12 +4007,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/296adda127.jpg width=276>\
 걸어 들어가는 겨울 오두막][g]\
 [@jmbherbert](usecases/nb3-1191.md)
-</td></tr><tr><td id=case-1203>
+</td><td id=case-1203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/233476c578.jpg width=276>\
 4면도에서 리깅까지][g]\
 [@byronzen](usecases/nb3-1203.md)
-</td><td id=case-1008>
+</td></tr><tr><td id=case-1008>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668545058c.gif width=276>][g]\
 [3D 캐릭터 원화][g]\
@@ -3902,12 +4022,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5379954a4f.gif width=276>][g]\
 [머리카락 정렬][g]\
 [@kabuco_h](usecases/nb3-1009.md)
-</td></tr><tr><td id=case-1010>
+</td><td id=case-1010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/707e6d2a9b.gif width=276>][g]\
 [수중 질감][g]\
 [@Split82](usecases/nb3-1010.md)
-</td><td id=case-1011>
+</td></tr><tr><td id=case-1011>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7ac600149.gif width=276>][g]\
 [알자스의 황혼][g]\
@@ -3917,12 +4037,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ca80ee996.gif width=276>][g]\
 [세 방향 T 자세][g]\
 [@fe_yukichi](usecases/nb3-1012.md)
-</td></tr><tr><td id=case-1013>
+</td><td id=case-1013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd7c4ff39.gif width=276>][g]\
 [골목 질감][g]\
 [@sankakuten91256](usecases/nb3-1013.md)
-</td><td id=case-1014>
+</td></tr><tr><td id=case-1014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6703682819.gif width=276>][g]\
 [가방 속 세계][g]\
@@ -3932,12 +4052,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f65e223a53.gif width=276>][g]\
 [사진 6장으로 복원][g]\
 [@AndrewM_Webb](usecases/nb3-1016.md)
-</td></tr><tr><td id=case-1017>
+</td><td id=case-1017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50494a5b29.jpg width=276>\
 숲 재질][g]\
 [@piyoroppi](usecases/nb3-1017.md)
-</td><td id=case-1018>
+</td></tr><tr><td id=case-1018>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c331ae633.jpg width=276>\
 원화에서 소품으로][g]\
@@ -3947,12 +4067,12 @@ WebXR 주방 조명][g]\
 [<img src=assets/nb3/1019.jpg width=276>\
 시점 변경 보정][g]\
 [@ippanorc](usecases/nb3-1019.md)
-</td></tr><tr><td id=case-857>
+</td><td id=case-857>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b9eda6283.gif width=276>][g]\
 [재조명 후 렌더링][g]\
 [@leozanee](usecases/nb3-857.md)
-</td><td id=case-869>
+</td></tr><tr><td id=case-869>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a54133a83.gif width=276>][g]\
 [팝업북 배경화면][g]\
@@ -3962,12 +4082,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6e080cbc1.gif width=276>][g]\
 [일러스트로 맵 3종][g]\
 [@AndreFrelicot](usecases/nb3-870.md)
-</td></tr><tr><td id=case-871>
+</td><td id=case-871>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82923c0c8e.gif width=276>][g]\
 [야경 텍스처 투영][g]\
 [@aratamadao](usecases/nb3-871.md)
-</td><td id=case-872>
+</td></tr><tr><td id=case-872>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a62dccf2c7.gif width=276>][g]\
 [단일 시점 깊이 한계][g]\
@@ -3977,12 +4097,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b8588d69d.gif width=276>][g]\
 [회색조와 노멀 맵][g]\
 [@Dstudio_ai](usecases/nb3-873.md)
-</td></tr><tr><td id=case-874>
+</td><td id=case-874>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2025b831b0.gif width=276>][g]\
 [서울 거리 산책][g]\
 [@yesvanrein](c/874.md)
-</td><td id=case-875>
+</td></tr><tr><td id=case-875>
 
 [<img src=assets/nb3/875.jpg width=276>\
 모델 색상 변경][g]\
@@ -3992,12 +4112,12 @@ WebXR 주방 조명][g]\
 [<img src=assets/nb3/876.jpg width=276>\
 그림자 제거와 노멀][g]\
 [@0x4149_6f6e6c79](usecases/nb3-876.md)
-</td></tr><tr><td id=case-877>
+</td><td id=case-877>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0116deb511.gif width=276>][g]\
 [22부품 색상과 높이][g]\
 [@pipe_render_sub](usecases/nb3-877.md)
-</td><td id=case-878>
+</td></tr><tr><td id=case-878>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9515ecd763.gif width=276>][g]\
 [맵 5장으로 재질 변경][g]\
@@ -4007,12 +4127,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d965c67baa.gif width=276>][g]\
 [Blender 텍스처 결합][g]\
 [@Atomic0111](usecases/nb3-743.md)
-</td></tr><tr><td id=case-756>
+</td><td id=case-756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f0521a972.gif width=276>][g]\
 [폐병원 탐방][g]\
 [@akakuma0219](usecases/nb3-756.md)
-</td><td id=case-569>
+</td></tr><tr><td id=case-569>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/933580dc74.gif width=276>][g]\
 [Blender에서 역병 의사 모델 텍스처 입히기][g]\
@@ -4022,12 +4142,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81365c4c13.gif width=276>][g]\
 [배경 텍스처][g]\
 [@luta_ai](usecases/nb3-774.md)
-</td></tr><tr><td id=case-767>
+</td><td id=case-767>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b38e3230f6.gif width=276>][g]\
 [강변 미래 도시][g]\
 [@parumezan6](c/767.md)
-</td><td id=case-744>
+</td></tr><tr><td id=case-744>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a428f04c4.gif width=276>][g]\
 [Blender 공중섬][g]\
@@ -4037,12 +4157,12 @@ WebXR 주방 조명][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/def225f80a.jpg width=276>\
 게임용 숲 바닥과 나무껍질 텍스처 만들기][g]\
 [@arcwrightengine](usecases/686.md)
-</td></tr><tr><td id=case-651>
+</td><td id=case-651>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ad834e46.jpg width=276>\
 Blender로 음악 플러그인 인터페이스 디자인하기][g]\
 [@BusyWorksBeats](usecases/651.md)
-</td><td id=case-642>
+</td></tr><tr><td id=case-642>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29a48b724c.gif width=276>][g]\
 [Blender 평면에 기계 부품처럼 깊이감 주기][g]\
@@ -4052,12 +4172,12 @@ Blender로 음악 플러그인 인터페이스 디자인하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fd36f7da.gif width=276>][g]\
 [캐릭터 모델의 UV 텍스처 편집 테스트하기][g]\
 [@ivy432hz](usecases/617.md)
-</td></tr><tr><td id=case-616>
+</td><td id=case-616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01eaf7d28.gif width=276>][g]\
 [게임 모델용으로 생성한 텍스처 맵 비교하기][g]\
 [@YorusDevs](usecases/616.md)
-</td><td id=case-571>
+</td></tr><tr><td id=case-571>
 
 [<img src=assets/nb3/571.jpg width=276>\
 기존 UV 텍스처 맵 직접 편집하기][g]\
@@ -4067,12 +4187,12 @@ Blender로 음악 플러그인 인터페이스 디자인하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/465a116aa5.gif width=276>][g]\
 [UV 펼침 없이 3D 프린트 모델에 텍스처 입히기][g]\
 [@ElectronDev](usecases/570.md)
-</td></tr><tr><td id=case-542>
+</td><td id=case-542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cb138ea50.gif width=276>][g]\
 [Fabrika에서 게임용 데칼 생성하기][g]\
 [@acroqube](usecases/542.md)
-</td><td id=case-532>
+</td></tr><tr><td id=case-532>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0eaf8c75.gif width=276>][g]\
 [인물 사진 한 장으로 리깅된 Unreal MetaHuman 만들기][g]\
@@ -4082,12 +4202,12 @@ Blender로 음악 플러그인 인터페이스 디자인하기][g]\
 [<img src=assets/nb3/477.jpg width=276>\
 게임용 재질과 반복 배치할 수 있는 투명 데칼 만들기][g]\
 [@ozmant](usecases/477.md)
-</td></tr><tr><td id=case-461>
+</td><td id=case-461>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f10f0eb299.gif width=276>][g]\
 [손그림 스케치로 둘러볼 수 있는 3D 지형 만들기][g]\
 [@xikhar](usecases/461.md)
-</td><td id=case-449>
+</td></tr><tr><td id=case-449>
 
 [<img src=assets/nb3/449.jpg width=276>\
 Blender 프리비즈를 실사풍 스토리보드로][g]\
@@ -4097,12 +4217,12 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52b040c8dc.gif width=276>][g]\
 [프롬프트로 UV 전개도에 텍스처 생성][g]\
 [@RealAstropulse](usecases/369.md)
-</td></tr><tr><td id=case-339>
+</td><td id=case-339>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97c7aed5db.gif width=276>][g]\
 [생성한 UV 텍스처를 절차적 버섯 모델에 적용][g]\
 [@JungleSilicon](usecases/339.md)
-</td><td id=case-306>
+</td></tr><tr><td id=case-306>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5aaca43670.gif width=276>][g]\
 [도시 일러스트를 Blender 시가지로 변환][g]\
@@ -4112,12 +4232,12 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7cb38aa290.gif width=276>][g]\
 [평면 하나로 Blender 패럴랙스 재질 만들기][g]\
 [@Atomic0111](usecases/278.md)
-</td></tr><tr><td id=case-226>
+</td><td id=case-226>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5acbe3c203.gif width=276>][g]\
 [YamiMart 장면의 텍스처 다시 입히기][g]\
 [@JagTheHero](usecases/226.md)
-</td><td id=case-195>
+</td></tr><tr><td id=case-195>
 
 [Three.js 게임용 투명 에셋과 PBR 맵 생성][g]\
 [@majidmanzarpour](usecases/195.md)
@@ -4126,12 +4246,12 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb105ff5a9.gif width=276>][g]\
 [절차적으로 생성한 바위에 텍스처 적용][g]\
 [@JungleSilicon](usecases/193.md)
-</td></tr><tr><td id=case-185>
+</td><td id=case-185>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/366deb0fff.gif width=276>][g]\
 [눈 애니메이션 텍스처의 프레임 생성][g]\
 [@JungleSilicon](usecases/185.md)
-</td><td id=case-119>
+</td></tr><tr><td id=case-119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/751cd9a600.gif width=276>][g]\
 [조명 스케치를 실제 3D 프린트 결과물로 변환][g]\
@@ -4141,62 +4261,72 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca85e697ba.gif width=276>][g]\
 [PBR 텍스처 생성기 시제품 제작][g]\
 [@Ben\_\_Springer](usecases/91.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="design"></a>
 
 ### 🎨 전문 디자인
 
-[브랜딩 및 광고](#branding) (55) · [이커머스 및 목업](#ecommerce) (60) · [포스터 및 그래픽 디자인](#posters) (65)
+[브랜딩 및 광고](#branding) (57) · [이커머스 및 목업](#ecommerce) (63) · [포스터 및 그래픽 디자인](#posters) (65)
 
-[2.5D 포스터 및 카드](#poster-25d) (43) · [캐릭터 및 일러스트](#illustration) (161) · [사진 촬영 및 보정](#photography) (184)
+[2.5D 포스터 및 카드](#poster-25d) (43) · [캐릭터 및 일러스트](#illustration) (171) · [사진 촬영 및 보정](#photography) (188)
 
-[스토리보드 및 모션 디자인](#storyboards) (185) · [인포그래픽](#data-viz) (40) · [건축 및 인테리어](#architecture) (37)
+[스토리보드 및 모션 디자인](#storyboards) (199) · [인포그래픽](#data-viz) (44) · [건축 및 인테리어](#architecture) (38)
 
 <a id="branding"></a>
 
 #### 브랜딩 및 광고
 
 <table><tbody valign=top>
-<tr><td id=case-2291 width=33%>
+<tr><td id=case-2363 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9bed33600.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9e103c66.jpg width=276>\
+웹 메인 이미지 · Ceramic][g]\
+[@Markayala13](usecases/nb3-2363.md)
+</td><td id=case-2434 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bba295e8fb.jpg width=276>\
+브랜드 디자인 · 01][g]\
+[@Silverw89453222](usecases/nb3-2434.md)
+</td><td id=case-2291 width=33%>
+
+[<img src=assets/nb3/2291.jpg width=276>\
 웹 메인 이미지][g]\
 [@HarrisonAlexander](usecases/nb3-2291.md)
-</td><td id=case-2292 width=33%>
+</td></tr><tr><td id=case-2292>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18a6f6b7a3.jpg width=276>\
+[<img src=assets/nb3/2292.jpg width=276>\
 화면 아이콘][g]\
 [@JPTranter](usecases/nb3-2292.md)
-</td><td id=case-2293 width=33%>
+</td><td id=case-2293>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f5475c9.jpg width=276>\
+[<img src=assets/nb3/2293.jpg width=276>\
 앱 아이콘][g]\
 [@Mastersonic544](usecases/nb3-2293.md)
-</td></tr><tr><td id=case-2295>
+</td><td id=case-2295>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05644ca3db.jpg width=276>\
+[<img src=assets/nb3/2295.jpg width=276>\
 충전망][g]\
 [@miyako](usecases/nb3-2295.md)
-</td><td id=case-2297>
+</td></tr><tr><td id=case-2297>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cac501461.jpg width=276>\
+[<img src=assets/nb3/2297.jpg width=276>\
 앨범 커버][g]\
 [@rollecode](usecases/nb3-2297.md)
 </td><td id=case-2140>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7669e30f5a.jpg width=276>\
+[<img src=assets/nb3/2140.jpg width=276>\
 레터링 · discord.blood][g]\
 [@RimunAce](usecases/nb3-2140.md)
-</td></tr><tr><td id=case-2182>
+</td><td id=case-2182>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg width=276>\
 레터링 · 2×2][g]\
 [@Gdgtify](usecases/nb3-2182.md)
-</td><td id=case-2054>
+</td></tr><tr><td id=case-2054>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47e4c9606a.jpg width=276>\
+[<img src=assets/nb3/2054.jpg width=276>\
 일러스트 · 4:5][g]\
 [@ZacxDev](usecases/nb3-2054.md)
 </td><td id=case-1939>
@@ -4204,29 +4334,29 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=assets/nb3/1939.jpg width=276>\
 앱 아이콘 · Bloody][g]\
 [@onurceri](usecases/nb3-1939.md)
-</td></tr><tr><td id=case-1994>
+</td><td id=case-1994>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85db2608d7.jpg width=276>\
+[<img src=assets/nb3/1994.jpg width=276>\
 레터링][g]\
 [@cyankittyrayna](usecases/nb3-1994.md)
-</td><td id=case-1805>
+</td></tr><tr><td id=case-1805>
 
 [<img src=assets/nb3/1805.jpg width=276>\
 브랜드 디자인 · Torno][g]\
 [@carnedasosa](usecases/nb3-1805.md)
 </td><td id=case-1806>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72232d8638.jpg width=276>\
+[<img src=assets/nb3/1806.jpg width=276>\
 브랜드 디자인 · Maracu][g]\
 [@iago-swi](usecases/nb3-1806.md)
-</td></tr><tr><td id=case-1724>
+</td><td id=case-1724>
 
 [<img src=assets/nb3/1724.jpg width=276>\
 황금 용 앱 아이콘][g]\
 [@qoqosz](usecases/nb3-1724.md)
-</td><td id=case-1734>
+</td></tr><tr><td id=case-1734>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c51ff0d1ca.jpg width=276>\
+[<img src=assets/nb3/1734.jpg width=276>\
 메일 배너용 서커스 천막 확장][g]\
 [@FelipeArt22](usecases/nb3-1734.md)
 </td><td id=case-1690>
@@ -4234,12 +4364,12 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=assets/nb3/1690.jpg width=276>\
 드로잉 앱의 대표 이미지][g]\
 [@Strongfabandrepair](usecases/nb3-1690.md)
-</td></tr><tr><td id=case-1691>
+</td><td id=case-1691>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1baf93874f.jpg width=276>\
+[<img src=assets/nb3/1691.jpg width=276>\
 종이 질감을 더해도 남은 어색함][g]\
 [@hasaneyldrm](usecases/nb3-1691.md)
-</td><td id=case-1443>
+</td></tr><tr><td id=case-1443>
 
 [<img src=assets/nb3/1443.jpg width=276>\
 청소 도구 로고][g]\
@@ -4249,12 +4379,12 @@ Blender 프리비즈를 실사풍 스토리보드로][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>\
 Hermes Studio 헤더][g]\
 [@AndrewMason7](usecases/nb3-1444.md)
-</td></tr><tr><td id=case-1445>
+</td><td id=case-1445>
 
 [<img src=assets/nb3/1445.jpg width=276>\
 VibeBridge 배너][g]\
 [@buckster123](usecases/nb3-1445.md)
-</td><td id=case-1489>
+</td></tr><tr><td id=case-1489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]\
 [체코 식당 디자인][g]\
@@ -4264,12 +4394,12 @@ VibeBridge 배너][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]\
 [일주일 게시물 7장][g]\
 [@nunes_zee](usecases/nb3-1499.md)
-</td></tr><tr><td id=case-1540>
+</td><td id=case-1540>
 
 [<img src=assets/nb3/1540.jpg width=276>\
 개인 아바타 변형][g]\
 [@maxxu33](usecases/nb3-1540.md)
-</td><td id=case-1340>
+</td></tr><tr><td id=case-1340>
 
 [<img src=assets/nb3/1340.jpg width=276>\
 1983년풍 싱글 재킷][g]\
@@ -4279,12 +4409,12 @@ VibeBridge 배너][g]\
 [<img src=assets/nb3/1410.jpg width=276>\
 박 인쇄 로고 접사][g]\
 [@AmirMushich](c/1410.md)
-</td></tr><tr><td id=case-1282>
+</td><td id=case-1282>
 
 [<img src=assets/nb3/1282.jpg width=276>\
 신발 콘셉트 광고][g]\
 [@Phatlines\_](usecases/nb3-1282.md)
-</td><td id=case-1283>
+</td></tr><tr><td id=case-1283>
 
 [<img src=assets/nb3/1283.jpg width=276>\
 광고 캐릭터 자료][g]\
@@ -4294,12 +4424,12 @@ VibeBridge 배너][g]\
 [<img src=assets/nb3/1285.jpg width=276>\
 가상 브랜드 네 가지][g]\
 [@AdventureGenAI](c/1285.md)
-</td></tr><tr><td id=case-1286>
+</td><td id=case-1286>
 
 [<img src=assets/nb3/1286.jpg width=276>\
 Kayen 브랜드 소재][g]\
 [@tahoorsiddiqui786](usecases/nb3-1286.md)
-</td><td id=case-1204>
+</td></tr><tr><td id=case-1204>
 
 [<img src=assets/nb3/1204.jpg width=276>\
 적응형 앱 아이콘][g]\
@@ -4309,12 +4439,12 @@ Kayen 브랜드 소재][g]\
 [<img src=assets/nb3/1205.jpg width=276>\
 게임 로고와 메뉴][g]\
 [@Nosperad](usecases/nb3-1205.md)
-</td></tr><tr><td id=case-1038>
+</td><td id=case-1038>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>\
 브랜드 4종][g]\
 [@Gdgtify](c/1038.md)
-</td><td id=case-1057>
+</td></tr><tr><td id=case-1057>
 
 [<img src=assets/nb3/1057.jpg width=276>\
 자동차 콘셉트 반복][g]\
@@ -4324,12 +4454,12 @@ Kayen 브랜드 소재][g]\
 [<img src=assets/nb3/1079.jpg width=276>\
 맞춤 도색][g]\
 [@abhiness](usecases/nb3-1079.md)
-</td></tr><tr><td id=case-1084>
+</td><td id=case-1084>
 
 [<img src=assets/nb3/1084.jpg width=276>\
 카세트 재설계][g]\
 [@amlinarev](usecases/nb3-1084.md)
-</td><td id=case-1092>
+</td></tr><tr><td id=case-1092>
 
 [<img src=assets/nb3/1092.jpg width=276>\
 제품 홍보 이미지][g]\
@@ -4339,12 +4469,12 @@ Kayen 브랜드 소재][g]\
 [<img src=assets/nb3/914.jpg width=276>\
 디저트 광고 개선][g]\
 [@heygasatrya](usecases/nb3-914.md)
-</td></tr><tr><td id=case-915>
+</td><td id=case-915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]\
 [운동복 광고][g]\
 [@jeremyrholst](usecases/nb3-915.md)
-</td><td id=case-471>
+</td></tr><tr><td id=case-471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]\
 [브랜드명만 바꿔 세로형 브랜드 영상 만들기][g]\
@@ -4354,12 +4484,12 @@ Kayen 브랜드 소재][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]\
 [한 장의 로고를 편집 가능한 레이어로 분리][g]\
 [@SRKDAN](usecases/243.md)
-</td></tr><tr><td id=case-676>
+</td><td id=case-676>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]\
 [향수 광고를 에셋 5개로 분리하기][g]\
 [@okumuratakashix](usecases/676.md)
-</td><td id=case-771>
+</td></tr><tr><td id=case-771>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]\
 [병 광고 재구성][g]\
@@ -4369,12 +4499,12 @@ Kayen 브랜드 소재][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]\
 [바나나 주스 광고][g]\
 [@su_nagomi](usecases/nb3-765.md)
-</td></tr><tr><td id=case-687>
+</td><td id=case-687>
 
 [<img src=assets/nb3/687.jpg width=276>\
 광고용 산업 부품 디테일 이미지 만들기][g]\
 [@antonyaigc](usecases/687.md)
-</td><td id=case-658>
+</td></tr><tr><td id=case-658>
 
 [<img src=assets/nb3/658.jpg width=276>\
 제품을 브랜드 의류와 액세서리로 디자인하기][g]\
@@ -4384,12 +4514,12 @@ Kayen 브랜드 소재][g]\
 [<img src=assets/nb3/437.jpg width=276>\
 담뱃갑을 패러디한 포장 디자인 두 가지][g]\
 [@xxxxxyy313](usecases/437.md)
-</td></tr><tr><td id=case-414>
+</td><td id=case-414>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]\
 [Flow에서 생성한 과자 이미지에 움직임 추가][g]\
 [@dmgerbino](usecases/414.md)
-</td><td id=case-393>
+</td></tr><tr><td id=case-393>
 
 [<img src=assets/nb3/393.jpg width=276>\
 Gemini 로고 시안 여러 가지 탐색][g]\
@@ -4399,12 +4529,12 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [<img src=assets/nb3/332.jpg width=276>\
 하이킹 브랜드의 시각 아이덴티티 디자인][g]\
 [@NouraAbraham](usecases/332.md)
-</td></tr><tr><td id=case-308>
+</td><td id=case-308>
 
 [<img src=assets/nb3/308.jpg width=276>\
 부분 편집으로 광고 시안 네 가지 제작][g]\
 [@spect3ral](usecases/308.md)
-</td><td id=case-294>
+</td></tr><tr><td id=case-294>
 
 [<img src=assets/nb3/294.jpg width=276>\
 캠핑카 브랜드의 광고 이미지 제작][g]\
@@ -4414,12 +4544,12 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]\
 [합쳐진 광고를 편집 가능한 레이어로 분리][g]\
 [@kairogen_ai](usecases/267.md)
-</td></tr><tr><td id=case-248>
+</td><td id=case-248>
 
 [<img src=assets/nb3/248.jpg width=276>\
 상품 사진 한 장에서 광고 이미지 네 가지 편집][g]\
 [@HeyOz_AI](usecases/248.md)
-</td><td id=case-235>
+</td></tr><tr><td id=case-235>
 
 [<img src=assets/nb3/235.jpg width=276>\
 신발 참고 사진으로 Y2K 콜라주 제작][g]\
@@ -4429,12 +4559,12 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [<img src=assets/nb3/9.jpg width=276>\
 지하철 광고에 QR 코드 삽입][g]\
 [@fofrAI](c/9.md)
-</td></tr><tr><td id=case-1>
+</td><td id=case-1>
 
 [<img src=assets/nb3/1.jpg width=276>\
 매크로 제품 사진 연출][g]\
 [@AmirMushich](usecases/1.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -4442,24 +4572,39 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 #### 이커머스 및 목업
 
 <table><tbody valign=top>
-<tr><td id=case-2333 width=33%>
+<tr><td id=case-2398 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecfe94f0d9.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53d59bc73a.gif width=276>][g]\
+[제품 광고 · Muse][g]\
+[@beatapiHQ](usecases/nb3-2398.md)
+</td><td id=case-2416 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/514def3c51.gif width=276>][g]\
+[제품 광고 · Three.js][g]\
+[@takeyou_ai](usecases/nb3-2416.md)
+</td><td id=case-2430 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1496255f0d.jpg width=276>\
+스토리보드 · 01][g]\
+[@h0llyzen\_](usecases/nb3-2430.md)
+</td></tr><tr><td id=case-2333>
+
+[<img src=assets/nb3/2333.jpg width=276>\
 제품 사진][g]\
 [@opsycul](usecases/nb3-2333.md)
-</td><td id=case-2224 width=33%>
+</td><td id=case-2224>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa1f5f051e.gif width=276>][g]\
 [제품 사진 · 🎧][g]\
 [@TTAPI_io](usecases/nb3-2224.md)
-</td><td id=case-2228 width=33%>
+</td><td id=case-2228>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10ebbfc873.gif width=276>][g]\
 [제품 사진 · PV][g]\
 [@ohagi_ai_kobo](usecases/nb3-2228.md)
 </td></tr><tr><td id=case-2048>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/303f4f25e7.jpg width=276>\
+[<img src=assets/nb3/2048.jpg width=276>\
 제품 사진 · Vitrine][g]\
 [@sylvnco](usecases/nb3-2048.md)
 </td><td id=case-2049>
@@ -4474,7 +4619,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@beatapiHQ](c/2050.md)
 </td></tr><tr><td id=case-2051>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afcd974f23.jpg width=276>\
+[<img src=assets/nb3/2051.jpg width=276>\
 제품 사진 · 4×][g]\
 [@Faeiz4Ai](usecases/nb3-2051.md)
 </td><td id=case-2052>
@@ -4484,12 +4629,12 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@MO_IAI](usecases/nb3-2052.md)
 </td><td id=case-2053>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9f8b10f00.jpg width=276>\
+[<img src=assets/nb3/2053.jpg width=276>\
 제품 사진 · PNG][g]\
 [@MohammadAbuSalamah](usecases/nb3-2053.md)
 </td></tr><tr><td id=case-1995>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/844a97e65e.jpg width=276>\
+[<img src=assets/nb3/1995.jpg width=276>\
 제품 사진 · 4][g]\
 [@celinemadethis](usecases/nb3-1995.md)
 </td><td id=case-1807>
@@ -4534,7 +4679,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@gokayfem](c/1686.md)
 </td></tr><tr><td id=case-1687>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99f12d3876.jpg width=276>\
+[<img src=assets/nb3/1687.jpg width=276>\
 러닝화 상품 이미지와 광고 장면][g]\
 [@mkrosz](usecases/nb3-1687.md)
 </td><td id=case-1688>
@@ -4679,7 +4824,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@rahulbhadoriiya](usecases/488.md)
 </td><td id=case-690>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b960a7749.jpg width=276>\
+[<img src=assets/nb3/690.jpg width=276>\
 소상공인의 제품 사진을 스튜디오 촬영 이미지로 바꾸기][g]\
 [@heygasatrya](usecases/690.md)
 </td></tr><tr><td id=case-370>
@@ -4724,7 +4869,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@BrandonCoatesAI](usecases/262.md)
 </td><td id=case-257>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/876acdb45f.jpg width=276>\
+[<img src=assets/nb3/257.jpg width=276>\
 상품 사진으로 가상 착용 테스트][g]\
 [@chicageek](usecases/257.md)
 </td></tr><tr><td id=case-228>
@@ -4752,42 +4897,42 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 <table><tbody valign=top>
 <tr><td id=case-2284 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b857fb341f.jpg width=276>\
+[<img src=assets/nb3/2284.jpg width=276>\
 입체 글자][g]\
 [@iamsoulAI](usecases/nb3-2284.md)
 </td><td id=case-2306 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26755ba2ed.jpg width=276>\
+[<img src=assets/nb3/2306.jpg width=276>\
 포스터 디자인][g]\
 [@createwithabs](usecases/nb3-2306.md)
 </td><td id=case-2312 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/826c2222db.jpg width=276>\
+[<img src=assets/nb3/2312.jpg width=276>\
 포스터 디자인][g]\
 [@endangered_ai](usecases/nb3-2312.md)
 </td></tr><tr><td id=case-2342>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cecc31e9c0.jpg width=276>\
+[<img src=assets/nb3/2342.jpg width=276>\
 성탄 카드][g]\
 [@NodCosmos](usecases/nb3-2342.md)
 </td><td id=case-2145>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdc51444dc.jpg width=276>\
+[<img src=assets/nb3/2145.jpg width=276>\
 포스터 디자인 · Hamster Haymaker][g]\
 [@nzagros](usecases/nb3-2145.md)
 </td><td id=case-2168>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5dfba9787.jpg width=276>\
+[<img src=assets/nb3/2168.jpg width=276>\
 기념 카드 · ❄][g]\
 [@HaraKazuo](usecases/nb3-2168.md)
 </td></tr><tr><td id=case-2177>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd36d73c7d.jpg width=276>\
+[<img src=assets/nb3/2177.jpg width=276>\
 포스터 디자인 · 🎬][g]\
 [@Colorinmyspirit](usecases/nb3-2177.md)
 </td><td id=case-2055>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2a67c0bbf.jpg width=276>\
+[<img src=assets/nb3/2055.jpg width=276>\
 포스터 디자인 · 🎄][g]\
 [@Sinmilonge](usecases/nb3-2055.md)
 </td><td id=case-1944>
@@ -4817,7 +4962,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@Just_sharon7](c/1845.md)
 </td><td id=case-1846>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078ae9a481.jpg width=276>\
+[<img src=assets/nb3/1846.jpg width=276>\
 포스터 디자인 · Photo × Illustration][g]\
 [@Just_sharon7](c/1846.md)
 </td><td id=case-1847>
@@ -4857,7 +5002,7 @@ Gemini 로고 시안 여러 가지 탐색][g]\
 [@Ozayrr_irl](c/1870.md)
 </td></tr><tr><td id=case-1647>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/459e81e3c0.jpg width=276>\
+[<img src=assets/nb3/1647.jpg width=276>\
 Peace Aid 포스터 조판][g]\
 [@DamienService](usecases/nb3-1647.md)
 </td><td id=case-1446>
@@ -4947,7 +5092,7 @@ Peace Aid 포스터 조판][g]\
 [@tekitoo_T_cher](usecases/nb3-769.md)
 </td></tr><tr><td id=case-630>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f195d72427.jpg width=276>\
+[<img src=assets/nb3/630.jpg width=276>\
 읽을 수 있는 글자를 사진 안에 자연스럽게 숨기기][g]\
 [@nateherk](c/630.md)
 </td><td id=case-629>
@@ -5090,12 +5235,12 @@ Peace Aid 포스터 조판][g]\
 [@vm3jp6u04](usecases/nb3-2044.md)
 </td><td id=case-2045 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5453ee52b.jpg width=276>\
+[<img src=assets/nb3/2045.jpg width=276>\
 시차 효과][g]\
 [@skipnickk](usecases/nb3-2045.md)
 </td><td id=case-1717 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d38f8aae7.jpg width=276>\
+[<img src=assets/nb3/1717.jpg width=276>\
 정지 이미지 세 장으로 만든 등대 장면][g]\
 [@DylanMak-T](usecases/nb3-1717.md)
 </td></tr><tr><td id=case-1702>
@@ -5306,99 +5451,149 @@ Peace Aid 포스터 조판][g]\
 #### 캐릭터 및 일러스트
 
 <table><tbody valign=top>
-<tr><td id=case-2281 width=33%>
+<tr><td id=case-2359 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af5ae8e938.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b87cf63b96.jpg width=276>\
+일러스트 · Lingua Atlas][g]\
+[@grigfox43-hash](usecases/nb3-2359.md)
+</td><td id=case-2369 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/adef41e1c7.jpg width=276>\
+일러스트 · 01][g]\
+[@JohnLeeXiXi](usecases/nb3-2369.md)
+</td><td id=case-2371 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a98da391f.gif width=276>][g]\
+[일러스트 · 363][g]\
+[@atlante83](usecases/nb3-2371.md)
+</td></tr><tr><td id=case-2376>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/737532b034.jpg width=276>\
+일러스트 · 02][g]\
+[@createwithabs](usecases/nb3-2376.md)
+</td><td id=case-2402>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574af7fd37.jpg width=276>\
+일러스트 · Space Station V][g]\
+[@MillenniumTwain](usecases/nb3-2402.md)
+</td><td id=case-2420>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/541b30f849.jpg width=276>\
+자세 가이드 · 03][g]\
+[@nihontsurizao](usecases/nb3-2420.md)
+</td></tr><tr><td id=case-2429>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6f509feff.jpg width=276>\
+다각도 시점 · 02][g]\
+[@yosi2ne\_](usecases/nb3-2429.md)
+</td><td id=case-2433>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b550146c9.jpg width=276>\
+일러스트 · 03][g]\
+[@tatsuny_flo](usecases/nb3-2433.md)
+</td><td id=case-2437>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dedb6c3179.jpg width=276>\
+일러스트 · 04][g]\
+[@BTCKitty](usecases/nb3-2437.md)
+</td></tr><tr><td id=case-2438>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71f086c997.jpg width=276>\
+일러스트 · 05][g]\
+[@cqHszVooDWIqb26](usecases/nb3-2438.md)
+</td><td id=case-2281>
+
+[<img src=assets/nb3/2281.jpg width=276>\
 일러스트][g]\
 [@createwithabs](usecases/nb3-2281.md)
-</td><td id=case-2285 width=33%>
+</td><td id=case-2285>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46474d7f79.jpg width=276>\
+[<img src=assets/nb3/2285.jpg width=276>\
 스타일 변환][g]\
 [@CoachdeeNG](usecases/nb3-2285.md)
-</td><td id=case-2299 width=33%>
+</td></tr><tr><td id=case-2299>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/306c5f0d68.jpg width=276>\
+[<img src=assets/nb3/2299.jpg width=276>\
 교재 삽화][g]\
 [@yeriksinggalen](usecases/nb3-2299.md)
-</td></tr><tr><td id=case-2330>
+</td><td id=case-2330>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37fb31f894.jpg width=276>\
+[<img src=assets/nb3/2330.jpg width=276>\
 일러스트][g]\
 [@tenkei0715](usecases/nb3-2330.md)
 </td><td id=case-2334>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/611b78ecc0.jpg width=276>\
+[<img src=assets/nb3/2334.jpg width=276>\
 동물 장면][g]\
 [@ka7style](usecases/nb3-2334.md)
-</td><td id=case-2335>
+</td></tr><tr><td id=case-2335>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc96309a5.jpg width=276>\
 색 보정][g]\
 [@bpc_ai](usecases/nb3-2335.md)
-</td></tr><tr><td id=case-2336>
+</td><td id=case-2336>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7959b3a4a2.jpg width=276>\
+[<img src=assets/nb3/2336.jpg width=276>\
 동물 장면][g]\
 [@ad_fortes](usecases/nb3-2336.md)
 </td><td id=case-2338>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2dc7ea4a6e.jpg width=276>\
+[<img src=assets/nb3/2338.jpg width=276>\
 메카의 크기][g]\
 [@7iJ7t7EpWD53057](usecases/nb3-2338.md)
-</td><td id=case-2343>
+</td></tr><tr><td id=case-2343>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0b304a75.jpg width=276>\
+[<img src=assets/nb3/2343.jpg width=276>\
 물감 묻은 두 손][g]\
 [@TatekinTV](usecases/nb3-2343.md)
-</td></tr><tr><td id=case-2144>
+</td><td id=case-2144>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a9a4e5346.jpg width=276>\
+[<img src=assets/nb3/2144.jpg width=276>\
 캐릭터 설정화 · A Christmas Carol][g]\
 [@kingspledu](usecases/nb3-2144.md)
 </td><td id=case-2149>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98d2ae8fc4.jpg width=276>\
+[<img src=assets/nb3/2149.jpg width=276>\
 일러스트 · 🥐][g]\
 [@zlg525614-dot](usecases/nb3-2149.md)
-</td><td id=case-2150>
+</td></tr><tr><td id=case-2150>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5948bb6fed.jpg width=276>\
+[<img src=assets/nb3/2150.jpg width=276>\
 일러스트 · 🛋][g]\
 [@zlg525614-dot](usecases/nb3-2150.md)
-</td></tr><tr><td id=case-2151>
+</td><td id=case-2151>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f1bf57a5a.jpg width=276>\
+[<img src=assets/nb3/2151.jpg width=276>\
 일러스트 · 🎂][g]\
 [@zlg525614-dot](usecases/nb3-2151.md)
 </td><td id=case-2152>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bac9b94bb5.jpg width=276>\
+[<img src=assets/nb3/2152.jpg width=276>\
 일러스트 · ☕][g]\
 [@zlg525614-dot](usecases/nb3-2152.md)
-</td><td id=case-2161>
+</td></tr><tr><td id=case-2161>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2278e775ee.jpg width=276>\
+[<img src=assets/nb3/2161.jpg width=276>\
 일러스트 · Jeanne][g]\
 [@gigafelon](usecases/nb3-2161.md)
-</td></tr><tr><td id=case-2185>
+</td><td id=case-2185>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eea8f4a37d.jpg width=276>\
+[<img src=assets/nb3/2185.jpg width=276>\
 일러스트 · Ink Plush][g]\
 [@jey_jey_Japa](usecases/nb3-2185.md)
 </td><td id=case-2196>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e7a80d6b5.jpg width=276>\
+[<img src=assets/nb3/2196.jpg width=276>\
 캐릭터 설정화 · ComfyUI][g]\
 [@2jicul](usecases/nb3-2196.md)
-</td><td id=case-2200>
+</td></tr><tr><td id=case-2200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83611416e8.jpg width=276>\
 다각도 시점 · 🖋][g]\
 [@yapsdotgg](usecases/nb3-2200.md)
-</td></tr><tr><td id=case-2204>
+</td><td id=case-2204>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/679bb0c623.jpg width=276>\
+[<img src=assets/nb3/2204.jpg width=276>\
 두 번째 그림자][g]\
 [@createwithabs](usecases/nb3-2204.md)
 </td><td id=case-2208>
@@ -5406,14 +5601,14 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46b137cfc.jpg width=276>\
 기념 카드 · 🐭][g]\
 [@lunar_noire](usecases/nb3-2208.md)
-</td><td id=case-2209>
+</td></tr><tr><td id=case-2209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/167fa81273.jpg width=276>\
 의상 교체 · 4][g]\
 [@xc5\_](usecases/nb3-2209.md)
-</td></tr><tr><td id=case-2220>
+</td><td id=case-2220>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e108f7fd0.jpg width=276>\
+[<img src=assets/nb3/2220.jpg width=276>\
 의상 교체 · Eula][g]\
 [@Wasmachineman](usecases/nb3-2220.md)
 </td><td id=case-2237>
@@ -5421,14 +5616,14 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0c46fde44.gif width=276>][g]\
 [일러스트 · 🐼][g]\
 [@nhirolab0205](usecases/nb3-2237.md)
-</td><td id=case-2241>
+</td></tr><tr><td id=case-2241>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97839f04c1.jpg width=276>\
+[<img src=assets/nb3/2241.jpg width=276>\
 일러스트 · ✏][g]\
 [@weiinberg](usecases/nb3-2241.md)
-</td></tr><tr><td id=case-2256>
+</td><td id=case-2256>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd76928b5f.jpg width=276>\
+[<img src=assets/nb3/2256.jpg width=276>\
 기념 카드 · ✨][g]\
 [@mooremoonmoo](usecases/nb3-2256.md)
 </td><td id=case-2258>
@@ -5436,104 +5631,104 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/78b250b337.jpg width=276>\
 일러스트 · ⛰][g]\
 [@NobleDemonTim](usecases/nb3-2258.md)
-</td><td id=case-2260>
+</td></tr><tr><td id=case-2260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f7e002c.jpg width=276>\
 자세 가이드 · 祭][g]\
 [@buzzzz1970](usecases/nb3-2260.md)
-</td></tr><tr><td id=case-2261>
+</td><td id=case-2261>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7961053b7b.jpg width=276>\
+[<img src=assets/nb3/2261.jpg width=276>\
 다각도 시점 · ⚔][g]\
 [@cyberprix_x](usecases/nb3-2261.md)
 </td><td id=case-2262>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea681fc01.jpg width=276>\
+[<img src=assets/nb3/2262.jpg width=276>\
 다각도 시점 · VW Samba][g]\
 [@alfacevedoa](usecases/nb3-2262.md)
-</td><td id=case-2264>
+</td></tr><tr><td id=case-2264>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e53278bb36.jpg width=276>\
+[<img src=assets/nb3/2264.jpg width=276>\
 일러스트 · 🎁][g]\
 [@Firekind13](usecases/nb3-2264.md)
-</td></tr><tr><td id=case-2265>
+</td><td id=case-2265>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fae021ba30.jpg width=276>\
+[<img src=assets/nb3/2265.jpg width=276>\
 의상 교체 · ❄][g]\
 [@Ludwig_lim](usecases/nb3-2265.md)
 </td><td id=case-2266>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3059b6ea7.jpg width=276>\
+[<img src=assets/nb3/2266.jpg width=276>\
 캐릭터 설정화 · 4][g]\
 [@taqoyaki](usecases/nb3-2266.md)
-</td><td id=case-2056>
+</td></tr><tr><td id=case-2056>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6eac36297c.jpg width=276>\
+[<img src=assets/nb3/2056.jpg width=276>\
 바탕 화면][g]\
 [@danielsebesta](usecases/nb3-2056.md)
-</td></tr><tr><td id=case-2057>
+</td><td id=case-2057>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72c9c2589f.jpg width=276>\
+[<img src=assets/nb3/2057.jpg width=276>\
 과학 도해 · 🎄][g]\
 [@TomohiroCh12856](usecases/nb3-2057.md)
 </td><td id=case-2058>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00e5bb5510.jpg width=276>\
+[<img src=assets/nb3/2058.jpg width=276>\
 일러스트 · 🐋][g]\
 [@ka7style](usecases/nb3-2058.md)
-</td><td id=case-2059>
+</td></tr><tr><td id=case-2059>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a4bd24f7b.jpg width=276>\
+[<img src=assets/nb3/2059.jpg width=276>\
 일러스트 · 🎄][g]\
 [@Dogstalk1](usecases/nb3-2059.md)
-</td></tr><tr><td id=case-2060>
+</td><td id=case-2060>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd5a4bf98b.gif width=276>][g]\
 [직물 질감 · ❄][g]\
 [@churvikv](usecases/nb3-2060.md)
 </td><td id=case-2061>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed59b5e3af.jpg width=276>\
+[<img src=assets/nb3/2061.jpg width=276>\
 일러스트 · ❄][g]\
 [@DeepBlueX0](usecases/nb3-2061.md)
-</td><td id=case-2062>
+</td></tr><tr><td id=case-2062>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d034a67ef5.jpg width=276>\
+[<img src=assets/nb3/2062.jpg width=276>\
 일러스트 · 📺][g]\
 [@createwithabs](usecases/nb3-2062.md)
-</td></tr><tr><td id=case-2063>
+</td><td id=case-2063>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2444a0bcad.jpg width=276>\
+[<img src=assets/nb3/2063.jpg width=276>\
 자세 가이드 · 桜][g]\
 [@rocksun](usecases/nb3-2063.md)
 </td><td id=case-1938>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f21b868351.jpg width=276>\
+[<img src=assets/nb3/1938.jpg width=276>\
 일러스트 · Tarnwick][g]\
 [@dynapictures](usecases/nb3-1938.md)
-</td><td id=case-1941>
+</td></tr><tr><td id=case-1941>
 
 [<img src=assets/nb3/1941.jpg width=276>\
 바탕 화면 · The First Seed][g]\
 [@crueber](usecases/nb3-1941.md)
-</td></tr><tr><td id=case-1942>
+</td><td id=case-1942>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0975d3177.jpg width=276>\
 바탕 화면 · Badlands Echoes][g]\
 [@crueber](usecases/nb3-1942.md)
 </td><td id=case-1943>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96b4bd78fc.jpg width=276>\
+[<img src=assets/nb3/1943.jpg width=276>\
 바탕 화면 · Stoic Maxims][g]\
 [@crueber](usecases/nb3-1943.md)
-</td><td id=case-1945>
+</td></tr><tr><td id=case-1945>
 
 [<img src=assets/nb3/1945.jpg width=276>\
 다각도 시점 · Melty Calamity][g]\
 [@Ryopi_CHANNEL](usecases/nb3-1945.md)
-</td></tr><tr><td id=case-1982>
+</td><td id=case-1982>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f6e7bd7b3.jpg width=276>\
+[<img src=assets/nb3/1982.jpg width=276>\
 두 번째 그림자][g]\
 [@jey_jey_Japa](c/1982.md)
 </td><td id=case-1987>
@@ -5541,44 +5736,44 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ad9cbe473.gif width=276>][g]\
 [지하철 스케치 · 2D][g]\
 [@vamsibatchuk](usecases/nb3-1987.md)
-</td><td id=case-1988>
+</td></tr><tr><td id=case-1988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee3a8e5b92.gif width=276>][g]\
 [지하철 스케치 · NYC][g]\
 [@vamsibatchuk](usecases/nb3-1988.md)
-</td></tr><tr><td id=case-1990>
+</td><td id=case-1990>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf7d20673e.gif width=276>][g]\
 [바탕 화면 · macOS][g]\
 [@petekp](usecases/nb3-1990.md)
 </td><td id=case-1991>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc5f2795f5.jpg width=276>\
+[<img src=assets/nb3/1991.jpg width=276>\
 일러스트][g]\
 [@createwithabs](usecases/nb3-1991.md)
-</td><td id=case-1996>
+</td></tr><tr><td id=case-1996>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c75b59d8d5.jpg width=276>\
+[<img src=assets/nb3/1996.jpg width=276>\
 캐릭터 설정화 · 3][g]\
 [@nobtan_x25](usecases/nb3-1996.md)
-</td></tr><tr><td id=case-1809>
+</td><td id=case-1809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f339601ab9.jpg width=276>\
 종이 공예 · Paper Launcher][g]\
 [@SovietMarmotte](usecases/nb3-1809.md)
 </td><td id=case-1810>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a956ef9c90.jpg width=276>\
+[<img src=assets/nb3/1810.jpg width=276>\
 종이 공예 · Merin][g]\
 [@saitec](usecases/nb3-1810.md)
-</td><td id=case-1811>
+</td></tr><tr><td id=case-1811>
 
 [<img src=assets/nb3/1811.jpg width=276>\
 배경 콘셉트 · Imaginavit][g]\
 [@rodgco](usecases/nb3-1811.md)
-</td></tr><tr><td id=case-1832>
+</td><td id=case-1832>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81d8424f2e.jpg width=276>\
+[<img src=assets/nb3/1832.jpg width=276>\
 포스터 디자인 · Belarus][g]\
 [@Colorinmyspirit](usecases/nb3-1832.md)
 </td><td id=case-1833>
@@ -5586,12 +5781,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1833.jpg width=276>\
 여우 일러스트][g]\
 [@Rakel076](usecases/nb3-1833.md)
-</td><td id=case-1851>
+</td></tr><tr><td id=case-1851>
 
 [<img src=assets/nb3/1851.jpg width=276>\
 커피 스키장][g]\
 [@BobLf9jc](c/1851.md)
-</td></tr><tr><td id=case-1852>
+</td><td id=case-1852>
 
 [<img src=assets/nb3/1852.jpg width=276>\
 대형 시바견][g]\
@@ -5601,14 +5796,14 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964caa619f.jpg width=276>\
 여우 일러스트 · Magnific][g]\
 [@heathergreen](c/1853.md)
-</td><td id=case-1854>
+</td></tr><tr><td id=case-1854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8315c0c6.jpg width=276>\
 포스터 디자인 · Santa][g]\
 [@heathergreen](c/1854.md)
-</td></tr><tr><td id=case-1857>
+</td><td id=case-1857>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10b577696b.jpg width=276>\
+[<img src=assets/nb3/1857.jpg width=276>\
 네 컷 구성][g]\
 [@Gdgtify](c/1857.md)
 </td><td id=case-1729>
@@ -5616,27 +5811,27 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c0a9e76c.jpg width=276>\
 만화 복싱 경기로 그린 AI 경쟁][g]\
 [@Yoer_GF](usecases/nb3-1729.md)
-</td><td id=case-1705>
+</td></tr><tr><td id=case-1705>
 
 [<img src=assets/nb3/1705.jpg width=276>\
 크기에 따른 우주선 실루엣][g]\
 [@vqt123](usecases/nb3-1705.md)
-</td></tr><tr><td id=case-1706>
+</td><td id=case-1706>
 
 [<img src=assets/nb3/1706.jpg width=276>\
 캐릭터 원화에서 지정 구도까지][g]\
 [@quartz2pm0905](usecases/nb3-1706.md)
 </td><td id=case-1707>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3059a4b8e1.jpg width=276>\
+[<img src=assets/nb3/1707.jpg width=276>\
 말 캐릭터 반응 스티커 16종][g]\
 [@hasami_ojisan](usecases/nb3-1707.md)
-</td><td id=case-1708>
+</td></tr><tr><td id=case-1708>
 
 [<img src=assets/nb3/1708.jpg width=276>\
 얼음 등불과 수정 여우][g]\
 [@Ankon_boss](usecases/nb3-1708.md)
-</td></tr><tr><td id=case-1709>
+</td><td id=case-1709>
 
 [<img src=assets/nb3/1709.jpg width=276>\
 길가 지장보살상에 씌운 산타 모자][g]\
@@ -5646,12 +5841,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>\
 이글루 콜라주][g]\
 [@LoganWorkmanArt](usecases/nb3-1592.md)
-</td><td id=case-1599>
+</td></tr><tr><td id=case-1599>
 
 [<img src=assets/nb3/1599.jpg width=276>\
 외계 외교관][g]\
 [@Alaryn_Heart](c/1599.md)
-</td></tr><tr><td id=case-1607>
+</td><td id=case-1607>
 
 [<img src=assets/nb3/1607.jpg width=276>\
 기하 185계][g]\
@@ -5661,27 +5856,27 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1610.jpg width=276>\
 사이버 의인화][g]\
 [@7iJ7t7EpWD53057](usecases/nb3-1610.md)
-</td><td id=case-1611>
+</td></tr><tr><td id=case-1611>
 
 [<img src=assets/nb3/1611.jpg width=276>\
 해변 단체 그림][g]\
 [@yuto01403093](usecases/nb3-1611.md)
-</td></tr><tr><td id=case-1616>
+</td><td id=case-1616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]\
 [움직이는 반려동물 스티커][g]\
 [@googlejapan](c/1616.md)
 </td><td id=case-1619>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0896bda5a5.jpg width=276>\
+[<img src=assets/nb3/1619.jpg width=276>\
 글렌 삼면도][g]\
 [@tisch_eins](usecases/nb3-1619.md)
-</td><td id=case-1626>
+</td></tr><tr><td id=case-1626>
 
 [<img src=assets/nb3/1626.jpg width=276>\
 작은 캐릭터의 묘사 오류][g]\
 [@7iJ7t7EpWD53057](usecases/nb3-1626.md)
-</td></tr><tr><td id=case-1645>
+</td><td id=case-1645>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]\
 [갈라진 석고와 금][g]\
@@ -5691,12 +5886,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1652.jpg width=276>\
 극저온 드론][g]\
 [@RockGrokAI](usecases/nb3-1652.md)
-</td><td id=case-1656>
+</td></tr><tr><td id=case-1656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>\
 유키의 배색표][g]\
 [@0xMrWzrd](usecases/nb3-1656.md)
-</td></tr><tr><td id=case-1442>
+</td><td id=case-1442>
 
 [<img src=assets/nb3/1442.jpg width=276>\
 두 화면용 배경화면][g]\
@@ -5706,12 +5901,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1507.jpg width=276>\
 일러스트를 피규어로][g]\
 [@StarLibra07](usecases/nb3-1507.md)
-</td><td id=case-1511>
+</td></tr><tr><td id=case-1511>
 
 [<img src=assets/nb3/1511.jpg width=276>\
 타로풍 반려동물 카드][g]\
 [@Rito15](usecases/nb3-1511.md)
-</td></tr><tr><td id=case-1514>
+</td><td id=case-1514>
 
 [<img src=assets/nb3/1514.jpg width=276>\
 흑백 신발 스케치][g]\
@@ -5721,12 +5916,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1528.jpg width=276>\
 선 질감 유지][g]\
 [@nobtan_x25](c/1528.md)
-</td><td id=case-1541>
+</td></tr><tr><td id=case-1541>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>\
 만화경 사진 참조][g]\
 [@kaleido_color](usecases/nb3-1541.md)
-</td></tr><tr><td id=case-1550>
+</td><td id=case-1550>
 
 [<img src=assets/nb3/1550.jpg width=276>\
 마을의 별비][g]\
@@ -5736,12 +5931,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>\
 화풍 10종 2K 예시][g]\
 [@solplum](usecases/nb3-1339.md)
-</td><td id=case-1388>
+</td></tr><tr><td id=case-1388>
 
 [<img src=assets/nb3/1388.jpg width=276>\
 캐릭터 디자인 이어 그리기][g]\
 [@nobtan_x25](usecases/nb3-1388.md)
-</td></tr><tr><td id=case-1390>
+</td><td id=case-1390>
 
 [<img src=assets/nb3/1390.jpg width=276>\
 주석이 있는 의상표][g]\
@@ -5751,12 +5946,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>\
 번영하는 섬][g]\
 [@im_compounding](usecases/nb3-1409.md)
-</td><td id=case-1273>
+</td></tr><tr><td id=case-1273>
 
 [<img src=assets/nb3/1273.jpg width=276>\
 일본 복고 색상표][g]\
 [@\_jaydeepkarale](usecases/nb3-1273.md)
-</td></tr><tr><td id=case-1278>
+</td><td id=case-1278>
 
 [<img src=assets/nb3/1278.jpg width=276>\
 그랜드 캐니언 배경][g]\
@@ -5766,12 +5961,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1279.jpg width=276>\
 옛 그림 재해석][g]\
 [@MenkyoAnimes](usecases/nb3-1279.md)
-</td><td id=case-1280>
+</td></tr><tr><td id=case-1280>
 
 [<img src=assets/nb3/1280.jpg width=276>\
 마스코트 설정화][g]\
 [@supremeUAA](usecases/nb3-1280.md)
-</td></tr><tr><td id=case-1281>
+</td><td id=case-1281>
 
 [<img src=assets/nb3/1281.jpg width=276>\
 옆얼굴 일관성][g]\
@@ -5781,12 +5976,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>\
 영화 크로스오버][g]\
 [@Gdgtify](c/1309.md)
-</td><td id=case-1317>
+</td></tr><tr><td id=case-1317>
 
 [<img src=assets/nb3/1317.jpg width=276>\
 축제 타코의 밤][g]\
 [@JasonHeatony7](c/1317.md)
-</td></tr><tr><td id=case-1150>
+</td><td id=case-1150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>\
 굵은 선 색칠 도안][g]\
@@ -5796,12 +5991,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1161.jpg width=276>\
 꼬마 캐릭터 등신 비율][g]\
 [@nobtan_x25](usecases/nb3-1161.md)
-</td><td id=case-1182>
+</td></tr><tr><td id=case-1182>
 
 [<img src=assets/nb3/1182.jpg width=276>\
 인물 설정 생성기][g]\
 [@cyberprix_x](usecases/nb3-1182.md)
-</td></tr><tr><td id=case-1202>
+</td><td id=case-1202>
 
 [<img src=assets/nb3/1202.jpg width=276>\
 웹 도서 삽화][g]\
@@ -5811,12 +6006,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>\
 추상 개념 그림][g]\
 [@hanaponodata](c/1052.md)
-</td><td id=case-1053>
+</td></tr><tr><td id=case-1053>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>\
 시각적 은유][g]\
 [@hanaponodata](c/1053.md)
-</td></tr><tr><td id=case-1054>
+</td><td id=case-1054>
 
 [<img src=assets/nb3/1054.jpg width=276>\
 맥시멀 너구리][g]\
@@ -5826,12 +6021,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]\
 [문장에서 GIF로][g]\
 [@hanaponodata](c/1055.md)
-</td><td id=case-1056>
+</td></tr><tr><td id=case-1056>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>\
 꽃밭 배색][g]\
 [@Poyom_f](usecases/nb3-1056.md)
-</td></tr><tr><td id=case-1058>
+</td><td id=case-1058>
 
 [<img src=assets/nb3/1058.jpg width=276>\
 캐릭터 스티커][g]\
@@ -5841,12 +6036,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1078.jpg width=276>\
 발코니 등각도][g]\
 [@NekDenis](c/1078.md)
-</td><td id=case-1080>
+</td></tr><tr><td id=case-1080>
 
 [<img src=assets/nb3/1080.jpg width=276>\
 새해 스티커][g]\
 [@yuzuirocreate](usecases/nb3-1080.md)
-</td></tr><tr><td id=case-1083>
+</td><td id=case-1083>
 
 [<img src=assets/nb3/1083.jpg width=276>\
 사진과 그림][g]\
@@ -5856,12 +6051,12 @@ Peace Aid 포스터 조판][g]\
 [<img src=assets/nb3/1090.jpg width=276>\
 도시 스케치][g]\
 [@nisha_gowdaa](usecases/nb3-1090.md)
-</td><td id=case-918>
+</td></tr><tr><td id=case-918>
 
 [<img src=assets/nb3/918.jpg width=276>\
 LINE 스티커 16개][g]\
 [@hukuly](usecases/nb3-918.md)
-</td></tr><tr><td id=case-919>
+</td><td id=case-919>
 
 [<img src=assets/nb3/919.jpg width=276>\
 맞춤 스티커 문구][g]\
@@ -5871,12 +6066,12 @@ LINE 스티커 16개][g]\
 [<img src=assets/nb3/920.jpg width=276>\
 발 방향 지정][g]\
 [@nardeli03](c/920.md)
-</td><td id=case-921>
+</td></tr><tr><td id=case-921>
 
 [<img src=assets/nb3/921.jpg width=276>\
 캐릭터 설정표][g]\
 [@CreatedByTosin](usecases/nb3-921.md)
-</td></tr><tr><td id=case-922>
+</td><td id=case-922>
 
 [<img src=assets/nb3/922.jpg width=276>\
 Weft 픽셀 복원][g]\
@@ -5886,12 +6081,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]\
 [운동 캐릭터 시트][g]\
 [@ArmandasPuckus](usecases/nb3-834.md)
-</td><td id=case-53>
+</td></tr><tr><td id=case-53>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]\
 [일러스트를 분리할 때 가려진 부분 복원][g]\
 [@midori_tatsuta](usecases/53.md)
-</td></tr><tr><td id=case-2>
+</td><td id=case-2>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]\
 [캐릭터 분리와 교체 의상 제작][g]\
@@ -5901,27 +6096,27 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/829.jpg width=276>\
 간식 장면으로 편집][g]\
 [@Canario19XX](usecases/nb3-829.md)
-</td><td id=case-827>
+</td></tr><tr><td id=case-827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]\
 [도트 공중 부양][g]\
 [@Heyotter666](usecases/nb3-827.md)
-</td></tr><tr><td id=case-822>
+</td><td id=case-822>
 
 [<img src=assets/nb3/822.jpg width=276>\
 상상의 외계인][g]\
 [@VilasMagare5](usecases/nb3-822.md)
 </td><td id=case-818>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5ca4a6f9d.jpg width=276>\
+[<img src=assets/nb3/818.jpg width=276>\
 원시인의 우주선 수업][g]\
 [@kurou_nekomaru](usecases/nb3-818.md)
-</td><td id=case-817>
+</td></tr><tr><td id=case-817>
 
 [<img src=assets/nb3/817.jpg width=276>\
 동일 인물 스티커 6종][g]\
 [@officialvikinga](c/817.md)
-</td></tr><tr><td id=case-804>
+</td><td id=case-804>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]\
 [트럭 아트 전이][g]\
@@ -5931,12 +6126,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/794.jpg width=276>\
 6방향 설정화][g]\
 [@brestho](c/794.md)
-</td><td id=case-793>
+</td></tr><tr><td id=case-793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>\
 네온 거리 배달원][g]\
 [@RockGrokAI](c/793.md)
-</td></tr><tr><td id=case-764>
+</td><td id=case-764>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>\
 캐릭터 시트 갱신][g]\
@@ -5946,12 +6141,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>\
 챗봇 밈][g]\
 [@Kyujin_d](c/755.md)
-</td><td id=case-746>
+</td></tr><tr><td id=case-746>
 
 [<img src=assets/nb3/746.jpg width=276>\
 의상 변형][g]\
 [@FriskJunky](usecases/nb3-746.md)
-</td></tr><tr><td id=case-738>
+</td><td id=case-738>
 
 [<img src=assets/nb3/738.jpg width=276>\
 인물만 교체][g]\
@@ -5961,12 +6156,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/657.jpg width=276>\
 저장한 일러스트 스타일로 요정 그리기][g]\
 [@heathergreen](usecases/657.md)
-</td><td id=case-628>
+</td></tr><tr><td id=case-628>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]\
 [정렬된 레이어로 캐릭터의 의상 바꾸기][g]\
 [@AIGENTRA_X](usecases/628.md)
-</td></tr><tr><td id=case-491>
+</td><td id=case-491>
 
 [<img src=assets/nb3/491.jpg width=276>\
 여러 색의 선으로 인물 일러스트 그리기][g]\
@@ -5976,12 +6171,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/451.jpg width=276>\
 산에서 말을 타는 풍경에 참고 삽화 스타일 적용][g]\
 [@ttywisp](c/451.md)
-</td><td id=case-436>
+</td></tr><tr><td id=case-436>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89de2f9284.jpg width=276>\
+[<img src=assets/nb3/436.jpg width=276>\
 자화상을 햄스터 해커로 변환][g]\
 [@aprilwright](usecases/436.md)
-</td></tr><tr><td id=case-435>
+</td><td id=case-435>
 
 [<img src=assets/nb3/435.jpg width=276>\
 재사용할 수 있는 투명 일러스트 소재 제작][g]\
@@ -5991,14 +6186,14 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/428.jpg width=276>\
 현대미술 스타일 구도 실험][g]\
 [@TenTenBoh](usecases/428.md)
-</td><td id=case-405>
+</td></tr><tr><td id=case-405>
 
 [<img src=assets/nb3/405.jpg width=276>\
 캐릭터의 자세와 시점 변형][g]\
 [@star_flow_ai](usecases/405.md)
-</td></tr><tr><td id=case-402>
+</td><td id=case-402>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e2a73ad7b.jpg width=276>\
+[<img src=assets/nb3/402.jpg width=276>\
 겨울 마스코트 그림과 투명 스티커 제작][g]\
 [@hssyuu1500](usecases/402.md)
 </td><td id=case-388>
@@ -6006,12 +6201,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/388.jpg width=276>\
 개인 아이콘을 3D 스타일로 변환][g]\
 [@u16tanaka](usecases/388.md)
-</td><td id=case-384>
+</td></tr><tr><td id=case-384>
 
 [<img src=assets/nb3/384.jpg width=276>\
 〈그래비티 폴즈〉를 실사풍과 만화풍으로 재현][g]\
 [@vovkasolovev](usecases/384.md)
-</td></tr><tr><td id=case-382>
+</td><td id=case-382>
 
 [<img src=assets/nb3/382.jpg width=276>\
 주최자의 패션에 맞춰 일러스트 제작][g]\
@@ -6021,12 +6216,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/371.jpg width=276>\
 워크숍 이미지에 스티커 질감 구현][g]\
 [@youmecosme](usecases/371.md)
-</td><td id=case-340>
+</td></tr><tr><td id=case-340>
 
 [<img src=assets/nb3/340.jpg width=276>\
 캐릭터에 빠진 고양이 꼬리 추가][g]\
 [@ComikeMaster](usecases/340.md)
-</td></tr><tr><td id=case-319>
+</td><td id=case-319>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>\
 다른 작품의 게임 캐릭터를 전투 경기장에 배치][g]\
@@ -6036,12 +6231,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/310.jpg width=276>\
 흰 배경에 청록색 유리 독화살개구리][g]\
 [@DylanBishopX](c/310.md)
-</td><td id=case-222>
+</td></tr><tr><td id=case-222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]\
 [일러스트를 두 레이어로 나눠 재합성][g]\
 [@HypedotStudio](usecases/222.md)
-</td></tr><tr><td id=case-218>
+</td><td id=case-218>
 
 [<img src=assets/nb3/218.jpg width=276>\
 나비 사진을 색연필 그림으로 변환][g]\
@@ -6051,12 +6246,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/216.jpg width=276>\
 기존 이미지를 1930년대 일러스트로 변환][g]\
 [@MSalimDin](usecases/216.md)
-</td><td id=case-206>
+</td></tr><tr><td id=case-206>
 
 [<img src=assets/nb3/206.jpg width=276>\
 일러스트 캐릭터 스티커 모음][g]\
 [@798145343h](usecases/206.md)
-</td></tr><tr><td id=case-130>
+</td><td id=case-130>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>\
 여러 그림을 하나의 구도로 합성][g]\
@@ -6066,12 +6261,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>\
 숨은그림찾기 일러스트에 아바타 숨기기][g]\
 [@alvarombt](usecases/124.md)
-</td><td id=case-122>
+</td></tr><tr><td id=case-122>
 
 [<img src=assets/nb3/122.jpg width=276>\
 후속 편집에서도 일관된 LINE 스티커 제작][g]\
 [@tetumemo](usecases/122.md)
-</td></tr><tr><td id=case-73>
+</td><td id=case-73>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>\
 사진풍 이미지를 애니메이션풍 일러스트로 변환][g]\
@@ -6081,12 +6276,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/68.jpg width=276>\
 참조 일러스트의 화풍 유지 여부 테스트][g]\
 [@studiomasakaki](usecases/68.md)
-</td><td id=case-59>
+</td></tr><tr><td id=case-59>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]\
 [레이어 분해 기능 써 보기][g]\
 [@AI_masaou](usecases/59.md)
-</td></tr><tr><td id=case-50>
+</td><td id=case-50>
 
 [<img src=assets/nb3/50.jpg width=276>\
 원본 아트워크의 요소 재배치][g]\
@@ -6096,12 +6291,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/48.jpg width=276>\
 일러스트 분리 후 표정 변형 제작][g]\
 [@vexsrol](usecases/48.md)
-</td><td id=case-46>
+</td></tr><tr><td id=case-46>
 
 [<img src=assets/nb3/46.jpg width=276>\
 캐릭터 분리 후 머리카락과 귀의 경계 검사][g]\
 [@88probs](usecases/46.md)
-</td></tr><tr><td id=case-44>
+</td><td id=case-44>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
 [Claude Code로 캐릭터 래스터 레이어 추출][g]\
@@ -6111,7 +6306,7 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/4.jpg width=276>\
 일본어 지시 한 줄로 일러스트 분리][g]\
 [@notoro_ai](usecases/4.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -6119,99 +6314,119 @@ Weft 픽셀 복원][g]\
 #### 사진 촬영 및 보정
 
 <table><tbody valign=top>
-<tr><td id=case-2278 width=33%>
+<tr><td id=case-2412 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d8a7cb521.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b995e5c35.jpg width=276>\
+인물 사진 · 12][g]\
+[@pictsbyai](usecases/nb3-2412.md)
+</td><td id=case-2419 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2179981f7f.jpg width=276>\
+코트 인물 사진 · 01][g]\
+[@iamsoulAI](usecases/nb3-2419.md)
+</td><td id=case-2421 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96437bc1e0.jpg width=276>\
+인물 사진 · 13][g]\
+[@createwithabs](usecases/nb3-2421.md)
+</td></tr><tr><td id=case-2427>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58bab2b3a1.jpg width=276>\
+스튜디오 인물 사진 · 08][g]\
+[@blurmask](usecases/nb3-2427.md)
+</td><td id=case-2278>
+
+[<img src=assets/nb3/2278.jpg width=276>\
 크리스마스 인물 사진][g]\
 [@summertimeog](usecases/nb3-2278.md)
-</td><td id=case-2303 width=33%>
+</td><td id=case-2303>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/701ce9dc25.jpg width=276>\
+[<img src=assets/nb3/2303.jpg width=276>\
 카메라 각도][g]\
 [@Faeiz4Ai](usecases/nb3-2303.md)
-</td><td id=case-2304 width=33%>
+</td></tr><tr><td id=case-2304>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa3bf158c4.jpg width=276>\
+[<img src=assets/nb3/2304.jpg width=276>\
 야외 패션][g]\
 [@pictsbyai](usecases/nb3-2304.md)
-</td></tr><tr><td id=case-2310>
+</td><td id=case-2310>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/66a5c2d110.jpg width=276>\
+[<img src=assets/nb3/2310.jpg width=276>\
 황동 태양계 모형][g]\
 [@createwithabs](usecases/nb3-2310.md)
 </td><td id=case-2146>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f05e66a45.jpg width=276>\
+[<img src=assets/nb3/2146.jpg width=276>\
 인물 사진 · Wedding][g]\
 [@tabot1971-ux](usecases/nb3-2146.md)
-</td><td id=case-2176>
+</td></tr><tr><td id=case-2176>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e6c78e8c5.jpg width=276>\
+[<img src=assets/nb3/2176.jpg width=276>\
 패션 화보 · Navy][g]\
 [@pictsbyai](usecases/nb3-2176.md)
-</td></tr><tr><td id=case-2178>
+</td><td id=case-2178>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/345cc03d15.jpg width=276>\
+[<img src=assets/nb3/2178.jpg width=276>\
 직물 질감 · 3:4][g]\
 [@createwithabs](usecases/nb3-2178.md)
 </td><td id=case-2181>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcbec1e421.jpg width=276>\
+[<img src=assets/nb3/2181.jpg width=276>\
 코트 인물 사진 · ❄][g]\
 [@iamrealsnow](usecases/nb3-2181.md)
-</td><td id=case-2183>
+</td></tr><tr><td id=case-2183>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/133a8b2f08.jpg width=276>\
+[<img src=assets/nb3/2183.jpg width=276>\
 코트 인물 사진 · 🌲][g]\
 [@iamsoulAI](usecases/nb3-2183.md)
-</td></tr><tr><td id=case-2186>
+</td><td id=case-2186>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/365dc05023.jpg width=276>\
+[<img src=assets/nb3/2186.jpg width=276>\
 인물 사진 · 85 mm][g]\
 [@nansolooo](usecases/nb3-2186.md)
 </td><td id=case-2197>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d4355b8d2.jpg width=276>\
+[<img src=assets/nb3/2197.jpg width=276>\
 스튜디오 인물 사진 · 🔵][g]\
 [@iamsoulAI](usecases/nb3-2197.md)
-</td><td id=case-2211>
+</td></tr><tr><td id=case-2211>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79f96af0a9.jpg width=276>\
+[<img src=assets/nb3/2211.jpg width=276>\
 야간 인물 사진 · 3:4][g]\
 [@Faeiz4Ai](usecases/nb3-2211.md)
-</td></tr><tr><td id=case-2221>
+</td><td id=case-2221>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43b24b48fa.jpg width=276>\
+[<img src=assets/nb3/2221.jpg width=276>\
 인물 사진 · CG][g]\
 [@John3hdx](usecases/nb3-2221.md)
 </td><td id=case-2232>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2deb2863ec.jpg width=276>\
+[<img src=assets/nb3/2232.jpg width=276>\
 스튜디오 인물 사진 · 🇸🇦][g]\
 [@Faeiz4Ai](usecases/nb3-2232.md)
-</td><td id=case-2240>
+</td></tr><tr><td id=case-2240>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/957a5b8655.jpg width=276>\
+[<img src=assets/nb3/2240.jpg width=276>\
 인물 사진 · 3×1][g]\
 [@harboriis](usecases/nb3-2240.md)
-</td></tr><tr><td id=case-2243>
+</td><td id=case-2243>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif width=276>][g]\
 [인물 사진 · 🖥][g]\
 [@rafaelcaricio](usecases/nb3-2243.md)
 </td><td id=case-2064>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/048f588fdb.jpg width=276>\
+[<img src=assets/nb3/2064.jpg width=276>\
 인물 사진 · Fan][g]\
 [@rocksun](usecases/nb3-2064.md)
-</td><td id=case-2065>
+</td></tr><tr><td id=case-2065>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe70405a7b.jpg width=276>\
+[<img src=assets/nb3/2065.jpg width=276>\
 직물 질감 · Café][g]\
 [@rocksun](usecases/nb3-2065.md)
-</td></tr><tr><td id=case-2066>
+</td><td id=case-2066>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2459359b8.jpg width=276>\
+[<img src=assets/nb3/2066.jpg width=276>\
 직물 질감 · Satin][g]\
 [@rocksun](usecases/nb3-2066.md)
 </td><td id=case-2067>
@@ -6219,44 +6434,44 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7dc7ab4cb4.jpg width=276>\
 흑백 인물 사진 · Bedford Falls][g]\
 [@heathergreen](c/2067.md)
-</td><td id=case-2068>
+</td></tr><tr><td id=case-2068>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af55533e5a.jpg width=276>\
+[<img src=assets/nb3/2068.jpg width=276>\
 스튜디오 인물 사진 · Ruby][g]\
 [@meng_dagg695](c/2068.md)
-</td></tr><tr><td id=case-2069>
+</td><td id=case-2069>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7651c0ce41.jpg width=276>\
+[<img src=assets/nb3/2069.jpg width=276>\
 패션 화보 · Srinagar][g]\
 [@iamsoulAI](c/2069.md)
 </td><td id=case-2070>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3726803ca8.jpg width=276>\
+[<img src=assets/nb3/2070.jpg width=276>\
 비즈니스 인물 사진 · 4:5][g]\
 [@pictsbyai](c/2070.md)
-</td><td id=case-2071>
+</td></tr><tr><td id=case-2071>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0ec095abf8.jpg width=276>\
+[<img src=assets/nb3/2071.jpg width=276>\
 야간 인물 사진 · 3:4][g]\
 [@iamsoulAI](c/2071.md)
-</td></tr><tr><td id=case-2072>
+</td><td id=case-2072>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b65c84c33.jpg width=276>\
+[<img src=assets/nb3/2072.jpg width=276>\
 인물 사진 · 📚][g]\
 [@Ozayrr_irl](c/2072.md)
 </td><td id=case-2073>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a10c8e4ae.jpg width=276>\
+[<img src=assets/nb3/2073.jpg width=276>\
 코트 인물 사진 · 9:16][g]\
 [@nansolooo](c/2073.md)
-</td><td id=case-2074>
+</td></tr><tr><td id=case-2074>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f424b6ceb8.jpg width=276>\
+[<img src=assets/nb3/2074.jpg width=276>\
 패션 화보 · Agbada][g]\
 [@createwithabs](c/2074.md)
-</td></tr><tr><td id=case-2075>
+</td><td id=case-2075>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9bf5d6de39.jpg width=276>\
+[<img src=assets/nb3/2075.jpg width=276>\
 패션 화보 · Burgundy][g]\
 [@AaqibVx](c/2075.md)
 </td><td id=case-1968>
@@ -6264,57 +6479,57 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7eb0ad2c93.gif width=276>][g]\
 [배경 콘셉트 · Three.js][g]\
 [@rourke_heath](usecases/nb3-1968.md)
-</td><td id=case-1969>
+</td></tr><tr><td id=case-1969>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c9bdec08f.jpg width=276>\
+[<img src=assets/nb3/1969.jpg width=276>\
 인물 사진][g]\
 [@Ziha_ai](c/1969.md)
-</td></tr><tr><td id=case-1970>
+</td><td id=case-1970>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58edd06e37.jpg width=276>\
+[<img src=assets/nb3/1970.jpg width=276>\
 거울 셀카][g]\
 [@kumo0x](c/1970.md)
 </td><td id=case-1972>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9be6906ae2.jpg width=276>\
+[<img src=assets/nb3/1972.jpg width=276>\
 인물 사진 · Magnific][g]\
 [@lugarzen](c/1972.md)
-</td><td id=case-1974>
+</td></tr><tr><td id=case-1974>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb30064afa.jpg width=276>\
+[<img src=assets/nb3/1974.jpg width=276>\
 일러스트][g]\
 [@luchoporlalocha](c/1974.md)
-</td></tr><tr><td id=case-1975>
+</td><td id=case-1975>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dfa5e8447b.jpg width=276>\
+[<img src=assets/nb3/1975.jpg width=276>\
 비즈니스 인물 사진][g]\
 [@iamsoulAI](c/1975.md)
 </td><td id=case-1977>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca5620aa94.jpg width=276>\
+[<img src=assets/nb3/1977.jpg width=276>\
 패션 화보 · 3:4][g]\
 [@pictsbyai](c/1977.md)
-</td><td id=case-1979>
+</td></tr><tr><td id=case-1979>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21bf61b05b.jpg width=276>\
+[<img src=assets/nb3/1979.jpg width=276>\
 흑백 인물 사진][g]\
 [@Aiwitholiviaa](c/1979.md)
-</td></tr><tr><td id=case-1981>
+</td><td id=case-1981>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f059259008.jpg width=276>\
+[<img src=assets/nb3/1981.jpg width=276>\
 야간 인물 사진][g]\
 [@harboriis](c/1981.md)
 </td><td id=case-1983>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5bc5baf60.jpg width=276>\
+[<img src=assets/nb3/1983.jpg width=276>\
 패션 화보][g]\
 [@createwithabs](c/1983.md)
-</td><td id=case-1787>
+</td></tr><tr><td id=case-1787>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0377ae7cc2.jpg width=276>\
+[<img src=assets/nb3/1787.jpg width=276>\
 자세 가이드][g]\
 [@shizuto_yana](c/1787.md)
-</td></tr><tr><td id=case-1865>
+</td><td id=case-1865>
 
 [<img src=assets/nb3/1865.jpg width=276>\
 조명 변경 · Athena][g]\
@@ -6324,14 +6539,14 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1871.jpg width=276>\
 스튜디오 인물 사진 · 8K][g]\
 [@Ziha_ai](c/1871.md)
-</td><td id=case-1872>
+</td></tr><tr><td id=case-1872>
 
 [<img src=assets/nb3/1872.jpg width=276>\
 스튜디오 인물 사진 · 3D][g]\
 [@aniyaintel](c/1872.md)
-</td></tr><tr><td id=case-1873>
+</td><td id=case-1873>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e63243f78e.jpg width=276>\
+[<img src=assets/nb3/1873.jpg width=276>\
 인물 사진 · JSON][g]\
 [@heyitskevinai](c/1873.md)
 </td><td id=case-1874>
@@ -6339,12 +6554,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1874.jpg width=276>\
 코트 인물 사진 · 3 × 4][g]\
 [@pictsbyai](c/1874.md)
-</td><td id=case-1875>
+</td></tr><tr><td id=case-1875>
 
 [<img src=assets/nb3/1875.jpg width=276>\
 인물 사진 · Knit][g]\
 [@Ziha_ai](c/1875.md)
-</td></tr><tr><td id=case-1876>
+</td><td id=case-1876>
 
 [<img src=assets/nb3/1876.jpg width=276>\
 배경 콘셉트 · JSON][g]\
@@ -6354,12 +6569,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1877.jpg width=276>\
 거울 셀카][g]\
 [@Airijinpei](c/1877.md)
-</td><td id=case-1878>
+</td></tr><tr><td id=case-1878>
 
 [<img src=assets/nb3/1878.jpg width=276>\
 자세 가이드 · 4 × 5][g]\
 [@iamsoulAI](c/1878.md)
-</td></tr><tr><td id=case-1879>
+</td><td id=case-1879>
 
 [<img src=assets/nb3/1879.jpg width=276>\
 역 인물 사진 · Agbada][g]\
@@ -6369,12 +6584,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif width=276>][g]\
 [패션 화보 · JSON][g]\
 [@summertimeog](c/1880.md)
-</td><td id=case-1882>
+</td></tr><tr><td id=case-1882>
 
 [<img src=assets/nb3/1882.jpg width=276>\
 강가의 빛][g]\
 [@nansolooo](c/1882.md)
-</td></tr><tr><td id=case-1883>
+</td><td id=case-1883>
 
 [<img src=assets/nb3/1883.jpg width=276>\
 초록 가죽 재킷][g]\
@@ -6384,12 +6599,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1884.jpg width=276>\
 패션 화보 · Noël][g]\
 [@Ozayrr_irl](c/1884.md)
-</td><td id=case-1885>
+</td></tr><tr><td id=case-1885>
 
 [<img src=assets/nb3/1885.jpg width=276>\
 코트 인물 사진 · 45°][g]\
 [@pictsbyai](c/1885.md)
-</td></tr><tr><td id=case-1886>
+</td><td id=case-1886>
 
 [<img src=assets/nb3/1886.jpg width=276>\
 패션 화보 · 9 × 16][g]\
@@ -6399,12 +6614,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1887.jpg width=276>\
 해 질 녘 바닷가][g]\
 [@nansolooo](c/1887.md)
-</td><td id=case-1888>
+</td></tr><tr><td id=case-1888>
 
 [<img src=assets/nb3/1888.jpg width=276>\
 패션 화보 · Emerald][g]\
 [@AaqibVx](c/1888.md)
-</td></tr><tr><td id=case-1889>
+</td><td id=case-1889>
 
 [<img src=assets/nb3/1889.jpg width=276>\
 옥상 연][g]\
@@ -6414,12 +6629,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1890.jpg width=276>\
 해변 스냅 · Bondi][g]\
 [@jerrod_lew](c/1890.md)
-</td><td id=case-1891>
+</td></tr><tr><td id=case-1891>
 
 [<img src=assets/nb3/1891.jpg width=276>\
 패션 콜라주][g]\
 [@iamsoulAI](c/1891.md)
-</td></tr><tr><td id=case-1892>
+</td><td id=case-1892>
 
 [<img src=assets/nb3/1892.jpg width=276>\
 비즈니스 인물 사진][g]\
@@ -6429,12 +6644,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1893.jpg width=276>\
 익스트림 롱 쇼트][g]\
 [@lugarzen](c/1893.md)
-</td><td id=case-1894>
+</td></tr><tr><td id=case-1894>
 
 [<img src=assets/nb3/1894.jpg width=276>\
 겨울 아침][g]\
 [@nansolooo](c/1894.md)
-</td></tr><tr><td id=case-1895>
+</td><td id=case-1895>
 
 [<img src=assets/nb3/1895.jpg width=276>\
 트램 배경][g]\
@@ -6444,12 +6659,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1896.jpg width=276>\
 흑백 인물 사진][g]\
 [@iamsoulAI](c/1896.md)
-</td><td id=case-1897>
+</td></tr><tr><td id=case-1897>
 
 [<img src=assets/nb3/1897.jpg width=276>\
 비가 그친 뒤][g]\
 [@nansolooo](c/1897.md)
-</td></tr><tr><td id=case-1898>
+</td><td id=case-1898>
 
 [<img src=assets/nb3/1898.jpg width=276>\
 자세 가이드 · Magnific][g]\
@@ -6459,12 +6674,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1899.jpg width=276>\
 코트 인물 사진 · 3 × 4 · 45°][g]\
 [@pictsbyai](c/1899.md)
-</td><td id=case-1900>
+</td></tr><tr><td id=case-1900>
 
 [<img src=assets/nb3/1900.jpg width=276>\
 거리 사진 · Paris][g]\
 [@iamsoulAI](c/1900.md)
-</td></tr><tr><td id=case-1901>
+</td><td id=case-1901>
 
 [<img src=assets/nb3/1901.jpg width=276>\
 패션 화보 · Agbada][g]\
@@ -6474,12 +6689,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1902.jpg width=276>\
 의상 교체 · Satin][g]\
 [@MarioSchijf](c/1902.md)
-</td><td id=case-1727>
+</td></tr><tr><td id=case-1727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg width=276>\
 풍경 속에 숨은 단어][g]\
 [@fofrAI](c/1727.md)
-</td></tr><tr><td id=case-1728>
+</td><td id=case-1728>
 
 [<img src=assets/nb3/1728.jpg width=276>\
 곡선 계단의 가죽 재킷 인물 사진][g]\
@@ -6489,12 +6704,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1710.jpg width=276>\
 차 안 셀카의 햇빛과 카메라 질감][g]\
 [@pixclipper](c/1710.md)
-</td><td id=case-1583>
+</td></tr><tr><td id=case-1583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>\
 수영장의 슬라이드 필름][g]\
 [@ChordRacer](c/1583.md)
-</td></tr><tr><td id=case-1601>
+</td><td id=case-1601>
 
 [<img src=assets/nb3/1601.jpg width=276>\
 대리석 아래 주황 정장][g]\
@@ -6504,27 +6719,27 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1602.jpg width=276>\
 아침 햇살 속 실크][g]\
 [@Baizhou_AI](usecases/nb3-1602.md)
-</td><td id=case-1604>
+</td></tr><tr><td id=case-1604>
 
 [<img src=assets/nb3/1604.jpg width=276>\
 숯빛 배경 초상][g]\
 [@iamsoulAI](c/1604.md)
-</td></tr><tr><td id=case-1612>
+</td><td id=case-1612>
 
 [<img src=assets/nb3/1612.jpg width=276>\
 보랏빛 패션 화보][g]\
 [@iamsoulAI](c/1612.md)
 </td><td id=case-1613>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96a4538b14.jpg width=276>\
+[<img src=assets/nb3/1613.jpg width=276>\
 바이올린 공방의 창빛][g]\
 [@nansolooo](usecases/nb3-1613.md)
-</td><td id=case-1623>
+</td></tr><tr><td id=case-1623>
 
 [<img src=assets/nb3/1623.jpg width=276>\
 호박빛 스튜디오 조명][g]\
 [@Ozayrr_irl](c/1623.md)
-</td></tr><tr><td id=case-1624>
+</td><td id=case-1624>
 
 [<img src=assets/nb3/1624.jpg width=276>\
 네일 장식의 반짝임][g]\
@@ -6534,12 +6749,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1630.jpg width=276>\
 45도 기울기][g]\
 [@pictsbyai](c/1630.md)
-</td><td id=case-1644>
+</td></tr><tr><td id=case-1644>
 
 [<img src=assets/nb3/1644.jpg width=276>\
 살대 벽 앞 인물][g]\
 [@iamsoulAI](c/1644.md)
-</td></tr><tr><td id=case-1650>
+</td><td id=case-1650>
 
 [<img src=assets/nb3/1650.jpg width=276>\
 분홍 게임 헤드셋][g]\
@@ -6549,12 +6764,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1651.jpg width=276>\
 해변에 앉은 자세][g]\
 [@Just_sharon7](c/1651.md)
-</td><td id=case-1505>
+</td></tr><tr><td id=case-1505>
 
 [<img src=assets/nb3/1505.jpg width=276>\
 니트 연속 사진 8장][g]\
 [@Baizhou_AI](c/1505.md)
-</td></tr><tr><td id=case-1515>
+</td><td id=case-1515>
 
 [<img src=assets/nb3/1515.jpg width=276>\
 창가의 흰옷][g]\
@@ -6564,12 +6779,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1516.jpg width=276>\
 야외 분홍색 드레스][g]\
 [@krovsax](c/1516.md)
-</td><td id=case-1517>
+</td></tr><tr><td id=case-1517>
 
 [<img src=assets/nb3/1517.jpg width=276>\
 노란 원단 근접 사진][g]\
 [@krovsax](c/1517.md)
-</td></tr><tr><td id=case-1519>
+</td><td id=case-1519>
 
 [<img src=assets/nb3/1519.jpg width=276>\
 흑백 정장 사진][g]\
@@ -6579,12 +6794,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1520.jpg width=276>\
 회랑의 파란 코트][g]\
 [@createwithabs](c/1520.md)
-</td><td id=case-1521>
+</td></tr><tr><td id=case-1521>
 
 [<img src=assets/nb3/1521.jpg width=276>\
 휴대폰 부감 사진][g]\
 [@chrisonss](c/1521.md)
-</td></tr><tr><td id=case-1522>
+</td><td id=case-1522>
 
 [<img src=assets/nb3/1522.jpg width=276>\
 겨울 인물 삼면화][g]\
@@ -6594,12 +6809,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1523.jpg width=276>\
 골프 패션 화보][g]\
 [@aniyaintel](c/1523.md)
-</td><td id=case-1524>
+</td></tr><tr><td id=case-1524>
 
 [<img src=assets/nb3/1524.jpg width=276>\
 차 안 셀카 각도][g]\
 [@summertimeog](c/1524.md)
-</td></tr><tr><td id=case-1525>
+</td><td id=case-1525>
 
 [<img src=assets/nb3/1525.jpg width=276>\
 밝은 벽과 어두운 옷][g]\
@@ -6609,12 +6824,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1546.jpg width=276>\
 벽돌담 거리 인물][g]\
 [@pictsbyai](c/1546.md)
-</td><td id=case-1411>
+</td></tr><tr><td id=case-1411>
 
 [<img src=assets/nb3/1411.jpg width=276>\
 계단 직광 초상 사진][g]\
 [@filipugc](c/1411.md)
-</td></tr><tr><td id=case-1412>
+</td><td id=case-1412>
 
 [<img src=assets/nb3/1412.jpg width=276>\
 해안 도로 인물 사진][g]\
@@ -6624,12 +6839,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1413.jpg width=276>\
 네온 빗속 투명 우산][g]\
 [@createwithabs](c/1413.md)
-</td><td id=case-1414>
+</td></tr><tr><td id=case-1414>
 
 [<img src=assets/nb3/1414.jpg width=276>\
 휴대폰 네 컷 일기][g]\
 [@Naiknelofar788](c/1414.md)
-</td></tr><tr><td id=case-1415>
+</td><td id=case-1415>
 
 [<img src=assets/nb3/1415.jpg width=276>\
 실내 얕은 피사계 심도][g]\
@@ -6639,12 +6854,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1416.jpg width=276>\
 겨울 야외 패션][g]\
 [@Ziha_ai](c/1416.md)
-</td><td id=case-1417>
+</td></tr><tr><td id=case-1417>
 
 [<img src=assets/nb3/1417.jpg width=276>\
 흑백 막차][g]\
 [@cheoneusin](c/1417.md)
-</td></tr><tr><td id=case-1418>
+</td><td id=case-1418>
 
 [<img src=assets/nb3/1418.jpg width=276>\
 검은 유광 소재][g]\
@@ -6654,12 +6869,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>\
 들판 하이앵글 인물 사진][g]\
 [@krovsax](c/1419.md)
-</td><td id=case-1420>
+</td></tr><tr><td id=case-1420>
 
 [<img src=assets/nb3/1420.jpg width=276>\
 삼나무 노천탕의 안개][g]\
 [@nansolooo](c/1420.md)
-</td></tr><tr><td id=case-1421>
+</td><td id=case-1421>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>\
 복고풍 카페 인물 사진][g]\
@@ -6669,12 +6884,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>\
 생물 접사 네 컷][g]\
 [@Gdgtify](c/1311.md)
-</td><td id=case-1312>
+</td></tr><tr><td id=case-1312>
 
 [<img src=assets/nb3/1312.jpg width=276>\
 이탈리아 카페 인물 사진][g]\
 [@Naiknelofar788](c/1312.md)
-</td></tr><tr><td id=case-1313>
+</td><td id=case-1313>
 
 [<img src=assets/nb3/1313.jpg width=276>\
 미니멀 패션 세트][g]\
@@ -6684,12 +6899,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1314.jpg width=276>\
 에메랄드 스튜디오][g]\
 [@AaqibVx](c/1314.md)
-</td><td id=case-1315>
+</td></tr><tr><td id=case-1315>
 
 [<img src=assets/nb3/1315.jpg width=276>\
 흰옷 거리 사진][g]\
 [@filipugc](c/1315.md)
-</td></tr><tr><td id=case-1316>
+</td><td id=case-1316>
 
 [<img src=assets/nb3/1316.jpg width=276>\
 온실의 호박빛][g]\
@@ -6699,12 +6914,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1318.jpg width=276>\
 가을 공원 인물 사진][g]\
 [@leayaana](c/1318.md)
-</td><td id=case-1319>
+</td></tr><tr><td id=case-1319>
 
 [<img src=assets/nb3/1319.jpg width=276>\
 차창 셀카][g]\
 [@chrisonss](c/1319.md)
-</td></tr><tr><td id=case-1320>
+</td><td id=case-1320>
 
 [<img src=assets/nb3/1320.jpg width=276>\
 하이 앵글 구도][g]\
@@ -6714,12 +6929,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1321.jpg width=276>\
 식당 저조도 인물 사진][g]\
 [@chrisonss](c/1321.md)
-</td><td id=case-1322>
+</td></tr><tr><td id=case-1322>
 
 [<img src=assets/nb3/1322.jpg width=276>\
 흰옷과 어두운 좌석][g]\
 [@filipugc](c/1322.md)
-</td></tr><tr><td id=case-1323>
+</td><td id=case-1323>
 
 [<img src=assets/nb3/1323.jpg width=276>\
 카페 필름 입자][g]\
@@ -6729,12 +6944,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1324.jpg width=276>\
 자연스러운 인물 사진 네 장][g]\
 [@Jo_Buu0](usecases/nb3-1324.md)
-</td><td id=case-1151>
+</td></tr><tr><td id=case-1151>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>\
 공중 부양 네 컷][g]\
 [@Gdgtify](c/1151.md)
-</td></tr><tr><td id=case-1152>
+</td><td id=case-1152>
 
 [<img src=assets/nb3/1152.jpg width=276>\
 바람에 흩날리는 머리][g]\
@@ -6744,12 +6959,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1153.jpg width=276>\
 거실 조명 셀카][g]\
 [@krovsax](c/1153.md)
-</td><td id=case-1154>
+</td></tr><tr><td id=case-1154>
 
 [<img src=assets/nb3/1154.jpg width=276>\
 야간 직광 플래시][g]\
 [@filipugc](c/1154.md)
-</td></tr><tr><td id=case-1155>
+</td><td id=case-1155>
 
 [<img src=assets/nb3/1155.jpg width=276>\
 아트 카페 인물 사진][g]\
@@ -6759,12 +6974,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1156.jpg width=276>\
 의자 패션 포즈][g]\
 [@AaqibVx](c/1156.md)
-</td><td id=case-1157>
+</td></tr><tr><td id=case-1157>
 
 [<img src=assets/nb3/1157.jpg width=276>\
 사무실 형광등][g]\
 [@krovsax](c/1157.md)
-</td></tr><tr><td id=case-1158>
+</td><td id=case-1158>
 
 [<img src=assets/nb3/1158.jpg width=276>\
 진홍색 셔츠][g]\
@@ -6774,12 +6989,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1159.jpg width=276>\
 패션 사진 네 컷][g]\
 [@Naiknelofar788](c/1159.md)
-</td><td id=case-1160>
+</td></tr><tr><td id=case-1160>
 
 [<img src=assets/nb3/1160.jpg width=276>\
 저녁 만찬 인물 사진][g]\
 [@aniyaintel](c/1160.md)
-</td></tr><tr><td id=case-1184>
+</td><td id=case-1184>
 
 [<img src=assets/nb3/1184.jpg width=276>\
 빛과 재질 사진 모음][g]\
@@ -6789,12 +7004,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]\
 [편집 사진 두 장][g]\
 [@ToXMon](usecases/nb3-1193.md)
-</td><td id=case-1034>
+</td></tr><tr><td id=case-1034>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>\
 동물 사진 양식][g]\
 [@Gdgtify](c/1034.md)
-</td></tr><tr><td id=case-1081>
+</td><td id=case-1081>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>\
 옛 사진 채색][g]\
@@ -6804,12 +7019,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1085.jpg width=276>\
 가을 사진 네 컷][g]\
 [@Naiknelofar788](c/1085.md)
-</td><td id=case-1088>
+</td></tr><tr><td id=case-1088>
 
 [<img src=assets/nb3/1088.jpg width=276>\
 하이 앵글 거리 사진][g]\
 [@Aqsahere\_](c/1088.md)
-</td></tr><tr><td id=case-1089>
+</td><td id=case-1089>
 
 [<img src=assets/nb3/1089.jpg width=276>\
 해안 인물 사진][g]\
@@ -6819,12 +7034,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/1091.jpg width=276>\
 어안 스키 사진][g]\
 [@Goodmanprotocol](c/1091.md)
-</td><td id=case-1093>
+</td></tr><tr><td id=case-1093>
 
 [<img src=assets/nb3/1093.jpg width=276>\
 같은 옷 네 장소][g]\
 [@danielsomijie](usecases/nb3-1093.md)
-</td></tr><tr><td id=case-928>
+</td><td id=case-928>
 
 [<img src=assets/nb3/928.jpg width=276>\
 주근깨 인물 사진][g]\
@@ -6834,12 +7049,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/929.jpg width=276>\
 강 위의 인물 사진][g]\
 [@Aqsahere\_](c/929.md)
-</td><td id=case-930>
+</td></tr><tr><td id=case-930>
 
 [<img src=assets/nb3/930.jpg width=276>\
 구조화된 휴대폰 인물 사진][g]\
 [@filipugc](c/930.md)
-</td></tr><tr><td id=case-931>
+</td><td id=case-931>
 
 [<img src=assets/nb3/931.jpg width=276>\
 세로 사진 3장][g]\
@@ -6849,12 +7064,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/932.jpg width=276>\
 피부 물방울][g]\
 [@Ozayrr_irl](c/932.md)
-</td><td id=case-933>
+</td></tr><tr><td id=case-933>
 
 [<img src=assets/nb3/933.jpg width=276>\
 에메랄드 패션][g]\
 [@AaqibVx](c/933.md)
-</td></tr><tr><td id=case-934>
+</td><td id=case-934>
 
 [<img src=assets/nb3/934.jpg width=276>\
 야간 거리 사진][g]\
@@ -6864,12 +7079,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/935.jpg width=276>\
 레코드 바늘 접사][g]\
 [@AlexYuts](usecases/nb3-935.md)
-</td><td id=case-936>
+</td></tr><tr><td id=case-936>
 
 [<img src=assets/nb3/936.jpg width=276>\
 홍채 접사][g]\
 [@AlexYuts](usecases/nb3-936.md)
-</td></tr><tr><td id=case-81>
+</td><td id=case-81>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]\
 [스페인어 편집 튜토리얼에서 같은 얼굴 유지][g]\
@@ -6879,12 +7094,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]\
 [패션 이미지의 창작 제어 기능 테스트][g]\
 [@thebuggeddev](usecases/133.md)
-</td><td id=case-54>
+</td></tr><tr><td id=case-54>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]\
 [오래된 미식축구 사진을 투명 레이어로 분리][g]\
 [@lloydhightower](usecases/54.md)
-</td></tr><tr><td id=case-838>
+</td><td id=case-838>
 
 [<img src=assets/nb3/838.jpg width=276>\
 마스크 인물 묘사][g]\
@@ -6894,12 +7109,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/835.jpg width=276>\
 가상 행사 사진][g]\
 [@lqiu03](usecases/nb3-835.md)
-</td><td id=case-831>
+</td></tr><tr><td id=case-831>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]\
 [주광 이동][g]\
 [@JaynitMakwana](usecases/nb3-831.md)
-</td></tr><tr><td id=case-826>
+</td><td id=case-826>
 
 [<img src=assets/nb3/826.jpg width=276>\
 겨울 거리 인물 사진][g]\
@@ -6909,12 +7124,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/823.jpg width=276>\
 완성 컷과 비하인드][g]\
 [@NimEshed](usecases/nb3-823.md)
-</td><td id=case-783>
+</td></tr><tr><td id=case-783>
 
 [<img src=assets/nb3/783.jpg width=276>\
 앞 인물 교체][g]\
 [@nonbiri_AI](usecases/nb3-783.md)
-</td></tr><tr><td id=case-782>
+</td><td id=case-782>
 
 [<img src=assets/nb3/782.jpg width=276>\
 앞쪽 의자 제거][g]\
@@ -6924,27 +7139,27 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]\
 [조명별 메이크업][g]\
 [@fsm_shimizu](usecases/nb3-773.md)
-</td><td id=case-768>
+</td></tr><tr><td id=case-768>
 
 [<img src=assets/nb3/768.jpg width=276>\
 겨울 패션 화보][g]\
 [@Ziha_ai](c/768.md)
-</td></tr><tr><td id=case-766>
+</td><td id=case-766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]\
 [가상 화장][g]\
 [@fsm_shimizu](usecases/nb3-766.md)
 </td><td id=case-763>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32230162e2.jpg width=276>\
+[<img src=assets/nb3/763.jpg width=276>\
 프로필 아이콘 수정][g]\
 [@hoshimiya_shobo](usecases/nb3-763.md)
-</td><td id=case-742>
+</td></tr><tr><td id=case-742>
 
 [<img src=assets/nb3/742.jpg width=276>\
 촬영 비하인드][g]\
 [@icreatelife](c/742.md)
-</td></tr><tr><td id=case-736>
+</td><td id=case-736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]\
 [모자부터 다섯 편집][g]\
@@ -6954,12 +7169,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]\
 [부분 조명][g]\
 [@XmarxM81831](usecases/nb3-727.md)
-</td><td id=case-677>
+</td></tr><tr><td id=case-677>
 
 [<img src=assets/nb3/677.jpg width=276>\
 까다로운 역광 사진에서 의상 색상만 바꾸기][g]\
 [@Lethobing\_](usecases/677.md)
-</td></tr><tr><td id=case-485>
+</td><td id=case-485>
 
 [<img src=assets/nb3/485.jpg width=276>\
 실내에서 두 사람이 함께 나온 사진 시험 제작하기][g]\
@@ -6969,12 +7184,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/484.jpg width=276>\
 업데이트한 가상 인물 스미레의 인물 사진 만들기][g]\
 [@sumire_hanamura](usecases/484.md)
-</td><td id=case-400>
+</td></tr><tr><td id=case-400>
 
 [<img src=assets/nb3/400.jpg width=276>\
 별도 얼굴 참고 사진으로 어두운 캡처 복원][g]\
 [@inuta2013](usecases/400.md)
-</td></tr><tr><td id=case-367>
+</td><td id=case-367>
 
 [<img src=assets/nb3/367.jpg width=276>\
 사진 한 장을 네 가지 구도로 재구성][g]\
@@ -6984,12 +7199,12 @@ Weft 픽셀 복원][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]\
 [풍선을 제거하고 화구호 배경 복원][g]\
 [@nicdunz](usecases/330.md)
-</td><td id=case-318>
+</td></tr><tr><td id=case-318>
 
 [<img src=assets/nb3/318.jpg width=276>\
 인물 사진을 아인슈타인처럼 혀를 내민 표정으로 변경][g]\
 [@imzodev](c/318.md)
-</td></tr><tr><td id=case-293>
+</td><td id=case-293>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]\
 [피부만 보정하면서 인물 사진을 업스케일][g]\
@@ -6999,12 +7214,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/283.jpg width=276>\
 세 컷으로 35mm 필름 질감 테스트][g]\
 [@kaulabs](usecases/283.md)
-</td><td id=case-281>
+</td></tr><tr><td id=case-281>
 
 [<img src=assets/nb3/281.jpg width=276>\
 얼굴의 특징을 유지한 채 표정만 변경][g]\
 [@imzodev](usecases/281.md)
-</td></tr><tr><td id=case-280>
+</td><td id=case-280>
 
 [<img src=assets/nb3/280.jpg width=276>\
 쪽빛 조명 속 단편적인 인물 사진][g]\
@@ -7014,12 +7229,12 @@ Weft 픽셀 복원][g]\
 [<img src=assets/nb3/274.jpg width=276>\
 여성 인물 사진을 남성으로 바꾸기][g]\
 [@marotyan1005](usecases/274.md)
-</td><td id=case-263>
+</td></tr><tr><td id=case-263>
 
 [<img src=assets/nb3/263.jpg width=276>\
 Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [@maxescu](usecases/263.md)
-</td></tr><tr><td id=case-126>
+</td><td id=case-126>
 
 [<img src=assets/nb3/126.jpg width=276>\
 4K에서 원단 질감 검사][g]\
@@ -7029,17 +7244,17 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=assets/nb3/125.jpg width=276>\
 카메라·필름 종류에 따른 스타일 테스트][g]\
 [@azed_ai](usecases/125.md)
-</td><td id=case-71>
+</td></tr><tr><td id=case-71>
 
 [<img src=assets/nb3/71.jpg width=276>\
 어두운 장면에서 조명 방향 반전][g]\
 [@cfryant](usecases/71.md)
-</td></tr><tr><td id=case-67>
+</td><td id=case-67>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>\
 사진을 네 차례 편집하며 동일 인물 유지 확인][g]\
 [@DatBo0i\_](usecases/67.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -7047,27 +7262,97 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 #### 스토리보드 및 모션 디자인
 
 <table><tbody valign=top>
-<tr><td id=case-2277 width=33%>
+<tr><td id=case-2348 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56a0c1694b.gif width=276>][g]\
+[표정 변화 · Muse][g]\
+[@sakatayasha](usecases/nb3-2348.md)
+</td><td id=case-2350 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43ae0e7382.gif width=276>][g]\
+[스토리보드 · Kök Teŋri][g]\
+[@GlobalPozitifAI](usecases/nb3-2350.md)
+</td><td id=case-2351 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dc24efd2f.gif width=276>][g]\
+[뮤직비디오 · 02][g]\
+[@lopez_gillopez](usecases/nb3-2351.md)
+</td></tr><tr><td id=case-2360>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37cd260aa0.jpg width=276>\
+스토리보드 · Three.js][g]\
+[@Foxybotyy](usecases/nb3-2360.md)
+</td><td id=case-2361>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85a1887c4b.jpg width=276>\
+다각도 시점 · Omni][g]\
+[@yolandahp](usecases/nb3-2361.md)
+</td><td id=case-2374>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a1d94e2a3.gif width=276>][g]\
+[스토리보드 · 44][g]\
+[@makevoid](usecases/nb3-2374.md)
+</td></tr><tr><td id=case-2377>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d956d524e8.gif width=276>][g]\
+[스토리보드 · Flow][g]\
+[@GlobalPozitifAI](usecases/nb3-2377.md)
+</td><td id=case-2397>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51275b3ec5.gif width=276>][g]\
+[배경 콘셉트 · FLUX][g]\
+[@trezalabs](usecases/nb3-2397.md)
+</td><td id=case-2399>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46d994f16.gif width=276>][g]\
+[뮤직비디오 · 03][g]\
+[@resumerefiner](usecases/nb3-2399.md)
+</td></tr><tr><td id=case-2400>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9793572900.gif width=276>][g]\
+[스토리보드 · LTX][g]\
+[@Hoagie78Ai](usecases/nb3-2400.md)
+</td><td id=case-2408>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c0553cf3b.jpg width=276>\
+캐릭터 설정화 · 01][g]\
+[@cyrilXBT](usecases/nb3-2408.md)
+</td><td id=case-2418>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3213a987c6.gif width=276>][g]\
+[스토리보드 · 2K][g]\
+[@AYi_AInotes](usecases/nb3-2418.md)
+</td></tr><tr><td id=case-2422>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a32e81d26.gif width=276>][g]\
+[뮤직비디오 · 04][g]\
+[@VARD32r](usecases/nb3-2422.md)
+</td><td id=case-2424>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d6cd7e7ef.gif width=276>][g]\
+[스토리보드 · LTX 2.5][g]\
+[@Hoagie78Ai](usecases/nb3-2424.md)
+</td><td id=case-2277>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36cf9fd022.gif width=276>][g]\
 [캐릭터 설정화][g]\
 [@Nexustechai1](usecases/nb3-2277.md)
-</td><td id=case-2283 width=33%>
+</td></tr><tr><td id=case-2283>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7026aaa4d.gif width=276>][g]\
 [셀카 구도][g]\
 [@omar_afonso](usecases/nb3-2283.md)
-</td><td id=case-2286 width=33%>
+</td><td id=case-2286>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82a2fd15a3.gif width=276>][g]\
 [삼면도][g]\
 [@KrysalidFr](usecases/nb3-2286.md)
-</td></tr><tr><td id=case-2288>
+</td><td id=case-2288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60c205f2be.gif width=276>][g]\
 [스토리보드][g]\
 [@Hoagie78Ai](usecases/nb3-2288.md)
-</td><td id=case-2289>
+</td></tr><tr><td id=case-2289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/608e061b41.gif width=276>][g]\
 [뮤직비디오][g]\
@@ -7077,12 +7362,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3b780d66.jpg width=276>\
 지하철 조명][g]\
 [@Foxybotyy](usecases/nb3-2290.md)
-</td></tr><tr><td id=case-2294>
+</td><td id=case-2294>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b63d44603.gif width=276>][g]\
 [고양이 두 마리][g]\
 [@fanfanliu964-web](usecases/nb3-2294.md)
-</td><td id=case-2301>
+</td></tr><tr><td id=case-2301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3740cc322e.gif width=276>][g]\
 [스토리보드][g]\
@@ -7092,12 +7377,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/617ecb934b.gif width=276>][g]\
 [프레임별 제작][g]\
 [@Lynon_x](usecases/nb3-2305.md)
-</td></tr><tr><td id=case-2316>
+</td><td id=case-2316>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e178dc757d.jpg width=276>\
+[<img src=assets/nb3/2316.jpg width=276>\
 춤의 첫 프레임][g]\
 [@justinwtanner](usecases/nb3-2316.md)
-</td><td id=case-2148>
+</td></tr><tr><td id=case-2148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3c210e2d3.gif width=276>][g]\
 [종이 공예 · Seedance][g]\
@@ -7107,12 +7392,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63f2a9352a.gif width=276>][g]\
 [옥상 연 · Kathputli][g]\
 [@resumerefiner](usecases/nb3-2154.md)
-</td></tr><tr><td id=case-2155>
+</td><td id=case-2155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6954a65ce8.gif width=276>][g]\
 [프레임별 제작 · 48][g]\
 [@resumerefiner](usecases/nb3-2155.md)
-</td><td id=case-2156>
+</td></tr><tr><td id=case-2156>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76471b3c01.jpg width=276>\
 캐릭터 설정화 · Gouache][g]\
@@ -7122,12 +7407,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c78d0577.gif width=276>][g]\
 [프레임별 제작 · 🤖][g]\
 [@Sleeping_devs](usecases/nb3-2163.md)
-</td></tr><tr><td id=case-2165>
+</td><td id=case-2165>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fecce752f.gif width=276>][g]\
 [뮤직비디오 · LTX][g]\
 [@Hoagie78Ai](usecases/nb3-2165.md)
-</td><td id=case-2166>
+</td></tr><tr><td id=case-2166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5921798fb1.gif width=276>][g]\
 [배경 콘셉트 · Kling][g]\
@@ -7137,12 +7422,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c605a1a479.jpg width=276>\
 스토리보드 · 📻][g]\
 [@eigaichiro](usecases/nb3-2167.md)
-</td></tr><tr><td id=case-2169>
+</td><td id=case-2169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d90a6250.gif width=276>][g]\
 [의상 교체 · Muse][g]\
 [@asuka\_\_create](usecases/nb3-2169.md)
-</td><td id=case-2174>
+</td></tr><tr><td id=case-2174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bb8f02270.gif width=276>][g]\
 [스토리보드 · Muse][g]\
@@ -7152,14 +7437,14 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/031a71fe9d.gif width=276>][g]\
 [캐릭터 설정화 · Mikey][g]\
 [@Don_YE\_](usecases/nb3-2184.md)
-</td></tr><tr><td id=case-2199>
+</td><td id=case-2199>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c783f88ad.gif width=276>][g]\
 [프레임별 제작 · Android][g]\
 [@Lynon_x](usecases/nb3-2199.md)
-</td><td id=case-2202>
+</td></tr><tr><td id=case-2202>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/725a2f626f.jpg width=276>\
+[<img src=assets/nb3/2202.jpg width=276>\
 뮤직비디오 · Veo][g]\
 [@AITRADELABO](usecases/nb3-2202.md)
 </td><td id=case-2205>
@@ -7167,12 +7452,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/604a7d2980.gif width=276>][g]\
 [프레임별 제작 · 🌊][g]\
 [@Lynon_x](usecases/nb3-2205.md)
-</td></tr><tr><td id=case-2206>
+</td><td id=case-2206>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca4134d34.gif width=276>][g]\
 [프레임별 제작 · 540][g]\
 [@Lynon_x](usecases/nb3-2206.md)
-</td><td id=case-2230>
+</td></tr><tr><td id=case-2230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a93dfb12fd.gif width=276>][g]\
 [프레임별 제작 · Omni][g]\
@@ -7182,12 +7467,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f1c5da6e.gif width=276>][g]\
 [프레임별 제작 · Opus][g]\
 [@ai_soel44107](usecases/nb3-2244.md)
-</td></tr><tr><td id=case-2248>
+</td><td id=case-2248>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7033f6b94f.gif width=276>][g]\
 [뮤직비디오 · Three.js][g]\
 [@VARD32r](usecases/nb3-2248.md)
-</td><td id=case-2251>
+</td></tr><tr><td id=case-2251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6338afdda.gif width=276>][g]\
 [캐릭터 설정화 · Muse][g]\
@@ -7197,12 +7482,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e893960b05.gif width=276>][g]\
 [배경 콘셉트 · Muse][g]\
 [@lopez_gillopez](usecases/nb3-2259.md)
-</td></tr><tr><td id=case-2076>
+</td><td id=case-2076>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f17eec87.gif width=276>][g]\
 [직물 질감 · Veo][g]\
 [@RobinaMirbahar](usecases/nb3-2076.md)
-</td><td id=case-2077>
+</td></tr><tr><td id=case-2077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edd05baf5.gif width=276>][g]\
 [스토리보드 · WWII][g]\
@@ -7212,12 +7497,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
 [디오라마 · ☕][g]\
 [@churvikv](usecases/nb3-2078.md)
-</td></tr><tr><td id=case-2079>
+</td><td id=case-2079>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dc2289466.jpg width=276>\
+[<img src=assets/nb3/2079.jpg width=276>\
 캐릭터 설정화 · Kling][g]\
 [@DeRonin\_](usecases/nb3-2079.md)
-</td><td id=case-2080>
+</td></tr><tr><td id=case-2080>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8811516ba6.gif width=276>][g]\
 [배경 콘셉트 · Family Time][g]\
@@ -7227,12 +7512,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca416eea19.gif width=276>][g]\
 [배경 콘셉트 · Train Car][g]\
 [@R3TR0sync](usecases/nb3-2081.md)
-</td></tr><tr><td id=case-2082>
+</td><td id=case-2082>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0808c142d5.gif width=276>][g]\
 [스토리보드 · HappyWan][g]\
 [@Colorinmyspirit](usecases/nb3-2082.md)
-</td><td id=case-2083>
+</td></tr><tr><td id=case-2083>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e9875cb95.gif width=276>][g]\
 [캐릭터 설정화 · The Last Bowl][g]\
@@ -7242,12 +7527,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/746b655f38.gif width=276>][g]\
 [스토리보드 · 🚗][g]\
 [@OfficialEchoith](usecases/nb3-2084.md)
-</td></tr><tr><td id=case-2085>
+</td><td id=case-2085>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483430ffd1.jpg width=276>\
 패션 화보 · CapCut][g]\
 [@Just_sharon7](usecases/nb3-2085.md)
-</td><td id=case-2086>
+</td></tr><tr><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
 [매치 컷 · Tama][g]\
@@ -7257,14 +7542,14 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e6b5e639c.jpg width=276>\
 캐릭터 설정화 · ❄][g]\
 [@Just_sharon7](usecases/nb3-2087.md)
-</td></tr><tr><td id=case-2088>
+</td><td id=case-2088>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/982709dd6c.jpg width=276>\
+[<img src=assets/nb3/2088.jpg width=276>\
 배경 콘셉트 · Muse][g]\
 [@jeshxyz](usecases/nb3-2088.md)
-</td><td id=case-2089>
+</td></tr><tr><td id=case-2089>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72d5b3d554.jpg width=276>\
+[<img src=assets/nb3/2089.jpg width=276>\
 일러스트 · Velvet Chrome][g]\
 [@jey_jey_Japa](c/2089.md)
 </td><td id=case-2090>
@@ -7272,12 +7557,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b2897ecf.gif width=276>][g]\
 [배경 콘셉트 · Moon Harvest][g]\
 [@Lynon_x](usecases/nb3-2090.md)
-</td></tr><tr><td id=case-2091>
+</td><td id=case-2091>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0c083b2a.gif width=276>][g]\
 [스토리보드 · Kling][g]\
 [@husky\_\_create](usecases/nb3-2091.md)
-</td><td id=case-1946>
+</td></tr><tr><td id=case-1946>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e7b052b80.gif width=276>][g]\
 [뮤직비디오 · 4:42][g]\
@@ -7287,12 +7572,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09687dad49.gif width=276>][g]\
 [뮤직비디오 · Version 3.0][g]\
 [@SLT_OFFICIAL_JP](usecases/nb3-1947.md)
-</td></tr><tr><td id=case-1948>
+</td><td id=case-1948>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44325f3133.jpg width=276>\
+[<img src=assets/nb3/1948.jpg width=276>\
 자세 가이드 · Mumu][g]\
 [@BandProtocol](usecases/nb3-1948.md)
-</td><td id=case-1949>
+</td></tr><tr><td id=case-1949>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2dcae300.jpg width=276>\
 하늘 꿰매기][g]\
@@ -7302,12 +7587,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2aa87b5a37.gif width=276>][g]\
 [스토리보드 · Winter Never Kneels][g]\
 [@indrawan_ape](usecases/nb3-1950.md)
-</td></tr><tr><td id=case-1951>
+</td><td id=case-1951>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e87f6b2c.gif width=276>][g]\
 [스토리보드 · Muse][g]\
 [@Tonysmile_1](usecases/nb3-1951.md)
-</td><td id=case-1952>
+</td></tr><tr><td id=case-1952>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1a7d63b35.gif width=276>][g]\
 [배경 콘셉트 · Belarus][g]\
@@ -7317,12 +7602,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/677fe2695d.gif width=276>][g]\
 [배경 콘셉트 · Omni Flash][g]\
 [@Colorinmyspirit](usecases/nb3-1953.md)
-</td></tr><tr><td id=case-1954>
+</td><td id=case-1954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ac0e2db6d.gif width=276>][g]\
 [스토리보드 · HappyWan][g]\
 [@indrawan_ape](usecases/nb3-1954.md)
-</td><td id=case-1955>
+</td></tr><tr><td id=case-1955>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c394c47c65.gif width=276>][g]\
 [배경 콘셉트 · Kling 4.5][g]\
@@ -7332,12 +7617,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif width=276>][g]\
 [네 컷 구성 · Seedance][g]\
 [@churvikv](c/2005.md)
-</td></tr><tr><td id=case-2010>
+</td><td id=case-2010>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1429e6ccc6.gif width=276>][g]\
 [컷아웃 애니메이션 · LTX 2.5][g]\
 [@Hoagie78Ai](usecases/nb3-2010.md)
-</td><td id=case-1781>
+</td></tr><tr><td id=case-1781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4281dddf21.gif width=276>][g]\
 [프레임별 제작 · 671][g]\
@@ -7347,12 +7632,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=assets/nb3/1813.jpg width=276>\
 스토리보드 · SADRE][g]\
 [@iocarry](c/1813.md)
-</td></tr><tr><td id=case-1820>
+</td><td id=case-1820>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7a331ee5.gif width=276>][g]\
 [스토리보드 · Seedance][g]\
 [@QiangBao86](usecases/nb3-1820.md)
-</td><td id=case-1821>
+</td></tr><tr><td id=case-1821>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07ecb2100c.gif width=276>][g]\
 [스토리보드 · 4 × 4][g]\
@@ -7362,14 +7647,14 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1abdd9f7.gif width=276>][g]\
 [캐릭터 설정화 · 360°][g]\
 [@MayorKingAI](usecases/nb3-1822.md)
-</td></tr><tr><td id=case-1823>
+</td><td id=case-1823>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aebbe9aecf.gif width=276>][g]\
 [점토 캐릭터 · MAGI-2][g]\
 [@jkcreator](usecases/nb3-1823.md)
-</td><td id=case-1824>
+</td></tr><tr><td id=case-1824>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9911853588.jpg width=276>\
+[<img src=assets/nb3/1824.jpg width=276>\
 캐릭터 설정화 · Band][g]\
 [@wawasensei](usecases/nb3-1824.md)
 </td><td id=case-1825>
@@ -7377,12 +7662,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fbe16334.gif width=276>][g]\
 [캐릭터 설정화 · Muse][g]\
 [@JustAC4t](usecases/nb3-1825.md)
-</td></tr><tr><td id=case-1826>
+</td><td id=case-1826>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd53d22ee.gif width=276>][g]\
 [배경 콘셉트 · HappyWan][g]\
 [@sharathknair](usecases/nb3-1826.md)
-</td><td id=case-1827>
+</td></tr><tr><td id=case-1827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a864d88d60.gif width=276>][g]\
 [스토리보드 · Omni][g]\
@@ -7392,12 +7677,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=assets/nb3/1858.jpg width=276>\
 스토리보드 · 8][g]\
 [@HeyAbhishek](c/1858.md)
-</td></tr><tr><td id=case-1859>
+</td><td id=case-1859>
 
 [<img src=assets/nb3/1859.jpg width=276>\
 다각도 시점 · 3][g]\
 [@abxxai](c/1859.md)
-</td><td id=case-1860>
+</td></tr><tr><td id=case-1860>
 
 [<img src=assets/nb3/1860.jpg width=276>\
 캐릭터 설정화 · JSON][g]\
@@ -7407,12 +7692,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif width=276>][g]\
 [인물 설정표에서 말하는 진행자까지][g]\
 [@HeyAbhishek](c/1735.md)
-</td></tr><tr><td id=case-1736>
+</td><td id=case-1736>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5332187b.gif width=276>][g]\
 [루비의 캐릭터 가이드와 뮤직비디오 키프레임][g]\
 [@MBrezauckis](usecases/nb3-1736.md)
-</td><td id=case-1737>
+</td></tr><tr><td id=case-1737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d514b0a0a.gif width=276>][g]\
 [앵초 정지 이미지를 영상으로][g]\
@@ -7422,27 +7707,27 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=assets/nb3/1738.jpg width=276>\
 과학 영상의 손 클로즈업과 관절 단면][g]\
 [@aiwithfz](usecases/nb3-1738.md)
-</td></tr><tr><td id=case-1739>
+</td><td id=case-1739>
 
 [<img src=assets/nb3/1739.jpg width=276>\
 우한의 곡선을 잇는 매치 컷][g]\
 [@reyno2012-sudo](c/1739.md)
-</td><td id=case-1740>
+</td></tr><tr><td id=case-1740>
 
 [<img src=assets/nb3/1740.jpg width=276>\
 타임캡슐의 복도 장면 이어 붙이기][g]\
 [@yongmmin](c/1740.md)
 </td><td id=case-1696>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3672380730.jpg width=276>\
+[<img src=assets/nb3/1696.jpg width=276>\
 가사 영상의 회화풍 스토리보드][g]\
 [@sakshamj0304](usecases/nb3-1696.md)
-</td></tr><tr><td id=case-1703>
+</td><td id=case-1703>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53b63138e9.gif width=276>][g]\
 [인형 참고 이미지 한 장으로 만든 세 클립][g]\
 [@alexkoumpas](usecases/nb3-1703.md)
-</td><td id=case-1704>
+</td></tr><tr><td id=case-1704>
 
 [<img src=assets/nb3/1704.jpg width=276>\
 사막 전투의 첫 프레임][g]\
@@ -7452,29 +7737,29 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]\
 [한 프레임의 북소리][g]\
 [@hii_studio_jp](usecases/nb3-1585.md)
-</td></tr><tr><td id=case-1587>
+</td><td id=case-1587>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]\
 [수묵 로봇 세 장면][g]\
 [@itsLilyexe](usecases/nb3-1587.md)
-</td><td id=case-1595>
+</td></tr><tr><td id=case-1595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]\
 [도심 속 거인][g]\
 [@abacusai](usecases/nb3-1595.md)
 </td><td id=case-1596>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39b6d6eab0.jpg width=276>\
+[<img src=assets/nb3/1596.jpg width=276>\
 냉장고 불빛][g]\
 [@AdventureGenAI](usecases/nb3-1596.md)
-</td></tr><tr><td id=case-1598>
+</td><td id=case-1598>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]\
 [겹겹이 벗는 특수 분장][g]\
 [@RBLabQ](usecases/nb3-1598.md)
-</td><td id=case-1600>
+</td></tr><tr><td id=case-1600>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/987fa3c4bf.jpg width=276>\
+[<img src=assets/nb3/1600.jpg width=276>\
 공간과 표정의 균형][g]\
 [@gensoFX](usecases/nb3-1600.md)
 </td><td id=case-1621>
@@ -7482,12 +7767,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]\
 [Flow로 만든 첫 단편][g]\
 [@UserJourneys](usecases/nb3-1621.md)
-</td></tr><tr><td id=case-1633>
+</td><td id=case-1633>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]\
 [정지화로 만든 네 장면][g]\
 [@trezalabs](usecases/nb3-1633.md)
-</td><td id=case-1634>
+</td></tr><tr><td id=case-1634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]\
 [피자 상자 두께 유지][g]\
@@ -7497,12 +7782,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]\
 [Caesar III 오프닝 비교][g]\
 [@Alex_TCTR](usecases/nb3-1648.md)
-</td></tr><tr><td id=case-1654>
+</td><td id=case-1654>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]\
 [모래를 벗어나는 스핑크스][g]\
 [@blackbear_room](usecases/nb3-1654.md)
-</td><td id=case-1655>
+</td></tr><tr><td id=case-1655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]\
 [버려진 토끼 인형][g]\
@@ -7512,12 +7797,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]\
 [코드로 만든 콜라 광고][g]\
 [@takeyou_ai](usecases/nb3-1473.md)
-</td></tr><tr><td id=case-1474>
+</td><td id=case-1474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]\
 [Arc Film 홍보 영상][g]\
 [@KeWai386772](usecases/nb3-1474.md)
-</td><td id=case-1478>
+</td></tr><tr><td id=case-1478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]\
 [설정화에서 단편 애니로][g]\
@@ -7527,12 +7812,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]\
 [Kling 단체 첫 장면][g]\
 [@sara_nmt](usecases/nb3-1490.md)
-</td></tr><tr><td id=case-1491>
+</td><td id=case-1491>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]\
 [크리스마스 이발 반전][g]\
 [@AdventureGenAI](c/1491.md)
-</td><td id=case-1493>
+</td></tr><tr><td id=case-1493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]\
 [뮤직비디오 키프레임][g]\
@@ -7542,12 +7827,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]\
 [대화하는 광고 캐릭터][g]\
 [@AdventureGenAI](c/1495.md)
-</td></tr><tr><td id=case-1497>
+</td><td id=case-1497>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]\
 [우주복 동작 연구][g]\
 [@Isam_Abdullla](usecases/nb3-1497.md)
-</td><td id=case-1510>
+</td></tr><tr><td id=case-1510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]\
 [강아지 다이어트 일기][g]\
@@ -7557,12 +7842,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]\
 [9칸에서 세로 광고로][g]\
 [@lufei130](c/1512.md)
-</td></tr><tr><td id=case-1377>
+</td><td id=case-1377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]\
 [한 엔진으로 여덟 화풍 구현][g]\
 [@claudenciaga](usecases/nb3-1377.md)
-</td><td id=case-1378>
+</td></tr><tr><td id=case-1378>
 
 [<img src=assets/nb3/1378.jpg width=276>\
 추격 장면 캐릭터 회전도][g]\
@@ -7572,12 +7857,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]\
 [한 장에서 시작한 눈물 영상][g]\
 [@Aurexelle_X](usecases/nb3-1379.md)
-</td></tr><tr><td id=case-1380>
+</td><td id=case-1380>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]\
 [농구 애니메이션 설정화][g]\
 [@muku_sns](usecases/nb3-1380.md)
-</td><td id=case-1381>
+</td></tr><tr><td id=case-1381>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]\
 [선전 음악 영상][g]\
@@ -7587,12 +7872,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]\
 [녹음실 노래 동작 실험][g]\
 [@DalinHuang](usecases/nb3-1384.md)
-</td></tr><tr><td id=case-1385>
+</td><td id=case-1385>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]\
 [침수 선로 스토리보드][g]\
 [@My_dar4m](usecases/nb3-1385.md)
-</td><td id=case-1386>
+</td></tr><tr><td id=case-1386>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]\
 [드러머 포즈 여덟 가지][g]\
@@ -7602,12 +7887,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]\
 [옥상 댄스 원화][g]\
 [@hii_studio_jp](usecases/nb3-1265.md)
-</td></tr><tr><td id=case-1266>
+</td><td id=case-1266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]\
 [하늘 고래 여덟 장면][g]\
 [@roughneckactual](usecases/nb3-1266.md)
-</td><td id=case-1267>
+</td></tr><tr><td id=case-1267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]\
 [한 캐릭터와 세 배경][g]\
@@ -7617,12 +7902,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]\
 [부겐빌레아 뮤직비디오][g]\
 [@kazema1208](usecases/nb3-1268.md)
-</td></tr><tr><td id=case-1269>
+</td><td id=case-1269>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]\
 [만화 동작 참고][g]\
 [@DumbApe18](usecases/nb3-1269.md)
-</td><td id=case-1270>
+</td></tr><tr><td id=case-1270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>\
 서사 장면 콘티][g]\
@@ -7632,12 +7917,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]\
 [노래 참조 이미지 두 장][g]\
 [@DalinHuang](usecases/nb3-1271.md)
-</td></tr><tr><td id=case-1272>
+</td><td id=case-1272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]\
 [예고편 공간 레이어][g]\
 [@Rnouveau2020](usecases/nb3-1272.md)
-</td><td id=case-1149>
+</td></tr><tr><td id=case-1149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]\
 [괴수 두 마리 디자인][g]\
@@ -7647,12 +7932,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]\
 [정지화면을 움직이는 두 방법][g]\
 [@finkrishna](usecases/nb3-1195.md)
-</td></tr><tr><td id=case-1199>
+</td><td id=case-1199>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]\
 [시차 광고 스토리보드][g]\
 [@RNGLILO02](usecases/nb3-1199.md)
-</td><td id=case-1200>
+</td></tr><tr><td id=case-1200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]\
 [카파도키아 단편][g]\
@@ -7662,12 +7947,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]\
 [포즈 시트로 만든 종이 애니메이션 여섯 편][g]\
 [@oguzhan-yildirim](usecases/nb3-1100.md)
-</td></tr><tr><td id=case-1042>
+</td><td id=case-1042>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]\
 [키프레임 4장][g]\
 [@fastgridtrader](usecases/nb3-1042.md)
-</td><td id=case-1043>
+</td></tr><tr><td id=case-1043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]\
 [뮤직비디오 소재 36개][g]\
@@ -7677,12 +7962,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]\
 [3D 콘티][g]\
 [@ShinobuFujimoto](usecases/nb3-1044.md)
-</td></tr><tr><td id=case-1045>
+</td><td id=case-1045>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]\
 [프레임 보정][g]\
 [@AIWarper](usecases/nb3-1045.md)
-</td><td id=case-1046>
+</td></tr><tr><td id=case-1046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]\
 [가사 영상 소재][g]\
@@ -7692,12 +7977,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]\
 [초록만 남기기][g]\
 [@atsu_mada](usecases/nb3-1047.md)
-</td></tr><tr><td id=case-1048>
+</td><td id=case-1048>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]\
 [단체 뮤직비디오][g]\
 [@marulimoai](usecases/nb3-1048.md)
-</td><td id=case-1049>
+</td></tr><tr><td id=case-1049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]\
 [펠트 크리스마스][g]\
@@ -7707,12 +7992,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]\
 [겨울 차 한 잔][g]\
 [@rinko_ai_lab](usecases/nb3-1050.md)
-</td></tr><tr><td id=case-1051>
+</td><td id=case-1051>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]\
 [정지화면에 움직임][g]\
 [@opener_ai](usecases/nb3-1051.md)
-</td><td id=case-897>
+</td></tr><tr><td id=case-897>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]\
 [건널목 반사광][g]\
@@ -7722,12 +8007,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]\
 [레이어 뮤직비디오][g]\
 [@WBK_SZ](usecases/nb3-898.md)
-</td></tr><tr><td id=case-899>
+</td><td id=case-899>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]\
 [한 장으로 일곱 장면][g]\
 [@nikopo545](c/899.md)
-</td><td id=case-900>
+</td></tr><tr><td id=case-900>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]\
 [가부키초 카메라 이동][g]\
@@ -7737,12 +8022,12 @@ Seedream 이미지 한 장을 14개 시점으로 재구성][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]\
 [뮤직비디오 캐릭터 초안][g]\
 [@Opi](usecases/nb3-901.md)
-</td></tr><tr><td id=case-902>
+</td><td id=case-902>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdcbbf7722.jpg width=276>\
+[<img src=assets/nb3/902.jpg width=276>\
 AIReel 스토리보드][g]\
 [@AIReelofficial](usecases/nb3-902.md)
-</td><td id=case-903>
+</td></tr><tr><td id=case-903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]\
 [홍보 뮤직비디오][g]\
@@ -7752,12 +8037,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]\
 [오프닝 일괄 생성][g]\
 [@Xi_Xih6](usecases/nb3-904.md)
-</td></tr><tr><td id=case-905>
+</td><td id=case-905>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]\
 [네 컷 영상][g]\
 [@Phatlines\_](usecases/nb3-905.md)
-</td><td id=case-923>
+</td></tr><tr><td id=case-923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]\
 [고양이 점프 참고][g]\
@@ -7767,12 +8052,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]\
 [단편 재현에 쓸 인물 설정 이미지 두 장 비교하기][g]\
 [@leaf_sanren](usecases/472.md)
-</td></tr><tr><td id=case-466>
+</td><td id=case-466>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]\
 [HappyWan으로 사실적인 단편 영상 만들기][g]\
 [@D_studioproject](usecases/466.md)
-</td><td id=case-494>
+</td></tr><tr><td id=case-494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]\
 [두 모델로 영화의 한 장면 같은 단편 만들기][g]\
@@ -7782,12 +8067,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]\
 [뮤직비디오 조립][g]\
 [@lukmanfebrianto](usecases/nb3-839.md)
-</td></tr><tr><td id=case-837>
+</td><td id=case-837>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]\
 [판타지 생물 영상][g]\
 [@blackright0](usecases/nb3-837.md)
-</td><td id=case-833>
+</td></tr><tr><td id=case-833>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]\
 [RoboHome 콘셉트][g]\
@@ -7797,12 +8082,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]\
 [춤 자세 참조][g]\
 [@khangnguyen_ai](usecases/nb3-830.md)
-</td></tr><tr><td id=case-821>
+</td><td id=case-821>
 
 [<img src=assets/nb3/821.jpg width=276>\
 참조 이미지 세 장][g]\
 [@HosseinBit88](usecases/nb3-821.md)
-</td><td id=case-806>
+</td></tr><tr><td id=case-806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]\
 [결혼식 스토리보드][g]\
@@ -7812,12 +8097,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]\
 [GPT 이미지 애니메이션][g]\
 [@1banana2546](usecases/nb3-802.md)
-</td></tr><tr><td id=case-796>
+</td><td id=case-796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]\
 [팔 여덟 개의 바리스타][g]\
 [@VincentShipsIt](usecases/nb3-796.md)
-</td><td id=case-791>
+</td></tr><tr><td id=case-791>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]\
 [댄스 루프][g]\
@@ -7827,12 +8112,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]\
 [물리 기반 장면][g]\
 [@ouyzme](usecases/nb3-772.md)
-</td></tr><tr><td id=case-759>
+</td><td id=case-759>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]\
 [움직이는 도톤보리][g]\
 [@HarutaGenAI](usecases/nb3-759.md)
-</td><td id=case-751>
+</td></tr><tr><td id=case-751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]\
 [기와 용 스토리보드][g]\
@@ -7842,12 +8127,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]\
 [편집 가능한 색보정][g]\
 [@gcduncombe](usecases/nb3-749.md)
-</td></tr><tr><td id=case-688>
+</td><td id=case-688>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]\
 [Unreal 장면에 투명 배경 용 에셋 배치하기][g]\
 [@limingyanglove](usecases/688.md)
-</td><td id=case-625>
+</td></tr><tr><td id=case-625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]\
 [생성한 GIF 3개를 합쳐 하나의 이야기 만들기][g]\
@@ -7857,12 +8142,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]\
 [만화를 레이어가 있는 애니메이션 공간에 배치하기][g]\
 [@G8k9jrh5T580304](usecases/597.md)
-</td></tr><tr><td id=case-594>
+</td><td id=case-594>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]\
 [단편 애니메이션 배경 5개 만들기][g]\
 [@cryptoninjanime](usecases/594.md)
-</td><td id=case-593>
+</td></tr><tr><td id=case-593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]\
 [SVG 파일 하나로 완결된 애니메이션 만들기][g]\
@@ -7872,12 +8157,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]\
 [주방 소동이 생일 케이크 반전으로 끝나는 단편 영상][g]\
 [@oggii_0](usecases/493.md)
-</td></tr><tr><td id=case-492>
+</td><td id=case-492>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]\
 [캐릭터 두 명의 일러스트로 GIF 시험 제작하기][g]\
 [@Luna11054](usecases/492.md)
-</td><td id=case-487>
+</td></tr><tr><td id=case-487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]\
 [생성한 시각 자료를 Neon과 조합하기][g]\
@@ -7887,12 +8172,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]\
 [악몽과 마주한 전사를 그린 단편 영상][g]\
 [@oggii_0](usecases/475.md)
-</td></tr><tr><td id=case-469>
+</td><td id=case-469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]\
 [CapCut에서 SF 영화의 한 장면 만들기][g]\
 [@sophiaparkerr\_](usecases/469.md)
-</td><td id=case-438>
+</td></tr><tr><td id=case-438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]\
 [짧은 작업으로 춤 애니메이션 제작][g]\
@@ -7902,12 +8187,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]\
 [다수의 생성 파츠를 조합한 작품][g]\
 [@keitowebai](usecases/430.md)
-</td></tr><tr><td id=case-423>
+</td><td id=case-423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]\
 [분리한 인물 레이어만 움직여 재합성][g]\
 [@nakazakifam](usecases/423.md)
-</td><td id=case-398>
+</td></tr><tr><td id=case-398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]\
 [애니메이션 격투 장면을 프레임 단위로 생성][g]\
@@ -7917,12 +8202,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]\
 [분리한 정지 이미지를 배경음악 영상으로][g]\
 [@korodesign](usecases/394.md)
-</td></tr><tr><td id=case-362>
+</td><td id=case-362>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]\
 [고양이 움직임을 GIF로 표현][g]\
 [@megyo9](usecases/362.md)
-</td><td id=case-359>
+</td></tr><tr><td id=case-359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]\
 [로데오 소녀 일러스트 GIF 애니메이션][g]\
@@ -7932,12 +8217,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]\
 [바나나를 소재로 마이애미 비치 짧은 광고 제작][g]\
 [@bykyleford](usecases/353.md)
-</td></tr><tr><td id=case-335>
+</td><td id=case-335>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]\
 [셀 애니메이션에서 입 모양만 교체][g]\
 [@hii_studio_jp](usecases/335.md)
-</td><td id=case-321>
+</td></tr><tr><td id=case-321>
 
 [<img src=assets/nb3/321.jpg width=276>\
 영화 장면 한 컷으로 다른 카메라 위치 테스트][g]\
@@ -7947,12 +8232,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]\
 [생성한 프레임 한 장을 HappyWan으로 애니메이션화][g]\
 [@KscYusuf](usecases/275.md)
-</td></tr><tr><td id=case-272>
+</td><td id=case-272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]\
 [리메이크 스토리보드 7컷의 첫 프레임][g]\
 [@QloveDudu](usecases/272.md)
-</td><td id=case-259>
+</td></tr><tr><td id=case-259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]\
 [레이어 분리와 Python으로 애니메이션 단편 제작][g]\
@@ -7962,17 +8247,17 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]\
 [흰 배경 캐릭터 설정화로 액션 장면 연결][g]\
 [@Saccc_c](usecases/221.md)
-</td></tr><tr><td id=case-120>
+</td><td id=case-120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]\
 [Figma Weave로 새해 화보 촬영 연출][g]\
 [@gizakdag](usecases/120.md)
-</td><td id=case-118>
+</td></tr><tr><td id=case-118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]\
 [이미지 작업 과정에서 만든 애니메이션 GIF 검사][g]\
 [@nayuengin](usecases/118.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -7980,24 +8265,44 @@ AIReel 스토리보드][g]\
 #### 인포그래픽
 
 <table><tbody valign=top>
-<tr><td id=case-2331 width=33%>
+<tr><td id=case-2365 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/743f395a0e.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1158bd2179.jpg width=276>\
+교재 삽화 · 01][g]\
+[@idvorkin-ai-tools](usecases/nb3-2365.md)
+</td><td id=case-2381 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e408cb29d0.jpg width=276>\
+인포그래픽 · 01][g]\
+[@createwithabs](usecases/nb3-2381.md)
+</td><td id=case-2409 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2ea4c4a6.jpg width=276>\
+인포그래픽 · 05][g]\
+[@NeoJou](usecases/nb3-2409.md)
+</td></tr><tr><td id=case-2432>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f712f7ab0.jpg width=276>\
+인포그래픽 · 02][g]\
+[@createwithabs](usecases/nb3-2432.md)
+</td><td id=case-2331>
+
+[<img src=assets/nb3/2331.jpg width=276>\
 뿌리 도표][g]\
 [@lloydhightower](usecases/nb3-2331.md)
-</td><td id=case-2337 width=33%>
+</td><td id=case-2337>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24886b3b75.jpg width=276>\
+[<img src=assets/nb3/2337.jpg width=276>\
 인포그래픽][g]\
 [@akuls13y](usecases/nb3-2337.md)
-</td><td id=case-2142 width=33%>
+</td></tr><tr><td id=case-2142>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/de936b0a5b.jpg width=276>\
+[<img src=assets/nb3/2142.jpg width=276>\
 과학 도해 · 4×][g]\
 [@Yueooliang](usecases/nb3-2142.md)
-</td></tr><tr><td id=case-2143>
+</td><td id=case-2143>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/17cedf5b23.jpg width=276>\
+[<img src=assets/nb3/2143.jpg width=276>\
 일러스트 · 4×4][g]\
 [@htoo-eain-lwin](usecases/nb3-2143.md)
 </td><td id=case-2212>
@@ -8005,12 +8310,12 @@ AIReel 스토리보드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42833723db.jpg width=276>\
 과학 도해 · Watchdog][g]\
 [@negi](usecases/nb3-2212.md)
-</td><td id=case-1940>
+</td></tr><tr><td id=case-1940>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b242ef0ea1.jpg width=276>\
+[<img src=assets/nb3/1940.jpg width=276>\
 이미지 비교 · bloodflow][g]\
 [@wojteksacewicz](usecases/nb3-1940.md)
-</td></tr><tr><td id=case-1962>
+</td><td id=case-1962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/150607ebf1.gif width=276>][g]\
 [과학 도해 · research-visuals][g]\
@@ -8020,12 +8325,12 @@ AIReel 스토리보드][g]\
 [<img src=assets/nb3/1963.jpg width=276>\
 과학 도해][g]\
 [@8a2m](usecases/nb3-1963.md)
-</td><td id=case-1855>
+</td></tr><tr><td id=case-1855>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg width=276>\
 역사 속 네 장면][g]\
 [@Gdgtify](c/1855.md)
-</td></tr><tr><td id=case-1856>
+</td><td id=case-1856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0bcb704da.jpg width=276>\
 과학 도해][g]\
@@ -8035,12 +8340,12 @@ AIReel 스토리보드][g]\
 [<img src=assets/nb3/1694.jpg width=276>\
 네 단계 슬라이드용 회색 틀][g]\
 [@yumi966](c/1694.md)
-</td><td id=case-1584>
+</td></tr><tr><td id=case-1584>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]\
 [소 체중 측정 설명][g]\
 [@lucasscognamiglio9](usecases/nb3-1584.md)
-</td></tr><tr><td id=case-1608>
+</td><td id=case-1608>
 
 [<img src=assets/nb3/1608.jpg width=276>\
 사후 학습 도해][g]\
@@ -8050,12 +8355,12 @@ AIReel 스토리보드][g]\
 [<img src=assets/nb3/1447.jpg width=276>\
 평가 구조 도표][g]\
 [@amphibians-o](usecases/nb3-1447.md)
-</td><td id=case-1476>
+</td></tr><tr><td id=case-1476>
 
 [<img src=assets/nb3/1476.jpg width=276>\
 LLM 학습 카드][g]\
 [@Nivesh_724](usecases/nb3-1476.md)
-</td></tr><tr><td id=case-1548>
+</td><td id=case-1548>
 
 [<img src=assets/nb3/1548.jpg width=276>\
 기계 4종 분해도][g]\
@@ -8065,12 +8370,12 @@ LLM 학습 카드][g]\
 [<img src=assets/nb3/1334.jpg width=276>\
 화면과 API, 저장소 도해][g]\
 [@Yurii201811](usecases/nb3-1334.md)
-</td><td id=case-1408>
+</td></tr><tr><td id=case-1408>
 
 [<img src=assets/nb3/1408.jpg width=276>\
 빌 추측 도해][g]\
 [@Lacoude](usecases/nb3-1408.md)
-</td></tr><tr><td id=case-1260>
+</td><td id=case-1260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]\
 [문제 해설 삽화][g]\
@@ -8080,12 +8385,12 @@ LLM 학습 카드][g]\
 [<img src=assets/nb3/1261.jpg width=276>\
 Go와 Rust 입문][g]\
 [@neko3cs](usecases/nb3-1261.md)
-</td><td id=case-1148>
+</td></tr><tr><td id=case-1148>
 
 [<img src=assets/nb3/1148.jpg width=276>\
 막대 강조 오류][g]\
 [@natsuken1](usecases/nb3-1148.md)
-</td></tr><tr><td id=case-924>
+</td><td id=case-924>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>\
 메모로 만든 도표 4종][g]\
@@ -8095,12 +8400,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/925.jpg width=276>\
 스마트폰 의존 도표][g]\
 [@hainare_eng](usecases/nb3-925.md)
-</td><td id=case-926>
+</td></tr><tr><td id=case-926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]\
 [해설 경로 지도][g]\
 [@KALAgm3](usecases/nb3-926.md)
-</td></tr><tr><td id=case-927>
+</td><td id=case-927>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]\
 [가계도 해설][g]\
@@ -8110,12 +8415,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]\
 [하이킹 사진을 자연 관찰 노트로 만들기][g]\
 [@nickfromlater](usecases/380.md)
-</td><td id=case-363>
+</td></tr><tr><td id=case-363>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]\
 [과학 그림을 빈칸 퀴즈로 바꾸기][g]\
 [@nokkun_teacher](usecases/363.md)
-</td></tr><tr><td id=case-602>
+</td><td id=case-602>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]\
 [Python으로 분해도에 애니메이션 적용하기][g]\
@@ -8125,12 +8430,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/840.jpg width=276>\
 생물 6종 도감][g]\
 [@DeepBlueX0](c/840.md)
-</td><td id=case-809>
+</td></tr><tr><td id=case-809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]\
 [갑옷 부위 둘러보기][g]\
 [@KALAgm3](usecases/nb3-809.md)
-</td></tr><tr><td id=case-807>
+</td><td id=case-807>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>\
 일본어 도해][g]\
@@ -8140,12 +8445,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>\
 음식 네 컷][g]\
 [@Gdgtify](c/731.md)
-</td><td id=case-659>
+</td></tr><tr><td id=case-659>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>\
 구조화된 인포그래픽 프롬프트 테스트하기][g]\
 [@Gdgtify](usecases/659.md)
-</td></tr><tr><td id=case-634>
+</td><td id=case-634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]\
 [방마다 탐색할 수 있는 성의 단면도 그리기][g]\
@@ -8155,32 +8460,32 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/419.jpg width=276>\
 일본어 주석이 있는 집사 분해도][g]\
 [@billyfscd](usecases/419.md)
-</td><td id=case-411>
+</td></tr><tr><td id=case-411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>\
 추상적인 영어 예문을 이미지로 표현][g]\
 [@educate_ko](c/411.md)
-</td></tr><tr><td id=case-309>
+</td><td id=case-309>
 
 [<img src=assets/nb3/309.jpg width=276>\
 모델에게 자신을 설명하는 인포그래픽 제작 지시][g]\
 [@damiande](usecases/309.md)
 </td><td id=case-136>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7acf6518ec.jpg width=276>\
+[<img src=assets/nb3/136.jpg width=276>\
 출시 블로그 글을 시각 자료로 요약][g]\
 [@fofrAI](usecases/136.md)
-</td><td id=case-121>
+</td></tr><tr><td id=case-121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>\
 설명용 그래픽에서 조밀한 타이포그래피 테스트][g]\
 [@Majin_AppSheet](usecases/121.md)
-</td></tr><tr><td id=case-64>
+</td><td id=case-64>
 
 [<img src=assets/nb3/64.jpg width=276>\
 차트의 지정 영역만 바뀌는지 확인][g]\
 [@AdamHoltererer](usecases/64.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -8188,22 +8493,27 @@ Go와 Rust 입문][g]\
 #### 건축 및 인테리어
 
 <table><tbody valign=top>
-<tr><td id=case-2296 width=33%>
+<tr><td id=case-2349 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6dc67e736.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b011c52d1.gif width=276>][g]\
+[건축 연구 · Tidewatch][g]\
+[@DavidLi36143625](usecases/nb3-2349.md)
+</td><td id=case-2296 width=33%>
+
+[<img src=assets/nb3/2296.jpg width=276>\
 종이 건축물][g]\
 [@miyako](usecases/nb3-2296.md)
 </td><td id=case-2308 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8770ac3959.jpg width=276>\
+[<img src=assets/nb3/2308.jpg width=276>\
 건축 연구][g]\
 [@technoauth](usecases/nb3-2308.md)
-</td><td id=case-2141 width=33%>
+</td></tr><tr><td id=case-2141>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e552dc728.jpg width=276>\
+[<img src=assets/nb3/2141.jpg width=276>\
 인테리어 변경 · Roomcove][g]\
 [@SmartPlugins](usecases/nb3-2141.md)
-</td></tr><tr><td id=case-2238>
+</td><td id=case-2238>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c096858e1.jpg width=276>\
 트램 배경 · 京都][g]\
@@ -8213,14 +8523,14 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c37de8f3.gif width=276>][g]\
 [조명 변경 · ☀][g]\
 [@Xiemaimai610](usecases/nb3-2250.md)
-</td><td id=case-2046>
+</td></tr><tr><td id=case-2046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b564bf725.gif width=276>][g]\
 [건축 연구 · Blender][g]\
 [@Aykutuces](c/2046.md)
-</td></tr><tr><td id=case-2047>
+</td><td id=case-2047>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2eb5378aa.jpg width=276>\
+[<img src=assets/nb3/2047.jpg width=276>\
 건축 연구 · 4:5][g]\
 [@necrophosalpha](c/2047.md)
 </td><td id=case-1936>
@@ -8228,12 +8538,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/1936.jpg width=276>\
 건축 연구 · SpyBox][g]\
 [@welcometothenextlevel](usecases/nb3-1936.md)
-</td><td id=case-1937>
+</td></tr><tr><td id=case-1937>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c22ccda694.gif width=276>][g]\
 [건축 연구 · Grasshopper][g]\
 [@shion_takk](usecases/nb3-1937.md)
-</td></tr><tr><td id=case-1801>
+</td><td id=case-1801>
 
 [<img src=assets/nb3/1801.jpg width=276>\
 종이 공예][g]\
@@ -8243,12 +8553,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/1802.jpg width=276>\
 건축 연구][g]\
 [@Ganjuwuyun03](usecases/nb3-1802.md)
-</td><td id=case-1803>
+</td></tr><tr><td id=case-1803>
 
 [<img src=assets/nb3/1803.jpg width=276>\
 건축 연구 · Jeeimy Pierre][g]\
 [@RojasPierre](usecases/nb3-1803.md)
-</td></tr><tr><td id=case-1804>
+</td><td id=case-1804>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f54f9ece02.gif width=276>][g]\
 [건축 연구 · Chęciny][g]\
@@ -8258,12 +8568,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/1844.jpg width=276>\
 미니어처 명소][g]\
 [@egeberkina](c/1844.md)
-</td><td id=case-1689>
+</td></tr><tr><td id=case-1689>
 
 [<img src=assets/nb3/1689.jpg width=276>\
 맞춤 가구 제안용 실내 미리보기][g]\
 [@akash-k-cs](usecases/nb3-1689.md)
-</td></tr><tr><td id=case-1594>
+</td><td id=case-1594>
 
 [<img src=assets/nb3/1594.jpg width=276>\
 계단 참나무 마감][g]\
@@ -8273,12 +8583,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/614214b930.gif width=276>][g]\
 [일상의 건축 풍경][g]\
 [@RickDT](usecases/nb3-1631.md)
-</td><td id=case-1481>
+</td></tr><tr><td id=case-1481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4647fbc3ab.jpg width=276>\
 기기를 건물로][g]\
 [@Gdgtify](c/1481.md)
-</td></tr><tr><td id=case-1531>
+</td><td id=case-1531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/105ceb37bb.jpg width=276>\
 게임 세계 모형][g]\
@@ -8288,12 +8598,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/946418dc06.jpg width=276>\
 고층 건물 모형][g]\
 [@nobtan_x25](usecases/nb3-1532.md)
-</td><td id=case-1248>
+</td></tr><tr><td id=case-1248>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95d70b8b2a.gif width=276>][g]\
 [평면도 가구 배치][g]\
 [@FeFreitasIA](usecases/nb3-1248.md)
-</td></tr><tr><td id=case-1274>
+</td><td id=case-1274>
 
 [<img src=assets/nb3/1274.jpg width=276>\
 지도에서 등각도로][g]\
@@ -8303,12 +8613,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9472680373.jpg width=276>\
 고대 도시 복원도][g]\
 [@ozelopez](usecases/nb3-1192.md)
-</td><td id=case-69>
+</td></tr><tr><td id=case-69>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2883150293.gif width=276>][g]\
 [램프를 옮기고 실내 조명 확인][g]\
 [@alexmichael](usecases/69.md)
-</td></tr><tr><td id=case-481>
+</td><td id=case-481>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a0f7fffb1.gif width=276>][g]\
 [실내 사진에서 물체를 분리하고 투명 영역 확인하기][g]\
@@ -8318,12 +8628,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f88b5243b.gif width=276>][g]\
 [목조 장식 복원][g]\
 [@KanaWorks_AI](usecases/nb3-777.md)
-</td><td id=case-775>
+</td></tr><tr><td id=case-775>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fcf1e5acf.gif width=276>][g]\
 [Flow 공간 편집][g]\
 [@mezdez](usecases/nb3-775.md)
-</td></tr><tr><td id=case-758>
+</td><td id=case-758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0d8969985.gif width=276>][g]\
 [가구 배치][g]\
@@ -8333,12 +8643,12 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1d24e73cf.gif width=276>][g]\
 [오두막 구도를 유지하면서 계절 바꾸기][g]\
 [@Mrzxy91](usecases/671.md)
-</td><td id=case-412>
+</td></tr><tr><td id=case-412>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42cd6d07a4.gif width=276>][g]\
 [거실 소품을 편집 가능한 투명 이미지로 분리][g]\
 [@statztl](usecases/412.md)
-</td></tr><tr><td id=case-401>
+</td><td id=case-401>
 
 [<img src=assets/nb3/401.jpg width=276>\
 파리의 같은 카페를 네 가지 날씨로 그리기][g]\
@@ -8348,12 +8658,12 @@ Go와 Rust 입문][g]\
 [<img src=assets/nb3/365.jpg width=276>\
 건축 설계도로 랜드마크 공사 장면 재현][g]\
 [@Preda2005](c/365.md)
-</td><td id=case-364>
+</td></tr><tr><td id=case-364>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f975f1668.jpg width=276>\
 구글 지도 링크로 아발라 타워 이미지 생성][g]\
 [@GoranMitic](c/364.md)
-</td></tr><tr><td id=case-337>
+</td><td id=case-337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bfc80e4a9.gif width=276>][g]\
 [오두막 풍경의 계절과 시점 바꾸기][g]\
@@ -8363,17 +8673,17 @@ Go와 Rust 입문][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d8768d276.gif width=276>][g]\
 [앙카라 가게 사진을 다섯 번 연속 편집][g]\
 [@Frknsrdrgl](usecases/251.md)
-</td><td id=case-214>
+</td></tr><tr><td id=case-214>
 
 [<img src=assets/nb3/214.jpg width=276>\
 리모델링 도면으로 욕실 타일 미리 보기][g]\
 [@naroh](usecases/214.md)
-</td></tr><tr><td id=case-128>
+</td><td id=case-128>
 
 [<img src=assets/nb3/128.jpg width=276>\
 가상의 도쿄 본사 건물 디자인][g]\
 [@AnikaCodes](usecases/128.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="comics"></a>
@@ -8383,22 +8693,22 @@ Go와 Rust 입문][g]\
 <table><tbody valign=top>
 <tr><td id=case-2309 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a431dc58.jpg width=276>\
+[<img src=assets/nb3/2309.jpg width=276>\
 네 컷 구성][g]\
 [@jey_jey_Japa](usecases/nb3-2309.md)
 </td><td id=case-2339 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3dcd1e7cf.jpg width=276>\
+[<img src=assets/nb3/2339.jpg width=276>\
 두 가지 반응][g]\
 [@NovelRead3](usecases/nb3-2339.md)
 </td><td id=case-2340 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eb9e5f105.jpg width=276>\
+[<img src=assets/nb3/2340.jpg width=276>\
 설화 만화][g]\
 [@Ryubi_3594](usecases/nb3-2340.md)
 </td></tr><tr><td id=case-2227>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/717b149231.jpg width=276>\
+[<img src=assets/nb3/2227.jpg width=276>\
 만화 컷 · 🏰][g]\
 [@shimaji98521086](usecases/nb3-2227.md)
 </td><td id=case-2229>
@@ -8408,12 +8718,12 @@ Go와 Rust 입문][g]\
 [@haru_ai_numa](usecases/nb3-2229.md)
 </td><td id=case-2236>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15df99bea.jpg width=276>\
+[<img src=assets/nb3/2236.jpg width=276>\
 네 컷 구성 · 🎨][g]\
 [@nyanpuku_story](usecases/nb3-2236.md)
 </td></tr><tr><td id=case-2249>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b831139e.jpg width=276>\
+[<img src=assets/nb3/2249.jpg width=276>\
 만화 컷 · 📷][g]\
 [@satoshiki5](usecases/nb3-2249.md)
 </td><td id=case-2092>
@@ -8433,7 +8743,7 @@ Go와 Rust 입문][g]\
 [@miss_maid_san](usecases/nb3-1957.md)
 </td><td id=case-1834>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9a71078c0.jpg width=276>\
+[<img src=assets/nb3/1834.jpg width=276>\
 만화 컷][g]\
 [@sotrud_nik](usecases/nb3-1834.md)
 </td><td id=case-1835>
@@ -8463,7 +8773,7 @@ Go와 Rust 입문][g]\
 [@nnnarendra](c/1742.md)
 </td><td id=case-1603>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6fa86cf46.jpg width=276>\
+[<img src=assets/nb3/1603.jpg width=276>\
 만화로 보는 AI 가속][g]\
 [@SATAHGO_NOGO](usecases/nb3-1603.md)
 </td><td id=case-1387>
@@ -8648,7 +8958,7 @@ Nano Banana 3로 만든 연속 만화 장면][g]\
 [@daromeon](usecases/163.md)
 </td><td id=case-203>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f6d4296d0.jpg width=276>\
+[<img src=assets/nb3/203.jpg width=276>\
 CG 장면에서 배경 인물만 다시 그리기][g]\
 [@kyuukanba](usecases/203.md)
 </td></tr><tr><td id=case-204>
@@ -8781,38 +9091,48 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 
 ### 🛠️ 핵심 기능
 
-[시각 인식](#perception) (91) · [레이어 분리](#layers) (59)
+[시각 인식](#perception) (93) · [레이어 분리](#layers) (59)
 
-[편집 가능한 SVG](#svg) (17) · [부분 편집 및 반복 편집](#editing) (105)
+[편집 가능한 SVG](#svg) (17) · [부분 편집 및 반복 편집](#editing) (112)
 
 <a id="perception"></a>
 
 #### 시각 인식
 
 <table><tbody valign=top>
-<tr><td id=case-2279 width=33%>
+<tr><td id=case-2383 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e061f82f1.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83e40655ce.gif width=276>][g]\
+[이미지 비교 · 1/2][g]\
+[@rickorphen](usecases/nb3-2383.md)
+</td><td id=case-2417 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bb25830071.jpg width=276>\
+이미지 비교 · 一][g]\
+[@nihontsurizao](usecases/nb3-2417.md)
+</td><td id=case-2279 width=33%>
+
+[<img src=assets/nb3/2279.jpg width=276>\
 문자 오류][g]\
 [@aronhouyu](usecases/nb3-2279.md)
-</td><td id=case-2215 width=33%>
+</td></tr><tr><td id=case-2215>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2092a586c2.gif width=276>][g]\
 [이미지 비교 · 5×][g]\
 [@rickorphen](usecases/nb3-2215.md)
-</td><td id=case-2100 width=33%>
+</td><td id=case-2100>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2764bf8a.jpg width=276>\
+[<img src=assets/nb3/2100.jpg width=276>\
 이미지 비교 · PNG][g]\
 [@NextTrendAR](usecases/nb3-2100.md)
-</td></tr><tr><td id=case-1964>
+</td><td id=case-1964>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a673131a7.gif width=276>][g]\
 [편집 마스크 · 112][g]\
 [@LearnOpenCV](usecases/nb3-1964.md)
-</td><td id=case-1993>
+</td></tr><tr><td id=case-1993>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3bcdedec93.jpg width=276>\
+[<img src=assets/nb3/1993.jpg width=276>\
 이미지 비교 · Titanic][g]\
 [@ad_fortes](usecases/nb3-1993.md)
 </td><td id=case-1782>
@@ -8820,14 +9140,14 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5f673d181.gif width=276>][g]\
 [상대 크기 · 14][g]\
 [@koh_terai](usecases/nb3-1782.md)
-</td></tr><tr><td id=case-1788>
+</td><td id=case-1788>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569266cd1a.jpg width=276>\
+[<img src=assets/nb3/1788.jpg width=276>\
 상대 크기][g]\
 [@00_hasu_00](c/1788.md)
-</td><td id=case-1526>
+</td></tr><tr><td id=case-1526>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71d1045802.jpg width=276>\
+[<img src=assets/nb3/1526.jpg width=276>\
 사무실 일곱 얼굴][g]\
 [@Poyom_f](c/1526.md)
 </td><td id=case-1371>
@@ -8835,12 +9155,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf74c403cd.gif width=276>][g]\
 [유리 표면 법선][g]\
 [@vgabeur](usecases/nb3-1371.md)
-</td></tr><tr><td id=case-1372>
+</td><td id=case-1372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29af1695a2.gif width=276>][g]\
 [사람일까 가방일까][g]\
 [@LearnOpenCV](usecases/nb3-1372.md)
-</td><td id=case-1257>
+</td></tr><tr><td id=case-1257>
 
 [<img src=assets/nb3/1257.jpg width=276>\
 유리 천장 걷기][g]\
@@ -8850,12 +9170,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b183bec0ef.gif width=276>][g]\
 [전깃줄 위의 엘리제를 위하여][g]\
 [@gcduncombe](usecases/nb3-1258.md)
-</td></tr><tr><td id=case-1259>
+</td><td id=case-1259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e07bcbc64e.gif width=276>][g]\
 [우르두어 간판][g]\
 [@mat_een](usecases/nb3-1259.md)
-</td><td id=case-1264>
+</td></tr><tr><td id=case-1264>
 
 [<img src=assets/nb3/1264.jpg width=276>\
 마스크 반복 평가][g]\
@@ -8865,12 +9185,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bcc211ebc.gif width=276>][g]\
 [마스크 실험 5종][g]\
 [@LearnOpenCV](usecases/nb3-1132.md)
-</td></tr><tr><td id=case-1136>
+</td><td id=case-1136>
 
 [<img src=assets/nb3/1136.jpg width=276>\
 새 시점으로 다시 그리기][g]\
 [@ippanorc](usecases/nb3-1136.md)
-</td><td id=case-1201>
+</td></tr><tr><td id=case-1201>
 
 [<img src=assets/nb3/1201.jpg width=276>\
 산사태 마스크 비교][g]\
@@ -8880,12 +9200,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=assets/nb3/1020.jpg width=276>\
 음원 분리][g]\
 [@Pulsar_K_AI](usecases/nb3-1020.md)
-</td></tr><tr><td id=case-1021>
+</td><td id=case-1021>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33f87f5b89.gif width=276>][g]\
 [소리 그리기][g]\
 [@realtornikeo](usecases/nb3-1021.md)
-</td><td id=case-1031>
+</td></tr><tr><td id=case-1031>
 
 [<img src=assets/nb3/1031.jpg width=276>\
 유리 바닥 시점][g]\
@@ -8895,12 +9215,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5fd3e0743.jpg width=276>\
 좌표로 본 파리][g]\
 [@asd03521822](c/943.md)
-</td></tr><tr><td id=case-944>
+</td><td id=case-944>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0be4eef431.jpg width=276>\
 좌표로 본 장안][g]\
 [@Kkvsb6](c/944.md)
-</td><td id=case-945>
+</td></tr><tr><td id=case-945>
 
 [<img src=assets/nb3/945.jpg width=276>\
 1926년 사우바도르][g]\
@@ -8910,12 +9230,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe0f25c8d.jpg width=276>\
 다른 한자 찾기][g]\
 [@Romsord](usecases/nb3-946.md)
-</td></tr><tr><td id=case-418>
+</td><td id=case-418>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01dbff7d3e.gif width=276>][g]\
 [정지 이미지를 레이어로 분리해 패럴랙스 영상 제작][g]\
 [@maobao_ai](usecases/418.md)
-</td><td id=case-460>
+</td></tr><tr><td id=case-460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bbb08102.gif width=276>][g]\
 [비 내리는 골목 사진에서 가로등 하나씩 끄기][g]\
@@ -8925,12 +9245,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f0e45223e.gif width=276>][g]\
 [Open Scenes로 이미지 한 장을 상호작용 가능한 장면으로 만들기][g]\
 [@egeozin](usecases/480.md)
-</td></tr><tr><td id=case-815>
+</td><td id=case-815>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8ed5a2e03.gif width=276>][g]\
 [스펙트럼에서 WAV로][g]\
 [@ChiuChildren](usecases/nb3-815.md)
-</td><td id=case-786>
+</td></tr><tr><td id=case-786>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e4d8a71f2.gif width=276>][g]\
 [이미지 음성 합성][g]\
@@ -8940,12 +9260,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4f0c97445.jpg width=276>\
 좌표와 날짜][g]\
 [@xerias_x](c/748.md)
-</td></tr><tr><td id=case-747>
+</td><td id=case-747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa2d123e18.gif width=276>][g]\
 [마스크 디코딩][g]\
 [@skalskip92](usecases/nb3-747.md)
-</td><td id=case-733>
+</td></tr><tr><td id=case-733>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04f7737dbf.jpg width=276>\
 626년의 풍경][g]\
@@ -8955,12 +9275,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca0ca9582.gif width=276>][g]\
 [클릭으로 분리][g]\
 [@BowieHole](usecases/nb3-730.md)
-</td></tr><tr><td id=case-728>
+</td><td id=case-728>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77e7839485.gif width=276>][g]\
 [병과 뚜껑 마스크][g]\
 [@vgabeur](usecases/nb3-728.md)
-</td><td id=case-704>
+</td></tr><tr><td id=case-704>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d029ff310f.gif width=276>][g]\
 [깊이와 노멀 참조][g]\
@@ -8970,12 +9290,12 @@ CG 장면에서 배경 인물만 다시 그리기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/259bf4c064.gif width=276>][g]\
 [레이어로 나눈 장면 하나로 인터랙티브 조명 만들기][g]\
 [@AurelienSacaze](usecases/675.md)
-</td></tr><tr><td id=case-674>
+</td><td id=case-674>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1aea3acddb.gif width=276>][g]\
 [레이어 5개로 나뉜 일러스트의 조명 바꾸기][g]\
 [@Tojimarumarun](usecases/674.md)
-</td><td id=case-661>
+</td></tr><tr><td id=case-661>
 
 [<img src=assets/nb3/661.jpg width=276>\
 VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
@@ -8985,12 +9305,12 @@ VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2445ba1e68.gif width=276>][g]\
 [이미지의 깊이와 노멀로 장면 재구성하기][g]\
 [@VizardAgent](usecases/655.md)
-</td></tr><tr><td id=case-632>
+</td><td id=case-632>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aee9496c73.gif width=276>][g]\
 [비 오는 밤의 역 승강장에서 조명 6개 제어하기][g]\
 [@kisenhz98](usecases/632.md)
-</td><td id=case-631>
+</td></tr><tr><td id=case-631>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22b7bb6a17.gif width=276>][g]\
 [앤티크 시계 공방의 조명 바꾸기][g]\
@@ -9000,12 +9320,12 @@ VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b8893e08c.gif width=276>][g]\
 [생성한 깊이와 노멀로 인물 사진 조명 바꾸기][g]\
 [@kcno2](usecases/588.md)
-</td></tr><tr><td id=case-587>
+</td><td id=case-587>
 
 [<img src=assets/nb3/587.jpg width=276>\
 정렬된 마스크와 깊이 패스 얻기][g]\
 [@slavoartist](usecases/587.md)
-</td><td id=case-586>
+</td></tr><tr><td id=case-586>
 
 [<img src=assets/nb3/586.jpg width=276>\
 양성·음성 클릭 지점으로 스웨트셔츠 분리하기][g]\
@@ -9015,12 +9335,12 @@ VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99d3de0391.gif width=276>][g]\
 [Roboflow에서 인스턴스 마스크 자동 라벨링하기][g]\
 [@skalskip92](usecases/585.md)
-</td></tr><tr><td id=case-584>
+</td><td id=case-584>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ce68b15c6.jpg width=276>\
+[<img src=assets/nb3/584.jpg width=276>\
 사례 4개로 세그멘테이션과 깊이 추정 테스트하기][g]\
 [@atasrb](usecases/584.md)
-</td><td id=case-583>
+</td></tr><tr><td id=case-583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e135fcfdd6.gif width=276>][g]\
 [STFT 이미지로 3.4 kHz 잡음 제거하기][g]\
@@ -9030,12 +9350,12 @@ VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb17ce6572.gif width=276>][g]\
 [반투명 유리 레이어로 빛 효과 합성하기][g]\
 [@cobley_ben](usecases/479.md)
-</td></tr><tr><td id=case-459>
+</td><td id=case-459>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04938fcc09.gif width=276>][g]\
 [13년 전 사진으로 둘러볼 수 있는 아키하바라 거리 재현하기][g]\
 [@guanyuhan426](usecases/459.md)
-</td><td id=case-454>
+</td></tr><tr><td id=case-454>
 
 [<img src=assets/nb3/454.jpg width=276>\
 실험에서 얻은 분할 예시][g]\
@@ -9045,12 +9365,12 @@ VFX에 사용할 깊이 및 노멀 맵 테스트하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5c6c9f952.gif width=276>][g]\
 [재질 조건이 다른 이미지의 픽셀 정렬 테스트][g]\
 [@aertascom](usecases/441.md)
-</td></tr><tr><td id=case-427>
+</td><td id=case-427>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f68cbc4d7.gif width=276>][g]\
 [위성 지형으로 15세기 리스본 재구성][g]\
 [@MueangChiangMai](usecases/427.md)
-</td><td id=case-385>
+</td></tr><tr><td id=case-385>
 
 [<img src=assets/nb3/385.jpg width=276>\
 PixVerse Canvas에서 렌더 패스 4종 출력][g]\
@@ -9060,12 +9380,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/03d1649925.gif width=276>][g]\
 [커서로 생성한 거리의 가로등 밝히기][g]\
 [@nameleesAi](usecases/378.md)
-</td></tr><tr><td id=case-375>
+</td><td id=case-375>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1378391555.gif width=276>][g]\
 [데모에서 노멀 맵과 깊이 맵 활용][g]\
 [@snejink](usecases/375.md)
-</td><td id=case-374>
+</td></tr><tr><td id=case-374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15e6e7cf5.gif width=276>][g]\
 [동물 애니메이션의 소리를 복원할 수 있는 스펙트로그램 생성][g]\
@@ -9075,12 +9395,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/21898cb986.gif width=276>][g]\
 [까다로운 예시로 이미지 분할 마스크 검증][g]\
 [@skalskip92](usecases/361.md)
-</td></tr><tr><td id=case-360>
+</td><td id=case-360>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/070d3d109b.gif width=276>][g]\
 [생성 와플에 시럽을 붓는 동작 시뮬레이션][g]\
 [@gcduncombe](usecases/360.md)
-</td><td id=case-358>
+</td></tr><tr><td id=case-358>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1a42ba79.gif width=276>][g]\
 [사진 속 계단에 눈이 쌓였다 녹게 만들기][g]\
@@ -9090,12 +9410,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79a61b32cd.gif width=276>][g]\
 [까다로운 소재 4종의 지각 맵 테스트][g]\
 [@gota_bara](usecases/351.md)
-</td></tr><tr><td id=case-327>
+</td><td id=case-327>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7394311c4.gif width=276>][g]\
 [추출한 이미지 맵으로 3D 모델 만들기][g]\
 [@OhChadol](usecases/327.md)
-</td><td id=case-324>
+</td></tr><tr><td id=case-324>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6f3c361e08.gif width=276>][g]\
 [깊이 맵으로 단일 이미지의 3D 형태를 브라우저에서 확인][g]\
@@ -9105,12 +9425,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/400ace2204.jpg width=276>\
 이미지 한 장에서 깊이·법선 맵 생성][g]\
 [@NawafAi\_](usecases/323.md)
-</td></tr><tr><td id=case-311>
+</td><td id=case-311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/911fc7aea5.gif width=276>][g]\
 [비 오는 교토 밤거리의 조명을 실시간으로 변경][g]\
 [@neviannn](usecases/311.md)
-</td><td id=case-299>
+</td></tr><tr><td id=case-299>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6c182a613.gif width=276>][g]\
 [이미지 한 장으로 유령 금고의 조명 변경][g]\
@@ -9120,12 +9440,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65b2ee262.gif width=276>][g]\
 [생성한 깊이 맵으로 발코니 이미지의 초점 조정][g]\
 [@BrianCChao](usecases/297.md)
-</td></tr><tr><td id=case-268>
+</td><td id=case-268>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec7a4389e.gif width=276>][g]\
 [생성한 보조 맵을 실시간 효과에 활용][g]\
 [@acroqube](usecases/268.md)
-</td><td id=case-252>
+</td></tr><tr><td id=case-252>
 
 [<img src=assets/nb3/252.jpg width=276>\
 인터랙티브 이미지 작업대 5종][g]\
@@ -9135,12 +9455,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd40a64a6.jpg width=276>\
 우주선 조종석의 이미지 맵으로 재조명][g]\
 [@ALSK_ai](c/250.md)
-</td></tr><tr><td id=case-237>
+</td><td id=case-237>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f612ac872f.jpg width=276>\
+[<img src=assets/nb3/237.jpg width=276>\
 텍스트 지시로 분할·깊이·법선 맵 추출][g]\
 [@GoogleAIStudio](usecases/237.md)
-</td><td id=case-220>
+</td></tr><tr><td id=case-220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e73f88335f.gif width=276>][g]\
 [생성한 깊이 맵으로 거실 침수 재현][g]\
@@ -9150,12 +9470,12 @@ PixVerse Canvas에서 렌더 패스 4종 출력][g]\
 [<img src=assets/nb3/198.jpg width=276>\
 Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [@fofrAI](usecases/198.md)
-</td></tr><tr><td id=case-197>
+</td><td id=case-197>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fde357bb5c.gif width=276>][g]\
 [일상 언어로 시각 인식 작업 요청][g]\
 [@songyoupeng](usecases/197.md)
-</td><td id=case-196>
+</td></tr><tr><td id=case-196>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8bb9f1bfcd.gif width=276>][g]\
 [시부야 사진에서 깊이·법선·자세 정보 추출][g]\
@@ -9165,12 +9485,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d487a58ff.gif width=276>][g]\
 [격자에 맞는 픽셀 아트와 노멀 맵 생성][g]\
 [@0x0funky](usecases/192.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [깊이 맵과 노멀 맵으로 인터랙티브 2.5D 장면 만들기][g]\
 [@yixiang6688](usecases/178.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [5개 깊이 레이어로 워싱턴 스퀘어 아치 조명 바꾸기][g]\
@@ -9180,12 +9500,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=assets/nb3/140.jpg width=276>\
 비전 벤치마크에서 분할 마스크 평가][g]\
 [@skalskip92](usecases/140.md)
-</td></tr><tr><td id=case-127>
+</td><td id=case-127>
 
 [<img src=assets/nb3/127.jpg width=276>\
 여러 가지 착시 이미지 생성][g]\
 [@dingchilling](usecases/127.md)
-</td><td id=case-117>
+</td></tr><tr><td id=case-117>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d78f556579.gif width=276>][g]\
 [생성된 실제 거리 깊이 맵을 포인트 클라우드로 변환][g]\
@@ -9195,12 +9515,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [ComfyUI에서 Nano Banana 3 작업 흐름 열기][g]\
 [@ComfyUI](usecases/114.md)
-</td></tr><tr><td id=case-103>
+</td><td id=case-103>
 
 [<img src=assets/nb3/103.jpg width=276>\
 사진으로 깊이와 노멀 추정][g]\
 [@WrongNebula](usecases/103.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [생성 맵으로 실시간 조명 재구성][g]\
@@ -9210,12 +9530,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d9ca5236a8.gif width=276>][g]\
 [깊이·노멀·광택 맵 생성][g]\
 [@NathanielRedmon](usecases/100.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [인터랙티브 웹 장면 12개 제작][g]\
 [@boringmarketer](usecases/97.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [브라우저에서 이미지 한 장의 조명 재구성][g]\
@@ -9225,12 +9545,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [문서에 나온 생성·편집·내보내기 과정 살펴보기][g]\
 [@crlaze](usecases/82.md)
-</td></tr><tr><td id=case-75>
+</td><td id=case-75>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e384a4b9a4.jpg width=276>\
 애니메이션풍 일러스트를 이진 이미지로 변환][g]\
 [@GianMattya](usecases/75.md)
-</td><td id=case-62>
+</td></tr><tr><td id=case-62>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a10dd7dce.gif width=276>][g]\
 [스펙트로그램을 통한 오디오 간접 편집][g]\
@@ -9240,12 +9560,12 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9285243e69.jpg width=276>\
 깊이 맵을 뒤집어 풍경 디자인][g]\
 [@fofrAI](c/7.md)
-</td></tr><tr><td id=case-3>
+</td><td id=case-3>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e30f03530d.jpg width=276>\
 포즈·깊이·의상·배경 추출][g]\
 [@riddi0908](usecases/3.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="layers"></a>
@@ -9275,7 +9595,7 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [@Pang26989586](usecases/nb3-1959.md)
 </td><td id=case-2007>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0acf092f7e.jpg width=276>\
+[<img src=assets/nb3/2007.jpg width=276>\
 레이어 분리 · 130][g]\
 [@Aki_LIG](c/2007.md)
 </td><td id=case-1797>
@@ -9290,7 +9610,7 @@ Google DeepMind 구성원이 공유한 시각 인식 가이드][g]\
 [@jessperate](usecases/nb3-1798.md)
 </td><td id=case-1799>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d5867b2e.jpg width=276>\
+[<img src=assets/nb3/1799.jpg width=276>\
 레이어 분리 · Skill][g]\
 [@LeiShifu79071](usecases/nb3-1799.md)
 </td><td id=case-1693>
@@ -9563,7 +9883,7 @@ AI SDK로 Nano Banana 3의 투명 배경 사용][g]\
 [@minnano_design](usecases/nb3-1961.md)
 </td><td id=case-1800 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/02c1db8d30.jpg width=276>\
+[<img src=assets/nb3/1800.jpg width=276>\
 이미지 비교 · SVG][g]\
 [@kuswanto](usecases/nb3-1800.md)
 </td><td id=case-1475 width=33%>
@@ -9649,24 +9969,59 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 #### 부분 편집 및 반복 편집
 
 <table><tbody valign=top>
-<tr><td id=case-2282 width=33%>
+<tr><td id=case-2404 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/228c3988d4.jpg width=276>\
+상대 크기 · 03][g]\
+[@NickEMoran](usecases/nb3-2404.md)
+</td><td id=case-2405 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e01e071bc4.jpg width=276>\
+스타일 변환 · 01][g]\
+[@russellgoodson1](usecases/nb3-2405.md)
+</td><td id=case-2406 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4481a5572.gif width=276>][g]\
+[부분 보정 · 01][g]\
+[@haru_ai_numa](usecases/nb3-2406.md)
+</td></tr><tr><td id=case-2407>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac5fcff1ec.jpg width=276>\
+화면 아이콘 · One UI][g]\
+[@yoboigucci2](usecases/nb3-2407.md)
+</td><td id=case-2414>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26aed4b3bf.jpg width=276>\
+여우 일러스트 · 7+2][g]\
+[@Jeykey00532747](usecases/nb3-2414.md)
+</td><td id=case-2435>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/35938978c5.jpg width=276>\
+인물 사진 · 06][g]\
+[@miguelgfierro](usecases/nb3-2435.md)
+</td></tr><tr><td id=case-2436>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a007ad141.jpg width=276>\
+부분 보정 · 02][g]\
+[@amogussino](usecases/nb3-2436.md)
+</td><td id=case-2282>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52578ed48c.gif width=276>][g]\
 [픽셀 변화][g]\
 [@PanangMr](usecases/nb3-2282.md)
-</td><td id=case-2287 width=33%>
+</td><td id=case-2287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/053a08bbe5.gif width=276>][g]\
 [그림 속 그림][g]\
 [@rickorphen](usecases/nb3-2287.md)
-</td><td id=case-2307 width=33%>
+</td></tr><tr><td id=case-2307>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/789c466a9e.jpg width=276>\
+[<img src=assets/nb3/2307.jpg width=276>\
 부분 보정][g]\
 [@pglmhHi3rn21096](usecases/nb3-2307.md)
-</td></tr><tr><td id=case-2314>
+</td><td id=case-2314>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/622a4ccd44.jpg width=276>\
+[<img src=assets/nb3/2314.jpg width=276>\
 의상 교체][g]\
 [@munou_ac](usecases/nb3-2314.md)
 </td><td id=case-2332>
@@ -9674,14 +10029,14 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99c3327ee2.jpg width=276>\
 반복 편집][g]\
 [@MatthewAxe](usecases/nb3-2332.md)
-</td><td id=case-2162>
+</td></tr><tr><td id=case-2162>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a52adc85a5.jpg width=276>\
+[<img src=assets/nb3/2162.jpg width=276>\
 자세 가이드 · 🥷][g]\
 [@Watari_toppa](usecases/nb3-2162.md)
-</td></tr><tr><td id=case-2170>
+</td><td id=case-2170>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/01b536aa4e.jpg width=276>\
+[<img src=assets/nb3/2170.jpg width=276>\
 편집 마스크 · UEFN][g]\
 [@ever_cloudy](usecases/nb3-2170.md)
 </td><td id=case-2171>
@@ -9689,29 +10044,29 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6736354e92.gif width=276>][g]\
 [프레임별 제작 · Qwen][g]\
 [@YuLin807](usecases/nb3-2171.md)
-</td><td id=case-2173>
+</td></tr><tr><td id=case-2173>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/72cc28b519.jpg width=276>\
+[<img src=assets/nb3/2173.jpg width=276>\
 미니어처 명소 · 3D][g]\
 [@iamsoulAI](usecases/nb3-2173.md)
-</td></tr><tr><td id=case-2195>
+</td><td id=case-2195>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa3c560c34.jpg width=276>\
+[<img src=assets/nb3/2195.jpg width=276>\
 반복 편집 · 🎧][g]\
 [@xiping_ai](usecases/nb3-2195.md)
 </td><td id=case-2198>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a1a8262d1.jpg width=276>\
+[<img src=assets/nb3/2198.jpg width=276>\
 직물 질감 · 🧶][g]\
 [@zhuolinnn](usecases/nb3-2198.md)
-</td><td id=case-2203>
+</td></tr><tr><td id=case-2203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e8eda28e9.gif width=276>][g]\
 [인물 사진 · ✈][g]\
 [@retentionsensei](usecases/nb3-2203.md)
-</td></tr><tr><td id=case-2207>
+</td><td id=case-2207>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f8d8612c51.jpg width=276>\
+[<img src=assets/nb3/2207.jpg width=276>\
 반복 편집 · 🤖][g]\
 [@b8SBM075GZ24633](usecases/nb3-2207.md)
 </td><td id=case-2210>
@@ -9719,74 +10074,74 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8547eb980.gif width=276>][g]\
 [편집 마스크 · ⚡][g]\
 [@Ilsimsung1](usecases/nb3-2210.md)
-</td><td id=case-2218>
+</td></tr><tr><td id=case-2218>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12363827ff.gif width=276>][g]\
 [의상 교체 · 🎅][g]\
 [@akiyoshisan](usecases/nb3-2218.md)
-</td></tr><tr><td id=case-2233>
+</td><td id=case-2233>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aa4e05199b.jpg width=276>\
+[<img src=assets/nb3/2233.jpg width=276>\
 의상 교체 · 🐒][g]\
 [@iamthoufic](usecases/nb3-2233.md)
 </td><td id=case-2235>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6099b556f8.jpg width=276>\
+[<img src=assets/nb3/2235.jpg width=276>\
 반복 편집 · Aa][g]\
 [@justinbrazeau](usecases/nb3-2235.md)
-</td><td id=case-2245>
+</td></tr><tr><td id=case-2245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8231803d84.gif width=276>][g]\
 [편집 마스크 · ☕][g]\
 [@niravbond](usecases/nb3-2245.md)
-</td></tr><tr><td id=case-2254>
+</td><td id=case-2254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da9b223573.gif width=276>][g]\
 [반복 편집 · ☕][g]\
 [@haru_ai_numa](usecases/nb3-2254.md)
 </td><td id=case-2268>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f831369ef9.jpg width=276>\
+[<img src=assets/nb3/2268.jpg width=276>\
 인물 사진 · 2×][g]\
 [@0xdominus](usecases/nb3-2268.md)
-</td><td id=case-2096>
+</td></tr><tr><td id=case-2096>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5994f11ab4.jpg width=276>\
+[<img src=assets/nb3/2096.jpg width=276>\
 의상 교체][g]\
 [@elle_elle_e](c/2096.md)
-</td></tr><tr><td id=case-2097>
+</td><td id=case-2097>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569f2b2df4.jpg width=276>\
 반복 편집 · 🍜][g]\
 [@android_nok](usecases/nb3-2097.md)
 </td><td id=case-2098>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba52b00d9.jpg width=276>\
+[<img src=assets/nb3/2098.jpg width=276>\
 손 보정][g]\
 [@o_tamon](usecases/nb3-2098.md)
-</td><td id=case-2099>
+</td></tr><tr><td id=case-2099>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1ae7851b1.jpg width=276>\
+[<img src=assets/nb3/2099.jpg width=276>\
 반복 편집 · 🐘][g]\
 [@kosdakos](usecases/nb3-2099.md)
-</td></tr><tr><td id=case-1960>
+</td><td id=case-1960>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c16a85ce6.jpg width=276>\
+[<img src=assets/nb3/1960.jpg width=276>\
 반복 편집][g]\
 [@palette_decolo](usecases/nb3-1960.md)
 </td><td id=case-1965>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dd3e5142.jpg width=276>\
+[<img src=assets/nb3/1965.jpg width=276>\
 편집 마스크 · fal][g]\
 [@design_Eff_labo](usecases/nb3-1965.md)
-</td><td id=case-1967>
+</td></tr><tr><td id=case-1967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84c2e4f208.jpg width=276>\
 반복 편집][g]\
 [@haru_ai_numa](usecases/nb3-1967.md)
-</td></tr><tr><td id=case-1978>
+</td><td id=case-1978>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29cbe0b06.jpg width=276>\
+[<img src=assets/nb3/1978.jpg width=276>\
 반복 편집][g]\
 [@hanaponodata](c/1978.md)
 </td><td id=case-1989>
@@ -9794,14 +10149,14 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg width=276>\
 스노볼 속 고양이][g]\
 [@wakariayai](c/1989.md)
-</td><td id=case-1997>
+</td></tr><tr><td id=case-1997>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7dd19d2b3.jpg width=276>\
+[<img src=assets/nb3/1997.jpg width=276>\
 자세 가이드 · Niji 8][g]\
 [@cyberprix_x](usecases/nb3-1997.md)
-</td></tr><tr><td id=case-2006>
+</td><td id=case-2006>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6073b05001.jpg width=276>\
+[<img src=assets/nb3/2006.jpg width=276>\
 반복 편집 · Gemini][g]\
 [@krasiki78](usecases/nb3-2006.md)
 </td><td id=case-1761>
@@ -9809,14 +10164,14 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86cad45c96.gif width=276>][g]\
 [조명 변경 · Slipstream Relay][g]\
 [@MengTo](c/1761.md)
-</td><td id=case-1783>
+</td></tr><tr><td id=case-1783>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/109b9fa3df.gif width=276>][g]\
 [반복 편집][g]\
 [@koh_terai](usecases/nb3-1783.md)
-</td></tr><tr><td id=case-1784>
+</td><td id=case-1784>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f17c5321b0.jpg width=276>\
+[<img src=assets/nb3/1784.jpg width=276>\
 편집 마스크][g]\
 [@shion_takk](usecases/nb3-1784.md)
 </td><td id=case-1785>
@@ -9824,12 +10179,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7d46296.gif width=276>][g]\
 [손 보정 · Kling][g]\
 [@Thallo19070520](usecases/nb3-1785.md)
-</td><td id=case-1786>
+</td></tr><tr><td id=case-1786>
 
 [<img src=assets/nb3/1786.jpg width=276>\
 인물 사진 · GNM][g]\
 [@ErwanSoumhi](usecases/nb3-1786.md)
-</td></tr><tr><td id=case-1818>
+</td><td id=case-1818>
 
 [<img src=assets/nb3/1818.jpg width=276>\
 인물 사진 · 9 × 16][g]\
@@ -9839,12 +10194,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1819.jpg width=276>\
 표면 텍스처 · JSON][g]\
 [@timedoctor_nft](usecases/nb3-1819.md)
-</td><td id=case-1730>
+</td></tr><tr><td id=case-1730>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135c5bea7b.jpg width=276>\
+[<img src=assets/nb3/1730.jpg width=276>\
 같은 인물의 표정과 조명 변화][g]\
 [@nobtan_x25](usecases/nb3-1730.md)
-</td></tr><tr><td id=case-1731>
+</td><td id=case-1731>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ae36edb5e.jpg width=276>\
 여섯 번에 맞춘 양쪽 소매 장식][g]\
@@ -9854,12 +10209,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1700.jpg width=276>\
 카페 사진 한 장으로 시험한 부분 편집 일곱 번][g]\
 [@yuuu_lazylife](c/1700.md)
-</td><td id=case-1701>
+</td></tr><tr><td id=case-1701>
 
 [<img src=assets/nb3/1701.jpg width=276>\
 반실사 초상의 윤곽과 눈매 수정][g]\
 [@xpg0970](usecases/nb3-1701.md)
-</td></tr><tr><td id=case-1582>
+</td><td id=case-1582>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]\
 [컵 아래 나뭇결][g]\
@@ -9869,12 +10224,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]\
 [마스크로 끝 프레임 편집][g]\
 [@Fujimoto_hina](usecases/nb3-1597.md)
-</td><td id=case-1620>
+</td></tr><tr><td id=case-1620>
 
 [<img src=assets/nb3/1620.jpg width=276>\
 사진 두 장으로 프로필 만들기][g]\
 [@RoiAzari](usecases/nb3-1620.md)
-</td></tr><tr><td id=case-1635>
+</td><td id=case-1635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]\
 [사람과 개는 유지했지만 지시 누락][g]\
@@ -9884,12 +10239,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]\
 [옷을 바꾼 뒤 영상화][g]\
 [@husky\_\_create](usecases/nb3-1640.md)
-</td><td id=case-1643>
+</td></tr><tr><td id=case-1643>
 
 [<img src=assets/nb3/1643.jpg width=276>\
 구도를 유지한 얼굴 교체][g]\
 [@KsunnyWazowski](usecases/nb3-1643.md)
-</td></tr><tr><td id=case-1653>
+</td><td id=case-1653>
 
 [<img src=assets/nb3/1653.jpg width=276>\
 해변 선화를 사진으로][g]\
@@ -9899,12 +10254,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1484.jpg width=276>\
 주방 물체 지우기][g]\
 [@sattoga](usecases/nb3-1484.md)
-</td><td id=case-1485>
+</td></tr><tr><td id=case-1485>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]\
 [썸네일 글자 교체][g]\
 [@gucci0915](usecases/nb3-1485.md)
-</td></tr><tr><td id=case-1496>
+</td><td id=case-1496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]\
 [인물 뒤 배경 복원][g]\
@@ -9914,12 +10269,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]\
 [강아지 옷 갈아입히기][g]\
 [@husky\_\_create](usecases/nb3-1498.md)
-</td><td id=case-1502>
+</td></tr><tr><td id=case-1502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]\
 [남아 있는 오타][g]\
 [@jbedu_cg](usecases/nb3-1502.md)
-</td></tr><tr><td id=case-1536>
+</td><td id=case-1536>
 
 [<img src=assets/nb3/1536.jpg width=276>\
 블록 거리 변환][g]\
@@ -9929,12 +10284,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>\
 곤돌라 한 대만 노랗게][g]\
 [@haru_ai_numa](usecases/nb3-1537.md)
-</td><td id=case-1549>
+</td></tr><tr><td id=case-1549>
 
 [<img src=assets/nb3/1549.jpg width=276>\
 야간 차량 편집][g]\
 [@omnyphil](usecases/nb3-1549.md)
-</td></tr><tr><td id=case-1337>
+</td><td id=case-1337>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>\
 옛 사진 일괄 복원][g]\
@@ -9944,12 +10299,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]\
 [팟캐스트 표지 삭제 오류][g]\
 [@yigithanyaramis](usecases/nb3-1373.md)
-</td><td id=case-1374>
+</td></tr><tr><td id=case-1374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]\
 [빨간 컵을 파란색으로][g]\
 [@wntediluvian](usecases/nb3-1374.md)
-</td></tr><tr><td id=case-1375>
+</td><td id=case-1375>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]\
 [가죽 재킷 산호색 변경][g]\
@@ -9959,12 +10314,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]\
 [견본 주택 전단 색상 변경][g]\
 [@sattoga](usecases/nb3-1376.md)
-</td><td id=case-1407>
+</td></tr><tr><td id=case-1407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]\
 [수정 네 가지 묶기][g]\
 [@Rakutano_App_AI](usecases/nb3-1407.md)
-</td></tr><tr><td id=case-1249>
+</td><td id=case-1249>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]\
 [대화형 조명][g]\
@@ -9974,12 +10329,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]\
 [다중 영역 편집][g]\
 [@vectary](usecases/nb3-1252.md)
-</td><td id=case-1253>
+</td></tr><tr><td id=case-1253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]\
 [한 단어로 삭제][g]\
 [@Jackdicksonx](c/1253.md)
-</td></tr><tr><td id=case-1262>
+</td><td id=case-1262>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]\
 [신발과 로고 편집][g]\
@@ -9989,12 +10344,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>\
 캔 라벨 오타][g]\
 [@Hugh96Mh](usecases/nb3-1137.md)
-</td><td id=case-1138>
+</td></tr><tr><td id=case-1138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]\
 [컵 색상만 변경][g]\
 [@tailwind_8](usecases/nb3-1138.md)
-</td></tr><tr><td id=case-1139>
+</td><td id=case-1139>
 
 [<img src=assets/nb3/1139.jpg width=276>\
 고양이의 파란 반다나][g]\
@@ -10004,12 +10359,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]\
 [정물 교체][g]\
 [@YouArtStudio](usecases/nb3-1140.md)
-</td><td id=case-1176>
+</td></tr><tr><td id=case-1176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>\
 간판 글자와 색상][g]\
 [@Appsclavitud](usecases/nb3-1176.md)
-</td></tr><tr><td id=case-1183>
+</td><td id=case-1183>
 
 [<img src=assets/nb3/1183.jpg width=276>\
 주근깨 제거][g]\
@@ -10019,12 +10374,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1025.jpg width=276>\
 인물 연속 편집][g]\
 [@Ethan87859640](usecases/nb3-1025.md)
-</td><td id=case-1026>
+</td></tr><tr><td id=case-1026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]\
 [거울 반사 일치][g]\
 [@PixVerse_JP](usecases/nb3-1026.md)
-</td></tr><tr><td id=case-1027>
+</td><td id=case-1027>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]\
 [날짜만 수정][g]\
@@ -10034,12 +10389,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1028.jpg width=276>\
 카페 세 곳 수정][g]\
 [@ulprompts](usecases/nb3-1028.md)
-</td><td id=case-1029>
+</td></tr><tr><td id=case-1029>
 
 [<img src=assets/nb3/1029.jpg width=276>\
 게 캐릭터 수정][g]\
 [@DiogoNunes9528](usecases/nb3-1029.md)
-</td></tr><tr><td id=case-1030>
+</td><td id=case-1030>
 
 [<img src=assets/nb3/1030.jpg width=276>\
 배치 유지 번역][g]\
@@ -10049,12 +10404,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/1032.jpg width=276>\
 8K 인쇄 테스트][g]\
 [@0Narasan](usecases/nb3-1032.md)
-</td><td id=case-947>
+</td></tr><tr><td id=case-947>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/401f7b15db.jpg width=276>\
+[<img src=assets/nb3/947.jpg width=276>\
 정면으로 변경][g]\
 [@daikawan](c/947.md)
-</td></tr><tr><td id=case-948>
+</td><td id=case-948>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]\
 [선택 영역 글자 수정][g]\
@@ -10064,12 +10419,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=assets/nb3/949.jpg width=276>\
 자세만 수정][g]\
 [@yuuu_lazylife](c/949.md)
-</td><td id=case-950>
+</td></tr><tr><td id=case-950>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]\
 [등불 하나 끄기][g]\
 [@AI_bakuchi](c/950.md)
-</td></tr><tr><td id=case-84>
+</td><td id=case-84>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]\
 [Google Flow에서 요소 위치와 색상 변경][g]\
@@ -10079,12 +10434,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]\
 [Nano Banana 3로 브라우저 이미지 편집기 만들기][g]\
 [@ai_for_success](usecases/623.md)
-</td><td id=case-77>
+</td></tr><tr><td id=case-77>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]\
 [부분 편집에서 지정 영역 밖이 유지되는지 확인][g]\
 [@juliencdt](usecases/77.md)
-</td></tr><tr><td id=case-836>
+</td><td id=case-836>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]\
 [부분 편집 시연][g]\
@@ -10094,12 +10449,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]\
 [고양이 사진 편집 7종][g]\
 [@EugenioFierro3](usecases/nb3-803.md)
-</td><td id=case-656>
+</td></tr><tr><td id=case-656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]\
 [같은 물체 4개의 배치만 바꾸기][g]\
 [@nicdunz](usecases/656.md)
-</td></tr><tr><td id=case-578>
+</td><td id=case-578>
 
 [<img src=assets/nb3/578.jpg width=276>\
 일부가 가려진 Atari 카트리지 덮개 편집하기][g]\
@@ -10109,12 +10464,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]\
 [스펙트로그램 픽셀을 편집해 소리 바꾸기][g]\
 [@KobinFlow](usecases/504.md)
-</td><td id=case-350>
+</td></tr><tr><td id=case-350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]\
 [ChatGPT 생성 이미지를 Nano Banana로 편집][g]\
 [@tas_buppan](usecases/350.md)
-</td></tr><tr><td id=case-329>
+</td><td id=case-329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]\
 [모바일에서 스타일 변경·영역 선택·지우기 테스트][g]\
@@ -10124,12 +10479,12 @@ API에서 레이어 분리와 편집 가능 SVG 검증][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>\
 Gemini에서 부분 편집 세 가지 실험][g]\
 [@Nianhog](usecases/325.md)
-</td><td id=case-232>
+</td></tr><tr><td id=case-232>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]\
 [Google Flow에서 Nano Banana 3 편집 테스트][g]\
 [@amjustadam](usecases/232.md)
-</td></tr><tr><td id=case-208>
+</td><td id=case-208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]\
 [두 물체 부분 편집의 픽셀 차이 검증][g]\
@@ -10139,12 +10494,12 @@ Gemini에서 부분 편집 세 가지 실험][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [ComfyUI에서 Nano Banana 3 작업 흐름 열기][g]\
 [@ComfyUI](usecases/114.md)
-</td><td id=case-83>
+</td></tr><tr><td id=case-83>
 
 [<img src=assets/nb3/83.jpg width=276>\
 에이전트와 함께 이미지 생성을 반복][g]\
 [@thtbee\_](usecases/83.md)
-</td></tr><tr><td id=case-79>
+</td><td id=case-79>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]\
 [Intelligence 작업 흐름에서 Nano Banana 3 사용][g]\
@@ -10154,12 +10509,12 @@ Gemini에서 부분 편집 세 가지 실험][g]\
 [<img src=assets/nb3/78.jpg width=276>\
 이미지 편집 후 원본 디테일 보존 검사][g]\
 [@egeberkina](usecases/78.md)
-</td><td id=case-66>
+</td></tr><tr><td id=case-66>
 
 [<img src=assets/nb3/66.jpg width=276>\
 사진의 세부 요소와 배경 교체][g]\
 [@guilippert_v4](usecases/66.md)
-</td></tr><tr><td id=case-65>
+</td><td id=case-65>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]\
 [연속 편집 20회 후 이미지 변화 추적][g]\
@@ -10169,12 +10524,12 @@ Gemini에서 부분 편집 세 가지 실험][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]\
 [연속 편집 50회 결과를 Nano Banana 2.1과 비교][g]\
 [@alecwilcock](usecases/63.md)
-</td><td id=case-11>
+</td></tr><tr><td id=case-11>
 
 [<img src=assets/nb3/11.jpg width=276>\
 색이 다른 바나나 세 개 중 하나에 손글씨 넣기][g]\
 [@fofrAI](c/11.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -10182,207 +10537,322 @@ Gemini에서 부분 편집 세 가지 실험][g]\
 ### 🧪 비교 및 한계
 
 <table><tbody valign=top>
-<tr><td id=case-2280 width=33%>
+<tr><td id=case-2352 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8abd7243ba.jpg width=276>\
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d19f19bd.jpg width=276>\
+인물 사진 · 01][g]\
+[@punkhuri1](usecases/nb3-2352.md)
+</td><td id=case-2353 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fbeb75007.jpg width=276>\
+인물 사진 · 02][g]\
+[@punkhuri1](usecases/nb3-2353.md)
+</td><td id=case-2354 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d08687d5.jpg width=276>\
+인물 사진 · 03][g]\
+[@jiraiyaai](usecases/nb3-2354.md)
+</td></tr><tr><td id=case-2366>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4cee62c12.jpg width=276>\
+만화 컷 · 04][g]\
+[@toyopi_unravel](usecases/nb3-2366.md)
+</td><td id=case-2370>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eab10d45b8.jpg width=276>\
+인물 사진 · 04][g]\
+[@punkhuri1](usecases/nb3-2370.md)
+</td><td id=case-2375>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff29fbe2.jpg width=276>\
+이미지 비교 · 04][g]\
+[@aiartalley](usecases/nb3-2375.md)
+</td></tr><tr><td id=case-2384>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc2279cec4.jpg width=276>\
+캐릭터 설정화 · Kairo Vale][g]\
+[@FramezeroAI](usecases/nb3-2384.md)
+</td><td id=case-2386>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0b59f688.gif width=276>][g]\
+[인테리어 변경 · 05][g]\
+[@KazeAI_official](usecases/nb3-2386.md)
+</td><td id=case-2387>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/519a8dad2a.jpg width=276>\
+이미지 비교 · Abbey Road][g]\
+[@asheem01](usecases/nb3-2387.md)
+</td></tr><tr><td id=case-2388>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b7d8c980c.jpg width=276>\
+인물 사진 · 05][g]\
+[@punkhuri1](usecases/nb3-2388.md)
+</td><td id=case-2389>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85966cd767.jpg width=276>\
+인물 사진 · 06][g]\
+[@punkhuri1](usecases/nb3-2389.md)
+</td><td id=case-2390>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6df65e0e.jpg width=276>\
+인물 사진 · 07][g]\
+[@punkhuri1](usecases/nb3-2390.md)
+</td></tr><tr><td id=case-2391>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e852413be9.jpg width=276>\
+인물 사진 · 08][g]\
+[@punkhuri1](usecases/nb3-2391.md)
+</td><td id=case-2392>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7873ce8f0c.jpg width=276>\
+인물 사진 · 09][g]\
+[@punkhuri1](usecases/nb3-2392.md)
+</td><td id=case-2393>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d071cba13.jpg width=276>\
+인물 사진 · 10][g]\
+[@punkhuri1](usecases/nb3-2393.md)
+</td></tr><tr><td id=case-2394>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97ff5b5fe9.jpg width=276>\
+인물 사진 · 11][g]\
+[@punkhuri1](usecases/nb3-2394.md)
+</td><td id=case-2401>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c0770979.jpg width=276>\
+이미지 비교 · 03][g]\
+[@dthomasprice](usecases/nb3-2401.md)
+</td><td id=case-2410>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5e3dfaf20.jpg width=276>\
+시선 방향][g]\
+[@Watari_toppa](usecases/nb3-2410.md)
+</td></tr><tr><td id=case-2413>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b76ef5be98.jpg width=276>\
+패션 화보 · 01][g]\
+[@dreamydigiarts](usecases/nb3-2413.md)
+</td><td id=case-2415>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5e026cc2.jpg width=276>\
+거리 사진 · 01][g]\
+[@CandyTravelight](usecases/nb3-2415.md)
+</td><td id=case-2423>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f40f12fa56.jpg width=276>\
+인물 사진 · 14][g]\
+[@punkhuri1](usecases/nb3-2423.md)
+</td></tr><tr><td id=case-2425>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd8f33e3ce.jpg width=276>\
+인물 사진 · 15][g]\
+[@punkhuri1](usecases/nb3-2425.md)
+</td><td id=case-2428>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc131fabf9.jpg width=276>\
+포스터 디자인 · 02][g]\
+[@ksa8Turky](usecases/nb3-2428.md)
+</td><td id=case-2280>
+
+[<img src=assets/nb3/2280.jpg width=276>\
 거리 사진][g]\
 [@0xProspector](usecases/nb3-2280.md)
-</td><td id=case-2311 width=33%>
+</td></tr><tr><td id=case-2311>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075d948386.jpg width=276>\
+[<img src=assets/nb3/2311.jpg width=276>\
 SNS 표지][g]\
 [@Gonnector](usecases/nb3-2311.md)
-</td><td id=case-2313 width=33%>
+</td><td id=case-2313>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecbfce0f0a.jpg width=276>\
+[<img src=assets/nb3/2313.jpg width=276>\
 이미지 비교][g]\
 [@signedbywill](usecases/nb3-2313.md)
-</td></tr><tr><td id=case-2317>
+</td><td id=case-2317>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/578227c01e.jpg width=276>\
+[<img src=assets/nb3/2317.jpg width=276>\
 이미지 비교][g]\
 [@DataSuperNerd](usecases/nb3-2317.md)
-</td><td id=case-2319>
+</td></tr><tr><td id=case-2319>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/811409f7b5.jpg width=276>\
+[<img src=assets/nb3/2319.jpg width=276>\
 침실 조명 · 1][g]\
 [@punkhuri1](usecases/nb3-2319.md)
 </td><td id=case-2320>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c18b5807de.jpg width=276>\
+[<img src=assets/nb3/2320.jpg width=276>\
 침실 조명 · 2][g]\
 [@punkhuri1](usecases/nb3-2320.md)
-</td></tr><tr><td id=case-2321>
+</td><td id=case-2321>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c8a1f0dd8.jpg width=276>\
+[<img src=assets/nb3/2321.jpg width=276>\
 침실 조명 · 3][g]\
 [@punkhuri1](usecases/nb3-2321.md)
-</td><td id=case-2322>
+</td></tr><tr><td id=case-2322>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d47e7da672.jpg width=276>\
+[<img src=assets/nb3/2322.jpg width=276>\
 발코니 인물 사진][g]\
 [@punkhuri1](usecases/nb3-2322.md)
 </td><td id=case-2323>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27a6aea656.jpg width=276>\
+[<img src=assets/nb3/2323.jpg width=276>\
 크리스마스 인물 사진 · 1][g]\
 [@punkhuri1](usecases/nb3-2323.md)
-</td></tr><tr><td id=case-2324>
+</td><td id=case-2324>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8098d77e9.jpg width=276>\
+[<img src=assets/nb3/2324.jpg width=276>\
 크리스마스 인물 사진 · 2][g]\
 [@punkhuri1](usecases/nb3-2324.md)
-</td><td id=case-2325>
+</td></tr><tr><td id=case-2325>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7768eb05b.jpg width=276>\
+[<img src=assets/nb3/2325.jpg width=276>\
 바다 인물 사진][g]\
 [@punkhuri1](usecases/nb3-2325.md)
 </td><td id=case-2326>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ff600b33.jpg width=276>\
+[<img src=assets/nb3/2326.jpg width=276>\
 물속 원단][g]\
 [@punkhuri1](usecases/nb3-2326.md)
-</td></tr><tr><td id=case-2327>
+</td><td id=case-2327>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b7256771b.jpg width=276>\
+[<img src=assets/nb3/2327.jpg width=276>\
 선물 포장][g]\
 [@punkhuri1](usecases/nb3-2327.md)
-</td><td id=case-2328>
+</td></tr><tr><td id=case-2328>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/68e48fada0.jpg width=276>\
+[<img src=assets/nb3/2328.jpg width=276>\
 아침 햇살][g]\
 [@jiraiyaai](usecases/nb3-2328.md)
 </td><td id=case-2147>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/477942bf72.jpg width=276>\
+[<img src=assets/nb3/2147.jpg width=276>\
 이미지 비교 · Sunburst][g]\
 [@weichenyangg](usecases/nb3-2147.md)
-</td></tr><tr><td id=case-2157>
+</td><td id=case-2157>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ac7fa00b5.jpg width=276>\
+[<img src=assets/nb3/2157.jpg width=276>\
 이미지 비교 · 🕯][g]\
 [@ElevenCreative](usecases/nb3-2157.md)
-</td><td id=case-2158>
+</td></tr><tr><td id=case-2158>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b504b6d36d.jpg width=276>\
+[<img src=assets/nb3/2158.jpg width=276>\
 해변 스냅 · Grok][g]\
 [@jiraiyaai](usecases/nb3-2158.md)
 </td><td id=case-2159>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c24f96b48c.jpg width=276>\
+[<img src=assets/nb3/2159.jpg width=276>\
 패션 화보 · 🐈‍⬛][g]\
 [@punkhuri1](usecases/nb3-2159.md)
-</td></tr><tr><td id=case-2160>
+</td><td id=case-2160>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d611c22c2.jpg width=276>\
+[<img src=assets/nb3/2160.jpg width=276>\
 직물 질감 · 🎄][g]\
 [@punkhuri1](usecases/nb3-2160.md)
-</td><td id=case-2164>
+</td></tr><tr><td id=case-2164>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b6d6d1b51.jpg width=276>\
+[<img src=assets/nb3/2164.jpg width=276>\
 인물 사진 · GPT][g]\
 [@0xHeishu](usecases/nb3-2164.md)
 </td><td id=case-2175>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0629a127cd.jpg width=276>\
+[<img src=assets/nb3/2175.jpg width=276>\
 인물 사진 · 2.1][g]\
 [@claire44](usecases/nb3-2175.md)
-</td></tr><tr><td id=case-2179>
+</td><td id=case-2179>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4219250ff8.jpg width=276>\
+[<img src=assets/nb3/2179.jpg width=276>\
 편집 마스크 · 5×6][g]\
 [@AlloyPress](usecases/nb3-2179.md)
-</td><td id=case-2180>
+</td></tr><tr><td id=case-2180>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ace4b747d8.jpg width=276>\
 흑백 인물 사진 · 1→5][g]\
 [@AnonymaticaSRL](usecases/nb3-2180.md)
 </td><td id=case-2187>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8856af2ba.jpg width=276>\
+[<img src=assets/nb3/2187.jpg width=276>\
 이미지 비교 · 🎄][g]\
 [@punkhuri1](usecases/nb3-2187.md)
-</td></tr><tr><td id=case-2188>
+</td><td id=case-2188>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8d31a4842.jpg width=276>\
+[<img src=assets/nb3/2188.jpg width=276>\
 패션 화보 · 🏊][g]\
 [@punkhuri1](usecases/nb3-2188.md)
-</td><td id=case-2189>
+</td></tr><tr><td id=case-2189>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58c3fb7cd0.jpg width=276>\
+[<img src=assets/nb3/2189.jpg width=276>\
 패션 화보 · 🪻][g]\
 [@punkhuri1](usecases/nb3-2189.md)
 </td><td id=case-2190>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d10eaf1fb7.jpg width=276>\
+[<img src=assets/nb3/2190.jpg width=276>\
 인물 사진 · 🎁][g]\
 [@punkhuri1](usecases/nb3-2190.md)
-</td></tr><tr><td id=case-2191>
+</td><td id=case-2191>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1648cb46b9.jpg width=276>\
+[<img src=assets/nb3/2191.jpg width=276>\
 이미지 비교 · 🏇][g]\
 [@punkhuri1](usecases/nb3-2191.md)
-</td><td id=case-2192>
+</td></tr><tr><td id=case-2192>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5be7370e5c.jpg width=276>\
+[<img src=assets/nb3/2192.jpg width=276>\
 해변 스냅 · 🌊][g]\
 [@punkhuri1](usecases/nb3-2192.md)
 </td><td id=case-2193>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bc85c6aa9.jpg width=276>\
+[<img src=assets/nb3/2193.jpg width=276>\
 해변 스냅 · 🕶][g]\
 [@punkhuri1](usecases/nb3-2193.md)
-</td></tr><tr><td id=case-2217>
+</td><td id=case-2217>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c899578a66.jpg width=276>\
+[<img src=assets/nb3/2217.jpg width=276>\
 인테리어 변경 · 16][g]\
 [@Everypixelcom](usecases/nb3-2217.md)
-</td><td id=case-2219>
+</td></tr><tr><td id=case-2219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4096b7cc44.jpg width=276>\
 해변 스냅 · Muse][g]\
 [@heyitskevinai](usecases/nb3-2219.md)
 </td><td id=case-2222>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94cedead49.jpg width=276>\
+[<img src=assets/nb3/2222.jpg width=276>\
 인물 사진 · 🎄][g]\
 [@punkhuri1](usecases/nb3-2222.md)
-</td></tr><tr><td id=case-2223>
+</td><td id=case-2223>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf59e1d3e7.jpg width=276>\
+[<img src=assets/nb3/2223.jpg width=276>\
 이미지 비교 · Nicki][g]\
 [@ccstars\_](usecases/nb3-2223.md)
-</td><td id=case-2225>
+</td></tr><tr><td id=case-2225>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3add58533.jpg width=276>\
+[<img src=assets/nb3/2225.jpg width=276>\
 만화 컷 · 6][g]\
 [@anie_creative](usecases/nb3-2225.md)
 </td><td id=case-2226>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e43dff5ce.jpg width=276>\
+[<img src=assets/nb3/2226.jpg width=276>\
 야간 인물 사진 · 🎅][g]\
 [@punkhuri1](usecases/nb3-2226.md)
-</td></tr><tr><td id=case-2231>
+</td><td id=case-2231>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07f75d890b.jpg width=276>\
+[<img src=assets/nb3/2231.jpg width=276>\
 이미지 비교 · 24·16·8][g]\
 [@koltregaskes](usecases/nb3-2231.md)
-</td><td id=case-2242>
+</td></tr><tr><td id=case-2242>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab2a2a489a.jpg width=276>\
+[<img src=assets/nb3/2242.jpg width=276>\
 레이어 분리 · 6 vs 14][g]\
 [@suimondou](usecases/nb3-2242.md)
 </td><td id=case-2246>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/966748e854.jpg width=276>\
+[<img src=assets/nb3/2246.jpg width=276>\
 일러스트 · 🌕][g]\
 [@DeepBlueX0](usecases/nb3-2246.md)
-</td></tr><tr><td id=case-2247>
+</td><td id=case-2247>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2960f7f3.jpg width=276>\
+[<img src=assets/nb3/2247.jpg width=276>\
 역사 속 네 장면 · 2×2][g]\
 [@Gdgtify](usecases/nb3-2247.md)
-</td><td id=case-2255>
+</td></tr><tr><td id=case-2255>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif width=276>][g]\
 [레이어 분리 · 🚲][g]\
@@ -10392,149 +10862,149 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2df270dd92.jpg width=276>\
 이미지 비교 · 🏖][g]\
 [@Officially_Dev\_](usecases/nb3-2257.md)
-</td></tr><tr><td id=case-2263>
+</td><td id=case-2263>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62f7a42ca6.jpg width=276>\
+[<img src=assets/nb3/2263.jpg width=276>\
 일러스트 · Muse · Grok][g]\
 [@quadra_Sora](usecases/nb3-2263.md)
-</td><td id=case-2267>
+</td></tr><tr><td id=case-2267>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2306e4530.jpg width=276>\
+[<img src=assets/nb3/2267.jpg width=276>\
 스튜디오 인물 사진 · 4×][g]\
 [@luxaios](usecases/nb3-2267.md)
 </td><td id=case-2101>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb73cf7657.jpg width=276>\
+[<img src=assets/nb3/2101.jpg width=276>\
 패션 화보 · Gold][g]\
 [@punkhuri1](c/2101.md)
-</td></tr><tr><td id=case-2102>
+</td><td id=case-2102>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/887039240c.jpg width=276>\
+[<img src=assets/nb3/2102.jpg width=276>\
 패션 화보 · Ivy][g]\
 [@punkhuri1](c/2102.md)
-</td><td id=case-2103>
+</td></tr><tr><td id=case-2103>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b02cffdd1.jpg width=276>\
+[<img src=assets/nb3/2103.jpg width=276>\
 패션 화보 · Ivory][g]\
 [@punkhuri1](c/2103.md)
 </td><td id=case-2104>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9dea571a6.jpg width=276>\
+[<img src=assets/nb3/2104.jpg width=276>\
 패션 화보 · Sunset][g]\
 [@punkhuri1](c/2104.md)
-</td></tr><tr><td id=case-2105>
+</td><td id=case-2105>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e54972f07.jpg width=276>\
+[<img src=assets/nb3/2105.jpg width=276>\
 패션 화보 · Amber][g]\
 [@punkhuri1](c/2105.md)
-</td><td id=case-2106>
+</td></tr><tr><td id=case-2106>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e043ed1e2.jpg width=276>\
+[<img src=assets/nb3/2106.jpg width=276>\
 이미지 비교 · CCTV][g]\
 [@nxrskyz](usecases/nb3-2106.md)
 </td><td id=case-2107>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89e0dc4fd6.jpg width=276>\
+[<img src=assets/nb3/2107.jpg width=276>\
 이미지 비교 · 📚][g]\
 [@rocksun](usecases/nb3-2107.md)
-</td></tr><tr><td id=case-2108>
+</td><td id=case-2108>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81654806ff.jpg width=276>\
+[<img src=assets/nb3/2108.jpg width=276>\
 모발 볼륨 · 4×][g]\
 [@NgelCreates](usecases/nb3-2108.md)
-</td><td id=case-2109>
+</td></tr><tr><td id=case-2109>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f79c9870a0.jpg width=276>\
+[<img src=assets/nb3/2109.jpg width=276>\
 야간 인물 사진 · DJ][g]\
 [@Gdgtify](c/2109.md)
 </td><td id=case-2110>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/335e4a05d1.jpg width=276>\
+[<img src=assets/nb3/2110.jpg width=276>\
 이미지 비교 · 9:16][g]\
 [@DeepBlueX0](c/2110.md)
-</td></tr><tr><td id=case-1935>
+</td><td id=case-1935>
 
 [<img src=assets/nb3/1935.jpg width=276>\
 이미지 비교 · 3D][g]\
 [@Hikari-A](usecases/nb3-1935.md)
-</td><td id=case-1966>
+</td></tr><tr><td id=case-1966>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45ac686e7c.jpg width=276>\
+[<img src=assets/nb3/1966.jpg width=276>\
 제품 사진 · 5 × 2][g]\
 [@rickorphen](c/1966.md)
 </td><td id=case-1971>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56d6520fd3.jpg width=276>\
+[<img src=assets/nb3/1971.jpg width=276>\
 캐릭터 설정화 · 4][g]\
 [@DeepBlueX0](c/1971.md)
-</td></tr><tr><td id=case-1973>
+</td><td id=case-1973>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfc0dd03f7.jpg width=276>\
+[<img src=assets/nb3/1973.jpg width=276>\
 이미지 비교 · 4 + 3][g]\
 [@DeepBlueX0](c/1973.md)
-</td><td id=case-1976>
+</td></tr><tr><td id=case-1976>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20603b7d5f.jpg width=276>\
+[<img src=assets/nb3/1976.jpg width=276>\
 인물 사진 · Flare][g]\
 [@MrDasCreates](c/1976.md)
 </td><td id=case-1980>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bfa73dd16.jpg width=276>\
+[<img src=assets/nb3/1980.jpg width=276>\
 이미지 비교 · Muse 2.0][g]\
 [@Gdgtify](c/1980.md)
-</td></tr><tr><td id=case-1984>
+</td><td id=case-1984>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e67ae4d75.jpg width=276>\
+[<img src=assets/nb3/1984.jpg width=276>\
 이미지 비교 · GPT Image 2.6][g]\
 [@cyril5am](usecases/nb3-1984.md)
-</td><td id=case-1985>
+</td></tr><tr><td id=case-1985>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/743192fb1f.jpg width=276>\
+[<img src=assets/nb3/1985.jpg width=276>\
 이미지 비교 · Nano Banana 2][g]\
 [@alannnfx](usecases/nb3-1985.md)
 </td><td id=case-1992>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87ccf54689.jpg width=276>\
+[<img src=assets/nb3/1992.jpg width=276>\
 앱 아이콘 · WeChat][g]\
 [@panguan4](usecases/nb3-1992.md)
-</td></tr><tr><td id=case-1998>
+</td><td id=case-1998>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3126d515a4.jpg width=276>\
+[<img src=assets/nb3/1998.jpg width=276>\
 직물 질감 · Qwen][g]\
 [@rocksun](usecases/nb3-1998.md)
-</td><td id=case-1999>
+</td></tr><tr><td id=case-1999>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fedae72cad.jpg width=276>\
 거리 사진 · Montmartre][g]\
 [@rocksun](usecases/nb3-1999.md)
 </td><td id=case-2000>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea5eaf045a.jpg width=276>\
+[<img src=assets/nb3/2000.jpg width=276>\
 제품 사진][g]\
 [@rocksun](usecases/nb3-2000.md)
-</td></tr><tr><td id=case-2001>
+</td><td id=case-2001>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a76d6879b.jpg width=276>\
+[<img src=assets/nb3/2001.jpg width=276>\
 직물 질감 · Krea 2][g]\
 [@rocksun](usecases/nb3-2001.md)
-</td><td id=case-2002>
+</td></tr><tr><td id=case-2002>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3f2a28a0e.jpg width=276>\
+[<img src=assets/nb3/2002.jpg width=276>\
 이미지 비교 · FLUX.2][g]\
 [@rocksun](usecases/nb3-2002.md)
 </td><td id=case-2003>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0821d7f2a4.jpg width=276>\
+[<img src=assets/nb3/2003.jpg width=276>\
 인물 사진 · Qwen][g]\
 [@rocksun](usecases/nb3-2003.md)
-</td></tr><tr><td id=case-2004>
+</td><td id=case-2004>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/376b77a68d.jpg width=276>\
+[<img src=assets/nb3/2004.jpg width=276>\
 이미지 비교 · GPT][g]\
 [@Fuckin_G_2GB](usecases/nb3-2004.md)
-</td><td id=case-1779>
+</td></tr><tr><td id=case-1779>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10158f78e1.jpg width=276>\
+[<img src=assets/nb3/1779.jpg width=276>\
 노멀 맵][g]\
 [@vgabeur](usecases/nb3-1779.md)
 </td><td id=case-1789>
@@ -10542,12 +11012,12 @@ SNS 표지][g]\
 [<img src=assets/nb3/1789.jpg width=276>\
 스테인드글라스][g]\
 [@endangered_ai](usecases/nb3-1789.md)
-</td></tr><tr><td id=case-1790>
+</td><td id=case-1790>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5da5b42924.jpg width=276>\
 이미지 비교 · 3 → 23][g]\
 [@learnwire](usecases/nb3-1790.md)
-</td><td id=case-1791>
+</td></tr><tr><td id=case-1791>
 
 [<img src=assets/nb3/1791.jpg width=276>\
 이미지 비교 · 10][g]\
@@ -10557,14 +11027,14 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/828df62666.jpg width=276>\
 캐릭터 설정화 · ChatGPT][g]\
 [@jhilemo](usecases/nb3-1792.md)
-</td></tr><tr><td id=case-1793>
+</td><td id=case-1793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ddf9378c58.jpg width=276>\
 이미지 비교 · Grok Imagine][g]\
 [@rhedak1](usecases/nb3-1793.md)
-</td><td id=case-1794>
+</td></tr><tr><td id=case-1794>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0d5d4ec6d5.jpg width=276>\
+[<img src=assets/nb3/1794.jpg width=276>\
 이미지 비교 · Galata][g]\
 [@gozdekcr](c/1794.md)
 </td><td id=case-1795>
@@ -10572,12 +11042,12 @@ SNS 표지][g]\
 [<img src=assets/nb3/1795.jpg width=276>\
 제품 사진][g]\
 [@FluxoKit](usecases/nb3-1795.md)
-</td></tr><tr><td id=case-1838>
+</td><td id=case-1838>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc2c4088ef.jpg width=276>\
+[<img src=assets/nb3/1838.jpg width=276>\
 이미지 비교 · 2.1 × 3][g]\
 [@nansolooo](usecases/nb3-1838.md)
-</td><td id=case-1839>
+</td></tr><tr><td id=case-1839>
 
 [<img src=assets/nb3/1839.jpg width=276>\
 이미지 비교 · GPT 2.6][g]\
@@ -10587,29 +11057,29 @@ SNS 표지][g]\
 [<img src=assets/nb3/1840.jpg width=276>\
 인물 사진 · Grok × GPT][g]\
 [@SophieNavarrett](c/1840.md)
-</td></tr><tr><td id=case-1841>
+</td><td id=case-1841>
 
 [<img src=assets/nb3/1841.jpg width=276>\
 가득 찬 잔][g]\
 [@swiat_ai](c/1841.md)
-</td><td id=case-1842>
+</td></tr><tr><td id=case-1842>
 
 [<img src=assets/nb3/1842.jpg width=276>\
 거리 사진 · 1990s][g]\
 [@swiat_ai](c/1842.md)
 </td><td id=case-1843>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c47beb1bb.jpg width=276>\
+[<img src=assets/nb3/1843.jpg width=276>\
 네 컷 구성 · GPT 2.6][g]\
 [@Gdgtify](c/1843.md)
-</td></tr><tr><td id=case-1866>
+</td><td id=case-1866>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69b2a9391b.jpg width=276>\
+[<img src=assets/nb3/1866.jpg width=276>\
 이미지 비교 · UI][g]\
 [@cristinmilites](usecases/nb3-1866.md)
-</td><td id=case-1867>
+</td></tr><tr><td id=case-1867>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8b322bcde.jpg width=276>\
+[<img src=assets/nb3/1867.jpg width=276>\
 캐릭터 설정화 · Mayjen Fuad][g]\
 [@nxrskyz](usecases/nb3-1867.md)
 </td><td id=case-1868>
@@ -10617,14 +11087,14 @@ SNS 표지][g]\
 [<img src=assets/nb3/1868.jpg width=276>\
 이미지 비교 · Seblak][g]\
 [@nxrskyz](usecases/nb3-1868.md)
-</td></tr><tr><td id=case-1881>
+</td><td id=case-1881>
 
 [<img src=assets/nb3/1881.jpg width=276>\
 이미지 비교 · Sunburst][g]\
 [@Alaryn_Heart](c/1881.md)
-</td><td id=case-1743>
+</td></tr><tr><td id=case-1743>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3fdbf29e7.jpg width=276>\
+[<img src=assets/nb3/1743.jpg width=276>\
 두 모델의 옛 특허 도면][g]\
 [@Gen_Evg](usecases/nb3-1743.md)
 </td><td id=case-1744>
@@ -10632,12 +11102,12 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b73caceb4f.jpg width=276>\
 세 모델이 그린 법정 장면][g]\
 [@Gen_Evg](usecases/nb3-1744.md)
-</td></tr><tr><td id=case-1698>
+</td><td id=case-1698>
 
 [<img src=assets/nb3/1698.jpg width=276>\
 다중 참조 시트를 해석하는 네 모델][g]\
 [@zi_xun38721](c/1698.md)
-</td><td id=case-1699>
+</td></tr><tr><td id=case-1699>
 
 [<img src=assets/nb3/1699.jpg width=276>\
 숏폼 다섯 장의 자세 유지 비교][g]\
@@ -10647,12 +11117,12 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]\
 [네온 반사 3배 확대][g]\
 [@biznissmon](usecases/nb3-1589.md)
-</td></tr><tr><td id=case-1593>
+</td><td id=case-1593>
 
 [<img src=assets/nb3/1593.jpg width=276>\
 플래시 속 나는 고양이][g]\
 [@Hyunsuk](usecases/nb3-1593.md)
-</td><td id=case-1606>
+</td></tr><tr><td id=case-1606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]\
 [같은 첫 장면으로 Flow와 Muse][g]\
@@ -10662,12 +11132,12 @@ SNS 표지][g]\
 [<img src=assets/nb3/1609.jpg width=276>\
 세 가지 애니 화풍][g]\
 [@iwashima202508](usecases/nb3-1609.md)
-</td></tr><tr><td id=case-1615>
+</td><td id=case-1615>
 
 [<img src=assets/nb3/1615.jpg width=276>\
 골반 기울기 비교][g]\
 [@mentuur_x](c/1615.md)
-</td><td id=case-1617>
+</td></tr><tr><td id=case-1617>
 
 [<img src=assets/nb3/1617.jpg width=276>\
 발가락 묘사 비교][g]\
@@ -10677,12 +11147,12 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>\
 두 세대의 크레토스][g]\
 [@KentVigilante](usecases/nb3-1622.md)
-</td></tr><tr><td id=case-1625>
+</td><td id=case-1625>
 
 [<img src=assets/nb3/1625.jpg width=276>\
 헬스장 조명 비교][g]\
 [@CandyTravelight](usecases/nb3-1625.md)
-</td><td id=case-1628>
+</td></tr><tr><td id=case-1628>
 
 [<img src=assets/nb3/1628.jpg width=276>\
 스카이라인 그릴 개조][g]\
@@ -10692,12 +11162,12 @@ SNS 표지][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>\
 시바견 수행자와 고양이 무녀][g]\
 [@okagedog7](usecases/nb3-1629.md)
-</td></tr><tr><td id=case-1636>
+</td><td id=case-1636>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a374400c06.jpg width=276>\
+[<img src=assets/nb3/1636.jpg width=276>\
 비즈 도안][g]\
 [@Waver22Happy](usecases/nb3-1636.md)
-</td><td id=case-1637>
+</td></tr><tr><td id=case-1637>
 
 [<img src=assets/nb3/1637.jpg width=276>\
 반지의 반사광][g]\
@@ -10707,12 +11177,12 @@ SNS 표지][g]\
 [<img src=assets/nb3/1639.jpg width=276>\
 정면 정장 자세][g]\
 [@asheem01](c/1639.md)
-</td></tr><tr><td id=case-1646>
+</td><td id=case-1646>
 
 [<img src=assets/nb3/1646.jpg width=276>\
 스마트폰 인물 사진 네 장][g]\
 [@Live_life_style](c/1646.md)
-</td><td id=case-1658>
+</td></tr><tr><td id=case-1658>
 
 [<img src=assets/nb3/1658.jpg width=276>\
 궁전 무희][g]\
@@ -10722,12 +11192,12 @@ SNS 표지][g]\
 [<img src=assets/nb3/1659.jpg width=276>\
 눈 내린 성탄 거리][g]\
 [@punkhuri1](c/1659.md)
-</td></tr><tr><td id=case-1660>
+</td><td id=case-1660>
 
 [<img src=assets/nb3/1660.jpg width=276>\
 짙은 그림자 속 초상][g]\
 [@punkhuri1](c/1660.md)
-</td><td id=case-1661>
+</td></tr><tr><td id=case-1661>
 
 [<img src=assets/nb3/1661.jpg width=276>\
 푸른 저녁 옥상][g]\
@@ -10737,27 +11207,27 @@ SNS 표지][g]\
 [<img src=assets/nb3/1662.jpg width=276>\
 햇살 아래 아이보리 침구][g]\
 [@punkhuri1](c/1662.md)
-</td></tr><tr><td id=case-1663>
+</td><td id=case-1663>
 
 [<img src=assets/nb3/1663.jpg width=276>\
 촛불과 성탄 트리][g]\
 [@punkhuri1](c/1663.md)
-</td><td id=case-1664>
+</td></tr><tr><td id=case-1664>
 
 [<img src=assets/nb3/1664.jpg width=276>\
 빌라 돌벽][g]\
 [@punkhuri1](c/1664.md)
 </td><td id=case-1430>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff4cdb08.jpg width=276>\
+[<img src=assets/nb3/1430.jpg width=276>\
 Zou 리깅 4종][g]\
 [@OwlEnglishLab](usecases/nb3-1430.md)
-</td></tr><tr><td id=case-1448>
+</td><td id=case-1448>
 
 [<img src=assets/nb3/1448.jpg width=276>\
 2.1과 비교한 39개 항목][g]\
 [@tong0619453646-dev](usecases/nb3-1448.md)
-</td><td id=case-1469>
+</td></tr><tr><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]\
 [회전으로 본 뒷면][g]\
@@ -10767,12 +11237,12 @@ Zou 리깅 4종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>\
 날짜와 좌표만][g]\
 [@AurelienSacaze](c/1479.md)
-</td></tr><tr><td id=case-1480>
+</td><td id=case-1480>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4ba5f52248.jpg width=276>\
+[<img src=assets/nb3/1480.jpg width=276>\
 만화 표지 투표][g]\
 [@brotherdannyboy](usecases/nb3-1480.md)
-</td><td id=case-1482>
+</td></tr><tr><td id=case-1482>
 
 [<img src=assets/nb3/1482.jpg width=276>\
 한쪽에 비친 노을][g]\
@@ -10782,12 +11252,12 @@ Zou 리깅 4종][g]\
 [<img src=assets/nb3/1483.jpg width=276>\
 Muse 이미지 비교][g]\
 [@ImageGardener](usecases/nb3-1483.md)
-</td></tr><tr><td id=case-1487>
+</td><td id=case-1487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]\
 [타임리 동일 지시 비교][g]\
 [@reallygood83](usecases/nb3-1487.md)
-</td><td id=case-1494>
+</td></tr><tr><td id=case-1494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]\
 [두 가지 해파리 표현][g]\
@@ -10797,12 +11267,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]\
 [용기 작은 글씨][g]\
 [@jbedu_cg](usecases/nb3-1500.md)
-</td></tr><tr><td id=case-1503>
+</td><td id=case-1503>
 
 [<img src=assets/nb3/1503.jpg width=276>\
 식당 인물 비교][g]\
 [@Live_life_style](c/1503.md)
-</td><td id=case-1506>
+</td></tr><tr><td id=case-1506>
 
 [<img src=assets/nb3/1506.jpg width=276>\
 동일 JSON 셀카 비교][g]\
@@ -10812,12 +11282,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1508.jpg width=276>\
 아침 노점의 고양이][g]\
 [@zzyran123](usecases/nb3-1508.md)
-</td></tr><tr><td id=case-1513>
+</td><td id=case-1513>
 
 [<img src=assets/nb3/1513.jpg width=276>\
 흐린 렌즈 비교][g]\
 [@asheem01](c/1513.md)
-</td><td id=case-1518>
+</td></tr><tr><td id=case-1518>
 
 [<img src=assets/nb3/1518.jpg width=276>\
 낡은 방의 발레][g]\
@@ -10827,14 +11297,14 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1529.jpg width=276>\
 거리 셀카 비교][g]\
 [@Live_life_style](c/1529.md)
-</td></tr><tr><td id=case-1530>
+</td><td id=case-1530>
 
 [<img src=assets/nb3/1530.jpg width=276>\
 거울 사진 비교][g]\
 [@Live_life_style](c/1530.md)
-</td><td id=case-1534>
+</td></tr><tr><td id=case-1534>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca89c70085.jpg width=276>\
+[<img src=assets/nb3/1534.jpg width=276>\
 필름 느낌 블라인드 비교][g]\
 [@hugecoolcn](usecases/nb3-1534.md)
 </td><td id=case-1539>
@@ -10842,12 +11312,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>\
 시골 하굣길][g]\
 [@qoo_kantoku](c/1539.md)
-</td></tr><tr><td id=case-1542>
+</td><td id=case-1542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>\
 회전 지시 비교][g]\
 [@AetherWu](usecases/nb3-1542.md)
-</td><td id=case-1543>
+</td></tr><tr><td id=case-1543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>\
 라멘 간판과 가격][g]\
@@ -10857,12 +11327,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1545.jpg width=276>\
 뉴스 마스코트][g]\
 [@Gdgtify](c/1545.md)
-</td></tr><tr><td id=case-1547>
+</td><td id=case-1547>
 
 [<img src=assets/nb3/1547.jpg width=276>\
 글로 재현한 불사조][g]\
 [@chinagt1](c/1547.md)
-</td><td id=case-1391>
+</td></tr><tr><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>\
 피클볼 브랜드 비교][g]\
@@ -10872,12 +11342,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1392.jpg width=276>\
 네 모델 첫 결과][g]\
 [@gazspam55](usecases/nb3-1392.md)
-</td></tr><tr><td id=case-1393>
+</td><td id=case-1393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>\
 뉴스 풍자화 비교][g]\
 [@Gdgtify](c/1393.md)
-</td><td id=case-1394>
+</td></tr><tr><td id=case-1394>
 
 [<img src=assets/nb3/1394.jpg width=276>\
 다섯 모델의 새틴 인물화][g]\
@@ -10887,12 +11357,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1395.jpg width=276>\
 인물 사진 블라인드 평가][g]\
 [@ianodad_dev](usecases/nb3-1395.md)
-</td></tr><tr><td id=case-1396>
+</td><td id=case-1396>
 
 [<img src=assets/nb3/1396.jpg width=276>\
 건축 편집 아홉 가지][g]\
 [@formas_ai](usecases/nb3-1396.md)
-</td><td id=case-1397>
+</td></tr><tr><td id=case-1397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>\
 군중 장면 비교][g]\
@@ -10902,12 +11372,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]\
 [밥 먹는 동작 비교][g]\
 [@HitPawJapan](usecases/nb3-1398.md)
-</td></tr><tr><td id=case-1399>
+</td><td id=case-1399>
 
 [<img src=assets/nb3/1399.jpg width=276>\
 수치와 덧붙인 문구][g]\
 [@pensercorp](usecases/nb3-1399.md)
-</td><td id=case-1400>
+</td></tr><tr><td id=case-1400>
 
 [<img src=assets/nb3/1400.jpg width=276>\
 밀집 구도 포스터 비교][g]\
@@ -10917,12 +11387,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>\
 그림 설명 배치 비교][g]\
 [@zero_sekoufuryo](usecases/nb3-1401.md)
-</td></tr><tr><td id=case-1402>
+</td><td id=case-1402>
 
 [<img src=assets/nb3/1402.jpg width=276>\
 1세대와 3세대 비교][g]\
 [@corre1310](usecases/nb3-1402.md)
-</td><td id=case-1403>
+</td></tr><tr><td id=case-1403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>\
 픽셀아트 다섯 모델 비교][g]\
@@ -10932,12 +11402,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>\
 주방 구도 비교][g]\
 [@impossibuild\_](usecases/nb3-1404.md)
-</td></tr><tr><td id=case-1406>
+</td><td id=case-1406>
 
 [<img src=assets/nb3/1406.jpg width=276>\
 포스터에서 캐릭터 시트로][g]\
 [@nobtan_x25](usecases/nb3-1406.md)
-</td><td id=case-1275>
+</td></tr><tr><td id=case-1275>
 
 [<img src=assets/nb3/1275.jpg width=276>\
 옛 캐릭터 다시 그리기][g]\
@@ -10947,12 +11417,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1289.jpg width=276>\
 다섯 색 견본][g]\
 [@RockGrokAI](c/1289.md)
-</td></tr><tr><td id=case-1290>
+</td><td id=case-1290>
 
 [<img src=assets/nb3/1290.jpg width=276>\
 생일 포스터][g]\
 [@mentuur_x](usecases/nb3-1290.md)
-</td><td id=case-1291>
+</td></tr><tr><td id=case-1291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]\
 [포스터 비율 비교][g]\
@@ -10962,12 +11432,12 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1292.jpg width=276>\
 과학자 기념상][g]\
 [@Gdgtify](c/1292.md)
-</td></tr><tr><td id=case-1293>
+</td><td id=case-1293>
 
 [<img src=assets/nb3/1293.jpg width=276>\
 에도 거리 입자감][g]\
 [@deweytn](c/1293.md)
-</td><td id=case-1294>
+</td></tr><tr><td id=case-1294>
 
 [<img src=assets/nb3/1294.jpg width=276>\
 세 모델 사실감 비교][g]\
@@ -10977,12 +11447,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]\
 [컵만 바꾸기][g]\
 [@aibiceps](usecases/nb3-1295.md)
-</td></tr><tr><td id=case-1296>
+</td><td id=case-1296>
 
 [<img src=assets/nb3/1296.jpg width=276>\
 고양이와 성탄 셀카][g]\
 [@AmsterFlow](c/1296.md)
-</td><td id=case-1297>
+</td></tr><tr><td id=case-1297>
 
 [<img src=assets/nb3/1297.jpg width=276>\
 노란 치파오][g]\
@@ -10992,12 +11462,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]\
 [바나나 세 버전][g]\
 [@koh_terai](usecases/nb3-1298.md)
-</td></tr><tr><td id=case-1299>
+</td><td id=case-1299>
 
 [<img src=assets/nb3/1299.jpg width=276>\
 드라마 장면 비교][g]\
 [@\_GiftK](usecases/nb3-1299.md)
-</td><td id=case-1300>
+</td></tr><tr><td id=case-1300>
 
 [<img src=assets/nb3/1300.jpg width=276>\
 쿠키 유화 붓질][g]\
@@ -11007,12 +11477,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]\
 [미로 벽 통과 실험][g]\
 [@rutinelabo](c/1301.md)
-</td></tr><tr><td id=case-1302>
+</td><td id=case-1302>
 
 [<img src=assets/nb3/1302.jpg width=276>\
 같은 사진 비교][g]\
 [@abs_crea8or](usecases/nb3-1302.md)
-</td><td id=case-1303>
+</td></tr><tr><td id=case-1303>
 
 [<img src=assets/nb3/1303.jpg width=276>\
 자홍색 인물 피부 표현][g]\
@@ -11022,12 +11492,12 @@ Muse 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>\
 고전 RPG와 네온 주점][g]\
 [@WuBistro2](usecases/nb3-1304.md)
-</td></tr><tr><td id=case-1305>
+</td><td id=case-1305>
 
 [<img src=assets/nb3/1305.jpg width=276>\
 주점 건배][g]\
 [@wotanecopaw](c/1305.md)
-</td><td id=case-1306>
+</td></tr><tr><td id=case-1306>
 
 [<img src=assets/nb3/1306.jpg width=276>\
 인물 조명 비교][g]\
@@ -11037,14 +11507,14 @@ Muse 이미지 비교][g]\
 [<img src=assets/nb3/1307.jpg width=276>\
 시리얼 광고 비교][g]\
 [@SerhiyTo](c/1307.md)
-</td></tr><tr><td id=case-1162>
+</td><td id=case-1162>
 
 [<img src=assets/nb3/1162.jpg width=276>\
 비 오는 밤 가격표][g]\
 [@huemix777](c/1162.md)
-</td><td id=case-1163>
+</td></tr><tr><td id=case-1163>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5bc327777d.jpg width=276>\
+[<img src=assets/nb3/1163.jpg width=276>\
 API 실행 9회][g]\
 [@eric2000ai](usecases/nb3-1163.md)
 </td><td id=case-1164>
@@ -11052,12 +11522,12 @@ API 실행 9회][g]\
 [<img src=assets/nb3/1164.jpg width=276>\
 상품 라벨 비교][g]\
 [@mentuur_x](usecases/nb3-1164.md)
-</td></tr><tr><td id=case-1165>
+</td><td id=case-1165>
 
 [<img src=assets/nb3/1165.jpg width=276>\
 필름 안개 효과][g]\
 [@Juntaohello](c/1165.md)
-</td><td id=case-1166>
+</td></tr><tr><td id=case-1166>
 
 [<img src=assets/nb3/1166.jpg width=276>\
 복고풍 성탄 카드][g]\
@@ -11067,12 +11537,12 @@ API 실행 9회][g]\
 [<img src=assets/nb3/1167.jpg width=276>\
 다섯 모델의 플래시 사진][g]\
 [@Satori_btc](c/1167.md)
-</td></tr><tr><td id=case-1168>
+</td><td id=case-1168>
 
 [<img src=assets/nb3/1168.jpg width=276>\
 인물 모델 6종 비교][g]\
 [@franknolanX](c/1168.md)
-</td><td id=case-1169>
+</td></tr><tr><td id=case-1169>
 
 [<img src=assets/nb3/1169.jpg width=276>\
 고양이 발 비교][g]\
@@ -11082,12 +11552,12 @@ API 실행 9회][g]\
 [<img src=assets/nb3/1170.jpg width=276>\
 신발 그림자][g]\
 [@grind_gurus](usecases/nb3-1170.md)
-</td></tr><tr><td id=case-1171>
+</td><td id=case-1171>
 
 [<img src=assets/nb3/1171.jpg width=276>\
 무보정 인물 비교][g]\
 [@mentuur_x](usecases/nb3-1171.md)
-</td><td id=case-1172>
+</td></tr><tr><td id=case-1172>
 
 [<img src=assets/nb3/1172.jpg width=276>\
 성탄 스웨터 세 벌][g]\
@@ -11097,12 +11567,12 @@ API 실행 9회][g]\
 [<img src=assets/nb3/1173.jpg width=276>\
 Recraft 비교][g]\
 [@recraftai](usecases/nb3-1173.md)
-</td></tr><tr><td id=case-1174>
+</td><td id=case-1174>
 
 [<img src=assets/nb3/1174.jpg width=276>\
 레이어 원본 점검][g]\
 [@Ivenshao123](usecases/nb3-1174.md)
-</td><td id=case-1179>
+</td></tr><tr><td id=case-1179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]\
 [만화와 스티커 비교][g]\
@@ -11112,12 +11582,12 @@ Recraft 비교][g]\
 [<img src=assets/nb3/1181.jpg width=276>\
 세대별 사실감][g]\
 [@Njasi3](usecases/nb3-1181.md)
-</td></tr><tr><td id=case-1061>
+</td><td id=case-1061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]\
 [Astra 재처리][g]\
 [@Vena_iart](usecases/nb3-1061.md)
-</td><td id=case-1064>
+</td></tr><tr><td id=case-1064>
 
 [<img src=assets/nb3/1064.jpg width=276>\
 거리 사진 5종][g]\
@@ -11127,27 +11597,27 @@ Recraft 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>\
 피부색 범위][g]\
 [@mentuur_x](usecases/nb3-1066.md)
-</td></tr><tr><td id=case-1067>
+</td><td id=case-1067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>\
 세 번 수정한 얼굴][g]\
 [@mentuur_x](usecases/nb3-1067.md)
-</td><td id=case-1068>
+</td></tr><tr><td id=case-1068>
 
 [<img src=assets/nb3/1068.jpg width=276>\
 머리와 직물][g]\
 [@mentuur_x](usecases/nb3-1068.md)
 </td><td id=case-1069>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a2b4b6c0f.jpg width=276>\
+[<img src=assets/nb3/1069.jpg width=276>\
 피부 접사][g]\
 [@mentuur_x](usecases/nb3-1069.md)
-</td></tr><tr><td id=case-1070>
+</td><td id=case-1070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>\
 두 색 조명 오류][g]\
 [@mentuur_x](usecases/nb3-1070.md)
-</td><td id=case-1071>
+</td></tr><tr><td id=case-1071>
 
 [<img src=assets/nb3/1071.jpg width=276>\
 플래시와 나는 고양이][g]\
@@ -11157,12 +11627,12 @@ Recraft 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>\
 계기판 복원][g]\
 [@hamachamps](usecases/nb3-1072.md)
-</td></tr><tr><td id=case-1073>
+</td><td id=case-1073>
 
 [<img src=assets/nb3/1073.jpg width=276>\
 편의점 플래시][g]\
 [@aCRRAV](usecases/nb3-1073.md)
-</td><td id=case-1074>
+</td></tr><tr><td id=case-1074>
 
 [<img src=assets/nb3/1074.jpg width=276>\
 백 년 전 사진][g]\
@@ -11172,12 +11642,12 @@ Recraft 비교][g]\
 [<img src=assets/nb3/1075.jpg width=276>\
 비리야니 사진 보정][g]\
 [@eiji_who](usecases/nb3-1075.md)
-</td></tr><tr><td id=case-1076>
+</td><td id=case-1076>
 
 [<img src=assets/nb3/1076.jpg width=276>\
 착용 비교][g]\
 [@chinagt1](c/1076.md)
-</td><td id=case-1077>
+</td></tr><tr><td id=case-1077>
 
 [<img src=assets/nb3/1077.jpg width=276>\
 Ideogram 비교][g]\
@@ -11187,12 +11657,12 @@ Ideogram 비교][g]\
 [<img src=assets/nb3/1082.jpg width=276>\
 장난감 재질][g]\
 [@doodlestein](c/1082.md)
-</td></tr><tr><td id=case-1086>
+</td><td id=case-1086>
 
 [<img src=assets/nb3/1086.jpg width=276>\
 판타지 의상 비교][g]\
 [@punkhuri1](c/1086.md)
-</td><td id=case-1087>
+</td></tr><tr><td id=case-1087>
 
 [<img src=assets/nb3/1087.jpg width=276>\
 패션 화보 비교][g]\
@@ -11202,12 +11672,12 @@ Ideogram 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>\
 포스터 비교][g]\
 [@KinoviAI](usecases/nb3-1094.md)
-</td></tr><tr><td id=case-956>
+</td><td id=case-956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>\
 벽 위 걷기][g]\
 [@nobtan_x25](usecases/nb3-956.md)
-</td><td id=case-957>
+</td></tr><tr><td id=case-957>
 
 [<img src=assets/nb3/957.jpg width=276>\
 거리 인물 비교][g]\
@@ -11217,12 +11687,12 @@ Ideogram 비교][g]\
 [<img src=assets/nb3/958.jpg width=276>\
 PixAI 조명 비교][g]\
 [@Chillcy363725](usecases/nb3-958.md)
-</td></tr><tr><td id=case-959>
+</td><td id=case-959>
 
 [<img src=assets/nb3/959.jpg width=276>\
 인물 질감 한계][g]\
 [@yang3izc](usecases/nb3-959.md)
-</td><td id=case-960>
+</td></tr><tr><td id=case-960>
 
 [<img src=assets/nb3/960.jpg width=276>\
 겨울밤 편집][g]\
@@ -11232,12 +11702,12 @@ PixAI 조명 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>\
 GPT Image 비교][g]\
 [@pyzoman1](usecases/nb3-961.md)
-</td></tr><tr><td id=case-962>
+</td><td id=case-962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>\
 렌즈 표현 비교][g]\
 [@deweytn](usecases/nb3-962.md)
-</td><td id=case-963>
+</td></tr><tr><td id=case-963>
 
 [<img src=assets/nb3/963.jpg width=276>\
 Muse 두 쌍 비교][g]\
@@ -11247,12 +11717,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/964.jpg width=276>\
 카드 구도 비교][g]\
 [@PochikoAIWorks](usecases/nb3-964.md)
-</td></tr><tr><td id=case-965>
+</td><td id=case-965>
 
 [<img src=assets/nb3/965.jpg width=276>\
 극장 계단 인물 비교][g]\
 [@nansolooo](usecases/nb3-965.md)
-</td><td id=case-825>
+</td></tr><tr><td id=case-825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>\
 좌표와 역사 연상][g]\
@@ -11262,12 +11732,12 @@ Muse 두 쌍 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]\
 [붉은 다리 편집 실패][g]\
 [@RayFernando1337](usecases/nb3-814.md)
-</td></tr><tr><td id=case-812>
+</td><td id=case-812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]\
 [동일 프롬프트 비교][g]\
 [@linusscales](usecases/nb3-812.md)
-</td><td id=case-810>
+</td></tr><tr><td id=case-810>
 
 [<img src=assets/nb3/810.jpg width=276>\
 흐름도 레이아웃 4종][g]\
@@ -11277,12 +11747,12 @@ Muse 두 쌍 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]\
 [애니메이션 11차 수정][g]\
 [@cryptoninjanime](usecases/nb3-805.md)
-</td></tr><tr><td id=case-800>
+</td><td id=case-800>
 
 [<img src=assets/nb3/800.jpg width=276>\
 슈퍼카 재해석][g]\
 [@wartech_ari](c/800.md)
-</td><td id=case-797>
+</td></tr><tr><td id=case-797>
 
 [<img src=assets/nb3/797.jpg width=276>\
 눈썹 일관성][g]\
@@ -11292,12 +11762,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/792.jpg width=276>\
 스팽글 의상 비교][g]\
 [@asheem01](c/792.md)
-</td></tr><tr><td id=case-788>
+</td><td id=case-788>
 
 [<img src=assets/nb3/788.jpg width=276>\
 한자 26자 검증][g]\
 [@hanxuefei4848](usecases/nb3-788.md)
-</td><td id=case-781>
+</td></tr><tr><td id=case-781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]\
 [인물 사진 10회 비교][g]\
@@ -11307,12 +11777,12 @@ Muse 두 쌍 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>\
 세 모델 사진 비교][g]\
 [@MrDasCreates](c/753.md)
-</td></tr><tr><td id=case-737>
+</td><td id=case-737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]\
 [이미지 테스트 7종][g]\
 [@aibiceps](usecases/nb3-737.md)
-</td><td id=case-735>
+</td></tr><tr><td id=case-735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]\
 [음표 입력 비교][g]\
@@ -11322,12 +11792,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/734.jpg width=276>\
 편집 외 영역 유지][g]\
 [@MayorKingAI](usecases/nb3-734.md)
-</td></tr><tr><td id=case-729>
+</td><td id=case-729>
 
 [<img src=assets/nb3/729.jpg width=276>\
 여행 포스터 비교][g]\
 [@Goodmanprotocol](c/729.md)
-</td><td id=case-721>
+</td></tr><tr><td id=case-721>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]\
 [가사 영상 비교][g]\
@@ -11337,12 +11807,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/682.jpg width=276>\
 조명이 크게 달라져도 얼굴 디테일이 유지되는지 테스트하기][g]\
 [@Dlife2026](usecases/682.md)
-</td></tr><tr><td id=case-679>
+</td><td id=case-679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]\
 [동일한 프롬프트 5개로 두 모델 비교하기][g]\
 [@chatx_ai](usecases/679.md)
-</td><td id=case-678>
+</td></tr><tr><td id=case-678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]\
 [촬영 스튜디오 장면의 연속 편집 8회 비교하기][g]\
@@ -11352,12 +11822,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/654.jpg width=276>\
 스토리보드 컷 사이의 캐릭터 일관성 비교하기][g]\
 [@keitaro_aigc](usecases/654.md)
-</td></tr><tr><td id=case-652>
+</td><td id=case-652>
 
 [<img src=assets/nb3/652.jpg width=276>\
 같은 캐릭터로 만든 팬 트레이딩 카드 비교하기][g]\
 [@PochikoAIWorks](usecases/652.md)
-</td><td id=case-633>
+</td></tr><tr><td id=case-633>
 
 [<img src=assets/nb3/633.jpg width=276>\
 어려운 이미지 생성 과제 24개 테스트하기][g]\
@@ -11367,12 +11837,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/613.jpg width=276>\
 반사 제거가 섬세한 레이스에 미치는 영향 테스트하기][g]\
 [@tankaru](usecases/613.md)
-</td></tr><tr><td id=case-612>
+</td><td id=case-612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]\
 [Nano Banana 모델 3종 블라인드 테스트하기][g]\
 [@JonMacBiz](usecases/612.md)
-</td><td id=case-611>
+</td></tr><tr><td id=case-611>
 
 [<img src=assets/nb3/611.jpg width=276>\
 동일한 프롬프트로 이미지 모델 4종 비교하기][g]\
@@ -11382,12 +11852,12 @@ Muse 두 쌍 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]\
 [실사 표현과 편집 성능으로 모델 4종 비교하기][g]\
 [@genel_ai](usecases/610.md)
-</td></tr><tr><td id=case-609>
+</td><td id=case-609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]\
 [라멘 장면 애니메이션으로 모델 2종 비교하기][g]\
 [@HitPawJapan](usecases/609.md)
-</td><td id=case-608>
+</td></tr><tr><td id=case-608>
 
 [<img src=assets/nb3/608.jpg width=276>\
 선택 영역 색상 변경과 레이어 분리 비교하기][g]\
@@ -11397,12 +11867,12 @@ Muse 두 쌍 비교][g]\
 [<img src=assets/nb3/607.jpg width=276>\
 글자를 유지하면서 특정 부분만 편집하는 기능 테스트하기][g]\
 [@tetumemo](usecases/607.md)
-</td></tr><tr><td id=case-606>
+</td><td id=case-606>
 
 [<img src=assets/nb3/606.jpg width=276>\
 Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [@kreavo_ai](usecases/606.md)
-</td><td id=case-605>
+</td></tr><tr><td id=case-605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]\
 [실제 제작 브리프로 이미지 모델 테스트하기][g]\
@@ -11412,12 +11882,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]\
 [단일 레이어 포스터로 레이어 추출 방식 비교하기][g]\
 [@atlas_cloud_ai](usecases/604.md)
-</td></tr><tr><td id=case-577>
+</td><td id=case-577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]\
 [이미지 모델 3종의 2K 생성 시간 측정하기][g]\
 [@PixelDojoAI](usecases/577.md)
-</td><td id=case-576>
+</td></tr><tr><td id=case-576>
 
 [<img src=assets/nb3/576.jpg width=276>\
 클라우드와 로컬 레이어 추출 비교하기][g]\
@@ -11427,12 +11897,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>\
 랜딩 페이지 히어로 제작으로 모델 3종 비교하기][g]\
 [@MengTo](usecases/575.md)
-</td></tr><tr><td id=case-574>
+</td><td id=case-574>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e29f6db3d.jpg width=276>\
+[<img src=assets/nb3/574.jpg width=276>\
 중국어 디자인 과제로 모델 3종 비교하기][g]\
 [@lionman888888](usecases/574.md)
-</td><td id=case-573>
+</td></tr><tr><td id=case-573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]\
 [이미지 프롬프트 15개로 모델 3종 비교하기][g]\
@@ -11442,12 +11912,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]\
 [까다로운 누끼 작업 12개로 SAM 3와 비교하기][g]\
 [@LearnOpenCV](usecases/572.md)
-</td></tr><tr><td id=case-478>
+</td><td id=case-478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]\
 [루빅스 큐브와 거울에 비친 큐브 대조하기][g]\
 [@TimJayas](usecases/478.md)
-</td><td id=case-489>
+</td></tr><tr><td id=case-489>
 
 [<img src=assets/nb3/489.jpg width=276>\
 인물 클로즈업에서 인위적인 노이즈와 피부 질감 살펴보기][g]\
@@ -11457,12 +11927,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=assets/nb3/490.jpg width=276>\
 감자를 소재로 한 같은 과제 여섯 개로 두 모델 비교하기][g]\
 [@argofowl](c/490.md)
-</td></tr><tr><td id=case-482>
+</td><td id=case-482>
 
 [<img src=assets/nb3/482.jpg width=276>\
 같은 프롬프트로 두 모델이 만든 식당 인물 사진 비교하기][g]\
 [@maxxmalist](usecases/482.md)
-</td><td id=case-483>
+</td></tr><tr><td id=case-483>
 
 [<img src=assets/nb3/483.jpg width=276>\
 두 모델이 그린 인물과 음식의 세부 묘사 비교하기][g]\
@@ -11472,12 +11942,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]\
 [두 모델에 ‘cat running’을 입력해 달리는 고양이 비교하기][g]\
 [@R2Cdev\_](c/458.md)
-</td></tr><tr><td id=case-456>
+</td><td id=case-456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>\
 이탈리아 여행의 짧은 지시를 두 모델로 비교][g]\
 [@gabugabu127](c/456.md)
-</td><td id=case-452>
+</td></tr><tr><td id=case-452>
 
 [<img src=assets/nb3/452.jpg width=276>\
 전자상거래 상품 이미지의 텍스트 제거와 교체 성능 비교][g]\
@@ -11487,12 +11957,12 @@ Nano Banana 3와 Pro를 2K에서 비교하기][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>\
 폴더블폰을 쓰는 시장 상인을 사실적으로 묘사][g]\
 [@Kom_ccc](c/447.md)
-</td></tr><tr><td id=case-445>
+</td><td id=case-445>
 
 [<img src=assets/nb3/445.jpg width=276>\
 길거리 시장 이미지의 두 모델 결과 비교][g]\
 [@Wangsj111924](usecases/445.md)
-</td><td id=case-443>
+</td></tr><tr><td id=case-443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>\
 Nano Banana Pro와 Nano Banana 3 비교][g]\
@@ -11502,27 +11972,27 @@ Nano Banana Pro와 Nano Banana 3 비교][g]\
 [<img src=assets/nb3/440.jpg width=276>\
 Grok Imagine과 Nano Banana 3의 첫 생성 결과 비교][g]\
 [@brianisupercool](usecases/440.md)
-</td></tr><tr><td id=case-439>
+</td><td id=case-439>
 
 [<img src=assets/nb3/439.jpg width=276>\
 네 모델의 로앵글 구도 준수 비교][g]\
 [@PICARIN3739](usecases/439.md)
-</td><td id=case-434>
+</td></tr><tr><td id=case-434>
 
 [<img src=assets/nb3/434.jpg width=276>\
 같은 프롬프트에서 세 모델의 생성 결과 비교][g]\
 [@BeyondVector](usecases/434.md)
 </td><td id=case-432>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b527212765.jpg width=276>\
+[<img src=assets/nb3/432.jpg width=276>\
 Nano Banana 3와 GPT 생성 결과 나란히 비교][g]\
 [@aronhouyu](usecases/432.md)
-</td></tr><tr><td id=case-431>
+</td><td id=case-431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>\
 기사 표지 이미지의 참고 일관성 비교][g]\
 [@sep_is_heim](usecases/431.md)
-</td><td id=case-426>
+</td></tr><tr><td id=case-426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]\
 [이미지 모델 두 종의 프롬프트 충실도와 스타일 비교][g]\
@@ -11532,27 +12002,27 @@ Nano Banana 3와 GPT 생성 결과 나란히 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]\
 [이미지 7개 과제로 Nano Banana와 GPT 비교][g]\
 [@masahirochaen](usecases/425.md)
-</td></tr><tr><td id=case-415>
+</td><td id=case-415>
 
 [<img src=assets/nb3/415.jpg width=276>\
 세 모델의 야외 패션 사진 비교][g]\
 [@wheelchair_jap](usecases/415.md)
-</td><td id=case-413>
+</td></tr><tr><td id=case-413>
 
 [<img src=assets/nb3/413.jpg width=276>\
 Midjourney 9와 Nano Banana 3의 영화풍 이미지 비교][g]\
 [@trbdrk](usecases/413.md)
 </td><td id=case-409>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c0553d9d44.jpg width=276>\
+[<img src=assets/nb3/409.jpg width=276>\
 햄 샌드위치와 커피 이미지 생성 결과 비교][g]\
 [@n7wb1l](usecases/409.md)
-</td></tr><tr><td id=case-407>
+</td><td id=case-407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>\
 Flow 이용과 내보내기 한계 기록][g]\
 [@yabaishimarisu](usecases/407.md)
-</td><td id=case-404>
+</td></tr><tr><td id=case-404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>\
 20명 배치와 투명 배경의 한계 실험][g]\
@@ -11562,12 +12032,12 @@ Flow 이용과 내보내기 한계 기록][g]\
 [<img src=assets/nb3/392.jpg width=276>\
 게임 리소스와 부분 편집 실험 9종][g]\
 [@qianshuixia2026](usecases/392.md)
-</td></tr><tr><td id=case-389>
+</td><td id=case-389>
 
 [<img src=assets/nb3/389.jpg width=276>\
 Nano Banana 3와 GPT로 자연스러운 인물 스냅 비교][g]\
 [@AdventureGenAI](c/389.md)
-</td><td id=case-379>
+</td></tr><tr><td id=case-379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>\
 같은 프롬프트에서 사용자 지정 스타일 적용 전후 비교][g]\
@@ -11577,12 +12047,12 @@ Nano Banana 3와 GPT로 자연스러운 인물 스냅 비교][g]\
 [<img src=assets/nb3/377.jpg width=276>\
 같은 프롬프트로 타투 이미지 생성 모델 선택][g]\
 [@cesswhite\_](usecases/377.md)
-</td></tr><tr><td id=case-373>
+</td><td id=case-373>
 
 [<img src=assets/nb3/373.jpg width=276>\
 2K 3D 전차 아이콘 네 가지 비교][g]\
 [@ahmetmertugrul](usecases/373.md)
-</td><td id=case-372>
+</td></tr><tr><td id=case-372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>\
 철도 이야기 썸네일을 네 모델로 비교][g]\
@@ -11592,12 +12062,12 @@ Nano Banana 3와 GPT로 자연스러운 인물 스냅 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>\
 가샤도쿠로 소녀 표현을 네 모델로 비교][g]\
 [@hone_sns](c/368.md)
-</td></tr><tr><td id=case-357>
+</td><td id=case-357>
 
 [<img src=assets/nb3/357.jpg width=276>\
 일본어 전단 문구와 할인율 수정 비교][g]\
 [@\_Ta_tsu\_](usecases/357.md)
-</td><td id=case-355>
+</td></tr><tr><td id=case-355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>\
 Midjourney V9와 Nano Banana 3 비교][g]\
@@ -11607,12 +12077,12 @@ Midjourney V9와 Nano Banana 3 비교][g]\
 [<img src=assets/nb3/346.jpg width=276>\
 부분 편집 5회 후 색상 보존 비교][g]\
 [@yukky_lucky_3](usecases/346.md)
-</td></tr><tr><td id=case-343>
+</td><td id=case-343>
 
 [<img src=assets/nb3/343.jpg width=276>\
 소송 상황 설명 이미지를 Nano Banana 2와 3로 비교][g]\
 [@pdavisjones](usecases/343.md)
-</td><td id=case-342>
+</td></tr><tr><td id=case-342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]\
 [Artificial Analysis에서 Nano Banana 3 순위 비교][g]\
@@ -11622,12 +12092,12 @@ Midjourney V9와 Nano Banana 3 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>\
 머리카락 투명 배경과 그린스크린 비교][g]\
 [@hii_studio_jp](usecases/336.md)
-</td></tr><tr><td id=case-320>
+</td><td id=case-320>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]\
 [편집 요청 26개를 연속 입력해 모델 비교][g]\
 [@altryne](usecases/320.md)
-</td><td id=case-317>
+</td></tr><tr><td id=case-317>
 
 [<img src=assets/nb3/317.jpg width=276>\
 같은 지시로 두 모델의 첫 인물 사진 비교][g]\
@@ -11637,12 +12107,12 @@ Midjourney V9와 Nano Banana 3 비교][g]\
 [<img src=assets/nb3/314.jpg width=276>\
 GPT Image·Nano Banana·Qwen 비교][g]\
 [@Earth_1729](usecases/314.md)
-</td></tr><tr><td id=case-305>
+</td><td id=case-305>
 
 [<img src=assets/nb3/305.jpg width=276>\
 Nano Banana 3와 GPT의 동일 프롬프트 결과 비교][g]\
 [@hijustsilvia](usecases/305.md)
-</td><td id=case-303>
+</td></tr><tr><td id=case-303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>\
 겹친 캐릭터 레이어 분리 비교][g]\
@@ -11652,12 +12122,12 @@ Nano Banana 3와 GPT의 동일 프롬프트 결과 비교][g]\
 [<img src=assets/nb3/291.jpg width=276>\
 같은 지시로 리우의 명소를 그려 ChatGPT와 Nano Banana 3 비교][g]\
 [@kairogen_ai](usecases/291.md)
-</td></tr><tr><td id=case-289>
+</td><td id=case-289>
 
 [<img src=assets/nb3/289.jpg width=276>\
 GPT 2.5와 Nano Banana 3의 이미지 비율 비교][g]\
 [@guidolac](usecases/289.md)
-</td><td id=case-286>
+</td></tr><tr><td id=case-286>
 
 [<img src=assets/nb3/286.jpg width=276>\
 네온 조명의 레트로 애니메이션 갑옷 인물화 비교][g]\
@@ -11667,12 +12137,12 @@ GPT 2.5와 Nano Banana 3의 이미지 비율 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]\
 [향수 장면의 물체 교체와 레이어 분리 비교][g]\
 [@Whiskyxmph](usecases/285.md)
-</td></tr><tr><td id=case-276>
+</td><td id=case-276>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/438fdb262c.jpg width=276>\
+[<img src=assets/nb3/276.jpg width=276>\
 Wan과 Nano Banana 3를 같은 프롬프트로 비교][g]\
 [@BigAbdulWeb3](usecases/276.md)
-</td><td id=case-260>
+</td></tr><tr><td id=case-260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>\
 이전 Midjourney 이미지를 실사풍 사진으로 변환][g]\
@@ -11682,12 +12152,12 @@ Wan과 Nano Banana 3를 같은 프롬프트로 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>\
 Sunburst와 Nano Banana 3의 동일 지시 결과 비교][g]\
 [@cryptowithORO](usecases/258.md)
-</td></tr><tr><td id=case-256>
+</td><td id=case-256>
 
 [<img src=assets/nb3/256.jpg width=276>\
 비교 슬라이더로 테스트 42건 살펴보기][g]\
 [@\_halshin](usecases/256.md)
-</td><td id=case-254>
+</td></tr><tr><td id=case-254>
 
 [<img src=assets/nb3/254.jpg width=276>\
 사진 과제 두 가지로 이미지 모델 네 종 비교][g]\
@@ -11697,12 +12167,12 @@ Sunburst와 Nano Banana 3의 동일 지시 결과 비교][g]\
 [<img src=assets/nb3/253.jpg width=276>\
 Gemini와 ChatGPT를 같은 프롬프트로 비교][g]\
 [@redataoualdzn](usecases/253.md)
-</td></tr><tr><td id=case-249>
+</td><td id=case-249>
 
 [<img src=assets/nb3/249.jpg width=276>\
 두 모델의 손동작·손목시계·거울 반사 표현 검증][g]\
 [@Solivagant7777](c/249.md)
-</td><td id=case-246>
+</td></tr><tr><td id=case-246>
 
 [<img src=assets/nb3/246.jpg width=276>\
 숨은 단어 스테레오그램 테스트][g]\
@@ -11712,12 +12182,12 @@ Gemini와 ChatGPT를 같은 프롬프트로 비교][g]\
 [<img src=assets/nb3/241.jpg width=276>\
 기존 프롬프트를 Nano Banana 3에서 다시 실행][g]\
 [@alicehan_ai](usecases/241.md)
-</td></tr><tr><td id=case-239>
+</td><td id=case-239>
 
 [<img src=assets/nb3/239.jpg width=276>\
 맥도날드 소재 이미지를 두 모델로 비교][g]\
 [@ciaoalfi](c/239.md)
-</td><td id=case-238>
+</td></tr><tr><td id=case-238>
 
 [<img src=assets/nb3/238.jpg width=276>\
 Krea의 이미지 생성 경로 세 가지 비교][g]\
@@ -11727,14 +12197,14 @@ Krea의 이미지 생성 경로 세 가지 비교][g]\
 [<img src=assets/nb3/236.jpg width=276>\
 Nano Banana 3·2·Pro 비교][g]\
 [@heybrettbell](usecases/236.md)
-</td></tr><tr><td id=case-233>
+</td><td id=case-233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]\
 [실용적인 이미지 작업 흐름 5종 비교][g]\
 [@figmaweave](usecases/233.md)
-</td><td id=case-231>
+</td></tr><tr><td id=case-231>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d857c8a038.jpg width=276>\
+[<img src=assets/nb3/231.jpg width=276>\
 같은 프롬프트로 이미지 모델 7종 비교][g]\
 [@TheOatmilkFan](usecases/231.md)
 </td><td id=case-225>
@@ -11742,12 +12212,12 @@ Nano Banana 3·2·Pro 비교][g]\
 [<img src=assets/nb3/225.jpg width=276>\
 Flow에서 Nano Banana 세 모델 비교][g]\
 [@sion41754400](usecases/225.md)
-</td></tr><tr><td id=case-219>
+</td><td id=case-219>
 
 [<img src=assets/nb3/219.jpg width=276>\
 겨울 카페 인물 사진의 조명 비교][g]\
 [@liyue_ai](c/219.md)
-</td><td id=case-213>
+</td></tr><tr><td id=case-213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]\
 [부분 편집 후 배경 보존 비교][g]\
@@ -11757,14 +12227,14 @@ Flow에서 Nano Banana 세 모델 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>\
 LINE 스티커 제작을 세 모델로 비교][g]\
 [@CartonnageArt_Y](c/212.md)
-</td></tr><tr><td id=case-210>
+</td><td id=case-210>
 
 [<img src=assets/nb3/210.jpg width=276>\
 Nano Banana 3와 GPT의 상품 이미지 비교][g]\
 [@rrmdp](usecases/210.md)
-</td><td id=case-12>
+</td></tr><tr><td id=case-12>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff64840131.jpg width=276>\
+[<img src=assets/nb3/12.jpg width=276>\
 인물 프롬프트 하나로 모델 6종 비교][g]\
 [@xulijian1994](c/12.md)
 </td><td id=case-13>
@@ -11772,12 +12242,12 @@ Nano Banana 3와 GPT의 상품 이미지 비교][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>\
 2000년 전후의 하교 풍경 생성][g]\
 [@wanxubo](c/13.md)
-</td></tr><tr><td id=case-14>
+</td><td id=case-14>
 
 [<img src=assets/nb3/14.jpg width=276>\
 시각적 장면 9가지로 모델 2종 비교][g]\
 [@ZondarkAI](c/14.md)
-</td><td id=case-15>
+</td></tr><tr><td id=case-15>
 
 [<img src=assets/nb3/15.jpg width=276>\
 게시자가 밝힌 장당 비용으로 황혼 인물 사진 비교][g]\
@@ -11787,14 +12257,14 @@ Nano Banana 3와 GPT의 상품 이미지 비교][g]\
 [<img src=assets/nb3/16.jpg width=276>\
 게임방 인물 사진을 두 버전에서 비교][g]\
 [@Just_sharon7](c/16.md)
-</td></tr><tr><td id=case-17>
+</td><td id=case-17>
 
 [<img src=assets/nb3/17.jpg width=276>\
 UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [@DavidRunsAds](c/17.md)
-</td><td id=case-18>
+</td></tr><tr><td id=case-18>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0baa15b9bf.jpg width=276>\
+[<img src=assets/nb3/18.jpg width=276>\
 생성한 Minecraft풍 스크린샷의 세부 묘사 검사][g]\
 [@Angaisb\_](c/18.md)
 </td><td id=case-19>
@@ -11802,27 +12272,27 @@ UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [<img src=assets/nb3/19.jpg width=276>\
 튀르키예 커피 잔 7개의 개수와 위치 확인][g]\
 [@ozansihay](c/19.md)
-</td></tr><tr><td id=case-20>
+</td><td id=case-20>
 
 [<img src=assets/nb3/20.jpg width=276>\
 동일한 인물 참조 이미지로 모델 4종 비교][g]\
 [@ozansihay](c/20.md)
-</td><td id=case-21>
+</td></tr><tr><td id=case-21>
 
 [<img src=assets/nb3/21.jpg width=276>\
 잔 두 개를 든 채 세 번째 잔에 따르는 손 검사][g]\
 [@ozansihay](c/21.md)
 </td><td id=case-22>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2ea4a8cd95.jpg width=276>\
+[<img src=assets/nb3/22.jpg width=276>\
 시계 장인 장면을 21가지 기준으로 비교][g]\
 [@Inmerson](c/22.md)
-</td></tr><tr><td id=case-26>
+</td><td id=case-26>
 
 [<img src=assets/nb3/26.jpg width=276>\
 공원 벤치의 일상 사진 비교][g]\
 [@sulfursz](c/26.md)
-</td><td id=case-27>
+</td></tr><tr><td id=case-27>
 
 [<img src=assets/nb3/27.jpg width=276>\
 스켈레톤 시계 매크로 이미지 비교][g]\
@@ -11832,12 +12302,12 @@ UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [<img src=assets/nb3/28.jpg width=276>\
 야간 뒷좌석 셀카 비교][g]\
 [@Octoberry](c/28.md)
-</td></tr><tr><td id=case-29>
+</td><td id=case-29>
 
 [<img src=assets/nb3/29.jpg width=276>\
 야간 식당 인물 사진 비교][g]\
 [@katedeyneka](c/29.md)
-</td><td id=case-32>
+</td></tr><tr><td id=case-32>
 
 [<img src=assets/nb3/32.jpg width=276>\
 실내 셀카 프롬프트 결과 비교][g]\
@@ -11847,12 +12317,12 @@ UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [<img src=assets/nb3/33.jpg width=276>\
 회중시계 속 미니어처 도시 비교][g]\
 [@RezAIT00](c/33.md)
-</td></tr><tr><td id=case-34>
+</td><td id=case-34>
 
 [<img src=assets/nb3/34.jpg width=276>\
 1970년대풍 인물 사진에서 캐릭터 정체성 유지][g]\
 [@SahilPanhotra](c/34.md)
-</td><td id=case-137>
+</td></tr><tr><td id=case-137>
 
 [<img src=assets/nb3/137.jpg width=276>\
 루빅스 큐브의 거울 반사 확인][g]\
@@ -11862,12 +12332,12 @@ UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [<img src=assets/nb3/138.jpg width=276>\
 두 이미지 모델로 같은 미로 풀기][g]\
 [@ishuagra02](usecases/138.md)
-</td></tr><tr><td id=case-139>
+</td><td id=case-139>
 
 [<img src=assets/nb3/139.jpg width=276>\
 두 이미지 모델의 인물 사진 디테일 비교][g]\
 [@masahirochaen](usecases/139.md)
-</td><td id=case-141>
+</td></tr><tr><td id=case-141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]\
 [반복 편집 결과를 GPT Image Sunburst와 비교][g]\
@@ -11877,12 +12347,12 @@ UGC풍 인물 사진의 사실성을 모델 4종으로 비교][g]\
 [<img src=assets/nb3/143.jpg width=276>\
 SDXL 참조 이미지로 화풍 유지 여부 테스트][g]\
 [@funifuni365](usecases/143.md)
-</td></tr><tr><td id=case-144>
+</td><td id=case-144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>\
 모델 2종에 동일한 캐릭터 시트와 지시 제공][g]\
 [@dokken92047824](usecases/144.md)
-</td><td id=case-145>
+</td></tr><tr><td id=case-145>
 
 [<img src=assets/nb3/145.jpg width=276>\
 Nano Banana 두 버전과 Grok 비교][g]\
@@ -11892,27 +12362,27 @@ Nano Banana 두 버전과 Grok 비교][g]\
 [<img src=assets/nb3/146.jpg width=276>\
 Nano Banana 2 Lite·2.1·3의 동일 일러스트 결과 비교][g]\
 [@tsukiakari_girl](usecases/146.md)
-</td></tr><tr><td id=case-147>
+</td><td id=case-147>
 
 [<img src=assets/nb3/147.jpg width=276>\
 Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [@barz076](usecases/147.md)
-</td><td id=case-148>
+</td></tr><tr><td id=case-148>
 
 [<img src=assets/nb3/148.jpg width=276>\
 1세대와 3세대에 같은 프롬프트 적용][g]\
 [@ObsceneSelene](usecases/148.md)
 </td><td id=case-150>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b158d4e907.jpg width=276>\
+[<img src=assets/nb3/150.jpg width=276>\
 어려운 프롬프트 5개로 이미지 모델 비교][g]\
 [@leploutos](usecases/150.md)
-</td></tr><tr><td id=case-151>
+</td><td id=case-151>
 
 [<img src=assets/nb3/151.jpg width=276>\
 4K·고추론 설정에서 이미지 모델 2종 비교][g]\
 [@notjazii](usecases/151.md)
-</td><td id=case-152>
+</td></tr><tr><td id=case-152>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]\
 [프롬프트 100개로 이미지 모델 비교 보기][g]\
@@ -11922,12 +12392,12 @@ Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [<img src=assets/nb3/154.jpg width=276>\
 두 이미지 모델에 공통 프롬프트 적용][g]\
 [@jasonugc](usecases/154.md)
-</td></tr><tr><td id=case-155>
+</td><td id=case-155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>\
 사실적인 생성 결과와 부분 편집 비교][g]\
 [@xiangning0](usecases/155.md)
-</td><td id=case-156>
+</td></tr><tr><td id=case-156>
 
 [<img src=assets/nb3/156.jpg width=276>\
 버전별 질감 표현 비교][g]\
@@ -11937,12 +12407,12 @@ Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [<img src=assets/nb3/157.jpg width=276>\
 같은 프롬프트로 만든 이미지 두 장 검사][g]\
 [@sab8a](usecases/157.md)
-</td></tr><tr><td id=case-158>
+</td><td id=case-158>
 
 [<img src=assets/nb3/158.jpg width=276>\
 공통 프롬프트의 시각적 해석 비교][g]\
 [@gingerpreneur1](usecases/158.md)
-</td><td id=case-159>
+</td></tr><tr><td id=case-159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>\
 동물세포 라벨과 공간 추론 테스트][g]\
@@ -11952,12 +12422,12 @@ Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [<img src=assets/nb3/160.jpg width=276>\
 사실감과 색조 차이 비교][g]\
 [@Octoberry](usecases/160.md)
-</td></tr><tr><td id=case-161>
+</td><td id=case-161>
 
 [<img src=assets/nb3/161.jpg width=276>\
 두 모델의 이미지 사실감 검사][g]\
 [@NovaXCode](usecases/161.md)
-</td><td id=case-162>
+</td></tr><tr><td id=case-162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]\
 [이스탄불 장면에서 개수 세기와 튀르키예어 표기 테스트][g]\
@@ -11967,12 +12437,12 @@ Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [<img src=assets/nb3/164.jpg width=276>\
 사실적 표현에 대한 선호도 비교][g]\
 [@ash_twtz](usecases/164.md)
-</td></tr><tr><td id=case-165>
+</td><td id=case-165>
 
 [<img src=assets/nb3/165.jpg width=276>\
 새 결과와 이전 2.1 이미지 나란히 비교][g]\
 [@daveeyyy\_](usecases/165.md)
-</td><td id=case-166>
+</td></tr><tr><td id=case-166>
 
 [<img src=assets/nb3/166.jpg width=276>\
 동일한 프롬프트에서 화풍 선택 비교][g]\
@@ -11982,12 +12452,12 @@ Nano Banana 세 버전의 화풍 일치도 비교][g]\
 [<img src=assets/nb3/167.jpg width=276>\
 작성자의 모델 표기를 포함해 4K 결과 두 장 비교][g]\
 [@Angaisb\_](usecases/167.md)
-</td></tr><tr><td id=case-168>
+</td><td id=case-168>
 
 [<img src=assets/nb3/168.jpg width=276>\
 8K 업스케일 결과를 GPT Image Sunburst와 비교][g]\
 [@pankajkumar_dev](usecases/168.md)
-</td><td id=case-798>
+</td></tr><tr><td id=case-798>
 
 [<img src=assets/nb3/798.jpg width=276>\
 Gemini 스타일 4종][g]\
@@ -11997,12 +12467,12 @@ Gemini 스타일 4종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]\
 [플립 시계 디자인에 저장한 스타일 테스트하기][g]\
 [@yvchengshanren](usecases/648.md)
-</td></tr><tr><td id=case-486>
+</td><td id=case-486>
 
 [<img src=assets/nb3/486.jpg width=276>\
 사전 체험에서 여러 주제의 이미지 생성하기][g]\
 [@IamEmily2050](usecases/486.md)
-</td><td id=case-455>
+</td></tr><tr><td id=case-455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>\
 열린 한 문장으로 바나나 파르페 생성][g]\
@@ -12012,12 +12482,12 @@ Gemini 스타일 4종][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>\
 한 지시로 여러 랜덤 이미지를 생성][g]\
 [@Suzukiphill](c/446.md)
-</td></tr><tr><td id=case-444>
+</td><td id=case-444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>\
 양배추밭의 자연스러운 다양성 표현][g]\
 [@ky0314](usecases/444.md)
-</td><td id=case-292>
+</td></tr><tr><td id=case-292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]\
 [편집 가능한 캔버스 하나에 장면 여섯 가지 구성][g]\
@@ -12027,12 +12497,12 @@ Gemini 스타일 4종][g]\
 [<img src=assets/nb3/180.jpg width=276>\
 생성된 웹 디자인에 대한 비평][g]\
 [@AdamHoltererer](usecases/180.md)
-</td></tr><tr><td id=case-132>
+</td><td id=case-132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>\
 세 가지 스타일의 샘플 생성][g]\
 [@orcdev](usecases/132.md)
-</td><td id=case-131>
+</td></tr><tr><td id=case-131>
 
 [<img src=assets/nb3/131.jpg width=276>\
 Magnific에서 만든 8K 예시 검사][g]\
@@ -12042,12 +12512,12 @@ Magnific에서 만든 8K 예시 검사][g]\
 [<img src=assets/nb3/86.jpg width=276>\
 일본어 글자·일러스트·참조 화풍 테스트][g]\
 [@studio_yebisu](usecases/86.md)
-</td></tr><tr><td id=case-85>
+</td><td id=case-85>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]\
 [마스킹·레이어·SVG·업스케일링 살펴보기][g]\
 [@rpnickson](usecases/85.md)
-</td><td id=case-82>
+</td></tr><tr><td id=case-82>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [문서에 나온 생성·편집·내보내기 과정 살펴보기][g]\
@@ -12057,12 +12527,12 @@ Magnific에서 만든 8K 예시 검사][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]\
 [일상적인 이미지 생성 과제 테스트][g]\
 [@seiiiiiiiiiiru](usecases/76.md)
-</td></tr><tr><td id=case-36>
+</td><td id=case-36>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 사실감·스타일 전환·유머 테스트][g]\
 [@chetaslua](c/36.md)
-</td><td id=case-24>
+</td></tr><tr><td id=case-24>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
 [Picsart 대장간 데모의 프롬프트 5개 따라 하기][g]\
@@ -12072,15 +12542,15 @@ Magnific에서 만든 8K 예시 검사][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
 금융 애널리스트 화면 모의 생성][g]\
 [@venturetwins](c/10.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ 원문 프롬프트가 있는 사례 (482)</summary>
+<summary>✍️ 원문 프롬프트가 있는 사례 (507)</summary>
 
-[2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
+[2437](usecases/nb3-2437.md) [2425](usecases/nb3-2425.md) [2423](usecases/nb3-2423.md) [2421](usecases/nb3-2421.md) [2419](usecases/nb3-2419.md) [2413](usecases/nb3-2413.md) [2412](usecases/nb3-2412.md) [2402](usecases/nb3-2402.md) [2401](usecases/nb3-2401.md) [2395](usecases/nb3-2395.md) [2394](usecases/nb3-2394.md) [2393](usecases/nb3-2393.md) [2392](usecases/nb3-2392.md) [2391](usecases/nb3-2391.md) [2390](usecases/nb3-2390.md) [2389](usecases/nb3-2389.md) [2388](usecases/nb3-2388.md) [2387](usecases/nb3-2387.md) [2384](usecases/nb3-2384.md) [2383](usecases/nb3-2383.md) [2370](usecases/nb3-2370.md) [2354](usecases/nb3-2354.md) [2353](usecases/nb3-2353.md) [2352](usecases/nb3-2352.md) [2349](usecases/nb3-2349.md) [2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1729](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -12154,12 +12624,13 @@ Magnific에서 만든 8K 예시 검사][g]\
 
 **Nano Banana 3의 실제 작업 흐름과 공개된 원문 프롬프트를 살펴보세요.**
 
-[Nano Banana 3 갤러리](#nano-banana-3-gallery) (2321) · [Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
+[Nano Banana 3 갤러리](#nano-banana-3-gallery) (2415) · [Nano Banana 2 프롬프트 갤러리](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
 ## 📰 새 소식
 
+- **December 28, 2026:** Nano Banana 3 갤러리에 사례 95개를 추가했습니다. 이 중 25개는 원문 프롬프트를 포함합니다.
 - **December 27, 2026:** Nano Banana 3 갤러리에 사례 75개를 추가했습니다. 이 중 20개는 원문 프롬프트를 포함합니다.
 - **December 26, 2026:** Nano Banana 3 갤러리에 사례 158개를 추가했습니다. 이 중 37개는 원문 프롬프트를 포함합니다.
 - **December 25, 2026:** Nano Banana 3 갤러리에 사례 100개를 추가했습니다. 이 중 25개는 원문 프롬프트를 포함합니다.
