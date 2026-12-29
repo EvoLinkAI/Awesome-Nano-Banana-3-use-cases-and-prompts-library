@@ -79,35 +79,35 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 <summary>📑 Menu</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 Gallery](#nano-banana-3-gallery) (2436)
+- [🎬 Nano Banana 3 Gallery](#nano-banana-3-gallery) (2444)
   - [🎭 Live2D · Interactive 2D](#live2d) (211)
-  - [🌐 Web Design](#web) (194)
+  - [🌐 Web Design](#web) (195)
     - [Parallax websites](#web-parallax) (49)
-    - [Interactive websites](#web-interactive) (145)
-  - [🎮 Game Development](#game-assets) (259)
-    - [Sprites & sprite sheets](#game-sprites) (92)
+    - [Interactive websites](#web-interactive) (146)
+  - [🎮 Game Development](#game-assets) (261)
+    - [Sprites & sprite sheets](#game-sprites) (94)
     - [Playable games](#game-playable) (77)
     - [Scenes & other game assets](#game-scenes) (90)
   - [🧊 3D Textures & Blender](#3d-texture-blender) (152)
-  - [🎨 Professional Design](#design) (872)
+  - [🎨 Professional Design](#design) (874)
     - [Branding & Advertising](#branding) (57)
     - [E-commerce & Mockups](#ecommerce) (63)
     - [Posters & Graphic Design](#posters) (65)
     - [2.5D Posters & Cards](#poster-25d) (43)
-    - [Character & Illustration](#illustration) (173)
+    - [Character & Illustration](#illustration) (175)
     - [Photography & Retouching](#photography) (189)
     - [Storyboard & Motion Design](#storyboards) (200)
     - [Infographics](#data-viz) (44)
     - [Architecture & Interior](#architecture) (38)
   - [💬 Comics](#comics) (57)
   - [🌍 360° Panorama & VR](#panoramas) (21)
-  - [🛠️ Core Capabilities](#capabilities) (283)
+  - [🛠️ Core Capabilities](#capabilities) (285)
     - [Visual Perception](#perception) (93)
-    - [Layer Separation](#layers) (59)
+    - [Layer Separation](#layers) (60)
     - [Editable SVG](#svg) (17)
-    - [Local & Multi-turn Editing](#editing) (114)
-  - [🧪 Comparisons & Limitations](#comparisons) (404)
-  - [✍️ Cases with original prompts](#prompts) (510)
+    - [Local & Multi-turn Editing](#editing) (115)
+  - [🧪 Comparisons & Limitations](#comparisons) (405)
+  - [✍️ Cases with original prompts](#prompts) (511)
 - [🍌 Nano Banana 2 Prompt Gallery](#nano-banana-2-gallery) (96)
   - [📸 Product Photography](#category-1) (2)
   - [👤 Photorealism & Portraits](#category-2) (8)
@@ -136,7 +136,7 @@ All five skills support [EvoLink MCP](https://evolink.ai/mcp?utm_source=github&u
 
 ## 🎬 Nano Banana 3 Gallery
 
-2436 cases, including 510 with original prompts.
+2444 cases, including 511 with original prompts.
 
 Select an @name for case details and the original source.
 
@@ -1215,7 +1215,7 @@ Separate effects from a character][g]\
 
 ### 🌐 Web Design
 
-[Parallax websites](#web-parallax) (49) · [Interactive websites](#web-interactive) (145)
+[Parallax websites](#web-parallax) (49) · [Interactive websites](#web-interactive) (146)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="Community websites (30 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ Community websites (30 s)</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="The parallax skill (34 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ The parallax skill (34 s)</a></sub></td></tr>
@@ -1494,7 +1494,22 @@ Fox nut harvest scroll][g]\
 #### Interactive websites
 
 <table><tbody valign=top>
-<tr><td id=case-2382 width=33%>
+<tr><td id=case-2462 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1937d9fa0594.gif width=276>][g]\
+[Toss a lighthouse coin][g]\
+[@Sprcube](usecases/nb3-2462.md)
+</td><td id=case-87 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
+[Relight a single-image scene in the browser][g]\
+[@xikhar](usecases/87.md)
+</td><td id=case-23 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
+[Relight a Tokyo jazz bar with four generated maps][g]\
+[@m4lkxx](usecases/23.md)
+</td></tr><tr><td id=case-2382 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56c26d60d6.gif width=276>][g]\
 [Interactive preview · 2027][g]\
@@ -2209,17 +2224,7 @@ Use an agent to implement a generated webpage concept][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [Build a transparent sprite tool from a reference image][g]\
 [@fofrAI](usecases/88.md)
-</td><td id=case-87>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
-[Relight a single-image scene in the browser][g]\
-[@xikhar](usecases/87.md)
-</td></tr><tr><td id=case-23>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
-[Relight a Tokyo jazz bar with four generated maps][g]\
-[@m4lkxx](usecases/23.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -2227,7 +2232,7 @@ Use an agent to implement a generated webpage concept][g]\
 
 ### 🎮 Game Development
 
-[Sprites & sprite sheets](#game-sprites) (92) · [Playable games](#game-playable) (77) · [Scenes & other game assets](#game-scenes) (90)
+[Sprites & sprite sheets](#game-sprites) (94) · [Playable games](#game-playable) (77) · [Scenes & other game assets](#game-scenes) (90)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="Community games (28 s)" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ Community games (28 s)</a></sub></td></tr>
@@ -2243,16 +2248,16 @@ Use an agent to implement a generated webpage concept][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/253bdbda1cd4.gif width=276>][g]\
 [Fighting game sprites][g]\
 [@igiveweb](usecases/nb3-2459.md)
-</td><td id=case-89 width=33%>
+</td><td id=case-2460 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]\
-[Draw a pixel-art cat over a skeleton rig][g]\
-[@gtanczyk](usecases/89.md)
-</td><td id=case-88 width=33%>
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7f398b265b7.gif width=276>][g]\
+[Tactical map sprites][g]\
+[@Lixlks](usecases/nb3-2460.md)
+</td><td id=case-2467 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
-[Build a transparent sprite tool from a reference image][g]\
-[@fofrAI](usecases/88.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05da091bb974.gif width=276>][g]\
+[Pixel skin motion test][g]\
+[@offxaii](usecases/nb3-2467.md)
 </td></tr><tr><td id=case-2344 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc36396ba5.gif width=276>][g]\
@@ -2698,7 +2703,17 @@ Compare the same neon pixel-art task][g]\
 [<img src=assets/nb3/102.jpg width=276>\
 Fill a grid with voxel models][g]\
 [@Angaisb\_](usecases/102.md)
-</td><td></td></tr>
+</td><td id=case-89>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]\
+[Draw a pixel-art cat over a skeleton rig][g]\
+[@gtanczyk](usecases/89.md)
+</td></tr><tr><td id=case-88>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
+[Build a transparent sprite tool from a reference image][g]\
+[@fofrAI](usecases/88.md)
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -4325,7 +4340,7 @@ Convert Blender previs into photoreal storyboards][g]\
 
 [Branding & Advertising](#branding) (57) · [E-commerce & Mockups](#ecommerce) (63) · [Posters & Graphic Design](#posters) (65)
 
-[2.5D Posters & Cards](#poster-25d) (43) · [Character & Illustration](#illustration) (173) · [Photography & Retouching](#photography) (189)
+[2.5D Posters & Cards](#poster-25d) (43) · [Character & Illustration](#illustration) (175) · [Photography & Retouching](#photography) (189)
 
 [Storyboard & Motion Design](#storyboards) (200) · [Infographics](#data-viz) (44) · [Architecture & Interior](#architecture) (38)
 
@@ -5516,7 +5531,22 @@ Character sheet to classroom][g]\
 [<img src=assets/nb3/2448.jpg width=276>\
 Writer at work][g]\
 [@ramon2020yuto](usecases/nb3-2448.md)
-</td><td id=case-4 width=33%>
+</td><td id=case-2464 width=33%>
+
+[<img src=assets/nb3/2464.jpg width=276>\
+Knight and dragon studies][g]\
+[@minhoo_kim_](usecases/nb3-2464.md)
+</td></tr><tr><td id=case-2466>
+
+[<img src=assets/nb3/2466.jpg width=276>\
+Corduroy countryside][g]\
+[@jey_jey_Japa](usecases/nb3-2466.md)
+</td><td id=case-44>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
+[Extract raster character layers using Claude Code][g]\
+[@grmchn4ai](usecases/44.md)
+</td><td id=case-4>
 
 [<img src=assets/nb3/4.jpg width=276>\
 Split an illustration with a single Japanese instruction][g]\
@@ -5543,7 +5573,7 @@ Illustration · 02][g]\
 [@createwithabs](usecases/nb3-2376.md)
 </td><td id=case-2402>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574af7fd37.jpg width=276>\
+[<img src=assets/nb3/2402.jpg width=276>\
 Illustration · Space Station V][g]\
 [@MillenniumTwain](usecases/nb3-2402.md)
 </td><td id=case-2420>
@@ -6366,12 +6396,7 @@ Create expressions after separating an illustration][g]\
 [<img src=assets/nb3/46.jpg width=276>\
 Inspect hair and ear edges after character decomposition][g]\
 [@88probs](usecases/46.md)
-</td><td id=case-44>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
-[Extract raster character layers using Claude Code][g]\
-[@grmchn4ai](usecases/44.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -7399,7 +7424,7 @@ Multiple views · Omni][g]\
 [@Hoagie78Ai](usecases/nb3-2400.md)
 </td><td id=case-2408>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c0553cf3b.jpg width=276>\
+[<img src=assets/nb3/2408.jpg width=276>\
 Character sheets · 01][g]\
 [@cyrilXBT](usecases/nb3-2408.md)
 </td><td id=case-2418>
@@ -8352,7 +8377,7 @@ Infographic · 01][g]\
 [@createwithabs](usecases/nb3-2381.md)
 </td><td id=case-2409 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2ea4c4a6.jpg width=276>\
+[<img src=assets/nb3/2409.jpg width=276>\
 Infographic · 05][g]\
 [@NeoJou](usecases/nb3-2409.md)
 </td></tr><tr><td id=case-2432>
@@ -9171,9 +9196,9 @@ Compare extra-wide image aspect ratios][g]\
 
 ### 🛠️ Core Capabilities
 
-[Visual Perception](#perception) (93) · [Layer Separation](#layers) (59)
+[Visual Perception](#perception) (93) · [Layer Separation](#layers) (60)
 
-[Editable SVG](#svg) (17) · [Local & Multi-turn Editing](#editing) (114)
+[Editable SVG](#svg) (17) · [Local & Multi-turn Editing](#editing) (115)
 
 <a id="perception"></a>
 
@@ -9653,7 +9678,22 @@ Extract pose, depth, clothes and background][g]\
 #### Layer Separation
 
 <table><tbody valign=top>
-<tr><td id=case-2194 width=33%>
+<tr><td id=case-2463 width=33%>
+
+[<img src=assets/nb3/2463.jpg width=276>\
+New Year card layers][g]\
+[@sll_gametoai](usecases/nb3-2463.md)
+</td><td id=case-52 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
+[Convert a generated image into layers][g]\
+[@kristofcreative](usecases/52.md)
+</td><td id=case-30 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
+[Split a complex fashion image into four layers][g]\
+[@ximanuki](usecases/30.md)
+</td></tr><tr><td id=case-2194 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif width=276>][g]\
 [Layer separation · 🧴][g]\
@@ -9938,17 +9978,7 @@ Use Nano Banana 3 transparency through the AI SDK][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]\
 [Test layer controls interactively][g]\
 [@timourxyz](usecases/56.md)
-</td></tr><tr><td id=case-52>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
-[Convert a generated image into layers][g]\
-[@kristofcreative](usecases/52.md)
-</td><td id=case-30>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
-[Split a complex fashion image into four layers][g]\
-[@ximanuki](usecases/30.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -10059,19 +10089,19 @@ Night skyline backdrop][g]\
 [<img src=assets/nb3/2451.jpg width=276>\
 Snow globe portrait][g]\
 [@aitela3d](usecases/nb3-2451.md)
-</td><td id=case-11 width=33%>
+</td><td id=case-2461 width=33%>
 
-[<img src=assets/nb3/11.jpg width=276>\
-Place handwriting on one of three coloured bananas][g]\
-[@fofrAI](usecases/11.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96d306bb4883.gif width=276>][g]\
+[Change just the costume][g]\
+[@toyopi_unravel](usecases/nb3-2461.md)
 </td></tr><tr><td id=case-2404 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/228c3988d4.jpg width=276>\
+[<img src=assets/nb3/2404.jpg width=276>\
 Relative scale · 03][g]\
 [@NickEMoran](usecases/nb3-2404.md)
 </td><td id=case-2405 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e01e071bc4.jpg width=276>\
+[<img src=assets/nb3/2405.jpg width=276>\
 Style transfer · 01][g]\
 [@russellgoodson1](usecases/nb3-2405.md)
 </td><td id=case-2406 width=33%>
@@ -10081,7 +10111,7 @@ Style transfer · 01][g]\
 [@haru_ai_numa](usecases/nb3-2406.md)
 </td></tr><tr><td id=case-2407>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac5fcff1ec.jpg width=276>\
+[<img src=assets/nb3/2407.jpg width=276>\
 Interface icons · One UI][g]\
 [@yoboigucci2](usecases/nb3-2407.md)
 </td><td id=case-2414>
@@ -10619,7 +10649,12 @@ Replace small details and the background in a photo][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]\
 [Compare fifty consecutive edits against Nano Banana 2.1][g]\
 [@alecwilcock](usecases/63.md)
-</td></tr>
+</td></tr><tr><td id=case-11>
+
+[<img src=assets/nb3/11.jpg width=276>\
+Place handwriting on one of three coloured bananas][g]\
+[@fofrAI](usecases/11.md)
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -10642,6 +10677,21 @@ Akashi arcade][g]\
 [<img src=assets/nb3/2458.jpg width=276>\
 Midair pose test][g]\
 [@ikemen872](usecases/nb3-2458.md)
+</td></tr><tr><td id=case-2465>
+
+[<img src=assets/nb3/2465.jpg width=276>\
+Game UI reconstruction][g]\
+[@Jessie19_0509](usecases/nb3-2465.md)
+</td><td id=case-24>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
+[Follow five prompts in a Picsart forge demo][g]\
+[@Picsart](usecases/24.md)
+</td><td id=case-10>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
+Generate a mock financial analyst screen][g]\
+[@venturetwins](usecases/10.md)
 </td></tr><tr><td id=case-2352 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d19f19bd.jpg width=276>\
@@ -10699,32 +10749,32 @@ Portrait · 06][g]\
 [@punkhuri1](usecases/nb3-2389.md)
 </td><td id=case-2390>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6df65e0e.jpg width=276>\
+[<img src=assets/nb3/2390.jpg width=276>\
 Portrait · 07][g]\
 [@punkhuri1](usecases/nb3-2390.md)
 </td></tr><tr><td id=case-2391>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e852413be9.jpg width=276>\
+[<img src=assets/nb3/2391.jpg width=276>\
 Portrait · 08][g]\
 [@punkhuri1](usecases/nb3-2391.md)
 </td><td id=case-2392>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7873ce8f0c.jpg width=276>\
+[<img src=assets/nb3/2392.jpg width=276>\
 Portrait · 09][g]\
 [@punkhuri1](usecases/nb3-2392.md)
 </td><td id=case-2393>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d071cba13.jpg width=276>\
+[<img src=assets/nb3/2393.jpg width=276>\
 Portrait · 10][g]\
 [@punkhuri1](usecases/nb3-2393.md)
 </td></tr><tr><td id=case-2394>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97ff5b5fe9.jpg width=276>\
+[<img src=assets/nb3/2394.jpg width=276>\
 Portrait · 11][g]\
 [@punkhuri1](usecases/nb3-2394.md)
 </td><td id=case-2401>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c0770979.jpg width=276>\
+[<img src=assets/nb3/2401.jpg width=276>\
 Visual comparison · 03][g]\
 [@dthomasprice](usecases/nb3-2401.md)
 </td><td id=case-2410>
@@ -12637,25 +12687,15 @@ Test Japanese text, illustration, and reference style][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 Ask for realism, style switching and humour][g]\
 [@chetaslua](usecases/36.md)
-</td></tr><tr><td id=case-24>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
-[Follow five prompts in a Picsart forge demo][g]\
-[@Picsart](usecases/24.md)
-</td><td id=case-10>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
-Generate a mock financial analyst screen][g]\
-[@venturetwins](usecases/10.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ Cases with original prompts (510)</summary>
+<summary>✍️ Cases with original prompts (511)</summary>
 
-[2458](usecases/nb3-2458.md) [2451](usecases/nb3-2451.md) [2445](usecases/nb3-2445.md) [2437](usecases/nb3-2437.md) [2425](usecases/nb3-2425.md) [2423](usecases/nb3-2423.md) [2421](usecases/nb3-2421.md) [2419](usecases/nb3-2419.md) [2413](usecases/nb3-2413.md) [2412](usecases/nb3-2412.md) [2402](usecases/nb3-2402.md) [2401](usecases/nb3-2401.md) [2395](usecases/nb3-2395.md) [2394](usecases/nb3-2394.md) [2393](usecases/nb3-2393.md) [2392](usecases/nb3-2392.md) [2391](usecases/nb3-2391.md) [2390](usecases/nb3-2390.md) [2389](usecases/nb3-2389.md) [2388](usecases/nb3-2388.md) [2387](usecases/nb3-2387.md) [2384](usecases/nb3-2384.md) [2383](usecases/nb3-2383.md) [2370](usecases/nb3-2370.md) [2354](usecases/nb3-2354.md) [2353](usecases/nb3-2353.md) [2352](usecases/nb3-2352.md) [2349](usecases/nb3-2349.md) [2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](usecases/nb3-2110.md) [2109](usecases/nb3-2109.md) [2105](usecases/nb3-2105.md) [2104](usecases/nb3-2104.md) [2103](usecases/nb3-2103.md) [2102](usecases/nb3-2102.md) [2101](usecases/nb3-2101.md) [2096](usecases/nb3-2096.md) [2089](usecases/nb3-2089.md) [2075](usecases/nb3-2075.md) [2074](usecases/nb3-2074.md) [2073](usecases/nb3-2073.md) [2072](usecases/nb3-2072.md) [2071](usecases/nb3-2071.md) [2070](usecases/nb3-2070.md) [2069](usecases/nb3-2069.md) [2068](usecases/nb3-2068.md) [2067](usecases/nb3-2067.md) [2050](usecases/nb3-2050.md) [2047](usecases/nb3-2047.md) [2046](usecases/nb3-2046.md) [2022](usecases/nb3-2022.md) [2019](usecases/nb3-2019.md) [2015](usecases/nb3-2015.md) [2012](usecases/nb3-2012.md) [2007](usecases/nb3-2007.md) [2005](usecases/nb3-2005.md) [1989](usecases/nb3-1989.md) [1983](usecases/nb3-1983.md) [1982](usecases/nb3-1982.md) [1981](usecases/nb3-1981.md) [1980](usecases/nb3-1980.md) [1979](usecases/nb3-1979.md) [1978](usecases/nb3-1978.md) [1977](usecases/nb3-1977.md) [1976](usecases/nb3-1976.md) [1975](usecases/nb3-1975.md) [1974](usecases/nb3-1974.md) [1973](usecases/nb3-1973.md) [1972](usecases/nb3-1972.md) [1971](usecases/nb3-1971.md) [1970](usecases/nb3-1970.md) [1969](usecases/nb3-1969.md) [1966](usecases/nb3-1966.md) [1944](usecases/nb3-1944.md) [1923](usecases/nb3-1923.md) [1905](usecases/nb3-1905.md) [1902](usecases/nb3-1902.md) [1901](usecases/nb3-1901.md) [1900](usecases/nb3-1900.md) [1899](usecases/nb3-1899.md) [1898](usecases/nb3-1898.md) [1897](usecases/nb3-1897.md) [1896](usecases/nb3-1896.md) [1895](usecases/nb3-1895.md) [1894](usecases/nb3-1894.md) [1893](usecases/nb3-1893.md) [1892](usecases/nb3-1892.md) [1891](usecases/nb3-1891.md) [1890](usecases/nb3-1890.md) [1889](usecases/nb3-1889.md) [1888](usecases/nb3-1888.md) [1887](usecases/nb3-1887.md) [1886](usecases/nb3-1886.md) [1885](usecases/nb3-1885.md) [1884](usecases/nb3-1884.md) [1883](usecases/nb3-1883.md) [1882](usecases/nb3-1882.md) [1881](usecases/nb3-1881.md) [1880](usecases/nb3-1880.md) [1879](usecases/nb3-1879.md) [1878](usecases/nb3-1878.md) [1877](usecases/nb3-1877.md) [1876](usecases/nb3-1876.md) [1875](usecases/nb3-1875.md) [1874](usecases/nb3-1874.md) [1873](usecases/nb3-1873.md) [1872](usecases/nb3-1872.md) [1871](usecases/nb3-1871.md) [1870](usecases/nb3-1870.md) [1869](usecases/nb3-1869.md) [1860](usecases/nb3-1860.md) [1859](usecases/nb3-1859.md) [1858](usecases/nb3-1858.md) [1857](usecases/nb3-1857.md) [1856](usecases/nb3-1856.md) [1855](usecases/nb3-1855.md) [1854](usecases/nb3-1854.md) [1853](usecases/nb3-1853.md) [1852](usecases/nb3-1852.md) [1851](usecases/nb3-1851.md) [1850](usecases/nb3-1850.md) [1849](usecases/nb3-1849.md) [1848](usecases/nb3-1848.md) [1847](usecases/nb3-1847.md) [1846](usecases/nb3-1846.md) [1845](usecases/nb3-1845.md) [1844](usecases/nb3-1844.md) [1843](usecases/nb3-1843.md) [1842](usecases/nb3-1842.md) [1841](usecases/nb3-1841.md) [1840](usecases/nb3-1840.md) [1816](usecases/nb3-1816.md) [1813](usecases/nb3-1813.md) [1797](usecases/nb3-1797.md) [1794](usecases/nb3-1794.md) [1788](usecases/nb3-1788.md) [1787](usecases/nb3-1787.md) [1761](usecases/nb3-1761.md) [1760](usecases/nb3-1760.md) [1746](usecases/nb3-1746.md) [1742](usecases/nb3-1742.md) [1740](usecases/nb3-1740.md) [1739](usecases/nb3-1739.md) [1735](usecases/nb3-1735.md) [1733](usecases/nb3-1733.md) [1728](usecases/nb3-1728.md) [1727](usecases/nb3-1727.md) [1726](usecases/nb3-1726.md) [1720](usecases/nb3-1720.md) [1710](usecases/nb3-1710.md) [1709](usecases/nb3-1709.md) [1700](usecases/nb3-1700.md) [1698](usecases/nb3-1698.md) [1694](usecases/nb3-1694.md) [1693](usecases/nb3-1693.md) [1686](usecases/nb3-1686.md) [1685](usecases/nb3-1685.md) [1680](usecases/nb3-1680.md) [1675](usecases/nb3-1675.md) [1668](usecases/nb3-1668.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
+[2466](usecases/nb3-2466.md) [2458](usecases/nb3-2458.md) [2451](usecases/nb3-2451.md) [2445](usecases/nb3-2445.md) [2437](usecases/nb3-2437.md) [2425](usecases/nb3-2425.md) [2423](usecases/nb3-2423.md) [2421](usecases/nb3-2421.md) [2419](usecases/nb3-2419.md) [2413](usecases/nb3-2413.md) [2412](usecases/nb3-2412.md) [2402](usecases/nb3-2402.md) [2401](usecases/nb3-2401.md) [2395](usecases/nb3-2395.md) [2394](usecases/nb3-2394.md) [2393](usecases/nb3-2393.md) [2392](usecases/nb3-2392.md) [2391](usecases/nb3-2391.md) [2390](usecases/nb3-2390.md) [2389](usecases/nb3-2389.md) [2388](usecases/nb3-2388.md) [2387](usecases/nb3-2387.md) [2384](usecases/nb3-2384.md) [2383](usecases/nb3-2383.md) [2370](usecases/nb3-2370.md) [2354](usecases/nb3-2354.md) [2353](usecases/nb3-2353.md) [2352](usecases/nb3-2352.md) [2349](usecases/nb3-2349.md) [2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](usecases/nb3-2110.md) [2109](usecases/nb3-2109.md) [2105](usecases/nb3-2105.md) [2104](usecases/nb3-2104.md) [2103](usecases/nb3-2103.md) [2102](usecases/nb3-2102.md) [2101](usecases/nb3-2101.md) [2096](usecases/nb3-2096.md) [2089](usecases/nb3-2089.md) [2075](usecases/nb3-2075.md) [2074](usecases/nb3-2074.md) [2073](usecases/nb3-2073.md) [2072](usecases/nb3-2072.md) [2071](usecases/nb3-2071.md) [2070](usecases/nb3-2070.md) [2069](usecases/nb3-2069.md) [2068](usecases/nb3-2068.md) [2067](usecases/nb3-2067.md) [2050](usecases/nb3-2050.md) [2047](usecases/nb3-2047.md) [2046](usecases/nb3-2046.md) [2022](usecases/nb3-2022.md) [2019](usecases/nb3-2019.md) [2015](usecases/nb3-2015.md) [2012](usecases/nb3-2012.md) [2007](usecases/nb3-2007.md) [2005](usecases/nb3-2005.md) [1989](usecases/nb3-1989.md) [1983](usecases/nb3-1983.md) [1982](usecases/nb3-1982.md) [1981](usecases/nb3-1981.md) [1980](usecases/nb3-1980.md) [1979](usecases/nb3-1979.md) [1978](usecases/nb3-1978.md) [1977](usecases/nb3-1977.md) [1976](usecases/nb3-1976.md) [1975](usecases/nb3-1975.md) [1974](usecases/nb3-1974.md) [1973](usecases/nb3-1973.md) [1972](usecases/nb3-1972.md) [1971](usecases/nb3-1971.md) [1970](usecases/nb3-1970.md) [1969](usecases/nb3-1969.md) [1966](usecases/nb3-1966.md) [1944](usecases/nb3-1944.md) [1923](usecases/nb3-1923.md) [1905](usecases/nb3-1905.md) [1902](usecases/nb3-1902.md) [1901](usecases/nb3-1901.md) [1900](usecases/nb3-1900.md) [1899](usecases/nb3-1899.md) [1898](usecases/nb3-1898.md) [1897](usecases/nb3-1897.md) [1896](usecases/nb3-1896.md) [1895](usecases/nb3-1895.md) [1894](usecases/nb3-1894.md) [1893](usecases/nb3-1893.md) [1892](usecases/nb3-1892.md) [1891](usecases/nb3-1891.md) [1890](usecases/nb3-1890.md) [1889](usecases/nb3-1889.md) [1888](usecases/nb3-1888.md) [1887](usecases/nb3-1887.md) [1886](usecases/nb3-1886.md) [1885](usecases/nb3-1885.md) [1884](usecases/nb3-1884.md) [1883](usecases/nb3-1883.md) [1882](usecases/nb3-1882.md) [1881](usecases/nb3-1881.md) [1880](usecases/nb3-1880.md) [1879](usecases/nb3-1879.md) [1878](usecases/nb3-1878.md) [1877](usecases/nb3-1877.md) [1876](usecases/nb3-1876.md) [1875](usecases/nb3-1875.md) [1874](usecases/nb3-1874.md) [1873](usecases/nb3-1873.md) [1872](usecases/nb3-1872.md) [1871](usecases/nb3-1871.md) [1870](usecases/nb3-1870.md) [1869](usecases/nb3-1869.md) [1860](usecases/nb3-1860.md) [1859](usecases/nb3-1859.md) [1858](usecases/nb3-1858.md) [1857](usecases/nb3-1857.md) [1856](usecases/nb3-1856.md) [1855](usecases/nb3-1855.md) [1854](usecases/nb3-1854.md) [1853](usecases/nb3-1853.md) [1852](usecases/nb3-1852.md) [1851](usecases/nb3-1851.md) [1850](usecases/nb3-1850.md) [1849](usecases/nb3-1849.md) [1848](usecases/nb3-1848.md) [1847](usecases/nb3-1847.md) [1846](usecases/nb3-1846.md) [1845](usecases/nb3-1845.md) [1844](usecases/nb3-1844.md) [1843](usecases/nb3-1843.md) [1842](usecases/nb3-1842.md) [1841](usecases/nb3-1841.md) [1840](usecases/nb3-1840.md) [1816](usecases/nb3-1816.md) [1813](usecases/nb3-1813.md) [1797](usecases/nb3-1797.md) [1794](usecases/nb3-1794.md) [1788](usecases/nb3-1788.md) [1787](usecases/nb3-1787.md) [1761](usecases/nb3-1761.md) [1760](usecases/nb3-1760.md) [1746](usecases/nb3-1746.md) [1742](usecases/nb3-1742.md) [1740](usecases/nb3-1740.md) [1739](usecases/nb3-1739.md) [1735](usecases/nb3-1735.md) [1733](usecases/nb3-1733.md) [1728](usecases/nb3-1728.md) [1727](usecases/nb3-1727.md) [1726](usecases/nb3-1726.md) [1720](usecases/nb3-1720.md) [1710](usecases/nb3-1710.md) [1709](usecases/nb3-1709.md) [1700](usecases/nb3-1700.md) [1698](usecases/nb3-1698.md) [1694](usecases/nb3-1694.md) [1693](usecases/nb3-1693.md) [1686](usecases/nb3-1686.md) [1685](usecases/nb3-1685.md) [1680](usecases/nb3-1680.md) [1675](usecases/nb3-1675.md) [1668](usecases/nb3-1668.md) [1664](usecases/nb3-1664.md) [1663](usecases/nb3-1663.md) [1662](usecases/nb3-1662.md) [1661](usecases/nb3-1661.md) [1660](usecases/nb3-1660.md) [1659](usecases/nb3-1659.md) [1658](usecases/nb3-1658.md) [1651](usecases/nb3-1651.md) [1650](usecases/nb3-1650.md) [1646](usecases/nb3-1646.md) [1645](usecases/nb3-1645.md) [1644](usecases/nb3-1644.md) [1639](usecases/nb3-1639.md) [1630](usecases/nb3-1630.md) [1624](usecases/nb3-1624.md) [1623](usecases/nb3-1623.md) [1616](usecases/nb3-1616.md) [1615](usecases/nb3-1615.md) [1612](usecases/nb3-1612.md) [1604](usecases/nb3-1604.md) [1601](usecases/nb3-1601.md) [1599](usecases/nb3-1599.md) [1594](usecases/nb3-1594.md) [1583](usecases/nb3-1583.md) [1581](usecases/nb3-1581.md) [1552](usecases/nb3-1552.md) [1548](usecases/nb3-1548.md) [1547](usecases/nb3-1547.md) [1546](usecases/nb3-1546.md) [1545](usecases/nb3-1545.md) [1539](usecases/nb3-1539.md) [1533](usecases/nb3-1533.md) [1530](usecases/nb3-1530.md) [1529](usecases/nb3-1529.md) [1528](usecases/nb3-1528.md) [1526](usecases/nb3-1526.md) [1525](usecases/nb3-1525.md) [1524](usecases/nb3-1524.md) [1523](usecases/nb3-1523.md) [1522](usecases/nb3-1522.md) [1521](usecases/nb3-1521.md) [1520](usecases/nb3-1520.md) [1519](usecases/nb3-1519.md) [1518](usecases/nb3-1518.md) [1517](usecases/nb3-1517.md) [1516](usecases/nb3-1516.md) [1515](usecases/nb3-1515.md) [1514](usecases/nb3-1514.md) [1513](usecases/nb3-1513.md) [1512](usecases/nb3-1512.md) [1506](usecases/nb3-1506.md) [1505](usecases/nb3-1505.md) [1503](usecases/nb3-1503.md) [1495](usecases/nb3-1495.md) [1491](usecases/nb3-1491.md) [1482](usecases/nb3-1482.md) [1481](usecases/nb3-1481.md) [1479](usecases/nb3-1479.md) [1438](usecases/nb3-1438.md) [1433](usecases/nb3-1433.md) [1420](usecases/nb3-1420.md) [1419](usecases/nb3-1419.md) [1418](usecases/nb3-1418.md) [1417](usecases/nb3-1417.md) [1416](usecases/nb3-1416.md) [1415](usecases/nb3-1415.md) [1414](usecases/nb3-1414.md) [1413](usecases/nb3-1413.md) [1412](usecases/nb3-1412.md) [1411](usecases/nb3-1411.md) [1410](usecases/nb3-1410.md) [1403](usecases/nb3-1403.md) [1394](usecases/nb3-1394.md) [1393](usecases/nb3-1393.md) [1390](usecases/nb3-1390.md) [1389](usecases/nb3-1389.md) [1383](usecases/nb3-1383.md) [1382](usecases/nb3-1382.md) [1375](usecases/nb3-1375.md) [1361](usecases/nb3-1361.md) [1331](usecases/nb3-1331.md) [1323](usecases/nb3-1323.md) [1322](usecases/nb3-1322.md) [1321](usecases/nb3-1321.md) [1320](usecases/nb3-1320.md) [1319](usecases/nb3-1319.md) [1318](usecases/nb3-1318.md) [1317](usecases/nb3-1317.md) [1316](usecases/nb3-1316.md) [1315](usecases/nb3-1315.md) [1314](usecases/nb3-1314.md) [1313](usecases/nb3-1313.md) [1312](usecases/nb3-1312.md) [1311](usecases/nb3-1311.md) [1310](usecases/nb3-1310.md) [1309](usecases/nb3-1309.md) [1308](usecases/nb3-1308.md) [1307](usecases/nb3-1307.md) [1305](usecases/nb3-1305.md) [1301](usecases/nb3-1301.md) [1297](usecases/nb3-1297.md) [1296](usecases/nb3-1296.md) [1293](usecases/nb3-1293.md) [1292](usecases/nb3-1292.md) [1289](usecases/nb3-1289.md) [1285](usecases/nb3-1285.md) [1274](usecases/nb3-1274.md) [1264](usecases/nb3-1264.md) [1253](usecases/nb3-1253.md) [1230](usecases/nb3-1230.md) [1207](usecases/nb3-1207.md) [1168](usecases/nb3-1168.md) [1167](usecases/nb3-1167.md) [1166](usecases/nb3-1166.md) [1165](usecases/nb3-1165.md) [1162](usecases/nb3-1162.md) [1160](usecases/nb3-1160.md) [1159](usecases/nb3-1159.md) [1158](usecases/nb3-1158.md) [1157](usecases/nb3-1157.md) [1156](usecases/nb3-1156.md) [1155](usecases/nb3-1155.md) [1154](usecases/nb3-1154.md) [1153](usecases/nb3-1153.md) [1152](usecases/nb3-1152.md) [1151](usecases/nb3-1151.md) [1150](usecases/nb3-1150.md) [1146](usecases/nb3-1146.md) [1139](usecases/nb3-1139.md) [1131](usecases/nb3-1131.md) [1127](usecases/nb3-1127.md) [1104](usecases/nb3-1104.md) [1101](usecases/nb3-1101.md) [1097](usecases/nb3-1097.md) [1096](usecases/nb3-1096.md) [1095](usecases/nb3-1095.md) [1091](usecases/nb3-1091.md) [1089](usecases/nb3-1089.md) [1088](usecases/nb3-1088.md) [1087](usecases/nb3-1087.md) [1086](usecases/nb3-1086.md) [1085](usecases/nb3-1085.md) [1083](usecases/nb3-1083.md) [1082](usecases/nb3-1082.md) [1078](usecases/nb3-1078.md) [1076](usecases/nb3-1076.md) [1074](usecases/nb3-1074.md) [1071](usecases/nb3-1071.md) [1064](usecases/nb3-1064.md) [1060](usecases/nb3-1060.md) [1055](usecases/nb3-1055.md) [1054](usecases/nb3-1054.md) [1053](usecases/nb3-1053.md) [1052](usecases/nb3-1052.md) [1038](usecases/nb3-1038.md) [1036](usecases/nb3-1036.md) [1034](usecases/nb3-1034.md) [1023](usecases/nb3-1023.md) [1022](usecases/nb3-1022.md) [988](usecases/nb3-988.md) [960](usecases/nb3-960.md) [957](usecases/nb3-957.md) [950](usecases/nb3-950.md) [949](usecases/nb3-949.md) [947](usecases/nb3-947.md) [945](usecases/nb3-945.md) [944](usecases/nb3-944.md) [943](usecases/nb3-943.md) [940](usecases/nb3-940.md) [938](usecases/nb3-938.md) [934](usecases/nb3-934.md) [933](usecases/nb3-933.md) [932](usecases/nb3-932.md) [931](usecases/nb3-931.md) [930](usecases/nb3-930.md) [929](usecases/nb3-929.md) [928](usecases/nb3-928.md) [924](usecases/nb3-924.md) [923](usecases/nb3-923.md) [920](usecases/nb3-920.md) [913](usecases/nb3-913.md) [899](usecases/nb3-899.md) [874](usecases/nb3-874.md) [860](usecases/nb3-860.md) [856](usecases/nb3-856.md) [840](usecases/nb3-840.md) [838](usecases/nb3-838.md) [826](usecases/nb3-826.md) [825](usecases/nb3-825.md) [817](usecases/nb3-817.md) [810](usecases/nb3-810.md) [807](usecases/nb3-807.md) [800](usecases/nb3-800.md) [794](usecases/nb3-794.md) [793](usecases/nb3-793.md) [792](usecases/nb3-792.md) [784](usecases/nb3-784.md) [771](usecases/nb3-771.md) [768](usecases/nb3-768.md) [767](usecases/nb3-767.md) [757](usecases/nb3-757.md) [755](usecases/nb3-755.md) [753](usecases/nb3-753.md) [748](usecases/nb3-748.md) [742](usecases/nb3-742.md) [738](usecases/nb3-738.md) [733](usecases/nb3-733.md) [731](usecases/nb3-731.md) [729](usecases/nb3-729.md) [710](usecases/nb3-710.md) [696](usecases/nb3-696.md) [691](usecases/nb3-691.md) [630](usecases/630.md) [629](usecases/629.md) [578](usecases/578.md) [550](usecases/550.md) [538](usecases/538.md) [535](usecases/535.md) [511](usecases/511.md) [509](usecases/509.md) [505](usecases/505.md) [458](usecases/458.md) [460](usecases/460.md) [471](usecases/471.md) [490](usecases/490.md) [456](usecases/456.md) [455](usecases/455.md) [451](usecases/451.md) [447](usecases/447.md) [446](usecases/446.md) [422](usecases/422.md) [420](usecases/420.md) [411](usecases/411.md) [397](usecases/397.md) [395](usecases/395.md) [390](usecases/390.md) [389](usecases/389.md) [385](usecases/385.md) [368](usecases/368.md) [365](usecases/365.md) [364](usecases/364.md) [318](usecases/318.md) [310](usecases/310.md) [303](usecases/303.md) [293](usecases/293.md) [286](usecases/286.md) [280](usecases/280.md) [261](usecases/261.md) [260](usecases/260.md) [254](usecases/254.md) [250](usecases/250.md) [249](usecases/249.md) [239](usecases/239.md) [235](usecases/235.md) [219](usecases/219.md) [218](usecases/218.md) [212](usecases/212.md) [1](usecases/1.md) [2](usecases/2.md) [3](usecases/3.md) [4](usecases/4.md) [5](usecases/5.md) [6](usecases/6.md) [7](usecases/7.md) [8](usecases/8.md) [9](usecases/9.md) [10](usecases/10.md) [11](usecases/11.md) [12](usecases/12.md) [13](usecases/13.md) [14](usecases/14.md) [15](usecases/15.md) [16](usecases/16.md) [17](usecases/17.md) [18](usecases/18.md) [19](usecases/19.md) [20](usecases/20.md) [21](usecases/21.md) [22](usecases/22.md) [23](usecases/23.md) [24](usecases/24.md) [25](usecases/25.md) [26](usecases/26.md) [27](usecases/27.md) [28](usecases/28.md) [29](usecases/29.md) [30](usecases/30.md) [31](usecases/31.md) [32](usecases/32.md) [33](usecases/33.md) [34](usecases/34.md) [35](usecases/35.md) [36](usecases/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -12739,7 +12779,7 @@ Generate a mock financial analyst screen][g]\
 
 **Explore real Nano Banana 3 workflows and original prompts.**
 
-[Nano Banana 3 Gallery](#nano-banana-3-gallery) (2436) · [Nano Banana 2 Prompt Gallery](#nano-banana-2-gallery) (96)
+[Nano Banana 3 Gallery](#nano-banana-3-gallery) (2444) · [Nano Banana 2 Prompt Gallery](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 

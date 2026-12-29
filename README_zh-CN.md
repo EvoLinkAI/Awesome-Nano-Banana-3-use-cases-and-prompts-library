@@ -79,35 +79,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 目录</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 案例画廊](#nano-banana-3-gallery) (2436)
+- [🎬 Nano Banana 3 案例画廊](#nano-banana-3-gallery) (2444)
   - [🎭 Live2D · 可交互的 2D](#live2d) (211)
-  - [🌐 网页设计](#web) (194)
+  - [🌐 网页设计](#web) (195)
     - [视差网页](#web-parallax) (49)
-    - [交互式网页](#web-interactive) (145)
-  - [🎮 游戏开发](#game-assets) (259)
-    - [精灵图与图集](#game-sprites) (92)
+    - [交互式网页](#web-interactive) (146)
+  - [🎮 游戏开发](#game-assets) (261)
+    - [精灵图与图集](#game-sprites) (94)
     - [可玩游戏](#game-playable) (77)
     - [场景与其他游戏素材](#game-scenes) (90)
   - [🧊 3D 贴图与 Blender](#3d-texture-blender) (152)
-  - [🎨 专业设计](#design) (872)
+  - [🎨 专业设计](#design) (874)
     - [品牌与广告](#branding) (57)
     - [电商与样机](#ecommerce) (63)
     - [海报与平面设计](#posters) (65)
     - [2.5D 立体海报与卡片](#poster-25d) (43)
-    - [角色与插画](#illustration) (173)
+    - [角色与插画](#illustration) (175)
     - [摄影与精修](#photography) (189)
     - [分镜与动态设计](#storyboards) (200)
     - [信息可视化](#data-viz) (44)
     - [建筑与室内设计](#architecture) (38)
   - [💬 漫画](#comics) (57)
   - [🌍 360° 全景与 VR](#panoramas) (21)
-  - [🛠️ 核心能力](#capabilities) (283)
+  - [🛠️ 核心能力](#capabilities) (285)
     - [视觉感知](#perception) (93)
-    - [图层拆分](#layers) (59)
+    - [图层拆分](#layers) (60)
     - [可编辑矢量图（SVG）](#svg) (17)
-    - [局部与多轮编辑](#editing) (114)
-  - [🧪 对照与局限](#comparisons) (404)
-  - [✍️ 有原始提示词的案例](#prompts) (510)
+    - [局部与多轮编辑](#editing) (115)
+  - [🧪 对照与局限](#comparisons) (405)
+  - [✍️ 有原始提示词的案例](#prompts) (511)
 - [🍌 Nano Banana 2 提示词画廊](#nano-banana-2-gallery) (96)
   - [📸 产品摄影](#category-1) (2)
   - [👤 写实与人像](#category-2) (8)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 案例画廊
 
-共 2436 个案例，其中 510 个附有原始提示词。
+共 2444 个案例，其中 511 个附有原始提示词。
 
 点击 @作者名 查看案例详情与原始来源。
 
@@ -1215,7 +1215,7 @@ Antigravity 绑定记录][g]\
 
 ### 🌐 网页设计
 
-[视差网页](#web-parallax) (49) · [交互式网页](#web-interactive) (145)
+[视差网页](#web-parallax) (49) · [交互式网页](#web-interactive) (146)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="社区网站案例（30 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ 社区网站案例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="视差 Skill（34 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ 视差 Skill（34 秒）</a></sub></td></tr>
@@ -1494,7 +1494,22 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### 交互式网页
 
 <table><tbody valign=top>
-<tr><td id=case-2382 width=33%>
+<tr><td id=case-2462 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1937d9fa0594.gif width=276>][g]\
+[抛掷灯塔硬币][g]\
+[@Sprcube](nano-banana-3/usecases/zh-CN/nb3-2462.md)
+</td><td id=case-87 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
+[单图变成可重打光的场景，再加入彩弹与发光球][g]\
+[@xikhar](usecases/zh-CN/87.md)
+</td><td id=case-23 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
+[东京爵士吧的底图与四种贴图][g]\
+[@m4lkxx](usecases/zh-CN/23.md)
+</td></tr><tr><td id=case-2382 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56c26d60d6.gif width=276>][g]\
 [网页交互预览 · 2027][g]\
@@ -2209,17 +2224,7 @@ Muse 聊天角色][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [从参考图制作透明游戏精灵][g]\
 [@fofrAI](usecases/zh-CN/88.md)
-</td><td id=case-87>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
-[单图变成可重打光的场景，再加入彩弹与发光球][g]\
-[@xikhar](usecases/zh-CN/87.md)
-</td></tr><tr><td id=case-23>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
-[东京爵士吧的底图与四种贴图][g]\
-[@m4lkxx](usecases/zh-CN/23.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -2227,7 +2232,7 @@ Muse 聊天角色][g]\
 
 ### 🎮 游戏开发
 
-[精灵图与图集](#game-sprites) (92) · [可玩游戏](#game-playable) (77) · [场景与其他游戏素材](#game-scenes) (90)
+[精灵图与图集](#game-sprites) (94) · [可玩游戏](#game-playable) (77) · [场景与其他游戏素材](#game-scenes) (90)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="社区游戏案例（28 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ 社区游戏案例（28 秒）</a></sub></td></tr>
@@ -2243,16 +2248,16 @@ Muse 聊天角色][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/253bdbda1cd4.gif width=276>][g]\
 [格斗动作帧][g]\
 [@igiveweb](nano-banana-3/usecases/zh-CN/nb3-2459.md)
-</td><td id=case-89 width=33%>
+</td><td id=case-2460 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]\
-[从骨架草图生成像素猫][g]\
-[@gtanczyk](usecases/zh-CN/89.md)
-</td><td id=case-88 width=33%>
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7f398b265b7.gif width=276>][g]\
+[战棋地图动作帧][g]\
+[@Lixlks](nano-banana-3/usecases/zh-CN/nb3-2460.md)
+</td><td id=case-2467 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
-[从参考图制作透明游戏精灵][g]\
-[@fofrAI](usecases/zh-CN/88.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05da091bb974.gif width=276>][g]\
+[像素皮肤动效][g]\
+[@offxaii](nano-banana-3/usecases/zh-CN/nb3-2467.md)
 </td></tr><tr><td id=case-2344 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc36396ba5.gif width=276>][g]\
@@ -2698,7 +2703,17 @@ Richa 街机动作][g]\
 [<img src=assets/nb3/102.jpg width=276>\
 在方格里生成一组体素模型图][g]\
 [@Angaisb\_](usecases/zh-CN/102.md)
-</td><td></td></tr>
+</td><td id=case-89>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63a2e85c9b.gif width=276>][g]\
+[从骨架草图生成像素猫][g]\
+[@gtanczyk](usecases/zh-CN/89.md)
+</td></tr><tr><td id=case-88>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
+[从参考图制作透明游戏精灵][g]\
+[@fofrAI](usecases/zh-CN/88.md)
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-playable"></a>
@@ -4325,7 +4340,7 @@ WebXR 厨房光照][g]\
 
 [品牌与广告](#branding) (57) · [电商与样机](#ecommerce) (63) · [海报与平面设计](#posters) (65)
 
-[2.5D 立体海报与卡片](#poster-25d) (43) · [角色与插画](#illustration) (173) · [摄影与精修](#photography) (189)
+[2.5D 立体海报与卡片](#poster-25d) (43) · [角色与插画](#illustration) (175) · [摄影与精修](#photography) (189)
 
 [分镜与动态设计](#storyboards) (200) · [信息可视化](#data-viz) (44) · [建筑与室内设计](#architecture) (38)
 
@@ -5516,7 +5531,22 @@ Peace Aid 海报排字][g]\
 [<img src=assets/nb3/2448.jpg width=276>\
 伏案写作][g]\
 [@ramon2020yuto](nano-banana-3/usecases/zh-CN/nb3-2448.md)
-</td><td id=case-4 width=33%>
+</td><td id=case-2464 width=33%>
+
+[<img src=assets/nb3/2464.jpg width=276>\
+骑士与龙设定稿][g]\
+[@minhoo_kim_](nano-banana-3/usecases/zh-CN/nb3-2464.md)
+</td></tr><tr><td id=case-2466>
+
+[<img src=assets/nb3/2466.jpg width=276>\
+灯芯绒小镇][g]\
+[@jey_jey_Japa](nano-banana-3/usecases/zh-CN/nb3-2466.md)
+</td><td id=case-44>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
+[用 Claude Code 调用模型拆人物部件][g]\
+[@grmchn4ai](usecases/zh-CN/44.md)
+</td><td id=case-4>
 
 [<img src=assets/nb3/4.jpg width=276>\
 只用一句日文指令拆插画][g]\
@@ -5543,7 +5573,7 @@ Peace Aid 海报排字][g]\
 [@createwithabs](nano-banana-3/usecases/zh-CN/nb3-2376.md)
 </td><td id=case-2402>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/574af7fd37.jpg width=276>\
+[<img src=assets/nb3/2402.jpg width=276>\
 插画 · Space Station V][g]\
 [@MillenniumTwain](nano-banana-3/usecases/zh-CN/nb3-2402.md)
 </td><td id=case-2420>
@@ -6366,12 +6396,7 @@ Weft 像素重构][g]\
 [<img src=assets/nb3/46.jpg width=276>\
 人物拆层时最难处理的发丝和耳朵][g]\
 [@88probs](usecases/zh-CN/46.md)
-</td><td id=case-44>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
-[用 Claude Code 调用模型拆人物部件][g]\
-[@grmchn4ai](usecases/zh-CN/44.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -7399,7 +7424,7 @@ Weft 像素重构][g]\
 [@Hoagie78Ai](nano-banana-3/usecases/zh-CN/nb3-2400.md)
 </td><td id=case-2408>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c0553cf3b.jpg width=276>\
+[<img src=assets/nb3/2408.jpg width=276>\
 角色设定图 · 01][g]\
 [@cyrilXBT](nano-banana-3/usecases/zh-CN/nb3-2408.md)
 </td><td id=case-2418>
@@ -8352,7 +8377,7 @@ AIReel 分镜][g]\
 [@createwithabs](nano-banana-3/usecases/zh-CN/nb3-2381.md)
 </td><td id=case-2409 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2ea4c4a6.jpg width=276>\
+[<img src=assets/nb3/2409.jpg width=276>\
 信息图 · 05][g]\
 [@NeoJou](nano-banana-3/usecases/zh-CN/nb3-2409.md)
 </td></tr><tr><td id=case-2432>
@@ -9171,9 +9196,9 @@ Go 与 Rust 入门图][g]\
 
 ### 🛠️ 核心能力
 
-[视觉感知](#perception) (93) · [图层拆分](#layers) (59)
+[视觉感知](#perception) (93) · [图层拆分](#layers) (60)
 
-[可编辑矢量图（SVG）](#svg) (17) · [局部与多轮编辑](#editing) (114)
+[可编辑矢量图（SVG）](#svg) (17) · [局部与多轮编辑](#editing) (115)
 
 <a id="perception"></a>
 
@@ -9653,7 +9678,22 @@ Google DeepMind 员工分享视觉感知示例][g]\
 #### 图层拆分
 
 <table><tbody valign=top>
-<tr><td id=case-2194 width=33%>
+<tr><td id=case-2463 width=33%>
+
+[<img src=assets/nb3/2463.jpg width=276>\
+贺卡背景分层][g]\
+[@sll_gametoai](nano-banana-3/usecases/zh-CN/nb3-2463.md)
+</td><td id=case-52 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
+[已经生成的图再转图层][g]\
+[@kristofcreative](usecases/zh-CN/52.md)
+</td><td id=case-30 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
+[把原图分成独立可用的四张图层][g]\
+[@ximanuki](usecases/zh-CN/30.md)
+</td></tr><tr><td id=case-2194 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif width=276>][g]\
 [图层拆分 · 🧴][g]\
@@ -9938,17 +9978,7 @@ AI SDK 与 Nano Banana 3 透明背景的开发集成][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]\
 [在编辑器里试用图层操作][g]\
 [@timourxyz](usecases/zh-CN/56.md)
-</td></tr><tr><td id=case-52>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
-[已经生成的图再转图层][g]\
-[@kristofcreative](usecases/zh-CN/52.md)
-</td><td id=case-30>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
-[把原图分成独立可用的四张图层][g]\
-[@ximanuki](usecases/zh-CN/30.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -10059,19 +10089,19 @@ SVG 姓名独立层][g]\
 [<img src=assets/nb3/2451.jpg width=276>\
 雪景球人像][g]\
 [@aitela3d](nano-banana-3/usecases/zh-CN/nb3-2451.md)
-</td><td id=case-11 width=33%>
+</td><td id=case-2461 width=33%>
 
-[<img src=assets/nb3/11.jpg width=276>\
-指定三根香蕉的颜色和手写字位置][g]\
-[@fofrAI](usecases/zh-CN/11.md)
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96d306bb4883.gif width=276>][g]\
+[分层换装][g]\
+[@toyopi_unravel](nano-banana-3/usecases/zh-CN/nb3-2461.md)
 </td></tr><tr><td id=case-2404 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/228c3988d4.jpg width=276>\
+[<img src=assets/nb3/2404.jpg width=276>\
 物体比例 · 03][g]\
 [@NickEMoran](nano-banana-3/usecases/zh-CN/nb3-2404.md)
 </td><td id=case-2405 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e01e071bc4.jpg width=276>\
+[<img src=assets/nb3/2405.jpg width=276>\
 风格迁移 · 01][g]\
 [@russellgoodson1](nano-banana-3/usecases/zh-CN/nb3-2405.md)
 </td><td id=case-2406 width=33%>
@@ -10081,7 +10111,7 @@ SVG 姓名独立层][g]\
 [@haru_ai_numa](nano-banana-3/usecases/zh-CN/nb3-2406.md)
 </td></tr><tr><td id=case-2407>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac5fcff1ec.jpg width=276>\
+[<img src=assets/nb3/2407.jpg width=276>\
 界面图标 · One UI][g]\
 [@yoboigucci2](nano-banana-3/usecases/zh-CN/nb3-2407.md)
 </td><td id=case-2414>
@@ -10619,7 +10649,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]\
 [把上一次输出作为输入，连续编辑 50 次][g]\
 [@alecwilcock](usecases/zh-CN/63.md)
-</td></tr>
+</td></tr><tr><td id=case-11>
+
+[<img src=assets/nb3/11.jpg width=276>\
+指定三根香蕉的颜色和手写字位置][g]\
+[@fofrAI](usecases/zh-CN/11.md)
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -10642,6 +10677,21 @@ Gemini 三组局部编辑实测][g]\
 [<img src=assets/nb3/2458.jpg width=276>\
 悬空姿势对比][g]\
 [@ikemen872](nano-banana-3/usecases/zh-CN/nb3-2458.md)
+</td></tr><tr><td id=case-2465>
+
+[<img src=assets/nb3/2465.jpg width=276>\
+游戏界面还原][g]\
+[@Jessie19_0509](nano-banana-3/usecases/zh-CN/nb3-2465.md)
+</td><td id=case-24>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
+[铁匠铺的五组物件生成][g]\
+[@Picsart](usecases/zh-CN/24.md)
+</td><td id=case-10>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
+生成分析师做 Google 估值的电脑截图][g]\
+[@venturetwins](usecases/zh-CN/10.md)
 </td></tr><tr><td id=case-2352 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d19f19bd.jpg width=276>\
@@ -10699,32 +10749,32 @@ Gemini 三组局部编辑实测][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2389.md)
 </td><td id=case-2390>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6df65e0e.jpg width=276>\
+[<img src=assets/nb3/2390.jpg width=276>\
 人像 · 07][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2390.md)
 </td></tr><tr><td id=case-2391>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e852413be9.jpg width=276>\
+[<img src=assets/nb3/2391.jpg width=276>\
 人像 · 08][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2391.md)
 </td><td id=case-2392>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7873ce8f0c.jpg width=276>\
+[<img src=assets/nb3/2392.jpg width=276>\
 人像 · 09][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2392.md)
 </td><td id=case-2393>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d071cba13.jpg width=276>\
+[<img src=assets/nb3/2393.jpg width=276>\
 人像 · 10][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2393.md)
 </td></tr><tr><td id=case-2394>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97ff5b5fe9.jpg width=276>\
+[<img src=assets/nb3/2394.jpg width=276>\
 人像 · 11][g]\
 [@punkhuri1](nano-banana-3/usecases/zh-CN/nb3-2394.md)
 </td><td id=case-2401>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33c0770979.jpg width=276>\
+[<img src=assets/nb3/2401.jpg width=276>\
 画面对比 · 03][g]\
 [@dthomasprice](nano-banana-3/usecases/zh-CN/nb3-2401.md)
 </td><td id=case-2410>
@@ -12637,25 +12687,15 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 让模型展示写实、风格切换与幽默][g]\
 [@chetaslua](usecases/zh-CN/36.md)
-</td></tr><tr><td id=case-24>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
-[铁匠铺的五组物件生成][g]\
-[@Picsart](usecases/zh-CN/24.md)
-</td><td id=case-10>
-
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
-生成分析师做 Google 估值的电脑截图][g]\
-[@venturetwins](usecases/zh-CN/10.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ 有原始提示词的案例 (510)</summary>
+<summary>✍️ 有原始提示词的案例 (511)</summary>
 
-[2458](nano-banana-3/usecases/zh-CN/nb3-2458.md) [2451](nano-banana-3/usecases/zh-CN/nb3-2451.md) [2445](nano-banana-3/usecases/zh-CN/nb3-2445.md) [2437](nano-banana-3/usecases/zh-CN/nb3-2437.md) [2425](nano-banana-3/usecases/zh-CN/nb3-2425.md) [2423](nano-banana-3/usecases/zh-CN/nb3-2423.md) [2421](nano-banana-3/usecases/zh-CN/nb3-2421.md) [2419](nano-banana-3/usecases/zh-CN/nb3-2419.md) [2413](nano-banana-3/usecases/zh-CN/nb3-2413.md) [2412](nano-banana-3/usecases/zh-CN/nb3-2412.md) [2402](nano-banana-3/usecases/zh-CN/nb3-2402.md) [2401](nano-banana-3/usecases/zh-CN/nb3-2401.md) [2395](nano-banana-3/usecases/zh-CN/nb3-2395.md) [2394](nano-banana-3/usecases/zh-CN/nb3-2394.md) [2393](nano-banana-3/usecases/zh-CN/nb3-2393.md) [2392](nano-banana-3/usecases/zh-CN/nb3-2392.md) [2391](nano-banana-3/usecases/zh-CN/nb3-2391.md) [2390](nano-banana-3/usecases/zh-CN/nb3-2390.md) [2389](nano-banana-3/usecases/zh-CN/nb3-2389.md) [2388](nano-banana-3/usecases/zh-CN/nb3-2388.md) [2387](nano-banana-3/usecases/zh-CN/nb3-2387.md) [2384](nano-banana-3/usecases/zh-CN/nb3-2384.md) [2383](nano-banana-3/usecases/zh-CN/nb3-2383.md) [2370](nano-banana-3/usecases/zh-CN/nb3-2370.md) [2354](nano-banana-3/usecases/zh-CN/nb3-2354.md) [2353](nano-banana-3/usecases/zh-CN/nb3-2353.md) [2352](nano-banana-3/usecases/zh-CN/nb3-2352.md) [2349](nano-banana-3/usecases/zh-CN/nb3-2349.md) [2329](nano-banana-3/usecases/zh-CN/nb3-2329.md) [2328](nano-banana-3/usecases/zh-CN/nb3-2328.md) [2327](nano-banana-3/usecases/zh-CN/nb3-2327.md) [2326](nano-banana-3/usecases/zh-CN/nb3-2326.md) [2325](nano-banana-3/usecases/zh-CN/nb3-2325.md) [2324](nano-banana-3/usecases/zh-CN/nb3-2324.md) [2323](nano-banana-3/usecases/zh-CN/nb3-2323.md) [2322](nano-banana-3/usecases/zh-CN/nb3-2322.md) [2321](nano-banana-3/usecases/zh-CN/nb3-2321.md) [2320](nano-banana-3/usecases/zh-CN/nb3-2320.md) [2319](nano-banana-3/usecases/zh-CN/nb3-2319.md) [2310](nano-banana-3/usecases/zh-CN/nb3-2310.md) [2309](nano-banana-3/usecases/zh-CN/nb3-2309.md) [2304](nano-banana-3/usecases/zh-CN/nb3-2304.md) [2301](nano-banana-3/usecases/zh-CN/nb3-2301.md) [2291](nano-banana-3/usecases/zh-CN/nb3-2291.md) [2284](nano-banana-3/usecases/zh-CN/nb3-2284.md) [2280](nano-banana-3/usecases/zh-CN/nb3-2280.md) [2278](nano-banana-3/usecases/zh-CN/nb3-2278.md) [2277](nano-banana-3/usecases/zh-CN/nb3-2277.md) [2247](nano-banana-3/usecases/zh-CN/nb3-2247.md) [2246](nano-banana-3/usecases/zh-CN/nb3-2246.md) [2241](nano-banana-3/usecases/zh-CN/nb3-2241.md) [2240](nano-banana-3/usecases/zh-CN/nb3-2240.md) [2232](nano-banana-3/usecases/zh-CN/nb3-2232.md) [2226](nano-banana-3/usecases/zh-CN/nb3-2226.md) [2222](nano-banana-3/usecases/zh-CN/nb3-2222.md) [2221](nano-banana-3/usecases/zh-CN/nb3-2221.md) [2220](nano-banana-3/usecases/zh-CN/nb3-2220.md) [2211](nano-banana-3/usecases/zh-CN/nb3-2211.md) [2201](nano-banana-3/usecases/zh-CN/nb3-2201.md) [2197](nano-banana-3/usecases/zh-CN/nb3-2197.md) [2195](nano-banana-3/usecases/zh-CN/nb3-2195.md) [2193](nano-banana-3/usecases/zh-CN/nb3-2193.md) [2192](nano-banana-3/usecases/zh-CN/nb3-2192.md) [2191](nano-banana-3/usecases/zh-CN/nb3-2191.md) [2190](nano-banana-3/usecases/zh-CN/nb3-2190.md) [2189](nano-banana-3/usecases/zh-CN/nb3-2189.md) [2188](nano-banana-3/usecases/zh-CN/nb3-2188.md) [2187](nano-banana-3/usecases/zh-CN/nb3-2187.md) [2186](nano-banana-3/usecases/zh-CN/nb3-2186.md) [2185](nano-banana-3/usecases/zh-CN/nb3-2185.md) [2183](nano-banana-3/usecases/zh-CN/nb3-2183.md) [2182](nano-banana-3/usecases/zh-CN/nb3-2182.md) [2181](nano-banana-3/usecases/zh-CN/nb3-2181.md) [2178](nano-banana-3/usecases/zh-CN/nb3-2178.md) [2177](nano-banana-3/usecases/zh-CN/nb3-2177.md) [2176](nano-banana-3/usecases/zh-CN/nb3-2176.md) [2175](nano-banana-3/usecases/zh-CN/nb3-2175.md) [2173](nano-banana-3/usecases/zh-CN/nb3-2173.md) [2160](nano-banana-3/usecases/zh-CN/nb3-2160.md) [2159](nano-banana-3/usecases/zh-CN/nb3-2159.md) [2158](nano-banana-3/usecases/zh-CN/nb3-2158.md) [2157](nano-banana-3/usecases/zh-CN/nb3-2157.md) [2138](nano-banana-3/usecases/zh-CN/nb3-2138.md) [2114](nano-banana-3/usecases/zh-CN/nb3-2114.md) [2111](nano-banana-3/usecases/zh-CN/nb3-2111.md) [2110](c/z/2110.md) [2109](c/z/2109.md) [2105](c/z/2105.md) [2104](c/z/2104.md) [2103](c/z/2103.md) [2102](c/z/2102.md) [2101](c/z/2101.md) [2096](c/z/2096.md) [2089](c/z/2089.md) [2075](c/z/2075.md) [2074](c/z/2074.md) [2073](c/z/2073.md) [2072](c/z/2072.md) [2071](c/z/2071.md) [2070](c/z/2070.md) [2069](c/z/2069.md) [2068](c/z/2068.md) [2067](c/z/2067.md) [2050](c/z/2050.md) [2047](c/z/2047.md) [2046](c/z/2046.md) [2022](c/z/2022.md) [2019](c/z/2019.md) [2015](c/z/2015.md) [2012](c/z/2012.md) [2007](c/z/2007.md) [2005](c/z/2005.md) [1989](c/z/1989.md) [1983](c/z/1983.md) [1982](c/z/1982.md) [1981](c/z/1981.md) [1980](c/z/1980.md) [1979](c/z/1979.md) [1978](c/z/1978.md) [1977](c/z/1977.md) [1976](c/z/1976.md) [1975](c/z/1975.md) [1974](c/z/1974.md) [1973](c/z/1973.md) [1972](c/z/1972.md) [1971](c/z/1971.md) [1970](c/z/1970.md) [1969](c/z/1969.md) [1966](c/z/1966.md) [1944](c/z/1944.md) [1923](c/z/1923.md) [1905](c/z/1905.md) [1902](c/z/1902.md) [1901](c/z/1901.md) [1900](c/z/1900.md) [1899](c/z/1899.md) [1898](c/z/1898.md) [1897](c/z/1897.md) [1896](c/z/1896.md) [1895](c/z/1895.md) [1894](c/z/1894.md) [1893](c/z/1893.md) [1892](c/z/1892.md) [1891](c/z/1891.md) [1890](c/z/1890.md) [1889](c/z/1889.md) [1888](c/z/1888.md) [1887](c/z/1887.md) [1886](c/z/1886.md) [1885](c/z/1885.md) [1884](c/z/1884.md) [1883](c/z/1883.md) [1882](c/z/1882.md) [1881](c/z/1881.md) [1880](c/z/1880.md) [1879](c/z/1879.md) [1878](c/z/1878.md) [1877](c/z/1877.md) [1876](c/z/1876.md) [1875](c/z/1875.md) [1874](c/z/1874.md) [1873](c/z/1873.md) [1872](c/z/1872.md) [1871](c/z/1871.md) [1870](c/z/1870.md) [1869](c/z/1869.md) [1860](c/z/1860.md) [1859](c/z/1859.md) [1858](c/z/1858.md) [1857](c/z/1857.md) [1856](c/z/1856.md) [1855](c/z/1855.md) [1854](c/z/1854.md) [1853](c/z/1853.md) [1852](c/z/1852.md) [1851](c/z/1851.md) [1850](c/z/1850.md) [1849](c/z/1849.md) [1848](c/z/1848.md) [1847](c/z/1847.md) [1846](c/z/1846.md) [1845](c/z/1845.md) [1844](c/z/1844.md) [1843](c/z/1843.md) [1842](c/z/1842.md) [1841](c/z/1841.md) [1840](c/z/1840.md) [1816](c/z/1816.md) [1813](c/z/1813.md) [1797](c/z/1797.md) [1794](c/z/1794.md) [1788](c/z/1788.md) [1787](c/z/1787.md) [1761](c/z/1761.md) [1760](c/z/1760.md) [1746](c/z/1746.md) [1742](c/z/1742.md) [1740](c/z/1740.md) [1739](c/z/1739.md) [1735](c/z/1735.md) [1733](c/z/1733.md) [1728](c/z/1728.md) [1727](c/z/1727.md) [1726](c/z/1726.md) [1720](c/z/1720.md) [1710](c/z/1710.md) [1709](c/z/1709.md) [1700](c/z/1700.md) [1698](c/z/1698.md) [1694](c/z/1694.md) [1693](c/z/1693.md) [1686](c/z/1686.md) [1685](c/z/1685.md) [1680](c/z/1680.md) [1675](c/z/1675.md) [1668](c/z/1668.md) [1664](c/z/1664.md) [1663](c/z/1663.md) [1662](c/z/1662.md) [1661](c/z/1661.md) [1660](c/z/1660.md) [1659](c/z/1659.md) [1658](c/z/1658.md) [1651](c/z/1651.md) [1650](c/z/1650.md) [1646](c/z/1646.md) [1645](c/z/1645.md) [1644](c/z/1644.md) [1639](c/z/1639.md) [1630](c/z/1630.md) [1624](c/z/1624.md) [1623](c/z/1623.md) [1616](c/z/1616.md) [1615](c/z/1615.md) [1612](c/z/1612.md) [1604](c/z/1604.md) [1601](c/z/1601.md) [1599](c/z/1599.md) [1594](c/z/1594.md) [1583](c/z/1583.md) [1581](c/z/1581.md) [1552](c/z/1552.md) [1548](c/z/1548.md) [1547](c/z/1547.md) [1546](c/z/1546.md) [1545](c/z/1545.md) [1539](c/z/1539.md) [1533](c/z/1533.md) [1530](c/z/1530.md) [1529](c/z/1529.md) [1528](c/z/1528.md) [1526](c/z/1526.md) [1525](c/z/1525.md) [1524](c/z/1524.md) [1523](c/z/1523.md) [1522](c/z/1522.md) [1521](c/z/1521.md) [1520](c/z/1520.md) [1519](c/z/1519.md) [1518](c/z/1518.md) [1517](c/z/1517.md) [1516](c/z/1516.md) [1515](c/z/1515.md) [1514](c/z/1514.md) [1513](c/z/1513.md) [1512](c/z/1512.md) [1506](c/z/1506.md) [1505](c/z/1505.md) [1503](c/z/1503.md) [1495](c/z/1495.md) [1491](c/z/1491.md) [1482](c/z/1482.md) [1481](c/z/1481.md) [1479](c/z/1479.md) [1438](c/z/1438.md) [1433](c/z/1433.md) [1420](c/z/1420.md) [1419](c/z/1419.md) [1418](c/z/1418.md) [1417](c/z/1417.md) [1416](c/z/1416.md) [1415](c/z/1415.md) [1414](c/z/1414.md) [1413](c/z/1413.md) [1412](c/z/1412.md) [1411](c/z/1411.md) [1410](c/z/1410.md) [1403](c/z/1403.md) [1394](c/z/1394.md) [1393](c/z/1393.md) [1390](c/z/1390.md) [1389](c/z/1389.md) [1383](c/z/1383.md) [1382](c/z/1382.md) [1375](c/z/1375.md) [1361](c/z/1361.md) [1331](c/z/1331.md) [1323](c/z/1323.md) [1322](c/z/1322.md) [1321](c/z/1321.md) [1320](c/z/1320.md) [1319](c/z/1319.md) [1318](c/z/1318.md) [1317](c/z/1317.md) [1316](c/z/1316.md) [1315](c/z/1315.md) [1314](c/z/1314.md) [1313](c/z/1313.md) [1312](c/z/1312.md) [1311](c/z/1311.md) [1310](c/z/1310.md) [1309](c/z/1309.md) [1308](c/z/1308.md) [1307](c/z/1307.md) [1305](c/z/1305.md) [1301](c/z/1301.md) [1297](c/z/1297.md) [1296](c/z/1296.md) [1293](c/z/1293.md) [1292](c/z/1292.md) [1289](c/z/1289.md) [1285](c/z/1285.md) [1274](c/z/1274.md) [1264](c/z/1264.md) [1253](c/z/1253.md) [1230](c/z/1230.md) [1207](c/z/1207.md) [1168](c/z/1168.md) [1167](c/z/1167.md) [1166](c/z/1166.md) [1165](c/z/1165.md) [1162](c/z/1162.md) [1160](c/z/1160.md) [1159](c/z/1159.md) [1158](c/z/1158.md) [1157](c/z/1157.md) [1156](c/z/1156.md) [1155](c/z/1155.md) [1154](c/z/1154.md) [1153](c/z/1153.md) [1152](c/z/1152.md) [1151](c/z/1151.md) [1150](c/z/1150.md) [1146](c/z/1146.md) [1139](c/z/1139.md) [1131](c/z/1131.md) [1127](c/z/1127.md) [1104](c/z/1104.md) [1101](c/z/1101.md) [1097](c/z/1097.md) [1096](c/z/1096.md) [1095](c/z/1095.md) [1091](c/z/1091.md) [1089](c/z/1089.md) [1088](c/z/1088.md) [1087](c/z/1087.md) [1086](c/z/1086.md) [1085](c/z/1085.md) [1083](c/z/1083.md) [1082](c/z/1082.md) [1078](c/z/1078.md) [1076](c/z/1076.md) [1074](c/z/1074.md) [1071](c/z/1071.md) [1064](c/z/1064.md) [1060](c/z/1060.md) [1055](c/z/1055.md) [1054](c/z/1054.md) [1053](c/z/1053.md) [1052](c/z/1052.md) [1038](c/z/1038.md) [1036](c/z/1036.md) [1034](c/z/1034.md) [1023](c/z/1023.md) [1022](c/z/1022.md) [988](c/z/988.md) [960](c/z/960.md) [957](c/z/957.md) [950](c/z/950.md) [949](c/z/949.md) [947](c/z/947.md) [945](c/z/945.md) [944](c/z/944.md) [943](c/z/943.md) [940](c/z/940.md) [938](c/z/938.md) [934](c/z/934.md) [933](c/z/933.md) [932](c/z/932.md) [931](c/z/931.md) [930](c/z/930.md) [929](c/z/929.md) [928](c/z/928.md) [924](c/z/924.md) [923](c/z/923.md) [920](c/z/920.md) [913](c/z/913.md) [899](c/z/899.md) [874](c/z/874.md) [860](c/z/860.md) [856](c/z/856.md) [840](c/z/840.md) [838](c/z/838.md) [826](c/z/826.md) [825](c/z/825.md) [817](c/z/817.md) [810](c/z/810.md) [807](c/z/807.md) [800](c/z/800.md) [794](c/z/794.md) [793](c/z/793.md) [792](c/z/792.md) [784](c/z/784.md) [771](c/z/771.md) [768](c/z/768.md) [767](c/z/767.md) [757](c/z/757.md) [755](c/z/755.md) [753](c/z/753.md) [748](c/z/748.md) [742](c/z/742.md) [738](c/z/738.md) [733](c/z/733.md) [731](c/z/731.md) [729](c/z/729.md) [710](c/z/710.md) [696](c/z/696.md) [691](c/z/691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
+[2466](nano-banana-3/usecases/zh-CN/nb3-2466.md) [2458](nano-banana-3/usecases/zh-CN/nb3-2458.md) [2451](nano-banana-3/usecases/zh-CN/nb3-2451.md) [2445](nano-banana-3/usecases/zh-CN/nb3-2445.md) [2437](nano-banana-3/usecases/zh-CN/nb3-2437.md) [2425](nano-banana-3/usecases/zh-CN/nb3-2425.md) [2423](nano-banana-3/usecases/zh-CN/nb3-2423.md) [2421](nano-banana-3/usecases/zh-CN/nb3-2421.md) [2419](nano-banana-3/usecases/zh-CN/nb3-2419.md) [2413](nano-banana-3/usecases/zh-CN/nb3-2413.md) [2412](nano-banana-3/usecases/zh-CN/nb3-2412.md) [2402](nano-banana-3/usecases/zh-CN/nb3-2402.md) [2401](nano-banana-3/usecases/zh-CN/nb3-2401.md) [2395](nano-banana-3/usecases/zh-CN/nb3-2395.md) [2394](nano-banana-3/usecases/zh-CN/nb3-2394.md) [2393](nano-banana-3/usecases/zh-CN/nb3-2393.md) [2392](nano-banana-3/usecases/zh-CN/nb3-2392.md) [2391](nano-banana-3/usecases/zh-CN/nb3-2391.md) [2390](nano-banana-3/usecases/zh-CN/nb3-2390.md) [2389](nano-banana-3/usecases/zh-CN/nb3-2389.md) [2388](nano-banana-3/usecases/zh-CN/nb3-2388.md) [2387](nano-banana-3/usecases/zh-CN/nb3-2387.md) [2384](nano-banana-3/usecases/zh-CN/nb3-2384.md) [2383](nano-banana-3/usecases/zh-CN/nb3-2383.md) [2370](nano-banana-3/usecases/zh-CN/nb3-2370.md) [2354](nano-banana-3/usecases/zh-CN/nb3-2354.md) [2353](nano-banana-3/usecases/zh-CN/nb3-2353.md) [2352](nano-banana-3/usecases/zh-CN/nb3-2352.md) [2349](nano-banana-3/usecases/zh-CN/nb3-2349.md) [2329](nano-banana-3/usecases/zh-CN/nb3-2329.md) [2328](nano-banana-3/usecases/zh-CN/nb3-2328.md) [2327](nano-banana-3/usecases/zh-CN/nb3-2327.md) [2326](nano-banana-3/usecases/zh-CN/nb3-2326.md) [2325](nano-banana-3/usecases/zh-CN/nb3-2325.md) [2324](nano-banana-3/usecases/zh-CN/nb3-2324.md) [2323](nano-banana-3/usecases/zh-CN/nb3-2323.md) [2322](nano-banana-3/usecases/zh-CN/nb3-2322.md) [2321](nano-banana-3/usecases/zh-CN/nb3-2321.md) [2320](nano-banana-3/usecases/zh-CN/nb3-2320.md) [2319](nano-banana-3/usecases/zh-CN/nb3-2319.md) [2310](nano-banana-3/usecases/zh-CN/nb3-2310.md) [2309](nano-banana-3/usecases/zh-CN/nb3-2309.md) [2304](nano-banana-3/usecases/zh-CN/nb3-2304.md) [2301](nano-banana-3/usecases/zh-CN/nb3-2301.md) [2291](nano-banana-3/usecases/zh-CN/nb3-2291.md) [2284](nano-banana-3/usecases/zh-CN/nb3-2284.md) [2280](nano-banana-3/usecases/zh-CN/nb3-2280.md) [2278](nano-banana-3/usecases/zh-CN/nb3-2278.md) [2277](nano-banana-3/usecases/zh-CN/nb3-2277.md) [2247](nano-banana-3/usecases/zh-CN/nb3-2247.md) [2246](nano-banana-3/usecases/zh-CN/nb3-2246.md) [2241](nano-banana-3/usecases/zh-CN/nb3-2241.md) [2240](nano-banana-3/usecases/zh-CN/nb3-2240.md) [2232](nano-banana-3/usecases/zh-CN/nb3-2232.md) [2226](nano-banana-3/usecases/zh-CN/nb3-2226.md) [2222](nano-banana-3/usecases/zh-CN/nb3-2222.md) [2221](nano-banana-3/usecases/zh-CN/nb3-2221.md) [2220](nano-banana-3/usecases/zh-CN/nb3-2220.md) [2211](nano-banana-3/usecases/zh-CN/nb3-2211.md) [2201](nano-banana-3/usecases/zh-CN/nb3-2201.md) [2197](nano-banana-3/usecases/zh-CN/nb3-2197.md) [2195](nano-banana-3/usecases/zh-CN/nb3-2195.md) [2193](nano-banana-3/usecases/zh-CN/nb3-2193.md) [2192](nano-banana-3/usecases/zh-CN/nb3-2192.md) [2191](nano-banana-3/usecases/zh-CN/nb3-2191.md) [2190](nano-banana-3/usecases/zh-CN/nb3-2190.md) [2189](nano-banana-3/usecases/zh-CN/nb3-2189.md) [2188](nano-banana-3/usecases/zh-CN/nb3-2188.md) [2187](nano-banana-3/usecases/zh-CN/nb3-2187.md) [2186](nano-banana-3/usecases/zh-CN/nb3-2186.md) [2185](nano-banana-3/usecases/zh-CN/nb3-2185.md) [2183](nano-banana-3/usecases/zh-CN/nb3-2183.md) [2182](nano-banana-3/usecases/zh-CN/nb3-2182.md) [2181](nano-banana-3/usecases/zh-CN/nb3-2181.md) [2178](nano-banana-3/usecases/zh-CN/nb3-2178.md) [2177](nano-banana-3/usecases/zh-CN/nb3-2177.md) [2176](nano-banana-3/usecases/zh-CN/nb3-2176.md) [2175](nano-banana-3/usecases/zh-CN/nb3-2175.md) [2173](nano-banana-3/usecases/zh-CN/nb3-2173.md) [2160](nano-banana-3/usecases/zh-CN/nb3-2160.md) [2159](nano-banana-3/usecases/zh-CN/nb3-2159.md) [2158](nano-banana-3/usecases/zh-CN/nb3-2158.md) [2157](nano-banana-3/usecases/zh-CN/nb3-2157.md) [2138](nano-banana-3/usecases/zh-CN/nb3-2138.md) [2114](nano-banana-3/usecases/zh-CN/nb3-2114.md) [2111](nano-banana-3/usecases/zh-CN/nb3-2111.md) [2110](c/z/2110.md) [2109](c/z/2109.md) [2105](c/z/2105.md) [2104](c/z/2104.md) [2103](c/z/2103.md) [2102](c/z/2102.md) [2101](c/z/2101.md) [2096](c/z/2096.md) [2089](c/z/2089.md) [2075](c/z/2075.md) [2074](c/z/2074.md) [2073](c/z/2073.md) [2072](c/z/2072.md) [2071](c/z/2071.md) [2070](c/z/2070.md) [2069](c/z/2069.md) [2068](c/z/2068.md) [2067](c/z/2067.md) [2050](c/z/2050.md) [2047](c/z/2047.md) [2046](c/z/2046.md) [2022](c/z/2022.md) [2019](c/z/2019.md) [2015](c/z/2015.md) [2012](c/z/2012.md) [2007](c/z/2007.md) [2005](c/z/2005.md) [1989](c/z/1989.md) [1983](c/z/1983.md) [1982](c/z/1982.md) [1981](c/z/1981.md) [1980](c/z/1980.md) [1979](c/z/1979.md) [1978](c/z/1978.md) [1977](c/z/1977.md) [1976](c/z/1976.md) [1975](c/z/1975.md) [1974](c/z/1974.md) [1973](c/z/1973.md) [1972](c/z/1972.md) [1971](c/z/1971.md) [1970](c/z/1970.md) [1969](c/z/1969.md) [1966](c/z/1966.md) [1944](c/z/1944.md) [1923](c/z/1923.md) [1905](c/z/1905.md) [1902](c/z/1902.md) [1901](c/z/1901.md) [1900](c/z/1900.md) [1899](c/z/1899.md) [1898](c/z/1898.md) [1897](c/z/1897.md) [1896](c/z/1896.md) [1895](c/z/1895.md) [1894](c/z/1894.md) [1893](c/z/1893.md) [1892](c/z/1892.md) [1891](c/z/1891.md) [1890](c/z/1890.md) [1889](c/z/1889.md) [1888](c/z/1888.md) [1887](c/z/1887.md) [1886](c/z/1886.md) [1885](c/z/1885.md) [1884](c/z/1884.md) [1883](c/z/1883.md) [1882](c/z/1882.md) [1881](c/z/1881.md) [1880](c/z/1880.md) [1879](c/z/1879.md) [1878](c/z/1878.md) [1877](c/z/1877.md) [1876](c/z/1876.md) [1875](c/z/1875.md) [1874](c/z/1874.md) [1873](c/z/1873.md) [1872](c/z/1872.md) [1871](c/z/1871.md) [1870](c/z/1870.md) [1869](c/z/1869.md) [1860](c/z/1860.md) [1859](c/z/1859.md) [1858](c/z/1858.md) [1857](c/z/1857.md) [1856](c/z/1856.md) [1855](c/z/1855.md) [1854](c/z/1854.md) [1853](c/z/1853.md) [1852](c/z/1852.md) [1851](c/z/1851.md) [1850](c/z/1850.md) [1849](c/z/1849.md) [1848](c/z/1848.md) [1847](c/z/1847.md) [1846](c/z/1846.md) [1845](c/z/1845.md) [1844](c/z/1844.md) [1843](c/z/1843.md) [1842](c/z/1842.md) [1841](c/z/1841.md) [1840](c/z/1840.md) [1816](c/z/1816.md) [1813](c/z/1813.md) [1797](c/z/1797.md) [1794](c/z/1794.md) [1788](c/z/1788.md) [1787](c/z/1787.md) [1761](c/z/1761.md) [1760](c/z/1760.md) [1746](c/z/1746.md) [1742](c/z/1742.md) [1740](c/z/1740.md) [1739](c/z/1739.md) [1735](c/z/1735.md) [1733](c/z/1733.md) [1728](c/z/1728.md) [1727](c/z/1727.md) [1726](c/z/1726.md) [1720](c/z/1720.md) [1710](c/z/1710.md) [1709](c/z/1709.md) [1700](c/z/1700.md) [1698](c/z/1698.md) [1694](c/z/1694.md) [1693](c/z/1693.md) [1686](c/z/1686.md) [1685](c/z/1685.md) [1680](c/z/1680.md) [1675](c/z/1675.md) [1668](c/z/1668.md) [1664](c/z/1664.md) [1663](c/z/1663.md) [1662](c/z/1662.md) [1661](c/z/1661.md) [1660](c/z/1660.md) [1659](c/z/1659.md) [1658](c/z/1658.md) [1651](c/z/1651.md) [1650](c/z/1650.md) [1646](c/z/1646.md) [1645](c/z/1645.md) [1644](c/z/1644.md) [1639](c/z/1639.md) [1630](c/z/1630.md) [1624](c/z/1624.md) [1623](c/z/1623.md) [1616](c/z/1616.md) [1615](c/z/1615.md) [1612](c/z/1612.md) [1604](c/z/1604.md) [1601](c/z/1601.md) [1599](c/z/1599.md) [1594](c/z/1594.md) [1583](c/z/1583.md) [1581](c/z/1581.md) [1552](c/z/1552.md) [1548](c/z/1548.md) [1547](c/z/1547.md) [1546](c/z/1546.md) [1545](c/z/1545.md) [1539](c/z/1539.md) [1533](c/z/1533.md) [1530](c/z/1530.md) [1529](c/z/1529.md) [1528](c/z/1528.md) [1526](c/z/1526.md) [1525](c/z/1525.md) [1524](c/z/1524.md) [1523](c/z/1523.md) [1522](c/z/1522.md) [1521](c/z/1521.md) [1520](c/z/1520.md) [1519](c/z/1519.md) [1518](c/z/1518.md) [1517](c/z/1517.md) [1516](c/z/1516.md) [1515](c/z/1515.md) [1514](c/z/1514.md) [1513](c/z/1513.md) [1512](c/z/1512.md) [1506](c/z/1506.md) [1505](c/z/1505.md) [1503](c/z/1503.md) [1495](c/z/1495.md) [1491](c/z/1491.md) [1482](c/z/1482.md) [1481](c/z/1481.md) [1479](c/z/1479.md) [1438](c/z/1438.md) [1433](c/z/1433.md) [1420](c/z/1420.md) [1419](c/z/1419.md) [1418](c/z/1418.md) [1417](c/z/1417.md) [1416](c/z/1416.md) [1415](c/z/1415.md) [1414](c/z/1414.md) [1413](c/z/1413.md) [1412](c/z/1412.md) [1411](c/z/1411.md) [1410](c/z/1410.md) [1403](c/z/1403.md) [1394](c/z/1394.md) [1393](c/z/1393.md) [1390](c/z/1390.md) [1389](c/z/1389.md) [1383](c/z/1383.md) [1382](c/z/1382.md) [1375](c/z/1375.md) [1361](c/z/1361.md) [1331](c/z/1331.md) [1323](c/z/1323.md) [1322](c/z/1322.md) [1321](c/z/1321.md) [1320](c/z/1320.md) [1319](c/z/1319.md) [1318](c/z/1318.md) [1317](c/z/1317.md) [1316](c/z/1316.md) [1315](c/z/1315.md) [1314](c/z/1314.md) [1313](c/z/1313.md) [1312](c/z/1312.md) [1311](c/z/1311.md) [1310](c/z/1310.md) [1309](c/z/1309.md) [1308](c/z/1308.md) [1307](c/z/1307.md) [1305](c/z/1305.md) [1301](c/z/1301.md) [1297](c/z/1297.md) [1296](c/z/1296.md) [1293](c/z/1293.md) [1292](c/z/1292.md) [1289](c/z/1289.md) [1285](c/z/1285.md) [1274](c/z/1274.md) [1264](c/z/1264.md) [1253](c/z/1253.md) [1230](c/z/1230.md) [1207](c/z/1207.md) [1168](c/z/1168.md) [1167](c/z/1167.md) [1166](c/z/1166.md) [1165](c/z/1165.md) [1162](c/z/1162.md) [1160](c/z/1160.md) [1159](c/z/1159.md) [1158](c/z/1158.md) [1157](c/z/1157.md) [1156](c/z/1156.md) [1155](c/z/1155.md) [1154](c/z/1154.md) [1153](c/z/1153.md) [1152](c/z/1152.md) [1151](c/z/1151.md) [1150](c/z/1150.md) [1146](c/z/1146.md) [1139](c/z/1139.md) [1131](c/z/1131.md) [1127](c/z/1127.md) [1104](c/z/1104.md) [1101](c/z/1101.md) [1097](c/z/1097.md) [1096](c/z/1096.md) [1095](c/z/1095.md) [1091](c/z/1091.md) [1089](c/z/1089.md) [1088](c/z/1088.md) [1087](c/z/1087.md) [1086](c/z/1086.md) [1085](c/z/1085.md) [1083](c/z/1083.md) [1082](c/z/1082.md) [1078](c/z/1078.md) [1076](c/z/1076.md) [1074](c/z/1074.md) [1071](c/z/1071.md) [1064](c/z/1064.md) [1060](c/z/1060.md) [1055](c/z/1055.md) [1054](c/z/1054.md) [1053](c/z/1053.md) [1052](c/z/1052.md) [1038](c/z/1038.md) [1036](c/z/1036.md) [1034](c/z/1034.md) [1023](c/z/1023.md) [1022](c/z/1022.md) [988](c/z/988.md) [960](c/z/960.md) [957](c/z/957.md) [950](c/z/950.md) [949](c/z/949.md) [947](c/z/947.md) [945](c/z/945.md) [944](c/z/944.md) [943](c/z/943.md) [940](c/z/940.md) [938](c/z/938.md) [934](c/z/934.md) [933](c/z/933.md) [932](c/z/932.md) [931](c/z/931.md) [930](c/z/930.md) [929](c/z/929.md) [928](c/z/928.md) [924](c/z/924.md) [923](c/z/923.md) [920](c/z/920.md) [913](c/z/913.md) [899](c/z/899.md) [874](c/z/874.md) [860](c/z/860.md) [856](c/z/856.md) [840](c/z/840.md) [838](c/z/838.md) [826](c/z/826.md) [825](c/z/825.md) [817](c/z/817.md) [810](c/z/810.md) [807](c/z/807.md) [800](c/z/800.md) [794](c/z/794.md) [793](c/z/793.md) [792](c/z/792.md) [784](c/z/784.md) [771](c/z/771.md) [768](c/z/768.md) [767](c/z/767.md) [757](c/z/757.md) [755](c/z/755.md) [753](c/z/753.md) [748](c/z/748.md) [742](c/z/742.md) [738](c/z/738.md) [733](c/z/733.md) [731](c/z/731.md) [729](c/z/729.md) [710](c/z/710.md) [696](c/z/696.md) [691](c/z/691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
 
 </details>
 
@@ -12740,7 +12780,7 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 
 **浏览 Nano Banana 3 的实际工作流和原始提示词。**
 
-[Nano Banana 3 案例画廊](#nano-banana-3-gallery) (2436) · [Nano Banana 2 提示词画廊](#nano-banana-2-gallery) (96)
+[Nano Banana 3 案例画廊](#nano-banana-3-gallery) (2444) · [Nano Banana 2 提示词画廊](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
