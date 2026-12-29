@@ -48962,6 +48962,587 @@
       "date": "2026-12-27",
       "prompt_sha256": null,
       "subcategory": "illustration"
+    },
+    {
+      "number": 2439,
+      "category": "live2d",
+      "slug": "nb3-2439",
+      "source": "https://x.com/shimotti_ai/status/2137925441969373588",
+      "author": "https://x.com/shimotti_ai",
+      "handle": "shimotti_ai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/310bb0691091.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137925441969373588/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137925441969373588/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137925441969373588/video1-8ab8b5b39c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2440,
+      "category": "live2d",
+      "slug": "nb3-2440",
+      "source": "https://x.com/yskim_3271/status/2137752835446243510",
+      "author": "https://x.com/yskim_3271",
+      "handle": "yskim_3271",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05325cf06f27.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137752835446243510/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137752835446243510/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137752835446243510/video1-0d4dd3a584.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137752835446243510/poster2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137752835446243510/video2-9cf6769624.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2441,
+      "category": "live2d",
+      "slug": "nb3-2441",
+      "source": "https://x.com/malay_baku/status/2136087487093325910",
+      "author": "https://x.com/malay_baku",
+      "handle": "malay_baku",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9aa471071d77.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136087487093325910/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136087487093325910/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136087487093325910/video1-fd10e45e9a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2442,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2442",
+      "source": "https://x.com/tipo0519/status/2137330187133915440",
+      "author": "https://x.com/tipo0519",
+      "handle": "tipo0519",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7402249ba32.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137330187133915440/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137330187133915440/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137330187133915440/video1-e363af03ab.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2443,
+      "category": "design",
+      "slug": "nb3-2443",
+      "source": "https://x.com/nobtan_x25/status/2137901571149357107",
+      "author": "https://x.com/nobtan_x25",
+      "handle": "nobtan_x25",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5542f96f981.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137901571149357107/image1-0db8defdd0.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137901571149357107/image1-0db8defdd0.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137901571149357107/image2-dbebda2304.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137901571149357107/image3-53db496930.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2444,
+      "category": "comparisons",
+      "slug": "nb3-2444",
+      "source": "https://x.com/burakeatsreal/status/2137469323379650635",
+      "author": "https://x.com/burakeatsreal",
+      "handle": "burakeatsreal",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab17ec286b0.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137469323379650635/image1-c3a1f6dd26.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137469323379650635/image1-c3a1f6dd26.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137469323379650635/image2-6a04a3e998.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137469323379650635/image3-c88d2d42bc.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137469323379650635/image4-2ef522705e.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2445,
+      "category": "design",
+      "slug": "nb3-2445",
+      "source": "https://x.com/pictsbyai/status/2137463061413876149",
+      "author": "https://x.com/pictsbyai",
+      "handle": "pictsbyai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/feb1b1c67ab1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137463061413876149/image1-da612fada6.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137463061413876149/image1-da612fada6.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": "5c849ae2c0163ff5ae3b6276aeac919fd723de80daea040fbcca3579ad4b85bd",
+      "subcategory": "photography"
+    },
+    {
+      "number": 2446,
+      "category": "design",
+      "slug": "nb3-2446",
+      "source": "https://x.com/lugarzen/status/2137883009160507481",
+      "author": "https://x.com/lugarzen",
+      "handle": "lugarzen",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fbea95e5967.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137883009160507481/image1-438648ca42.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137883009160507481/image1-438648ca42.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2447,
+      "category": "comparisons",
+      "slug": "nb3-2447",
+      "source": "https://x.com/tama_goxx/status/2137823717820641763",
+      "author": "https://x.com/tama_goxx",
+      "handle": "tama_goxx",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f96fda35701.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137823717820641763/image1-fdae912574.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137823717820641763/image1-fdae912574.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137823717820641763/image2-08eb8095f6.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137823717820641763/image3-76f18a9230.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2448,
+      "category": "design",
+      "slug": "nb3-2448",
+      "source": "https://x.com/ramon2020yuto/status/2137475164044710109",
+      "author": "https://x.com/ramon2020yuto",
+      "handle": "ramon2020yuto",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/97f3e8a244c4.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137475164044710109/image1-015cbe4d5c.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137475164044710109/image1-015cbe4d5c.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2449,
+      "category": "capabilities",
+      "slug": "nb3-2449",
+      "source": "https://x.com/m_seiji_seijin/status/2135963723433197899",
+      "author": "https://x.com/m_seiji_seijin",
+      "handle": "m_seiji_seijin",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4af05a730b1f.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2135963723433197899/image1-a0ffe51993.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2135963723433197899/image1-a0ffe51993.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-24",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2450,
+      "category": "game-assets",
+      "slug": "nb3-2450",
+      "source": "https://github.com/samrahimi/bubble-atlas",
+      "author": "https://github.com/samrahimi",
+      "handle": "samrahimi",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc78f3ff75c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/d473c96189dd2f4c8ce878ad4d61be29808d225c/image1-b0199d8e57.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/d473c96189dd2f4c8ce878ad4d61be29808d225c/image1-b0199d8e57.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2451,
+      "category": "capabilities",
+      "slug": "nb3-2451",
+      "source": "https://github.com/aitela3d/preset-engine",
+      "author": "https://github.com/aitela3d",
+      "handle": "aitela3d",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab800875e50d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/52994782ab0a5d977b243e4f979e3a94c432b10c/image1-ac2f61a4b5.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/52994782ab0a5d977b243e4f979e3a94c432b10c/image1-ac2f61a4b5.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/52994782ab0a5d977b243e4f979e3a94c432b10c/image2-f7b059f96e.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/52994782ab0a5d977b243e4f979e3a94c432b10c/image3-d2a42efcb2.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": "474dc29a389c3892d88d583c84c7261cd27acfd2503b309c32d7e53e4b3c2cae",
+      "subcategory": "editing"
+    },
+    {
+      "number": 2452,
+      "category": "web",
+      "slug": "nb3-2452",
+      "source": "https://x.com/ryanlanciaux/status/2137907249750106586",
+      "author": "https://x.com/ryanlanciaux",
+      "handle": "ryanlanciaux",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf9f4dc62b3.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137907249750106586/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137907249750106586/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137907249750106586/video1-835319111f.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2453,
+      "category": "web",
+      "slug": "nb3-2453",
+      "source": "https://x.com/rubenstom/status/2137820975899320470",
+      "author": "https://x.com/rubenstom",
+      "handle": "rubenstom",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f13b3ecfe1da.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137820975899320470/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137820975899320470/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137820975899320470/video1-a3b0fc8d46.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2454,
+      "category": "comics",
+      "slug": "nb3-2454",
+      "source": "https://x.com/egebese/status/2137819586779128283",
+      "author": "https://x.com/egebese",
+      "handle": "egebese",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54eb03b565a7.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137819586779128283/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137819586779128283/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137819586779128283/video1-431692b0f8.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2455,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2455",
+      "source": "https://x.com/AmirMushich/status/2137613396744777778",
+      "author": "https://x.com/AmirMushich",
+      "handle": "AmirMushich",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3851272a073.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613396744777778/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613396744777778/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613396744777778/video1-ba72127970.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613396744777778/image2-230f7d4648.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2456,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2456",
+      "source": "https://x.com/enderify/status/2137592297693098262",
+      "author": "https://x.com/enderify",
+      "handle": "enderify",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/64ecbde20fc7.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137592297693098262/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137592297693098262/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137592297693098262/video1-f0848fb251.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2457,
+      "category": "game-assets",
+      "slug": "nb3-2457",
+      "source": "https://x.com/afonsoliveirac/status/2137221150191084030",
+      "author": "https://x.com/afonsoliveirac",
+      "handle": "afonsoliveirac",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36477a41188e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137221150191084030/image1-2a521700ff.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137221150191084030/image1-2a521700ff.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null,
+      "subcategory": "game-scenes"
+    },
+    {
+      "number": 2458,
+      "category": "comparisons",
+      "slug": "nb3-2458",
+      "source": "https://x.com/ikemen872/status/2137915328592302202",
+      "author": "https://x.com/ikemen872",
+      "handle": "ikemen872",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3086dfc362a8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137915328592302202/image1-65ed9f6be7.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137915328592302202/image1-65ed9f6be7.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137915328592302202/image2-60cb3c5271.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137915328592302202/image3-65ed9f6be7.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": "e350c273c77298c4679c9d30165215bb03a98892699a562455ba98d0a59bcec5"
+    },
+    {
+      "number": 2459,
+      "category": "game-assets",
+      "slug": "nb3-2459",
+      "source": "https://x.com/igiveweb/status/2137937707498364982",
+      "author": "https://x.com/igiveweb",
+      "handle": "igiveweb",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/253bdbda1cd4.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137937707498364982/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137937707498364982/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137937707498364982/video1-7339a9c498.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2460,
+      "category": "game-assets",
+      "slug": "nb3-2460",
+      "source": "https://x.com/Lixlks/status/2137424857466085857",
+      "author": "https://x.com/Lixlks",
+      "handle": "Lixlks",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7f398b265b7.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137424857466085857/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137424857466085857/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137424857466085857/video1-8c9d51266a.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2461,
+      "category": "capabilities",
+      "slug": "nb3-2461",
+      "source": "https://x.com/toyopi_unravel/status/2137836055621685759",
+      "author": "https://x.com/toyopi_unravel",
+      "handle": "toyopi_unravel",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96d306bb4883.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137836055621685759/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137836055621685759/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137836055621685759/video1-78e1c7795b.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "editing"
+    },
+    {
+      "number": 2462,
+      "category": "web",
+      "slug": "nb3-2462",
+      "source": "https://x.com/Sprcube/status/2137549144864526636",
+      "author": "https://x.com/Sprcube",
+      "handle": "Sprcube",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1937d9fa0594.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137549144864526636/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137549144864526636/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137549144864526636/video1-1f900a5d6c.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137549144864526636/image2-f0b2db89a7.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": null,
+      "subcategory": "web-interactive"
+    },
+    {
+      "number": 2463,
+      "category": "capabilities",
+      "slug": "nb3-2463",
+      "source": "https://x.com/sll_gametoai/status/2137909355005751673",
+      "author": "https://x.com/sll_gametoai",
+      "handle": "sll_gametoai",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94ae84697df1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137909355005751673/image1-33f3f4d35d.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137909355005751673/image1-33f3f4d35d.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "layers"
+    },
+    {
+      "number": 2464,
+      "category": "design",
+      "slug": "nb3-2464",
+      "source": "https://x.com/minhoo_kim_/status/2137160792415805704",
+      "author": "https://x.com/minhoo_kim_",
+      "handle": "minhoo_kim_",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3facc399faab.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137160792415805704/image1-602b41a66e.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137160792415805704/image1-602b41a66e.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137160792415805704/image2-4ee6091929.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137160792415805704/image3-41cd4d9080.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137160792415805704/image4-f17dfb72eb.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-27",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2465,
+      "category": "comparisons",
+      "slug": "nb3-2465",
+      "source": "https://x.com/Jessie19_0509/status/2136808908966772957",
+      "author": "https://x.com/Jessie19_0509",
+      "handle": "Jessie19_0509",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f887de0c0924.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136808908966772957/image1-267d6e19dc.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136808908966772957/image1-267d6e19dc.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136808908966772957/image2-729553141b.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2136808908966772957/image3-af1a43398d.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-26",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2466,
+      "category": "design",
+      "slug": "nb3-2466",
+      "source": "https://x.com/jey_jey_Japa/status/2137537904863842542",
+      "author": "https://x.com/jey_jey_Japa",
+      "handle": "jey_jey_Japa",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd53bd07ada9.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image1-64b64dd648.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image1-64b64dd648.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image2-8cda971366.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image3-06c774b4ef.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image4-c70fc39b67.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137537904863842542/image5-a1b43f39e0.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-28",
+      "prompt_sha256": "309fc8fd6f0623f5ad9a4f7fdd583cd86afd3e8e5ac6ae7c04f6e9e08978abab",
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2467,
+      "category": "game-assets",
+      "slug": "nb3-2467",
+      "source": "https://x.com/offxaii/status/2137613378860532095",
+      "author": "https://x.com/offxaii",
+      "handle": "offxaii",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05da091bb974.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613378860532095/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613378860532095/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20261230/2137613378860532095/video1-c78881c84c.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-29",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
     }
   ],
   "gallery_preview_frame": {
