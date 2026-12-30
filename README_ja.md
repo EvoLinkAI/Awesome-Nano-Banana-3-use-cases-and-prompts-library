@@ -79,35 +79,35 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 <summary>📑 目次</summary>
 
 - [🤖 Agent Skills](#agent-skills)
-- [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (2444)
-  - [🎭 Live2D · インタラクティブな2D](#live2d) (211)
-  - [🌐 ウェブデザイン](#web) (195)
-    - [パララックスサイト](#web-parallax) (49)
-    - [インタラクティブサイト](#web-interactive) (146)
-  - [🎮 ゲーム開発](#game-assets) (261)
-    - [スプライトとスプライトシート](#game-sprites) (94)
-    - [プレイできるゲーム](#game-playable) (77)
-    - [背景とその他のゲーム素材](#game-scenes) (90)
+- [🎬 Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (2466)
+  - [🎭 Live2D · インタラクティブな2D](#live2d) (212)
+  - [🌐 ウェブデザイン](#web) (197)
+    - [パララックスサイト](#web-parallax) (50)
+    - [インタラクティブサイト](#web-interactive) (147)
+  - [🎮 ゲーム開発](#game-assets) (270)
+    - [スプライトとスプライトシート](#game-sprites) (100)
+    - [プレイできるゲーム](#game-playable) (78)
+    - [背景とその他のゲーム素材](#game-scenes) (92)
   - [🧊 3D テクスチャと Blender](#3d-texture-blender) (152)
-  - [🎨 プロ向けデザイン](#design) (874)
-    - [ブランディングと広告](#branding) (57)
+  - [🎨 プロ向けデザイン](#design) (881)
+    - [ブランディングと広告](#branding) (60)
     - [EC・モックアップ](#ecommerce) (63)
     - [ポスターとグラフィックデザイン](#posters) (65)
     - [2.5D ポスターとカード](#poster-25d) (43)
-    - [キャラクターとイラスト](#illustration) (175)
-    - [写真撮影とレタッチ](#photography) (189)
+    - [キャラクターとイラスト](#illustration) (178)
+    - [写真撮影とレタッチ](#photography) (190)
     - [絵コンテとモーションデザイン](#storyboards) (200)
     - [インフォグラフィック](#data-viz) (44)
     - [建築とインテリア](#architecture) (38)
   - [💬 マンガ](#comics) (57)
   - [🌍 360° パノラマと VR](#panoramas) (21)
-  - [🛠️ 基本機能](#capabilities) (285)
+  - [🛠️ 基本機能](#capabilities) (287)
     - [視覚認識](#perception) (93)
-    - [レイヤー分離](#layers) (60)
+    - [レイヤー分離](#layers) (61)
     - [編集可能な SVG](#svg) (17)
-    - [部分編集と反復編集](#editing) (115)
-  - [🧪 比較と限界](#comparisons) (405)
-  - [✍️ 原文プロンプト付きの事例](#prompts) (511)
+    - [部分編集と反復編集](#editing) (116)
+  - [🧪 比較と限界](#comparisons) (406)
+  - [✍️ 原文プロンプト付きの事例](#prompts) (517)
 - [🍌 Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
   - [📸 商品撮影](#category-1) (2)
   - [👤 フォトリアル・ポートレート](#category-2) (8)
@@ -136,7 +136,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 
 ## 🎬 Nano Banana 3 ギャラリー
 
-全2444件の事例のうち、511件はプロンプトの原文を掲載しています。 詳しい解説は英語です。
+全2466件の事例のうち、517件はプロンプトの原文を掲載しています。 詳しい解説は英語です。
 
 @作者名から事例の詳細と出典を確認できます。
 
@@ -153,7 +153,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 🎭 自分で作る：[Live2D スキルをインストール](#agent-skills)
 
 <table><tbody valign=top>
-<tr><td id=case-2439 width=33%>
+<tr><td id=case-2468 width=33%>
+
+[<img src=assets/nb3/2468.jpg width=276>\
+WebGLのキャラ分解][g]\
+[@VITASID57](usecases/nb3-2468.md)
+</td><td id=case-2439 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/310bb0691091.gif width=276>][g]\
 [カメラ連動マスコット][g]\
@@ -163,27 +168,27 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05325cf06f27.gif width=276>][g]\
 [隠れた服の補完][g]\
 [@yskim_3271](usecases/nb3-2440.md)
-</td><td id=case-2441 width=33%>
+</td></tr><tr><td id=case-2441>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9aa471071d77.gif width=276>][g]\
 [漫画の操作パネル][g]\
 [@malay_baku](usecases/nb3-2441.md)
-</td></tr><tr><td id=case-2395 width=33%>
+</td><td id=case-2395>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif width=276>][g]\
 [待機ポーズ · 2×2][g]\
 [@hAru_mAki_ch](usecases/nb3-2395.md)
-</td><td id=case-2396 width=33%>
+</td><td id=case-2396>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/934e561fba.gif width=276>][g]\
 [腕の切り替え][g]\
 [@hAru_mAki_ch](usecases/nb3-2396.md)
-</td><td id=case-2269 width=33%>
+</td></tr><tr><td id=case-2269>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46aa532ec5.gif width=276>][g]\
 [音声対話][g]\
 [@ushifuto](usecases/nb3-2269.md)
-</td></tr><tr><td id=case-2270>
+</td><td id=case-2270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f27c5e5ff.gif width=276>][g]\
 [まつ毛のリグ][g]\
@@ -193,12 +198,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1323f5ca.gif width=276>][g]\
 [画像比較][g]\
 [@xueyu1125](usecases/nb3-2271.md)
-</td><td id=case-2272>
+</td></tr><tr><td id=case-2272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/700cf548a8.gif width=276>][g]\
 [キャラのリグ · 5][g]\
 [@hAru_mAki_ch](usecases/nb3-2272.md)
-</td></tr><tr><td id=case-2273>
+</td><td id=case-2273>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cddb192db2.gif width=276>][g]\
 [影絵芝居][g]\
@@ -208,12 +213,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53f0ac0b2b.gif width=276>][g]\
 [腕のマスク][g]\
 [@rickye55](usecases/nb3-2302.md)
-</td><td id=case-2111>
+</td></tr><tr><td id=case-2111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif width=276>][g]\
 [レイヤー分解 · 46][g]\
 [@hAru_mAki_ch](usecases/nb3-2111.md)
-</td></tr><tr><td id=case-2112>
+</td><td id=case-2112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif width=276>][g]\
 [表情差分 · 3×3][g]\
@@ -223,12 +228,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif width=276>][g]\
 [歯のモデリング][g]\
 [@yskim_3271](usecases/nb3-2113.md)
-</td><td id=case-2114>
+</td></tr><tr><td id=case-2114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif width=276>][g]\
 [レイヤー分解 · PNG][g]\
 [@gemini_ut_lab](usecases/nb3-2114.md)
-</td></tr><tr><td id=case-2115>
+</td><td id=case-2115>
 
 [<img src=assets/nb3/2115.jpg width=276>\
 表情差分][g]\
@@ -238,12 +243,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e543e5380.jpg width=276>\
 表情差分 · Opus][g]\
 [@saruda_ken](usecases/nb3-2116.md)
-</td><td id=case-2153>
+</td></tr><tr><td id=case-2153>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48040b5e71.gif width=276>][g]\
 [レイヤー分解 · 4][g]\
 [@makeryinc](usecases/nb3-2153.md)
-</td></tr><tr><td id=case-2011>
+</td><td id=case-2011>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c67d709d50.gif width=276>][g]\
 [レイヤー分解 · Xianyue][g]\
@@ -253,12 +258,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/2012.jpg width=276>\
 多方向の図 · 3×3][g]\
 [@144151](c/2012.md)
-</td><td id=case-2013>
+</td></tr><tr><td id=case-2013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9694e75b34.gif width=276>][g]\
 [顔のパーツ分け · Iris][g]\
 [@yskim_3271](c/2013.md)
-</td></tr><tr><td id=case-2014>
+</td><td id=case-2014>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
 [音声対話][g]\
@@ -268,12 +273,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/2015.jpg width=276>\
 キャラ設定画 · 5×][g]\
 [@hAru_mAki_ch](c/2015.md)
-</td><td id=case-2016>
+</td></tr><tr><td id=case-2016>
 
 [<img src=assets/nb3/2016.jpg width=276>\
 多方向の図 · ±72°][g]\
 [@jksiuwu-ai](c/2016.md)
-</td></tr><tr><td id=case-1903>
+</td><td id=case-1903>
 
 [<img src=assets/nb3/1903.jpg width=276>\
 キャラのリグ · Aoi][g]\
@@ -283,12 +288,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1904.jpg width=276>\
 リップシンク · 月蝕綺譚][g]\
 [@IHayato](c/1904.md)
-</td><td id=case-1905>
+</td></tr><tr><td id=case-1905>
 
 [<img src=assets/nb3/1905.jpg width=276>\
 レイヤー分解 · 6][g]\
 [@gembashift_jp](c/1905.md)
-</td></tr><tr><td id=case-1906>
+</td><td id=case-1906>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f77af5aca.gif width=276>][g]\
 [キャラのリグ · Iki][g]\
@@ -298,12 +303,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f6c87296b.gif width=276>][g]\
 [リップシンク · LOGICA v2][g]\
 [@ArcBlanc_Lab](c/1907.md)
-</td><td id=case-1908>
+</td></tr><tr><td id=case-1908>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e7c32dd07.gif width=276>][g]\
 [キャラのリグ · Keshin2D][g]\
 [@rotejin](c/1908.md)
-</td></tr><tr><td id=case-1745>
+</td><td id=case-1745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f8062610c.gif width=276>][g]\
 [キャラのリグ · Cubism][g]\
@@ -313,12 +318,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1746.jpg width=276>\
 顔のパーツ分け][g]\
 [@FushimiAiko](c/1746.md)
-</td><td id=case-1747>
+</td></tr><tr><td id=case-1747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fea3c251db.gif width=276>][g]\
 [カメラ連動アバター · Antigravity][g]\
 [@shinnamo_ai](c/1747.md)
-</td></tr><tr><td id=case-1748>
+</td><td id=case-1748>
 
 [<img src=assets/nb3/1748.jpg width=276>\
 操作できるプレビュー · Aura Motion][g]\
@@ -328,12 +333,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b44a09ac0d.gif width=276>][g]\
 [2色のクロマキー · KomaRig][g]\
 [@sheepsheepLeo](c/1749.md)
-</td><td id=case-1750>
+</td></tr><tr><td id=case-1750>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24422b369.gif width=276>][g]\
 [カメラ連動アバター · See-through][g]\
 [@toracoP](c/1750.md)
-</td></tr><tr><td id=case-1751>
+</td><td id=case-1751>
 
 [<img src=assets/nb3/1751.jpg width=276>\
 顔のパーツ分け · 5 × 5][g]\
@@ -343,12 +348,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de66866d3.gif width=276>][g]\
 [リップシンク · Kling][g]\
 [@nakazakifam](c/1752.md)
-</td><td id=case-1753>
+</td></tr><tr><td id=case-1753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d5cb3d494.gif width=276>][g]\
 [衣装の切り替え · Alice][g]\
 [@AIiswonder](c/1753.md)
-</td></tr><tr><td id=case-1754>
+</td><td id=case-1754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c55d8ea7f3.gif width=276>][g]\
 [ミュージックビデオ · はるはるふろりあ][g]\
@@ -358,12 +363,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1755.jpg width=276>\
 顔のパーツ分け · 8][g]\
 [@onomatoai](c/1755.md)
-</td><td id=case-1711>
+</td></tr><tr><td id=case-1711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5ddf15a50.gif width=276>][g]\
 [月蝕綺譚の台詞に合わせた表情][g]\
 [@IHayato](c/1711.md)
-</td></tr><tr><td id=case-1712>
+</td><td id=case-1712>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a541797469.gif width=276>][g]\
 [Museアバターのレイヤー分割後の調整][g]\
@@ -373,12 +378,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91282572b.jpg width=276>\
 ペク・スンドクの透明パーツ46点][g]\
 [@fregmented](c/1713.md)
-</td><td id=case-1665>
+</td></tr><tr><td id=case-1665>
 
 [<img src=assets/nb3/1665.jpg width=276>\
 解説キャラの目パチと口パク差分][g]\
 [@studi0_HaO](c/1665.md)
-</td></tr><tr><td id=case-1666>
+</td><td id=case-1666>
 
 [<img src=assets/nb3/1666.jpg width=276>\
 自動分割で見えた瞳とスカートのずれ][g]\
@@ -388,12 +393,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif width=276>][g]\
 [Kirieで位置を保ったパーツ分け][g]\
 [@Francesco149](c/1668.md)
-</td><td id=case-1551>
+</td></tr><tr><td id=case-1551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]\
 [クジラ娘の27パーツ][g]\
 [@HermitST_Art](usecases/nb3-1551.md)
-</td></tr><tr><td id=case-1552>
+</td><td id=case-1552>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]\
 [分割指示27種と風鈴のデモ][g]\
@@ -403,12 +408,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]\
 [ワンクリックで立ち絵分割][g]\
 [@mengmengair](usecases/nb3-1553.md)
-</td><td id=case-1554>
+</td></tr><tr><td id=case-1554>
 
 [<img src=assets/nb3/1554.jpg width=276>\
 ピアスの白い縁][g]\
 [@yamae_rigger](usecases/nb3-1554.md)
-</td></tr><tr><td id=case-1555>
+</td><td id=case-1555>
 
 [<img src=assets/nb3/1555.jpg width=276>\
 パーツ分けからRiveへ][g]\
@@ -418,12 +423,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]\
 [咲耶の口パク制御][g]\
 [@cryptoninjanime](usecases/nb3-1556.md)
-</td><td id=case-1422>
+</td></tr><tr><td id=case-1422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]\
 [ブラウザでアイドルライブ][g]\
 [@gaogao_1192](usecases/nb3-1422.md)
-</td></tr><tr><td id=case-1423>
+</td><td id=case-1423>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]\
 [NOAの3周年記念写真][g]\
@@ -433,12 +438,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]\
 [8パーツの重ね合わせ][g]\
 [@onomatoai](usecases/nb3-1424.md)
-</td><td id=case-1425>
+</td></tr><tr><td id=case-1425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]\
 [全身と胸像でリギング][g]\
 [@SushiNFTart](usecases/nb3-1425.md)
-</td></tr><tr><td id=case-1426>
+</td><td id=case-1426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]\
 [6層と4つの表情][g]\
@@ -448,12 +453,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1427.jpg width=276>\
 中国語版の5体][g]\
 [@Sonata1015](usecases/nb3-1427.md)
-</td><td id=case-1428>
+</td></tr><tr><td id=case-1428>
 
 [<img src=assets/nb3/1428.jpg width=276>\
 米国版の4体][g]\
 [@Sonata1015](usecases/nb3-1428.md)
-</td></tr><tr><td id=case-1429>
+</td><td id=case-1429>
 
 [<img src=assets/nb3/1429.jpg width=276>\
 レオの口形3種][g]\
@@ -463,12 +468,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill '*' -g -
 [<img src=assets/nb3/1432.jpg width=276>\
 Muse用の立ち絵][g]\
 [@riddi0908](usecases/nb3-1432.md)
-</td><td id=case-1449>
+</td></tr><tr><td id=case-1449>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]\
 [NOAの2Dと3D共演][g]\
 [@CANINGUM](usecases/nb3-1449.md)
-</td></tr><tr><td id=case-1325>
+</td><td id=case-1325>
 
 [<img src=assets/nb3/1325.jpg width=276>\
 32パーツから51層へ][g]\
@@ -478,12 +483,12 @@ Muse用の立ち絵][g]\
 [<img src=assets/nb3/1327.jpg width=276>\
 まひろの4段階分割][g]\
 [@DarkTama](usecases/nb3-1327.md)
-</td><td id=case-1328>
+</td></tr><tr><td id=case-1328>
 
 [<img src=assets/nb3/1328.jpg width=276>\
 セーラー服のミニキャラ][g]\
 [@guxixi278](usecases/nb3-1328.md)
-</td></tr><tr><td id=case-1329>
+</td><td id=case-1329>
 
 [<img src=assets/nb3/1329.jpg width=276>\
 千問のベレー帽と三つ編み][g]\
@@ -493,12 +498,12 @@ Muse用の立ち絵][g]\
 [<img src=assets/nb3/1330.jpg width=276>\
 等身版のクジラ娘][g]\
 [@guxixi278](usecases/nb3-1330.md)
-</td><td id=case-1207>
+</td></tr><tr><td id=case-1207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]\
 [視線が先に動く振り向き][g]\
 [@TqMiracle18260](c/1207.md)
-</td></tr><tr><td id=case-1208>
+</td><td id=case-1208>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]\
 [狐耳キャラの頬ふくらまし][g]\
@@ -508,12 +513,12 @@ Muse用の立ち絵][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]\
 [リボンの遅れ揺れ][g]\
 [@shinshin86](usecases/nb3-1209.md)
-</td><td id=case-1210>
+</td></tr><tr><td id=case-1210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]\
 [頬つまみと照明][g]\
 [@AlexTanbz](usecases/nb3-1210.md)
-</td></tr><tr><td id=case-1211>
+</td><td id=case-1211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]\
 [動きの奥行き検証][g]\
@@ -523,12 +528,12 @@ Muse用の立ち絵][g]\
 [<img src=assets/nb3/1212.jpg width=276>\
 表情の参考画][g]\
 [@RUsaginee3](usecases/nb3-1212.md)
-</td><td id=case-1213>
+</td></tr><tr><td id=case-1213>
 
 [<img src=assets/nb3/1213.jpg width=276>\
 照明用深度マップ][g]\
 [@duramirmagus](usecases/nb3-1213.md)
-</td></tr><tr><td id=case-1214>
+</td><td id=case-1214>
 
 [<img src=assets/nb3/1214.jpg width=276>\
 鯨鯨の48レイヤー][g]\
@@ -538,12 +543,12 @@ Muse用の立ち絵][g]\
 [<img src=assets/nb3/1215.jpg width=276>\
 KKYの50パーツ][g]\
 [@InaniPupp](usecases/nb3-1215.md)
-</td><td id=case-1102>
+</td></tr><tr><td id=case-1102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]\
 [43層と58の操作項目][g]\
 [@DreamErislia](usecases/nb3-1102.md)
-</td></tr><tr><td id=case-1103>
+</td><td id=case-1103>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]\
 [斜め顔のリップシンク][g]\
@@ -553,12 +558,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]\
 [8秒のまばたきループ][g]\
 [@TqMiracle18260](c/1104.md)
-</td><td id=case-1105>
+</td></tr><tr><td id=case-1105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]\
 [耳としっぽの揺れ][g]\
 [@PSueoka55133](usecases/nb3-1105.md)
-</td></tr><tr><td id=case-1106>
+</td><td id=case-1106>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]\
 [配信画面のアバター][g]\
@@ -568,12 +573,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]\
 [マウスで操る影絵][g]\
 [@yihui_indie](usecases/nb3-1107.md)
-</td><td id=case-1185>
+</td></tr><tr><td id=case-1185>
 
 [<img src=assets/nb3/1185.jpg width=276>\
 リリーの38層][g]\
 [@vivianhaydon](usecases/nb3-1185.md)
-</td></tr><tr><td id=case-1186>
+</td><td id=case-1186>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]\
 [フードとランタン][g]\
@@ -583,12 +588,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]\
 [まばたきの9段階][g]\
 [@HGNICK](usecases/nb3-1187.md)
-</td><td id=case-966>
+</td></tr><tr><td id=case-966>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]\
 [スマホで77パーツ][g]\
 [@hiyori_oshilife](usecases/nb3-966.md)
-</td></tr><tr><td id=case-967>
+</td><td id=case-967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]\
 [まばたき追跡][g]\
@@ -598,12 +603,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]\
 [18層の表情][g]\
 [@ryuyen316](usecases/nb3-968.md)
-</td><td id=case-969>
+</td></tr><tr><td id=case-969>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]\
 [配信用モデル出力][g]\
 [@shino_ojisan](usecases/nb3-969.md)
-</td></tr><tr><td id=case-970>
+</td><td id=case-970>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]\
 [OBSで14表情][g]\
@@ -613,12 +618,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]\
 [手の追跡][g]\
 [@jjjContinue](usecases/nb3-971.md)
-</td><td id=case-972>
+</td></tr><tr><td id=case-972>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]\
 [声の案内役][g]\
 [@yuru_Ai_kun1](usecases/nb3-972.md)
-</td></tr><tr><td id=case-973>
+</td><td id=case-973>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]\
 [アバター再構成][g]\
@@ -628,12 +633,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]\
 [PSDからWebGL2へ][g]\
 [@TJJ_Investing](usecases/nb3-974.md)
-</td><td id=case-975>
+</td></tr><tr><td id=case-975>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]\
 [Cubism自動操作][g]\
 [@lnkiai](usecases/nb3-975.md)
-</td></tr><tr><td id=case-976>
+</td><td id=case-976>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]\
 [二人の同時駆動][g]\
@@ -643,12 +648,12 @@ KKYの50パーツ][g]\
 [<img src=assets/nb3/977.jpg width=276>\
 口パク差分][g]\
 [@mitkusa](usecases/nb3-977.md)
-</td><td id=case-978>
+</td></tr><tr><td id=case-978>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]\
 [口パクの修正][g]\
 [@violette_lrn](usecases/nb3-978.md)
-</td></tr><tr><td id=case-979>
+</td><td id=case-979>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]\
 [腕の崩れ][g]\
@@ -658,12 +663,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>\
 顔の切り抜き比較][g]\
 [@Neko_ai_p](usecases/nb3-980.md)
-</td><td id=case-981>
+</td></tr><tr><td id=case-981>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]\
 [78層のループ][g]\
 [@Shin0Asta](usecases/nb3-981.md)
-</td></tr><tr><td id=case-982>
+</td><td id=case-982>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]\
 [左右の照明][g]\
@@ -673,12 +678,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]\
 [法線マップ照明][g]\
 [@MAIOproject05](usecases/nb3-983.md)
-</td><td id=case-984>
+</td></tr><tr><td id=case-984>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]\
 [前髪の影][g]\
 [@MAIOproject05](usecases/nb3-984.md)
-</td></tr><tr><td id=case-985>
+</td><td id=case-985>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]\
 [デスクトップペット][g]\
@@ -688,12 +693,12 @@ KKYの50パーツ][g]\
 [<img src=assets/nb3/986.jpg width=276>\
 表情パーツ][g]\
 [@CatRick_A](usecases/nb3-986.md)
-</td><td id=case-841>
+</td></tr><tr><td id=case-841>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]\
 [22パーツのアバター][g]\
 [@myuzezee](usecases/nb3-841.md)
-</td></tr><tr><td id=case-842>
+</td><td id=case-842>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]\
 [14層のWebGLアバター][g]\
@@ -703,12 +708,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]\
 [パーツ分けからMVへ][g]\
 [@hxhsandy](usecases/nb3-843.md)
-</td><td id=case-844>
+</td></tr><tr><td id=case-844>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]\
 [音量連動の口パク][g]\
 [@jjjContinue](usecases/nb3-844.md)
-</td></tr><tr><td id=case-845>
+</td><td id=case-845>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]\
 [WebGLでパーツを組む][g]\
@@ -718,12 +723,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]\
 [髪揺れと視線][g]\
 [@SushiNFTart](usecases/nb3-846.md)
-</td><td id=case-847>
+</td></tr><tr><td id=case-847>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]\
 [Live2D用の分割][g]\
 [@noeffortx](usecases/nb3-847.md)
-</td></tr><tr><td id=case-848>
+</td><td id=case-848>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]\
 [スマホだけで制作][g]\
@@ -733,12 +738,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]\
 [バーチャル店主][g]\
 [@uzumakichangam](usecases/nb3-849.md)
-</td><td id=case-850>
+</td></tr><tr><td id=case-850>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]\
 [話せるWebGLキャラ][g]\
 [@RajanMCP](usecases/nb3-850.md)
-</td></tr><tr><td id=case-851>
+</td><td id=case-851>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]\
 [会話するマスコット][g]\
@@ -748,12 +753,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]\
 [VTuber動作テスト][g]\
 [@UNfukashigi](usecases/nb3-852.md)
-</td><td id=case-853>
+</td></tr><tr><td id=case-853>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]\
 [キャラのループ動画][g]\
 [@anemoia0409](usecases/nb3-853.md)
-</td></tr><tr><td id=case-854>
+</td><td id=case-854>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]\
 [一枚絵からアバターへ][g]\
@@ -763,12 +768,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]\
 [リグの限界][g]\
 [@OKAI_inin](usecases/nb3-855.md)
-</td><td id=case-819>
+</td></tr><tr><td id=case-819>
 
 [<img src=assets/nb3/819.jpg width=276>\
 壊れた2層を直す][g]\
 [@somiya_621](usecases/nb3-819.md)
-</td></tr><tr><td id=case-816>
+</td><td id=case-816>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]\
 [表情パーツの不足][g]\
@@ -778,12 +783,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]\
 [立体表情アプリ][g]\
 [@DrawnDoDrama](usecases/nb3-789.md)
-</td><td id=case-785>
+</td></tr><tr><td id=case-785>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]\
 [重力で垂れる髪][g]\
 [@hii_studio_jp](usecases/nb3-785.md)
-</td></tr><tr><td id=case-762>
+</td><td id=case-762>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]\
 [表情の時間軸][g]\
@@ -793,12 +798,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]\
 [声付き立ち絵][g]\
 [@nanaisaaaan](usecases/nb3-741.md)
-</td><td id=case-739>
+</td></tr><tr><td id=case-739>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]\
 [3DGS受付係][g]\
 [@ogawakyo](usecases/nb3-739.md)
-</td></tr><tr><td id=case-724>
+</td><td id=case-724>
 
 [<img src=assets/nb3/724.jpg width=276>\
 立ち絵の歪み][g]\
@@ -808,12 +813,12 @@ KKYの50パーツ][g]\
 [<img src=assets/nb3/723.jpg width=276>\
 4点ずつ分解][g]\
 [@EnigmA61060363](usecases/nb3-723.md)
-</td><td id=case-722>
+</td></tr><tr><td id=case-722>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]\
 [Astraのモーフィング][g]\
 [@kokushing](usecases/nb3-722.md)
-</td></tr><tr><td id=case-716>
+</td><td id=case-716>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]\
 [ヘッドホンのずれ][g]\
@@ -823,12 +828,12 @@ KKYの50パーツ][g]\
 [<img src=assets/nb3/715.jpg width=276>\
 リグ制作記録][g]\
 [@sep_is_heim](usecases/nb3-715.md)
-</td><td id=case-714>
+</td></tr><tr><td id=case-714>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]\
 [Ikiでパーツを動かす][g]\
 [@ryoma_dq](usecases/nb3-714.md)
-</td></tr><tr><td id=case-713>
+</td><td id=case-713>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]\
 [アバター試作][g]\
@@ -838,12 +843,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]\
 [12秒のループ][g]\
 [@makeryinc](c/710.md)
-</td><td id=case-709>
+</td></tr><tr><td id=case-709>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]\
 [Live2D動作テスト][g]\
 [@gongqing\_](usecases/nb3-709.md)
-</td></tr><tr><td id=case-708>
+</td><td id=case-708>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]\
 [口の動きを補間する][g]\
@@ -853,12 +858,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]\
 [Claude Codeで立ち絵を動かす][g]\
 [@Bianca_AIart_mu](usecases/nb3-707.md)
-</td><td id=case-706>
+</td></tr><tr><td id=case-706>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]\
 [触れる表情差分][g]\
 [@piyoroppi](usecases/nb3-706.md)
-</td></tr><tr><td id=case-705>
+</td><td id=case-705>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]\
 [HTML一枚で顔追跡][g]\
@@ -868,12 +873,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]\
 [一枚絵のリグ手順][g]\
 [@coffeecake6124](usecases/nb3-702.md)
-</td><td id=case-701>
+</td></tr><tr><td id=case-701>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]\
 [音声付きノベルゲーム][g]\
 [@214Hh3](usecases/nb3-701.md)
-</td></tr><tr><td id=case-694>
+</td><td id=case-694>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]\
 [髪揺れの比較][g]\
@@ -883,12 +888,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]\
 [44層のアバター照明][g]\
 [@pengx17](usecases/nb3-693.md)
-</td><td id=case-692>
+</td></tr><tr><td id=case-692>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]\
 [9方向の視線][g]\
 [@Multi_Serio_Ai](usecases/nb3-692.md)
-</td></tr><tr><td id=case-691>
+</td><td id=case-691>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]\
 [WebGL2の顔追跡][g]\
@@ -898,12 +903,12 @@ KKYの50パーツ][g]\
 [<img src=assets/nb3/665.jpg width=276>\
 頭部追跡アバターの素材を準備する][g]\
 [@ZziorizZz](usecases/665.md)
-</td><td id=case-664>
+</td></tr><tr><td id=case-664>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]\
 [解説動画用のVTuberアバターを作る][g]\
 [@kyokoapplab](usecases/664.md)
-</td></tr><tr><td id=case-663>
+</td><td id=case-663>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]\
 [Claudeで作ったビューアーで分割した立ち絵を動かす][g]\
@@ -913,12 +918,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]\
 [14レイヤーでブラウザ向けLive2Dリグを作る][g]\
 [@ZYmvh](usecases/662.md)
-</td><td id=case-639>
+</td></tr><tr><td id=case-639>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]\
 [Nano BananaとAntigravityで立ち絵を動かす][g]\
 [@ShangW39731](usecases/639.md)
-</td></tr><tr><td id=case-638>
+</td><td id=case-638>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]\
 [顔追跡アバターをリアルタイムで試す][g]\
@@ -928,12 +933,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]\
 [リグの閉じ目と口の形を差し替える][g]\
 [@yukidaruma05329](usecases/637.md)
-</td><td id=case-636>
+</td></tr><tr><td id=case-636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]\
 [オリジナルのクジラアバター「汐未央」をリギングする][g]\
 [@MarkBaii](usecases/636.md)
-</td></tr><tr><td id=case-635>
+</td><td id=case-635>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]\
 [EvoLinkのLive2Dスキルで操作できるアバターを作る][g]\
@@ -943,12 +948,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]\
 [ポートレートを分割してまばたきするアバターを作る][g]\
 [@ojigineko_tips](usecases/596.md)
-</td><td id=case-595>
+</td></tr><tr><td id=case-595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]\
 [Geminiへのリクエストを分けてLive2Dパーツを切り出す][g]\
 [@sep_is_heim](usecases/595.md)
-</td></tr><tr><td id=case-531>
+</td><td id=case-531>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]\
 [ローカルの立ち絵を分割してリアルタイム顔追跡に使う][g]\
@@ -958,12 +963,12 @@ KKYの50パーツ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]\
 [素のHTMLとJavaScriptで2D素材をリギングする][g]\
 [@21stSellout](usecases/530.md)
-</td><td id=case-529>
+</td></tr><tr><td id=case-529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]\
 [Codexでバーチャルアバターをリギングする][g]\
 [@koresukidayou](usecases/529.md)
-</td></tr><tr><td id=case-528>
+</td><td id=case-528>
 
 [<img src=assets/nb3/528.jpg width=276>\
 Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
@@ -973,12 +978,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]\
 [画像4枚とHTMLファイル1つでアバターを動かす][g]\
 [@nekomenboost](usecases/527.md)
-</td><td id=case-526>
+</td></tr><tr><td id=case-526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]\
 [ゲームキャラクターをLive2Dアバターとしてリギングする][g]\
 [@takashikiso](usecases/526.md)
-</td></tr><tr><td id=case-525>
+</td><td id=case-525>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]\
 [Antigravityでリップシンクするアバターを作る][g]\
@@ -988,12 +993,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]\
 [ElevenLabsでレイヤー分けしたVTuberに声を付ける][g]\
 [@niramayo2096](usecases/524.md)
-</td><td id=case-523>
+</td></tr><tr><td id=case-523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]\
 [スタンプを書き出せるブラウザ向けアバター工房を作る][g]\
 [@yunfei_liu0216](usecases/523.md)
-</td></tr><tr><td id=case-522>
+</td><td id=case-522>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]\
 [キツネのアバターに向きの変わる鼻を付ける][g]\
@@ -1003,12 +1008,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]\
 [レイヤー素材でエージェントのデスクトップペットを改良する][g]\
 [@ai_edisonZ](usecases/521.md)
-</td><td id=case-520>
+</td></tr><tr><td id=case-520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]\
 [アバターを25個のRGBAパーツに分ける][g]\
 [@jiao_jian71924](usecases/520.md)
-</td></tr><tr><td id=case-519>
+</td><td id=case-519>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]\
 [Webカメラの顔追跡に対応した4Kアバターを作る][g]\
@@ -1018,12 +1023,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]\
 [強いパースの立ち絵でLive2D制作環境を再現する][g]\
 [@Felixlmjz](usecases/518.md)
-</td><td id=case-517>
+</td></tr><tr><td id=case-517>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]\
 [Webカメラで44パーツのアバターを動かす][g]\
 [@jjjContinue](usecases/517.md)
-</td></tr><tr><td id=case-516>
+</td><td id=case-516>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]\
 [キャラクターの座標にLive2Dレイヤーを揃える][g]\
@@ -1033,12 +1038,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]\
 [Live2D立ち絵を部位ごとに34パーツに分ける][g]\
 [@videoai_otaku](c/509.md)
-</td><td id=case-508>
+</td></tr><tr><td id=case-508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]\
 [29枚の透過PNGでレトロアニメのキャラをGodotで動かす][g]\
 [@KanaWorks_AI](usecases/508.md)
-</td></tr><tr><td id=case-507>
+</td><td id=case-507>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]\
 [Live2Dのレイヤー設計と切り分けを自動化する][g]\
@@ -1048,12 +1053,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]\
 [参考画像1枚から28パーツのWebGLパペットを作る][g]\
 [@Mulight](usecases/506.md)
-</td><td id=case-502>
+</td></tr><tr><td id=case-502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]\
 [難しいポーズでキャラクターのパーツ分割を検証][g]\
 [@AiQLee](usecases/502.md)
-</td></tr><tr><td id=case-501>
+</td><td id=case-501>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]\
 [Live2D準備アプリで18パーツを確認][g]\
@@ -1063,12 +1068,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]\
 [音声の音量でSVGアバターの口を動かす][g]\
 [@piyoroppi](usecases/500.md)
-</td><td id=case-499>
+</td></tr><tr><td id=case-499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]\
 [WebGLでレイヤー分けしたゲームキャラを待機アニメにする][g]\
 [@haiz_ai](usecases/499.md)
-</td></tr><tr><td id=case-498>
+</td><td id=case-498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]\
 [14レイヤーで話すキャラクターの自己紹介を制作][g]\
@@ -1078,12 +1083,12 @@ Live2D用レイヤーを準備して手作業でリグを仕上げる][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]\
 [Cubism Editorで分割パーツをリグ化][g]\
 [@naoyuki_okada](usecases/497.md)
-</td><td id=case-496>
+</td></tr><tr><td id=case-496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]\
 [カメラ追跡を分割済みアバターに追加][g]\
 [@de_nier_ai](usecases/496.md)
-</td></tr><tr><td id=case-463>
+</td><td id=case-463>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>\
 OBSで解説を収録するためのアバターを作る][g]\
@@ -1093,12 +1098,12 @@ OBSで解説を収録するためのアバターを作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]\
 [立ち絵を30層以上に分けてアバターを動かす][g]\
 [@AIiswonder](usecases/473.md)
-</td><td id=case-450>
+</td></tr><tr><td id=case-450>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]\
 [影絵の人形を操作できる2Dモデルにする][g]\
 [@eliza_huang](usecases/450.md)
-</td></tr><tr><td id=case-429>
+</td><td id=case-429>
 
 [<img src=assets/nb3/429.jpg width=276>\
 隠れたパーツも補うLive2D素材分割][g]\
@@ -1108,12 +1113,12 @@ OBSで解説を収録するためのアバターを作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]\
 [ゲーム用の動く立ち絵を用意][g]\
 [@IHayato](usecases/424.md)
-</td><td id=case-399>
+</td></tr><tr><td id=case-399>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]\
 [レイヤー分け素材の待機モーション][g]\
 [@rororoAIrororo](usecases/399.md)
-</td></tr><tr><td id=case-301>
+</td><td id=case-301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]\
 [10層のサイバー女王蜂アバター][g]\
@@ -1123,12 +1128,12 @@ OBSで解説を収録するためのアバターを作る][g]\
 [<img src=assets/nb3/290.jpg width=276>\
 一枚絵から花びらの物理演出付きLive2D風アニメを制作][g]\
 [@jorgecif](usecases/290.md)
-</td><td id=case-284>
+</td></tr><tr><td id=case-284>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]\
 [ブラウザのキャラクターリグで大きな首振りを試す][g]\
 [@snakeseas](usecases/284.md)
-</td></tr><tr><td id=case-215>
+</td><td id=case-215>
 
 [<img src=assets/nb3/215.jpg width=276>\
 4レイヤーのマスコットをHTMLで動かす][g]\
@@ -1138,12 +1143,12 @@ OBSで解説を収録するためのアバターを作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [キャラクターを47パーツに分けてフェイストラッキング][g]\
 [@misakagogogo](usecases/169.md)
-</td><td id=case-170>
+</td></tr><tr><td id=case-170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [DeepSeekのクジラを操作できるLive2Dキャラクターに][g]\
 [@evanpunk2077](usecases/170.md)
-</td></tr><tr><td id=case-171>
+</td><td id=case-171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 KomaRigで1枚のイラストを操作可能なアバターに][g]\
@@ -1153,12 +1158,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]\
 [LivLiv-R3-NBで2Dキャラクターを自動リギング][g]\
 [@yeko_L](usecases/172.md)
-</td><td id=case-37>
+</td></tr><tr><td id=case-37>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]\
 [イラストにリグを入れてLive2D風アバターを作る][g]\
 [@de_nier_ai](usecases/37.md)
-</td></tr><tr><td id=case-173>
+</td><td id=case-173>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [レイヤー分割したイラストをWebGLで動かす][g]\
@@ -1168,12 +1173,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [素のHTMLとJavaScriptで生成素材にリグを入れる][g]\
 [@dextune](usecases/98.md)
-</td><td id=case-41>
+</td></tr><tr><td id=case-41>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]\
 [Gemini Tasksでアバターを作る][g]\
 [@tetumemo](usecases/41.md)
-</td></tr><tr><td id=case-40>
+</td><td id=case-40>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]\
 [1枚のキャラクター画像からLive2D風アニメーションを作る][g]\
@@ -1183,12 +1188,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]\
 [稲妻の走る衣装でキャラクターを動かす][g]\
 [@nemumusitocha](usecases/43.md)
-</td><td id=case-174>
+</td></tr><tr><td id=case-174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]\
 [Museで個別に生成したキャラクターパーツを動かす][g]\
 [@momotomo1](usecases/174.md)
-</td></tr><tr><td id=case-175>
+</td><td id=case-175>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]\
 [動くアバターをMuseチャットと音声に連動させる][g]\
@@ -1198,24 +1203,24 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]\
 [2回のリクエストでキャラクターを17レイヤーに分解][g]\
 [@rickye55](usecases/38.md)
-</td><td id=case-42>
+</td></tr><tr><td id=case-42>
 
 [<img src=assets/nb3/42.jpg width=276>\
 キャラクターからエフェクトを分離][g]\
 [@GianMattya](usecases/42.md)
-</td></tr><tr><td id=case-47>
+</td><td id=case-47>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]\
 [1回のAPI呼び出しでキャラクターのパーツを分離][g]\
 [@yugen_matuni](usecases/47.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ### 🌐 ウェブデザイン
 
-[パララックスサイト](#web-parallax) (49) · [インタラクティブサイト](#web-interactive) (146)
+[パララックスサイト](#web-parallax) (50) · [インタラクティブサイト](#web-interactive) (147)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-web.gif" alt="コミュニティの Web サイト作例（30 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-web.mp4">▶ コミュニティの Web サイト作例（30 秒）</a></sub></td><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/parallax-skill.gif" alt="パララックススキル（34 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/parallax-skill.mp4">▶ パララックススキル（34 秒）</a></sub></td></tr>
@@ -1241,7 +1246,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-2452 width=33%>
+<tr><td id=case-2473 width=33%>
+
+[<img src=assets/nb3/2473.jpg width=276>\
+天文台のスクロール][g]\
+[@iago-swi](usecases/nb3-2473.md)
+</td><td id=case-2452 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf9f4dc62b3.gif width=276>][g]\
 [ロケットの5層視差][g]\
@@ -1251,27 +1261,27 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f13b3ecfe1da.gif width=276>][g]\
 [山頂の熱気球][g]\
 [@rubenstom](usecases/nb3-2453.md)
-</td><td id=case-94 width=33%>
+</td></tr><tr><td id=case-94>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]\
 [写真を分解してスクロール連動の視差を作る][g]\
 [@nateherk](usecases/94.md)
-</td></tr><tr><td id=case-2274 width=33%>
+</td><td id=case-2274>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d165633d.gif width=276>][g]\
 [視差効果][g]\
 [@vasquez343](usecases/nb3-2274.md)
-</td><td id=case-2117 width=33%>
+</td><td id=case-2117>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0908bd8645.gif width=276>][g]\
 [視差効果 · 冰城纪][g]\
 [@fng958075918031](usecases/nb3-2117.md)
-</td><td id=case-2216 width=33%>
+</td></tr><tr><td id=case-2216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/444bbd3d21.gif width=276>][g]\
 [視差効果 · 21][g]\
 [@ponzponz15](usecases/nb3-2216.md)
-</td></tr><tr><td id=case-2018>
+</td><td id=case-2018>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c39b39341a.gif width=276>][g]\
 [レイヤー分解 · ☕][g]\
@@ -1281,12 +1291,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/2019.jpg width=276>\
 視差効果 · First Light][g]\
 [@tylerprogramming](c/2019.md)
-</td><td id=case-2020>
+</td></tr><tr><td id=case-2020>
 
 [<img src=assets/nb3/2020.jpg width=276>\
 建築の検討 · Vermare][g]\
 [@kanada9832-droid](c/2020.md)
-</td></tr><tr><td id=case-1909>
+</td><td id=case-1909>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153bbd1a96.jpg width=276>\
 レイヤー分解 · Moonlit Village][g]\
@@ -1296,12 +1306,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1759.jpg width=276>\
 レイヤー分解 · ATLAS][g]\
 [@riadandany](c/1759.md)
-</td><td id=case-1760>
+</td></tr><tr><td id=case-1760>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20ad90e84c.gif width=276>][g]\
 [深度マップ · Weave][g]\
 [@MengTo](c/1760.md)
-</td></tr><tr><td id=case-1796>
+</td><td id=case-1796>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c278d1561.gif width=276>][g]\
 [雲の列車][g]\
@@ -1311,12 +1321,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33ff496be5.gif width=276>][g]\
 [深度マップ · Gemini Neon][g]\
 [@thebuggeddev](c/1817.md)
-</td><td id=case-1714>
+</td></tr><tr><td id=case-1714>
 
 [<img src=assets/nb3/1714.jpg width=276>\
 ゲームサイトの3層スクロール視差][g]\
 [@Suiten728](c/1714.md)
-</td></tr><tr><td id=case-1669>
+</td><td id=case-1669>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dcbe4ed3c5.gif width=276>][g]\
 [山の風景をスクロールしても動かないジャケット][g]\
@@ -1326,12 +1336,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1557.jpg width=276>\
 視点で変わる画廊][g]\
 [@Wesley-D5](usecases/nb3-1557.md)
-</td><td id=case-1439>
+</td></tr><tr><td id=case-1439>
 
 [<img src=assets/nb3/1439.jpg width=276>\
 スクロールで動くコーヒー][g]\
 [@eshaan-eshaan](usecases/nb3-1439.md)
-</td></tr><tr><td id=case-1332>
+</td><td id=case-1332>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>\
 オニバス収穫のスクロール演出][g]\
@@ -1341,12 +1351,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]\
 [被写体の後ろを通る見出し][g]\
 [@JonMacBiz](usecases/nb3-1342.md)
-</td><td id=case-1344>
+</td></tr><tr><td id=case-1344>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]\
 [一枚絵をスクロールで動かす][g]\
 [@taiyaki_ai3](usecases/nb3-1344.md)
-</td></tr><tr><td id=case-1345>
+</td><td id=case-1345>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]\
 [水晶が光るスクロール演出][g]\
@@ -1356,12 +1366,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]\
 [スクロール視差スキル][g]\
 [@adrien_ninet](usecases/nb3-1216.md)
-</td><td id=case-1108>
+</td></tr><tr><td id=case-1108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]\
 [多層ポートフォリオ][g]\
 [@thebrandonmbest](usecases/nb3-1108.md)
-</td></tr><tr><td id=case-1114>
+</td><td id=case-1114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]\
 [卓上アクアリウム][g]\
@@ -1371,12 +1381,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]\
 [清明上河図の夜][g]\
 [@jiangding01](usecases/nb3-987.md)
-</td><td id=case-858>
+</td></tr><tr><td id=case-858>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]\
 [スクロール分解][g]\
 [@husky\_\_create](usecases/nb3-858.md)
-</td></tr><tr><td id=case-698>
+</td><td id=case-698>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]\
 [15層の視差サイト][g]\
@@ -1386,12 +1396,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]\
 [人物の背後の見出し][g]\
 [@lucass0x](usecases/nb3-717.md)
-</td><td id=case-510>
+</td></tr><tr><td id=case-510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]\
 [6レイヤーで雲海のスクロール演出を作る][g]\
 [@wad0427](usecases/510.md)
-</td></tr><tr><td id=case-718>
+</td><td id=case-718>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]\
 [スクロール演出][g]\
@@ -1401,12 +1411,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]\
 [スクロールと質感][g]\
 [@is_doro](usecases/nb3-711.md)
-</td><td id=case-699>
+</td></tr><tr><td id=case-699>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]\
 [隠れた格子窓の復元][g]\
 [@CodeQuest_work](usecases/nb3-699.md)
-</td></tr><tr><td id=case-618>
+</td><td id=case-618>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]\
 [奥行きに反応する商品サイトを作る][g]\
@@ -1416,12 +1426,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]\
 [1文のプロンプトでパララックスページを作る][g]\
 [@cohnen](usecases/562.md)
-</td><td id=case-558>
+</td></tr><tr><td id=case-558>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]\
 [オープンなエージェントスキルでスクロールサイトを作る][g]\
 [@amananimates](usecases/558.md)
-</td></tr><tr><td id=case-557>
+</td><td id=case-557>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]\
 [家の写真1枚からパララックスサイトを作る][g]\
@@ -1431,12 +1441,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]\
 [4レイヤーのライティングを操作できるページを作る][g]\
 [@SRB0096](usecases/556.md)
-</td><td id=case-554>
+</td></tr><tr><td id=case-554>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]\
 [ランディングページの写真レイヤーをスクロールに連動させる][g]\
 [@tobiadonadon\_](usecases/554.md)
-</td></tr><tr><td id=case-553>
+</td><td id=case-553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]\
 [5レイヤーでCSSスクロール連動のヒーロー画面を作る][g]\
@@ -1446,12 +1456,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]\
 [LPの見出しを奥行きレイヤーの間に置く][g]\
 [@ClaudeCode_UT](c/511.md)
-</td><td id=case-334>
+</td></tr><tr><td id=case-334>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]\
 [視差スクロールのトップ画面を昼夜で切り替える][g]\
 [@morion4000](usecases/334.md)
-</td></tr><tr><td id=case-316>
+</td><td id=case-316>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]\
 [レイヤー分解した写真をスクロールサイトにする][g]\
@@ -1461,12 +1471,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]\
 [スクロールでヘッドホンの構造を段階表示][g]\
 [@a_chmerev](usecases/312.md)
-</td><td id=case-265>
+</td></tr><tr><td id=case-265>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]\
 [宋代の帳中香づくりを視差サイトで紹介][g]\
 [@BojklL8928](usecases/265.md)
-</td></tr><tr><td id=case-211>
+</td><td id=case-211>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]\
 [透過レイヤーから映画風のスクロールサイトを制作][g]\
@@ -1476,17 +1486,17 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]\
 [透過レイヤーでスクロール視差を作る][g]\
 [@awe0_io](usecases/176.md)
-</td><td id=case-115>
+</td></tr><tr><td id=case-115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]\
 [パララックススキルでスクロール連動ページを作る][g]\
 [@woleswoosh](usecases/115.md)
-</td></tr><tr><td id=case-96>
+</td><td id=case-96>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]\
 [透過素材でスクロール連動の視差を作る][g]\
 [@genevieve\_\_h](usecases/96.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -1494,7 +1504,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 #### インタラクティブサイト
 
 <table><tbody valign=top>
-<tr><td id=case-2462 width=33%>
+<tr><td id=case-2484 width=33%>
+
+[<img src=assets/nb3/2484.jpg width=276>\
+机の上の49パーツ][g]\
+[@temurbek-adhamov](usecases/nb3-2484.md)
+</td><td id=case-2462 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1937d9fa0594.gif width=276>][g]\
 [灯台のコイン投げ][g]\
@@ -1504,27 +1519,27 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b977382ff.gif width=276>][g]\
 [1枚の画像からブラウザーで照明を調整][g]\
 [@xikhar](usecases/87.md)
-</td><td id=case-23 width=33%>
+</td></tr><tr><td id=case-23>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c6394e311.gif width=276>][g]\
 [4種の生成マップで東京のジャズバーを照らし直す][g]\
 [@m4lkxx](c/23.md)
-</td></tr><tr><td id=case-2382 width=33%>
+</td><td id=case-2382>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56c26d60d6.gif width=276>][g]\
 [操作できるプレビュー · 2027][g]\
 [@Felixlmjz](usecases/nb3-2382.md)
-</td><td id=case-2411 width=33%>
+</td><td id=case-2411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e1f1eb491.gif width=276>][g]\
 [絵で学ぶ単語][g]\
 [@codersoar](usecases/nb3-2411.md)
-</td><td id=case-2275 width=33%>
+</td></tr><tr><td id=case-2275>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c7fe2db229.gif width=276>][g]\
 [操作できるプレビュー · 8][g]\
 [@jeffgrimes9](usecases/nb3-2275.md)
-</td></tr><tr><td id=case-2298>
+</td><td id=case-2298>
 
 [<img src=assets/nb3/2298.jpg width=276>\
 イラスト][g]\
@@ -1534,14 +1549,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/2300.jpg width=276>\
 ポーズ見本][g]\
 [@vinaydotblog](usecases/nb3-2300.md)
-</td><td id=case-2318>
+</td></tr><tr><td id=case-2318>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204ffbda64.jpg width=276>\
+[<img src=assets/nb3/2318.jpg width=276>\
 オフィスマップ][g]\
 [@ez110kimo](usecases/nb3-2318.md)
-</td></tr><tr><td id=case-2118>
+</td><td id=case-2118>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cd188f7a5.jpg width=276>\
+[<img src=assets/nb3/2118.jpg width=276>\
 照明の変更 · Cabin][g]\
 [@cadmusthefounder](usecases/nb3-2118.md)
 </td><td id=case-2119>
@@ -1549,14 +1564,14 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/2119.jpg width=276>\
 照明の変更 · Hangar][g]\
 [@dominonotesexpert](usecases/nb3-2119.md)
-</td><td id=case-2120>
+</td></tr><tr><td id=case-2120>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4a57917c83.jpg width=276>\
+[<img src=assets/nb3/2120.jpg width=276>\
 操作できるプレビュー · Jingle Globe][g]\
 [@SlizerTheChosen](usecases/nb3-2120.md)
-</td></tr><tr><td id=case-2121>
+</td><td id=case-2121>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/976090771a.jpg width=276>\
+[<img src=assets/nb3/2121.jpg width=276>\
 建築の検討 · Aurora][g]\
 [@denysovski](usecases/nb3-2121.md)
 </td><td id=case-2122>
@@ -1564,12 +1579,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/2122.jpg width=276>\
 壁紙 · City Pop][g]\
 [@Rozendecade](usecases/nb3-2122.md)
-</td><td id=case-2213>
+</td></tr><tr><td id=case-2213>
 
 [<img src=assets/nb3/2213.jpg width=276>\
 壁紙 · HEX][g]\
 [@caomaowang1](usecases/nb3-2213.md)
-</td></tr><tr><td id=case-2017>
+</td><td id=case-2017>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0555d1f7f6.gif width=276>][g]\
 [照明の変更 · Pagoda][g]\
@@ -1579,12 +1594,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/2021.jpg width=276>\
 大きさの比率 · ⚓][g]\
 [@idvorkin-ai-tools](c/2021.md)
-</td><td id=case-2022>
+</td></tr><tr><td id=case-2022>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg width=276>\
 地図のイラスト · 江南][g]\
 [@sliday](c/2022.md)
-</td></tr><tr><td id=case-1910>
+</td><td id=case-1910>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48038b7825.gif width=276>][g]\
 [ペーパークラフト · Three.js][g]\
@@ -1594,12 +1609,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0428c4cb.jpg width=276>\
 操作できるプレビュー · Neon][g]\
 [@evanpunk2077](c/1911.md)
-</td><td id=case-1912>
+</td></tr><tr><td id=case-1912>
 
 [<img src=assets/nb3/1912.jpg width=276>\
 地図のイラスト][g]\
 [@chltnstlf](c/1912.md)
-</td></tr><tr><td id=case-1756>
+</td><td id=case-1756>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/593f4ca268.gif width=276>][g]\
 [キャラのリグ · WebGL 2][g]\
@@ -1609,12 +1624,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf51f7cb6.gif width=276>][g]\
 [ドラッグで回せる商品 · Gemini Omni][g]\
 [@bgungor44](c/1757.md)
-</td><td id=case-1758>
+</td></tr><tr><td id=case-1758>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f53c7af6a1.gif width=276>][g]\
 [レイヤー分解 · Espresso][g]\
 [@strapopovic](c/1758.md)
-</td></tr><tr><td id=case-1715>
+</td><td id=case-1715>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6701dec622.jpg width=276>\
 シーンを分解して光源を動かす][g]\
@@ -1624,12 +1639,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1716.jpg width=276>\
 スクロールで花束が変わる花屋のサイト][g]\
 [@spohgeboq](c/1716.md)
-</td><td id=case-1670>
+</td></tr><tr><td id=case-1670>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25be0dd508.gif width=276>][g]\
 [苗畑を進みブナを育てるスクロール演出][g]\
 [@FLX-357](c/1670.md)
-</td></tr><tr><td id=case-1692>
+</td><td id=case-1692>
 
 [<img src=assets/nb3/1692.jpg width=276>\
 3人の切り抜きと光る電球][g]\
@@ -1639,12 +1654,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a485e7d807.gif width=276>][g]\
 [立ち絵を包む砂粒][g]\
 [@parabell_life](usecases/nb3-1558.md)
-</td><td id=case-1559>
+</td></tr><tr><td id=case-1559>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60ef036e96.gif width=276>][g]\
 [AirPodsで光を動かす][g]\
 [@lahiru](usecases/nb3-1559.md)
-</td></tr><tr><td id=case-1560>
+</td><td id=case-1560>
 
 [<img src=assets/nb3/1560.jpg width=276>\
 同じ部屋の昼と夜][g]\
@@ -1654,12 +1669,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e161c6d693.gif width=276>][g]\
 [ポーランドの夜道][g]\
 [@Greg_GL_87](usecases/nb3-1586.md)
-</td><td id=case-1588>
+</td></tr><tr><td id=case-1588>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ef5ede13ef.gif width=276>][g]\
 [変形する蛇][g]\
 [@thtbee\_](usecases/nb3-1588.md)
-</td></tr><tr><td id=case-1590>
+</td><td id=case-1590>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a67981e3a6.gif width=276>][g]\
 [ベアフット靴の販売ページ][g]\
@@ -1669,12 +1684,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40ae85c114.jpg width=276>\
 植民地時代のサイト素材][g]\
 [@adriancs2](usecases/nb3-1440.md)
-</td><td id=case-1471>
+</td></tr><tr><td id=case-1471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10440e1ed6.gif width=276>][g]\
 [ポインターの照明][g]\
 [@gcduncombe](usecases/nb3-1471.md)
-</td></tr><tr><td id=case-1472>
+</td><td id=case-1472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f6d918d9b.gif width=276>][g]\
 [黒いヘルメットのサイト][g]\
@@ -1684,12 +1699,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ec2faa0d7.gif width=276>][g]\
 [表情9種と衣装7着][g]\
 [@AI_swwww](c/1331.md)
-</td><td id=case-1333>
+</td></tr><tr><td id=case-1333>
 
 [<img src=assets/nb3/1333.jpg width=276>\
 3通りの作品集][g]\
 [@HatoSei03](usecases/nb3-1333.md)
-</td></tr><tr><td id=case-1336>
+</td><td id=case-1336>
 
 [<img src=assets/nb3/1336.jpg width=276>\
 音に反応する灰の森][g]\
@@ -1699,12 +1714,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a2bba34fc.gif width=276>][g]\
 [回せるビデオ棚][g]\
 [@BuildMotions](usecases/nb3-1343.md)
-</td><td id=case-1346>
+</td></tr><tr><td id=case-1346>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42eae38648.gif width=276>][g]\
 [植物作品集の葉カーソル][g]\
 [@vamsibatchuk](usecases/nb3-1346.md)
-</td></tr><tr><td id=case-1347>
+</td><td id=case-1347>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3b6a05fa1.gif width=276>][g]\
 [袋入り商品ビューア][g]\
@@ -1714,12 +1729,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a4a4f1e43.gif width=276>][g]\
 [子猫の祝日アルバム][g]\
 [@SKYEVAL_AI](usecases/nb3-1218.md)
-</td><td id=case-1219>
+</td></tr><tr><td id=case-1219>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b786821b0.gif width=276>][g]\
 [Loopkinのキャラクター][g]\
 [@BuildMotions](usecases/nb3-1219.md)
-</td></tr><tr><td id=case-1220>
+</td><td id=case-1220>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/08f86d2314.gif width=276>][g]\
 [弾むユニフォーム切替][g]\
@@ -1729,12 +1744,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/586f393f01.gif width=276>][g]\
 [演奏できるドラムマシン写真][g]\
 [@gcduncombe](usecases/nb3-1221.md)
-</td><td id=case-1222>
+</td></tr><tr><td id=case-1222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f11a783714.gif width=276>][g]\
 [異世界ASCIIカメラ][g]\
 [@uzuki_aoba](usecases/nb3-1222.md)
-</td></tr><tr><td id=case-1223>
+</td><td id=case-1223>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6675a77779.gif width=276>][g]\
 [1995年のタイムズスクエア][g]\
@@ -1744,12 +1759,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1287.jpg width=276>\
 作品集のメイン画像][g]\
 [@ululbiasaajaa](usecases/nb3-1287.md)
-</td><td id=case-1288>
+</td></tr><tr><td id=case-1288>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5217d784e.gif width=276>][g]\
 [ヘアライン鋼の背景][g]\
 [@scorpioboyznex](usecases/nb3-1288.md)
-</td></tr><tr><td id=case-1109>
+</td><td id=case-1109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27d2b74767.gif width=276>][g]\
 [81通りの模様替え][g]\
@@ -1759,12 +1774,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25508d6827.gif width=276>][g]\
 [傾きで光る腕時計][g]\
 [@pootlepress](usecases/nb3-1110.md)
-</td><td id=case-1111>
+</td></tr><tr><td id=case-1111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65ac40e1b.gif width=276>][g]\
 [猫の視線を9方向に][g]\
 [@YouArtStudio](usecases/nb3-1111.md)
-</td></tr><tr><td id=case-1112>
+</td><td id=case-1112>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0daa8dca03.gif width=276>][g]\
 [4層の試着室][g]\
@@ -1774,12 +1789,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00c504dfa1.gif width=276>][g]\
 [WebGLで宇宙遊泳][g]\
 [@Pulsar_K_AI](usecases/nb3-1113.md)
-</td><td id=case-1115>
+</td></tr><tr><td id=case-1115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eee915d15e.gif width=276>][g]\
 [ロボットの注文画面][g]\
 [@ai_for_success](usecases/nb3-1115.md)
-</td></tr><tr><td id=case-1116>
+</td><td id=case-1116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ef17075d8.gif width=276>][g]\
 [ブラウザで遊ぶ8作][g]\
@@ -1789,12 +1804,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82d91628d5.jpg width=276>\
 街灯7灯の個別調光][g]\
 [@spinorama](usecases/nb3-1188.md)
-</td><td id=case-1189>
+</td></tr><tr><td id=case-1189>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbacd41f9a.gif width=276>][g]\
 [アクセサリーの重ね付け][g]\
 [@jasondu](usecases/nb3-1189.md)
-</td></tr><tr><td id=case-1197>
+</td><td id=case-1197>
 
 [<img src=assets/nb3/1197.jpg width=276>\
 昼と夜の宝石店][g]\
@@ -1804,12 +1819,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1097.jpg width=276>\
 カーソルで人物写真の光を動かす][g]\
 [@Druchiii](c/1097.md)
-</td><td id=case-988>
+</td></tr><tr><td id=case-988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1eafa629ff.gif width=276>][g]\
 [京都の個別照明][g]\
 [@Jonathan360](c/988.md)
-</td></tr><tr><td id=case-989>
+</td><td id=case-989>
 
 [<img src=assets/nb3/989.jpg width=276>\
 6枚でMiniDV][g]\
@@ -1819,12 +1834,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52d1625f52.gif width=276>][g]\
 [重ねるジュエリー][g]\
 [@ai_for_success](usecases/nb3-990.md)
-</td><td id=case-991>
+</td></tr><tr><td id=case-991>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e05a95f2ac.gif width=276>][g]\
 [絹の墨絵][g]\
 [@DerekNee](usecases/nb3-991.md)
-</td></tr><tr><td id=case-992>
+</td><td id=case-992>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4a92b743b.gif width=276>][g]\
 [カンプから実装][g]\
@@ -1834,12 +1849,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/078e7f32db.gif width=276>][g]\
 [車の着せ替え][g]\
 [@ClearWindUS](usecases/nb3-993.md)
-</td><td id=case-994>
+</td></tr><tr><td id=case-994>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bb20ac3f0.gif width=276>][g]\
 [レイヤー選択][g]\
 [@PhotoGarrido](usecases/nb3-994.md)
-</td></tr><tr><td id=case-995>
+</td><td id=case-995>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f19227633.gif width=276>][g]\
 [1枚からF40][g]\
@@ -1849,12 +1864,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=assets/nb3/1059.jpg width=276>\
 Museの会話キャラ][g]\
 [@star_rinrinrin](usecases/nb3-1059.md)
-</td><td id=case-856>
+</td></tr><tr><td id=case-856>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e267deab1a.gif width=276>][g]\
 [ジュエリー試着][g]\
 [@SuiHuiJi](c/856.md)
-</td></tr><tr><td id=case-859>
+</td><td id=case-859>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0962704d11.gif width=276>][g]\
 [ショーウィンドウ着せ替え][g]\
@@ -1864,12 +1879,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbc76ee66e.gif width=276>][g]\
 [クレーンゲームの6灯][g]\
 [@Astronaut_1216](c/860.md)
-</td><td id=case-861>
+</td></tr><tr><td id=case-861>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56ae8460fc.gif width=276>][g]\
 [撮影セットの下見][g]\
 [@trillsapp](usecases/nb3-861.md)
-</td></tr><tr><td id=case-862>
+</td><td id=case-862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48e9d450c2.gif width=276>][g]\
 [製品透視スライダー][g]\
@@ -1879,12 +1894,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5478b144ae.gif width=276>][g]\
 [触れるイラスト][g]\
 [@ueueueda2002](usecases/nb3-863.md)
-</td><td id=case-864>
+</td></tr><tr><td id=case-864>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b39d0d0442.gif width=276>][g]\
 [動かせるドールハウス][g]\
 [@sanzi_sannzi](usecases/nb3-864.md)
-</td></tr><tr><td id=case-865>
+</td><td id=case-865>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/242d6c3851.gif width=276>][g]\
 [Three.jsレイヤー表示][g]\
@@ -1894,12 +1909,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98c272388a.gif width=276>][g]\
 [MV内を移動][g]\
 [@egebese](usecases/nb3-866.md)
-</td><td id=case-867>
+</td></tr><tr><td id=case-867>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b5de65cec.gif width=276>][g]\
 [分解図ビューア][g]\
 [@jiangding01](usecases/nb3-867.md)
-</td></tr><tr><td id=case-868>
+</td><td id=case-868>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c6163326b0.gif width=276>][g]\
 [街の絵をコード化][g]\
@@ -1909,12 +1924,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42fdb5ebf0.gif width=276>][g]\
 [スクロールで着替え][g]\
 [@Scenario_gg](usecases/nb3-828.md)
-</td><td id=case-795>
+</td></tr><tr><td id=case-795>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a18faa502e.gif width=276>][g]\
 [雨夜の灯籠4基][g]\
 [@ahajigu](usecases/nb3-795.md)
-</td></tr><tr><td id=case-808>
+</td><td id=case-808>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2f62f1a5b6.gif width=276>][g]\
 [影も動くドラッグ][g]\
@@ -1924,12 +1939,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0375f773cf.gif width=276>][g]\
 [キャンドルのサイト][g]\
 [@MatoToushi](usecases/nb3-820.md)
-</td><td id=case-811>
+</td></tr><tr><td id=case-811>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710efc3458.gif width=276>][g]\
 [デザインから公開へ][g]\
 [@0xGoldTooth](usecases/nb3-811.md)
-</td></tr><tr><td id=case-801>
+</td><td id=case-801>
 
 [<img src=assets/nb3/801.jpg width=276>\
 テーマ切替画面][g]\
@@ -1939,12 +1954,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50ca09a98c.gif width=276>][g]\
 [製茶工程をスクロール][g]\
 [@Felixlmjz](usecases/nb3-780.md)
-</td><td id=case-745>
+</td></tr><tr><td id=case-745>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/612b9b935c.gif width=276>][g]\
 [Three.jsの操作画面][g]\
 [@nitishhdesai](usecases/nb3-745.md)
-</td></tr><tr><td id=case-732>
+</td><td id=case-732>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc425ddc9f.gif width=276>][g]\
 [固定構図の商品照明][g]\
@@ -1954,12 +1969,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a50ec40eea.gif width=276>][g]\
 [WebGLの雪][g]\
 [@currypurin](usecases/nb3-726.md)
-</td><td id=case-719>
+</td></tr><tr><td id=case-719>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb4831f587.gif width=276>][g]\
 [スクロールレシピ][g]\
 [@PixVerse](usecases/nb3-719.md)
-</td></tr><tr><td id=case-697>
+</td><td id=case-697>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3171a0acf4.gif width=276>][g]\
 [立体カード編集][g]\
@@ -1969,12 +1984,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c7abadb3.gif width=276>][g]\
 [サイバーパンクの風景をWebアプリにする][g]\
 [@sigmode21](usecases/683.md)
-</td><td id=case-680>
+</td></tr><tr><td id=case-680>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d7004e61f1.gif width=276>][g]\
 [ブラウザで動く影絵の舞台を作る][g]\
 [@FiniYang](usecases/680.md)
-</td></tr><tr><td id=case-650>
+</td><td id=case-650>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4e51f5715f.gif width=276>][g]\
 [MontyとThree.jsでNASAの写真を再現する][g]\
@@ -1984,12 +1999,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ad3490891.gif width=276>][g]\
 [2つ目の部屋に操作できる照明を追加する][g]\
 [@rafiroutes](usecases/622.md)
-</td><td id=case-621>
+</td></tr><tr><td id=case-621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82e535c165.gif width=276>][g]\
 [Three.jsでミニチュアのサイバー都市を探索する][g]\
 [@0xTanlang](usecases/621.md)
-</td></tr><tr><td id=case-620>
+</td><td id=case-620>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/afa4c2fbb5.gif width=276>][g]\
 [Codexで素材を使った6つのインタラクティブデモを作る][g]\
@@ -1999,12 +2014,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/656ea36a0c.gif width=276>][g]\
 [レトロなゲームセンター風のランディングページを作る][g]\
 [@colerepo](usecases/619.md)
-</td><td id=case-568>
+</td></tr><tr><td id=case-568>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f60ae7b19f.gif width=276>][g]\
 [絵画を探索できる謎解きシーンに変える][g]\
 [@xiaolongc226](usecases/568.md)
-</td></tr><tr><td id=case-567>
+</td><td id=case-567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a31a8d99c.gif width=276>][g]\
 [透過の商品ステッカーで動くショップを作る][g]\
@@ -2014,12 +2029,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a3fb7f370d.gif width=276>][g]\
 [R34のカスタムパーツを操作できる図鑑を作る][g]\
 [@kawasaki_aic](usecases/566.md)
-</td><td id=case-565>
+</td></tr><tr><td id=case-565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/780e1350d7.gif width=276>][g]\
 [座席と時間帯を選んでレストランの眺めを確認する][g]\
 [@fsm_shimizu](usecases/565.md)
-</td></tr><tr><td id=case-564>
+</td><td id=case-564>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19dc72d86a.gif width=276>][g]\
 [室内の間接照明シミュレーターを作る][g]\
@@ -2029,12 +2044,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a32a38d4fc.gif width=276>][g]\
 [購入できる商品シーンにフォーカスリングを加える][g]\
 [@stanmikolajczyk](usecases/563.md)
-</td><td id=case-561>
+</td></tr><tr><td id=case-561>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1327f80f26.gif width=276>][g]\
 [スクロールに同期するフレームでCanvasページを動かす][g]\
 [@dawei38](usecases/561.md)
-</td></tr><tr><td id=case-560>
+</td><td id=case-560>
 
 [<img src=assets/nb3/560.jpg width=276>\
 スクロール演出のあるチョコレート商品サイトを公開する][g]\
@@ -2044,12 +2059,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83d8979519.gif width=276>][g]\
 [透過素材をスクロールサイト制作スキルで使う][g]\
 [@himanshubuildss](usecases/559.md)
-</td><td id=case-555>
+</td></tr><tr><td id=case-555>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/80fd2a6160.gif width=276>][g]\
 [アイソメトリックなサイトで10個のSVGパーツを動かす][g]\
 [@husky\_\_create](usecases/555.md)
-</td></tr><tr><td id=case-474>
+</td><td id=case-474>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a554de740f.gif width=276>][g]\
 [クロワッサンのスクロールサイトを山西の麺料理版に作り替える][g]\
@@ -2059,12 +2074,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbbdb03463.gif width=276>][g]\
 [透過素材を使ったインタラクティブなグリーティングカード][g]\
 [@DDJCXX](usecases/417.md)
-</td><td id=case-366>
+</td></tr><tr><td id=case-366>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6002c2ab6f.gif width=276>][g]\
 [演奏できる楽器8種に生成した操作パネルを追加][g]\
 [@sunset_evm](usecases/366.md)
-</td></tr><tr><td id=case-347>
+</td><td id=case-347>
 
 [<img src=assets/nb3/347.jpg width=276>\
 透過アイコン素材でウェブサイトを再設計][g]\
@@ -2074,12 +2089,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19105d4383.gif width=276>][g]\
 [スクロールに合わせてジンジャーブレッドハウスを焼く][g]\
 [@MiraOnCode](usecases/345.md)
-</td><td id=case-328>
+</td></tr><tr><td id=case-328>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d3de992bda.gif width=276>][g]\
 [オープンソースのキャンバスエディターを制作][g]\
 [@codyschneider](usecases/328.md)
-</td></tr><tr><td id=case-287>
+</td><td id=case-287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd26e97156.gif width=276>][g]\
 [lo-rain用の操作できる壁紙を作る][g]\
@@ -2089,12 +2104,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f99826dbef.gif width=276>][g]\
 [透過の小物画像からバッグの中身を見せるサイトを制作][g]\
 [@chanelluuh](usecases/282.md)
-</td><td id=case-271>
+</td></tr><tr><td id=case-271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f629cfc3f4.gif width=276>][g]\
 [生成した参照画像とテクスチャでシーンを構築][g]\
 [@exitcode0dev](usecases/271.md)
-</td></tr><tr><td id=case-266>
+</td><td id=case-266>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377193bb68.gif width=276>][g]\
 [生成画像2枚で3Dブランドツールを制作][g]\
@@ -2104,12 +2119,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45f68ae419.gif width=276>][g]\
 [スクロール型ランディングページ用の商品画像][g]\
 [@brunosolenne](usecases/264.md)
-</td><td id=case-245>
+</td></tr><tr><td id=case-245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf6d0bc50e.gif width=276>][g]\
 [写真から操作できるウェブデモを3つ作る][g]\
 [@Infoxicador](usecases/245.md)
-</td></tr><tr><td id=case-209>
+</td><td id=case-209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3eea7f6297.gif width=276>][g]\
 [生成画像を使った3種類の対話型プロトタイプ][g]\
@@ -2119,12 +2134,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b2427c707.gif width=276>][g]\
 [生成したマテリアルマップで操作に応じて照明を変える][g]\
 [@jie_taka25956](usecases/207.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [生成素材で遊べるブラウザ向けダンジョンゲームを作る][g]\
 [@akokoi1](usecases/182.md)
-</td></tr><tr><td id=case-181>
+</td><td id=case-181>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82080bc545.gif width=276>][g]\
 [Nano Banana 3とGemini 4 Neonを組み合わせたウェブデモ][g]\
@@ -2134,12 +2149,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e952eff42.gif width=276>][g]\
 [Claudeでデザイン案を動くサイトにする][g]\
 [@amananimates](usecases/179.md)
-</td><td id=case-178>
+</td></tr><tr><td id=case-178>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7a4e29c72.gif width=276>][g]\
 [深度・法線マップで操作可能な2.5Dシーンを作る][g]\
 [@yixiang6688](usecases/178.md)
-</td></tr><tr><td id=case-177>
+</td><td id=case-177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/58378643fe.gif width=276>][g]\
 [ワシントン・スクエア・アーチを5層の深度で再照明][g]\
@@ -2149,12 +2164,12 @@ Museの会話キャラ][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [レイヤー分割したイラストをWebGLで動かす][g]\
 [@kumi0708](usecases/173.md)
-</td><td>
+</td></tr><tr><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [@iamai_omni](usecases/171.md)
-</td></tr><tr><td>
+</td><td>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [DeepSeekのクジラを操作できるLive2Dキャラクターに][g]\
@@ -2164,12 +2179,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [キャラクターを47パーツに分けてフェイストラッキング][g]\
 [@misakagogogo](usecases/169.md)
-</td><td id=case-116>
+</td></tr><tr><td id=case-116>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/45382f05f2.gif width=276>][g]\
 [インタラクティブなアドベントカレンダーを作る][g]\
 [@fofrAI](usecases/116.md)
-</td></tr><tr><td id=case-113>
+</td><td id=case-113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a974d03c72.gif width=276>][g]\
 [AntigravityでWebページの修正を繰り返す][g]\
@@ -2179,12 +2194,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36ee939926.gif width=276>][g]\
 [平面画像からインタラクティブな室内シーンを作る][g]\
 [@Angaisb\_](usecases/112.md)
-</td><td id=case-109>
+</td></tr><tr><td id=case-109>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d427dd664.gif width=276>][g]\
 [菓子のイラストをインタラクティブなWebページにする][g]\
 [@viktoroddy](usecases/109.md)
-</td></tr><tr><td id=case-106>
+</td><td id=case-106>
 
 [<img src=assets/nb3/106.jpg width=276>\
 生成したWebデザイン案をエージェントで実装][g]\
@@ -2194,12 +2209,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64686bfce.gif width=276>][g]\
 [生成したパノラマ画像をブラウザーで見る][g]\
 [@Angaisb\_](usecases/104.md)
-</td><td id=case-101>
+</td></tr><tr><td id=case-101>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5f51495bf.gif width=276>][g]\
 [生成マップでリアルタイムに照明を変える][g]\
 [@sunset_evm](usecases/101.md)
-</td></tr><tr><td id=case-99>
+</td><td id=case-99>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95ecd3f312.gif width=276>][g]\
 [Three.jsでブラウザーのシーンを動かす][g]\
@@ -2209,12 +2224,12 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [素のHTMLとJavaScriptで生成素材にリグを入れる][g]\
 [@dextune](usecases/98.md)
-</td><td id=case-97>
+</td></tr><tr><td id=case-97>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff58bb84f3.gif width=276>][g]\
 [インタラクティブなWebシーンを12種作る][g]\
 [@boringmarketer](usecases/97.md)
-</td></tr><tr><td id=case-95>
+</td><td id=case-95>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/063834bb30.gif width=276>][g]\
 [ブラウザーのコンセプト画像からインタラクティブサイトを作る][g]\
@@ -2224,7 +2239,7 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec78a640f3.gif width=276>][g]\
 [参照画像から透明背景のスプライトを作るツール][g]\
 [@fofrAI](usecases/88.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="spatial"></a>
@@ -2232,7 +2247,7 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 
 ### 🎮 ゲーム開発
 
-[スプライトとスプライトシート](#game-sprites) (94) · [プレイできるゲーム](#game-playable) (77) · [背景とその他のゲーム素材](#game-scenes) (90)
+[スプライトとスプライトシート](#game-sprites) (100) · [プレイできるゲーム](#game-playable) (78) · [背景とその他のゲーム素材](#game-scenes) (92)
 
 <table>
 <tr><td width="50%" valign="top"><a href="https://evolink.ai/nano-banana-3-prompts"><img src="assets/promo/nb3-game.gif" alt="コミュニティのゲーム作例（28 秒）" width="100%"></a><br><sub><a href="https://cdn.jsdelivr.net/gh/EvoLinkAI/Awesome-Nano-Banana-3-prompt-library@main/assets/promo/nb3-game.mp4">▶ コミュニティのゲーム作例（28 秒）</a></sub></td></tr>
@@ -2243,7 +2258,37 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 #### スプライトとスプライトシート
 
 <table><tbody valign=top>
-<tr><td id=case-2459 width=33%>
+<tr><td id=case-2469 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a1113948b8c.gif width=276>][g]\
+[ぜんまいガエル][g]\
+[@mastas3](usecases/nb3-2469.md)
+</td><td id=case-2470 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9220d8b8e86c.gif width=276>][g]\
+[4コマの疾走][g]\
+[@Kurosagiiii](usecases/nb3-2470.md)
+</td><td id=case-2474 width=33%>
+
+[<img src=assets/nb3/2474.jpg width=276>\
+工場の4方向図][g]\
+[@wwwksetz-web](usecases/nb3-2474.md)
+</td></tr><tr><td id=case-2475>
+
+[<img src=assets/nb3/2475.jpg width=276>\
+カードとAR用立ち絵][g]\
+[@siuddd2020-wq](usecases/nb3-2475.md)
+</td><td id=case-2476>
+
+[<img src=assets/nb3/2476.jpg width=276>\
+ノワールの人物差分][g]\
+[@hvndal](usecases/nb3-2476.md)
+</td><td id=case-2477>
+
+[<img src=assets/nb3/2477.jpg width=276>\
+オフィスのカード集][g]\
+[@Tynamix](usecases/nb3-2477.md)
+</td></tr><tr><td id=case-2459 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/253bdbda1cd4.gif width=276>][g]\
 [格闘スプライト][g]\
@@ -2265,27 +2310,27 @@ KomaRigで1枚のイラストを操作可能なアバターに][g]\
 [@myriad_games](usecases/nb3-2344.md)
 </td><td id=case-2355 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31bced521e.jpg width=276>\
+[<img src=assets/nb3/2355.jpg width=276>\
 スプライトシート · Ronin][g]\
 [@lasombraz](usecases/nb3-2355.md)
 </td><td id=case-2357 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86b508f84f.jpg width=276>\
+[<img src=assets/nb3/2357.jpg width=276>\
 スプライトシート · Hamster][g]\
 [@samrahimi](usecases/nb3-2357.md)
 </td></tr><tr><td id=case-2362>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/18cf8692c4.jpg width=276>\
+[<img src=assets/nb3/2362.jpg width=276>\
 UIアイコン · Coffee][g]\
 [@fareza777](usecases/nb3-2362.md)
 </td><td id=case-2364>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/91698750f5.jpg width=276>\
+[<img src=assets/nb3/2364.jpg width=276>\
 スプライトシート · HUD][g]\
 [@nd-rw](usecases/nb3-2364.md)
 </td><td id=case-2373>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9f4c9ab81.jpg width=276>\
+[<img src=assets/nb3/2373.jpg width=276>\
 多方向の図 · 01][g]\
 [@Author_COTD](usecases/nb3-2373.md)
 </td></tr><tr><td id=case-2123>
@@ -2721,7 +2766,12 @@ Neonと組み合わせるゲーム用素材を生成][g]\
 #### プレイできるゲーム
 
 <table><tbody valign=top>
-<tr><td id=case-2450 width=33%>
+<tr><td id=case-2478 width=33%>
+
+[<img src=assets/nb3/2478.jpg width=276>\
+絵で当てるクイズ][g]\
+[@karthikk6734-eg](usecases/nb3-2478.md)
+</td><td id=case-2450 width=33%>
 
 [<img src=assets/nb3/2450.jpg width=276>\
 6枚で作るパズル][g]\
@@ -2731,29 +2781,29 @@ Neonと組み合わせるゲーム用素材を生成][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>\
 Cyber Steelのゲーム試作を作る][g]\
 [@LyalinDotCom](usecases/105.md)
-</td><td id=case-90 width=33%>
+</td></tr><tr><td id=case-90>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]\
 [1枚の画像から遊べるゲームを試作][g]\
 [@henrik_gombos](usecases/90.md)
-</td></tr><tr><td id=case-2378 width=33%>
+</td><td id=case-2378>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddbbc8ad2.gif width=276>][g]\
 [遊べる試作版 · 01][g]\
 [@Arwfa27](usecases/nb3-2378.md)
-</td><td id=case-2426 width=33%>
+</td><td id=case-2426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c50c2eba47.gif width=276>][g]\
 [遊べる試作版 · Moritsu][g]\
 [@tangelov_1989](usecases/nb3-2426.md)
-</td><td id=case-2128 width=33%>
+</td></tr><tr><td id=case-2128>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d89f7ca28c.gif width=276>][g]\
 [ドット絵キャラ · Pixel Valley][g]\
 [@Cayden970207](usecases/nb3-2128.md)
-</td></tr><tr><td id=case-2129>
+</td><td id=case-2129>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/732bf1f6e3.jpg width=276>\
+[<img src=assets/nb3/2129.jpg width=276>\
 遊べる試作版 · TaperTou][g]\
 [@loicdelaunay](usecases/nb3-2129.md)
 </td><td id=case-2130>
@@ -2761,12 +2811,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=assets/nb3/2130.jpg width=276>\
 イラスト · Cheeky Cabinet][g]\
 [@samrahimi](usecases/nb3-2130.md)
-</td><td id=case-2025>
+</td></tr><tr><td id=case-2025>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b817962eef.gif width=276>][g]\
 [法線マップ · Thornbeak][g]\
 [@tangelov_1989](c/2025.md)
-</td></tr><tr><td id=case-1915>
+</td><td id=case-1915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94e1312a53.gif width=276>][g]\
 [遊べる試作版 · 寒灯雪驿][g]\
@@ -2776,12 +2826,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/099346f2d7.gif width=276>][g]\
 [遊べる試作版 · Godot][g]\
 [@honordevs](c/1916.md)
-</td><td id=case-1917>
+</td></tr><tr><td id=case-1917>
 
 [<img src=assets/nb3/1917.jpg width=276>\
 遊べる試作版 · Bladestorm Arena][g]\
 [@enderify](c/1917.md)
-</td></tr><tr><td id=case-1918>
+</td><td id=case-1918>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0df00c17f2.gif width=276>][g]\
 [遊べる試作版 · Three.js][g]\
@@ -2791,12 +2841,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6692bb906.gif width=276>][g]\
 [遊べる試作版 · Tripo][g]\
 [@luccacerf](c/1919.md)
-</td><td id=case-1766>
+</td></tr><tr><td id=case-1766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d052b9c0.gif width=276>][g]\
 [遊べる試作版 · Noel Overdrive][g]\
 [@ByteAndBoti](c/1766.md)
-</td></tr><tr><td id=case-1767>
+</td><td id=case-1767>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85073bbfbb.gif width=276>][g]\
 [遊べる試作版 · Godot 4][g]\
@@ -2806,12 +2856,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbeb586b69.jpg width=276>\
 キャラのリグ · Mixamo][g]\
 [@itaibenamram](c/1768.md)
-</td><td id=case-1720>
+</td></tr><tr><td id=case-1720>
 
 [<img src=assets/nb3/1720.jpg width=276>\
 シールで飾るキノコの家][g]\
 [@bjartelund](c/1720.md)
-</td></tr><tr><td id=case-1721>
+</td><td id=case-1721>
 
 [<img src=assets/nb3/1721.jpg width=276>\
 怪談の現場5カ所を巡るカードゲーム][g]\
@@ -2821,12 +2871,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2c901ffe.jpg width=276>\
 プログラミングで進むビザンツの冒険][g]\
 [@piotrwolkowski](c/1723.md)
-</td><td id=case-1674>
+</td></tr><tr><td id=case-1674>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b06014aa68.gif width=276>][g]\
 [カード絵とゲーム処理の分担][g]\
 [@ryannoonan5](c/1674.md)
-</td></tr><tr><td id=case-1565>
+</td><td id=case-1565>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>\
 民主主義の間違い探し][g]\
@@ -2836,12 +2886,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=assets/nb3/1566.jpg width=276>\
 ギリシャの島と四つの風船][g]\
 [@detherionx](usecases/nb3-1566.md)
-</td><td id=case-1567>
+</td></tr><tr><td id=case-1567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>\
 火山の闘技場で決闘][g]\
 [@Py14aK](usecases/nb3-1567.md)
-</td></tr><tr><td id=case-1591>
+</td><td id=case-1591>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]\
 [懐かしの携帯ゲーム][g]\
@@ -2851,12 +2901,12 @@ Cyber Steelのゲーム試作を作る][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]\
 [Godotの街PlopTown][g]\
 [@indrazm](c/1614.md)
-</td><td id=case-1435>
+</td></tr><tr><td id=case-1435>
 
 [<img src=assets/nb3/1435.jpg width=276>\
 隠れた太陽の物語][g]\
 [@anpesetskaya](usecases/nb3-1435.md)
-</td></tr><tr><td id=case-1436>
+</td><td id=case-1436>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>\
 Unityでキャベツ救出][g]\
@@ -2866,12 +2916,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]\
 [灯りを守る冒険][g]\
 [@zyinghai](usecases/nb3-1451.md)
-</td><td id=case-1453>
+</td></tr><tr><td id=case-1453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]\
 [全天球の空とそり][g]\
 [@Atlas3DAI](usecases/nb3-1453.md)
-</td></tr><tr><td id=case-1460>
+</td><td id=case-1460>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]\
 [歩けるドットの町][g]\
@@ -2881,12 +2931,12 @@ Unityでキャベツ救出][g]\
 [<img src=assets/nb3/1335.jpg width=276>\
 クリスマスのリポジトリ謎解き][g]\
 [@CharlyCastrejon](usecases/nb3-1335.md)
-</td><td id=case-1353>
+</td></tr><tr><td id=case-1353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]\
 [歩けるドット絵オフィス][g]\
 [@evanpunk2077](usecases/nb3-1353.md)
-</td></tr><tr><td id=case-1228>
+</td><td id=case-1228>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]\
 [ロボットのジャンプ検証][g]\
@@ -2896,12 +2946,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]\
 [手で操る影絵][g]\
 [@soloplayer_lee](usecases/nb3-1229.md)
-</td><td id=case-1230>
+</td></tr><tr><td id=case-1230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]\
 [横スクロールの廊下][g]\
 [@joeychilson](c/1230.md)
-</td></tr><tr><td id=case-1231>
+</td><td id=case-1231>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]\
 [浮世絵の中を歩く][g]\
@@ -2911,12 +2961,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]\
 [空中で画風切替][g]\
 [@sunset_evm](usecases/nb3-1232.md)
-</td><td id=case-1233>
+</td></tr><tr><td id=case-1233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]\
 [柴犬の歩行資料][g]\
 [@NotInYourFeed](usecases/nb3-1233.md)
-</td></tr><tr><td id=case-1234>
+</td><td id=case-1234>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]\
 [Neon Orderのマップ][g]\
@@ -2926,12 +2976,12 @@ Unityでキャベツ救出][g]\
 [<img src=assets/nb3/1239.jpg width=276>\
 赤霄の宿の表情差分][g]\
 [@byronzen](usecases/nb3-1239.md)
-</td><td id=case-1119>
+</td></tr><tr><td id=case-1119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]\
 [2画面の猫剣士][g]\
 [@Delroy715](usecases/nb3-1119.md)
-</td></tr><tr><td id=case-1120>
+</td><td id=case-1120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]\
 [横スクロールゲーム生成][g]\
@@ -2941,12 +2991,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]\
 [微積分ノベルゲーム][g]\
 [@AlexTanbz](usecases/nb3-1121.md)
-</td><td id=case-1122>
+</td></tr><tr><td id=case-1122>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]\
 [ペリカン競技場][g]\
 [@zhkepq](usecases/nb3-1122.md)
-</td></tr><tr><td id=case-1125>
+</td><td id=case-1125>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]\
 [複数端末で遊ぶ2Dゲーム][g]\
@@ -2956,12 +3006,12 @@ Unityでキャベツ救出][g]\
 [<img src=assets/nb3/1096.jpg width=276>\
 アンデスの屋根を飛ぶ紙飛行機][g]\
 [@dbanegasl](c/1096.md)
-</td><td id=case-996>
+</td></tr><tr><td id=case-996>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]\
 [遊べるドット地図][g]\
 [@lucianlamp](usecases/nb3-996.md)
-</td></tr><tr><td id=case-997>
+</td><td id=case-997>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]\
 [横視点の対戦][g]\
@@ -2971,12 +3021,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]\
 [360°探索ゲーム][g]\
 [@soyukke_game](usecases/nb3-884.md)
-</td><td id=case-885>
+</td></tr><tr><td id=case-885>
 
 [<img src=assets/nb3/885.jpg width=276>\
 塗り絵ゲーム][g]\
 [@antonyaigc](usecases/nb3-885.md)
-</td></tr><tr><td id=case-886>
+</td><td id=case-886>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]\
 [機械の絵探し][g]\
@@ -2986,12 +3036,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]\
 [歩ける京都の街][g]\
 [@adayer\_](usecases/nb3-813.md)
-</td><td id=case-696>
+</td></tr><tr><td id=case-696>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]\
 [6層の横スクロール][g]\
 [@UT_Codex](c/696.md)
-</td></tr><tr><td id=case-740>
+</td><td id=case-740>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]\
 [縦画面ゲーム6作][g]\
@@ -3001,12 +3051,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]\
 [農場ゲーム][g]\
 [@0xBakeer](usecases/nb3-799.md)
-</td><td id=case-647>
+</td></tr><tr><td id=case-647>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]\
 [奥行きのあるレイヤーで横スクロールゲームを作る][g]\
 [@xiangjun666\_](usecases/647.md)
-</td></tr><tr><td id=case-615>
+</td><td id=case-615>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]\
 [生成したシーンを3D素材に変える][g]\
@@ -3016,12 +3066,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]\
 [ブラウザ戦略ゲーム向けに遊べる7ステージを作る][g]\
 [@bofindsdaily](usecases/614.md)
-</td><td id=case-545>
+</td></tr><tr><td id=case-545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]\
 [生成イラストで2D RPGを作る][g]\
 [@21stSellout](usecases/545.md)
-</td></tr><tr><td id=case-544>
+</td><td id=case-544>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]\
 [シーン素材でポイント＆クリック型の冒険ゲームを作る][g]\
@@ -3031,12 +3081,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]\
 [机を遊べるミニゴルフコースに変える][g]\
 [@ishuagra02](usecases/543.md)
-</td><td id=case-534>
+</td></tr><tr><td id=case-534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]\
 [Google Flowでドット絵のアクションゲームを作る][g]\
 [@arito_si](usecases/534.md)
-</td></tr><tr><td id=case-533>
+</td><td id=case-533>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]\
 [生成素材で病院が舞台のアーケードゲームを作る][g]\
@@ -3046,12 +3096,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]\
 [キャラクターのスプライトシートをミニゲームに使う][g]\
 [@That1AiGuy](usecases/513.md)
-</td><td id=case-503>
+</td></tr><tr><td id=case-503>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]\
 [画像素材から遊べるピクセルアリーナを作る][g]\
 [@kevin_t_ngo](usecases/503.md)
-</td></tr><tr><td id=case-410>
+</td><td id=case-410>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]\
 [生成素材で2.5Dメトロイドヴァニアを試作][g]\
@@ -3061,12 +3111,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]\
 [生成画像13枚から遊べるスケートボードゲームを作る][g]\
 [@scottcents](usecases/408.md)
-</td><td id=case-349>
+</td></tr><tr><td id=case-349>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]\
 [ピクセルアートでパリの横スクロールゲームを試作][g]\
 [@rnaud](usecases/349.md)
-</td></tr><tr><td id=case-338>
+</td><td id=case-338>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]\
 [一枚のコンセプト画像からブラウザRPGを制作][g]\
@@ -3076,12 +3126,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]\
 [生成した一枚の世界画像を遊べるゲームに変える][g]\
 [@Aygramm\_](usecases/331.md)
-</td><td id=case-326>
+</td></tr><tr><td id=case-326>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]\
 [レトロな砂漠のRTSを試作][g]\
 [@akartit](usecases/326.md)
-</td></tr><tr><td id=case-295>
+</td><td id=case-295>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]\
 [生成素材で遊べる侍のボス戦を作る][g]\
@@ -3091,12 +3141,12 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]\
 [SpawnとNano Banana 3でインディーゲームを制作][g]\
 [@Pumpnasterr](usecases/277.md)
-</td><td id=case-270>
+</td></tr><tr><td id=case-270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]\
 [シーン画像を操作できる3D試作にする][g]\
 [@\_yatharthg](usecases/270.md)
-</td></tr><tr><td id=case-227>
+</td><td id=case-227>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]\
 [Antigravityで遊べるゲーム試作を作る][g]\
@@ -3106,7 +3156,7 @@ Unityでキャベツ救出][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [生成素材で遊べるブラウザ向けダンジョンゲームを作る][g]\
 [@akokoi1](usecases/182.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -3114,42 +3164,52 @@ Unityでキャベツ救出][g]\
 #### 背景とその他のゲーム素材
 
 <table><tbody valign=top>
-<tr><td id=case-2457 width=33%>
+<tr><td id=case-2479 width=33%>
+
+[<img src=assets/nb3/2479.jpg width=276>\
+テトの庭園ステージ][g]\
+[@doptcennos](usecases/nb3-2479.md)
+</td><td id=case-2480 width=33%>
+
+[<img src=assets/nb3/2480.jpg width=276>\
+宇宙船の書庫][g]\
+[@mkorpela](usecases/nb3-2480.md)
+</td><td id=case-2457 width=33%>
 
 [<img src=assets/nb3/2457.jpg width=276>\
 放置ゲームのメインビジュアル][g]\
 [@afonsoliveirac](usecases/nb3-2457.md)
-</td><td id=case-45 width=33%>
+</td></tr><tr><td id=case-45>
 
 [<img src=assets/nb3/45.jpg width=276>\
 三面図でイラストの画風を維持][g]\
 [@npressoworks](usecases/45.md)
-</td><td id=case-6 width=33%>
+</td><td id=case-6>
 
 [<img src=assets/nb3/6.jpg width=276>\
 地図のピンを等角投影の建物に][g]\
 [@tetumemo](c/6.md)
-</td></tr><tr><td id=case-2358 width=33%>
+</td><td id=case-2358>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ab716c06e.jpg width=276>\
+[<img src=assets/nb3/2358.jpg width=276>\
 背景の構想画 · Elmwood Trail][g]\
 [@salaheddine-11](usecases/nb3-2358.md)
-</td><td id=case-2431 width=33%>
+</td></tr><tr><td id=case-2431>
 
 [<img src=assets/nb3/2431.jpg width=276>\
 背景の構想画 · FPS][g]\
 [@melten](usecases/nb3-2431.md)
-</td><td id=case-2276 width=33%>
+</td><td id=case-2276>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f51ccf129.gif width=276>][g]\
 [夜の街][g]\
 [@YorusDevs](usecases/nb3-2276.md)
-</td></tr><tr><td id=case-2315>
+</td><td id=case-2315>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b30db60244.gif width=276>][g]\
 [背景の構想画][g]\
 [@don56palmer](usecases/nb3-2315.md)
-</td><td id=case-2329>
+</td></tr><tr><td id=case-2329>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2f4ea805f.gif width=276>][g]\
 [背景の構想画][g]\
@@ -3159,12 +3219,12 @@ Unityでキャベツ救出][g]\
 [<img src=assets/nb3/2131.jpg width=276>\
 表面テクスチャ · Three.js][g]\
 [@CzidorImre](usecases/nb3-2131.md)
-</td></tr><tr><td id=case-2132>
+</td><td id=case-2132>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12286a82b9.jpg width=276>\
+[<img src=assets/nb3/2132.jpg width=276>\
 UIアイコン · 2K][g]\
 [@AJMZBXS](usecases/nb3-2132.md)
-</td><td id=case-2133>
+</td></tr><tr><td id=case-2133>
 
 [<img src=assets/nb3/2133.jpg width=276>\
 キャラ設定画 · 16][g]\
@@ -3174,12 +3234,12 @@ UIアイコン · 2K][g]\
 [<img src=assets/nb3/2134.jpg width=276>\
 絵コンテ · 16:9][g]\
 [@yoonzzi-hi](usecases/nb3-2134.md)
-</td></tr><tr><td id=case-2135>
+</td><td id=case-2135>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1dba8ab572.jpg width=276>\
+[<img src=assets/nb3/2135.jpg width=276>\
 UIアイコン · Crust &amp; Crumb][g]\
 [@fareza777](usecases/nb3-2135.md)
-</td><td id=case-2136>
+</td></tr><tr><td id=case-2136>
 
 [<img src=assets/nb3/2136.jpg width=276>\
 UIアイコン · Dune Caravan][g]\
@@ -3189,12 +3249,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=assets/nb3/2253.jpg width=276>\
 イラスト · ❄][g]\
 [@O3FLynMfpm1TW3N](usecases/nb3-2253.md)
-</td></tr><tr><td id=case-2026>
+</td><td id=case-2026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f3471c076.gif width=276>][g]\
 [背景の構想画 · WWII][g]\
 [@markksantos](c/2026.md)
-</td><td id=case-2027>
+</td></tr><tr><td id=case-2027>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/223e7c668e.gif width=276>][g]\
 [背景の構想画 · 🛵][g]\
@@ -3204,12 +3264,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f922bce16.gif width=276>][g]\
 [背景の構想画 · 🐋][g]\
 [@Cayden970207](c/2028.md)
-</td></tr><tr><td id=case-2029>
+</td><td id=case-2029>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2590ce57e1.jpg width=276>\
 多方向の図 · ⚽][g]\
 [@wyzga](c/2029.md)
-</td><td id=case-2030>
+</td></tr><tr><td id=case-2030>
 
 [<img src=assets/nb3/2030.jpg width=276>\
 背景の構想画 · Workshop][g]\
@@ -3219,12 +3279,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=assets/nb3/2032.jpg width=276>\
 背景の構想画 · Dune][g]\
 [@kvorschk](c/2032.md)
-</td></tr><tr><td id=case-2033>
+</td><td id=case-2033>
 
 [<img src=assets/nb3/2033.jpg width=276>\
 イラスト · Title][g]\
 [@sulan195](c/2033.md)
-</td><td id=case-1920>
+</td></tr><tr><td id=case-1920>
 
 [<img src=assets/nb3/1920.jpg width=276>\
 背景の構想画 · Blender][g]\
@@ -3234,12 +3294,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/853a842099.jpg width=276>\
 表面テクスチャ][g]\
 [@tanmay-ai-hash](c/1921.md)
-</td></tr><tr><td id=case-1922>
+</td><td id=case-1922>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6415ac0871.jpg width=276>\
 背景の構想画 · Halifax][g]\
 [@MichaelAPerry](c/1922.md)
-</td><td id=case-1763>
+</td></tr><tr><td id=case-1763>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b6ef2873.gif width=276>][g]\
 [法線マップ · Godot][g]\
@@ -3249,12 +3309,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f352a8014b.gif width=276>][g]\
 [背景の構想画 · MiniMax][g]\
 [@HayattiQ](c/1764.md)
-</td></tr><tr><td id=case-1765>
+</td><td id=case-1765>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95fd3e81d5.gif width=276>][g]\
 [背景の構想画 · Astra][g]\
 [@chazm_ball](c/1765.md)
-</td><td id=case-1830>
+</td></tr><tr><td id=case-1830>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/47415b2075.gif width=276>][g]\
 [背景の構想画 · Pacific Court][g]\
@@ -3264,12 +3324,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=assets/nb3/1861.jpg width=276>\
 背景の構想画 · AGY][g]\
 [@gtanczyk](c/1861.md)
-</td></tr><tr><td id=case-1862>
+</td><td id=case-1862>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8500de0d93.jpg width=276>\
 背景の構想画 · GT2][g]\
 [@Ishanv9hj](c/1862.md)
-</td><td id=case-1722>
+</td></tr><tr><td id=case-1722>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8404a19475.jpg width=276>\
 ブロンクスの街並みと格闘家の肖像][g]\
@@ -3279,12 +3339,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=assets/nb3/1725.jpg width=276>\
 戦闘に合わせて光が変わるアリーナ][g]\
 [@rrodrig003](c/1725.md)
-</td></tr><tr><td id=case-1675>
+</td><td id=case-1675>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg width=276>\
 猫3匹のスプライトから物語の表紙へ][g]\
 [@kevinwithay](c/1675.md)
-</td><td id=case-1676>
+</td></tr><tr><td id=case-1676>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d388fd375c.jpg width=276>\
 みんなで集まる村のポーズ集][g]\
@@ -3294,12 +3354,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c80daee97.gif width=276>][g]\
 [ナイフの原案から一人称視点へ][g]\
 [@chazm_ball](c/1677.md)
-</td></tr><tr><td id=case-1678>
+</td><td id=case-1678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76f831afcb.gif width=276>][g]\
 [衣装違いの街の人々を作る資料絵][g]\
 [@chazm_ball](c/1678.md)
-</td><td id=case-1679>
+</td></tr><tr><td id=case-1679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38e869002f.gif width=276>][g]\
 [ゲーム画面1枚からUI案を比較][g]\
@@ -3309,12 +3369,12 @@ UIアイコン · Dune Caravan][g]\
 [<img src=assets/nb3/1563.jpg width=276>\
 春節の六角マップ][g]\
 [@luyuan-cpp](usecases/nb3-1563.md)
-</td></tr><tr><td id=case-1564>
+</td><td id=case-1564>
 
 [<img src=assets/nb3/1564.jpg width=276>\
 Steelwakeのロード画面][g]\
 [@fairy-pitta](usecases/nb3-1564.md)
-</td><td id=case-1437>
+</td></tr><tr><td id=case-1437>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf5ebdeb9c.jpg width=276>\
 9分割の街並み][g]\
@@ -3324,12 +3384,12 @@ Steelwakeのロード画面][g]\
 [<img src=assets/nb3/1454.jpg width=276>\
 潜水ゲームの構想画][g]\
 [@jasteinerman](usecases/nb3-1454.md)
-</td></tr><tr><td id=case-1458>
+</td><td id=case-1458>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f64e48b2f6.gif width=276>][g]\
 [大富豪の起動画面][g]\
 [@gf_t97](usecases/nb3-1458.md)
-</td><td id=case-1462>
+</td></tr><tr><td id=case-1462>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4756fbfb9c.gif width=276>][g]\
 [ドット街角の鮮明化][g]\
@@ -3339,12 +3399,12 @@ Steelwakeのロード画面][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e96c906b.gif width=276>][g]\
 [狐の小道を4層に][g]\
 [@achabuild](usecases/nb3-1350.md)
-</td></tr><tr><td id=case-1354>
+</td><td id=case-1354>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddfc28500.gif width=276>][g]\
 [ゲーム予告のUIと質感][g]\
 [@wlgns5388](usecases/nb3-1354.md)
-</td><td id=case-1226>
+</td></tr><tr><td id=case-1226>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2a5b1c81.gif width=276>][g]\
 [レコードバーのドット絵][g]\
@@ -3354,12 +3414,12 @@ Steelwakeのロード画面][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a690d0dbc.gif width=276>][g]\
 [ホラー背景の統一感][g]\
 [@pepper0man](usecases/nb3-1235.md)
-</td></tr><tr><td id=case-1236>
+</td><td id=case-1236>
 
 [<img src=assets/nb3/1236.jpg width=276>\
 写実的なゲーム資料][g]\
 [@adarshmotion](usecases/nb3-1236.md)
-</td><td id=case-1237>
+</td></tr><tr><td id=case-1237>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3982a4ed3.jpg width=276>\
 村の三つの表情][g]\
@@ -3369,12 +3429,12 @@ Steelwakeのロード画面][g]\
 [<img src=assets/nb3/1240.jpg width=276>\
 ランタンの封蝋][g]\
 [@sculptuscode](usecases/nb3-1240.md)
-</td></tr><tr><td id=case-1118>
+</td><td id=case-1118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e1135ac38.jpg width=276>\
 村を48部品に分解][g]\
 [@littlelilis](usecases/nb3-1118.md)
-</td><td id=case-1123>
+</td></tr><tr><td id=case-1123>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcd6f6bc26.jpg width=276>\
 峠コースの設計][g]\
@@ -3384,12 +3444,12 @@ Steelwakeのロード画面][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e3f899726b.gif width=276>][g]\
 [紙の世界の視差][g]\
 [@fsm_shimizu](usecases/nb3-1124.md)
-</td></tr><tr><td id=case-1177>
+</td><td id=case-1177>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87dee49777.gif width=276>][g]\
 [レースカーの4面図][g]\
 [@agusegui](usecases/nb3-1177.md)
-</td><td id=case-1190>
+</td></tr><tr><td id=case-1190>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8400cf0ca5.jpg width=276>\
 カート場の遠景][g]\
@@ -3399,12 +3459,12 @@ Steelwakeのロード画面][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164787455a.jpg width=276>\
 砦の背景画][g]\
 [@JustinCarmony](usecases/nb3-1196.md)
-</td></tr><tr><td id=case-1198>
+</td><td id=case-1198>
 
 [<img src=assets/nb3/1198.jpg width=276>\
 ゲーム画面の再設計][g]\
 [@SoCal-AI-Labs](usecases/nb3-1198.md)
-</td><td id=case-1099>
+</td></tr><tr><td id=case-1099>
 
 [<img src=assets/nb3/1099.jpg width=276>\
 Embervaleの背景と探検家の肖像][g]\
@@ -3414,12 +3474,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b91531074.gif width=276>][g]\
 [ドット絵の衝突][g]\
 [@Cayden970207](usecases/nb3-998.md)
-</td></tr><tr><td id=case-999>
+</td><td id=case-999>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b85280d0d.gif width=276>][g]\
 [写真の中を歩く][g]\
 [@soidasoidakenvx](usecases/nb3-999.md)
-</td><td id=case-1004>
+</td></tr><tr><td id=case-1004>
 
 [<img src=assets/nb3/1004.jpg width=276>\
 戦略ゲームの肖像][g]\
@@ -3429,12 +3489,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=assets/nb3/1005.jpg width=276>\
 ゲーム原画][g]\
 [@orcdev](usecases/nb3-1005.md)
-</td></tr><tr><td id=case-1006>
+</td><td id=case-1006>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ac101199d.jpg width=276>\
 野球ゲームの画面][g]\
 [@PinstripeDerek](usecases/nb3-1006.md)
-</td><td id=case-1007>
+</td></tr><tr><td id=case-1007>
 
 [<img src=assets/nb3/1007.jpg width=276>\
 文章だけの背景][g]\
@@ -3444,12 +3504,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26f77d6eca.gif width=276>][g]\
 [戦闘背景の奥行き][g]\
 [@DangoRin](usecases/nb3-887.md)
-</td></tr><tr><td id=case-888>
+</td><td id=case-888>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/584a01299c.gif width=276>][g]\
 [部屋を照らす懐中電灯][g]\
 [@ottershrine](usecases/nb3-888.md)
-</td><td id=case-889>
+</td></tr><tr><td id=case-889>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fb4169222f.gif width=276>][g]\
 [柱の奥の光球][g]\
@@ -3459,12 +3519,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f99abd060.gif width=276>][g]\
 [仙境のスプライト][g]\
 [@Cayden970207](usecases/nb3-890.md)
-</td></tr><tr><td id=case-891>
+</td><td id=case-891>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19ff9f3c71.gif width=276>][g]\
 [告知絵から3Dへ][g]\
 [@szounft](usecases/nb3-891.md)
-</td><td id=case-892>
+</td></tr><tr><td id=case-892>
 
 [<img src=assets/nb3/892.jpg width=276>\
 ゲーム用のヤギ][g]\
@@ -3474,12 +3534,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46f505cdb.gif width=276>][g]\
 [ドット絵の背景分け][g]\
 [@artlantiko](usecases/nb3-894.md)
-</td></tr><tr><td id=case-754>
+</td><td id=case-754>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5fe60d238.jpg width=276>\
 高密度ドットマップ][g]\
 [@bhogames](usecases/nb3-754.md)
-</td><td id=case-660>
+</td></tr><tr><td id=case-660>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e8720d21a.gif width=276>][g]\
 [アニメーションするNPCをゲームシーンに組み込む][g]\
@@ -3489,12 +3549,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e959e8cea.gif width=276>][g]\
 [Godotのグレーボックスに背景レイヤーを合わせる][g]\
 [@HospitalityMack](usecases/376.md)
-</td></tr><tr><td id=case-720>
+</td><td id=case-720>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fcc4ce435.gif width=276>][g]\
 [Spineのモンスター][g]\
 [@solvenode_games](usecases/nb3-720.md)
-</td><td id=case-649>
+</td></tr><tr><td id=case-649>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1074268b06.gif width=276>][g]\
 [描いた関節の目印をRobloxのポーズに変換する][g]\
@@ -3504,12 +3564,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=assets/nb3/540.jpg width=276>\
 キャラクター設定画をゲーム素材に変える][g]\
 [@rhizanthemum](usecases/540.md)
-</td></tr><tr><td id=case-535>
+</td><td id=case-535>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/960d0ec66e.gif width=276>][g]\
 [迷路の解答をゲームマップに直接描く][g]\
 [@KanaWorks_AI](c/535.md)
-</td><td id=case-464>
+</td></tr><tr><td id=case-464>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b910b479a3.gif width=276>][g]\
 [自動生成した柵と草地をレンダリングする][g]\
@@ -3519,12 +3579,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4837589767.jpg width=276>\
 ポイント＆クリック型アドベンチャーの背景][g]\
 [@javilopen](c/395.md)
-</td></tr><tr><td id=case-352>
+</td><td id=case-352>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98e5863ea7.jpg width=276>\
 ゲーム画面を6つのレイヤーに分割][g]\
 [@t_skjp](usecases/352.md)
-</td><td id=case-333>
+</td></tr><tr><td id=case-333>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b4485f98f.gif width=276>][g]\
 [コンセプトアートから探索できるラグーンを作る][g]\
@@ -3534,12 +3594,12 @@ Embervaleの背景と探検家の肖像][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/761af07fef.gif width=276>][g]\
 [一枚絵をレイヤー分けしてゲーム背景へ][g]\
 [@toorigin](usecases/296.md)
-</td></tr><tr><td id=case-288>
+</td><td id=case-288>
 
 [<img src=assets/nb3/288.jpg width=276>\
 ゲーム素材の生成と出力サイズ調整][g]\
 [@Fushimirio](usecases/288.md)
-</td><td id=case-194>
+</td></tr><tr><td id=case-194>
 
 [<img src=assets/nb3/194.jpg width=276>\
 Tripoで3D化するための画像を用意][g]\
@@ -3549,12 +3609,12 @@ Tripoで3D化するための画像を用意][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e052ac03d.jpg width=276>\
 SpawnのSaviでベクターロゴと2D素材を作る][g]\
 [@spawn](usecases/188.md)
-</td></tr><tr><td id=case-110>
+</td><td id=case-110>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf805a7a62.gif width=276>][g]\
 [Google Antigravityでゲーム素材を作る][g]\
 [@kevinhou22](usecases/110.md)
-</td><td id=case-93>
+</td></tr><tr><td id=case-93>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51505c3029.gif width=276>][g]\
 [キャラクターの4視点をTripoのマルチビューに送る][g]\
@@ -3564,7 +3624,7 @@ SpawnのSaviでベクターロゴと2D素材を作る][g]\
 [<img src=assets/nb3/92.jpg width=276>\
 生成した三面図をTripoで3Dモデルにする][g]\
 [@de_nier_ai](usecases/92.md)
-</td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="3d-texture-blender"></a>
@@ -3594,17 +3654,17 @@ SpawnのSaviでベクターロゴと2D素材を作る][g]\
 [@afonsoliveirac](usecases/nb3-2345.md)
 </td><td id=case-2346 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e64cfe26ab.jpg width=276>\
+[<img src=assets/nb3/2346.jpg width=276>\
 キャラのリグ · Opus][g]\
 [@FeoMatif](usecases/nb3-2346.md)
 </td><td id=case-2347 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d4a24626.jpg width=276>\
+[<img src=assets/nb3/2347.jpg width=276>\
 多方向の図 · Opus][g]\
 [@theIcreator](usecases/nb3-2347.md)
 </td></tr><tr><td id=case-2356>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9c86c767e.jpg width=276>\
+[<img src=assets/nb3/2356.jpg width=276>\
 表面テクスチャ · Three.js][g]\
 [@kenken64](usecases/nb3-2356.md)
 </td><td id=case-2367>
@@ -3629,12 +3689,12 @@ SpawnのSaviでベクターロゴと2D素材を作る][g]\
 [@nagi_aiwatch](usecases/nb3-2379.md)
 </td><td id=case-2380>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ff28ab9789.jpg width=276>\
+[<img src=assets/nb3/2380.jpg width=276>\
 法線マップ · 02][g]\
 [@piyo621](usecases/nb3-2380.md)
 </td></tr><tr><td id=case-2385>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfb03d8335.jpg width=276>\
+[<img src=assets/nb3/2385.jpg width=276>\
 背景の構想画 · 1960][g]\
 [@endlesshybrids](usecases/nb3-2385.md)
 </td><td id=case-2403>
@@ -4338,9 +4398,9 @@ Blenderのプリビズを実写風絵コンテへ][g]\
 
 ### 🎨 プロ向けデザイン
 
-[ブランディングと広告](#branding) (57) · [EC・モックアップ](#ecommerce) (63) · [ポスターとグラフィックデザイン](#posters) (65)
+[ブランディングと広告](#branding) (60) · [EC・モックアップ](#ecommerce) (63) · [ポスターとグラフィックデザイン](#posters) (65)
 
-[2.5D ポスターとカード](#poster-25d) (43) · [キャラクターとイラスト](#illustration) (175) · [写真撮影とレタッチ](#photography) (189)
+[2.5D ポスターとカード](#poster-25d) (43) · [キャラクターとイラスト](#illustration) (178) · [写真撮影とレタッチ](#photography) (190)
 
 [絵コンテとモーションデザイン](#storyboards) (200) · [インフォグラフィック](#data-viz) (44) · [建築とインテリア](#architecture) (38)
 
@@ -4349,9 +4409,24 @@ Blenderのプリビズを実写風絵コンテへ][g]\
 #### ブランディングと広告
 
 <table><tbody valign=top>
-<tr><td id=case-2363 width=33%>
+<tr><td id=case-2482 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9e103c66.jpg width=276>\
+[<img src=assets/nb3/2482.jpg width=276>\
+モバイルUIの6例][g]\
+[@XDFAAA](usecases/nb3-2482.md)
+</td><td id=case-2488 width=33%>
+
+[<img src=assets/nb3/2488.jpg width=276>\
+音声入力アプリのバナー][g]\
+[@pjraowarrior021-gif](usecases/nb3-2488.md)
+</td><td id=case-2489 width=33%>
+
+[<img src=assets/nb3/2489.jpg width=276>\
+小魚のアプリアイコン][g]\
+[@dgfh0450](usecases/nb3-2489.md)
+</td></tr><tr><td id=case-2363 width=33%>
+
+[<img src=assets/nb3/2363.jpg width=276>\
 サイトのメイン画像 · Ceramic][g]\
 [@Markayala13](usecases/nb3-2363.md)
 </td><td id=case-2434 width=33%>
@@ -4391,7 +4466,7 @@ UIアイコン][g]\
 [@RimunAce](usecases/nb3-2140.md)
 </td><td id=case-2182>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950bc2ff10.jpg width=276>\
+[<img src=assets/nb3/2182.jpg width=276>\
 レタリング · 2×2][g]\
 [@Gdgtify](usecases/nb3-2182.md)
 </td></tr><tr><td id=case-2054>
@@ -5521,7 +5596,22 @@ Peace Aidの文字組み][g]\
 #### キャラクターとイラスト
 
 <table><tbody valign=top>
-<tr><td id=case-2443 width=33%>
+<tr><td id=case-2481 width=33%>
+
+[<img src=assets/nb3/2481.jpg width=276>\
+魔術師のカード構図][g]\
+[@kuzminklk](usecases/nb3-2481.md)
+</td><td id=case-2486 width=33%>
+
+[<img src=assets/nb3/2486.jpg width=276>\
+観光調査の表紙][g]\
+[@yeriksinggalen](usecases/nb3-2486.md)
+</td><td id=case-2487 width=33%>
+
+[<img src=assets/nb3/2487.jpg width=276>\
+色で選ぶ壁紙][g]\
+[@lemonxah](usecases/nb3-2487.md)
+</td></tr><tr><td id=case-2443 width=33%>
 
 [<img src=assets/nb3/2443.jpg width=276>\
 設定画から教室へ][g]\
@@ -5553,12 +5643,12 @@ Peace Aidの文字組み][g]\
 [@notoro_ai](c/4.md)
 </td></tr><tr><td id=case-2359 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b87cf63b96.jpg width=276>\
+[<img src=assets/nb3/2359.jpg width=276>\
 イラスト · Lingua Atlas][g]\
 [@grigfox43-hash](usecases/nb3-2359.md)
 </td><td id=case-2369 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/adef41e1c7.jpg width=276>\
+[<img src=assets/nb3/2369.jpg width=276>\
 イラスト · 01][g]\
 [@JohnLeeXiXi](usecases/nb3-2369.md)
 </td><td id=case-2371 width=33%>
@@ -5568,7 +5658,7 @@ Peace Aidの文字組み][g]\
 [@atlante83](usecases/nb3-2371.md)
 </td></tr><tr><td id=case-2376>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/737532b034.jpg width=276>\
+[<img src=assets/nb3/2376.jpg width=276>\
 イラスト · 02][g]\
 [@createwithabs](usecases/nb3-2376.md)
 </td><td id=case-2402>
@@ -5628,7 +5718,7 @@ Peace Aidの文字組み][g]\
 [@ka7style](usecases/nb3-2334.md)
 </td></tr><tr><td id=case-2335>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc96309a5.jpg width=276>\
+[<img src=assets/nb3/2335.jpg width=276>\
 カラー調整][g]\
 [@bpc_ai](usecases/nb3-2335.md)
 </td><td id=case-2336>
@@ -5688,7 +5778,7 @@ Peace Aidの文字組み][g]\
 [@2jicul](usecases/nb3-2196.md)
 </td></tr><tr><td id=case-2200>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/83611416e8.jpg width=276>\
+[<img src=assets/nb3/2200.jpg width=276>\
 多方向の図 · 🖋][g]\
 [@yapsdotgg](usecases/nb3-2200.md)
 </td><td id=case-2204>
@@ -5698,12 +5788,12 @@ Peace Aidの文字組み][g]\
 [@createwithabs](usecases/nb3-2204.md)
 </td><td id=case-2208>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46b137cfc.jpg width=276>\
+[<img src=assets/nb3/2208.jpg width=276>\
 グリーティングカード · 🐭][g]\
 [@lunar_noire](usecases/nb3-2208.md)
 </td></tr><tr><td id=case-2209>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/167fa81273.jpg width=276>\
+[<img src=assets/nb3/2209.jpg width=276>\
 衣装の切り替え · 4][g]\
 [@xc5\_](usecases/nb3-2209.md)
 </td><td id=case-2220>
@@ -5728,12 +5818,12 @@ Peace Aidの文字組み][g]\
 [@mooremoonmoo](usecases/nb3-2256.md)
 </td><td id=case-2258>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/78b250b337.jpg width=276>\
+[<img src=assets/nb3/2258.jpg width=276>\
 イラスト · ⛰][g]\
 [@NobleDemonTim](usecases/nb3-2258.md)
 </td></tr><tr><td id=case-2260>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c15f7e002c.jpg width=276>\
+[<img src=assets/nb3/2260.jpg width=276>\
 ポーズ見本 · 祭][g]\
 [@buzzzz1970](usecases/nb3-2260.md)
 </td><td id=case-2261>
@@ -6404,7 +6494,12 @@ Weftでドット絵化][g]\
 #### 写真撮影とレタッチ
 
 <table><tbody valign=top>
-<tr><td id=case-2445 width=33%>
+<tr><td id=case-2485 width=33%>
+
+[<img src=assets/nb3/2485.jpg width=276>\
+商品の縦横構図][g]\
+[@yakupselimucar](usecases/nb3-2485.md)
+</td><td id=case-2445 width=33%>
 
 [<img src=assets/nb3/2445.jpg width=276>\
 エレベーターの鏡越し自撮り][g]\
@@ -6414,27 +6509,27 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/71.jpg width=276>\
 暗い場面で照明の向きを反転][g]\
 [@cfryant](usecases/71.md)
-</td><td id=case-67 width=33%>
+</td></tr><tr><td id=case-67>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>\
 4回の写真編集で人物の同一性を確認][g]\
 [@DatBo0i\_](usecases/67.md)
-</td></tr><tr><td id=case-2412 width=33%>
+</td><td id=case-2412>
 
 [<img src=assets/nb3/2412.jpg width=276>\
 ポートレート · 12][g]\
 [@pictsbyai](usecases/nb3-2412.md)
-</td><td id=case-2419 width=33%>
+</td><td id=case-2419>
 
 [<img src=assets/nb3/2419.jpg width=276>\
 コート姿の肖像 · 01][g]\
 [@iamsoulAI](usecases/nb3-2419.md)
-</td><td id=case-2421 width=33%>
+</td></tr><tr><td id=case-2421>
 
 [<img src=assets/nb3/2421.jpg width=276>\
 ポートレート · 13][g]\
 [@createwithabs](usecases/nb3-2421.md)
-</td></tr><tr><td id=case-2427>
+</td><td id=case-2427>
 
 [<img src=assets/nb3/2427.jpg width=276>\
 スタジオ撮影 · 08][g]\
@@ -6444,12 +6539,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2278.jpg width=276>\
 クリスマスの人物写真][g]\
 [@summertimeog](usecases/nb3-2278.md)
-</td><td id=case-2303>
+</td></tr><tr><td id=case-2303>
 
 [<img src=assets/nb3/2303.jpg width=276>\
 撮影角度][g]\
 [@Faeiz4Ai](usecases/nb3-2303.md)
-</td></tr><tr><td id=case-2304>
+</td><td id=case-2304>
 
 [<img src=assets/nb3/2304.jpg width=276>\
 屋外ファッション撮影][g]\
@@ -6459,12 +6554,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2310.jpg width=276>\
 真鍮の太陽系儀][g]\
 [@createwithabs](usecases/nb3-2310.md)
-</td><td id=case-2146>
+</td></tr><tr><td id=case-2146>
 
 [<img src=assets/nb3/2146.jpg width=276>\
 ポートレート · Wedding][g]\
 [@tabot1971-ux](usecases/nb3-2146.md)
-</td></tr><tr><td id=case-2176>
+</td><td id=case-2176>
 
 [<img src=assets/nb3/2176.jpg width=276>\
 ファッション誌の写真 · Navy][g]\
@@ -6474,12 +6569,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2178.jpg width=276>\
 布の質感 · 3:4][g]\
 [@createwithabs](usecases/nb3-2178.md)
-</td><td id=case-2181>
+</td></tr><tr><td id=case-2181>
 
 [<img src=assets/nb3/2181.jpg width=276>\
 コート姿の肖像 · ❄][g]\
 [@iamrealsnow](usecases/nb3-2181.md)
-</td></tr><tr><td id=case-2183>
+</td><td id=case-2183>
 
 [<img src=assets/nb3/2183.jpg width=276>\
 コート姿の肖像 · 🌲][g]\
@@ -6489,12 +6584,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2186.jpg width=276>\
 ポートレート · 85 mm][g]\
 [@nansolooo](usecases/nb3-2186.md)
-</td><td id=case-2197>
+</td></tr><tr><td id=case-2197>
 
 [<img src=assets/nb3/2197.jpg width=276>\
 スタジオ撮影 · 🔵][g]\
 [@iamsoulAI](usecases/nb3-2197.md)
-</td></tr><tr><td id=case-2211>
+</td><td id=case-2211>
 
 [<img src=assets/nb3/2211.jpg width=276>\
 夜のポートレート · 3:4][g]\
@@ -6504,12 +6599,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2221.jpg width=276>\
 ポートレート · CG][g]\
 [@John3hdx](usecases/nb3-2221.md)
-</td><td id=case-2232>
+</td></tr><tr><td id=case-2232>
 
 [<img src=assets/nb3/2232.jpg width=276>\
 スタジオ撮影 · 🇸🇦][g]\
 [@Faeiz4Ai](usecases/nb3-2232.md)
-</td></tr><tr><td id=case-2240>
+</td><td id=case-2240>
 
 [<img src=assets/nb3/2240.jpg width=276>\
 ポートレート · 3×1][g]\
@@ -6519,12 +6614,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif width=276>][g]\
 [ポートレート · 🖥][g]\
 [@rafaelcaricio](usecases/nb3-2243.md)
-</td><td id=case-2064>
+</td></tr><tr><td id=case-2064>
 
 [<img src=assets/nb3/2064.jpg width=276>\
 ポートレート · Fan][g]\
 [@rocksun](c/2064.md)
-</td></tr><tr><td id=case-2065>
+</td><td id=case-2065>
 
 [<img src=assets/nb3/2065.jpg width=276>\
 布の質感 · Café][g]\
@@ -6534,12 +6629,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2066.jpg width=276>\
 布の質感 · Satin][g]\
 [@rocksun](c/2066.md)
-</td><td id=case-2067>
+</td></tr><tr><td id=case-2067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7dc7ab4cb4.jpg width=276>\
 白黒の肖像 · Bedford Falls][g]\
 [@heathergreen](c/2067.md)
-</td></tr><tr><td id=case-2068>
+</td><td id=case-2068>
 
 [<img src=assets/nb3/2068.jpg width=276>\
 スタジオ撮影 · Ruby][g]\
@@ -6549,12 +6644,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2069.jpg width=276>\
 ファッション誌の写真 · Srinagar][g]\
 [@iamsoulAI](c/2069.md)
-</td><td id=case-2070>
+</td></tr><tr><td id=case-2070>
 
 [<img src=assets/nb3/2070.jpg width=276>\
 ビジネス肖像 · 4:5][g]\
 [@pictsbyai](c/2070.md)
-</td></tr><tr><td id=case-2071>
+</td><td id=case-2071>
 
 [<img src=assets/nb3/2071.jpg width=276>\
 夜のポートレート · 3:4][g]\
@@ -6564,12 +6659,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2072.jpg width=276>\
 ポートレート · 📚][g]\
 [@Ozayrr_irl](c/2072.md)
-</td><td id=case-2073>
+</td></tr><tr><td id=case-2073>
 
 [<img src=assets/nb3/2073.jpg width=276>\
 コート姿の肖像 · 9:16][g]\
 [@nansolooo](c/2073.md)
-</td></tr><tr><td id=case-2074>
+</td><td id=case-2074>
 
 [<img src=assets/nb3/2074.jpg width=276>\
 ファッション誌の写真 · Agbada][g]\
@@ -6579,12 +6674,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/2075.jpg width=276>\
 ファッション誌の写真 · Burgundy][g]\
 [@AaqibVx](c/2075.md)
-</td><td id=case-1968>
+</td></tr><tr><td id=case-1968>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7eb0ad2c93.gif width=276>][g]\
 [背景の構想画 · Three.js][g]\
 [@rourke_heath](c/1968.md)
-</td></tr><tr><td id=case-1969>
+</td><td id=case-1969>
 
 [<img src=assets/nb3/1969.jpg width=276>\
 ポートレート][g]\
@@ -6594,12 +6689,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1970.jpg width=276>\
 鏡越しの自撮り][g]\
 [@kumo0x](c/1970.md)
-</td><td id=case-1972>
+</td></tr><tr><td id=case-1972>
 
 [<img src=assets/nb3/1972.jpg width=276>\
 ポートレート · Magnific][g]\
 [@lugarzen](c/1972.md)
-</td></tr><tr><td id=case-1974>
+</td><td id=case-1974>
 
 [<img src=assets/nb3/1974.jpg width=276>\
 イラスト][g]\
@@ -6609,12 +6704,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1975.jpg width=276>\
 ビジネス肖像][g]\
 [@iamsoulAI](c/1975.md)
-</td><td id=case-1977>
+</td></tr><tr><td id=case-1977>
 
 [<img src=assets/nb3/1977.jpg width=276>\
 ファッション誌の写真 · 3:4][g]\
 [@pictsbyai](c/1977.md)
-</td></tr><tr><td id=case-1979>
+</td><td id=case-1979>
 
 [<img src=assets/nb3/1979.jpg width=276>\
 白黒の肖像][g]\
@@ -6624,12 +6719,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1981.jpg width=276>\
 夜のポートレート][g]\
 [@harboriis](c/1981.md)
-</td><td id=case-1983>
+</td></tr><tr><td id=case-1983>
 
 [<img src=assets/nb3/1983.jpg width=276>\
 ファッション誌の写真][g]\
 [@createwithabs](c/1983.md)
-</td></tr><tr><td id=case-1787>
+</td><td id=case-1787>
 
 [<img src=assets/nb3/1787.jpg width=276>\
 ポーズ見本][g]\
@@ -6639,12 +6734,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1865.jpg width=276>\
 照明の変更 · Athena][g]\
 [@ThePoseidan](c/1865.md)
-</td><td id=case-1871>
+</td></tr><tr><td id=case-1871>
 
 [<img src=assets/nb3/1871.jpg width=276>\
 スタジオ撮影 · 8K][g]\
 [@Ziha_ai](c/1871.md)
-</td></tr><tr><td id=case-1872>
+</td><td id=case-1872>
 
 [<img src=assets/nb3/1872.jpg width=276>\
 スタジオ撮影 · 3D][g]\
@@ -6654,12 +6749,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1873.jpg width=276>\
 ポートレート · JSON][g]\
 [@heyitskevinai](c/1873.md)
-</td><td id=case-1874>
+</td></tr><tr><td id=case-1874>
 
 [<img src=assets/nb3/1874.jpg width=276>\
 コート姿の肖像 · 3 × 4][g]\
 [@pictsbyai](c/1874.md)
-</td></tr><tr><td id=case-1875>
+</td><td id=case-1875>
 
 [<img src=assets/nb3/1875.jpg width=276>\
 ポートレート · Knit][g]\
@@ -6669,12 +6764,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1876.jpg width=276>\
 背景の構想画 · JSON][g]\
 [@nullbytestack](c/1876.md)
-</td><td id=case-1877>
+</td></tr><tr><td id=case-1877>
 
 [<img src=assets/nb3/1877.jpg width=276>\
 鏡越しの自撮り][g]\
 [@Airijinpei](c/1877.md)
-</td></tr><tr><td id=case-1878>
+</td><td id=case-1878>
 
 [<img src=assets/nb3/1878.jpg width=276>\
 ポーズ見本 · 4 × 5][g]\
@@ -6684,12 +6779,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1879.jpg width=276>\
 駅での肖像 · Agbada][g]\
 [@createwithabs](c/1879.md)
-</td><td id=case-1880>
+</td></tr><tr><td id=case-1880>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif width=276>][g]\
 [ファッション誌の写真 · JSON][g]\
 [@summertimeog](c/1880.md)
-</td></tr><tr><td id=case-1882>
+</td><td id=case-1882>
 
 [<img src=assets/nb3/1882.jpg width=276>\
 川辺の光][g]\
@@ -6699,12 +6794,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1883.jpg width=276>\
 緑の革ジャン][g]\
 [@iamsoulAI](c/1883.md)
-</td><td id=case-1884>
+</td></tr><tr><td id=case-1884>
 
 [<img src=assets/nb3/1884.jpg width=276>\
 ファッション誌の写真 · Noël][g]\
 [@Ozayrr_irl](c/1884.md)
-</td></tr><tr><td id=case-1885>
+</td><td id=case-1885>
 
 [<img src=assets/nb3/1885.jpg width=276>\
 コート姿の肖像 · 45°][g]\
@@ -6714,12 +6809,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1886.jpg width=276>\
 ファッション誌の写真 · 9 × 16][g]\
 [@iamsoulAI](c/1886.md)
-</td><td id=case-1887>
+</td></tr><tr><td id=case-1887>
 
 [<img src=assets/nb3/1887.jpg width=276>\
 日暮れの海辺][g]\
 [@nansolooo](c/1887.md)
-</td></tr><tr><td id=case-1888>
+</td><td id=case-1888>
 
 [<img src=assets/nb3/1888.jpg width=276>\
 ファッション誌の写真 · Emerald][g]\
@@ -6729,12 +6824,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1889.jpg width=276>\
 屋上のたこ][g]\
 [@createwithabs](c/1889.md)
-</td><td id=case-1890>
+</td></tr><tr><td id=case-1890>
 
 [<img src=assets/nb3/1890.jpg width=276>\
 砂浜のスナップ · Bondi][g]\
 [@jerrod_lew](c/1890.md)
-</td></tr><tr><td id=case-1891>
+</td><td id=case-1891>
 
 [<img src=assets/nb3/1891.jpg width=276>\
 服装のコラージュ][g]\
@@ -6744,12 +6839,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1892.jpg width=276>\
 ビジネス肖像][g]\
 [@iamsoulAI](c/1892.md)
-</td><td id=case-1893>
+</td></tr><tr><td id=case-1893>
 
 [<img src=assets/nb3/1893.jpg width=276>\
 超遠景][g]\
 [@lugarzen](c/1893.md)
-</td></tr><tr><td id=case-1894>
+</td><td id=case-1894>
 
 [<img src=assets/nb3/1894.jpg width=276>\
 冬の朝][g]\
@@ -6759,12 +6854,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1895.jpg width=276>\
 路面電車の街][g]\
 [@createwithabs](c/1895.md)
-</td><td id=case-1896>
+</td></tr><tr><td id=case-1896>
 
 [<img src=assets/nb3/1896.jpg width=276>\
 白黒の肖像][g]\
 [@iamsoulAI](c/1896.md)
-</td></tr><tr><td id=case-1897>
+</td><td id=case-1897>
 
 [<img src=assets/nb3/1897.jpg width=276>\
 雨上がり][g]\
@@ -6774,12 +6869,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1898.jpg width=276>\
 ポーズ見本 · Magnific][g]\
 [@lugarzen](c/1898.md)
-</td><td id=case-1899>
+</td></tr><tr><td id=case-1899>
 
 [<img src=assets/nb3/1899.jpg width=276>\
 コート姿の肖像 · 3 × 4 · 45°][g]\
 [@pictsbyai](c/1899.md)
-</td></tr><tr><td id=case-1900>
+</td><td id=case-1900>
 
 [<img src=assets/nb3/1900.jpg width=276>\
 街角の写真 · Paris][g]\
@@ -6789,12 +6884,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1901.jpg width=276>\
 ファッション誌の写真 · Agbada][g]\
 [@createwithabs](c/1901.md)
-</td><td id=case-1902>
+</td></tr><tr><td id=case-1902>
 
 [<img src=assets/nb3/1902.jpg width=276>\
 衣装の切り替え · Satin][g]\
 [@MarioSchijf](c/1902.md)
-</td></tr><tr><td id=case-1727>
+</td><td id=case-1727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg width=276>\
 風景に隠れた単語][g]\
@@ -6804,12 +6899,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1728.jpg width=276>\
 曲線階段で撮る革ジャンの肖像][g]\
 [@pictsbyai](c/1728.md)
-</td><td id=case-1710>
+</td></tr><tr><td id=case-1710>
 
 [<img src=assets/nb3/1710.jpg width=276>\
 車内の自撮りに入る日差しと質感][g]\
 [@pixclipper](c/1710.md)
-</td></tr><tr><td id=case-1583>
+</td><td id=case-1583>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>\
 プールサイドのリバーサルフィルム][g]\
@@ -6819,12 +6914,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1601.jpg width=276>\
 大理石と橙のスーツ][g]\
 [@createwithabs](c/1601.md)
-</td><td id=case-1602>
+</td></tr><tr><td id=case-1602>
 
 [<img src=assets/nb3/1602.jpg width=276>\
 朝日の中のシルク][g]\
 [@Baizhou_AI](usecases/nb3-1602.md)
-</td></tr><tr><td id=case-1604>
+</td><td id=case-1604>
 
 [<img src=assets/nb3/1604.jpg width=276>\
 炭黒の背景で撮る肖像][g]\
@@ -6834,12 +6929,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1612.jpg width=276>\
 紫のファッション誌風写真][g]\
 [@iamsoulAI](c/1612.md)
-</td><td id=case-1613>
+</td></tr><tr><td id=case-1613>
 
 [<img src=assets/nb3/1613.jpg width=276>\
 工房の二つの窓明かり][g]\
 [@nansolooo](c/1613.md)
-</td></tr><tr><td id=case-1623>
+</td><td id=case-1623>
 
 [<img src=assets/nb3/1623.jpg width=276>\
 琥珀色の照明][g]\
@@ -6849,12 +6944,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1624.jpg width=276>\
 ネイルストーンの反射][g]\
 [@Rakel076](c/1624.md)
-</td><td id=case-1630>
+</td></tr><tr><td id=case-1630>
 
 [<img src=assets/nb3/1630.jpg width=276>\
 45度の傾き][g]\
 [@pictsbyai](c/1630.md)
-</td></tr><tr><td id=case-1644>
+</td><td id=case-1644>
 
 [<img src=assets/nb3/1644.jpg width=276>\
 格子壁の前の肖像][g]\
@@ -6864,12 +6959,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1650.jpg width=276>\
 ピンクのヘッドセット][g]\
 [@Just_sharon7](c/1650.md)
-</td><td id=case-1651>
+</td></tr><tr><td id=case-1651>
 
 [<img src=assets/nb3/1651.jpg width=276>\
 浜辺の座りポーズ][g]\
 [@Just_sharon7](c/1651.md)
-</td></tr><tr><td id=case-1505>
+</td><td id=case-1505>
 
 [<img src=assets/nb3/1505.jpg width=276>\
 ニット姿の8枚][g]\
@@ -6879,12 +6974,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1515.jpg width=276>\
 窓辺の白い服][g]\
 [@krovsax](c/1515.md)
-</td><td id=case-1516>
+</td></tr><tr><td id=case-1516>
 
 [<img src=assets/nb3/1516.jpg width=276>\
 屋外のピンクのドレス][g]\
 [@krovsax](c/1516.md)
-</td></tr><tr><td id=case-1517>
+</td><td id=case-1517>
 
 [<img src=assets/nb3/1517.jpg width=276>\
 黄色い布の近景][g]\
@@ -6894,12 +6989,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1519.jpg width=276>\
 白黒のスーツ姿][g]\
 [@iamsoulAI](c/1519.md)
-</td><td id=case-1520>
+</td></tr><tr><td id=case-1520>
 
 [<img src=assets/nb3/1520.jpg width=276>\
 回廊の青いコート][g]\
 [@createwithabs](c/1520.md)
-</td></tr><tr><td id=case-1521>
+</td><td id=case-1521>
 
 [<img src=assets/nb3/1521.jpg width=276>\
 スマホで俯瞰撮影][g]\
@@ -6909,12 +7004,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1522.jpg width=276>\
 冬の肖像三連画][g]\
 [@Ziha_ai](c/1522.md)
-</td><td id=case-1523>
+</td></tr><tr><td id=case-1523>
 
 [<img src=assets/nb3/1523.jpg width=276>\
 ゴルフファッション誌][g]\
 [@aniyaintel](c/1523.md)
-</td></tr><tr><td id=case-1524>
+</td><td id=case-1524>
 
 [<img src=assets/nb3/1524.jpg width=276>\
 車内自撮りの角度][g]\
@@ -6924,12 +7019,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1525.jpg width=276>\
 淡い壁と暗い服][g]\
 [@krovsax](c/1525.md)
-</td><td id=case-1546>
+</td></tr><tr><td id=case-1546>
 
 [<img src=assets/nb3/1546.jpg width=276>\
 れんが壁の肖像][g]\
 [@pictsbyai](c/1546.md)
-</td></tr><tr><td id=case-1411>
+</td><td id=case-1411>
 
 [<img src=assets/nb3/1411.jpg width=276>\
 階段の直射フラッシュ][g]\
@@ -6939,12 +7034,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1412.jpg width=276>\
 海岸道路のポートレート][g]\
 [@chrisonss](c/1412.md)
-</td><td id=case-1413>
+</td></tr><tr><td id=case-1413>
 
 [<img src=assets/nb3/1413.jpg width=276>\
 ネオンの雨と透明傘][g]\
 [@createwithabs](c/1413.md)
-</td></tr><tr><td id=case-1414>
+</td><td id=case-1414>
 
 [<img src=assets/nb3/1414.jpg width=276>\
 スマホの4コマ日記][g]\
@@ -6954,12 +7049,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1415.jpg width=276>\
 室内の浅い被写界深度][g]\
 [@krovsax](c/1415.md)
-</td><td id=case-1416>
+</td></tr><tr><td id=case-1416>
 
 [<img src=assets/nb3/1416.jpg width=276>\
 冬の屋外ファッション][g]\
 [@Ziha_ai](c/1416.md)
-</td></tr><tr><td id=case-1417>
+</td><td id=case-1417>
 
 [<img src=assets/nb3/1417.jpg width=276>\
 モノクロの終電][g]\
@@ -6969,12 +7064,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1418.jpg width=276>\
 黒い光沢素材][g]\
 [@krovsax](c/1418.md)
-</td><td id=case-1419>
+</td></tr><tr><td id=case-1419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>\
 田園の俯瞰ポートレート][g]\
 [@krovsax](c/1419.md)
-</td></tr><tr><td id=case-1420>
+</td><td id=case-1420>
 
 [<img src=assets/nb3/1420.jpg width=276>\
 杉の露天風呂と霧][g]\
@@ -6984,12 +7079,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>\
 レトロ喫茶の肖像][g]\
 [@dannywayli](usecases/nb3-1421.md)
-</td><td id=case-1311>
+</td></tr><tr><td id=case-1311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>\
 生き物のマクロ4枚][g]\
 [@Gdgtify](c/1311.md)
-</td></tr><tr><td id=case-1312>
+</td><td id=case-1312>
 
 [<img src=assets/nb3/1312.jpg width=276>\
 イタリア風カフェの肖像][g]\
@@ -6999,12 +7094,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1313.jpg width=276>\
 ミニマルな撮影セット][g]\
 [@AaqibVx](c/1313.md)
-</td><td id=case-1314>
+</td></tr><tr><td id=case-1314>
 
 [<img src=assets/nb3/1314.jpg width=276>\
 エメラルドのスタジオ][g]\
 [@AaqibVx](c/1314.md)
-</td></tr><tr><td id=case-1315>
+</td><td id=case-1315>
 
 [<img src=assets/nb3/1315.jpg width=276>\
 白い服の街撮り][g]\
@@ -7014,12 +7109,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1316.jpg width=276>\
 温室の琥珀色の光][g]\
 [@createwithabs](c/1316.md)
-</td><td id=case-1318>
+</td></tr><tr><td id=case-1318>
 
 [<img src=assets/nb3/1318.jpg width=276>\
 秋の公園ポートレート][g]\
 [@leayaana](c/1318.md)
-</td></tr><tr><td id=case-1319>
+</td><td id=case-1319>
 
 [<img src=assets/nb3/1319.jpg width=276>\
 車窓の自撮り][g]\
@@ -7029,12 +7124,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1320.jpg width=276>\
 俯瞰の構図][g]\
 [@chrisonss](c/1320.md)
-</td><td id=case-1321>
+</td></tr><tr><td id=case-1321>
 
 [<img src=assets/nb3/1321.jpg width=276>\
 レストランの暗い光][g]\
 [@chrisonss](c/1321.md)
-</td></tr><tr><td id=case-1322>
+</td><td id=case-1322>
 
 [<img src=assets/nb3/1322.jpg width=276>\
 白い服と暗いシート][g]\
@@ -7044,12 +7139,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1323.jpg width=276>\
 カフェのフィルム粒子][g]\
 [@Baizhou_AI](c/1323.md)
-</td><td id=case-1324>
+</td></tr><tr><td id=case-1324>
 
 [<img src=assets/nb3/1324.jpg width=276>\
 自然な人物写真4枚][g]\
 [@Jo_Buu0](usecases/nb3-1324.md)
-</td></tr><tr><td id=case-1151>
+</td><td id=case-1151>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>\
 空中浮遊の4コマ][g]\
@@ -7059,12 +7154,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1152.jpg width=276>\
 風になびく髪][g]\
 [@oye_samia](c/1152.md)
-</td><td id=case-1153>
+</td></tr><tr><td id=case-1153>
 
 [<img src=assets/nb3/1153.jpg width=276>\
 居間の暖色自撮り][g]\
 [@krovsax](c/1153.md)
-</td></tr><tr><td id=case-1154>
+</td><td id=case-1154>
 
 [<img src=assets/nb3/1154.jpg width=276>\
 夜の直射フラッシュ][g]\
@@ -7074,12 +7169,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1155.jpg width=276>\
 アート喫茶の肖像][g]\
 [@Ziha_ai](c/1155.md)
-</td><td id=case-1156>
+</td></tr><tr><td id=case-1156>
 
 [<img src=assets/nb3/1156.jpg width=276>\
 椅子を使ったポーズ][g]\
 [@AaqibVx](c/1156.md)
-</td></tr><tr><td id=case-1157>
+</td><td id=case-1157>
 
 [<img src=assets/nb3/1157.jpg width=276>\
 オフィスの蛍光灯][g]\
@@ -7089,12 +7184,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1158.jpg width=276>\
 深紅のシャツ][g]\
 [@Fujimoto_hina](c/1158.md)
-</td><td id=case-1159>
+</td></tr><tr><td id=case-1159>
 
 [<img src=assets/nb3/1159.jpg width=276>\
 4枚のコーデ写真][g]\
 [@Naiknelofar788](c/1159.md)
-</td></tr><tr><td id=case-1160>
+</td><td id=case-1160>
 
 [<img src=assets/nb3/1160.jpg width=276>\
 ディナーの肖像][g]\
@@ -7104,12 +7199,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1184.jpg width=276>\
 光と素材の写真集][g]\
 [@TheCREAVIET](usecases/nb3-1184.md)
-</td><td id=case-1193>
+</td></tr><tr><td id=case-1193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]\
 [記事用の写真2点][g]\
 [@ToXMon](usecases/nb3-1193.md)
-</td></tr><tr><td id=case-1034>
+</td><td id=case-1034>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>\
 動物写真の雛形][g]\
@@ -7119,12 +7214,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>\
 古写真の彩色][g]\
 [@Stephwck](usecases/nb3-1081.md)
-</td><td id=case-1085>
+</td></tr><tr><td id=case-1085>
 
 [<img src=assets/nb3/1085.jpg width=276>\
 秋の4枚組][g]\
 [@Naiknelofar788](c/1085.md)
-</td></tr><tr><td id=case-1088>
+</td><td id=case-1088>
 
 [<img src=assets/nb3/1088.jpg width=276>\
 俯瞰の街角写真][g]\
@@ -7134,12 +7229,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/1089.jpg width=276>\
 海辺の肖像][g]\
 [@Aqsahere\_](c/1089.md)
-</td><td id=case-1091>
+</td></tr><tr><td id=case-1091>
 
 [<img src=assets/nb3/1091.jpg width=276>\
 魚眼の雪山写真][g]\
 [@Goodmanprotocol](c/1091.md)
-</td></tr><tr><td id=case-1093>
+</td><td id=case-1093>
 
 [<img src=assets/nb3/1093.jpg width=276>\
 同じ服で4地点][g]\
@@ -7149,12 +7244,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/928.jpg width=276>\
 そばかすのポートレート][g]\
 [@Goodmanprotocol](c/928.md)
-</td><td id=case-929>
+</td></tr><tr><td id=case-929>
 
 [<img src=assets/nb3/929.jpg width=276>\
 川舟のポートレート][g]\
 [@Aqsahere\_](c/929.md)
-</td></tr><tr><td id=case-930>
+</td><td id=case-930>
 
 [<img src=assets/nb3/930.jpg width=276>\
 構造化したスマホ写真][g]\
@@ -7164,12 +7259,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/931.jpg width=276>\
 縦長の3枚組][g]\
 [@Naiknelofar788](c/931.md)
-</td><td id=case-932>
+</td></tr><tr><td id=case-932>
 
 [<img src=assets/nb3/932.jpg width=276>\
 肌の水滴][g]\
 [@Ozayrr_irl](c/932.md)
-</td></tr><tr><td id=case-933>
+</td><td id=case-933>
 
 [<img src=assets/nb3/933.jpg width=276>\
 エメラルドの装い][g]\
@@ -7179,12 +7274,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/934.jpg width=276>\
 夜の街角写真][g]\
 [@weiinberg](c/934.md)
-</td><td id=case-935>
+</td></tr><tr><td id=case-935>
 
 [<img src=assets/nb3/935.jpg width=276>\
 レコード針の接写][g]\
 [@AlexYuts](usecases/nb3-935.md)
-</td></tr><tr><td id=case-936>
+</td><td id=case-936>
 
 [<img src=assets/nb3/936.jpg width=276>\
 虹彩の接写][g]\
@@ -7194,12 +7289,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]\
 [スペイン語の編集チュートリアルで同じ顔を維持][g]\
 [@jasp](usecases/81.md)
-</td><td id=case-133>
+</td></tr><tr><td id=case-133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]\
 [ファッション画像の表現調整を試す][g]\
 [@thebuggeddev](usecases/133.md)
-</td></tr><tr><td id=case-54>
+</td><td id=case-54>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]\
 [古いアメリカンフットボールの写真を透明レイヤーに分解][g]\
@@ -7209,12 +7304,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/838.jpg width=276>\
 マスク姿の細部][g]\
 [@Live_life_style](c/838.md)
-</td><td id=case-835>
+</td></tr><tr><td id=case-835>
 
 [<img src=assets/nb3/835.jpg width=276>\
 架空の記念写真][g]\
 [@lqiu03](usecases/nb3-835.md)
-</td></tr><tr><td id=case-831>
+</td><td id=case-831>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]\
 [主光源を動かす][g]\
@@ -7224,12 +7319,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/826.jpg width=276>\
 冬の街角ポートレート][g]\
 [@nansolooo](c/826.md)
-</td><td id=case-823>
+</td></tr><tr><td id=case-823>
 
 [<img src=assets/nb3/823.jpg width=276>\
 完成写真と舞台裏][g]\
 [@NimEshed](usecases/nb3-823.md)
-</td></tr><tr><td id=case-783>
+</td><td id=case-783>
 
 [<img src=assets/nb3/783.jpg width=276>\
 手前の人物を交換][g]\
@@ -7239,12 +7334,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/782.jpg width=276>\
 手前の椅子を除去][g]\
 [@coll70000](usecases/nb3-782.md)
-</td><td id=case-773>
+</td></tr><tr><td id=case-773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]\
 [照明別のメイク][g]\
 [@fsm_shimizu](usecases/nb3-773.md)
-</td></tr><tr><td id=case-768>
+</td><td id=case-768>
 
 [<img src=assets/nb3/768.jpg width=276>\
 冬のファッション写真][g]\
@@ -7254,12 +7349,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]\
 [バーチャルメイク][g]\
 [@fsm_shimizu](usecases/nb3-766.md)
-</td><td id=case-763>
+</td></tr><tr><td id=case-763>
 
 [<img src=assets/nb3/763.jpg width=276>\
 アイコンの微調整][g]\
 [@hoshimiya_shobo](usecases/nb3-763.md)
-</td></tr><tr><td id=case-742>
+</td><td id=case-742>
 
 [<img src=assets/nb3/742.jpg width=276>\
 撮影の舞台裏][g]\
@@ -7269,12 +7364,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]\
 [帽子から始まる5編集][g]\
 [@talakoubali](usecases/nb3-736.md)
-</td><td id=case-727>
+</td></tr><tr><td id=case-727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]\
 [部分照明][g]\
 [@XmarxM81831](usecases/nb3-727.md)
-</td></tr><tr><td id=case-677>
+</td><td id=case-677>
 
 [<img src=assets/nb3/677.jpg width=276>\
 強い逆光の写真で服の色だけを変える][g]\
@@ -7284,12 +7379,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/485.jpg width=276>\
 室内のツーショットを試作する][g]\
 [@NotjustRen00](usecases/485.md)
-</td><td id=case-484>
+</td></tr><tr><td id=case-484>
 
 [<img src=assets/nb3/484.jpg width=276>\
 バーチャル人物「菫さん」の新バージョンをポートレートにする][g]\
 [@sumire_hanamura](usecases/484.md)
-</td></tr><tr><td id=case-400>
+</td><td id=case-400>
 
 [<img src=assets/nb3/400.jpg width=276>\
 別写真を参照して暗いキャプチャを修復][g]\
@@ -7299,12 +7394,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/367.jpg width=276>\
 1枚の写真を4つの構図に展開][g]\
 [@postzeebr](usecases/367.md)
-</td><td id=case-330>
+</td></tr><tr><td id=case-330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]\
 [気球を取り除いて火口湖の背景を補完][g]\
 [@nicdunz](usecases/330.md)
-</td></tr><tr><td id=case-318>
+</td><td id=case-318>
 
 [<img src=assets/nb3/318.jpg width=276>\
 人物写真をアインシュタイン風の舌出し表情に変える][g]\
@@ -7314,12 +7409,12 @@ Weftでドット絵化][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]\
 [肌だけを編集しながら人物写真を拡大][g]\
 [@juan_torralbo\_](c/293.md)
-</td><td id=case-283>
+</td></tr><tr><td id=case-283>
 
 [<img src=assets/nb3/283.jpg width=276>\
 3カットで35mmフィルムの質感を検証][g]\
 [@kaulabs](usecases/283.md)
-</td></tr><tr><td id=case-281>
+</td><td id=case-281>
 
 [<img src=assets/nb3/281.jpg width=276>\
 顔の特徴を保ったまま表情だけを変更][g]\
@@ -7329,12 +7424,12 @@ Weftでドット絵化][g]\
 [<img src=assets/nb3/280.jpg width=276>\
 藍色の光に包まれた断片的な人物写真][g]\
 [@RiiTiiTi](c/280.md)
-</td><td id=case-274>
+</td></tr><tr><td id=case-274>
 
 [<img src=assets/nb3/274.jpg width=276>\
 女性のポートレートを男性に変更][g]\
 [@marotyan1005](usecases/274.md)
-</td></tr><tr><td id=case-263>
+</td><td id=case-263>
 
 [<img src=assets/nb3/263.jpg width=276>\
 Seedreamの一枚を14通りの視点で再構成][g]\
@@ -7344,12 +7439,12 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 [<img src=assets/nb3/126.jpg width=276>\
 4Kで布地の質感を確認][g]\
 [@ayaboch](usecases/126.md)
-</td><td id=case-125>
+</td></tr><tr><td id=case-125>
 
 [<img src=assets/nb3/125.jpg width=276>\
 カメラとフィルムの違いを試す][g]\
 [@azed_ai](usecases/125.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -7389,12 +7484,12 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 [@lopez_gillopez](usecases/nb3-2351.md)
 </td></tr><tr><td id=case-2360>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/37cd260aa0.jpg width=276>\
+[<img src=assets/nb3/2360.jpg width=276>\
 絵コンテ · Three.js][g]\
 [@Foxybotyy](usecases/nb3-2360.md)
 </td><td id=case-2361>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85a1887c4b.jpg width=276>\
+[<img src=assets/nb3/2361.jpg width=276>\
 多方向の図 · Omni][g]\
 [@yolandahp](usecases/nb3-2361.md)
 </td><td id=case-2374>
@@ -7469,7 +7564,7 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 [@resumerefiner](usecases/nb3-2289.md)
 </td><td id=case-2290>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3b780d66.jpg width=276>\
+[<img src=assets/nb3/2290.jpg width=276>\
 地下鉄の照明][g]\
 [@Foxybotyy](usecases/nb3-2290.md)
 </td><td id=case-2294>
@@ -7509,7 +7604,7 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 [@resumerefiner](usecases/nb3-2155.md)
 </td></tr><tr><td id=case-2156>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76471b3c01.jpg width=276>\
+[<img src=assets/nb3/2156.jpg width=276>\
 キャラ設定画 · Gouache][g]\
 [@NateBautista](usecases/nb3-2156.md)
 </td><td id=case-2163>
@@ -7529,7 +7624,7 @@ Seedreamの一枚を14通りの視点で再構成][g]\
 [@lopez_gillopez](usecases/nb3-2166.md)
 </td><td id=case-2167>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c605a1a479.jpg width=276>\
+[<img src=assets/nb3/2167.jpg width=276>\
 絵コンテ · 📻][g]\
 [@eigaichiro](usecases/nb3-2167.md)
 </td><td id=case-2169>
@@ -8367,12 +8462,12 @@ AIReel絵コンテ][g]\
 <table><tbody valign=top>
 <tr><td id=case-2365 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1158bd2179.jpg width=276>\
+[<img src=assets/nb3/2365.jpg width=276>\
 教材の挿絵 · 01][g]\
 [@idvorkin-ai-tools](usecases/nb3-2365.md)
 </td><td id=case-2381 width=33%>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e408cb29d0.jpg width=276>\
+[<img src=assets/nb3/2381.jpg width=276>\
 インフォグラフィック · 01][g]\
 [@createwithabs](usecases/nb3-2381.md)
 </td><td id=case-2409 width=33%>
@@ -8407,7 +8502,7 @@ AIReel絵コンテ][g]\
 [@htoo-eain-lwin](usecases/nb3-2143.md)
 </td><td id=case-2212>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42833723db.jpg width=276>\
+[<img src=assets/nb3/2212.jpg width=276>\
 科学図解 · Watchdog][g]\
 [@negi](usecases/nb3-2212.md)
 </td></tr><tr><td id=case-1940>
@@ -8615,7 +8710,7 @@ GoとRustの入門図][g]\
 [@SmartPlugins](usecases/nb3-2141.md)
 </td><td id=case-2238>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c096858e1.jpg width=276>\
+[<img src=assets/nb3/2238.jpg width=276>\
 路面電車の街 · 京都][g]\
 [@uirusutan_kr](usecases/nb3-2238.md)
 </td><td id=case-2250>
@@ -8828,7 +8923,7 @@ Googleマップのリンクからアヴァラ塔の画像を生成][g]\
 [@shimaji98521086](usecases/nb3-2227.md)
 </td><td id=case-2229>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b7ae5ce62c.jpg width=276>\
+[<img src=assets/nb3/2229.jpg width=276>\
 4コマ構成 · 📓][g]\
 [@haru_ai_numa](usecases/nb3-2229.md)
 </td><td id=case-2236>
@@ -9196,9 +9291,9 @@ Nano BananaとGPT Imageの超横長比率][g]\
 
 ### 🛠️ 基本機能
 
-[視覚認識](#perception) (93) · [レイヤー分離](#layers) (60)
+[視覚認識](#perception) (93) · [レイヤー分離](#layers) (61)
 
-[編集可能な SVG](#svg) (17) · [部分編集と反復編集](#editing) (115)
+[編集可能な SVG](#svg) (17) · [部分編集と反復編集](#editing) (116)
 
 <a id="perception"></a>
 
@@ -9678,7 +9773,12 @@ Google DeepMindのメンバーが紹介した視覚認識ガイド][g]\
 #### レイヤー分離
 
 <table><tbody valign=top>
-<tr><td id=case-2463 width=33%>
+<tr><td id=case-2471 width=33%>
+
+[<img src=assets/nb3/2471.jpg width=276>\
+ポロシャツの22層][g]\
+[@liush2yuxjtu](usecases/nb3-2471.md)
+</td><td id=case-2463 width=33%>
 
 [<img src=assets/nb3/2463.jpg width=276>\
 年賀状の背景分割][g]\
@@ -9688,27 +9788,27 @@ Google DeepMindのメンバーが紹介した視覚認識ガイド][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
 [生成済みの画像をレイヤーに分解][g]\
 [@kristofcreative](usecases/52.md)
-</td><td id=case-30 width=33%>
+</td></tr><tr><td id=case-30>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
 [複雑なファッション画像を4レイヤーに分解][g]\
 [@ximanuki](c/30.md)
-</td></tr><tr><td id=case-2194 width=33%>
+</td><td id=case-2194>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif width=276>][g]\
 [レイヤー分解 · 🧴][g]\
 [@sairahul1](usecases/nb3-2194.md)
-</td><td id=case-2094 width=33%>
+</td><td id=case-2094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a710ff0ab.gif width=276>][g]\
 [建築の検討][g]\
 [@typus_ai](c/2094.md)
-</td><td id=case-2095 width=33%>
+</td></tr><tr><td id=case-2095>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b12eec6737.gif width=276>][g]\
 [レタリング][g]\
 [@jaiatecontar](c/2095.md)
-</td></tr><tr><td id=case-1959>
+</td><td id=case-1959>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e7fb2b14c.gif width=276>][g]\
 [レイヤー分解 · 199 → 168][g]\
@@ -9718,12 +9818,12 @@ Google DeepMindのメンバーが紹介した視覚認識ガイド][g]\
 [<img src=assets/nb3/2007.jpg width=276>\
 レイヤー分解 · 130][g]\
 [@Aki_LIG](c/2007.md)
-</td><td id=case-1797>
+</td></tr><tr><td id=case-1797>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/144d8dbb03.gif width=276>][g]\
 [レイヤー分解 · Android][g]\
 [@BeyondtheApex](c/1797.md)
-</td></tr><tr><td id=case-1798>
+</td><td id=case-1798>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae8207d3c2.gif width=276>][g]\
 [レイヤー分解 · Higgsfield][g]\
@@ -9733,12 +9833,12 @@ Google DeepMindのメンバーが紹介した視覚認識ガイド][g]\
 [<img src=assets/nb3/1799.jpg width=276>\
 レイヤー分解 · Skill][g]\
 [@LeiShifu79071](c/1799.md)
-</td><td id=case-1693>
+</td></tr><tr><td id=case-1693>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif width=276>][g]\
 [元映像を保ったまま縦横に展開][g]\
 [@RazerberryLee](c/1693.md)
-</td></tr><tr><td id=case-1578>
+</td><td id=case-1578>
 
 [<img src=assets/nb3/1578.jpg width=276>\
 抽出とパーツ分け][g]\
@@ -9748,12 +9848,12 @@ Google DeepMindのメンバーが紹介した視覚認識ガイド][g]\
 [<img src=assets/nb3/1579.jpg width=276>\
 BananaSegの色マスク][g]\
 [@Hirabayashi_Lab](usecases/nb3-1579.md)
-</td><td id=case-1580>
+</td></tr><tr><td id=case-1580>
 
 [<img src=assets/nb3/1580.jpg width=276>\
 Tauriのレイヤー編集][g]\
 [@suifei](usecases/nb3-1580.md)
-</td></tr><tr><td id=case-1581>
+</td><td id=case-1581>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]\
 [カフェポスターの6層][g]\
@@ -9763,12 +9863,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]\
 [Spine向けPSD分割][g]\
 [@SANYE37](usecases/nb3-1431.md)
-</td><td id=case-1477>
+</td></tr><tr><td id=case-1477>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]\
 [同じ絵で分解実験][g]\
 [@Synergy_Cafe](usecases/nb3-1477.md)
-</td></tr><tr><td id=case-1486>
+</td><td id=case-1486>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]\
 [透過部品と色指定][g]\
@@ -9778,12 +9878,12 @@ Tauriのレイヤー編集][g]\
 [<img src=assets/nb3/1368.jpg width=276>\
 雪の日の机を4層に][g]\
 [@coosyinc](usecases/nb3-1368.md)
-</td><td id=case-1369>
+</td></tr><tr><td id=case-1369>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]\
 [騎士の背後の城壁][g]\
 [@quadcode_ai](usecases/nb3-1369.md)
-</td></tr><tr><td id=case-1370>
+</td><td id=case-1370>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]\
 [トンネルの26層合成][g]\
@@ -9793,12 +9893,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]\
 [着せ替えの作り方][g]\
 [@fe_yukichi](usecases/nb3-1405.md)
-</td><td id=case-1250>
+</td></tr><tr><td id=case-1250>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]\
 [ブラジル代表ユニフォーム検証][g]\
 [@JoshMellor\_](usecases/nb3-1250.md)
-</td></tr><tr><td id=case-1251>
+</td><td id=case-1251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]\
 [ずれたロブスター][g]\
@@ -9808,12 +9908,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]\
 [音に反応するレイヤー][g]\
 [@mint_ai_lab](usecases/nb3-1254.md)
-</td><td id=case-1131>
+</td></tr><tr><td id=case-1131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]\
 [店先を5層で再現][g]\
 [@SKYEVAL_AI](c/1131.md)
-</td></tr><tr><td id=case-1133>
+</td><td id=case-1133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>\
 ケーブルのずれ][g]\
@@ -9823,12 +9923,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]\
 [街の上のクジラ][g]\
 [@rutinelabo](usecases/nb3-1134.md)
-</td><td id=case-1135>
+</td></tr><tr><td id=case-1135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]\
 [レイヤー作業台][g]\
 [@aseemwangoo](usecases/nb3-1135.md)
-</td></tr><tr><td id=case-1141>
+</td><td id=case-1141>
 
 [<img src=assets/nb3/1141.jpg width=276>\
 自作イラストの分割][g]\
@@ -9838,12 +9938,12 @@ Tauriのレイヤー編集][g]\
 [<img src=assets/nb3/1194.jpg width=276>\
 シール絵本][g]\
 [@FeeChain](usecases/nb3-1194.md)
-</td><td id=case-1206>
+</td></tr><tr><td id=case-1206>
 
 [<img src=assets/nb3/1206.jpg width=276>\
 スタジオ素材の切り抜き][g]\
 [@kker4m](usecases/nb3-1206.md)
-</td></tr><tr><td id=case-1022>
+</td><td id=case-1022>
 
 [<img src=assets/nb3/1022.jpg width=276>\
 瓶とラベル][g]\
@@ -9853,12 +9953,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]\
 [隠れた脚][g]\
 [@rickorphen](c/1023.md)
-</td><td id=case-1024>
+</td></tr><tr><td id=case-1024>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]\
 [アクリルの透明度][g]\
 [@BP3GM17P03JXGxF](usecases/nb3-1024.md)
-</td></tr><tr><td id=case-942>
+</td><td id=case-942>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]\
 [透過PNG検証][g]\
@@ -9868,12 +9968,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]\
 [色面で絵を分解][g]\
 [@xuanzhengtwit](usecases/nb3-953.md)
-</td><td id=case-954>
+</td></tr><tr><td id=case-954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]\
 [分離後の顔][g]\
 [@LanLeaper](usecases/nb3-954.md)
-</td></tr><tr><td id=case-955>
+</td><td id=case-955>
 
 [<img src=assets/nb3/955.jpg width=276>\
 資料用の切り抜き][g]\
@@ -9883,12 +9983,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]\
 [画像を編集可能な16レイヤーに分解][g]\
 [@onofumi_AI](usecases/49.md)
-</td><td id=case-57>
+</td></tr><tr><td id=case-57>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]\
 [デザイン作業で画像レイヤーを並べ替える][g]\
 [@TheMattBerman](usecases/57.md)
-</td></tr><tr><td id=case-51>
+</td><td id=case-51>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]\
 [生成した街並みから個別の物体を切り出す][g]\
@@ -9898,12 +9998,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>\
 レイヤーと書体][g]\
 [@ynakayu](usecases/nb3-832.md)
-</td><td id=case-643>
+</td></tr><tr><td id=case-643>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]\
 [1枚のJPGから編集可能なレイヤーを抽出する][g]\
 [@sulfursz](usecases/643.md)
-</td></tr><tr><td id=case-603>
+</td><td id=case-603>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]\
 [Lumenfix Layer Studioで単一レイヤーのポスターを編集する][g]\
@@ -9913,12 +10013,12 @@ Tauriのレイヤー編集][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]\
 [元画像と初回のレイヤー分割結果を比較][g]\
 [@Nerumamoru](usecases/421.md)
-</td><td id=case-403>
+</td></tr><tr><td id=case-403>
 
 [<img src=assets/nb3/403.jpg width=276>\
 湯気を透過素材として分離][g]\
 [@makoji_poikatsu](usecases/403.md)
-</td></tr><tr><td id=case-356>
+</td><td id=case-356>
 
 [<img src=assets/nb3/356.jpg width=276>\
 GenoにNano Banana 3の透過PNG出力を追加][g]\
@@ -9928,12 +10028,12 @@ GenoにNano Banana 3の透過PNG出力を追加][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]\
 [Acrylicエディターで一枚絵をレイヤーに分ける][g]\
 [@acrylic_so](usecases/304.md)
-</td><td id=case-244>
+</td></tr><tr><td id=case-244>
 
 [<img src=assets/nb3/244.jpg width=276>\
 参照物体をグループ化してシーンをレイヤー別に出力][g]\
 [@doe_naps](usecases/244.md)
-</td></tr><tr><td id=case-230>
+</td><td id=case-230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>\
 生成PNGに本物の透明度があるかを確認][g]\
@@ -9943,12 +10043,12 @@ GenoにNano Banana 3の透過PNG出力を追加][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]\
 [一枚の写真で画面拡張とRGBA分離を検証][g]\
 [@Jeffreyxysu](usecases/229.md)
-</td><td id=case-217>
+</td></tr><tr><td id=case-217>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]\
 [テーブル上の小物を透過レイヤーに分ける][g]\
 [@yrzhe_top](usecases/217.md)
-</td></tr><tr><td id=case-190>
+</td><td id=case-190>
 
 [<img src=assets/nb3/190.jpg width=276>\
 背景透過PNGを生成][g]\
@@ -9958,12 +10058,12 @@ GenoにNano Banana 3の透過PNG出力を追加][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]\
 [Figma Weaveのレイヤー付きキャンバスを使う][g]\
 [@figmaweave](usecases/135.md)
-</td><td id=case-111>
+</td></tr><tr><td id=case-111>
 
 [<img src=assets/nb3/111.jpg width=276>\
 AI SDKからNano Banana 3の透過機能を使う][g]\
 [@aisdk](usecases/111.md)
-</td></tr><tr><td id=case-60>
+</td><td id=case-60>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]\
 [短い指示でのレイヤー分離を検証][g]\
@@ -9973,12 +10073,12 @@ AI SDKからNano Banana 3の透過機能を使う][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]\
 [Adobe Fireflyでレイヤーと回転を使う][g]\
 [@icreatelife](usecases/58.md)
-</td><td id=case-56>
+</td></tr><tr><td id=case-56>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]\
 [エディター上でレイヤー操作を試す][g]\
 [@timourxyz](usecases/56.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -10079,7 +10179,12 @@ APIでレイヤー分解と編集可能SVGを検証][g]\
 #### 部分編集と反復編集
 
 <table><tbody valign=top>
-<tr><td id=case-2449 width=33%>
+<tr><td id=case-2483 width=33%>
+
+[<img src=assets/nb3/2483.jpg width=276>\
+ゲームメニューの高解像度化][g]\
+[@Ekzykesax](usecases/nb3-2483.md)
+</td><td id=case-2449 width=33%>
 
 [<img src=assets/nb3/2449.jpg width=276>\
 夜景の背景追加][g]\
@@ -10089,27 +10194,27 @@ APIでレイヤー分解と編集可能SVGを検証][g]\
 [<img src=assets/nb3/2451.jpg width=276>\
 スノードームの人物][g]\
 [@aitela3d](usecases/nb3-2451.md)
-</td><td id=case-2461 width=33%>
+</td></tr><tr><td id=case-2461>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96d306bb4883.gif width=276>][g]\
 [衣装だけを差し替え][g]\
 [@toyopi_unravel](usecases/nb3-2461.md)
-</td></tr><tr><td id=case-2404 width=33%>
+</td><td id=case-2404>
 
 [<img src=assets/nb3/2404.jpg width=276>\
 大きさの比率 · 03][g]\
 [@NickEMoran](usecases/nb3-2404.md)
-</td><td id=case-2405 width=33%>
+</td><td id=case-2405>
 
 [<img src=assets/nb3/2405.jpg width=276>\
 スタイル転写 · 01][g]\
 [@russellgoodson1](usecases/nb3-2405.md)
-</td><td id=case-2406 width=33%>
+</td></tr><tr><td id=case-2406>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4481a5572.gif width=276>][g]\
 [部分修正 · 01][g]\
 [@haru_ai_numa](usecases/nb3-2406.md)
-</td></tr><tr><td id=case-2407>
+</td><td id=case-2407>
 
 [<img src=assets/nb3/2407.jpg width=276>\
 UIアイコン · One UI][g]\
@@ -10119,12 +10224,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2414.jpg width=276>\
 キツネの絵 · 7+2][g]\
 [@Jeykey00532747](usecases/nb3-2414.md)
-</td><td id=case-2435>
+</td></tr><tr><td id=case-2435>
 
 [<img src=assets/nb3/2435.jpg width=276>\
 ポートレート · 06][g]\
 [@miguelgfierro](usecases/nb3-2435.md)
-</td></tr><tr><td id=case-2436>
+</td><td id=case-2436>
 
 [<img src=assets/nb3/2436.jpg width=276>\
 部分修正 · 02][g]\
@@ -10134,12 +10239,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52578ed48c.gif width=276>][g]\
 [画素の差分][g]\
 [@PanangMr](usecases/nb3-2282.md)
-</td><td id=case-2287>
+</td></tr><tr><td id=case-2287>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/053a08bbe5.gif width=276>][g]\
 [絵の中の絵][g]\
 [@rickorphen](usecases/nb3-2287.md)
-</td></tr><tr><td id=case-2307>
+</td><td id=case-2307>
 
 [<img src=assets/nb3/2307.jpg width=276>\
 部分修正][g]\
@@ -10149,12 +10254,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2314.jpg width=276>\
 衣装の切り替え][g]\
 [@munou_ac](usecases/nb3-2314.md)
-</td><td id=case-2332>
+</td></tr><tr><td id=case-2332>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99c3327ee2.jpg width=276>\
+[<img src=assets/nb3/2332.jpg width=276>\
 編集の繰り返し][g]\
 [@MatthewAxe](usecases/nb3-2332.md)
-</td></tr><tr><td id=case-2162>
+</td><td id=case-2162>
 
 [<img src=assets/nb3/2162.jpg width=276>\
 ポーズ見本 · 🥷][g]\
@@ -10164,12 +10269,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2170.jpg width=276>\
 編集マスク · UEFN][g]\
 [@ever_cloudy](usecases/nb3-2170.md)
-</td><td id=case-2171>
+</td></tr><tr><td id=case-2171>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6736354e92.gif width=276>][g]\
 [一コマずつ描く · Qwen][g]\
 [@YuLin807](usecases/nb3-2171.md)
-</td></tr><tr><td id=case-2173>
+</td><td id=case-2173>
 
 [<img src=assets/nb3/2173.jpg width=276>\
 名所のミニチュア · 3D][g]\
@@ -10179,12 +10284,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2195.jpg width=276>\
 編集の繰り返し · 🎧][g]\
 [@xiping_ai](usecases/nb3-2195.md)
-</td><td id=case-2198>
+</td></tr><tr><td id=case-2198>
 
 [<img src=assets/nb3/2198.jpg width=276>\
 布の質感 · 🧶][g]\
 [@zhuolinnn](usecases/nb3-2198.md)
-</td></tr><tr><td id=case-2203>
+</td><td id=case-2203>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6e8eda28e9.gif width=276>][g]\
 [ポートレート · ✈][g]\
@@ -10194,12 +10299,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2207.jpg width=276>\
 編集の繰り返し · 🤖][g]\
 [@b8SBM075GZ24633](usecases/nb3-2207.md)
-</td><td id=case-2210>
+</td></tr><tr><td id=case-2210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c8547eb980.gif width=276>][g]\
 [編集マスク · ⚡][g]\
 [@Ilsimsung1](usecases/nb3-2210.md)
-</td></tr><tr><td id=case-2218>
+</td><td id=case-2218>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12363827ff.gif width=276>][g]\
 [衣装の切り替え · 🎅][g]\
@@ -10209,12 +10314,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2233.jpg width=276>\
 衣装の切り替え · 🐒][g]\
 [@iamthoufic](usecases/nb3-2233.md)
-</td><td id=case-2235>
+</td></tr><tr><td id=case-2235>
 
 [<img src=assets/nb3/2235.jpg width=276>\
 編集の繰り返し · Aa][g]\
 [@justinbrazeau](usecases/nb3-2235.md)
-</td></tr><tr><td id=case-2245>
+</td><td id=case-2245>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8231803d84.gif width=276>][g]\
 [編集マスク · ☕][g]\
@@ -10224,12 +10329,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da9b223573.gif width=276>][g]\
 [編集の繰り返し · ☕][g]\
 [@haru_ai_numa](usecases/nb3-2254.md)
-</td><td id=case-2268>
+</td></tr><tr><td id=case-2268>
 
 [<img src=assets/nb3/2268.jpg width=276>\
 ポートレート · 2×][g]\
 [@0xdominus](usecases/nb3-2268.md)
-</td></tr><tr><td id=case-2096>
+</td><td id=case-2096>
 
 [<img src=assets/nb3/2096.jpg width=276>\
 衣装の切り替え][g]\
@@ -10239,12 +10344,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569f2b2df4.jpg width=276>\
 編集の繰り返し · 🍜][g]\
 [@android_nok](c/2097.md)
-</td><td id=case-2098>
+</td></tr><tr><td id=case-2098>
 
 [<img src=assets/nb3/2098.jpg width=276>\
 手の修正][g]\
 [@o_tamon](c/2098.md)
-</td></tr><tr><td id=case-2099>
+</td><td id=case-2099>
 
 [<img src=assets/nb3/2099.jpg width=276>\
 編集の繰り返し · 🐘][g]\
@@ -10254,12 +10359,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1960.jpg width=276>\
 編集の繰り返し][g]\
 [@palette_decolo](c/1960.md)
-</td><td id=case-1965>
+</td></tr><tr><td id=case-1965>
 
 [<img src=assets/nb3/1965.jpg width=276>\
 編集マスク · fal][g]\
 [@design_Eff_labo](c/1965.md)
-</td></tr><tr><td id=case-1967>
+</td><td id=case-1967>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84c2e4f208.jpg width=276>\
 編集の繰り返し][g]\
@@ -10269,12 +10374,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1978.jpg width=276>\
 編集の繰り返し][g]\
 [@hanaponodata](c/1978.md)
-</td><td id=case-1989>
+</td></tr><tr><td id=case-1989>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg width=276>\
 スノードームの猫][g]\
 [@wakariayai](c/1989.md)
-</td></tr><tr><td id=case-1997>
+</td><td id=case-1997>
 
 [<img src=assets/nb3/1997.jpg width=276>\
 ポーズ見本 · Niji 8][g]\
@@ -10284,12 +10389,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/2006.jpg width=276>\
 編集の繰り返し · Gemini][g]\
 [@krasiki78](c/2006.md)
-</td><td id=case-1761>
+</td></tr><tr><td id=case-1761>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86cad45c96.gif width=276>][g]\
 [照明の変更 · Slipstream Relay][g]\
 [@MengTo](c/1761.md)
-</td></tr><tr><td id=case-1783>
+</td><td id=case-1783>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/109b9fa3df.gif width=276>][g]\
 [編集の繰り返し][g]\
@@ -10299,12 +10404,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1784.jpg width=276>\
 編集マスク][g]\
 [@shion_takk](c/1784.md)
-</td><td id=case-1785>
+</td></tr><tr><td id=case-1785>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3a7d46296.gif width=276>][g]\
 [手の修正 · Kling][g]\
 [@Thallo19070520](c/1785.md)
-</td></tr><tr><td id=case-1786>
+</td><td id=case-1786>
 
 [<img src=assets/nb3/1786.jpg width=276>\
 ポートレート · GNM][g]\
@@ -10314,12 +10419,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1818.jpg width=276>\
 ポートレート · 9 × 16][g]\
 [@adanvecindad](c/1818.md)
-</td><td id=case-1819>
+</td></tr><tr><td id=case-1819>
 
 [<img src=assets/nb3/1819.jpg width=276>\
 表面テクスチャ · JSON][g]\
 [@timedoctor_nft](c/1819.md)
-</td></tr><tr><td id=case-1730>
+</td><td id=case-1730>
 
 [<img src=assets/nb3/1730.jpg width=276>\
 同じ人物の表情と照明の違い][g]\
@@ -10329,12 +10434,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ae36edb5e.jpg width=276>\
 6回の試行で左右の袖飾りを揃える][g]\
 [@ArcBlanc_Lab](c/1731.md)
-</td><td id=case-1700>
+</td></tr><tr><td id=case-1700>
 
 [<img src=assets/nb3/1700.jpg width=276>\
 カフェの絵1枚で部分編集を7回検証][g]\
 [@yuuu_lazylife](c/1700.md)
-</td></tr><tr><td id=case-1701>
+</td><td id=case-1701>
 
 [<img src=assets/nb3/1701.jpg width=276>\
 半写実の肖像で輪郭と目元を調整][g]\
@@ -10344,12 +10449,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a71a23ce0.gif width=276>][g]\
 [カップの下の木目][g]\
 [@tailwind_8](usecases/nb3-1582.md)
-</td><td id=case-1597>
+</td></tr><tr><td id=case-1597>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c8a79d311.gif width=276>][g]\
 [マスクで終端を編集][g]\
 [@Fujimoto_hina](usecases/nb3-1597.md)
-</td></tr><tr><td id=case-1620>
+</td><td id=case-1620>
 
 [<img src=assets/nb3/1620.jpg width=276>\
 写真2枚でアイコン作り][g]\
@@ -10359,12 +10464,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1e003c6696.gif width=276>][g]\
 [人と犬は残ったが指示は未達][g]\
 [@Jackdicksonx](c/1635.md)
-</td><td id=case-1640>
+</td></tr><tr><td id=case-1640>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6fa07da3fc.gif width=276>][g]\
 [着せ替えてから動画化][g]\
 [@husky\_\_create](c/1640.md)
-</td></tr><tr><td id=case-1643>
+</td><td id=case-1643>
 
 [<img src=assets/nb3/1643.jpg width=276>\
 構図を保った顔の差し替え][g]\
@@ -10374,12 +10479,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1653.jpg width=276>\
 浜辺の線画を写真に][g]\
 [@Felix_sgll](c/1653.md)
-</td><td id=case-1484>
+</td></tr><tr><td id=case-1484>
 
 [<img src=assets/nb3/1484.jpg width=276>\
 台所の物消し][g]\
 [@sattoga](usecases/nb3-1484.md)
-</td></tr><tr><td id=case-1485>
+</td><td id=case-1485>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b30fe1395.gif width=276>][g]\
 [サムネの文字交換][g]\
@@ -10389,12 +10494,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e13a0c1905.gif width=276>][g]\
 [人物の背後を補う][g]\
 [@vincedsb](usecases/nb3-1496.md)
-</td><td id=case-1498>
+</td></tr><tr><td id=case-1498>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba05a3660c.gif width=276>][g]\
 [犬の着せ替え][g]\
 [@husky\_\_create](usecases/nb3-1498.md)
-</td></tr><tr><td id=case-1502>
+</td><td id=case-1502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20bd4cddcd.gif width=276>][g]\
 [残った誤植][g]\
@@ -10404,12 +10509,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1536.jpg width=276>\
 街並みをブロック化][g]\
 [@moconya](usecases/nb3-1536.md)
-</td><td id=case-1537>
+</td></tr><tr><td id=case-1537>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75bb970c56.jpg width=276>\
 ゴンドラ1台だけ黄色に][g]\
 [@haru_ai_numa](usecases/nb3-1537.md)
-</td></tr><tr><td id=case-1549>
+</td><td id=case-1549>
 
 [<img src=assets/nb3/1549.jpg width=276>\
 夜の車の編集例][g]\
@@ -10419,12 +10524,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/204bbbe194.jpg width=276>\
 古写真の一括修復][g]\
 [@jpfranca-br](usecases/nb3-1337.md)
-</td><td id=case-1373>
+</td></tr><tr><td id=case-1373>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4ed9510a9.gif width=276>][g]\
 [ポッドキャスト表紙の消し過ぎ][g]\
 [@yigithanyaramis](usecases/nb3-1373.md)
-</td></tr><tr><td id=case-1374>
+</td><td id=case-1374>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/565808a406.gif width=276>][g]\
 [赤いカップを青に][g]\
@@ -10434,12 +10539,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/940904adb2.gif width=276>][g]\
 [革ジャンをコーラルに][g]\
 [@gucci0915](c/1375.md)
-</td><td id=case-1376>
+</td></tr><tr><td id=case-1376>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfc29f56dd.gif width=276>][g]\
 [見学会チラシの部分着色][g]\
 [@sattoga](usecases/nb3-1376.md)
-</td></tr><tr><td id=case-1407>
+</td><td id=case-1407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdfaed3995.gif width=276>][g]\
 [修正4件をまとめて依頼][g]\
@@ -10449,12 +10554,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/289c3472cb.gif width=276>][g]\
 [対話型の再照明][g]\
 [@OhadZa](usecases/nb3-1249.md)
-</td><td id=case-1252>
+</td></tr><tr><td id=case-1252>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e6b2cb1a2c.gif width=276>][g]\
 [複数領域の参照編集][g]\
 [@vectary](usecases/nb3-1252.md)
-</td></tr><tr><td id=case-1253>
+</td><td id=case-1253>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cee44f5c4d.gif width=276>][g]\
 [一語で削除][g]\
@@ -10464,12 +10569,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/211dfe7843.gif width=276>][g]\
 [靴とロゴの編集][g]\
 [@aibiceps](usecases/nb3-1262.md)
-</td><td id=case-1137>
+</td></tr><tr><td id=case-1137>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8169428d1a.jpg width=276>\
 缶の小さな誤字][g]\
 [@Hugh96Mh](usecases/nb3-1137.md)
-</td></tr><tr><td id=case-1138>
+</td><td id=case-1138>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23b86118d0.gif width=276>][g]\
 [カップだけ色替え][g]\
@@ -10479,12 +10584,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1139.jpg width=276>\
 猫の青いバンダナ][g]\
 [@aidaoboro](c/1139.md)
-</td><td id=case-1140>
+</td></tr><tr><td id=case-1140>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d27cb5c7d.gif width=276>][g]\
 [静物の入れ替え][g]\
 [@YouArtStudio](usecases/nb3-1140.md)
-</td></tr><tr><td id=case-1176>
+</td><td id=case-1176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fc1af6124b.jpg width=276>\
 看板の文字と色][g]\
@@ -10494,12 +10599,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1183.jpg width=276>\
 そばかすの除去][g]\
 [@KsunnyWazowski](usecases/nb3-1183.md)
-</td><td id=case-1025>
+</td></tr><tr><td id=case-1025>
 
 [<img src=assets/nb3/1025.jpg width=276>\
 肖像の連続編集][g]\
 [@Ethan87859640](usecases/nb3-1025.md)
-</td></tr><tr><td id=case-1026>
+</td><td id=case-1026>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a381f67612.gif width=276>][g]\
 [鏡の整合性][g]\
@@ -10509,12 +10614,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbebef1469.gif width=276>][g]\
 [日付だけ変更][g]\
 [@WEBMARKS2](usecases/nb3-1027.md)
-</td><td id=case-1028>
+</td></tr><tr><td id=case-1028>
 
 [<img src=assets/nb3/1028.jpg width=276>\
 カフェの3修正][g]\
 [@ulprompts](usecases/nb3-1028.md)
-</td></tr><tr><td id=case-1029>
+</td><td id=case-1029>
 
 [<img src=assets/nb3/1029.jpg width=276>\
 カニの色変更][g]\
@@ -10524,12 +10629,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/1030.jpg width=276>\
 配置を保つ翻訳][g]\
 [@Hatzhuang](usecases/nb3-1030.md)
-</td><td id=case-1032>
+</td></tr><tr><td id=case-1032>
 
 [<img src=assets/nb3/1032.jpg width=276>\
 8K印刷テスト][g]\
 [@0Narasan](usecases/nb3-1032.md)
-</td></tr><tr><td id=case-947>
+</td><td id=case-947>
 
 [<img src=assets/nb3/947.jpg width=276>\
 正面に変更][g]\
@@ -10539,12 +10644,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/55b11ca534.gif width=276>][g]\
 [選択範囲の文字修正][g]\
 [@isshy_ai_life](usecases/nb3-948.md)
-</td><td id=case-949>
+</td></tr><tr><td id=case-949>
 
 [<img src=assets/nb3/949.jpg width=276>\
 ポーズだけ変更][g]\
 [@yuuu_lazylife](c/949.md)
-</td></tr><tr><td id=case-950>
+</td><td id=case-950>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69461cbd2e.gif width=276>][g]\
 [提灯だけ消す][g]\
@@ -10554,12 +10659,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f3385b2998.gif width=276>][g]\
 [Google Flowで要素の位置と色を変える][g]\
 [@FlowbyGoogle](usecases/84.md)
-</td><td id=case-623>
+</td></tr><tr><td id=case-623>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab873b48c9.gif width=276>][g]\
 [Nano Banana 3でブラウザ画像エディターを作る][g]\
 [@ai_for_success](usecases/623.md)
-</td></tr><tr><td id=case-77>
+</td><td id=case-77>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6b907002.gif width=276>][g]\
 [部分編集で指定範囲外が維持されるか確認][g]\
@@ -10569,12 +10674,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ab3b3906c.gif width=276>][g]\
 [部分編集の実演][g]\
 [@hs48games](usecases/nb3-836.md)
-</td><td id=case-803>
+</td></tr><tr><td id=case-803>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8510896e3f.gif width=276>][g]\
 [猫の写真を7回編集][g]\
 [@EugenioFierro3](usecases/nb3-803.md)
-</td></tr><tr><td id=case-656>
+</td><td id=case-656>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b4f86b1e3.gif width=276>][g]\
 [同じ4つのオブジェクトを並べ替える][g]\
@@ -10584,12 +10689,12 @@ UIアイコン · One UI][g]\
 [<img src=assets/nb3/578.jpg width=276>\
 一部が隠れたAtariのカートリッジ扉を編集する][g]\
 [@benjedwards](c/578.md)
-</td><td id=case-504>
+</td></tr><tr><td id=case-504>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/50fddc8d74.gif width=276>][g]\
 [スペクトログラムの画素を編集して音を変える][g]\
 [@KobinFlow](usecases/504.md)
-</td></tr><tr><td id=case-350>
+</td><td id=case-350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60f88f47b4.gif width=276>][g]\
 [ChatGPT生成画像をNano Bananaで編集][g]\
@@ -10599,12 +10704,12 @@ UIアイコン · One UI][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664f449f5.gif width=276>][g]\
 [スマホでスタイル変更・範囲選択・消去を試す][g]\
 [@mervbrnc](usecases/329.md)
-</td><td id=case-325>
+</td></tr><tr><td id=case-325>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/994be7369f.jpg width=276>\
 Geminiで部分編集を3パターン試す][g]\
 [@Nianhog](usecases/325.md)
-</td></tr><tr><td id=case-232>
+</td><td id=case-232>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bed62f4cd.gif width=276>][g]\
 [Google FlowでNano Banana 3の画像編集を検証][g]\
@@ -10614,12 +10719,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cffa3ecc6b.gif width=276>][g]\
 [2物体の部分編集を画素差分で検証][g]\
 [@HypedotStudio](usecases/208.md)
-</td><td id=case-114>
+</td></tr><tr><td id=case-114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5b00754eb.gif width=276>][g]\
 [ComfyUIでNano Banana 3の制作フローを開く][g]\
 [@ComfyUI](usecases/114.md)
-</td></tr><tr><td id=case-83>
+</td><td id=case-83>
 
 [<img src=assets/nb3/83.jpg width=276>\
 エージェントで画像生成を繰り返す][g]\
@@ -10629,12 +10734,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8830f23ce2.gif width=276>][g]\
 [Intelligenceの制作フローでNano Banana 3を使う][g]\
 [@Intelligence_ai](usecases/79.md)
-</td><td id=case-78>
+</td></tr><tr><td id=case-78>
 
 [<img src=assets/nb3/78.jpg width=276>\
 編集後に元画像の細部が残るか確認][g]\
 [@egeberkina](usecases/78.md)
-</td></tr><tr><td id=case-66>
+</td><td id=case-66>
 
 [<img src=assets/nb3/66.jpg width=276>\
 写真の細部と背景を差し替える][g]\
@@ -10644,17 +10749,17 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222a019091.gif width=276>][g]\
 [20回の連続編集後にずれを確認][g]\
 [@seiiiiiiiiiiru](usecases/65.md)
-</td><td id=case-63>
+</td></tr><tr><td id=case-63>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/addae02579.gif width=276>][g]\
 [50回の連続編集をNano Banana 2.1と比較][g]\
 [@alecwilcock](usecases/63.md)
-</td></tr><tr><td id=case-11>
+</td><td id=case-11>
 
 [<img src=assets/nb3/11.jpg width=276>\
 3本のバナナの1本に手書き文字を入れる][g]\
 [@fofrAI](c/11.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="comparisons"></a>
@@ -10662,7 +10767,12 @@ Geminiで部分編集を3パターン試す][g]\
 ### 🧪 比較と限界
 
 <table><tbody valign=top>
-<tr><td id=case-2444 width=33%>
+<tr><td id=case-2472 width=33%>
+
+[<img src=assets/nb3/2472.jpg width=276>\
+左右の横顔を比較][g]\
+[@iohaoyu](usecases/nb3-2472.md)
+</td><td id=case-2444 width=33%>
 
 [<img src=assets/nb3/2444.jpg width=276>\
 庭のバーベキュー比較][g]\
@@ -10672,12 +10782,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=assets/nb3/2447.jpg width=276>\
 明石の商店街][g]\
 [@tama_goxx](usecases/nb3-2447.md)
-</td><td id=case-2458 width=33%>
+</td></tr><tr><td id=case-2458>
 
 [<img src=assets/nb3/2458.jpg width=276>\
 浮遊ポーズ比較][g]\
 [@ikemen872](usecases/nb3-2458.md)
-</td></tr><tr><td id=case-2465>
+</td><td id=case-2465>
 
 [<img src=assets/nb3/2465.jpg width=276>\
 ゲーム画面の再現][g]\
@@ -10687,44 +10797,44 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
 [Picsartの鍛冶場デモを5つのプロンプトで追う][g]\
 [@Picsart](c/24.md)
-</td><td id=case-10>
+</td></tr><tr><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
 金融アナリストの画面を再現][g]\
 [@venturetwins](c/10.md)
-</td></tr><tr><td id=case-2352 width=33%>
+</td><td id=case-2352>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6d19f19bd.jpg width=276>\
+[<img src=assets/nb3/2352.jpg width=276>\
 ポートレート · 01][g]\
 [@punkhuri1](usecases/nb3-2352.md)
-</td><td id=case-2353 width=33%>
+</td><td id=case-2353>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fbeb75007.jpg width=276>\
+[<img src=assets/nb3/2353.jpg width=276>\
 ポートレート · 02][g]\
 [@punkhuri1](usecases/nb3-2353.md)
-</td><td id=case-2354 width=33%>
+</td></tr><tr><td id=case-2354>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d08687d5.jpg width=276>\
+[<img src=assets/nb3/2354.jpg width=276>\
 ポートレート · 03][g]\
 [@jiraiyaai](usecases/nb3-2354.md)
-</td></tr><tr><td id=case-2366>
+</td><td id=case-2366>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4cee62c12.jpg width=276>\
+[<img src=assets/nb3/2366.jpg width=276>\
 漫画のコマ割り · 04][g]\
 [@toyopi_unravel](usecases/nb3-2366.md)
 </td><td id=case-2370>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eab10d45b8.jpg width=276>\
+[<img src=assets/nb3/2370.jpg width=276>\
 ポートレート · 04][g]\
 [@punkhuri1](usecases/nb3-2370.md)
-</td><td id=case-2375>
+</td></tr><tr><td id=case-2375>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bcff29fbe2.jpg width=276>\
+[<img src=assets/nb3/2375.jpg width=276>\
 画像比較 · 04][g]\
 [@aiartalley](usecases/nb3-2375.md)
-</td></tr><tr><td id=case-2384>
+</td><td id=case-2384>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc2279cec4.jpg width=276>\
+[<img src=assets/nb3/2384.jpg width=276>\
 キャラ設定画 · Kairo Vale][g]\
 [@FramezeroAI](usecases/nb3-2384.md)
 </td><td id=case-2386>
@@ -10732,27 +10842,27 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0b59f688.gif width=276>][g]\
 [内装の変更 · 05][g]\
 [@KazeAI_official](usecases/nb3-2386.md)
-</td><td id=case-2387>
+</td></tr><tr><td id=case-2387>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/519a8dad2a.jpg width=276>\
+[<img src=assets/nb3/2387.jpg width=276>\
 画像比較 · Abbey Road][g]\
 [@asheem01](usecases/nb3-2387.md)
-</td></tr><tr><td id=case-2388>
+</td><td id=case-2388>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b7d8c980c.jpg width=276>\
+[<img src=assets/nb3/2388.jpg width=276>\
 ポートレート · 05][g]\
 [@punkhuri1](usecases/nb3-2388.md)
 </td><td id=case-2389>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85966cd767.jpg width=276>\
+[<img src=assets/nb3/2389.jpg width=276>\
 ポートレート · 06][g]\
 [@punkhuri1](usecases/nb3-2389.md)
-</td><td id=case-2390>
+</td></tr><tr><td id=case-2390>
 
 [<img src=assets/nb3/2390.jpg width=276>\
 ポートレート · 07][g]\
 [@punkhuri1](usecases/nb3-2390.md)
-</td></tr><tr><td id=case-2391>
+</td><td id=case-2391>
 
 [<img src=assets/nb3/2391.jpg width=276>\
 ポートレート · 08][g]\
@@ -10762,12 +10872,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=assets/nb3/2392.jpg width=276>\
 ポートレート · 09][g]\
 [@punkhuri1](usecases/nb3-2392.md)
-</td><td id=case-2393>
+</td></tr><tr><td id=case-2393>
 
 [<img src=assets/nb3/2393.jpg width=276>\
 ポートレート · 10][g]\
 [@punkhuri1](usecases/nb3-2393.md)
-</td></tr><tr><td id=case-2394>
+</td><td id=case-2394>
 
 [<img src=assets/nb3/2394.jpg width=276>\
 ポートレート · 11][g]\
@@ -10777,12 +10887,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=assets/nb3/2401.jpg width=276>\
 画像比較 · 03][g]\
 [@dthomasprice](usecases/nb3-2401.md)
-</td><td id=case-2410>
+</td></tr><tr><td id=case-2410>
 
 [<img src=assets/nb3/2410.jpg width=276>\
 視線の向き][g]\
 [@Watari_toppa](usecases/nb3-2410.md)
-</td></tr><tr><td id=case-2413>
+</td><td id=case-2413>
 
 [<img src=assets/nb3/2413.jpg width=276>\
 ファッション誌の写真 · 01][g]\
@@ -10792,12 +10902,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=assets/nb3/2415.jpg width=276>\
 街角の写真 · 01][g]\
 [@CandyTravelight](usecases/nb3-2415.md)
-</td><td id=case-2423>
+</td></tr><tr><td id=case-2423>
 
 [<img src=assets/nb3/2423.jpg width=276>\
 ポートレート · 14][g]\
 [@punkhuri1](usecases/nb3-2423.md)
-</td></tr><tr><td id=case-2425>
+</td><td id=case-2425>
 
 [<img src=assets/nb3/2425.jpg width=276>\
 ポートレート · 15][g]\
@@ -10807,12 +10917,12 @@ Geminiで部分編集を3パターン試す][g]\
 [<img src=assets/nb3/2428.jpg width=276>\
 ポスター制作 · 02][g]\
 [@ksa8Turky](usecases/nb3-2428.md)
-</td><td id=case-2280>
+</td></tr><tr><td id=case-2280>
 
 [<img src=assets/nb3/2280.jpg width=276>\
 街角の写真][g]\
 [@0xProspector](usecases/nb3-2280.md)
-</td></tr><tr><td id=case-2311>
+</td><td id=case-2311>
 
 [<img src=assets/nb3/2311.jpg width=276>\
 SNSカバー][g]\
@@ -10822,12 +10932,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2313.jpg width=276>\
 画像比較][g]\
 [@signedbywill](usecases/nb3-2313.md)
-</td><td id=case-2317>
+</td></tr><tr><td id=case-2317>
 
 [<img src=assets/nb3/2317.jpg width=276>\
 画像比較][g]\
 [@DataSuperNerd](usecases/nb3-2317.md)
-</td></tr><tr><td id=case-2319>
+</td><td id=case-2319>
 
 [<img src=assets/nb3/2319.jpg width=276>\
 寝室の光 · 1][g]\
@@ -10837,12 +10947,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2320.jpg width=276>\
 寝室の光 · 2][g]\
 [@punkhuri1](usecases/nb3-2320.md)
-</td><td id=case-2321>
+</td></tr><tr><td id=case-2321>
 
 [<img src=assets/nb3/2321.jpg width=276>\
 寝室の光 · 3][g]\
 [@punkhuri1](usecases/nb3-2321.md)
-</td></tr><tr><td id=case-2322>
+</td><td id=case-2322>
 
 [<img src=assets/nb3/2322.jpg width=276>\
 ベランダの人物写真][g]\
@@ -10852,12 +10962,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2323.jpg width=276>\
 クリスマスの人物写真 · 1][g]\
 [@punkhuri1](usecases/nb3-2323.md)
-</td><td id=case-2324>
+</td></tr><tr><td id=case-2324>
 
 [<img src=assets/nb3/2324.jpg width=276>\
 クリスマスの人物写真 · 2][g]\
 [@punkhuri1](usecases/nb3-2324.md)
-</td></tr><tr><td id=case-2325>
+</td><td id=case-2325>
 
 [<img src=assets/nb3/2325.jpg width=276>\
 海のポートレート][g]\
@@ -10867,12 +10977,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2326.jpg width=276>\
 水中の布地][g]\
 [@punkhuri1](usecases/nb3-2326.md)
-</td><td id=case-2327>
+</td></tr><tr><td id=case-2327>
 
 [<img src=assets/nb3/2327.jpg width=276>\
 ギフト包装][g]\
 [@punkhuri1](usecases/nb3-2327.md)
-</td></tr><tr><td id=case-2328>
+</td><td id=case-2328>
 
 [<img src=assets/nb3/2328.jpg width=276>\
 朝の光][g]\
@@ -10882,12 +10992,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2147.jpg width=276>\
 画像比較 · Sunburst][g]\
 [@weichenyangg](usecases/nb3-2147.md)
-</td><td id=case-2157>
+</td></tr><tr><td id=case-2157>
 
 [<img src=assets/nb3/2157.jpg width=276>\
 画像比較 · 🕯][g]\
 [@ElevenCreative](usecases/nb3-2157.md)
-</td></tr><tr><td id=case-2158>
+</td><td id=case-2158>
 
 [<img src=assets/nb3/2158.jpg width=276>\
 砂浜のスナップ · Grok][g]\
@@ -10897,12 +11007,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2159.jpg width=276>\
 ファッション誌の写真 · 🐈‍⬛][g]\
 [@punkhuri1](usecases/nb3-2159.md)
-</td><td id=case-2160>
+</td></tr><tr><td id=case-2160>
 
 [<img src=assets/nb3/2160.jpg width=276>\
 布の質感 · 🎄][g]\
 [@punkhuri1](usecases/nb3-2160.md)
-</td></tr><tr><td id=case-2164>
+</td><td id=case-2164>
 
 [<img src=assets/nb3/2164.jpg width=276>\
 ポートレート · GPT][g]\
@@ -10912,14 +11022,14 @@ SNSカバー][g]\
 [<img src=assets/nb3/2175.jpg width=276>\
 ポートレート · 2.1][g]\
 [@claire44](usecases/nb3-2175.md)
-</td><td id=case-2179>
+</td></tr><tr><td id=case-2179>
 
 [<img src=assets/nb3/2179.jpg width=276>\
 編集マスク · 5×6][g]\
 [@AlloyPress](usecases/nb3-2179.md)
-</td></tr><tr><td id=case-2180>
+</td><td id=case-2180>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ace4b747d8.jpg width=276>\
+[<img src=assets/nb3/2180.jpg width=276>\
 白黒の肖像 · 1→5][g]\
 [@AnonymaticaSRL](usecases/nb3-2180.md)
 </td><td id=case-2187>
@@ -10927,12 +11037,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2187.jpg width=276>\
 画像比較 · 🎄][g]\
 [@punkhuri1](usecases/nb3-2187.md)
-</td><td id=case-2188>
+</td></tr><tr><td id=case-2188>
 
 [<img src=assets/nb3/2188.jpg width=276>\
 ファッション誌の写真 · 🏊][g]\
 [@punkhuri1](usecases/nb3-2188.md)
-</td></tr><tr><td id=case-2189>
+</td><td id=case-2189>
 
 [<img src=assets/nb3/2189.jpg width=276>\
 ファッション誌の写真 · 🪻][g]\
@@ -10942,12 +11052,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2190.jpg width=276>\
 ポートレート · 🎁][g]\
 [@punkhuri1](usecases/nb3-2190.md)
-</td><td id=case-2191>
+</td></tr><tr><td id=case-2191>
 
 [<img src=assets/nb3/2191.jpg width=276>\
 画像比較 · 🏇][g]\
 [@punkhuri1](usecases/nb3-2191.md)
-</td></tr><tr><td id=case-2192>
+</td><td id=case-2192>
 
 [<img src=assets/nb3/2192.jpg width=276>\
 砂浜のスナップ · 🌊][g]\
@@ -10957,14 +11067,14 @@ SNSカバー][g]\
 [<img src=assets/nb3/2193.jpg width=276>\
 砂浜のスナップ · 🕶][g]\
 [@punkhuri1](usecases/nb3-2193.md)
-</td><td id=case-2217>
+</td></tr><tr><td id=case-2217>
 
 [<img src=assets/nb3/2217.jpg width=276>\
 内装の変更 · 16][g]\
 [@Everypixelcom](usecases/nb3-2217.md)
-</td></tr><tr><td id=case-2219>
+</td><td id=case-2219>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4096b7cc44.jpg width=276>\
+[<img src=assets/nb3/2219.jpg width=276>\
 砂浜のスナップ · Muse][g]\
 [@heyitskevinai](usecases/nb3-2219.md)
 </td><td id=case-2222>
@@ -10972,12 +11082,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2222.jpg width=276>\
 ポートレート · 🎄][g]\
 [@punkhuri1](usecases/nb3-2222.md)
-</td><td id=case-2223>
+</td></tr><tr><td id=case-2223>
 
 [<img src=assets/nb3/2223.jpg width=276>\
 画像比較 · Nicki][g]\
 [@ccstars\_](usecases/nb3-2223.md)
-</td></tr><tr><td id=case-2225>
+</td><td id=case-2225>
 
 [<img src=assets/nb3/2225.jpg width=276>\
 漫画のコマ割り · 6][g]\
@@ -10987,12 +11097,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2226.jpg width=276>\
 夜のポートレート · 🎅][g]\
 [@punkhuri1](usecases/nb3-2226.md)
-</td><td id=case-2231>
+</td></tr><tr><td id=case-2231>
 
 [<img src=assets/nb3/2231.jpg width=276>\
 画像比較 · 24·16·8][g]\
 [@koltregaskes](usecases/nb3-2231.md)
-</td></tr><tr><td id=case-2242>
+</td><td id=case-2242>
 
 [<img src=assets/nb3/2242.jpg width=276>\
 レイヤー分解 · 6 vs 14][g]\
@@ -11002,27 +11112,27 @@ SNSカバー][g]\
 [<img src=assets/nb3/2246.jpg width=276>\
 イラスト · 🌕][g]\
 [@DeepBlueX0](usecases/nb3-2246.md)
-</td><td id=case-2247>
+</td></tr><tr><td id=case-2247>
 
 [<img src=assets/nb3/2247.jpg width=276>\
 歴史の4場面 · 2×2][g]\
 [@Gdgtify](usecases/nb3-2247.md)
-</td></tr><tr><td id=case-2255>
+</td><td id=case-2255>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif width=276>][g]\
 [レイヤー分解 · 🚲][g]\
 [@Poseidon_5555](usecases/nb3-2255.md)
 </td><td id=case-2257>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2df270dd92.jpg width=276>\
+[<img src=assets/nb3/2257.jpg width=276>\
 画像比較 · 🏖][g]\
 [@Officially_Dev\_](usecases/nb3-2257.md)
-</td><td id=case-2263>
+</td></tr><tr><td id=case-2263>
 
 [<img src=assets/nb3/2263.jpg width=276>\
 イラスト · Muse · Grok][g]\
 [@quadra_Sora](usecases/nb3-2263.md)
-</td></tr><tr><td id=case-2267>
+</td><td id=case-2267>
 
 [<img src=assets/nb3/2267.jpg width=276>\
 スタジオ撮影 · 4×][g]\
@@ -11032,12 +11142,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2101.jpg width=276>\
 ファッション誌の写真 · Gold][g]\
 [@punkhuri1](c/2101.md)
-</td><td id=case-2102>
+</td></tr><tr><td id=case-2102>
 
 [<img src=assets/nb3/2102.jpg width=276>\
 ファッション誌の写真 · Ivy][g]\
 [@punkhuri1](c/2102.md)
-</td></tr><tr><td id=case-2103>
+</td><td id=case-2103>
 
 [<img src=assets/nb3/2103.jpg width=276>\
 ファッション誌の写真 · Ivory][g]\
@@ -11047,12 +11157,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2104.jpg width=276>\
 ファッション誌の写真 · Sunset][g]\
 [@punkhuri1](c/2104.md)
-</td><td id=case-2105>
+</td></tr><tr><td id=case-2105>
 
 [<img src=assets/nb3/2105.jpg width=276>\
 ファッション誌の写真 · Amber][g]\
 [@punkhuri1](c/2105.md)
-</td></tr><tr><td id=case-2106>
+</td><td id=case-2106>
 
 [<img src=assets/nb3/2106.jpg width=276>\
 画像比較 · CCTV][g]\
@@ -11062,12 +11172,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2107.jpg width=276>\
 画像比較 · 📚][g]\
 [@rocksun](c/2107.md)
-</td><td id=case-2108>
+</td></tr><tr><td id=case-2108>
 
 [<img src=assets/nb3/2108.jpg width=276>\
 髪のボリューム · 4×][g]\
 [@NgelCreates](c/2108.md)
-</td></tr><tr><td id=case-2109>
+</td><td id=case-2109>
 
 [<img src=assets/nb3/2109.jpg width=276>\
 夜のポートレート · DJ][g]\
@@ -11077,12 +11187,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2110.jpg width=276>\
 画像比較 · 9:16][g]\
 [@DeepBlueX0](c/2110.md)
-</td><td id=case-1935>
+</td></tr><tr><td id=case-1935>
 
 [<img src=assets/nb3/1935.jpg width=276>\
 画像比較 · 3D][g]\
 [@Hikari-A](c/1935.md)
-</td></tr><tr><td id=case-1966>
+</td><td id=case-1966>
 
 [<img src=assets/nb3/1966.jpg width=276>\
 商品写真 · 5 × 2][g]\
@@ -11092,12 +11202,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1971.jpg width=276>\
 キャラ設定画 · 4][g]\
 [@DeepBlueX0](c/1971.md)
-</td><td id=case-1973>
+</td></tr><tr><td id=case-1973>
 
 [<img src=assets/nb3/1973.jpg width=276>\
 画像比較 · 4 + 3][g]\
 [@DeepBlueX0](c/1973.md)
-</td></tr><tr><td id=case-1976>
+</td><td id=case-1976>
 
 [<img src=assets/nb3/1976.jpg width=276>\
 ポートレート · Flare][g]\
@@ -11107,12 +11217,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1980.jpg width=276>\
 画像比較 · Muse 2.0][g]\
 [@Gdgtify](c/1980.md)
-</td><td id=case-1984>
+</td></tr><tr><td id=case-1984>
 
 [<img src=assets/nb3/1984.jpg width=276>\
 画像比較 · GPT Image 2.6][g]\
 [@cyril5am](c/1984.md)
-</td></tr><tr><td id=case-1985>
+</td><td id=case-1985>
 
 [<img src=assets/nb3/1985.jpg width=276>\
 画像比較 · Nano Banana 2][g]\
@@ -11122,12 +11232,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1992.jpg width=276>\
 アプリアイコン · WeChat][g]\
 [@panguan4](c/1992.md)
-</td><td id=case-1998>
+</td></tr><tr><td id=case-1998>
 
 [<img src=assets/nb3/1998.jpg width=276>\
 布の質感 · Qwen][g]\
 [@rocksun](c/1998.md)
-</td></tr><tr><td id=case-1999>
+</td><td id=case-1999>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fedae72cad.jpg width=276>\
 街角の写真 · Montmartre][g]\
@@ -11137,12 +11247,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2000.jpg width=276>\
 商品写真][g]\
 [@rocksun](c/2000.md)
-</td><td id=case-2001>
+</td></tr><tr><td id=case-2001>
 
 [<img src=assets/nb3/2001.jpg width=276>\
 布の質感 · Krea 2][g]\
 [@rocksun](c/2001.md)
-</td></tr><tr><td id=case-2002>
+</td><td id=case-2002>
 
 [<img src=assets/nb3/2002.jpg width=276>\
 画像比較 · FLUX.2][g]\
@@ -11152,12 +11262,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/2003.jpg width=276>\
 ポートレート · Qwen][g]\
 [@rocksun](c/2003.md)
-</td><td id=case-2004>
+</td></tr><tr><td id=case-2004>
 
 [<img src=assets/nb3/2004.jpg width=276>\
 画像比較 · GPT][g]\
 [@Fuckin_G_2GB](c/2004.md)
-</td></tr><tr><td id=case-1779>
+</td><td id=case-1779>
 
 [<img src=assets/nb3/1779.jpg width=276>\
 法線マップ][g]\
@@ -11167,12 +11277,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1789.jpg width=276>\
 ステンドグラス][g]\
 [@endangered_ai](c/1789.md)
-</td><td id=case-1790>
+</td></tr><tr><td id=case-1790>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5da5b42924.jpg width=276>\
 画像比較 · 3 → 23][g]\
 [@learnwire](c/1790.md)
-</td></tr><tr><td id=case-1791>
+</td><td id=case-1791>
 
 [<img src=assets/nb3/1791.jpg width=276>\
 画像比較 · 10][g]\
@@ -11182,12 +11292,12 @@ SNSカバー][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/828df62666.jpg width=276>\
 キャラ設定画 · ChatGPT][g]\
 [@jhilemo](c/1792.md)
-</td><td id=case-1793>
+</td></tr><tr><td id=case-1793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ddf9378c58.jpg width=276>\
 画像比較 · Grok Imagine][g]\
 [@rhedak1](c/1793.md)
-</td></tr><tr><td id=case-1794>
+</td><td id=case-1794>
 
 [<img src=assets/nb3/1794.jpg width=276>\
 画像比較 · Galata][g]\
@@ -11197,12 +11307,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1795.jpg width=276>\
 商品写真][g]\
 [@FluxoKit](c/1795.md)
-</td><td id=case-1838>
+</td></tr><tr><td id=case-1838>
 
 [<img src=assets/nb3/1838.jpg width=276>\
 画像比較 · 2.1 × 3][g]\
 [@nansolooo](c/1838.md)
-</td></tr><tr><td id=case-1839>
+</td><td id=case-1839>
 
 [<img src=assets/nb3/1839.jpg width=276>\
 画像比較 · GPT 2.6][g]\
@@ -11212,12 +11322,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1840.jpg width=276>\
 ポートレート · Grok × GPT][g]\
 [@SophieNavarrett](c/1840.md)
-</td><td id=case-1841>
+</td></tr><tr><td id=case-1841>
 
 [<img src=assets/nb3/1841.jpg width=276>\
 満杯のグラス][g]\
 [@swiat_ai](c/1841.md)
-</td></tr><tr><td id=case-1842>
+</td><td id=case-1842>
 
 [<img src=assets/nb3/1842.jpg width=276>\
 街角の写真 · 1990s][g]\
@@ -11227,12 +11337,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1843.jpg width=276>\
 4コマ構成 · GPT 2.6][g]\
 [@Gdgtify](c/1843.md)
-</td><td id=case-1866>
+</td></tr><tr><td id=case-1866>
 
 [<img src=assets/nb3/1866.jpg width=276>\
 画像比較 · UI][g]\
 [@cristinmilites](c/1866.md)
-</td></tr><tr><td id=case-1867>
+</td><td id=case-1867>
 
 [<img src=assets/nb3/1867.jpg width=276>\
 キャラ設定画 · Mayjen Fuad][g]\
@@ -11242,12 +11352,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1868.jpg width=276>\
 画像比較 · Seblak][g]\
 [@nxrskyz](c/1868.md)
-</td><td id=case-1881>
+</td></tr><tr><td id=case-1881>
 
 [<img src=assets/nb3/1881.jpg width=276>\
 画像比較 · Sunburst][g]\
 [@Alaryn_Heart](c/1881.md)
-</td></tr><tr><td id=case-1743>
+</td><td id=case-1743>
 
 [<img src=assets/nb3/1743.jpg width=276>\
 2モデルで描く昔の特許図面][g]\
@@ -11257,12 +11367,12 @@ SNSカバー][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b73caceb4f.jpg width=276>\
 3モデルで比べる法廷の場面][g]\
 [@Gen_Evg](c/1744.md)
-</td><td id=case-1698>
+</td></tr><tr><td id=case-1698>
 
 [<img src=assets/nb3/1698.jpg width=276>\
 4モデルで複数コマの参照画像を比較][g]\
 [@zi_xun38721](c/1698.md)
-</td></tr><tr><td id=case-1699>
+</td><td id=case-1699>
 
 [<img src=assets/nb3/1699.jpg width=276>\
 短編動画5コマでポーズ保持を比較][g]\
@@ -11272,12 +11382,12 @@ SNSカバー][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]\
 [ネオンの反射を3倍で][g]\
 [@biznissmon](usecases/nb3-1589.md)
-</td><td id=case-1593>
+</td></tr><tr><td id=case-1593>
 
 [<img src=assets/nb3/1593.jpg width=276>\
 フラッシュと空飛ぶ猫][g]\
 [@Hyunsuk](usecases/nb3-1593.md)
-</td></tr><tr><td id=case-1606>
+</td><td id=case-1606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]\
 [同じ初期画像でFlowとMuse][g]\
@@ -11287,12 +11397,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1609.jpg width=276>\
 アニメ絵柄3種][g]\
 [@iwashima202508](usecases/nb3-1609.md)
-</td><td id=case-1615>
+</td></tr><tr><td id=case-1615>
 
 [<img src=assets/nb3/1615.jpg width=276>\
 腰の傾きテスト][g]\
 [@mentuur_x](c/1615.md)
-</td></tr><tr><td id=case-1617>
+</td><td id=case-1617>
 
 [<img src=assets/nb3/1617.jpg width=276>\
 足指の描き分け][g]\
@@ -11302,12 +11412,12 @@ SNSカバー][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>\
 二世代のクレイトス][g]\
 [@KentVigilante](c/1622.md)
-</td><td id=case-1625>
+</td></tr><tr><td id=case-1625>
 
 [<img src=assets/nb3/1625.jpg width=276>\
 ジムの照明比較][g]\
 [@CandyTravelight](c/1625.md)
-</td></tr><tr><td id=case-1628>
+</td><td id=case-1628>
 
 [<img src=assets/nb3/1628.jpg width=276>\
 スカイラインのグリル改造][g]\
@@ -11317,12 +11427,12 @@ SNSカバー][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>\
 シバイヌ山伏とネコ巫女][g]\
 [@okagedog7](c/1629.md)
-</td><td id=case-1636>
+</td></tr><tr><td id=case-1636>
 
 [<img src=assets/nb3/1636.jpg width=276>\
 アイロンビーズの図案][g]\
 [@Waver22Happy](c/1636.md)
-</td></tr><tr><td id=case-1637>
+</td><td id=case-1637>
 
 [<img src=assets/nb3/1637.jpg width=276>\
 指輪の反射][g]\
@@ -11332,12 +11442,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1639.jpg width=276>\
 スーツの正面ポーズ][g]\
 [@asheem01](c/1639.md)
-</td><td id=case-1646>
+</td></tr><tr><td id=case-1646>
 
 [<img src=assets/nb3/1646.jpg width=276>\
 スマホポートレート4種][g]\
 [@Live_life_style](c/1646.md)
-</td></tr><tr><td id=case-1658>
+</td><td id=case-1658>
 
 [<img src=assets/nb3/1658.jpg width=276>\
 宮殿の踊り子][g]\
@@ -11347,12 +11457,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1659.jpg width=276>\
 雪のクリスマス通り][g]\
 [@punkhuri1](c/1659.md)
-</td><td id=case-1660>
+</td></tr><tr><td id=case-1660>
 
 [<img src=assets/nb3/1660.jpg width=276>\
 深い影の肖像][g]\
 [@punkhuri1](c/1660.md)
-</td></tr><tr><td id=case-1661>
+</td><td id=case-1661>
 
 [<img src=assets/nb3/1661.jpg width=276>\
 薄暮の屋上][g]\
@@ -11362,12 +11472,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1662.jpg width=276>\
 日差しと白い寝具][g]\
 [@punkhuri1](c/1662.md)
-</td><td id=case-1663>
+</td></tr><tr><td id=case-1663>
 
 [<img src=assets/nb3/1663.jpg width=276>\
 ろうそくとツリー][g]\
 [@punkhuri1](c/1663.md)
-</td></tr><tr><td id=case-1664>
+</td><td id=case-1664>
 
 [<img src=assets/nb3/1664.jpg width=276>\
 別荘の石壁][g]\
@@ -11377,12 +11487,12 @@ SNSカバー][g]\
 [<img src=assets/nb3/1430.jpg width=276>\
 Zouのリグ4案][g]\
 [@OwlEnglishLab](usecases/nb3-1430.md)
-</td><td id=case-1448>
+</td></tr><tr><td id=case-1448>
 
 [<img src=assets/nb3/1448.jpg width=276>\
 2.1と比べる39項目][g]\
 [@tong0619453646-dev](usecases/nb3-1448.md)
-</td></tr><tr><td id=case-1469>
+</td><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]\
 [回転で背面を確認][g]\
@@ -11392,12 +11502,12 @@ Zouのリグ4案][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>\
 日付と座標だけ][g]\
 [@AurelienSacaze](c/1479.md)
-</td><td id=case-1480>
+</td></tr><tr><td id=case-1480>
 
 [<img src=assets/nb3/1480.jpg width=276>\
 漫画表紙の投票][g]\
 [@brotherdannyboy](usecases/nb3-1480.md)
-</td></tr><tr><td id=case-1482>
+</td><td id=case-1482>
 
 [<img src=assets/nb3/1482.jpg width=276>\
 夕日の片側光][g]\
@@ -11407,12 +11517,12 @@ Zouのリグ4案][g]\
 [<img src=assets/nb3/1483.jpg width=276>\
 Museとの生成比較][g]\
 [@ImageGardener](usecases/nb3-1483.md)
-</td><td id=case-1487>
+</td></tr><tr><td id=case-1487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]\
 [Timelyで同じ指示を比較][g]\
 [@reallygood83](usecases/nb3-1487.md)
-</td></tr><tr><td id=case-1494>
+</td><td id=case-1494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]\
 [クラゲの描き分け][g]\
@@ -11422,12 +11532,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]\
 [ボトルの細字][g]\
 [@jbedu_cg](usecases/nb3-1500.md)
-</td><td id=case-1503>
+</td></tr><tr><td id=case-1503>
 
 [<img src=assets/nb3/1503.jpg width=276>\
 店内ポートレート][g]\
 [@Live_life_style](c/1503.md)
-</td></tr><tr><td id=case-1506>
+</td><td id=case-1506>
 
 [<img src=assets/nb3/1506.jpg width=276>\
 同じJSONで自撮り比較][g]\
@@ -11437,12 +11547,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1508.jpg width=276>\
 朝食屋台の猫][g]\
 [@zzyran123](usecases/nb3-1508.md)
-</td><td id=case-1513>
+</td></tr><tr><td id=case-1513>
 
 [<img src=assets/nb3/1513.jpg width=276>\
 曇りレンズの比較][g]\
 [@asheem01](c/1513.md)
-</td></tr><tr><td id=case-1518>
+</td><td id=case-1518>
 
 [<img src=assets/nb3/1518.jpg width=276>\
 古い部屋のバレエ][g]\
@@ -11452,12 +11562,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1529.jpg width=276>\
 街角の自撮り比較][g]\
 [@Live_life_style](c/1529.md)
-</td><td id=case-1530>
+</td></tr><tr><td id=case-1530>
 
 [<img src=assets/nb3/1530.jpg width=276>\
 鏡越しの写真比較][g]\
 [@Live_life_style](c/1530.md)
-</td></tr><tr><td id=case-1534>
+</td><td id=case-1534>
 
 [<img src=assets/nb3/1534.jpg width=276>\
 フィルム感の目隠し比較][g]\
@@ -11467,12 +11577,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>\
 田舎の下校風景][g]\
 [@qoo_kantoku](c/1539.md)
-</td><td id=case-1542>
+</td></tr><tr><td id=case-1542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>\
 回転指示の比較][g]\
 [@AetherWu](usecases/nb3-1542.md)
-</td></tr><tr><td id=case-1543>
+</td><td id=case-1543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>\
 ラーメン看板と価格][g]\
@@ -11482,12 +11592,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1545.jpg width=276>\
 ニュースをマスコットに][g]\
 [@Gdgtify](c/1545.md)
-</td><td id=case-1547>
+</td></tr><tr><td id=case-1547>
 
 [<img src=assets/nb3/1547.jpg width=276>\
 文字だけで鳳凰を再現][g]\
 [@chinagt1](c/1547.md)
-</td></tr><tr><td id=case-1391>
+</td><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>\
 ピックルボールのブランド比較][g]\
@@ -11497,12 +11607,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1392.jpg width=276>\
 4モデルの初回出力][g]\
 [@gazspam55](usecases/nb3-1392.md)
-</td><td id=case-1393>
+</td></tr><tr><td id=case-1393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>\
 ニュース風刺画の比較][g]\
 [@Gdgtify](c/1393.md)
-</td></tr><tr><td id=case-1394>
+</td><td id=case-1394>
 
 [<img src=assets/nb3/1394.jpg width=276>\
 5モデルのサテン衣装][g]\
@@ -11512,12 +11622,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1395.jpg width=276>\
 人物画の盲検評価][g]\
 [@ianodad_dev](usecases/nb3-1395.md)
-</td><td id=case-1396>
+</td></tr><tr><td id=case-1396>
 
 [<img src=assets/nb3/1396.jpg width=276>\
 建築編集9組の比較][g]\
 [@formas_ai](usecases/nb3-1396.md)
-</td></tr><tr><td id=case-1397>
+</td><td id=case-1397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>\
 群像場面の比較][g]\
@@ -11527,12 +11637,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]\
 [ご飯を食べる動きの比較][g]\
 [@HitPawJapan](usecases/nb3-1398.md)
-</td><td id=case-1399>
+</td></tr><tr><td id=case-1399>
 
 [<img src=assets/nb3/1399.jpg width=276>\
 数字と余計な文言][g]\
 [@pensercorp](usecases/nb3-1399.md)
-</td></tr><tr><td id=case-1400>
+</td><td id=case-1400>
 
 [<img src=assets/nb3/1400.jpg width=276>\
 密集構図のポスター比較][g]\
@@ -11542,12 +11652,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>\
 図解レイアウトの比較][g]\
 [@zero_sekoufuryo](usecases/nb3-1401.md)
-</td><td id=case-1402>
+</td></tr><tr><td id=case-1402>
 
 [<img src=assets/nb3/1402.jpg width=276>\
 初代と第3世代の比較][g]\
 [@corre1310](usecases/nb3-1402.md)
-</td></tr><tr><td id=case-1403>
+</td><td id=case-1403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>\
 ドット絵5モデル比較][g]\
@@ -11557,12 +11667,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>\
 台所の構図比較][g]\
 [@impossibuild\_](usecases/nb3-1404.md)
-</td><td id=case-1406>
+</td></tr><tr><td id=case-1406>
 
 [<img src=assets/nb3/1406.jpg width=276>\
 ポスターから人物設定へ][g]\
 [@nobtan_x25](usecases/nb3-1406.md)
-</td></tr><tr><td id=case-1275>
+</td><td id=case-1275>
 
 [<img src=assets/nb3/1275.jpg width=276>\
 昔のキャラを描き直す][g]\
@@ -11572,12 +11682,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1289.jpg width=276>\
 5色の見本図][g]\
 [@RockGrokAI](c/1289.md)
-</td><td id=case-1290>
+</td></tr><tr><td id=case-1290>
 
 [<img src=assets/nb3/1290.jpg width=276>\
 写真から誕生日ポスター][g]\
 [@mentuur_x](usecases/nb3-1290.md)
-</td></tr><tr><td id=case-1291>
+</td><td id=case-1291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]\
 [ポスター比率比較][g]\
@@ -11587,12 +11697,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1292.jpg width=276>\
 科学者の記念像][g]\
 [@Gdgtify](c/1292.md)
-</td><td id=case-1293>
+</td></tr><tr><td id=case-1293>
 
 [<img src=assets/nb3/1293.jpg width=276>\
 江戸の街の粒子感][g]\
 [@deweytn](c/1293.md)
-</td></tr><tr><td id=case-1294>
+</td><td id=case-1294>
 
 [<img src=assets/nb3/1294.jpg width=276>\
 3モデルの写実比較][g]\
@@ -11602,12 +11712,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]\
 [カップだけを変更][g]\
 [@aibiceps](usecases/nb3-1295.md)
-</td><td id=case-1296>
+</td></tr><tr><td id=case-1296>
 
 [<img src=assets/nb3/1296.jpg width=276>\
 猫とクリスマス自撮り][g]\
 [@AmsterFlow](c/1296.md)
-</td></tr><tr><td id=case-1297>
+</td><td id=case-1297>
 
 [<img src=assets/nb3/1297.jpg width=276>\
 黄色のチャイナドレス][g]\
@@ -11617,12 +11727,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]\
 [バナナ3種比較][g]\
 [@koh_terai](usecases/nb3-1298.md)
-</td><td id=case-1299>
+</td></tr><tr><td id=case-1299>
 
 [<img src=assets/nb3/1299.jpg width=276>\
 ドラマのカット比較][g]\
 [@\_GiftK](usecases/nb3-1299.md)
-</td></tr><tr><td id=case-1300>
+</td><td id=case-1300>
 
 [<img src=assets/nb3/1300.jpg width=276>\
 クッキーの油彩筆致][g]\
@@ -11632,12 +11742,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]\
 [迷路の壁抜け検証][g]\
 [@rutinelabo](c/1301.md)
-</td><td id=case-1302>
+</td></tr><tr><td id=case-1302>
 
 [<img src=assets/nb3/1302.jpg width=276>\
 同じ写真で比較][g]\
 [@abs_crea8or](usecases/nb3-1302.md)
-</td></tr><tr><td id=case-1303>
+</td><td id=case-1303>
 
 [<img src=assets/nb3/1303.jpg width=276>\
 マゼンタと肌の質感][g]\
@@ -11647,12 +11757,12 @@ Museとの生成比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>\
 レトロRPGとネオン酒場][g]\
 [@WuBistro2](usecases/nb3-1304.md)
-</td><td id=case-1305>
+</td></tr><tr><td id=case-1305>
 
 [<img src=assets/nb3/1305.jpg width=276>\
 酒場の乾杯][g]\
 [@wotanecopaw](c/1305.md)
-</td></tr><tr><td id=case-1306>
+</td><td id=case-1306>
 
 [<img src=assets/nb3/1306.jpg width=276>\
 人物照明の比較][g]\
@@ -11662,12 +11772,12 @@ Museとの生成比較][g]\
 [<img src=assets/nb3/1307.jpg width=276>\
 シリアル広告の比較][g]\
 [@SerhiyTo](c/1307.md)
-</td><td id=case-1162>
+</td></tr><tr><td id=case-1162>
 
 [<img src=assets/nb3/1162.jpg width=276>\
 雨夜の手書き値札][g]\
 [@huemix777](c/1162.md)
-</td></tr><tr><td id=case-1163>
+</td><td id=case-1163>
 
 [<img src=assets/nb3/1163.jpg width=276>\
 APIを9回比較][g]\
@@ -11677,12 +11787,12 @@ APIを9回比較][g]\
 [<img src=assets/nb3/1164.jpg width=276>\
 商品ラベルの比較][g]\
 [@mentuur_x](usecases/nb3-1164.md)
-</td><td id=case-1165>
+</td></tr><tr><td id=case-1165>
 
 [<img src=assets/nb3/1165.jpg width=276>\
 フィルムの霞み][g]\
 [@Juntaohello](c/1165.md)
-</td></tr><tr><td id=case-1166>
+</td><td id=case-1166>
 
 [<img src=assets/nb3/1166.jpg width=276>\
 レトロなクリスマスカード][g]\
@@ -11692,12 +11802,12 @@ APIを9回比較][g]\
 [<img src=assets/nb3/1167.jpg width=276>\
 5モデルのフラッシュ写真][g]\
 [@Satori_btc](c/1167.md)
-</td><td id=case-1168>
+</td></tr><tr><td id=case-1168>
 
 [<img src=assets/nb3/1168.jpg width=276>\
 6モデルの人物写真][g]\
 [@franknolanX](c/1168.md)
-</td></tr><tr><td id=case-1169>
+</td><td id=case-1169>
 
 [<img src=assets/nb3/1169.jpg width=276>\
 猫の手の比較][g]\
@@ -11707,12 +11817,12 @@ APIを9回比較][g]\
 [<img src=assets/nb3/1170.jpg width=276>\
 靴底の影][g]\
 [@grind_gurus](usecases/nb3-1170.md)
-</td><td id=case-1171>
+</td></tr><tr><td id=case-1171>
 
 [<img src=assets/nb3/1171.jpg width=276>\
 無補正の人物写真][g]\
 [@mentuur_x](usecases/nb3-1171.md)
-</td></tr><tr><td id=case-1172>
+</td><td id=case-1172>
 
 [<img src=assets/nb3/1172.jpg width=276>\
 3種類のクリスマスニット][g]\
@@ -11722,12 +11832,12 @@ APIを9回比較][g]\
 [<img src=assets/nb3/1173.jpg width=276>\
 Recraftとの比較][g]\
 [@recraftai](usecases/nb3-1173.md)
-</td><td id=case-1174>
+</td></tr><tr><td id=case-1174>
 
 [<img src=assets/nb3/1174.jpg width=276>\
 レイヤーファイルの検証][g]\
 [@Ivenshao123](usecases/nb3-1174.md)
-</td></tr><tr><td id=case-1179>
+</td><td id=case-1179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]\
 [漫画とステッカーの比較][g]\
@@ -11737,12 +11847,12 @@ Recraftとの比較][g]\
 [<img src=assets/nb3/1181.jpg width=276>\
 世代別の写実感][g]\
 [@Njasi3](usecases/nb3-1181.md)
-</td><td id=case-1061>
+</td></tr><tr><td id=case-1061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]\
 [Astraで再処理][g]\
 [@Vena_iart](usecases/nb3-1061.md)
-</td></tr><tr><td id=case-1064>
+</td><td id=case-1064>
 
 [<img src=assets/nb3/1064.jpg width=276>\
 5種の街角写真][g]\
@@ -11752,12 +11862,12 @@ Recraftとの比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>\
 肌色の幅][g]\
 [@mentuur_x](usecases/nb3-1066.md)
-</td><td id=case-1067>
+</td></tr><tr><td id=case-1067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>\
 3回編集後の顔][g]\
 [@mentuur_x](usecases/nb3-1067.md)
-</td></tr><tr><td id=case-1068>
+</td><td id=case-1068>
 
 [<img src=assets/nb3/1068.jpg width=276>\
 髪と布地][g]\
@@ -11767,12 +11877,12 @@ Recraftとの比較][g]\
 [<img src=assets/nb3/1069.jpg width=276>\
 肌の接写][g]\
 [@mentuur_x](usecases/nb3-1069.md)
-</td><td id=case-1070>
+</td></tr><tr><td id=case-1070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>\
 二色照明の誤差][g]\
 [@mentuur_x](usecases/nb3-1070.md)
-</td></tr><tr><td id=case-1071>
+</td><td id=case-1071>
 
 [<img src=assets/nb3/1071.jpg width=276>\
 フラッシュと飛ぶ猫][g]\
@@ -11782,12 +11892,12 @@ Recraftとの比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>\
 計器の復元][g]\
 [@hamachamps](usecases/nb3-1072.md)
-</td><td id=case-1073>
+</td></tr><tr><td id=case-1073>
 
 [<img src=assets/nb3/1073.jpg width=276>\
 コンビニのフラッシュ][g]\
 [@aCRRAV](usecases/nb3-1073.md)
-</td></tr><tr><td id=case-1074>
+</td><td id=case-1074>
 
 [<img src=assets/nb3/1074.jpg width=276>\
 百年前の写真][g]\
@@ -11797,12 +11907,12 @@ Recraftとの比較][g]\
 [<img src=assets/nb3/1075.jpg width=276>\
 ビリヤニの写真補正][g]\
 [@eiji_who](usecases/nb3-1075.md)
-</td><td id=case-1076>
+</td></tr><tr><td id=case-1076>
 
 [<img src=assets/nb3/1076.jpg width=276>\
 着用比較][g]\
 [@chinagt1](c/1076.md)
-</td></tr><tr><td id=case-1077>
+</td><td id=case-1077>
 
 [<img src=assets/nb3/1077.jpg width=276>\
 Ideogram比較][g]\
@@ -11812,12 +11922,12 @@ Ideogram比較][g]\
 [<img src=assets/nb3/1082.jpg width=276>\
 玩具の質感][g]\
 [@doodlestein](c/1082.md)
-</td><td id=case-1086>
+</td></tr><tr><td id=case-1086>
 
 [<img src=assets/nb3/1086.jpg width=276>\
 幻想衣装の比較][g]\
 [@punkhuri1](c/1086.md)
-</td></tr><tr><td id=case-1087>
+</td><td id=case-1087>
 
 [<img src=assets/nb3/1087.jpg width=276>\
 芸術写真の比較][g]\
@@ -11827,12 +11937,12 @@ Ideogram比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>\
 ポスター比較][g]\
 [@KinoviAI](usecases/nb3-1094.md)
-</td><td id=case-956>
+</td></tr><tr><td id=case-956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>\
 壁を歩く構図][g]\
 [@nobtan_x25](usecases/nb3-956.md)
-</td></tr><tr><td id=case-957>
+</td><td id=case-957>
 
 [<img src=assets/nb3/957.jpg width=276>\
 街角写真の比較][g]\
@@ -11842,12 +11952,12 @@ Ideogram比較][g]\
 [<img src=assets/nb3/958.jpg width=276>\
 PixAIの光の比較][g]\
 [@Chillcy363725](usecases/nb3-958.md)
-</td><td id=case-959>
+</td></tr><tr><td id=case-959>
 
 [<img src=assets/nb3/959.jpg width=276>\
 人物の質感検証][g]\
 [@yang3izc](usecases/nb3-959.md)
-</td></tr><tr><td id=case-960>
+</td><td id=case-960>
 
 [<img src=assets/nb3/960.jpg width=276>\
 冬の夜への変更][g]\
@@ -11857,12 +11967,12 @@ PixAIの光の比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>\
 GPT Imageと比較][g]\
 [@pyzoman1](usecases/nb3-961.md)
-</td><td id=case-962>
+</td></tr><tr><td id=case-962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>\
 レンズ描写の比較][g]\
 [@deweytn](usecases/nb3-962.md)
-</td></tr><tr><td id=case-963>
+</td><td id=case-963>
 
 [<img src=assets/nb3/963.jpg width=276>\
 Museとの2組比較][g]\
@@ -11872,12 +11982,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/964.jpg width=276>\
 カード構図の比較][g]\
 [@PochikoAIWorks](usecases/nb3-964.md)
-</td><td id=case-965>
+</td></tr><tr><td id=case-965>
 
 [<img src=assets/nb3/965.jpg width=276>\
 劇場階段の人物比較][g]\
 [@nansolooo](usecases/nb3-965.md)
-</td></tr><tr><td id=case-825>
+</td><td id=case-825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>\
 座標と歴史の連想][g]\
@@ -11887,12 +11997,12 @@ Museとの2組比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]\
 [赤い橋の塗り替え失敗][g]\
 [@RayFernando1337](usecases/nb3-814.md)
-</td><td id=case-812>
+</td></tr><tr><td id=case-812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]\
 [同じ指示で比較][g]\
 [@linusscales](usecases/nb3-812.md)
-</td></tr><tr><td id=case-810>
+</td><td id=case-810>
 
 [<img src=assets/nb3/810.jpg width=276>\
 フロー図の4配置][g]\
@@ -11902,12 +12012,12 @@ Museとの2組比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]\
 [作画の第11版][g]\
 [@cryptoninjanime](usecases/nb3-805.md)
-</td><td id=case-800>
+</td></tr><tr><td id=case-800>
 
 [<img src=assets/nb3/800.jpg width=276>\
 スーパーカー再描画][g]\
 [@wartech_ari](c/800.md)
-</td></tr><tr><td id=case-797>
+</td><td id=case-797>
 
 [<img src=assets/nb3/797.jpg width=276>\
 眉の特徴を維持][g]\
@@ -11917,12 +12027,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/792.jpg width=276>\
 スパンコール衣装比較][g]\
 [@asheem01](c/792.md)
-</td><td id=case-788>
+</td></tr><tr><td id=case-788>
 
 [<img src=assets/nb3/788.jpg width=276>\
 漢字26字の確認][g]\
 [@hanxuefei4848](usecases/nb3-788.md)
-</td></tr><tr><td id=case-781>
+</td><td id=case-781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]\
 [人物画像を10回比較][g]\
@@ -11932,12 +12042,12 @@ Museとの2組比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>\
 3モデルの写真比較][g]\
 [@MrDasCreates](c/753.md)
-</td><td id=case-737>
+</td></tr><tr><td id=case-737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]\
 [画像7項目の比較][g]\
 [@aibiceps](usecases/nb3-737.md)
-</td></tr><tr><td id=case-735>
+</td><td id=case-735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]\
 [音符入力の比較][g]\
@@ -11947,12 +12057,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/734.jpg width=276>\
 編集外の保持][g]\
 [@MayorKingAI](usecases/nb3-734.md)
-</td><td id=case-729>
+</td></tr><tr><td id=case-729>
 
 [<img src=assets/nb3/729.jpg width=276>\
 旅行ポスター比較][g]\
 [@Goodmanprotocol](c/729.md)
-</td></tr><tr><td id=case-721>
+</td><td id=case-721>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]\
 [歌詞動画の比較][g]\
@@ -11962,12 +12072,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/682.jpg width=276>\
 照明が大きく変わっても顔の細部が揃うか試す][g]\
 [@Dlife2026](usecases/682.md)
-</td><td id=case-679>
+</td></tr><tr><td id=case-679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]\
 [同じ5つのプロンプトで2つのモデルを比較する][g]\
 [@chatx_ai](usecases/679.md)
-</td></tr><tr><td id=case-678>
+</td><td id=case-678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]\
 [スタジオのシーンを使った8回の連続編集を比較する][g]\
@@ -11977,12 +12087,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/654.jpg width=276>\
 絵コンテのカット間でキャラクターの一貫性を比較する][g]\
 [@keitaro_aigc](usecases/654.md)
-</td><td id=case-652>
+</td></tr><tr><td id=case-652>
 
 [<img src=assets/nb3/652.jpg width=276>\
 同じキャラクターのファン制作トレカを比較する][g]\
 [@PochikoAIWorks](usecases/652.md)
-</td></tr><tr><td id=case-633>
+</td><td id=case-633>
 
 [<img src=assets/nb3/633.jpg width=276>\
 画像生成が苦手とする24個の課題を検証する][g]\
@@ -11992,12 +12102,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/613.jpg width=276>\
 反射除去が繊細なレースに与える影響を検証する][g]\
 [@tankaru](usecases/613.md)
-</td><td id=case-612>
+</td></tr><tr><td id=case-612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]\
 [3つのNano Bananaモデルをブラインドテストする][g]\
 [@JonMacBiz](usecases/612.md)
-</td></tr><tr><td id=case-611>
+</td><td id=case-611>
 
 [<img src=assets/nb3/611.jpg width=276>\
 同じプロンプトで4つの画像モデルを比較する][g]\
@@ -12007,12 +12117,12 @@ Museとの2組比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]\
 [写実性と編集性能で4つのモデルを比較する][g]\
 [@genel_ai](usecases/610.md)
-</td><td id=case-609>
+</td></tr><tr><td id=case-609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]\
 [ラーメンのアニメーションで2つのモデルを比較する][g]\
 [@HitPawJapan](usecases/609.md)
-</td></tr><tr><td id=case-608>
+</td><td id=case-608>
 
 [<img src=assets/nb3/608.jpg width=276>\
 部分的な色変更とレイヤー分離を比較する][g]\
@@ -12022,12 +12132,12 @@ Museとの2組比較][g]\
 [<img src=assets/nb3/607.jpg width=276>\
 文字を保持したまま部分編集できるか検証する][g]\
 [@tetumemo](usecases/607.md)
-</td><td id=case-606>
+</td></tr><tr><td id=case-606>
 
 [<img src=assets/nb3/606.jpg width=276>\
 Nano Banana 3とProを2Kで比較する][g]\
 [@kreavo_ai](usecases/606.md)
-</td></tr><tr><td id=case-605>
+</td><td id=case-605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]\
 [実案件の制作ブリーフで画像モデルをテストする][g]\
@@ -12037,12 +12147,12 @@ Nano Banana 3とProを2Kで比較する][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]\
 [平面的なポスターでレイヤー抽出を比較する][g]\
 [@atlas_cloud_ai](usecases/604.md)
-</td><td id=case-577>
+</td></tr><tr><td id=case-577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]\
 [3つの画像モデルの2K生成時間を測る][g]\
 [@PixelDojoAI](usecases/577.md)
-</td></tr><tr><td id=case-576>
+</td><td id=case-576>
 
 [<img src=assets/nb3/576.jpg width=276>\
 クラウドとローカルのレイヤー抽出を比較する][g]\
@@ -12052,12 +12162,12 @@ Nano Banana 3とProを2Kで比較する][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>\
 ランディングページのヒーロー制作で3つのモデルを比較する][g]\
 [@MengTo](usecases/575.md)
-</td><td id=case-574>
+</td></tr><tr><td id=case-574>
 
 [<img src=assets/nb3/574.jpg width=276>\
 中国語のデザイン課題で3つのモデルを比較する][g]\
 [@lionman888888](usecases/574.md)
-</td></tr><tr><td id=case-573>
+</td><td id=case-573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]\
 [15個の画像プロンプトで3つのモデルを比較する][g]\
@@ -12067,12 +12177,12 @@ Nano Banana 3とProを2Kで比較する][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]\
 [難易度の高い切り抜き12例でSAM 3と比較する][g]\
 [@LearnOpenCV](usecases/572.md)
-</td><td id=case-478>
+</td></tr><tr><td id=case-478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]\
 [ルービックキューブと鏡像の配置を見比べる][g]\
 [@TimJayas](usecases/478.md)
-</td></tr><tr><td id=case-489>
+</td><td id=case-489>
 
 [<img src=assets/nb3/489.jpg width=276>\
 人物のアップで不自然なノイズや肌の質感を確かめる][g]\
@@ -12082,12 +12192,12 @@ Nano Banana 3とProを2Kで比較する][g]\
 [<img src=assets/nb3/490.jpg width=276>\
 ジャガイモを題材にした同じ6問で2モデルを試す][g]\
 [@argofowl](c/490.md)
-</td><td id=case-482>
+</td></tr><tr><td id=case-482>
 
 [<img src=assets/nb3/482.jpg width=276>\
 同じプロンプトでレストランの人物写真を2モデルで作る][g]\
 [@maxxmalist](usecases/482.md)
-</td></tr><tr><td id=case-483>
+</td><td id=case-483>
 
 [<img src=assets/nb3/483.jpg width=276>\
 人物写真と料理の細部を2モデルで見比べる][g]\
@@ -12097,12 +12207,12 @@ Nano Banana 3とProを2Kで比較する][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]\
 [「cat running」の2語で走る猫を描き比べる][g]\
 [@R2Cdev\_](c/458.md)
-</td><td id=case-456>
+</td></tr><tr><td id=case-456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>\
 イタリア旅行の短い指示を2モデルで比較][g]\
 [@gabugabu127](c/456.md)
-</td></tr><tr><td id=case-452>
+</td><td id=case-452>
 
 [<img src=assets/nb3/452.jpg width=276>\
 EC商品画像の文字消しと差し替えを比較][g]\
@@ -12112,12 +12222,12 @@ EC商品画像の文字消しと差し替えを比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>\
 折りたたみスマホを使う市場の店員を写実的に描く][g]\
 [@Kom_ccc](c/447.md)
-</td><td id=case-445>
+</td></tr><tr><td id=case-445>
 
 [<img src=assets/nb3/445.jpg width=276>\
 路上市場の画像を2つのモデルで比較][g]\
 [@Wangsj111924](usecases/445.md)
-</td></tr><tr><td id=case-443>
+</td><td id=case-443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>\
 Nano Banana ProとNano Banana 3を比較][g]\
@@ -12127,12 +12237,12 @@ Nano Banana ProとNano Banana 3を比較][g]\
 [<img src=assets/nb3/440.jpg width=276>\
 Grok ImagineとNano Banana 3の初回出力を比較][g]\
 [@brianisupercool](usecases/440.md)
-</td><td id=case-439>
+</td></tr><tr><td id=case-439>
 
 [<img src=assets/nb3/439.jpg width=276>\
 4モデルでアオリ構図の再現を比較][g]\
 [@PICARIN3739](usecases/439.md)
-</td></tr><tr><td id=case-434>
+</td><td id=case-434>
 
 [<img src=assets/nb3/434.jpg width=276>\
 同じプロンプトで3つのモデルを比較][g]\
@@ -12142,12 +12252,12 @@ Grok ImagineとNano Banana 3の初回出力を比較][g]\
 [<img src=assets/nb3/432.jpg width=276>\
 Nano Banana 3とGPTの生成結果を並べて比較][g]\
 [@aronhouyu](usecases/432.md)
-</td><td id=case-431>
+</td></tr><tr><td id=case-431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>\
 記事カバー画像の参照一貫性を比較][g]\
 [@sep_is_heim](usecases/431.md)
-</td></tr><tr><td id=case-426>
+</td><td id=case-426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]\
 [2つの画像モデルの指示への忠実さと作風を比較][g]\
@@ -12157,12 +12267,12 @@ Nano Banana 3とGPTの生成結果を並べて比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]\
 [画像7題でNano BananaとGPTを比較][g]\
 [@masahirochaen](usecases/425.md)
-</td><td id=case-415>
+</td></tr><tr><td id=case-415>
 
 [<img src=assets/nb3/415.jpg width=276>\
 3モデルの屋外ファッション写真を比較][g]\
 [@wheelchair_jap](usecases/415.md)
-</td></tr><tr><td id=case-413>
+</td><td id=case-413>
 
 [<img src=assets/nb3/413.jpg width=276>\
 Midjourney 9とNano Banana 3の映画風画像を比較][g]\
@@ -12172,12 +12282,12 @@ Midjourney 9とNano Banana 3の映画風画像を比較][g]\
 [<img src=assets/nb3/409.jpg width=276>\
 ハムサンドとコーヒーの生成画像を比較][g]\
 [@n7wb1l](usecases/409.md)
-</td><td id=case-407>
+</td></tr><tr><td id=case-407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>\
 Flowの利用可否と出力制約を記録][g]\
 [@yabaishimarisu](usecases/407.md)
-</td></tr><tr><td id=case-404>
+</td><td id=case-404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>\
 20人の配置と背景透過の限界を検証][g]\
@@ -12187,12 +12297,12 @@ Flowの利用可否と出力制約を記録][g]\
 [<img src=assets/nb3/392.jpg width=276>\
 ゲーム素材と部分編集の9種類のテスト][g]\
 [@qianshuixia2026](usecases/392.md)
-</td><td id=case-389>
+</td></tr><tr><td id=case-389>
 
 [<img src=assets/nb3/389.jpg width=276>\
 Nano Banana 3とGPTのスナップポートレートを比較][g]\
 [@AdventureGenAI](c/389.md)
-</td></tr><tr><td id=case-379>
+</td><td id=case-379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>\
 同じプロンプトでカスタムスタイルの有無を比較][g]\
@@ -12202,12 +12312,12 @@ Nano Banana 3とGPTのスナップポートレートを比較][g]\
 [<img src=assets/nb3/377.jpg width=276>\
 同じプロンプトでタトゥー向けのモデルを選ぶ][g]\
 [@cesswhite\_](usecases/377.md)
-</td><td id=case-373>
+</td></tr><tr><td id=case-373>
 
 [<img src=assets/nb3/373.jpg width=276>\
 4種類の2K・3D戦車アイコンを比較][g]\
 [@ahmetmertugrul](usecases/373.md)
-</td></tr><tr><td id=case-372>
+</td><td id=case-372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>\
 鉄道物語のサムネイルを4モデルで比較][g]\
@@ -12217,12 +12327,12 @@ Nano Banana 3とGPTのスナップポートレートを比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>\
 がしゃどくろの少女を4モデルで比較][g]\
 [@hone_sns](c/368.md)
-</td><td id=case-357>
+</td></tr><tr><td id=case-357>
 
 [<img src=assets/nb3/357.jpg width=276>\
 日本語チラシの文字・割引率編集を比較][g]\
 [@\_Ta_tsu\_](usecases/357.md)
-</td></tr><tr><td id=case-355>
+</td><td id=case-355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>\
 Midjourney V9とNano Banana 3を比較][g]\
@@ -12232,12 +12342,12 @@ Midjourney V9とNano Banana 3を比較][g]\
 [<img src=assets/nb3/346.jpg width=276>\
 部分編集を5回繰り返して色を比較][g]\
 [@yukky_lucky_3](usecases/346.md)
-</td><td id=case-343>
+</td></tr><tr><td id=case-343>
 
 [<img src=assets/nb3/343.jpg width=276>\
 訴訟の説明図をNano Banana 2と3で比較][g]\
 [@pdavisjones](usecases/343.md)
-</td></tr><tr><td id=case-342>
+</td><td id=case-342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]\
 [Artificial AnalysisでNano Banana 3の順位を確認][g]\
@@ -12247,12 +12357,12 @@ Midjourney V9とNano Banana 3を比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>\
 髪の透過処理とグリーンバックを比較][g]\
 [@hii_studio_jp](usecases/336.md)
-</td><td id=case-320>
+</td></tr><tr><td id=case-320>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]\
 [連続26回の編集指示でモデルを比較][g]\
 [@altryne](usecases/320.md)
-</td></tr><tr><td id=case-317>
+</td><td id=case-317>
 
 [<img src=assets/nb3/317.jpg width=276>\
 同じ指示で2モデルの初回人物写真を比較][g]\
@@ -12262,12 +12372,12 @@ Midjourney V9とNano Banana 3を比較][g]\
 [<img src=assets/nb3/314.jpg width=276>\
 GPT Image・Nano Banana・Qwenを比較][g]\
 [@Earth_1729](usecases/314.md)
-</td><td id=case-305>
+</td></tr><tr><td id=case-305>
 
 [<img src=assets/nb3/305.jpg width=276>\
 Nano Banana 3とGPTを同じプロンプトで比較][g]\
 [@hijustsilvia](usecases/305.md)
-</td></tr><tr><td id=case-303>
+</td><td id=case-303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>\
 重なったキャラクターのレイヤー分離比較][g]\
@@ -12277,12 +12387,12 @@ Nano Banana 3とGPTを同じプロンプトで比較][g]\
 [<img src=assets/nb3/291.jpg width=276>\
 同じ指示でリオの名所をChatGPTとNano Banana 3で比較][g]\
 [@kairogen_ai](usecases/291.md)
-</td><td id=case-289>
+</td></tr><tr><td id=case-289>
 
 [<img src=assets/nb3/289.jpg width=276>\
 GPT 2.5とNano Banana 3の画像比率を比較][g]\
 [@guidolac](usecases/289.md)
-</td></tr><tr><td id=case-286>
+</td><td id=case-286>
 
 [<img src=assets/nb3/286.jpg width=276>\
 ネオンに照らされたレトロアニメ風の装甲人物画を比較][g]\
@@ -12292,12 +12402,12 @@ GPT 2.5とNano Banana 3の画像比率を比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]\
 [香水のシーンで物体の差し替えとレイヤー分解を比較][g]\
 [@Whiskyxmph](usecases/285.md)
-</td><td id=case-276>
+</td></tr><tr><td id=case-276>
 
 [<img src=assets/nb3/276.jpg width=276>\
 WanとNano Banana 3を同じ指示で比較][g]\
 [@BigAbdulWeb3](usecases/276.md)
-</td></tr><tr><td id=case-260>
+</td><td id=case-260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>\
 過去のMidjourney画像を写実的な写真に変換][g]\
@@ -12307,12 +12417,12 @@ WanとNano Banana 3を同じ指示で比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>\
 SunburstとNano Banana 3を同一指示で比較][g]\
 [@cryptowithORO](usecases/258.md)
-</td><td id=case-256>
+</td></tr><tr><td id=case-256>
 
 [<img src=assets/nb3/256.jpg width=276>\
 比較スライダーで42件のテストを確認][g]\
 [@\_halshin](usecases/256.md)
-</td></tr><tr><td id=case-254>
+</td><td id=case-254>
 
 [<img src=assets/nb3/254.jpg width=276>\
 2種類の撮影テーマで画像モデル4種を比較][g]\
@@ -12322,12 +12432,12 @@ SunburstとNano Banana 3を同一指示で比較][g]\
 [<img src=assets/nb3/253.jpg width=276>\
 GeminiとChatGPTを同じ指示で比較][g]\
 [@redataoualdzn](usecases/253.md)
-</td><td id=case-249>
+</td></tr><tr><td id=case-249>
 
 [<img src=assets/nb3/249.jpg width=276>\
 手のポーズ・腕時計・鏡の反射を2モデルで検証][g]\
 [@Solivagant7777](c/249.md)
-</td></tr><tr><td id=case-246>
+</td><td id=case-246>
 
 [<img src=assets/nb3/246.jpg width=276>\
 隠し単語入りステレオグラムの検証][g]\
@@ -12337,12 +12447,12 @@ GeminiとChatGPTを同じ指示で比較][g]\
 [<img src=assets/nb3/241.jpg width=276>\
 使い慣れたプロンプトをNano Banana 3で再実行][g]\
 [@alicehan_ai](usecases/241.md)
-</td><td id=case-239>
+</td></tr><tr><td id=case-239>
 
 [<img src=assets/nb3/239.jpg width=276>\
 マクドナルド題材の画像を2モデルで比較][g]\
 [@ciaoalfi](c/239.md)
-</td></tr><tr><td id=case-238>
+</td><td id=case-238>
 
 [<img src=assets/nb3/238.jpg width=276>\
 Kreaの3つの画像生成ルートを比較][g]\
@@ -12352,12 +12462,12 @@ Kreaの3つの画像生成ルートを比較][g]\
 [<img src=assets/nb3/236.jpg width=276>\
 Nano Banana 3・2・Proを比較][g]\
 [@heybrettbell](usecases/236.md)
-</td><td id=case-233>
+</td></tr><tr><td id=case-233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]\
 [実用的な画像ワークフロー5種類を比較][g]\
 [@figmaweave](usecases/233.md)
-</td></tr><tr><td id=case-231>
+</td><td id=case-231>
 
 [<img src=assets/nb3/231.jpg width=276>\
 同じプロンプトで画像モデル7種を比較][g]\
@@ -12367,12 +12477,12 @@ Nano Banana 3・2・Proを比較][g]\
 [<img src=assets/nb3/225.jpg width=276>\
 FlowでNano Bananaの3モデルを比較][g]\
 [@sion41754400](usecases/225.md)
-</td><td id=case-219>
+</td></tr><tr><td id=case-219>
 
 [<img src=assets/nb3/219.jpg width=276>\
 冬のカフェの人物写真で照明を比較][g]\
 [@liyue_ai](c/219.md)
-</td></tr><tr><td id=case-213>
+</td><td id=case-213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]\
 [部分編集で背景がどの程度残るかを比較][g]\
@@ -12382,12 +12492,12 @@ FlowでNano Bananaの3モデルを比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>\
 LINEスタンプの制作を3モデルで比較][g]\
 [@CartonnageArt_Y](c/212.md)
-</td><td id=case-210>
+</td></tr><tr><td id=case-210>
 
 [<img src=assets/nb3/210.jpg width=276>\
 Nano Banana 3とGPTの商品ビジュアルを比較][g]\
 [@rrmdp](usecases/210.md)
-</td></tr><tr><td id=case-12>
+</td><td id=case-12>
 
 [<img src=assets/nb3/12.jpg width=276>\
 同じ人物プロンプトで6モデルを比較][g]\
@@ -12397,12 +12507,12 @@ Nano Banana 3とGPTの商品ビジュアルを比較][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>\
 2000年前後の下校風景を生成][g]\
 [@wanxubo](c/13.md)
-</td><td id=case-14>
+</td></tr><tr><td id=case-14>
 
 [<img src=assets/nb3/14.jpg width=276>\
 9つの場面で2モデルを比較][g]\
 [@ZondarkAI](c/14.md)
-</td></tr><tr><td id=case-15>
+</td><td id=case-15>
 
 [<img src=assets/nb3/15.jpg width=276>\
 投稿記載の1枚あたり費用で夕暮れの人物写真を比較][g]\
@@ -12412,12 +12522,12 @@ Nano Banana 3とGPTの商品ビジュアルを比較][g]\
 [<img src=assets/nb3/16.jpg width=276>\
 ゲーム部屋の人物写真を2バージョンで比較][g]\
 [@Just_sharon7](c/16.md)
-</td><td id=case-17>
+</td></tr><tr><td id=case-17>
 
 [<img src=assets/nb3/17.jpg width=276>\
 UGC風の人物写真のリアルさを4モデルで比較][g]\
 [@DavidRunsAds](c/17.md)
-</td></tr><tr><td id=case-18>
+</td><td id=case-18>
 
 [<img src=assets/nb3/18.jpg width=276>\
 Minecraft風の生成画像を拡大検証][g]\
@@ -12427,12 +12537,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/19.jpg width=276>\
 トルココーヒー7杯の数と位置を確認][g]\
 [@ozansihay](c/19.md)
-</td><td id=case-20>
+</td></tr><tr><td id=case-20>
 
 [<img src=assets/nb3/20.jpg width=276>\
 同じ人物参照画像で4モデルを比較][g]\
 [@ozansihay](c/20.md)
-</td></tr><tr><td id=case-21>
+</td><td id=case-21>
 
 [<img src=assets/nb3/21.jpg width=276>\
 コップ2つを持って3つ目に注ぐ手を確認][g]\
@@ -12442,12 +12552,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/22.jpg width=276>\
 時計職人の場面を21項目で比較][g]\
 [@Inmerson](c/22.md)
-</td><td id=case-26>
+</td></tr><tr><td id=case-26>
 
 [<img src=assets/nb3/26.jpg width=276>\
 公園のベンチで撮った日常写真を比較][g]\
 [@sulfursz](c/26.md)
-</td></tr><tr><td id=case-27>
+</td><td id=case-27>
 
 [<img src=assets/nb3/27.jpg width=276>\
 スケルトン腕時計のマクロ写真を比較][g]\
@@ -12457,12 +12567,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/28.jpg width=276>\
 夜の後部座席で撮ったセルフィーを比較][g]\
 [@Octoberry](c/28.md)
-</td><td id=case-29>
+</td></tr><tr><td id=case-29>
 
 [<img src=assets/nb3/29.jpg width=276>\
 夜のレストランで撮った人物写真を比較][g]\
 [@katedeyneka](c/29.md)
-</td></tr><tr><td id=case-32>
+</td><td id=case-32>
 
 [<img src=assets/nb3/32.jpg width=276>\
 屋内セルフィーの生成結果を比較][g]\
@@ -12472,12 +12582,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/33.jpg width=276>\
 懐中時計に収めたミニチュア都市を比較][g]\
 [@RezAIT00](c/33.md)
-</td><td id=case-34>
+</td></tr><tr><td id=case-34>
 
 [<img src=assets/nb3/34.jpg width=276>\
 同じキャラクターで1970年代風の人物写真を作る][g]\
 [@SahilPanhotra](c/34.md)
-</td></tr><tr><td id=case-137>
+</td><td id=case-137>
 
 [<img src=assets/nb3/137.jpg width=276>\
 ルービックキューブの鏡像を検証][g]\
@@ -12487,12 +12597,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/138.jpg width=276>\
 同じ迷路を2つの画像モデルで解く][g]\
 [@ishuagra02](usecases/138.md)
-</td><td id=case-139>
+</td></tr><tr><td id=case-139>
 
 [<img src=assets/nb3/139.jpg width=276>\
 2つの画像モデルで人物写真の細部を比較][g]\
 [@masahirochaen](usecases/139.md)
-</td></tr><tr><td id=case-141>
+</td><td id=case-141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]\
 [連続編集をGPT Image Sunburstと比較][g]\
@@ -12502,12 +12612,12 @@ Minecraft風の生成画像を拡大検証][g]\
 [<img src=assets/nb3/143.jpg width=276>\
 SDXL参照画像で画風の維持を検証][g]\
 [@funifuni365](usecases/143.md)
-</td><td id=case-144>
+</td></tr><tr><td id=case-144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>\
 同じ設定画と指示を2モデルに渡す][g]\
 [@dokken92047824](usecases/144.md)
-</td></tr><tr><td id=case-145>
+</td><td id=case-145>
 
 [<img src=assets/nb3/145.jpg width=276>\
 Nano Bananaの2バージョンとGrokを比較][g]\
@@ -12517,12 +12627,12 @@ Nano Bananaの2バージョンとGrokを比較][g]\
 [<img src=assets/nb3/146.jpg width=276>\
 Nano Banana 2 Lite・2.1・3で同じイラストを比較][g]\
 [@tsukiakari_girl](usecases/146.md)
-</td><td id=case-147>
+</td></tr><tr><td id=case-147>
 
 [<img src=assets/nb3/147.jpg width=276>\
 Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [@barz076](usecases/147.md)
-</td></tr><tr><td id=case-148>
+</td><td id=case-148>
 
 [<img src=assets/nb3/148.jpg width=276>\
 初代と第3世代で同じプロンプトを使う][g]\
@@ -12532,12 +12642,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/150.jpg width=276>\
 5つの難しいプロンプトで画像モデルを比較][g]\
 [@leploutos](usecases/150.md)
-</td><td id=case-151>
+</td></tr><tr><td id=case-151>
 
 [<img src=assets/nb3/151.jpg width=276>\
 4K・高推論設定で2つの画像モデルを比較][g]\
 [@notjazii](usecases/151.md)
-</td></tr><tr><td id=case-152>
+</td><td id=case-152>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]\
 [100プロンプトでの画像モデル比較を見る][g]\
@@ -12547,12 +12657,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/154.jpg width=276>\
 2つの画像モデルで同じプロンプトを試す][g]\
 [@jasonugc](usecases/154.md)
-</td><td id=case-155>
+</td></tr><tr><td id=case-155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>\
 写実的な出力と部分編集を比較][g]\
 [@xiangning0](usecases/155.md)
-</td></tr><tr><td id=case-156>
+</td><td id=case-156>
 
 [<img src=assets/nb3/156.jpg width=276>\
 バージョン間で見た目の質感を比較][g]\
@@ -12562,12 +12672,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/157.jpg width=276>\
 同じプロンプトから生成した2枚を見比べる][g]\
 [@sab8a](usecases/157.md)
-</td><td id=case-158>
+</td></tr><tr><td id=case-158>
 
 [<img src=assets/nb3/158.jpg width=276>\
 同じプロンプトの視覚的な解釈を比較][g]\
 [@gingerpreneur1](usecases/158.md)
-</td></tr><tr><td id=case-159>
+</td><td id=case-159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>\
 動物細胞のラベルと空間推論を検証][g]\
@@ -12577,12 +12687,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/160.jpg width=276>\
 写実性と色かぶりを比較][g]\
 [@Octoberry](usecases/160.md)
-</td><td id=case-161>
+</td></tr><tr><td id=case-161>
 
 [<img src=assets/nb3/161.jpg width=276>\
 2モデルの写真のようなリアルさを比較][g]\
 [@NovaXCode](usecases/161.md)
-</td></tr><tr><td id=case-162>
+</td><td id=case-162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]\
 [イスタンブールの場面で数え上げとトルコ語表記を検証][g]\
@@ -12592,12 +12702,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/164.jpg width=276>\
 写実表現の好みを比較][g]\
 [@ash_twtz](usecases/164.md)
-</td><td id=case-165>
+</td></tr><tr><td id=case-165>
 
 [<img src=assets/nb3/165.jpg width=276>\
 新しい出力と旧バージョン2.1の画像を並べる][g]\
 [@daveeyyy\_](usecases/165.md)
-</td></tr><tr><td id=case-166>
+</td><td id=case-166>
 
 [<img src=assets/nb3/166.jpg width=276>\
 1つのプロンプトで画風の選択を比較][g]\
@@ -12607,12 +12717,12 @@ Nano Bananaの3バージョンで画風の再現度を比較][g]\
 [<img src=assets/nb3/167.jpg width=276>\
 作者のラベル付きで2つの4K出力を比較][g]\
 [@Angaisb\_](usecases/167.md)
-</td><td id=case-168>
+</td></tr><tr><td id=case-168>
 
 [<img src=assets/nb3/168.jpg width=276>\
 8Kに拡大した画像をGPT Image Sunburstと比較][g]\
 [@pankajkumar_dev](usecases/168.md)
-</td></tr><tr><td id=case-798>
+</td><td id=case-798>
 
 [<img src=assets/nb3/798.jpg width=276>\
 Geminiの4スタイル][g]\
@@ -12622,12 +12732,12 @@ Geminiの4スタイル][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]\
 [フリップ式時計のデザインで保存済みスタイルを試す][g]\
 [@yvchengshanren](usecases/648.md)
-</td><td id=case-486>
+</td></tr><tr><td id=case-486>
 
 [<img src=assets/nb3/486.jpg width=276>\
 先行試用でさまざまな題材の画像を生成する][g]\
 [@IamEmily2050](usecases/486.md)
-</td></tr><tr><td id=case-455>
+</td><td id=case-455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>\
 自由な1文指示からバナナパフェを生成][g]\
@@ -12637,12 +12747,12 @@ Geminiの4スタイル][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>\
 1つの指示でランダム画像をまとめて作る][g]\
 [@Suzukiphill](c/446.md)
-</td><td id=case-444>
+</td></tr><tr><td id=case-444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>\
 キャベツ畑の自然なばらつきを描く][g]\
 [@ky0314](usecases/444.md)
-</td></tr><tr><td id=case-292>
+</td><td id=case-292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]\
 [編集できる一枚のキャンバスに6つのシーンを作る][g]\
@@ -12652,12 +12762,12 @@ Geminiの4スタイル][g]\
 [<img src=assets/nb3/180.jpg width=276>\
 生成したウェブデザインへの批評][g]\
 [@AdamHoltererer](usecases/180.md)
-</td><td id=case-132>
+</td></tr><tr><td id=case-132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>\
 3種類のスタイルでサンプルを生成][g]\
 [@orcdev](usecases/132.md)
-</td></tr><tr><td id=case-131>
+</td><td id=case-131>
 
 [<img src=assets/nb3/131.jpg width=276>\
 Magnificで作成した8Kサンプルを確認][g]\
@@ -12667,12 +12777,12 @@ Magnificで作成した8Kサンプルを確認][g]\
 [<img src=assets/nb3/86.jpg width=276>\
 日本語の文字・イラスト・参照スタイルを試す][g]\
 [@studio_yebisu](usecases/86.md)
-</td><td id=case-85>
+</td></tr><tr><td id=case-85>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]\
 [マスク・レイヤー・SVG・アップスケールを試す][g]\
 [@rpnickson](usecases/85.md)
-</td></tr><tr><td id=case-82>
+</td><td id=case-82>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [公式資料に沿って作成・編集・書き出しを確認][g]\
@@ -12682,20 +12792,20 @@ Magnificで作成した8Kサンプルを確認][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]\
 [日常的な画像生成の題材を試す][g]\
 [@seiiiiiiiiiiru](usecases/76.md)
-</td><td id=case-36>
+</td></tr><tr><td id=case-36>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 写実表現・スタイル変更・ユーモアを試す][g]\
 [@chetaslua](c/36.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ 原文プロンプト付きの事例 (511)</summary>
+<summary>✍️ 原文プロンプト付きの事例 (517)</summary>
 
-[2466](usecases/nb3-2466.md) [2458](usecases/nb3-2458.md) [2451](usecases/nb3-2451.md) [2445](usecases/nb3-2445.md) [2437](usecases/nb3-2437.md) [2425](usecases/nb3-2425.md) [2423](usecases/nb3-2423.md) [2421](usecases/nb3-2421.md) [2419](usecases/nb3-2419.md) [2413](usecases/nb3-2413.md) [2412](usecases/nb3-2412.md) [2402](usecases/nb3-2402.md) [2401](usecases/nb3-2401.md) [2395](usecases/nb3-2395.md) [2394](usecases/nb3-2394.md) [2393](usecases/nb3-2393.md) [2392](usecases/nb3-2392.md) [2391](usecases/nb3-2391.md) [2390](usecases/nb3-2390.md) [2389](usecases/nb3-2389.md) [2388](usecases/nb3-2388.md) [2387](usecases/nb3-2387.md) [2384](usecases/nb3-2384.md) [2383](usecases/nb3-2383.md) [2370](usecases/nb3-2370.md) [2354](usecases/nb3-2354.md) [2353](usecases/nb3-2353.md) [2352](usecases/nb3-2352.md) [2349](usecases/nb3-2349.md) [2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1650](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
+[2482](usecases/nb3-2482.md) [2480](usecases/nb3-2480.md) [2476](usecases/nb3-2476.md) [2475](usecases/nb3-2475.md) [2474](usecases/nb3-2474.md) [2470](usecases/nb3-2470.md) [2466](usecases/nb3-2466.md) [2458](usecases/nb3-2458.md) [2451](usecases/nb3-2451.md) [2445](usecases/nb3-2445.md) [2437](usecases/nb3-2437.md) [2425](usecases/nb3-2425.md) [2423](usecases/nb3-2423.md) [2421](usecases/nb3-2421.md) [2419](usecases/nb3-2419.md) [2413](usecases/nb3-2413.md) [2412](usecases/nb3-2412.md) [2402](usecases/nb3-2402.md) [2401](usecases/nb3-2401.md) [2395](usecases/nb3-2395.md) [2394](usecases/nb3-2394.md) [2393](usecases/nb3-2393.md) [2392](usecases/nb3-2392.md) [2391](usecases/nb3-2391.md) [2390](usecases/nb3-2390.md) [2389](usecases/nb3-2389.md) [2388](usecases/nb3-2388.md) [2387](usecases/nb3-2387.md) [2384](usecases/nb3-2384.md) [2383](usecases/nb3-2383.md) [2370](usecases/nb3-2370.md) [2354](usecases/nb3-2354.md) [2353](usecases/nb3-2353.md) [2352](usecases/nb3-2352.md) [2349](usecases/nb3-2349.md) [2329](usecases/nb3-2329.md) [2328](usecases/nb3-2328.md) [2327](usecases/nb3-2327.md) [2326](usecases/nb3-2326.md) [2325](usecases/nb3-2325.md) [2324](usecases/nb3-2324.md) [2323](usecases/nb3-2323.md) [2322](usecases/nb3-2322.md) [2321](usecases/nb3-2321.md) [2320](usecases/nb3-2320.md) [2319](usecases/nb3-2319.md) [2310](usecases/nb3-2310.md) [2309](usecases/nb3-2309.md) [2304](usecases/nb3-2304.md) [2301](usecases/nb3-2301.md) [2291](usecases/nb3-2291.md) [2284](usecases/nb3-2284.md) [2280](usecases/nb3-2280.md) [2278](usecases/nb3-2278.md) [2277](usecases/nb3-2277.md) [2247](usecases/nb3-2247.md) [2246](usecases/nb3-2246.md) [2241](usecases/nb3-2241.md) [2240](usecases/nb3-2240.md) [2232](usecases/nb3-2232.md) [2226](usecases/nb3-2226.md) [2222](usecases/nb3-2222.md) [2221](usecases/nb3-2221.md) [2220](usecases/nb3-2220.md) [2211](usecases/nb3-2211.md) [2201](usecases/nb3-2201.md) [2197](usecases/nb3-2197.md) [2195](usecases/nb3-2195.md) [2193](usecases/nb3-2193.md) [2192](usecases/nb3-2192.md) [2191](usecases/nb3-2191.md) [2190](usecases/nb3-2190.md) [2189](usecases/nb3-2189.md) [2188](usecases/nb3-2188.md) [2187](usecases/nb3-2187.md) [2186](usecases/nb3-2186.md) [2185](usecases/nb3-2185.md) [2183](usecases/nb3-2183.md) [2182](usecases/nb3-2182.md) [2181](usecases/nb3-2181.md) [2178](usecases/nb3-2178.md) [2177](usecases/nb3-2177.md) [2176](usecases/nb3-2176.md) [2175](usecases/nb3-2175.md) [2173](usecases/nb3-2173.md) [2160](usecases/nb3-2160.md) [2159](usecases/nb3-2159.md) [2158](usecases/nb3-2158.md) [2157](usecases/nb3-2157.md) [2138](usecases/nb3-2138.md) [2114](usecases/nb3-2114.md) [2111](usecases/nb3-2111.md) [2110](c/2110.md) [2109](c/2109.md) [2105](c/2105.md) [2104](c/2104.md) [2103](c/2103.md) [2102](c/2102.md) [2101](c/2101.md) [2096](c/2096.md) [2089](c/2089.md) [2075](c/2075.md) [2074](c/2074.md) [2073](c/2073.md) [2072](c/2072.md) [2071](c/2071.md) [2070](c/2070.md) [2069](c/2069.md) [2068](c/2068.md) [2067](c/2067.md) [2050](c/2050.md) [2047](c/2047.md) [2046](c/2046.md) [2022](c/2022.md) [2019](c/2019.md) [2015](c/2015.md) [2012](c/2012.md) [2007](c/2007.md) [2005](c/2005.md) [1989](c/1989.md) [1983](c/1983.md) [1982](c/1982.md) [1981](c/1981.md) [1980](c/1980.md) [1979](c/1979.md) [1978](c/1978.md) [1977](c/1977.md) [1976](c/1976.md) [1975](c/1975.md) [1974](c/1974.md) [1973](c/1973.md) [1972](c/1972.md) [1971](c/1971.md) [1970](c/1970.md) [1969](c/1969.md) [1966](c/1966.md) [1944](c/1944.md) [1923](c/1923.md) [1905](c/1905.md) [1902](c/1902.md) [1901](c/1901.md) [1900](c/1900.md) [1899](c/1899.md) [1898](c/1898.md) [1897](c/1897.md) [1896](c/1896.md) [1895](c/1895.md) [1894](c/1894.md) [1893](c/1893.md) [1892](c/1892.md) [1891](c/1891.md) [1890](c/1890.md) [1889](c/1889.md) [1888](c/1888.md) [1887](c/1887.md) [1886](c/1886.md) [1885](c/1885.md) [1884](c/1884.md) [1883](c/1883.md) [1882](c/1882.md) [1881](c/1881.md) [1880](c/1880.md) [1879](c/1879.md) [1878](c/1878.md) [1877](c/1877.md) [1876](c/1876.md) [1875](c/1875.md) [1874](c/1874.md) [1873](c/1873.md) [1872](c/1872.md) [1871](c/1871.md) [1870](c/1870.md) [1869](c/1869.md) [1860](c/1860.md) [1859](c/1859.md) [1858](c/1858.md) [1857](c/1857.md) [1856](c/1856.md) [1855](c/1855.md) [1854](c/1854.md) [1853](c/1853.md) [1852](c/1852.md) [1851](c/1851.md) [1850](c/1850.md) [1849](c/1849.md) [1848](c/1848.md) [1847](c/1847.md) [1846](c/1846.md) [1845](c/1845.md) [1844](c/1844.md) [1843](c/1843.md) [1842](c/1842.md) [1841](c/1841.md) [1840](c/1840.md) [1816](c/1816.md) [1813](c/1813.md) [1797](c/1797.md) [1794](c/1794.md) [1788](c/1788.md) [1787](c/1787.md) [1761](c/1761.md) [1760](c/1760.md) [1746](c/1746.md) [1742](c/1742.md) [1740](c/1740.md) [1739](c/1739.md) [1735](c/1735.md) [1733](c/1733.md) [1728](c/1728.md) [1727](c/1727.md) [1726](c/1726.md) [1720](c/1720.md) [1710](c/1710.md) [1709](c/1709.md) [1700](c/1700.md) [1698](c/1698.md) [1694](c/1694.md) [1693](c/1693.md) [1686](c/1686.md) [1685](c/1685.md) [1680](c/1680.md) [1675](c/1675.md) [1668](c/1668.md) [1664](c/1664.md) [1663](c/1663.md) [1662](c/1662.md) [1661](c/1661.md) [1660](c/1660.md) [1659](c/1659.md) [1658](c/1658.md) [1651](c/1651.md) [1650](c/1650.md) [1646](c/1646.md) [1645](c/1645.md) [1644](c/1644.md) [1639](c/1639.md) [1630](c/1630.md) [1624](c/1624.md) [1623](c/1623.md) [1616](c/1616.md) [1615](c/1615.md) [1612](c/1612.md) [1604](c/1604.md) [1601](c/1601.md) [1599](c/1599.md) [1594](c/1594.md) [1583](c/1583.md) [1581](c/1581.md) [1552](c/1552.md) [1548](c/1548.md) [1547](c/1547.md) [1546](c/1546.md) [1545](c/1545.md) [1539](c/1539.md) [1533](c/1533.md) [1530](c/1530.md) [1529](c/1529.md) [1528](c/1528.md) [1526](c/1526.md) [1525](c/1525.md) [1524](c/1524.md) [1523](c/1523.md) [1522](c/1522.md) [1521](c/1521.md) [1520](c/1520.md) [1519](c/1519.md) [1518](c/1518.md) [1517](c/1517.md) [1516](c/1516.md) [1515](c/1515.md) [1514](c/1514.md) [1513](c/1513.md) [1512](c/1512.md) [1506](c/1506.md) [1505](c/1505.md) [1503](c/1503.md) [1495](c/1495.md) [1491](c/1491.md) [1482](c/1482.md) [1481](c/1481.md) [1479](c/1479.md) [1438](c/1438.md) [1433](c/1433.md) [1420](c/1420.md) [1419](c/1419.md) [1418](c/1418.md) [1417](c/1417.md) [1416](c/1416.md) [1415](c/1415.md) [1414](c/1414.md) [1413](c/1413.md) [1412](c/1412.md) [1411](c/1411.md) [1410](c/1410.md) [1403](c/1403.md) [1394](c/1394.md) [1393](c/1393.md) [1390](c/1390.md) [1389](c/1389.md) [1383](c/1383.md) [1382](c/1382.md) [1375](c/1375.md) [1361](c/1361.md) [1331](c/1331.md) [1323](c/1323.md) [1322](c/1322.md) [1321](c/1321.md) [1320](c/1320.md) [1319](c/1319.md) [1318](c/1318.md) [1317](c/1317.md) [1316](c/1316.md) [1315](c/1315.md) [1314](c/1314.md) [1313](c/1313.md) [1312](c/1312.md) [1311](c/1311.md) [1310](c/1310.md) [1309](c/1309.md) [1308](c/1308.md) [1307](c/1307.md) [1305](c/1305.md) [1301](c/1301.md) [1297](c/1297.md) [1296](c/1296.md) [1293](c/1293.md) [1292](c/1292.md) [1289](c/1289.md) [1285](c/1285.md) [1274](c/1274.md) [1264](c/1264.md) [1253](c/1253.md) [1230](c/1230.md) [1207](c/1207.md) [1168](c/1168.md) [1167](c/1167.md) [1166](c/1166.md) [1165](c/1165.md) [1162](c/1162.md) [1160](c/1160.md) [1159](c/1159.md) [1158](c/1158.md) [1157](c/1157.md) [1156](c/1156.md) [1155](c/1155.md) [1154](c/1154.md) [1153](c/1153.md) [1152](c/1152.md) [1151](c/1151.md) [1150](c/1150.md) [1146](c/1146.md) [1139](c/1139.md) [1131](c/1131.md) [1127](c/1127.md) [1104](c/1104.md) [1101](c/1101.md) [1097](c/1097.md) [1096](c/1096.md) [1095](c/1095.md) [1091](c/1091.md) [1089](c/1089.md) [1088](c/1088.md) [1087](c/1087.md) [1086](c/1086.md) [1085](c/1085.md) [1083](c/1083.md) [1082](c/1082.md) [1078](c/1078.md) [1076](c/1076.md) [1074](c/1074.md) [1071](c/1071.md) [1064](c/1064.md) [1060](c/1060.md) [1055](c/1055.md) [1054](c/1054.md) [1053](c/1053.md) [1052](c/1052.md) [1038](c/1038.md) [1036](c/1036.md) [1034](c/1034.md) [1023](c/1023.md) [1022](c/1022.md) [988](c/988.md) [960](c/960.md) [957](c/957.md) [950](c/950.md) [949](c/949.md) [947](c/947.md) [945](c/945.md) [944](c/944.md) [943](c/943.md) [940](c/940.md) [938](c/938.md) [934](c/934.md) [933](c/933.md) [932](c/932.md) [931](c/931.md) [930](c/930.md) [929](c/929.md) [928](c/928.md) [924](c/924.md) [923](c/923.md) [920](c/920.md) [913](c/913.md) [899](c/899.md) [874](c/874.md) [860](c/860.md) [856](c/856.md) [840](c/840.md) [838](c/838.md) [826](c/826.md) [825](c/825.md) [817](c/817.md) [810](c/810.md) [807](c/807.md) [800](c/800.md) [794](c/794.md) [793](c/793.md) [792](c/792.md) [784](c/784.md) [771](c/771.md) [768](c/768.md) [767](c/767.md) [757](c/757.md) [755](c/755.md) [753](c/753.md) [748](c/748.md) [742](c/742.md) [738](c/738.md) [733](c/733.md) [731](c/731.md) [729](c/729.md) [710](c/710.md) [696](c/696.md) [691](c/691.md) [630](c/630.md) [629](c/629.md) [578](c/578.md) [550](c/550.md) [538](c/538.md) [535](c/535.md) [511](c/511.md) [509](c/509.md) [505](c/505.md) [458](c/458.md) [460](c/460.md) [471](c/471.md) [490](c/490.md) [456](c/456.md) [455](c/455.md) [451](c/451.md) [447](c/447.md) [446](c/446.md) [422](c/422.md) [420](c/420.md) [411](c/411.md) [397](c/397.md) [395](c/395.md) [390](c/390.md) [389](c/389.md) [385](c/385.md) [368](c/368.md) [365](c/365.md) [364](c/364.md) [318](c/318.md) [310](c/310.md) [303](c/303.md) [293](c/293.md) [286](c/286.md) [280](c/280.md) [261](c/261.md) [260](c/260.md) [254](c/254.md) [250](c/250.md) [249](c/249.md) [239](c/239.md) [235](c/235.md) [219](c/219.md) [218](c/218.md) [212](c/212.md) [1](c/1.md) [2](c/2.md) [3](c/3.md) [4](c/4.md) [5](c/5.md) [6](c/6.md) [7](c/7.md) [8](c/8.md) [9](c/9.md) [10](c/10.md) [11](c/11.md) [12](c/12.md) [13](c/13.md) [14](c/14.md) [15](c/15.md) [16](c/16.md) [17](c/17.md) [18](c/18.md) [19](c/19.md) [20](c/20.md) [21](c/21.md) [22](c/22.md) [23](c/23.md) [24](c/24.md) [25](c/25.md) [26](c/26.md) [27](c/27.md) [28](c/28.md) [29](c/29.md) [30](c/30.md) [31](c/31.md) [32](c/32.md) [33](c/33.md) [34](c/34.md) [35](c/35.md) [36](c/36.md) [182](usecases/182.md)
 
 </details>
 
@@ -12769,7 +12879,7 @@ Magnificで作成した8Kサンプルを確認][g]\
 
 **Nano Banana 3 の実際の制作フローと公開プロンプトを紹介します。**
 
-[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (2444) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
+[Nano Banana 3 ギャラリー](#nano-banana-3-gallery) (2466) · [Nano Banana 2 プロンプトギャラリー](#nano-banana-2-gallery) (96)
 
 <a id="news"></a>
 
