@@ -49983,6 +49983,431 @@
       "date": "2026-12-30",
       "prompt_sha256": null,
       "subcategory": "branding"
+    },
+    {
+      "number": 2490,
+      "category": "live2d",
+      "slug": "nb3-2490",
+      "source": "https://github.com/hyperlogue/catchlight",
+      "author": "https://github.com/hyperlogue",
+      "handle": "hyperlogue",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd4769881472.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0cc470db7a655073aaadfa0a8b05cd5ee209c83d/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0cc470db7a655073aaadfa0a8b05cd5ee209c83d/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0cc470db7a655073aaadfa0a8b05cd5ee209c83d/video1-8f1140a553.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0cc470db7a655073aaadfa0a8b05cd5ee209c83d/image2-344e3cc686.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0cc470db7a655073aaadfa0a8b05cd5ee209c83d/image3-a39ed98eb1.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2491,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2491",
+      "source": "https://github.com/Legerdo/chest-demo",
+      "author": "https://github.com/Legerdo",
+      "handle": "Legerdo",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/video1-200d1454b8.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image2-5d72d07e27.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image3-fb2a9388b4.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image4-5b0e3f9e66.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image5-dea04ebab2.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image6-9640c6b994.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/9010e84536b4454f8d9b40f055c9763968c86305/image7-69351a5600.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": "7a6785fa7f1fceea327c0d907d42ed2127a01022073f4d409fc78dcb44104588"
+    },
+    {
+      "number": 2492,
+      "category": "game-assets",
+      "slug": "nb3-2492",
+      "source": "https://github.com/fleshere/py_game",
+      "author": "https://github.com/fleshere",
+      "handle": "fleshere",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0af1e1551a.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/01d3a36a8a7dbb0f8ecce5859d1cd641a9fe2e65/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/01d3a36a8a7dbb0f8ecce5859d1cd641a9fe2e65/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/01d3a36a8a7dbb0f8ecce5859d1cd641a9fe2e65/video1-69de7d77ff.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/01d3a36a8a7dbb0f8ecce5859d1cd641a9fe2e65/image2-6f727bd4a2.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/01d3a36a8a7dbb0f8ecce5859d1cd641a9fe2e65/image3-8cf7c38694.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2493,
+      "category": "game-assets",
+      "slug": "nb3-2493",
+      "source": "https://github.com/lagudomeze/ember-echo-assets",
+      "author": "https://github.com/lagudomeze",
+      "handle": "lagudomeze",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d38226b0af24.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/video1-761106829d.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/image2-6ebddc0b81.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/image3-d9bfa5e131.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/64241c98c877416f647d40fec710fd707eb85e38/image4-4edf507eac.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": "aec91b5ba4f6b2246745eb979238a826ddb2e0927a2d60257350454a3adadfad",
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2494,
+      "category": "game-assets",
+      "slug": "nb3-2494",
+      "source": "https://github.com/MM7-lab/ComB-Wheelchair-One-Day",
+      "author": "https://github.com/MM7-lab",
+      "handle": "MM7-lab",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec1e2427d7d3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image1-9a2faae839.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image1-9a2faae839.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image2-f5a3004dee.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image3-0095016e25.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image4-73ff9fa537.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image5-0d009d628d.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/71a3ce4ae1b9cf8961efa0d8bdbb5f33362e1845/image6-901e29fc5a.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2495,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2495",
+      "source": "https://github.com/3331083641-prog/Inkroll_Desk",
+      "author": "https://github.com/3331083641-prog",
+      "handle": "3331083641-prog",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2cc4d3b4cf8e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c0b301397115dce9a656a8286665405cf649ff1c/image1-91b21d6003.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c0b301397115dce9a656a8286665405cf649ff1c/image1-91b21d6003.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c0b301397115dce9a656a8286665405cf649ff1c/image2-a3709e735a.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c0b301397115dce9a656a8286665405cf649ff1c/image3-d31ff94167.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c0b301397115dce9a656a8286665405cf649ff1c/image4-83a9822a67.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2496,
+      "category": "3d-texture-blender",
+      "slug": "nb3-2496",
+      "source": "https://github.com/DragonLord1998/NeuralShaders",
+      "author": "https://github.com/DragonLord1998",
+      "handle": "DragonLord1998",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9ee1d4f02e7.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/video1-2f2967094f.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/image2-2a28d44cba.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/image3-99d36e3394.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a9dc263f67209be70b8f7e116546a90d2ed235ac/image4-7c270f3f3b.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2497,
+      "category": "comparisons",
+      "slug": "nb3-2497",
+      "source": "https://github.com/justianbuilds/image-drift-arena",
+      "author": "https://github.com/justianbuilds",
+      "handle": "justianbuilds",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/74f43ae6442c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/4740763f04e9e4e7f90b4ac665efd1c0c089a2e9/image1-97d5e406bd.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/4740763f04e9e4e7f90b4ac665efd1c0c089a2e9/image1-97d5e406bd.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/4740763f04e9e4e7f90b4ac665efd1c0c089a2e9/image2-b71a155f81.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": "82d626a3ef5fb2717ba990105a58ef4898b5c4a8cc13d7ed70ebd395ccaaead0"
+    },
+    {
+      "number": 2498,
+      "category": "comparisons",
+      "slug": "nb3-2498",
+      "source": "https://github.com/hansai-art/ai-image-model-comparison",
+      "author": "https://github.com/hansai-art",
+      "handle": "hansai-art",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f01315af1c73.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image1-126cc1a658.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image1-126cc1a658.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image2-d632cab144.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image3-d6f0510b53.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image4-97ab086e9f.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image5-0f91d5b01b.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c78908368203594dc33a0772bf959cb79769f649/image6-15f8082f51.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": "e689e9fc7a23b3dc73bfbee2ac3c25ccb8c01ca391fab40c3a43366223cb37cf"
+    },
+    {
+      "number": 2499,
+      "category": "web",
+      "slug": "nb3-2499",
+      "source": "https://github.com/hunydev/og",
+      "author": "https://github.com/hunydev",
+      "handle": "hunydev",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f38b135f8ef.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image1-5f03c5ae68.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image1-5f03c5ae68.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image2-7406eddd07.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image3-e482199009.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image4-4c7dc0c761.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/5aa272521f7ce1ae96a8e088fbcaf015e3bd4ac1/image5-b2f28f0dda.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2500,
+      "category": "design",
+      "slug": "nb3-2500",
+      "source": "https://github.com/Sachith-Rehan/rista",
+      "author": "https://github.com/Sachith-Rehan",
+      "handle": "Sachith-Rehan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/934349c2696d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1d63abd43d6025360e9d1ede32345be629c9c905/image1-ae58030b9f.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1d63abd43d6025360e9d1ede32345be629c9c905/image1-ae58030b9f.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1d63abd43d6025360e9d1ede32345be629c9c905/image2-3f65ff8919.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1d63abd43d6025360e9d1ede32345be629c9c905/image3-0def56dc4e.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1d63abd43d6025360e9d1ede32345be629c9c905/image4-e08088cc80.jpg"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null,
+      "subcategory": "photography"
+    },
+    {
+      "number": 2501,
+      "category": "design",
+      "slug": "nb3-2501",
+      "source": "https://github.com/yeriksinggalen/rietm-glodok-cultural-memory",
+      "author": "https://github.com/yeriksinggalen",
+      "handle": "yeriksinggalen",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab96b7312e1c.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/56f534e04b31db3d46b163a9c95e75beaba5bd8b/image1-740b54c353.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/56f534e04b31db3d46b163a9c95e75beaba5bd8b/image1-740b54c353.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2502,
+      "category": "design",
+      "slug": "nb3-2502",
+      "source": "https://github.com/ilyaneoraythebest-alt/loop-and-frame-promo",
+      "author": "https://github.com/ilyaneoraythebest-alt",
+      "handle": "ilyaneoraythebest-alt",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/061911ab73f1.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/935733a36c31a5c08ae3bb8ed6e5f1b85f38a5a9/image1-32608b646c.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/935733a36c31a5c08ae3bb8ed6e5f1b85f38a5a9/image1-32608b646c.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/935733a36c31a5c08ae3bb8ed6e5f1b85f38a5a9/image2-2e6f02476a.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/935733a36c31a5c08ae3bb8ed6e5f1b85f38a5a9/image3-89f8b9b1bd.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/935733a36c31a5c08ae3bb8ed6e5f1b85f38a5a9/image4-e8ba85d0ed.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "branding"
+    },
+    {
+      "number": 2503,
+      "category": "design",
+      "slug": "nb3-2503",
+      "source": "https://github.com/replay121678/one-small-flame",
+      "author": "https://github.com/replay121678",
+      "handle": "replay121678",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff5f5fb09b3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1dbb9f0dba55cee08de95f1aaa4da6191870bc5f/image1-90b9303b4a.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/1dbb9f0dba55cee08de95f1aaa4da6191870bc5f/image1-90b9303b4a.jpg"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null,
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2504,
+      "category": "design",
+      "slug": "nb3-2504",
+      "source": "https://github.com/businesswalaravindraprajapat-del/ek-baap-ki-khamoshi-episodes",
+      "author": "https://github.com/businesswalaravindraprajapat-del",
+      "handle": "businesswalaravindraprajapat-del",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1844abc38e21.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/511796391493c771037d2dcbef9867780423b976/image1-b949f2b04d.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/511796391493c771037d2dcbef9867780423b976/image1-b949f2b04d.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/511796391493c771037d2dcbef9867780423b976/image2-8089613f0f.jpg"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": "4bed6bdb1db4c43c7327aa3821c11ae16fec4853f725aacdbb11f646b98e4d4f",
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2505,
+      "category": "design",
+      "slug": "nb3-2505",
+      "source": "https://github.com/leviathan-devops/antigravity-vfx-studio",
+      "author": "https://github.com/leviathan-devops",
+      "handle": "leviathan-devops",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/895ac5cc1b2d.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/24c2db2d0adf14d6a2584e1b3246d92a6eaf52d5/image1-9ba469925b.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/24c2db2d0adf14d6a2584e1b3246d92a6eaf52d5/image1-9ba469925b.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/24c2db2d0adf14d6a2584e1b3246d92a6eaf52d5/image2-c10a53f3e9.jpg"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null,
+      "subcategory": "photography"
+    },
+    {
+      "number": 2506,
+      "category": "design",
+      "slug": "nb3-2506",
+      "source": "https://github.com/zhengyu-wan/wing-chun-dance-dynamic-skin",
+      "author": "https://github.com/zhengyu-wan",
+      "handle": "zhengyu-wan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/95a234ab616e.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c4a868231e455a57adb023e894300e1fd5055a84/image1-0a05ce9e59.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c4a868231e455a57adb023e894300e1fd5055a84/image1-0a05ce9e59.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c4a868231e455a57adb023e894300e1fd5055a84/image2-6cdadc501d.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/c4a868231e455a57adb023e894300e1fd5055a84/image3-cd23ec00cf.png"
+      ],
+      "type": "Demo",
+      "date": "2026-12-30",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2507,
+      "category": "capabilities",
+      "slug": "nb3-2507",
+      "source": "https://github.com/Cluas/flowdock",
+      "author": "https://github.com/Cluas",
+      "handle": "Cluas",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8e95c3fe8574.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/dd81a458ee8d9b5e680ebcb23d2c2e9ce7216049/image1-1d3b2ad9d8.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/dd81a458ee8d9b5e680ebcb23d2c2e9ce7216049/image1-1d3b2ad9d8.png"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null,
+      "subcategory": "layers"
+    },
+    {
+      "number": 2508,
+      "category": "game-assets",
+      "slug": "nb3-2508",
+      "source": "https://github.com/cayden970207/nb3-pixel-craft",
+      "author": "https://github.com/cayden970207",
+      "handle": "cayden970207",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce20338a88df.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0e0ce2b01c8095f0ec8cfdb01ba5df137273cf13/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0e0ce2b01c8095f0ec8cfdb01ba5df137273cf13/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/0e0ce2b01c8095f0ec8cfdb01ba5df137273cf13/video1-189bb8c6db.mp4"
+        }
+      ],
+      "images": [],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "game-sprites"
+    },
+    {
+      "number": 2509,
+      "category": "design",
+      "slug": "nb3-2509",
+      "source": "https://github.com/zozero94/survival-protocol",
+      "author": "https://github.com/zozero94",
+      "handle": "zozero94",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b7f3b2e91819.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image1-569a8a6944.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image1-569a8a6944.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image2-5289f863b4.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image3-3c9d66f059.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image4-2f0347ab12.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270101/a7f9388955d9e6af505ea5ceae8c732a07398ed5/image5-7b10e72b02.webp"
+      ],
+      "type": "Demo",
+      "date": "2026-12-31",
+      "prompt_sha256": null,
+      "subcategory": "data-viz"
     }
   ],
   "gallery_preview_frame": {
