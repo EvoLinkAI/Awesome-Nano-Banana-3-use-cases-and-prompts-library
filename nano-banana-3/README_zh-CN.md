@@ -24,34 +24,34 @@
 <details>
 <summary>📑 目录</summary>
 
-- [🎭 Live2D · 可交互的 2D](#live2d) (212)
-- [🌐 网页设计](#web) (197)
-  - [视差网页](#web-parallax) (50)
+- [🎭 Live2D · 可交互的 2D](#live2d) (213)
+- [🌐 网页设计](#web) (198)
+  - [视差网页](#web-parallax) (51)
   - [交互式网页](#web-interactive) (147)
-- [🎮 游戏开发](#game-assets) (270)
-  - [精灵图与图集](#game-sprites) (100)
-  - [可玩游戏](#game-playable) (78)
+- [🎮 游戏开发](#game-assets) (274)
+  - [精灵图与图集](#game-sprites) (103)
+  - [可玩游戏](#game-playable) (79)
   - [场景与其他游戏素材](#game-scenes) (92)
-- [🧊 3D 贴图与 Blender](#3d-texture-blender) (152)
-- [🎨 专业设计](#design) (881)
-  - [品牌与广告](#branding) (60)
+- [🧊 3D 贴图与 Blender](#3d-texture-blender) (155)
+- [🎨 专业设计](#design) (889)
+  - [品牌与广告](#branding) (61)
   - [电商与样机](#ecommerce) (63)
   - [海报与平面设计](#posters) (65)
   - [2.5D 立体海报与卡片](#poster-25d) (43)
-  - [角色与插画](#illustration) (178)
-  - [摄影与精修](#photography) (190)
-  - [分镜与动态设计](#storyboards) (200)
-  - [信息可视化](#data-viz) (44)
+  - [角色与插画](#illustration) (180)
+  - [摄影与精修](#photography) (192)
+  - [分镜与动态设计](#storyboards) (202)
+  - [信息可视化](#data-viz) (45)
   - [建筑与室内设计](#architecture) (38)
 - [💬 漫画](#comics) (57)
 - [🌍 360° 全景与 VR](#panoramas) (21)
-- [🛠️ 核心能力](#capabilities) (287)
+- [🛠️ 核心能力](#capabilities) (288)
   - [视觉感知](#perception) (93)
-  - [图层拆分](#layers) (61)
+  - [图层拆分](#layers) (62)
   - [可编辑矢量图（SVG）](#svg) (17)
   - [局部与多轮编辑](#editing) (116)
-- [🧪 对照与局限](#comparisons) (406)
-- [✍️ 有原始提示词的案例](#prompts) (517)
+- [🧪 对照与局限](#comparisons) (408)
+- [✍️ 有原始提示词的案例](#prompts) (522)
 - [🍌 简介](#intro)
 - [📊 概览](#overview)
 - [📰 更新动态](#news)
@@ -72,7 +72,12 @@
 ## 🎭 Live2D · 可交互的 2D
 
 <table><tbody valign=top>
-<tr><td id=case-2468 width=33%>
+<tr><td id=case-2490 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd4769881472.gif width=276>][g]\
+[小兰的口型同步][g]\
+[@hyperlogue](usecases/zh-CN/nb3-2490.md)
+</td><td id=case-2468 width=33%>
 
 [<img src=../assets/nb3/2468.jpg width=276>\
 WebGL 角色拆层][g]\
@@ -82,12 +87,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/310bb0691091.gif width=276>][g]\
 [摄像头桌宠][g]\
 [@shimotti_ai](usecases/zh-CN/nb3-2439.md)
-</td><td id=case-2440 width=33%>
+</td></tr><tr><td id=case-2440>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/05325cf06f27.gif width=276>][g]\
 [补齐衣物遮挡][g]\
 [@yskim_3271](usecases/zh-CN/nb3-2440.md)
-</td></tr><tr><td id=case-2441>
+</td><td id=case-2441>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9aa471071d77.gif width=276>][g]\
 [漫画角色控制台][g]\
@@ -97,12 +102,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d20586046.gif width=276>][g]\
 [待机姿势 · 2×2][g]\
 [@hAru_mAki_ch](usecases/zh-CN/nb3-2395.md)
-</td><td id=case-2396>
+</td></tr><tr><td id=case-2396>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/934e561fba.gif width=276>][g]\
 [手臂切换][g]\
 [@hAru_mAki_ch](usecases/zh-CN/nb3-2396.md)
-</td></tr><tr><td id=case-2269>
+</td><td id=case-2269>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46aa532ec5.gif width=276>][g]\
 [语音对话][g]\
@@ -112,12 +117,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4f27c5e5ff.gif width=276>][g]\
 [睫毛绑定][g]\
 [@yskim_3271](usecases/zh-CN/nb3-2270.md)
-</td><td id=case-2271>
+</td></tr><tr><td id=case-2271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/df1323f5ca.gif width=276>][g]\
 [画面对比][g]\
 [@xueyu1125](usecases/zh-CN/nb3-2271.md)
-</td></tr><tr><td id=case-2272>
+</td><td id=case-2272>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/700cf548a8.gif width=276>][g]\
 [角色绑定 · 5][g]\
@@ -127,12 +132,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cddb192db2.gif width=276>][g]\
 [皮影戏][g]\
 [@ozansihay](usecases/zh-CN/nb3-2273.md)
-</td><td id=case-2302>
+</td></tr><tr><td id=case-2302>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53f0ac0b2b.gif width=276>][g]\
 [手臂蒙版][g]\
 [@rickye55](usecases/zh-CN/nb3-2302.md)
-</td></tr><tr><td id=case-2111>
+</td><td id=case-2111>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b33780493.gif width=276>][g]\
 [图层拆分 · 46][g]\
@@ -142,12 +147,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fbd50477af.gif width=276>][g]\
 [表情差分 · 3×3][g]\
 [@yskim_3271](usecases/zh-CN/nb3-2112.md)
-</td><td id=case-2113>
+</td></tr><tr><td id=case-2113>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6754335dd1.gif width=276>][g]\
 [牙齿建模][g]\
 [@yskim_3271](usecases/zh-CN/nb3-2113.md)
-</td></tr><tr><td id=case-2114>
+</td><td id=case-2114>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd3a196d5.gif width=276>][g]\
 [图层拆分 · PNG][g]\
@@ -157,12 +162,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/2115.jpg width=276>\
 表情差分][g]\
 [@CatRick_A](usecases/zh-CN/nb3-2115.md)
-</td><td id=case-2116>
+</td></tr><tr><td id=case-2116>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e543e5380.jpg width=276>\
+[<img src=../assets/nb3/2116.jpg width=276>\
 表情差分 · Opus][g]\
 [@saruda_ken](usecases/zh-CN/nb3-2116.md)
-</td></tr><tr><td id=case-2153>
+</td><td id=case-2153>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48040b5e71.gif width=276>][g]\
 [图层拆分 · 4][g]\
@@ -172,12 +177,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c67d709d50.gif width=276>][g]\
 [图层拆分 · Xianyue][g]\
 [@weixinlll](usecases/zh-CN/nb3-2011.md)
-</td><td id=case-2012>
+</td></tr><tr><td id=case-2012>
 
 [<img src=../assets/nb3/2012.jpg width=276>\
 多视图 · 3×3][g]\
 [@144151](usecases/zh-CN/nb3-2012.md)
-</td></tr><tr><td id=case-2013>
+</td><td id=case-2013>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9694e75b34.gif width=276>][g]\
 [面部分层 · Iris][g]\
@@ -187,12 +192,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8b039a8761.gif width=276>][g]\
 [语音对话][g]\
 [@takaryo101010](usecases/zh-CN/nb3-2014.md)
-</td><td id=case-2015>
+</td></tr><tr><td id=case-2015>
 
 [<img src=../assets/nb3/2015.jpg width=276>\
 角色设定图 · 5×][g]\
 [@hAru_mAki_ch](usecases/zh-CN/nb3-2015.md)
-</td></tr><tr><td id=case-2016>
+</td><td id=case-2016>
 
 [<img src=../assets/nb3/2016.jpg width=276>\
 多视图 · ±72°][g]\
@@ -202,12 +207,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1903.jpg width=276>\
 角色绑定 · Aoi][g]\
 [@shiinshi](usecases/zh-CN/nb3-1903.md)
-</td><td id=case-1904>
+</td></tr><tr><td id=case-1904>
 
 [<img src=../assets/nb3/1904.jpg width=276>\
 口型同步 · 月蝕綺譚][g]\
 [@IHayato](usecases/zh-CN/nb3-1904.md)
-</td></tr><tr><td id=case-1905>
+</td><td id=case-1905>
 
 [<img src=../assets/nb3/1905.jpg width=276>\
 图层拆分 · 6][g]\
@@ -217,12 +222,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f77af5aca.gif width=276>][g]\
 [角色绑定 · Iki][g]\
 [@codemarchant](usecases/zh-CN/nb3-1906.md)
-</td><td id=case-1907>
+</td></tr><tr><td id=case-1907>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f6c87296b.gif width=276>][g]\
 [口型同步 · LOGICA v2][g]\
 [@ArcBlanc_Lab](usecases/zh-CN/nb3-1907.md)
-</td></tr><tr><td id=case-1908>
+</td><td id=case-1908>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e7c32dd07.gif width=276>][g]\
 [角色绑定 · Keshin2D][g]\
@@ -232,12 +237,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f8062610c.gif width=276>][g]\
 [角色绑定 · Cubism][g]\
 [@similarmet26508](usecases/zh-CN/nb3-1745.md)
-</td><td id=case-1746>
+</td></tr><tr><td id=case-1746>
 
 [<img src=../assets/nb3/1746.jpg width=276>\
 面部分层][g]\
 [@FushimiAiko](usecases/zh-CN/nb3-1746.md)
-</td></tr><tr><td id=case-1747>
+</td><td id=case-1747>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fea3c251db.gif width=276>][g]\
 [摄像头驱动的角色 · Antigravity][g]\
@@ -247,12 +252,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1748.jpg width=276>\
 网页交互预览 · Aura Motion][g]\
 [@sifue](usecases/zh-CN/nb3-1748.md)
-</td><td id=case-1749>
+</td></tr><tr><td id=case-1749>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b44a09ac0d.gif width=276>][g]\
 [双色抠像 · KomaRig][g]\
 [@sheepsheepLeo](usecases/zh-CN/nb3-1749.md)
-</td></tr><tr><td id=case-1750>
+</td><td id=case-1750>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24422b369.gif width=276>][g]\
 [摄像头驱动的角色 · See-through][g]\
@@ -262,12 +267,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1751.jpg width=276>\
 面部分层 · 5 × 5][g]\
 [@ibushi_maru](usecases/zh-CN/nb3-1751.md)
-</td><td id=case-1752>
+</td></tr><tr><td id=case-1752>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de66866d3.gif width=276>][g]\
 [口型同步 · Kling][g]\
 [@nakazakifam](usecases/zh-CN/nb3-1752.md)
-</td></tr><tr><td id=case-1753>
+</td><td id=case-1753>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d5cb3d494.gif width=276>][g]\
 [服装切换 · Alice][g]\
@@ -277,12 +282,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c55d8ea7f3.gif width=276>][g]\
 [音乐短片 · はるはるふろりあ][g]\
 [@anko1oo7](usecases/zh-CN/nb3-1754.md)
-</td><td id=case-1755>
+</td></tr><tr><td id=case-1755>
 
 [<img src=../assets/nb3/1755.jpg width=276>\
 面部分层 · 8][g]\
 [@onomatoai](usecases/zh-CN/nb3-1755.md)
-</td></tr><tr><td id=case-1711>
+</td><td id=case-1711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5ddf15a50.gif width=276>][g]\
 [《月蚀绮谭》的台词联动表情][g]\
@@ -292,12 +297,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a541797469.gif width=276>][g]\
 [Muse 头像拆层后的动作微调][g]\
 [@viva_tweet_x](usecases/zh-CN/nb3-1712.md)
-</td><td id=case-1713>
+</td></tr><tr><td id=case-1713>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a91282572b.jpg width=276>\
+[<img src=../assets/nb3/1713.jpg width=276>\
 白顺德的 46 个透明部件][g]\
 [@fregmented](usecases/zh-CN/nb3-1713.md)
-</td></tr><tr><td id=case-1665>
+</td><td id=case-1665>
 
 [<img src=../assets/nb3/1665.jpg width=276>\
 解说小人的眨眼与口型差分][g]\
@@ -307,12 +312,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1666.jpg width=276>\
 自动拆层后的瞳孔越界与裙摆接缝][g]\
 [@kirishima_ai5](usecases/zh-CN/nb3-1666.md)
-</td><td id=case-1668>
+</td></tr><tr><td id=case-1668>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1a0f6d584.gif width=276>][g]\
 [Kirie 在原位提取角色部件][g]\
 [@Francesco149](usecases/zh-CN/nb3-1668.md)
-</td></tr><tr><td id=case-1551>
+</td><td id=case-1551>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdbd6c72b0.gif width=276>][g]\
 [鲸娘拆成 27 件][g]\
@@ -322,12 +327,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e34403cea.gif width=276>][g]\
 [27 份拆件指令与风铃演示][g]\
 [@Suciko](usecases/zh-CN/nb3-1552.md)
-</td><td id=case-1553>
+</td></tr><tr><td id=case-1553>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d65136f1cd.gif width=276>][g]\
 [一键拆立绘][g]\
 [@mengmengair](usecases/zh-CN/nb3-1553.md)
-</td></tr><tr><td id=case-1554>
+</td><td id=case-1554>
 
 [<img src=../assets/nb3/1554.jpg width=276>\
 耳饰白边排查][g]\
@@ -337,12 +342,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1555.jpg width=276>\
 拆件后导入 Rive][g]\
 [@KunoTheca](usecases/zh-CN/nb3-1555.md)
-</td><td id=case-1556>
+</td></tr><tr><td id=case-1556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c2109a42f.gif width=276>][g]\
 [咲耶的代码口型][g]\
 [@cryptoninjanime](usecases/zh-CN/nb3-1556.md)
-</td></tr><tr><td id=case-1422>
+</td><td id=case-1422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/98f8c6bc8c.gif width=276>][g]\
 [浏览器偶像演唱会][g]\
@@ -352,12 +357,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b46cfc7c5f.gif width=276>][g]\
 [NOA 三周年合照][g]\
 [@SushiNFTart](usecases/zh-CN/nb3-1423.md)
-</td><td id=case-1424>
+</td></tr><tr><td id=case-1424>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d94e5d8e66.gif width=276>][g]\
 [八部件叠合动画][g]\
 [@onomatoai](usecases/zh-CN/nb3-1424.md)
-</td></tr><tr><td id=case-1425>
+</td><td id=case-1425>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/713c4f96c2.gif width=276>][g]\
 [全身与半身双参考绑定][g]\
@@ -367,12 +372,12 @@ WebGL 角色拆层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0dd5f594d.gif width=276>][g]\
 [六层立绘与四种表情][g]\
 [@VFXDESK](usecases/zh-CN/nb3-1426.md)
-</td><td id=case-1427>
+</td></tr><tr><td id=case-1427>
 
 [<img src=../assets/nb3/1427.jpg width=276>\
 五套中文角色包][g]\
 [@Sonata1015](usecases/zh-CN/nb3-1427.md)
-</td></tr><tr><td id=case-1428>
+</td><td id=case-1428>
 
 [<img src=../assets/nb3/1428.jpg width=276>\
 四套美版角色绑定][g]\
@@ -382,12 +387,12 @@ WebGL 角色拆层][g]\
 [<img src=../assets/nb3/1429.jpg width=276>\
 Leo 的三档口型][g]\
 [@qhgksdlrrj24-cyber](usecases/zh-CN/nb3-1429.md)
-</td><td id=case-1432>
+</td></tr><tr><td id=case-1432>
 
 [<img src=../assets/nb3/1432.jpg width=276>\
 Muse 头像底图][g]\
 [@riddi0908](usecases/zh-CN/nb3-1432.md)
-</td></tr><tr><td id=case-1449>
+</td><td id=case-1449>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40932df5ac.gif width=276>][g]\
 [NOA 二维与三维同台][g]\
@@ -397,12 +402,12 @@ Muse 头像底图][g]\
 [<img src=../assets/nb3/1325.jpg width=276>\
 从 32 个拆件到 51 层][g]\
 [@Fenglin-Maple](usecases/zh-CN/nb3-1325.md)
-</td><td id=case-1327>
+</td></tr><tr><td id=case-1327>
 
 [<img src=../assets/nb3/1327.jpg width=276>\
 真寻的四轮拆件][g]\
 [@DarkTama](usecases/zh-CN/nb3-1327.md)
-</td></tr><tr><td id=case-1328>
+</td><td id=case-1328>
 
 [<img src=../assets/nb3/1328.jpg width=276>\
 水手服大肥鱼 Q 版][g]\
@@ -412,12 +417,12 @@ Muse 头像底图][g]\
 [<img src=../assets/nb3/1329.jpg width=276>\
 千问的贝雷帽与辫子][g]\
 [@guxixi278](usecases/zh-CN/nb3-1329.md)
-</td><td id=case-1330>
+</td></tr><tr><td id=case-1330>
 
 [<img src=../assets/nb3/1330.jpg width=276>\
 大肥鱼常规比例拆层][g]\
 [@guxixi278](usecases/zh-CN/nb3-1330.md)
-</td></tr><tr><td id=case-1207>
+</td><td id=case-1207>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aa90958c2.gif width=276>][g]\
 [眼神先行的回眸][g]\
@@ -427,12 +432,12 @@ Muse 头像底图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32a4eb47bc.gif width=276>][g]\
 [狐耳角色鼓腮][g]\
 [@Elyvsaya](usecases/zh-CN/nb3-1208.md)
-</td><td id=case-1209>
+</td></tr><tr><td id=case-1209>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40c11ca028.gif width=276>][g]\
 [缎带延迟摆动][g]\
 [@shinshin86](usecases/zh-CN/nb3-1209.md)
-</td></tr><tr><td id=case-1210>
+</td><td id=case-1210>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c390491dcf.gif width=276>][g]\
 [捏脸与实时打光][g]\
@@ -442,12 +447,12 @@ Muse 头像底图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/666697f72f.gif width=276>][g]\
 [立绘转动的纵深感][g]\
 [@PSueoka55133](usecases/zh-CN/nb3-1211.md)
-</td><td id=case-1212>
+</td></tr><tr><td id=case-1212>
 
 [<img src=../assets/nb3/1212.jpg width=276>\
 表情参考图][g]\
 [@RUsaginee3](usecases/zh-CN/nb3-1212.md)
-</td></tr><tr><td id=case-1213>
+</td><td id=case-1213>
 
 [<img src=../assets/nb3/1213.jpg width=276>\
 绑定光照深度图][g]\
@@ -457,12 +462,12 @@ Muse 头像底图][g]\
 [<img src=../assets/nb3/1214.jpg width=276>\
 鲸鲸的 48 层拆件][g]\
 [@Hidcote](usecases/zh-CN/nb3-1214.md)
-</td><td id=case-1215>
+</td></tr><tr><td id=case-1215>
 
 [<img src=../assets/nb3/1215.jpg width=276>\
 KKY 的 50 个部件][g]\
 [@InaniPupp](usecases/zh-CN/nb3-1215.md)
-</td></tr><tr><td id=case-1102>
+</td><td id=case-1102>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2915384bd.gif width=276>][g]\
 [43 层与 58 个参数][g]\
@@ -472,12 +477,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0f8686e1a5.gif width=276>][g]\
 [侧脸口型校准][g]\
 [@hii_studio_jp](usecases/zh-CN/nb3-1103.md)
-</td><td id=case-1104>
+</td></tr><tr><td id=case-1104>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8af747f4ce.gif width=276>][g]\
 [八秒眨眼循环][g]\
 [@TqMiracle18260](usecases/zh-CN/nb3-1104.md)
-</td></tr><tr><td id=case-1105>
+</td><td id=case-1105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6486721f92.gif width=276>][g]\
 [耳朵与尾巴的摆动][g]\
@@ -487,12 +492,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16d9bf78ca.gif width=276>][g]\
 [直播角色叠层][g]\
 [@lolkain](usecases/zh-CN/nb3-1106.md)
-</td><td id=case-1107>
+</td></tr><tr><td id=case-1107>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edb3ff845.gif width=276>][g]\
 [鼠标牵动皮影][g]\
 [@yihui_indie](usecases/zh-CN/nb3-1107.md)
-</td></tr><tr><td id=case-1185>
+</td><td id=case-1185>
 
 [<img src=../assets/nb3/1185.jpg width=276>\
 莉莉的 38 层立绘][g]\
@@ -502,12 +507,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e8682e87ae.gif width=276>][g]\
 [兜帽与提灯][g]\
 [@feezzz](usecases/zh-CN/nb3-1186.md)
-</td><td id=case-1187>
+</td></tr><tr><td id=case-1187>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f2e9dffb42.gif width=276>][g]\
 [九阶眨眼][g]\
 [@HGNICK](usecases/zh-CN/nb3-1187.md)
-</td></tr><tr><td id=case-966>
+</td><td id=case-966>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16fd398d63.gif width=276>][g]\
 [手机拆出77个部件][g]\
@@ -517,12 +522,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c51644d59.gif width=276>][g]\
 [手机眨眼跟踪][g]\
 [@parumezan6](usecases/zh-CN/nb3-967.md)
-</td><td id=case-968>
+</td></tr><tr><td id=case-968>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8561f5de.gif width=276>][g]\
 [18层表情驱动][g]\
 [@ryuyen316](usecases/zh-CN/nb3-968.md)
-</td></tr><tr><td id=case-969>
+</td><td id=case-969>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/edb9d5b7f2.gif width=276>][g]\
 [导出直播模型][g]\
@@ -532,12 +537,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439e27ae3b.gif width=276>][g]\
 [OBS 透明表情层][g]\
 [@Elyvsaya](usecases/zh-CN/nb3-970.md)
-</td><td id=case-971>
+</td></tr><tr><td id=case-971>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1009394fd.gif width=276>][g]\
 [摄像头手势跟踪][g]\
 [@jjjContinue](usecases/zh-CN/nb3-971.md)
-</td></tr><tr><td id=case-972>
+</td><td id=case-972>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/439bbc9222.gif width=276>][g]\
 [会说话的看板][g]\
@@ -547,12 +552,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4cbaae582.gif width=276>][g]\
 [重制虚拟形象][g]\
 [@michanelm](usecases/zh-CN/nb3-973.md)
-</td><td id=case-974>
+</td></tr><tr><td id=case-974>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f08aaa02.gif width=276>][g]\
 [PSD 动态绑定][g]\
 [@TJJ_Investing](usecases/zh-CN/nb3-974.md)
-</td></tr><tr><td id=case-975>
+</td><td id=case-975>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f68f748b35.gif width=276>][g]\
 [自动操作 Cubism][g]\
@@ -562,12 +567,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/22cc03c9f7.gif width=276>][g]\
 [双角色网页绑定][g]\
 [@cyhhuan](usecases/zh-CN/nb3-976.md)
-</td><td id=case-977>
+</td></tr><tr><td id=case-977>
 
 [<img src=../assets/nb3/977.jpg width=276>\
 嘴形叠加][g]\
 [@mitkusa](usecases/zh-CN/nb3-977.md)
-</td></tr><tr><td id=case-978>
+</td><td id=case-978>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/659989ba88.gif width=276>][g]\
 [口型边缘修复][g]\
@@ -577,12 +582,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d50f3f8d9f.gif width=276>][g]\
 [手臂错位][g]\
 [@Neko_ai_p](usecases/zh-CN/nb3-979.md)
-</td><td id=case-980>
+</td></tr><tr><td id=case-980>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbec267b13.jpg width=276>\
 脸部裁切对照][g]\
 [@Neko_ai_p](usecases/zh-CN/nb3-980.md)
-</td></tr><tr><td id=case-981>
+</td><td id=case-981>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5de0c50c3.gif width=276>][g]\
 [78层循环动画][g]\
@@ -592,12 +597,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57fff52315.gif width=276>][g]\
 [双向补光][g]\
 [@MAIOproject05](usecases/zh-CN/nb3-982.md)
-</td><td id=case-983>
+</td></tr><tr><td id=case-983>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec533634b6.gif width=276>][g]\
 [法线驱动光照][g]\
 [@MAIOproject05](usecases/zh-CN/nb3-983.md)
-</td></tr><tr><td id=case-984>
+</td><td id=case-984>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cc138443a.gif width=276>][g]\
 [刘海投影][g]\
@@ -607,12 +612,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e523ae47cc.gif width=276>][g]\
 [互动桌宠][g]\
 [@hhxk233](usecases/zh-CN/nb3-985.md)
-</td><td id=case-986>
+</td></tr><tr><td id=case-986>
 
 [<img src=../assets/nb3/986.jpg width=276>\
 表情部件直出][g]\
 [@CatRick_A](usecases/zh-CN/nb3-986.md)
-</td></tr><tr><td id=case-841>
+</td><td id=case-841>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e276b58d41.gif width=276>][g]\
 [22 部件网页角色][g]\
@@ -622,12 +627,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f26e0ef9d8.gif width=276>][g]\
 [14 层 WebGL 角色][g]\
 [@Seiya900608](usecases/zh-CN/nb3-842.md)
-</td><td id=case-843>
+</td></tr><tr><td id=case-843>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2498175a0.gif width=276>][g]\
 [从角色拆件到 MV][g]\
 [@hxhsandy](usecases/zh-CN/nb3-843.md)
-</td></tr><tr><td id=case-844>
+</td><td id=case-844>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/89618fbaf8.gif width=276>][g]\
 [音量驱动口型][g]\
@@ -637,12 +642,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cc83f4e147.gif width=276>][g]\
 [角色部件组装][g]\
 [@se_akina](usecases/zh-CN/nb3-845.md)
-</td><td id=case-846>
+</td></tr><tr><td id=case-846>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4c9f69e50.gif width=276>][g]\
 [发丝、视线与眨眼][g]\
 [@SushiNFTart](usecases/zh-CN/nb3-846.md)
-</td></tr><tr><td id=case-847>
+</td><td id=case-847>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/42a1e838b2.gif width=276>][g]\
 [为 Live2D 拆件][g]\
@@ -652,12 +657,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbab8c6513.gif width=276>][g]\
 [只用手机做角色][g]\
 [@CelestialLunaC](usecases/zh-CN/nb3-848.md)
-</td><td id=case-849>
+</td></tr><tr><td id=case-849>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4515fd291e.gif width=276>][g]\
 [虚拟酒吧店长][g]\
 [@uzumakichangam](usecases/zh-CN/nb3-849.md)
-</td></tr><tr><td id=case-850>
+</td><td id=case-850>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54248c1e26.gif width=276>][g]\
 [WebGL 语音伙伴][g]\
@@ -667,12 +672,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a619823dd.gif width=276>][g]\
 [桌面聊天伙伴][g]\
 [@turtleabyss](usecases/zh-CN/nb3-851.md)
-</td><td id=case-852>
+</td></tr><tr><td id=case-852>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/908043e86a.gif width=276>][g]\
 [虚拟主播动作测试][g]\
 [@UNfukashigi](usecases/zh-CN/nb3-852.md)
-</td></tr><tr><td id=case-853>
+</td><td id=case-853>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/254ce6dd89.gif width=276>][g]\
 [角色循环动效][g]\
@@ -682,12 +687,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9d3904464.gif width=276>][g]\
 [单张插画变角色][g]\
 [@sayhi2ai_jp](usecases/zh-CN/nb3-854.md)
-</td><td id=case-855>
+</td></tr><tr><td id=case-855>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3b1fc989a9.gif width=276>][g]\
 [角色绑定效果的局限][g]\
 [@OKAI_inin](usecases/zh-CN/nb3-855.md)
-</td></tr><tr><td id=case-819>
+</td><td id=case-819>
 
 [<img src=../assets/nb3/819.jpg width=276>\
 修复损坏的两层立绘][g]\
@@ -697,12 +702,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6040b7c767.gif width=276>][g]\
 [表情图层缺失][g]\
 [@HypedotStudio](usecases/zh-CN/nb3-816.md)
-</td><td id=case-789>
+</td></tr><tr><td id=case-789>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9325e5fd66.gif width=276>][g]\
 [三维表情应用][g]\
 [@DrawnDoDrama](usecases/zh-CN/nb3-789.md)
-</td></tr><tr><td id=case-785>
+</td><td id=case-785>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f7149c015.gif width=276>][g]\
 [低头时的发丝重力][g]\
@@ -712,12 +717,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/815582c3a4.gif width=276>][g]\
 [角色表情时间轴][g]\
 [@hii_studio_jp](usecases/zh-CN/nb3-762.md)
-</td><td id=case-741>
+</td></tr><tr><td id=case-741>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d07f0ac8d6.gif width=276>][g]\
 [Kawaii Shorts 配音角色][g]\
 [@nanaisaaaan](usecases/zh-CN/nb3-741.md)
-</td></tr><tr><td id=case-739>
+</td><td id=case-739>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da4f530eae.gif width=276>][g]\
 [3DGS 前台角色][g]\
@@ -727,12 +732,12 @@ KKY 的 50 个部件][g]\
 [<img src=../assets/nb3/724.jpg width=276>\
 角色变形失真][g]\
 [@serenamutsuki](usecases/zh-CN/nb3-724.md)
-</td><td id=case-723>
+</td></tr><tr><td id=case-723>
 
 [<img src=../assets/nb3/723.jpg width=276>\
 每次拆四个部件][g]\
 [@EnigmA61060363](usecases/zh-CN/nb3-723.md)
-</td></tr><tr><td id=case-722>
+</td><td id=case-722>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49272672e2.gif width=276>][g]\
 [Astra 变形循环][g]\
@@ -742,12 +747,12 @@ KKY 的 50 个部件][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/49ba804728.gif width=276>][g]\
 [修正耳机错位][g]\
 [@similarmet26508](usecases/zh-CN/nb3-716.md)
-</td><td id=case-715>
+</td></tr><tr><td id=case-715>
 
 [<img src=../assets/nb3/715.jpg width=276>\
 Antigravity 绑定记录][g]\
 [@sep_is_heim](usecases/zh-CN/nb3-715.md)
-</td></tr><tr><td id=case-714>
+</td><td id=case-714>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a430f049e2.gif width=276>][g]\
 [在 Iki 中驱动分层角色][g]\
@@ -757,12 +762,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0be98f305.gif width=276>][g]\
 [个人虚拟形象测试][g]\
 [@miihi_akizuki](usecases/zh-CN/nb3-713.md)
-</td><td id=case-710>
+</td></tr><tr><td id=case-710>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/355a1339b8.gif width=276>][g]\
 [12 秒无缝角色循环][g]\
 [@makeryinc](usecases/zh-CN/nb3-710.md)
-</td></tr><tr><td id=case-709>
+</td><td id=case-709>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6ba5036df.gif width=276>][g]\
 [Live2D 动作小样][g]\
@@ -772,12 +777,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77022c28ee.gif width=276>][g]\
 [用关键帧补救口型][g]\
 [@Neko_ai_p](usecases/zh-CN/nb3-708.md)
-</td><td id=case-707>
+</td></tr><tr><td id=case-707>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57ab45cc17.gif width=276>][g]\
 [用 Claude Code 驱动角色][g]\
 [@Bianca_AIart_mu](usecases/zh-CN/nb3-707.md)
-</td></tr><tr><td id=case-706>
+</td><td id=case-706>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0a3a50e1ca.gif width=276>][g]\
 [点击切换角色表情][g]\
@@ -787,12 +792,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be063a79b5.gif width=276>][g]\
 [单页 HTML 面捕][g]\
 [@masamunecode](usecases/zh-CN/nb3-705.md)
-</td><td id=case-702>
+</td></tr><tr><td id=case-702>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c37b78d135.gif width=276>][g]\
 [单图绑定教程][g]\
 [@coffeecake6124](usecases/zh-CN/nb3-702.md)
-</td></tr><tr><td id=case-701>
+</td><td id=case-701>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0258c92dfe.gif width=276>][g]\
 [带口型同步的视觉小说][g]\
@@ -802,12 +807,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ea4c44ef9.gif width=276>][g]\
 [对比两种头发绑定][g]\
 [@vm3jp6u04](usecases/zh-CN/nb3-694.md)
-</td><td id=case-693>
+</td></tr><tr><td id=case-693>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccd8b64260.gif width=276>][g]\
 [给 44 层角色实时打光][g]\
 [@pengx17](usecases/zh-CN/nb3-693.md)
-</td></tr><tr><td id=case-692>
+</td><td id=case-692>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27626460cc.gif width=276>][g]\
 [九向视线控制][g]\
@@ -817,12 +822,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/986a6fb8c9.gif width=276>][g]\
 [WebGL2 摄像头面捕][g]\
 [@vonzoxo](usecases/zh-CN/nb3-691.md)
-</td><td id=case-665>
+</td></tr><tr><td id=case-665>
 
 [<img src=../assets/nb3/665.jpg width=276>\
 制作支持头部追踪的虚拟形象素材][g]\
 [@ZziorizZz](usecases/zh-CN/665.md)
-</td></tr><tr><td id=case-664>
+</td><td id=case-664>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ad28b2e67.gif width=276>][g]\
 [为讲解视频制作虚拟主播头像][g]\
@@ -832,12 +837,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5b20b1f7c0.gif width=276>][g]\
 [在 Claude 编写的查看器里驱动分层立绘][g]\
 [@tdk_yori](usecases/zh-CN/663.md)
-</td><td id=case-662>
+</td></tr><tr><td id=case-662>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf435cbeb9.gif width=276>][g]\
 [用 14 层素材制作浏览器 Live2D 皮套][g]\
 [@ZYmvh](usecases/zh-CN/662.md)
-</td></tr><tr><td id=case-639>
+</td><td id=case-639>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ee2f4e600.gif width=276>][g]\
 [用 Nano Banana 和 Antigravity 驱动立绘][g]\
@@ -847,12 +852,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43c39aa365.gif width=276>][g]\
 [实时试玩面捕头像][g]\
 [@cheerselflin](usecases/zh-CN/638.md)
-</td><td id=case-637>
+</td></tr><tr><td id=case-637>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3571fd4814.gif width=276>][g]\
 [局部替换皮套闭眼和嘴型][g]\
 [@yukidaruma05329](usecases/zh-CN/637.md)
-</td></tr><tr><td id=case-636>
+</td><td id=case-636>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4cc3ec7c30.gif width=276>][g]\
 [为原创鲸鱼娘汐未央绑定头像][g]\
@@ -862,12 +867,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/741af4dbb6.gif width=276>][g]\
 [用 EvoLink Live2D Skill 生成交互头像][g]\
 [@EvoLinkAi](usecases/zh-CN/635.md)
-</td><td id=case-596>
+</td></tr><tr><td id=case-596>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e449bc55e1.gif width=276>][g]\
 [用分层人像做会眨眼的头像][g]\
 [@ojigineko_tips](usecases/zh-CN/596.md)
-</td></tr><tr><td id=case-595>
+</td><td id=case-595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0db414ab50.gif width=276>][g]\
 [用独立请求逐个拆 Live2D 部件][g]\
@@ -877,12 +882,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54e5a20ce6.gif width=276>][g]\
 [拆分本地生成立绘并接入实时面捕][g]\
 [@DiffFromhesh](usecases/zh-CN/531.md)
-</td><td id=case-530>
+</td></tr><tr><td id=case-530>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/13d4966a07.gif width=276>][g]\
 [用原生 HTML 和 JavaScript 绑定 2D 素材][g]\
 [@21stSellout](usecases/zh-CN/530.md)
-</td></tr><tr><td id=case-529>
+</td><td id=case-529>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e4750f5fe2.gif width=276>][g]\
 [用 Codex 绑定虚拟形象][g]\
@@ -892,12 +897,12 @@ Antigravity 绑定记录][g]\
 [<img src=../assets/nb3/528.jpg width=276>\
 先拆 Live2D 图层再手工修整][g]\
 [@sylanko](usecases/zh-CN/528.md)
-</td><td id=case-527>
+</td></tr><tr><td id=case-527>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0caf70082.gif width=276>][g]\
 [用四张素材和单个 HTML 驱动头像][g]\
 [@nekomenboost](usecases/zh-CN/527.md)
-</td></tr><tr><td id=case-526>
+</td><td id=case-526>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d082f7d491.gif width=276>][g]\
 [把游戏角色转成 Live2D 头像][g]\
@@ -907,12 +912,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fbbc6de18.gif width=276>][g]\
 [在 Antigravity 制作口型同步头像][g]\
 [@shibaDoggs](usecases/zh-CN/525.md)
-</td><td id=case-524>
+</td></tr><tr><td id=case-524>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d1b6b7252f.gif width=276>][g]\
 [用 ElevenLabs 为分层虚拟主播配音][g]\
 [@niramayo2096](usecases/zh-CN/524.md)
-</td></tr><tr><td id=case-523>
+</td><td id=case-523>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe74cf91be.gif width=276>][g]\
 [做一个能导出表情的网页角色工坊][g]\
@@ -922,12 +927,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3f44ee6661.gif width=276>][g]\
 [给狐狸头像加上可转动鼻部][g]\
 [@Elyvsaya](usecases/zh-CN/522.md)
-</td><td id=case-521>
+</td></tr><tr><td id=case-521>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36c2e3d1a1.gif width=276>][g]\
 [用分层素材升级 Agent 桌宠][g]\
 [@ai_edisonZ](usecases/zh-CN/521.md)
-</td></tr><tr><td id=case-520>
+</td><td id=case-520>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ed2179a0b.gif width=276>][g]\
 [把虚拟形象拆成 25 个 RGBA 部件][g]\
@@ -937,12 +942,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/437ed74899.gif width=276>][g]\
 [给 4K 虚拟角色接入摄像头面捕][g]\
 [@shokupan_yu](usecases/zh-CN/519.md)
-</td><td id=case-518>
+</td></tr><tr><td id=case-518>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90b2b35b54.gif width=276>][g]\
 [用大透视立绘复现 Live2D 工作台][g]\
 [@Felixlmjz](usecases/zh-CN/518.md)
-</td></tr><tr><td id=case-517>
+</td><td id=case-517>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac53302274.gif width=276>][g]\
 [用摄像头驱动 44 部件头像][g]\
@@ -952,12 +957,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86347b572d.gif width=276>][g]\
 [用坐标锁定对齐 Live2D 图层][g]\
 [@Peter05704721](usecases/zh-CN/516.md)
-</td><td id=case-509>
+</td></tr><tr><td id=case-509>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e32b2a04e3.gif width=276>][g]\
 [按部位把 Live2D 立绘拆成 34 层][g]\
 [@videoai_otaku](usecases/zh-CN/509.md)
-</td></tr><tr><td id=case-508>
+</td><td id=case-508>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ff89e7b7b.gif width=276>][g]\
 [用 29 个 PNG 部件在 Godot 里绑定复古动画角色][g]\
@@ -967,12 +972,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0c3ed7c233.gif width=276>][g]\
 [自动规划并拆分 Live2D 图层][g]\
 [@mingzi206](usecases/zh-CN/507.md)
-</td><td id=case-506>
+</td></tr><tr><td id=case-506>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2345fd9f8.gif width=276>][g]\
 [用一张参考图做 28 部件的 WebGL 皮套][g]\
 [@Mulight](usecases/zh-CN/506.md)
-</td></tr><tr><td id=case-502>
+</td><td id=case-502>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/977d2d2c7d.gif width=276>][g]\
 [测试复杂姿势下的角色拆件][g]\
@@ -982,12 +987,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e5ddab68a.gif width=276>][g]\
 [在 Live2D 拆件应用中检查 18 个部件][g]\
 [@pokomko127](usecases/zh-CN/501.md)
-</td><td id=case-500>
+</td></tr><tr><td id=case-500>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ae9f552b.gif width=276>][g]\
 [用音频音量驱动 SVG 角色口型][g]\
 [@piyoroppi](usecases/zh-CN/500.md)
-</td></tr><tr><td id=case-499>
+</td><td id=case-499>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d22a8d6133.gif width=276>][g]\
 [用 WebGL 做分层游戏角色待机动作][g]\
@@ -997,12 +1002,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436380cc44.gif width=276>][g]\
 [把 14 层角色做成会说话的自我介绍][g]\
 [@GeekCatX](usecases/zh-CN/498.md)
-</td><td id=case-497>
+</td></tr><tr><td id=case-497>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bda568b7c3.gif width=276>][g]\
 [在 Cubism Editor 绑定拆好的角色图层][g]\
 [@naoyuki_okada](usecases/zh-CN/497.md)
-</td></tr><tr><td id=case-496>
+</td><td id=case-496>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db90330c5b.gif width=276>][g]\
 [给拆件角色加上摄像头面捕][g]\
@@ -1012,12 +1017,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/213f43ba4b.jpg width=276>\
 做一个可以在 OBS 录口播的虚拟形象][g]\
 [@Re7_AI](usecases/zh-CN/463.md)
-</td><td id=case-473>
+</td></tr><tr><td id=case-473>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d02294a2f.gif width=276>][g]\
 [从立绘拆出三十多层再驱动虚拟角色][g]\
 [@AIiswonder](usecases/zh-CN/473.md)
-</td></tr><tr><td id=case-450>
+</td><td id=case-450>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1257f066e7.gif width=276>][g]\
 [把皮影角色搭成可动的 2D 模型][g]\
@@ -1027,12 +1032,12 @@ Antigravity 绑定记录][g]\
 [<img src=../assets/nb3/429.jpg width=276>\
 为 Live2D 切分并补全遮挡部件][g]\
 [@sayaka_aiart](usecases/zh-CN/429.md)
-</td><td id=case-424>
+</td></tr><tr><td id=case-424>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/40b597dcfa.gif width=276>][g]\
 [给游戏准备动态角色立绘][g]\
 [@IHayato](usecases/zh-CN/424.md)
-</td></tr><tr><td id=case-399>
+</td><td id=case-399>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c809665688.gif width=276>][g]\
 [用分层素材制作待机动作][g]\
@@ -1042,12 +1047,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d5ae945cfd.gif width=276>][g]\
 [制作十层赛博蜂后互动角色][g]\
 [@Pulsar_K_AI](usecases/zh-CN/301.md)
-</td><td id=case-290>
+</td></tr><tr><td id=case-290>
 
 [<img src=../assets/nb3/290.jpg width=276>\
 用一张静图制作带花瓣物理的动效][g]\
 [@jorgecif](usecases/zh-CN/290.md)
-</td></tr><tr><td id=case-284>
+</td><td id=case-284>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/668c021854.gif width=276>][g]\
 [浏览器角色绑定的大幅转头测试][g]\
@@ -1057,12 +1062,12 @@ Antigravity 绑定记录][g]\
 [<img src=../assets/nb3/215.jpg width=276>\
 用四层素材在 HTML 实现动态吉祥物][g]\
 [@sotongshi](usecases/zh-CN/215.md)
-</td><td id=case-169>
+</td></tr><tr><td id=case-169>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/135e2d9d1d.gif width=276>][g]\
 [单张设定图拆出 47 个部件并接入面捕][g]\
 [@misakagogogo](usecases/zh-CN/169.md)
-</td></tr><tr><td id=case-170>
+</td><td id=case-170>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7548f00e3d.gif width=276>][g]\
 [给鲸鱼角色加上视线追踪和尾部摆动][g]\
@@ -1072,12 +1077,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/54aa11fde9.jpg width=276>\
 用 KomaRig 把立绘变成可交互角色][g]\
 [@iamai_omni](usecases/zh-CN/171.md)
-</td><td id=case-172>
+</td></tr><tr><td id=case-172>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b6797d5b.gif width=276>][g]\
 [用 LivLiv 为平面角色自动绑定][g]\
 [@yeko_L](usecases/zh-CN/172.md)
-</td></tr><tr><td id=case-37>
+</td><td id=case-37>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9328cb8a56.gif width=276>][g]\
 [让一张插画里的角色动起来][g]\
@@ -1087,12 +1092,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7f7aefa0b9.gif width=276>][g]\
 [用 WebGL 网格驱动拆分的角色图层][g]\
 [@kumi0708](usecases/zh-CN/173.md)
-</td><td id=case-98>
+</td></tr><tr><td id=case-98>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c28f476adb.gif width=276>][g]\
 [在纯 HTML 和 JavaScript 里演示素材绑定][g]\
 [@dextune](usecases/zh-CN/98.md)
-</td></tr><tr><td id=case-41>
+</td><td id=case-41>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6975e03459.gif width=276>][g]\
 [在 Gemini Task 里制作虚拟形象][g]\
@@ -1102,12 +1107,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c26a23022.gif width=276>][g]\
 [从单张角色图到 Live2D 风格演示][g]\
 [@Majin_AppSheet](usecases/zh-CN/40.md)
-</td><td id=case-43>
+</td></tr><tr><td id=case-43>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1df35f9b3.gif width=276>][g]\
 [带电光服装的角色动画][g]\
 [@nemumusitocha](usecases/zh-CN/43.md)
-</td></tr><tr><td id=case-174>
+</td><td id=case-174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48922b4505.gif width=276>][g]\
 [逐件生成角色素材并组装成 18 层 PSD][g]\
@@ -1117,12 +1122,12 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3e5eefb031.gif width=276>][g]\
 [将 Muse 角色原型接入聊天与语音][g]\
 [@memuringo7544](usecases/zh-CN/175.md)
-</td><td id=case-38>
+</td></tr><tr><td id=case-38>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7ed7e1293.gif width=276>][g]\
 [把一个角色拆成 17 层要多少钱？][g]\
 [@rickye55](usecases/zh-CN/38.md)
-</td></tr><tr><td id=case-42>
+</td><td id=case-42>
 
 [<img src=../assets/nb3/42.jpg width=276>\
 角色特效能否与身体分开？][g]\
@@ -1132,14 +1137,14 @@ Antigravity 绑定记录][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9512d2114.gif width=276>][g]\
 [一次 API 调用拆开角色部件][g]\
 [@yugen_matuni](usecases/zh-CN/47.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="web"></a>
 
 ## 🌐 网页设计
 
-[视差网页](#web-parallax) (50) · [交互式网页](#web-interactive) (147)
+[视差网页](#web-parallax) (51) · [交互式网页](#web-interactive) (147)
 
 <a id="web-parallax"></a>
 
@@ -1161,7 +1166,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 </details>
 
 <table><tbody valign=top>
-<tr><td id=case-2473 width=33%>
+<tr><td id=case-2499 width=33%>
+
+[<img src=../assets/nb3/2499.jpg width=276>\
+黄昏建筑四层视差][g]\
+[@hunydev](usecases/zh-CN/nb3-2499.md)
+</td><td id=case-2473 width=33%>
 
 [<img src=../assets/nb3/2473.jpg width=276>\
 天文台滚动视差][g]\
@@ -1171,12 +1181,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf9f4dc62b3.gif width=276>][g]\
 [五层火箭视差][g]\
 [@ryanlanciaux](usecases/zh-CN/nb3-2452.md)
-</td><td id=case-2453 width=33%>
+</td></tr><tr><td id=case-2453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f13b3ecfe1da.gif width=276>][g]\
 [山峰热气球][g]\
 [@rubenstom](usecases/zh-CN/nb3-2453.md)
-</td></tr><tr><td id=case-94>
+</td><td id=case-94>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f5d48dc84a.gif width=276>][g]\
 [把一张照片拆成网页滚动视差][g]\
@@ -1186,12 +1196,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d165633d.gif width=276>][g]\
 [分层视差][g]\
 [@vasquez343](usecases/zh-CN/nb3-2274.md)
-</td><td id=case-2117>
+</td></tr><tr><td id=case-2117>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0908bd8645.gif width=276>][g]\
 [分层视差 · 冰城纪][g]\
 [@fng958075918031](usecases/zh-CN/nb3-2117.md)
-</td></tr><tr><td id=case-2216>
+</td><td id=case-2216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/444bbd3d21.gif width=276>][g]\
 [分层视差 · 21][g]\
@@ -1201,27 +1211,27 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c39b39341a.gif width=276>][g]\
 [图层拆分 · ☕][g]\
 [@jaiatecontar](usecases/zh-CN/nb3-2018.md)
-</td><td id=case-2019>
+</td></tr><tr><td id=case-2019>
 
 [<img src=../assets/nb3/2019.jpg width=276>\
 分层视差 · First Light][g]\
 [@tylerprogramming](usecases/zh-CN/nb3-2019.md)
-</td></tr><tr><td id=case-2020>
+</td><td id=case-2020>
 
 [<img src=../assets/nb3/2020.jpg width=276>\
 建筑设计研究 · Vermare][g]\
 [@kanada9832-droid](usecases/zh-CN/nb3-2020.md)
 </td><td id=case-1909>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153bbd1a96.jpg width=276>\
+[<img src=../assets/nb3/1909.jpg width=276>\
 图层拆分 · Moonlit Village][g]\
 [@svilotti-od](usecases/zh-CN/nb3-1909.md)
-</td><td id=case-1759>
+</td></tr><tr><td id=case-1759>
 
 [<img src=../assets/nb3/1759.jpg width=276>\
 图层拆分 · ATLAS][g]\
 [@riadandany](usecases/zh-CN/nb3-1759.md)
-</td></tr><tr><td id=case-1760>
+</td><td id=case-1760>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20ad90e84c.gif width=276>][g]\
 [深度图 · Weave][g]\
@@ -1231,12 +1241,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c278d1561.gif width=276>][g]\
 [云端列车][g]\
 [@evanpunk2077](usecases/zh-CN/nb3-1796.md)
-</td><td id=case-1817>
+</td></tr><tr><td id=case-1817>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33ff496be5.gif width=276>][g]\
 [深度图 · Gemini Neon][g]\
 [@thebuggeddev](usecases/zh-CN/nb3-1817.md)
-</td></tr><tr><td id=case-1714>
+</td><td id=case-1714>
 
 [<img src=../assets/nb3/1714.jpg width=276>\
 游戏页面的三层滚动视差][g]\
@@ -1246,12 +1256,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dcbe4ed3c5.gif width=276>][g]\
 [滚动山景中的固定冲锋衣][g]\
 [@FLX-357](usecases/zh-CN/nb3-1669.md)
-</td><td id=case-1557>
+</td></tr><tr><td id=case-1557>
 
 [<img src=../assets/nb3/1557.jpg width=276>\
 随视点变化的画廊][g]\
 [@Wesley-D5](usecases/zh-CN/nb3-1557.md)
-</td></tr><tr><td id=case-1439>
+</td><td id=case-1439>
 
 [<img src=../assets/nb3/1439.jpg width=276>\
 咖啡网页滚动序列][g]\
@@ -1261,12 +1271,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4beb22cae.jpg width=276>\
 芡实产地滚动叙事][g]\
 [@ashlex21](usecases/zh-CN/nb3-1332.md)
-</td><td id=case-1342>
+</td></tr><tr><td id=case-1342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c17d519290.gif width=276>][g]\
 [标题从主体背后穿过][g]\
 [@JonMacBiz](usecases/zh-CN/nb3-1342.md)
-</td></tr><tr><td id=case-1344>
+</td><td id=case-1344>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d762bc85.gif width=276>][g]\
 [滚动驱动单图][g]\
@@ -1276,12 +1286,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c4e1c3111.gif width=276>][g]\
 [水晶蓄能滚动序列][g]\
 [@aibiceps](usecases/zh-CN/nb3-1345.md)
-</td><td id=case-1216>
+</td></tr><tr><td id=case-1216>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c53bb1b18c.gif width=276>][g]\
 [滚动视差技能][g]\
 [@adrien_ninet](usecases/zh-CN/nb3-1216.md)
-</td></tr><tr><td id=case-1108>
+</td><td id=case-1108>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/181448dcd1.gif width=276>][g]\
 [分层个人网站][g]\
@@ -1291,12 +1301,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae9861e0fa.gif width=276>][g]\
 [桌面景深鱼缸][g]\
 [@FiniYang](usecases/zh-CN/nb3-1114.md)
-</td><td id=case-987>
+</td></tr><tr><td id=case-987>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eacf2e775a.gif width=276>][g]\
 [清明上河图夜游][g]\
 [@jiangding01](usecases/zh-CN/nb3-987.md)
-</td></tr><tr><td id=case-858>
+</td><td id=case-858>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/25152780fc.gif width=276>][g]\
 [滚动拆解产品][g]\
@@ -1306,12 +1316,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1fcc6c63a7.gif width=276>][g]\
 [15 层视差网站][g]\
 [@sunset_evm](usecases/zh-CN/nb3-698.md)
-</td><td id=case-717>
+</td></tr><tr><td id=case-717>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6359f6932.gif width=276>][g]\
 [人物遮挡网页标题][g]\
 [@lucass0x](usecases/zh-CN/nb3-717.md)
-</td></tr><tr><td id=case-510>
+</td><td id=case-510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1664332bd2.gif width=276>][g]\
 [用六层素材做云海滚动网站][g]\
@@ -1321,12 +1331,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/11908731c4.gif width=276>][g]\
 [Claude 滚动网页][g]\
 [@himanshubuildss](usecases/zh-CN/nb3-718.md)
-</td><td id=case-711>
+</td></tr><tr><td id=case-711>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c74bdca0b3.gif width=276>][g]\
 [滚动视差纹理实验][g]\
 [@is_doro](usecases/zh-CN/nb3-711.md)
-</td></tr><tr><td id=case-699>
+</td><td id=case-699>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/caad16ed6b.gif width=276>][g]\
 [补全被挡住的格窗][g]\
@@ -1336,12 +1346,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/79e90e7579.gif width=276>][g]\
 [制作能跟随鼠标变化景深的产品网页][g]\
 [@WANGLIAO256442](usecases/zh-CN/618.md)
-</td><td id=case-562>
+</td></tr><tr><td id=case-562>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f34dd46b34.gif width=276>][g]\
 [用一句提示词做视差网页][g]\
 [@cohnen](usecases/zh-CN/562.md)
-</td></tr><tr><td id=case-558>
+</td><td id=case-558>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc8e21d76d.gif width=276>][g]\
 [用开源 Agent Skill 搭建滚动网站][g]\
@@ -1351,12 +1361,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9637472d67.gif width=276>][g]\
 [用一张房屋照片做视差网站][g]\
 [@mandy_mandex](usecases/zh-CN/557.md)
-</td><td id=case-556>
+</td></tr><tr><td id=case-556>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6a35fecf2f.gif width=276>][g]\
 [搭建四层视差光影交互页][g]\
 [@SRB0096](usecases/zh-CN/556.md)
-</td></tr><tr><td id=case-554>
+</td><td id=case-554>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/763c19fb31.gif width=276>][g]\
 [让照片图层跟随落地页滚动][g]\
@@ -1366,12 +1376,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a375dc3a36.gif width=276>][g]\
 [用五层素材制作 CSS 滚动首屏][g]\
 [@Moblacksoil](usecases/zh-CN/553.md)
-</td><td id=case-511>
+</td></tr><tr><td id=case-511>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d96f117b4.gif width=276>][g]\
 [把落地页标题放进前后两层之间][g]\
 [@ClaudeCode_UT](usecases/zh-CN/511.md)
-</td></tr><tr><td id=case-334>
+</td><td id=case-334>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d6f44039f9.gif width=276>][g]\
 [给网页视差首屏切换日夜][g]\
@@ -1381,12 +1391,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f85ea2c091.gif width=276>][g]\
 [用拆层照片制作滚动网页][g]\
 [@AlenS0910](usecases/zh-CN/316.md)
-</td><td id=case-312>
+</td></tr><tr><td id=case-312>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c246954cd8.gif width=276>][g]\
 [滚动拆开展示耳机结构的品牌页][g]\
 [@a_chmerev](usecases/zh-CN/312.md)
-</td></tr><tr><td id=case-265>
+</td><td id=case-265>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdcfa4520c.gif width=276>][g]\
 [宋代帐中香工艺视差网页][g]\
@@ -1396,12 +1406,12 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c5ba1610a3.gif width=276>][g]\
 [用透明图层搭建电影感滚动网页][g]\
 [@viktoroddy](usecases/zh-CN/211.md)
-</td><td id=case-176>
+</td></tr><tr><td id=case-176>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b15869df82.gif width=276>][g]\
 [用三层透明素材制作滚动视差网页][g]\
 [@awe0_io](usecases/zh-CN/176.md)
-</td></tr><tr><td id=case-115>
+</td><td id=case-115>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ecda041a7c.gif width=276>][g]\
 [复用 parallax skill 从图像素材搭滚动网页][g]\
@@ -1411,7 +1421,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/52cd179527.gif width=276>][g]\
 [用透明素材生成滚动视差网站][g]\
 [@genevieve\_\_h](usecases/zh-CN/96.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="web-interactive"></a>
@@ -1511,7 +1521,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [@idvorkin-ai-tools](usecases/zh-CN/nb3-2021.md)
 </td></tr><tr><td id=case-2022>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b741322b45.jpg width=276>\
+[<img src=../assets/nb3/2022.jpg width=276>\
 地图插画 · 江南][g]\
 [@sliday](usecases/zh-CN/nb3-2022.md)
 </td><td id=case-1910>
@@ -1521,7 +1531,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [@0xCharlota](usecases/zh-CN/nb3-1910.md)
 </td><td id=case-1911>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c0428c4cb.jpg width=276>\
+[<img src=../assets/nb3/1911.jpg width=276>\
 网页交互预览 · Neon][g]\
 [@evanpunk2077](usecases/zh-CN/nb3-1911.md)
 </td></tr><tr><td id=case-1912>
@@ -1546,7 +1556,7 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-usecases-library --skill nano-ban
 [@strapopovic](usecases/zh-CN/nb3-1758.md)
 </td><td id=case-1715>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6701dec622.jpg width=276>\
+[<img src=../assets/nb3/1715.jpg width=276>\
 拆开场景再移动光源][g]\
 [@jbrinso2](usecases/zh-CN/nb3-1715.md)
 </td><td id=case-1716>
@@ -2162,14 +2172,29 @@ Muse 聊天角色][g]\
 
 ## 🎮 游戏开发
 
-[精灵图与图集](#game-sprites) (100) · [可玩游戏](#game-playable) (78) · [场景与其他游戏素材](#game-scenes) (92)
+[精灵图与图集](#game-sprites) (103) · [可玩游戏](#game-playable) (79) · [场景与其他游戏素材](#game-scenes) (92)
 
 <a id="game-sprites"></a>
 
 ### 精灵图与图集
 
 <table><tbody valign=top>
-<tr><td id=case-2469 width=33%>
+<tr><td id=case-2492 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d0af1e1551a.gif width=276>][g]\
+[八方向挥剑][g]\
+[@fleshere](usecases/zh-CN/nb3-2492.md)
+</td><td id=case-2493 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d38226b0af24.gif width=276>][g]\
+[像素工程师行走][g]\
+[@lagudomeze](usecases/zh-CN/nb3-2493.md)
+</td><td id=case-2508 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce20338a88df.gif width=276>][g]\
+[像素角色喝茶][g]\
+[@cayden970207](usecases/zh-CN/nb3-2508.md)
+</td></tr><tr><td id=case-2469 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a1113948b8c.gif width=276>][g]\
 [发条蛙跳跃][g]\
@@ -2286,7 +2311,7 @@ Muse 聊天角色][g]\
 [@konstantinesanikidze1-stack](usecases/zh-CN/nb3-1913.md)
 </td><td id=case-1914>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b07a3de920.jpg width=276>\
+[<img src=../assets/nb3/1914.jpg width=276>\
 像素角色 · GPT × Gemini][g]\
 [@marcelinoribon](usecases/zh-CN/nb3-1914.md)
 </td></tr><tr><td id=case-1762>
@@ -2316,7 +2341,7 @@ Muse 聊天角色][g]\
 [@Bytea-TechLab](usecases/zh-CN/nb3-1772.md)
 </td><td id=case-1773>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a4732afa8b.jpg width=276>\
+[<img src=../assets/nb3/1773.jpg width=276>\
 多视图 · Meridiano Cero][g]\
 [@wesppp10](usecases/zh-CN/nb3-1773.md)
 </td></tr><tr><td id=case-1814>
@@ -2677,7 +2702,12 @@ Richa 街机动作][g]\
 ### 可玩游戏
 
 <table><tbody valign=top>
-<tr><td id=case-2478 width=33%>
+<tr><td id=case-2494 width=33%>
+
+[<img src=../assets/nb3/2494.jpg width=276>\
+无障碍出行选择题][g]\
+[@MM7-lab](usecases/zh-CN/nb3-2494.md)
+</td><td id=case-2478 width=33%>
 
 [<img src=../assets/nb3/2478.jpg width=276>\
 看图猜谜直播][g]\
@@ -2687,12 +2717,12 @@ Richa 街机动作][g]\
 [<img src=../assets/nb3/2450.jpg width=276>\
 六格拼图关卡][g]\
 [@samrahimi](usecases/zh-CN/nb3-2450.md)
-</td><td id=case-105 width=33%>
+</td></tr><tr><td id=case-105>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fcabce61f2.jpg width=276>\
 制作有三个英雄和多场 Boss 战的游戏][g]\
 [@LyalinDotCom](usecases/zh-CN/105.md)
-</td></tr><tr><td id=case-90>
+</td><td id=case-90>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7bf10f6700.gif width=276>][g]\
 [把一张图做成可玩的电子游戏][g]\
@@ -2702,12 +2732,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dddbbc8ad2.gif width=276>][g]\
 [可玩原型 · 01][g]\
 [@Arwfa27](usecases/zh-CN/nb3-2378.md)
-</td><td id=case-2426>
+</td></tr><tr><td id=case-2426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c50c2eba47.gif width=276>][g]\
 [可玩原型 · Moritsu][g]\
 [@tangelov_1989](usecases/zh-CN/nb3-2426.md)
-</td></tr><tr><td id=case-2128>
+</td><td id=case-2128>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d89f7ca28c.gif width=276>][g]\
 [像素角色 · Pixel Valley][g]\
@@ -2717,12 +2747,12 @@ Richa 街机动作][g]\
 [<img src=../assets/nb3/2129.jpg width=276>\
 可玩原型 · TaperTou][g]\
 [@loicdelaunay](usecases/zh-CN/nb3-2129.md)
-</td><td id=case-2130>
+</td></tr><tr><td id=case-2130>
 
 [<img src=../assets/nb3/2130.jpg width=276>\
 插画 · Cheeky Cabinet][g]\
 [@samrahimi](usecases/zh-CN/nb3-2130.md)
-</td></tr><tr><td id=case-2025>
+</td><td id=case-2025>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b817962eef.gif width=276>][g]\
 [法线贴图 · Thornbeak][g]\
@@ -2732,12 +2762,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94e1312a53.gif width=276>][g]\
 [可玩原型 · 寒灯雪驿][g]\
 [@ChrisHKAI](usecases/zh-CN/nb3-1915.md)
-</td><td id=case-1916>
+</td></tr><tr><td id=case-1916>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/099346f2d7.gif width=276>][g]\
 [可玩原型 · Godot][g]\
 [@honordevs](usecases/zh-CN/nb3-1916.md)
-</td></tr><tr><td id=case-1917>
+</td><td id=case-1917>
 
 [<img src=../assets/nb3/1917.jpg width=276>\
 可玩原型 · Bladestorm Arena][g]\
@@ -2747,12 +2777,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0df00c17f2.gif width=276>][g]\
 [可玩原型 · Three.js][g]\
 [@snrnow](usecases/zh-CN/nb3-1918.md)
-</td><td id=case-1919>
+</td></tr><tr><td id=case-1919>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6692bb906.gif width=276>][g]\
 [可玩原型 · Tripo][g]\
 [@luccacerf](usecases/zh-CN/nb3-1919.md)
-</td></tr><tr><td id=case-1766>
+</td><td id=case-1766>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09d052b9c0.gif width=276>][g]\
 [可玩原型 · Noel Overdrive][g]\
@@ -2762,12 +2792,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85073bbfbb.gif width=276>][g]\
 [可玩原型 · Godot 4][g]\
 [@fujiahuan0924](usecases/zh-CN/nb3-1767.md)
-</td><td id=case-1768>
+</td></tr><tr><td id=case-1768>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cbeb586b69.jpg width=276>\
+[<img src=../assets/nb3/1768.jpg width=276>\
 角色绑定 · Mixamo][g]\
 [@itaibenamram](usecases/zh-CN/nb3-1768.md)
-</td></tr><tr><td id=case-1720>
+</td><td id=case-1720>
 
 [<img src=../assets/nb3/1720.jpg width=276>\
 用贴纸布置蘑菇小屋][g]\
@@ -2777,12 +2807,12 @@ Richa 街机动作][g]\
 [<img src=../assets/nb3/1721.jpg width=276>\
 五处怪谈现场的双人纸牌游戏][g]\
 [@curt-ko](usecases/zh-CN/nb3-1721.md)
-</td><td id=case-1723>
+</td></tr><tr><td id=case-1723>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d2c901ffe.jpg width=276>\
+[<img src=../assets/nb3/1723.jpg width=276>\
 带编程谜题的拜占庭平台游戏][g]\
 [@piotrwolkowski](usecases/zh-CN/nb3-1723.md)
-</td></tr><tr><td id=case-1674>
+</td><td id=case-1674>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b06014aa68.gif width=276>][g]\
 [卡牌插画与玩法代码分工][g]\
@@ -2792,12 +2822,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/905114f338.jpg width=276>\
 民主主题找不同][g]\
 [@mattsue1003](usecases/zh-CN/nb3-1565.md)
-</td><td id=case-1566>
+</td></tr><tr><td id=case-1566>
 
 [<img src=../assets/nb3/1566.jpg width=276>\
 希腊小岛上的四只气球][g]\
 [@detherionx](usecases/zh-CN/nb3-1566.md)
-</td></tr><tr><td id=case-1567>
+</td><td id=case-1567>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6ec08807b8.jpg width=276>\
 火山竞技场对决][g]\
@@ -2807,12 +2837,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e038405beb.gif width=276>][g]\
 [复古手游原型][g]\
 [@geniusendy](usecases/zh-CN/nb3-1591.md)
-</td><td id=case-1614>
+</td></tr><tr><td id=case-1614>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ca99668d2.gif width=276>][g]\
 [Godot 小镇 PlopTown][g]\
 [@indrazm](usecases/zh-CN/nb3-1614.md)
-</td></tr><tr><td id=case-1435>
+</td><td id=case-1435>
 
 [<img src=../assets/nb3/1435.jpg width=276>\
 隐日视觉小说][g]\
@@ -2822,12 +2852,12 @@ Richa 街机动作][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7b95da3ae.jpg width=276>\
 Unity 卷心菜救援][g]\
 [@mariadatlova8-glitch](usecases/zh-CN/nb3-1436.md)
-</td><td id=case-1451>
+</td></tr><tr><td id=case-1451>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f72545d3ae.gif width=276>][g]\
 [点灯人地牢][g]\
 [@zyinghai](usecases/zh-CN/nb3-1451.md)
-</td></tr><tr><td id=case-1453>
+</td><td id=case-1453>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9d8e5b0ec0.gif width=276>][g]\
 [全景天空下的雪橇][g]\
@@ -2837,12 +2867,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ea9b5733da.gif width=276>][g]\
 [可漫游的像素小镇][g]\
 [@That1AiGuy](usecases/zh-CN/nb3-1460.md)
-</td><td id=case-1335>
+</td></tr><tr><td id=case-1335>
 
 [<img src=../assets/nb3/1335.jpg width=276>\
 圣诞仓库解谜][g]\
 [@CharlyCastrejon](usecases/zh-CN/nb3-1335.md)
-</td></tr><tr><td id=case-1353>
+</td><td id=case-1353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7166694865.gif width=276>][g]\
 [可探索的像素办公楼][g]\
@@ -2852,12 +2882,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e0aca9b91.gif width=276>][g]\
 [机器人跳跃测试][g]\
 [@lnbnghng1827351](usecases/zh-CN/nb3-1228.md)
-</td><td id=case-1229>
+</td></tr><tr><td id=case-1229>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b9e09622.gif width=276>][g]\
 [手势皮影戏][g]\
 [@soloplayer_lee](usecases/zh-CN/nb3-1229.md)
-</td></tr><tr><td id=case-1230>
+</td><td id=case-1230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/77eb560d20.gif width=276>][g]\
 [长廊横版游戏][g]\
@@ -2867,12 +2897,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0636dffb02.gif width=276>][g]\
 [漫步浮世绘][g]\
 [@ohmygameai](usecases/zh-CN/nb3-1231.md)
-</td><td id=case-1232>
+</td></tr><tr><td id=case-1232>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8513584edc.gif width=276>][g]\
 [空中切换画风][g]\
 [@sunset_evm](usecases/zh-CN/nb3-1232.md)
-</td></tr><tr><td id=case-1233>
+</td><td id=case-1233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfa977d140.gif width=276>][g]\
 [柴犬步态参考][g]\
@@ -2882,12 +2912,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/162002d9d5.gif width=276>][g]\
 [Neon Order 地图][g]\
 [@\_\_orderandchaos](usecases/zh-CN/nb3-1234.md)
-</td><td id=case-1239>
+</td></tr><tr><td id=case-1239>
 
 [<img src=../assets/nb3/1239.jpg width=276>\
 赤霄客栈表情立绘][g]\
 [@byronzen](usecases/zh-CN/nb3-1239.md)
-</td></tr><tr><td id=case-1119>
+</td><td id=case-1119>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f39edf165.gif width=276>][g]\
 [双屏喵剑物语][g]\
@@ -2897,12 +2927,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6d84fbbb02.gif width=276>][g]\
 [横版游戏生成器][g]\
 [@KenTheRogers](usecases/zh-CN/nb3-1120.md)
-</td><td id=case-1121>
+</td></tr><tr><td id=case-1121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7190f77aca.gif width=276>][g]\
 [微积分视觉小说][g]\
 [@AlexTanbz](usecases/zh-CN/nb3-1121.md)
-</td></tr><tr><td id=case-1122>
+</td><td id=case-1122>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/86195b255d.gif width=276>][g]\
 [鹈鹕竞技场][g]\
@@ -2912,12 +2942,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75766d0b35.gif width=276>][g]\
 [跨端二维游戏][g]\
 [@Pumpnasterr](usecases/zh-CN/nb3-1125.md)
-</td><td id=case-1096>
+</td></tr><tr><td id=case-1096>
 
 [<img src=../assets/nb3/1096.jpg width=276>\
 飞越安第斯屋顶的纸飞机][g]\
 [@dbanegasl](usecases/zh-CN/nb3-1096.md)
-</td></tr><tr><td id=case-996>
+</td><td id=case-996>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4770eded5f.gif width=276>][g]\
 [可玩的像素地图][g]\
@@ -2927,12 +2957,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a87e91b683.gif width=276>][g]\
 [横版格斗][g]\
 [@aiiii498](usecases/zh-CN/nb3-997.md)
-</td><td id=case-884>
+</td></tr><tr><td id=case-884>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f0907faca2.gif width=276>][g]\
 [360° 网页探索游戏][g]\
 [@soyukke_game](usecases/zh-CN/nb3-884.md)
-</td></tr><tr><td id=case-885>
+</td><td id=case-885>
 
 [<img src=../assets/nb3/885.jpg width=276>\
 涂色游戏][g]\
@@ -2942,12 +2972,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6622d878ee.gif width=276>][g]\
 [机械场景找物][g]\
 [@aollivier82](usecases/zh-CN/nb3-886.md)
-</td><td id=case-813>
+</td></tr><tr><td id=case-813>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f8f03d53d.gif width=276>][g]\
 [可自由行走的京都街区][g]\
 [@adayer\_](usecases/zh-CN/nb3-813.md)
-</td></tr><tr><td id=case-696>
+</td><td id=case-696>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b676db8414.gif width=276>][g]\
 [六层横版卷轴游戏][g]\
@@ -2957,12 +2987,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e9ba92431e.gif width=276>][g]\
 [六款可玩的竖屏小游戏][g]\
 [@rckprtr](usecases/zh-CN/nb3-740.md)
-</td><td id=case-799>
+</td></tr><tr><td id=case-799>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/93a1a8a74a.gif width=276>][g]\
 [可操作的农场游戏][g]\
 [@0xBakeer](usecases/zh-CN/nb3-799.md)
-</td></tr><tr><td id=case-647>
+</td><td id=case-647>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad29e88af4.gif width=276>][g]\
 [用景深分层图做横版游戏][g]\
@@ -2972,12 +3002,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69fee31e08.gif width=276>][g]\
 [把单张生成场景转成 3D 资产][g]\
 [@kevin_t_ngo](usecases/zh-CN/615.md)
-</td><td id=case-614>
+</td></tr><tr><td id=case-614>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d363f1407.gif width=276>][g]\
 [搭建有七关的浏览器策略游戏][g]\
 [@bofindsdaily](usecases/zh-CN/614.md)
-</td></tr><tr><td id=case-545>
+</td><td id=case-545>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b455899389.gif width=276>][g]\
 [用生成素材制作 2D RPG][g]\
@@ -2987,12 +3017,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3780d83db1.gif width=276>][g]\
 [用场景素材搭建点击冒险游戏][g]\
 [@dangeislerjr](usecases/zh-CN/544.md)
-</td><td id=case-543>
+</td></tr><tr><td id=case-543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53936176f5.gif width=276>][g]\
 [把桌面变成可玩的迷你高尔夫球场][g]\
 [@ishuagra02](usecases/zh-CN/543.md)
-</td></tr><tr><td id=case-534>
+</td><td id=case-534>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/200f59401e.gif width=276>][g]\
 [用 Google Flow 做像素动作游戏][g]\
@@ -3002,12 +3032,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bdf0e7afe1.gif width=276>][g]\
 [用生成素材制作医院场景街机游戏][g]\
 [@luccacerf](usecases/zh-CN/533.md)
-</td><td id=case-513>
+</td></tr><tr><td id=case-513>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af00d41af3.gif width=276>][g]\
 [用角色精灵图做一个小游戏][g]\
 [@That1AiGuy](usecases/zh-CN/513.md)
-</td></tr><tr><td id=case-503>
+</td><td id=case-503>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/653b7ed2f4.gif width=276>][g]\
 [用图像素材做可玩的像素竞技场][g]\
@@ -3017,12 +3047,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4bc9b6e90f.gif width=276>][g]\
 [用生成素材搭建 2.5D 银河城原型][g]\
 [@OmniStormGaming](usecases/zh-CN/410.md)
-</td><td id=case-408>
+</td></tr><tr><td id=case-408>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/075a2d14a2.gif width=276>][g]\
 [用十三张生成图制作滑板游戏][g]\
 [@scottcents](usecases/zh-CN/408.md)
-</td></tr><tr><td id=case-349>
+</td><td id=case-349>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e18f8c8b9d.gif width=276>][g]\
 [用像素素材制作巴黎横版射击原型][g]\
@@ -3032,12 +3062,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ec612a725a.gif width=276>][g]\
 [用一张概念图制作浏览器 RPG][g]\
 [@NotInYourFeed](usecases/zh-CN/338.md)
-</td><td id=case-331>
+</td></tr><tr><td id=case-331>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eb8cbb3f5b.gif width=276>][g]\
 [把一张生成的世界图做成可玩游戏][g]\
 [@Aygramm\_](usecases/zh-CN/331.md)
-</td></tr><tr><td id=case-326>
+</td><td id=case-326>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ec0c29953.gif width=276>][g]\
 [制作复古沙漠即时战略游戏原型][g]\
@@ -3047,12 +3077,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9de611e164.gif width=276>][g]\
 [用生成式素材做可玩的武士 Boss 战][g]\
 [@21stSellout](usecases/zh-CN/295.md)
-</td><td id=case-277>
+</td></tr><tr><td id=case-277>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f2b68b3d4.gif width=276>][g]\
 [用 Spawn 和三代制作独立游戏][g]\
 [@Pumpnasterr](usecases/zh-CN/277.md)
-</td></tr><tr><td id=case-270>
+</td><td id=case-270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cdd361fc9b.gif width=276>][g]\
 [把生成的场景变成可玩的三维原型][g]\
@@ -3062,12 +3092,12 @@ Unity 卷心菜救援][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145c3f662e.gif width=276>][g]\
 [在 Antigravity 搭建可玩的游戏原型][g]\
 [@ai_for_success](usecases/zh-CN/227.md)
-</td><td id=case-182>
+</td></tr><tr><td id=case-182>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90ba164671.gif width=276>][g]\
 [用生成素材制作可玩的地下城网页游戏][g]\
 [@akokoi1](usecases/zh-CN/182.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="game-scenes"></a>
@@ -3177,7 +3207,7 @@ Unity 卷心菜救援][g]\
 [@Cayden970207](usecases/zh-CN/nb3-2028.md)
 </td><td id=case-2029>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2590ce57e1.jpg width=276>\
+[<img src=../assets/nb3/2029.jpg width=276>\
 多视图 · ⚽][g]\
 [@wyzga](usecases/zh-CN/nb3-2029.md)
 </td></tr><tr><td id=case-2030>
@@ -3202,12 +3232,12 @@ Unity 卷心菜救援][g]\
 [@mukuro_shiki](usecases/zh-CN/nb3-1920.md)
 </td><td id=case-1921>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/853a842099.jpg width=276>\
+[<img src=../assets/nb3/1921.jpg width=276>\
 材质纹理][g]\
 [@tanmay-ai-hash](usecases/zh-CN/nb3-1921.md)
 </td><td id=case-1922>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6415ac0871.jpg width=276>\
+[<img src=../assets/nb3/1922.jpg width=276>\
 场景概念图 · Halifax][g]\
 [@MichaelAPerry](usecases/zh-CN/nb3-1922.md)
 </td></tr><tr><td id=case-1763>
@@ -3237,12 +3267,12 @@ Unity 卷心菜救援][g]\
 [@gtanczyk](usecases/zh-CN/nb3-1861.md)
 </td><td id=case-1862>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8500de0d93.jpg width=276>\
+[<img src=../assets/nb3/1862.jpg width=276>\
 场景概念图 · GT2][g]\
 [@Ishanv9hj](usecases/zh-CN/nb3-1862.md)
 </td></tr><tr><td id=case-1722>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8404a19475.jpg width=276>\
+[<img src=../assets/nb3/1722.jpg width=276>\
 布朗克斯街景与格斗角色头像][g]\
 [@paulortpo](usecases/zh-CN/nb3-1722.md)
 </td><td id=case-1725>
@@ -3252,12 +3282,12 @@ Unity 卷心菜救援][g]\
 [@rrodrig003](usecases/zh-CN/nb3-1725.md)
 </td><td id=case-1675>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2cb06fe56.jpg width=276>\
+[<img src=../assets/nb3/1675.jpg width=276>\
 三只猫的精灵图变成剧情封面][g]\
 [@kevinwithay](usecases/zh-CN/nb3-1675.md)
 </td></tr><tr><td id=case-1676>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d388fd375c.jpg width=276>\
+[<img src=../assets/nb3/1676.jpg width=276>\
 多人节日村庄的角色动作表][g]\
 [@alchemyagentic](usecases/zh-CN/nb3-1676.md)
 </td><td id=case-1677>
@@ -3543,7 +3573,22 @@ Embervale 生存游戏场景与肖像][g]\
 ## 🧊 3D 贴图与 Blender
 
 <table><tbody valign=top>
-<tr><td id=case-2442 width=33%>
+<tr><td id=case-2491 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a42259062c53.gif width=276>][g]\
+[可开合的三维宝箱][g]\
+[@Legerdo](usecases/zh-CN/nb3-2491.md)
+</td><td id=case-2495 width=33%>
+
+[<img src=../assets/nb3/2495.jpg width=276>\
+文房道具三视图][g]\
+[@3331083641-prog](usecases/zh-CN/nb3-2495.md)
+</td><td id=case-2496 width=33%>
+
+[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9ee1d4f02e7.gif width=276>][g]\
+[动态光照下的皮肤][g]\
+[@DragonLord1998](usecases/zh-CN/nb3-2496.md)
+</td></tr><tr><td id=case-2442 width=33%>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f7402249ba32.gif width=276>][g]\
 [建模五图法][g]\
@@ -3705,7 +3750,7 @@ Embervale 生存游戏场景与肖像][g]\
 [@ponzponz15](usecases/zh-CN/nb3-2043.md)
 </td><td id=case-1923>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/333048c488.jpg width=276>\
+[<img src=../assets/nb3/1923.jpg width=276>\
 材质纹理 · TSL][g]\
 [@togethermisaka-ctrl](usecases/zh-CN/nb3-1923.md)
 </td></tr><tr><td id=case-1924>
@@ -3830,7 +3875,7 @@ Embervale 生存游戏场景与肖像][g]\
 [@gokayfem](usecases/zh-CN/nb3-1681.md)
 </td></tr><tr><td id=case-1682>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c70e456ee3.jpg width=276>\
+[<img src=../assets/nb3/1682.jpg width=276>\
 在 Blender 中对照概念图重建场景][g]\
 [@hjlld](usecases/zh-CN/nb3-1682.md)
 </td><td id=case-1683>
@@ -4309,18 +4354,23 @@ WebXR 厨房光照][g]\
 
 ## 🎨 专业设计
 
-[品牌与广告](#branding) (60) · [电商与样机](#ecommerce) (63) · [海报与平面设计](#posters) (65)
+[品牌与广告](#branding) (61) · [电商与样机](#ecommerce) (63) · [海报与平面设计](#posters) (65)
 
-[2.5D 立体海报与卡片](#poster-25d) (43) · [角色与插画](#illustration) (178) · [摄影与精修](#photography) (190)
+[2.5D 立体海报与卡片](#poster-25d) (43) · [角色与插画](#illustration) (180) · [摄影与精修](#photography) (192)
 
-[分镜与动态设计](#storyboards) (200) · [信息可视化](#data-viz) (44) · [建筑与室内设计](#architecture) (38)
+[分镜与动态设计](#storyboards) (202) · [信息可视化](#data-viz) (45) · [建筑与室内设计](#architecture) (38)
 
 <a id="branding"></a>
 
 ### 品牌与广告
 
 <table><tbody valign=top>
-<tr><td id=case-2482 width=33%>
+<tr><td id=case-2502 width=33%>
+
+[<img src=../assets/nb3/2502.jpg width=276>\
+四张推广素材][g]\
+[@ilyaneoraythebest-alt](usecases/zh-CN/nb3-2502.md)
+</td><td id=case-2482 width=33%>
 
 [<img src=../assets/nb3/2482.jpg width=276>\
 六类移动界面][g]\
@@ -4330,27 +4380,27 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/2488.jpg width=276>\
 听写应用横幅][g]\
 [@pjraowarrior021-gif](usecases/zh-CN/nb3-2488.md)
-</td><td id=case-2489 width=33%>
+</td></tr><tr><td id=case-2489>
 
 [<img src=../assets/nb3/2489.jpg width=276>\
 小鱼应用图标][g]\
 [@dgfh0450](usecases/zh-CN/nb3-2489.md)
-</td></tr><tr><td id=case-2363 width=33%>
+</td><td id=case-2363>
 
 [<img src=../assets/nb3/2363.jpg width=276>\
 网站首图 · Ceramic][g]\
 [@Markayala13](usecases/zh-CN/nb3-2363.md)
-</td><td id=case-2434 width=33%>
+</td><td id=case-2434>
 
 [<img src=../assets/nb3/2434.jpg width=276>\
 品牌视觉 · 01][g]\
 [@Silverw89453222](usecases/zh-CN/nb3-2434.md)
-</td><td id=case-2291 width=33%>
+</td></tr><tr><td id=case-2291>
 
 [<img src=../assets/nb3/2291.jpg width=276>\
 网站首图][g]\
 [@HarrisonAlexander](usecases/zh-CN/nb3-2291.md)
-</td></tr><tr><td id=case-2292>
+</td><td id=case-2292>
 
 [<img src=../assets/nb3/2292.jpg width=276>\
 界面图标][g]\
@@ -4360,12 +4410,12 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/2293.jpg width=276>\
 应用图标][g]\
 [@Mastersonic544](usecases/zh-CN/nb3-2293.md)
-</td><td id=case-2295>
+</td></tr><tr><td id=case-2295>
 
 [<img src=../assets/nb3/2295.jpg width=276>\
 充电网络][g]\
 [@miyako](usecases/zh-CN/nb3-2295.md)
-</td></tr><tr><td id=case-2297>
+</td><td id=case-2297>
 
 [<img src=../assets/nb3/2297.jpg width=276>\
 专辑封面][g]\
@@ -4375,12 +4425,12 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/2140.jpg width=276>\
 字体设计 · discord.blood][g]\
 [@RimunAce](usecases/zh-CN/nb3-2140.md)
-</td><td id=case-2182>
+</td></tr><tr><td id=case-2182>
 
 [<img src=../assets/nb3/2182.jpg width=276>\
 字体设计 · 2×2][g]\
 [@Gdgtify](usecases/zh-CN/nb3-2182.md)
-</td></tr><tr><td id=case-2054>
+</td><td id=case-2054>
 
 [<img src=../assets/nb3/2054.jpg width=276>\
 插画 · 4:5][g]\
@@ -4390,12 +4440,12 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/1939.jpg width=276>\
 应用图标 · Bloody][g]\
 [@onurceri](usecases/zh-CN/nb3-1939.md)
-</td><td id=case-1994>
+</td></tr><tr><td id=case-1994>
 
 [<img src=../assets/nb3/1994.jpg width=276>\
 字体设计][g]\
 [@cyankittyrayna](usecases/zh-CN/nb3-1994.md)
-</td></tr><tr><td id=case-1805>
+</td><td id=case-1805>
 
 [<img src=../assets/nb3/1805.jpg width=276>\
 品牌视觉 · Torno][g]\
@@ -4405,12 +4455,12 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/1806.jpg width=276>\
 品牌视觉 · Maracu][g]\
 [@iago-swi](usecases/zh-CN/nb3-1806.md)
-</td><td id=case-1724>
+</td></tr><tr><td id=case-1724>
 
 [<img src=../assets/nb3/1724.jpg width=276>\
 金龙应用图标][g]\
 [@qoqosz](usecases/zh-CN/nb3-1724.md)
-</td></tr><tr><td id=case-1734>
+</td><td id=case-1734>
 
 [<img src=../assets/nb3/1734.jpg width=276>\
 给邮件横幅向上扩展马戏帐篷][g]\
@@ -4420,12 +4470,12 @@ WebXR 厨房光照][g]\
 [<img src=../assets/nb3/1690.jpg width=276>\
 绘画应用的首屏主视觉][g]\
 [@Strongfabandrepair](usecases/zh-CN/nb3-1690.md)
-</td><td id=case-1691>
+</td></tr><tr><td id=case-1691>
 
 [<img src=../assets/nb3/1691.jpg width=276>\
 纸张颗粒没能挽救的品牌插画][g]\
 [@hasaneyldrm](usecases/zh-CN/nb3-1691.md)
-</td></tr><tr><td id=case-1443>
+</td><td id=case-1443>
 
 [<img src=../assets/nb3/1443.jpg width=276>\
 清洁工具标志][g]\
@@ -4435,12 +4485,12 @@ WebXR 厨房光照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc4db1975.jpg width=276>\
 Hermes Studio 页头][g]\
 [@AndrewMason7](usecases/zh-CN/nb3-1444.md)
-</td><td id=case-1445>
+</td></tr><tr><td id=case-1445>
 
 [<img src=../assets/nb3/1445.jpg width=276>\
 VibeBridge 横幅][g]\
 [@buckster123](usecases/zh-CN/nb3-1445.md)
-</td></tr><tr><td id=case-1489>
+</td><td id=case-1489>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02b17a02d.gif width=276>][g]\
 [捷克小餐馆视觉设计][g]\
@@ -4450,12 +4500,12 @@ VibeBridge 横幅][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dff4fd5191.gif width=276>][g]\
 [一周七张社媒图][g]\
 [@nunes_zee](usecases/zh-CN/nb3-1499.md)
-</td><td id=case-1540>
+</td></tr><tr><td id=case-1540>
 
 [<img src=../assets/nb3/1540.jpg width=276>\
 个人头像变体][g]\
 [@maxxu33](usecases/zh-CN/nb3-1540.md)
-</td></tr><tr><td id=case-1340>
+</td><td id=case-1340>
 
 [<img src=../assets/nb3/1340.jpg width=276>\
 1983 年单曲封套][g]\
@@ -4465,12 +4515,12 @@ VibeBridge 横幅][g]\
 [<img src=../assets/nb3/1410.jpg width=276>\
 烫金标识微距][g]\
 [@AmirMushich](usecases/zh-CN/nb3-1410.md)
-</td><td id=case-1282>
+</td></tr><tr><td id=case-1282>
 
 [<img src=../assets/nb3/1282.jpg width=276>\
 鞋履概念广告][g]\
 [@Phatlines\_](usecases/zh-CN/nb3-1282.md)
-</td></tr><tr><td id=case-1283>
+</td><td id=case-1283>
 
 [<img src=../assets/nb3/1283.jpg width=276>\
 角色广告前期稿][g]\
@@ -4480,12 +4530,12 @@ VibeBridge 横幅][g]\
 [<img src=../assets/nb3/1285.jpg width=276>\
 四套虚构品牌识别][g]\
 [@AdventureGenAI](usecases/zh-CN/nb3-1285.md)
-</td><td id=case-1286>
+</td></tr><tr><td id=case-1286>
 
 [<img src=../assets/nb3/1286.jpg width=276>\
 Kayen 品牌素材][g]\
 [@tahoorsiddiqui786](usecases/zh-CN/nb3-1286.md)
-</td></tr><tr><td id=case-1204>
+</td><td id=case-1204>
 
 [<img src=../assets/nb3/1204.jpg width=276>\
 自适应应用图标][g]\
@@ -4495,12 +4545,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/1205.jpg width=276>\
 游戏标志与菜单][g]\
 [@Nosperad](usecases/zh-CN/nb3-1205.md)
-</td><td id=case-1038>
+</td></tr><tr><td id=case-1038>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/601ce36a53.jpg width=276>\
 四品牌网格][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1038.md)
-</td></tr><tr><td id=case-1057>
+</td><td id=case-1057>
 
 [<img src=../assets/nb3/1057.jpg width=276>\
 汽车草图迭代][g]\
@@ -4510,12 +4560,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/1079.jpg width=276>\
 个性化车身涂装][g]\
 [@abhiness](usecases/zh-CN/nb3-1079.md)
-</td><td id=case-1084>
+</td></tr><tr><td id=case-1084>
 
 [<img src=../assets/nb3/1084.jpg width=276>\
 随身听品牌重绘][g]\
 [@amlinarev](usecases/zh-CN/nb3-1084.md)
-</td></tr><tr><td id=case-1092>
+</td><td id=case-1092>
 
 [<img src=../assets/nb3/1092.jpg width=276>\
 产品宣传图][g]\
@@ -4525,12 +4575,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/914.jpg width=276>\
 甜品广告改版][g]\
 [@heygasatrya](usecases/zh-CN/nb3-914.md)
-</td><td id=case-915>
+</td></tr><tr><td id=case-915>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c3a1143d6.gif width=276>][g]\
 [运动套装广告][g]\
 [@jeremyrholst](usecases/zh-CN/nb3-915.md)
-</td></tr><tr><td id=case-471>
+</td><td id=case-471>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43d0f76cbc.gif width=276>][g]\
 [替换品牌名生成竖屏品牌短片][g]\
@@ -4540,12 +4590,12 @@ Kayen 品牌素材][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e3d841f11.gif width=276>][g]\
 [把扁平标志拆成可编辑图层][g]\
 [@SRKDAN](usecases/zh-CN/243.md)
-</td><td id=case-676>
+</td></tr><tr><td id=case-676>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbf3b451ab.gif width=276>][g]\
 [把香水广告拆成五份素材][g]\
 [@okumuratakashix](usecases/zh-CN/676.md)
-</td></tr><tr><td id=case-771>
+</td><td id=case-771>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/619e8065c1.gif width=276>][g]\
 [重组瓶装商品广告][g]\
@@ -4555,12 +4605,12 @@ Kayen 品牌素材][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a82c282a77.gif width=276>][g]\
 [香蕉汁广告设定][g]\
 [@su_nagomi](usecases/zh-CN/nb3-765.md)
-</td><td id=case-687>
+</td></tr><tr><td id=case-687>
 
 [<img src=../assets/nb3/687.jpg width=276>\
 为商业广告制作工业零件画面][g]\
 [@antonyaigc](usecases/zh-CN/687.md)
-</td></tr><tr><td id=case-658>
+</td><td id=case-658>
 
 [<img src=../assets/nb3/658.jpg width=276>\
 把产品设计成品牌服饰][g]\
@@ -4570,12 +4620,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/437.jpg width=276>\
 两款仿香烟盒包装图][g]\
 [@xxxxxyy313](usecases/zh-CN/437.md)
-</td><td id=case-414>
+</td></tr><tr><td id=case-414>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/33910c44f1.gif width=276>][g]\
 [在 Flow 里让生成的零食图动起来][g]\
 [@dmgerbino](usecases/zh-CN/414.md)
-</td></tr><tr><td id=case-393>
+</td><td id=case-393>
 
 [<img src=../assets/nb3/393.jpg width=276>\
 探索多种 Gemini 标志方案][g]\
@@ -4585,12 +4635,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/332.jpg width=276>\
 设计徒步品牌的视觉识别][g]\
 [@NouraAbraham](usecases/zh-CN/332.md)
-</td><td id=case-308>
+</td></tr><tr><td id=case-308>
 
 [<img src=../assets/nb3/308.jpg width=276>\
 用单点改图制作四种广告变体][g]\
 [@spect3ral](usecases/zh-CN/308.md)
-</td></tr><tr><td id=case-294>
+</td><td id=case-294>
 
 [<img src=../assets/nb3/294.jpg width=276>\
 为露营车品牌生成广告图][g]\
@@ -4600,12 +4650,12 @@ Kayen 品牌素材][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cff235d971.gif width=276>][g]\
 [把平面广告拆成可编辑图层][g]\
 [@kairogen_ai](usecases/zh-CN/267.md)
-</td><td id=case-248>
+</td></tr><tr><td id=case-248>
 
 [<img src=../assets/nb3/248.jpg width=276>\
 用同一商品照片完成四种广告改图][g]\
 [@HeyOz_AI](usecases/zh-CN/248.md)
-</td></tr><tr><td id=case-235>
+</td><td id=case-235>
 
 [<img src=../assets/nb3/235.jpg width=276>\
 用鞋子参考照做千禧风拼贴][g]\
@@ -4615,12 +4665,12 @@ Kayen 品牌素材][g]\
 [<img src=../assets/nb3/9.jpg width=276>\
 把指定链接的二维码放进地铁广告图][g]\
 [@fofrAI](usecases/zh-CN/9.md)
-</td><td id=case-1>
+</td></tr><tr><td id=case-1>
 
 [<img src=../assets/nb3/1.jpg width=276>\
 替换品牌或商品，重做广告摄影布景][g]\
 [@AmirMushich](usecases/zh-CN/1.md)
-</td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="ecommerce"></a>
@@ -4998,7 +5048,7 @@ Kayen 品牌素材][g]\
 [@necrophosalpha](usecases/zh-CN/nb3-1944.md)
 </td></tr><tr><td id=case-1986>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a24ce3b6d5.jpg width=276>\
+[<img src=../assets/nb3/1986.jpg width=276>\
 海报设计 · Homelab][g]\
 [@Bruno_FIBRE](usecases/zh-CN/nb3-1986.md)
 </td><td id=case-1812>
@@ -5043,7 +5093,7 @@ Kayen 品牌素材][g]\
 [@Just_sharon7](usecases/zh-CN/nb3-1850.md)
 </td></tr><tr><td id=case-1863>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3efa892bc.jpg width=276>\
+[<img src=../assets/nb3/1863.jpg width=276>\
 海报设计 · Affinity][g]\
 [@motchygames](usecases/zh-CN/nb3-1863.md)
 </td><td id=case-1869>
@@ -5507,42 +5557,52 @@ Peace Aid 海报排字][g]\
 ### 角色与插画
 
 <table><tbody valign=top>
-<tr><td id=case-2481 width=33%>
+<tr><td id=case-2501 width=33%>
+
+[<img src=../assets/nb3/2501.jpg width=276>\
+格洛多克街景插画][g]\
+[@yeriksinggalen](usecases/zh-CN/nb3-2501.md)
+</td><td id=case-2506 width=33%>
+
+[<img src=../assets/nb3/2506.jpg width=276>\
+双人吉祥物设定][g]\
+[@zhengyu-wan](usecases/zh-CN/nb3-2506.md)
+</td><td id=case-2481 width=33%>
 
 [<img src=../assets/nb3/2481.jpg width=276>\
 魔术师牌面裁切][g]\
 [@kuzminklk](usecases/zh-CN/nb3-2481.md)
-</td><td id=case-2486 width=33%>
+</td></tr><tr><td id=case-2486>
 
 [<img src=../assets/nb3/2486.jpg width=276>\
 旅游研究封面][g]\
 [@yeriksinggalen](usecases/zh-CN/nb3-2486.md)
-</td><td id=case-2487 width=33%>
+</td><td id=case-2487>
 
 [<img src=../assets/nb3/2487.jpg width=276>\
 单色系壁纸][g]\
 [@lemonxah](usecases/zh-CN/nb3-2487.md)
-</td></tr><tr><td id=case-2443 width=33%>
+</td><td id=case-2443>
 
 [<img src=../assets/nb3/2443.jpg width=276>\
 设定图进教室][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-2443.md)
-</td><td id=case-2448 width=33%>
+</td></tr><tr><td id=case-2448>
 
 [<img src=../assets/nb3/2448.jpg width=276>\
 伏案写作][g]\
 [@ramon2020yuto](usecases/zh-CN/nb3-2448.md)
-</td><td id=case-2464 width=33%>
+</td><td id=case-2464>
 
 [<img src=../assets/nb3/2464.jpg width=276>\
 骑士与龙设定稿][g]\
 [@minhoo_kim_](usecases/zh-CN/nb3-2464.md)
-</td></tr><tr><td id=case-2466>
+</td><td id=case-2466>
 
 [<img src=../assets/nb3/2466.jpg width=276>\
 灯芯绒小镇][g]\
 [@jey_jey_Japa](usecases/zh-CN/nb3-2466.md)
-</td><td id=case-44>
+</td></tr><tr><td id=case-44>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e7b0d384b0.gif width=276>][g]\
 [用 Claude Code 调用模型拆人物部件][g]\
@@ -5552,27 +5612,27 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/4.jpg width=276>\
 只用一句日文指令拆插画][g]\
 [@notoro_ai](usecases/zh-CN/4.md)
-</td></tr><tr><td id=case-2359 width=33%>
+</td><td id=case-2359>
 
 [<img src=../assets/nb3/2359.jpg width=276>\
 插画 · Lingua Atlas][g]\
 [@grigfox43-hash](usecases/zh-CN/nb3-2359.md)
-</td><td id=case-2369 width=33%>
+</td></tr><tr><td id=case-2369>
 
 [<img src=../assets/nb3/2369.jpg width=276>\
 插画 · 01][g]\
 [@JohnLeeXiXi](usecases/zh-CN/nb3-2369.md)
-</td><td id=case-2371 width=33%>
+</td><td id=case-2371>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a98da391f.gif width=276>][g]\
 [插画 · 363][g]\
 [@atlante83](usecases/zh-CN/nb3-2371.md)
-</td></tr><tr><td id=case-2376>
+</td><td id=case-2376>
 
 [<img src=../assets/nb3/2376.jpg width=276>\
 插画 · 02][g]\
 [@createwithabs](usecases/zh-CN/nb3-2376.md)
-</td><td id=case-2402>
+</td></tr><tr><td id=case-2402>
 
 [<img src=../assets/nb3/2402.jpg width=276>\
 插画 · Space Station V][g]\
@@ -5582,12 +5642,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2420.jpg width=276>\
 姿势参考 · 03][g]\
 [@nihontsurizao](usecases/zh-CN/nb3-2420.md)
-</td></tr><tr><td id=case-2429>
+</td><td id=case-2429>
 
 [<img src=../assets/nb3/2429.jpg width=276>\
 多视图 · 02][g]\
 [@yosi2ne\_](usecases/zh-CN/nb3-2429.md)
-</td><td id=case-2433>
+</td></tr><tr><td id=case-2433>
 
 [<img src=../assets/nb3/2433.jpg width=276>\
 插画 · 03][g]\
@@ -5597,12 +5657,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2437.jpg width=276>\
 插画 · 04][g]\
 [@BTCKitty](usecases/zh-CN/nb3-2437.md)
-</td></tr><tr><td id=case-2438>
+</td><td id=case-2438>
 
 [<img src=../assets/nb3/2438.jpg width=276>\
 插画 · 05][g]\
 [@cqHszVooDWIqb26](usecases/zh-CN/nb3-2438.md)
-</td><td id=case-2281>
+</td></tr><tr><td id=case-2281>
 
 [<img src=../assets/nb3/2281.jpg width=276>\
 插画][g]\
@@ -5612,12 +5672,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2285.jpg width=276>\
 风格迁移][g]\
 [@CoachdeeNG](usecases/zh-CN/nb3-2285.md)
-</td></tr><tr><td id=case-2299>
+</td><td id=case-2299>
 
 [<img src=../assets/nb3/2299.jpg width=276>\
 课程插图][g]\
 [@yeriksinggalen](usecases/zh-CN/nb3-2299.md)
-</td><td id=case-2330>
+</td></tr><tr><td id=case-2330>
 
 [<img src=../assets/nb3/2330.jpg width=276>\
 插画][g]\
@@ -5627,12 +5687,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2334.jpg width=276>\
 动物场景][g]\
 [@ka7style](usecases/zh-CN/nb3-2334.md)
-</td></tr><tr><td id=case-2335>
+</td><td id=case-2335>
 
 [<img src=../assets/nb3/2335.jpg width=276>\
 画面调色][g]\
 [@bpc_ai](usecases/zh-CN/nb3-2335.md)
-</td><td id=case-2336>
+</td></tr><tr><td id=case-2336>
 
 [<img src=../assets/nb3/2336.jpg width=276>\
 动物场景][g]\
@@ -5642,12 +5702,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2338.jpg width=276>\
 机甲比例][g]\
 [@7iJ7t7EpWD53057](usecases/zh-CN/nb3-2338.md)
-</td></tr><tr><td id=case-2343>
+</td><td id=case-2343>
 
 [<img src=../assets/nb3/2343.jpg width=276>\
 彩绘双手][g]\
 [@TatekinTV](usecases/zh-CN/nb3-2343.md)
-</td><td id=case-2144>
+</td></tr><tr><td id=case-2144>
 
 [<img src=../assets/nb3/2144.jpg width=276>\
 角色设定图 · A Christmas Carol][g]\
@@ -5657,12 +5717,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2149.jpg width=276>\
 插画 · 🥐][g]\
 [@zlg525614-dot](usecases/zh-CN/nb3-2149.md)
-</td></tr><tr><td id=case-2150>
+</td><td id=case-2150>
 
 [<img src=../assets/nb3/2150.jpg width=276>\
 插画 · 🛋][g]\
 [@zlg525614-dot](usecases/zh-CN/nb3-2150.md)
-</td><td id=case-2151>
+</td></tr><tr><td id=case-2151>
 
 [<img src=../assets/nb3/2151.jpg width=276>\
 插画 · 🎂][g]\
@@ -5672,12 +5732,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2152.jpg width=276>\
 插画 · ☕][g]\
 [@zlg525614-dot](usecases/zh-CN/nb3-2152.md)
-</td></tr><tr><td id=case-2161>
+</td><td id=case-2161>
 
 [<img src=../assets/nb3/2161.jpg width=276>\
 插画 · Jeanne][g]\
 [@gigafelon](usecases/zh-CN/nb3-2161.md)
-</td><td id=case-2185>
+</td></tr><tr><td id=case-2185>
 
 [<img src=../assets/nb3/2185.jpg width=276>\
 插画 · Ink Plush][g]\
@@ -5687,12 +5747,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2196.jpg width=276>\
 角色设定图 · ComfyUI][g]\
 [@2jicul](usecases/zh-CN/nb3-2196.md)
-</td></tr><tr><td id=case-2200>
+</td><td id=case-2200>
 
 [<img src=../assets/nb3/2200.jpg width=276>\
 多视图 · 🖋][g]\
 [@yapsdotgg](usecases/zh-CN/nb3-2200.md)
-</td><td id=case-2204>
+</td></tr><tr><td id=case-2204>
 
 [<img src=../assets/nb3/2204.jpg width=276>\
 第二道影子][g]\
@@ -5702,12 +5762,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2208.jpg width=276>\
 节日贺卡 · 🐭][g]\
 [@lunar_noire](usecases/zh-CN/nb3-2208.md)
-</td></tr><tr><td id=case-2209>
+</td><td id=case-2209>
 
 [<img src=../assets/nb3/2209.jpg width=276>\
 服装切换 · 4][g]\
 [@xc5\_](usecases/zh-CN/nb3-2209.md)
-</td><td id=case-2220>
+</td></tr><tr><td id=case-2220>
 
 [<img src=../assets/nb3/2220.jpg width=276>\
 服装切换 · Eula][g]\
@@ -5717,12 +5777,12 @@ Peace Aid 海报排字][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0c46fde44.gif width=276>][g]\
 [插画 · 🐼][g]\
 [@nhirolab0205](usecases/zh-CN/nb3-2237.md)
-</td></tr><tr><td id=case-2241>
+</td><td id=case-2241>
 
 [<img src=../assets/nb3/2241.jpg width=276>\
 插画 · ✏][g]\
 [@weiinberg](usecases/zh-CN/nb3-2241.md)
-</td><td id=case-2256>
+</td></tr><tr><td id=case-2256>
 
 [<img src=../assets/nb3/2256.jpg width=276>\
 节日贺卡 · ✨][g]\
@@ -5732,12 +5792,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2258.jpg width=276>\
 插画 · ⛰][g]\
 [@NobleDemonTim](usecases/zh-CN/nb3-2258.md)
-</td></tr><tr><td id=case-2260>
+</td><td id=case-2260>
 
 [<img src=../assets/nb3/2260.jpg width=276>\
 姿势参考 · 祭][g]\
 [@buzzzz1970](usecases/zh-CN/nb3-2260.md)
-</td><td id=case-2261>
+</td></tr><tr><td id=case-2261>
 
 [<img src=../assets/nb3/2261.jpg width=276>\
 多视图 · ⚔][g]\
@@ -5747,12 +5807,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2262.jpg width=276>\
 多视图 · VW Samba][g]\
 [@alfacevedoa](usecases/zh-CN/nb3-2262.md)
-</td></tr><tr><td id=case-2264>
+</td><td id=case-2264>
 
 [<img src=../assets/nb3/2264.jpg width=276>\
 插画 · 🎁][g]\
 [@Firekind13](usecases/zh-CN/nb3-2264.md)
-</td><td id=case-2265>
+</td></tr><tr><td id=case-2265>
 
 [<img src=../assets/nb3/2265.jpg width=276>\
 服装切换 · ❄][g]\
@@ -5762,12 +5822,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2266.jpg width=276>\
 角色设定图 · 4][g]\
 [@taqoyaki](usecases/zh-CN/nb3-2266.md)
-</td></tr><tr><td id=case-2056>
+</td><td id=case-2056>
 
 [<img src=../assets/nb3/2056.jpg width=276>\
 桌面壁纸][g]\
 [@danielsebesta](usecases/zh-CN/nb3-2056.md)
-</td><td id=case-2057>
+</td></tr><tr><td id=case-2057>
 
 [<img src=../assets/nb3/2057.jpg width=276>\
 科学图解 · 🎄][g]\
@@ -5777,12 +5837,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2058.jpg width=276>\
 插画 · 🐋][g]\
 [@ka7style](usecases/zh-CN/nb3-2058.md)
-</td></tr><tr><td id=case-2059>
+</td><td id=case-2059>
 
 [<img src=../assets/nb3/2059.jpg width=276>\
 插画 · 🎄][g]\
 [@Dogstalk1](usecases/zh-CN/nb3-2059.md)
-</td><td id=case-2060>
+</td></tr><tr><td id=case-2060>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd5a4bf98b.gif width=276>][g]\
 [面料细节 · ❄][g]\
@@ -5792,12 +5852,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/2061.jpg width=276>\
 插画 · ❄][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-2061.md)
-</td></tr><tr><td id=case-2062>
+</td><td id=case-2062>
 
 [<img src=../assets/nb3/2062.jpg width=276>\
 插画 · 📺][g]\
 [@createwithabs](usecases/zh-CN/nb3-2062.md)
-</td><td id=case-2063>
+</td></tr><tr><td id=case-2063>
 
 [<img src=../assets/nb3/2063.jpg width=276>\
 姿势参考 · 桜][g]\
@@ -5807,14 +5867,14 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1938.jpg width=276>\
 插画 · Tarnwick][g]\
 [@dynapictures](usecases/zh-CN/nb3-1938.md)
-</td></tr><tr><td id=case-1941>
+</td><td id=case-1941>
 
 [<img src=../assets/nb3/1941.jpg width=276>\
 桌面壁纸 · The First Seed][g]\
 [@crueber](usecases/zh-CN/nb3-1941.md)
-</td><td id=case-1942>
+</td></tr><tr><td id=case-1942>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0975d3177.jpg width=276>\
+[<img src=../assets/nb3/1942.jpg width=276>\
 桌面壁纸 · Badlands Echoes][g]\
 [@crueber](usecases/zh-CN/nb3-1942.md)
 </td><td id=case-1943>
@@ -5822,12 +5882,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1943.jpg width=276>\
 桌面壁纸 · Stoic Maxims][g]\
 [@crueber](usecases/zh-CN/nb3-1943.md)
-</td></tr><tr><td id=case-1945>
+</td><td id=case-1945>
 
 [<img src=../assets/nb3/1945.jpg width=276>\
 多视图 · Melty Calamity][g]\
 [@Ryopi_CHANNEL](usecases/zh-CN/nb3-1945.md)
-</td><td id=case-1982>
+</td></tr><tr><td id=case-1982>
 
 [<img src=../assets/nb3/1982.jpg width=276>\
 第二道影子][g]\
@@ -5837,12 +5897,12 @@ Peace Aid 海报排字][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9ad9cbe473.gif width=276>][g]\
 [地铁速写 · 2D][g]\
 [@vamsibatchuk](usecases/zh-CN/nb3-1987.md)
-</td></tr><tr><td id=case-1988>
+</td><td id=case-1988>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee3a8e5b92.gif width=276>][g]\
 [地铁速写 · NYC][g]\
 [@vamsibatchuk](usecases/zh-CN/nb3-1988.md)
-</td><td id=case-1990>
+</td></tr><tr><td id=case-1990>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf7d20673e.gif width=276>][g]\
 [桌面壁纸 · macOS][g]\
@@ -5852,14 +5912,14 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1991.jpg width=276>\
 插画][g]\
 [@createwithabs](usecases/zh-CN/nb3-1991.md)
-</td></tr><tr><td id=case-1996>
+</td><td id=case-1996>
 
 [<img src=../assets/nb3/1996.jpg width=276>\
 角色设定图 · 3][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1996.md)
-</td><td id=case-1809>
+</td></tr><tr><td id=case-1809>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f339601ab9.jpg width=276>\
+[<img src=../assets/nb3/1809.jpg width=276>\
 纸艺模型 · Paper Launcher][g]\
 [@SovietMarmotte](usecases/zh-CN/nb3-1809.md)
 </td><td id=case-1810>
@@ -5867,12 +5927,12 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1810.jpg width=276>\
 纸艺模型 · Merin][g]\
 [@saitec](usecases/zh-CN/nb3-1810.md)
-</td></tr><tr><td id=case-1811>
+</td><td id=case-1811>
 
 [<img src=../assets/nb3/1811.jpg width=276>\
 场景概念图 · Imaginavit][g]\
 [@rodgco](usecases/zh-CN/nb3-1811.md)
-</td><td id=case-1832>
+</td></tr><tr><td id=case-1832>
 
 [<img src=../assets/nb3/1832.jpg width=276>\
 海报设计 · Belarus][g]\
@@ -5882,42 +5942,42 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1833.jpg width=276>\
 狐狸插画][g]\
 [@Rakel076](usecases/zh-CN/nb3-1833.md)
-</td></tr><tr><td id=case-1851>
+</td><td id=case-1851>
 
 [<img src=../assets/nb3/1851.jpg width=276>\
 咖啡滑雪场][g]\
 [@BobLf9jc](usecases/zh-CN/nb3-1851.md)
-</td><td id=case-1852>
+</td></tr><tr><td id=case-1852>
 
 [<img src=../assets/nb3/1852.jpg width=276>\
 巨型柴犬][g]\
 [@BobLf9jc](usecases/zh-CN/nb3-1852.md)
 </td><td id=case-1853>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/964caa619f.jpg width=276>\
+[<img src=../assets/nb3/1853.jpg width=276>\
 狐狸插画 · Magnific][g]\
 [@heathergreen](usecases/zh-CN/nb3-1853.md)
-</td></tr><tr><td id=case-1854>
+</td><td id=case-1854>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8315c0c6.jpg width=276>\
+[<img src=../assets/nb3/1854.jpg width=276>\
 海报设计 · Santa][g]\
 [@heathergreen](usecases/zh-CN/nb3-1854.md)
-</td><td id=case-1857>
+</td></tr><tr><td id=case-1857>
 
 [<img src=../assets/nb3/1857.jpg width=276>\
 四格排版][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1857.md)
 </td><td id=case-1729>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c0a9e76c.jpg width=276>\
+[<img src=../assets/nb3/1729.jpg width=276>\
 用卡通拳赛比喻 AI 竞争][g]\
 [@Yoer_GF](usecases/zh-CN/nb3-1729.md)
-</td></tr><tr><td id=case-1705>
+</td><td id=case-1705>
 
 [<img src=../assets/nb3/1705.jpg width=276>\
 不同尺度的飞船轮廓][g]\
 [@vqt123](usecases/zh-CN/nb3-1705.md)
-</td><td id=case-1706>
+</td></tr><tr><td id=case-1706>
 
 [<img src=../assets/nb3/1706.jpg width=276>\
 从角色立绘到指定构图][g]\
@@ -5927,27 +5987,27 @@ Peace Aid 海报排字][g]\
 [<img src=../assets/nb3/1707.jpg width=276>\
 马儿贴纸的十六种反应][g]\
 [@hasami_ojisan](usecases/zh-CN/nb3-1707.md)
-</td></tr><tr><td id=case-1708>
+</td><td id=case-1708>
 
 [<img src=../assets/nb3/1708.jpg width=276>\
 冰灯旁的水晶狐狸][g]\
 [@Ankon_boss](usecases/zh-CN/nb3-1708.md)
-</td><td id=case-1709>
+</td></tr><tr><td id=case-1709>
 
 [<img src=../assets/nb3/1709.jpg width=276>\
 为路边地藏像戴上圣诞帽][g]\
 [@eien_no_matoAA](usecases/zh-CN/nb3-1709.md)
 </td><td id=case-1592>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408795ff9.jpg width=276>\
+[<img src=../assets/nb3/1592.jpg width=276>\
 冰屋混合拼贴][g]\
 [@LoganWorkmanArt](usecases/zh-CN/nb3-1592.md)
-</td></tr><tr><td id=case-1599>
+</td><td id=case-1599>
 
 [<img src=../assets/nb3/1599.jpg width=276>\
 外星外交官][g]\
 [@Alaryn_Heart](usecases/zh-CN/nb3-1599.md)
-</td><td id=case-1607>
+</td></tr><tr><td id=case-1607>
 
 [<img src=../assets/nb3/1607.jpg width=276>\
 KiHa 185 列车][g]\
@@ -5957,12 +6017,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1610.jpg width=276>\
 赛博拟人形象][g]\
 [@7iJ7t7EpWD53057](usecases/zh-CN/nb3-1610.md)
-</td></tr><tr><td id=case-1611>
+</td><td id=case-1611>
 
 [<img src=../assets/nb3/1611.jpg width=276>\
 海边群像][g]\
 [@yuto01403093](usecases/zh-CN/nb3-1611.md)
-</td><td id=case-1616>
+</td></tr><tr><td id=case-1616>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/348d1545f0.gif width=276>][g]\
 [宠物动态贴纸][g]\
@@ -5972,12 +6032,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1619.jpg width=276>\
 格伦三视图][g]\
 [@tisch_eins](usecases/zh-CN/nb3-1619.md)
-</td></tr><tr><td id=case-1626>
+</td><td id=case-1626>
 
 [<img src=../assets/nb3/1626.jpg width=276>\
 小角色细节漂移][g]\
 [@7iJ7t7EpWD53057](usecases/zh-CN/nb3-1626.md)
-</td><td id=case-1645>
+</td></tr><tr><td id=case-1645>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5fc9e6c1b9.gif width=276>][g]\
 [裂纹石膏上的金箔][g]\
@@ -5987,12 +6047,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1652.jpg width=276>\
 低温无人机概念图][g]\
 [@RockGrokAI](usecases/zh-CN/nb3-1652.md)
-</td></tr><tr><td id=case-1656>
+</td><td id=case-1656>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/467f4608a7.jpg width=276>\
+[<img src=../assets/nb3/1656.jpg width=276>\
 由纪角色配色表][g]\
 [@0xMrWzrd](usecases/zh-CN/nb3-1656.md)
-</td><td id=case-1442>
+</td></tr><tr><td id=case-1442>
 
 [<img src=../assets/nb3/1442.jpg width=276>\
 一张壁纸适配双屏][g]\
@@ -6002,12 +6062,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1507.jpg width=276>\
 二维插画变手办][g]\
 [@StarLibra07](usecases/zh-CN/nb3-1507.md)
-</td></tr><tr><td id=case-1511>
+</td><td id=case-1511>
 
 [<img src=../assets/nb3/1511.jpg width=276>\
 塔罗风宠物卡][g]\
 [@Rito15](usecases/zh-CN/nb3-1511.md)
-</td><td id=case-1514>
+</td></tr><tr><td id=case-1514>
 
 [<img src=../assets/nb3/1514.jpg width=276>\
 黑白鞋履线稿][g]\
@@ -6017,12 +6077,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1528.jpg width=276>\
 保留角色线条质感][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1528.md)
-</td></tr><tr><td id=case-1541>
+</td><td id=case-1541>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4d43ae9fbf.jpg width=276>\
 万花筒摄影参考][g]\
 [@kaleido_color](usecases/zh-CN/nb3-1541.md)
-</td><td id=case-1550>
+</td></tr><tr><td id=case-1550>
 
 [<img src=../assets/nb3/1550.jpg width=276>\
 小镇星雨][g]\
@@ -6032,12 +6092,12 @@ KiHa 185 列车][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/436f63e174.jpg width=276>\
 十种画风的 2K 样张][g]\
 [@solplum](usecases/zh-CN/nb3-1339.md)
-</td></tr><tr><td id=case-1388>
+</td><td id=case-1388>
 
 [<img src=../assets/nb3/1388.jpg width=276>\
 角色设计接力][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1388.md)
-</td><td id=case-1390>
+</td></tr><tr><td id=case-1390>
 
 [<img src=../assets/nb3/1390.jpg width=276>\
 穿搭分解标注图][g]\
@@ -6047,12 +6107,12 @@ KiHa 185 列车][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c550657995.jpg width=276>\
 繁荣的海岛][g]\
 [@im_compounding](usecases/zh-CN/nb3-1409.md)
-</td></tr><tr><td id=case-1273>
+</td><td id=case-1273>
 
 [<img src=../assets/nb3/1273.jpg width=276>\
 日本复古配色][g]\
 [@\_jaydeepkarale](usecases/zh-CN/nb3-1273.md)
-</td><td id=case-1278>
+</td></tr><tr><td id=case-1278>
 
 [<img src=../assets/nb3/1278.jpg width=276>\
 大峡谷背景][g]\
@@ -6062,12 +6122,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1279.jpg width=276>\
 旧画翻新][g]\
 [@MenkyoAnimes](usecases/zh-CN/nb3-1279.md)
-</td></tr><tr><td id=case-1280>
+</td><td id=case-1280>
 
 [<img src=../assets/nb3/1280.jpg width=276>\
 吉祥物设定图][g]\
 [@supremeUAA](usecases/zh-CN/nb3-1280.md)
-</td><td id=case-1281>
+</td></tr><tr><td id=case-1281>
 
 [<img src=../assets/nb3/1281.jpg width=276>\
 侧脸一致性][g]\
@@ -6077,12 +6137,12 @@ KiHa 185 列车][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2bd1e8b9fb.jpg width=276>\
 电影跨界四格][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1309.md)
-</td></tr><tr><td id=case-1317>
+</td><td id=case-1317>
 
 [<img src=../assets/nb3/1317.jpg width=276>\
 节日塔可之夜][g]\
 [@JasonHeatony7](usecases/zh-CN/nb3-1317.md)
-</td><td id=case-1150>
+</td></tr><tr><td id=case-1150>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/529e1323fb.jpg width=276>\
 粗线填色页][g]\
@@ -6092,12 +6152,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1161.jpg width=276>\
 迷你角色头身比][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1161.md)
-</td></tr><tr><td id=case-1182>
+</td><td id=case-1182>
 
 [<img src=../assets/nb3/1182.jpg width=276>\
 角色设定生成器][g]\
 [@cyberprix_x](usecases/zh-CN/nb3-1182.md)
-</td><td id=case-1202>
+</td></tr><tr><td id=case-1202>
 
 [<img src=../assets/nb3/1202.jpg width=276>\
 网页书概念插图][g]\
@@ -6107,12 +6167,12 @@ KiHa 185 列车][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad46965f80.jpg width=276>\
 抽象概念图解][g]\
 [@hanaponodata](usecases/zh-CN/nb3-1052.md)
-</td></tr><tr><td id=case-1053>
+</td><td id=case-1053>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1b0f4e6c83.jpg width=276>\
 概念隐喻插画][g]\
 [@hanaponodata](usecases/zh-CN/nb3-1053.md)
-</td><td id=case-1054>
+</td></tr><tr><td id=case-1054>
 
 [<img src=../assets/nb3/1054.jpg width=276>\
 极繁风浣熊][g]\
@@ -6122,12 +6182,12 @@ KiHa 185 列车][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fca04b2704.gif width=276>][g]\
 [一句话变动图][g]\
 [@hanaponodata](usecases/zh-CN/nb3-1055.md)
-</td></tr><tr><td id=case-1056>
+</td><td id=case-1056>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/937c65ed66.jpg width=276>\
 花田人物配色][g]\
 [@Poyom_f](usecases/zh-CN/nb3-1056.md)
-</td><td id=case-1058>
+</td></tr><tr><td id=case-1058>
 
 [<img src=../assets/nb3/1058.jpg width=276>\
 原创角色贴纸][g]\
@@ -6137,12 +6197,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1078.jpg width=276>\
 阳台全景转等距图][g]\
 [@NekDenis](usecases/zh-CN/nb3-1078.md)
-</td></tr><tr><td id=case-1080>
+</td><td id=case-1080>
 
 [<img src=../assets/nb3/1080.jpg width=276>\
 羊年透明贴纸][g]\
 [@yuzuirocreate](usecases/zh-CN/nb3-1080.md)
-</td><td id=case-1083>
+</td></tr><tr><td id=case-1083>
 
 [<img src=../assets/nb3/1083.jpg width=276>\
 照片与插画双联画][g]\
@@ -6152,12 +6212,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/1090.jpg width=276>\
 城市速写][g]\
 [@nisha_gowdaa](usecases/zh-CN/nb3-1090.md)
-</td></tr><tr><td id=case-918>
+</td><td id=case-918>
 
 [<img src=../assets/nb3/918.jpg width=276>\
 16 枚 LINE 贴纸][g]\
 [@hukuly](usecases/zh-CN/nb3-918.md)
-</td><td id=case-919>
+</td></tr><tr><td id=case-919>
 
 [<img src=../assets/nb3/919.jpg width=276>\
 个性贴纸文案][g]\
@@ -6167,12 +6227,12 @@ KiHa 185 列车][g]\
 [<img src=../assets/nb3/920.jpg width=276>\
 林中精灵脚掌方向][g]\
 [@nardeli03](usecases/zh-CN/nb3-920.md)
-</td></tr><tr><td id=case-921>
+</td><td id=case-921>
 
 [<img src=../assets/nb3/921.jpg width=276>\
 角色开发设定表][g]\
 [@CreatedByTosin](usecases/zh-CN/nb3-921.md)
-</td><td id=case-922>
+</td></tr><tr><td id=case-922>
 
 [<img src=../assets/nb3/922.jpg width=276>\
 Weft 像素重构][g]\
@@ -6182,12 +6242,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf195691d5.gif width=276>][g]\
 [健身角色设定表][g]\
 [@ArmandasPuckus](usecases/zh-CN/nb3-834.md)
-</td></tr><tr><td id=case-53>
+</td><td id=case-53>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4c8b334cb8.gif width=276>][g]\
 [拆开插画后补绘遮挡区域][g]\
 [@midori_tatsuta](usecases/zh-CN/53.md)
-</td><td id=case-2>
+</td></tr><tr><td id=case-2>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3ae28ed18.gif width=276>][g]\
 [给同一人物换衣服，保留被遮住的身体轮廓][g]\
@@ -6197,12 +6257,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/829.jpg width=276>\
 立绘变点心场景][g]\
 [@Canario19XX](usecases/zh-CN/nb3-829.md)
-</td></tr><tr><td id=case-827>
+</td><td id=case-827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db14068690.gif width=276>][g]\
 [点阵悬浮场景][g]\
 [@Heyotter666](usecases/zh-CN/nb3-827.md)
-</td><td id=case-822>
+</td></tr><tr><td id=case-822>
 
 [<img src=../assets/nb3/822.jpg width=276>\
 想象外星人肖像][g]\
@@ -6212,12 +6272,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/818.jpg width=276>\
 原始人的飞船课堂][g]\
 [@kurou_nekomaru](usecases/zh-CN/nb3-818.md)
-</td></tr><tr><td id=case-817>
+</td><td id=case-817>
 
 [<img src=../assets/nb3/817.jpg width=276>\
 六枚同脸贴纸][g]\
 [@officialvikinga](usecases/zh-CN/nb3-817.md)
-</td><td id=case-804>
+</td></tr><tr><td id=case-804>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a8e59dd1a.gif width=276>][g]\
 [巴基斯坦卡车彩绘迁移][g]\
@@ -6227,12 +6287,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/794.jpg width=276>\
 六视角角色设定][g]\
 [@brestho](usecases/zh-CN/nb3-794.md)
-</td></tr><tr><td id=case-793>
+</td><td id=case-793>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9249298bb.jpg width=276>\
 霓虹夜行快递员][g]\
 [@RockGrokAI](usecases/zh-CN/nb3-793.md)
-</td><td id=case-764>
+</td></tr><tr><td id=case-764>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02c502142.jpg width=276>\
 更新角色设定表][g]\
@@ -6242,12 +6302,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c6e4efae7.jpg width=276>\
 四款聊天助手梗图][g]\
 [@Kyujin_d](usecases/zh-CN/nb3-755.md)
-</td></tr><tr><td id=case-746>
+</td><td id=case-746>
 
 [<img src=../assets/nb3/746.jpg width=276>\
 频道角色换装][g]\
 [@FriskJunky](usecases/zh-CN/nb3-746.md)
-</td><td id=case-738>
+</td></tr><tr><td id=case-738>
 
 [<img src=../assets/nb3/738.jpg width=276>\
 原位替换角色][g]\
@@ -6257,12 +6317,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/657.jpg width=276>\
 用保存的插画风格画精灵][g]\
 [@heathergreen](usecases/zh-CN/657.md)
-</td></tr><tr><td id=case-628>
+</td><td id=case-628>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/512e35208c.gif width=276>][g]\
 [用对齐图层给角色换装][g]\
 [@AIGENTRA_X](usecases/zh-CN/628.md)
-</td><td id=case-491>
+</td></tr><tr><td id=case-491>
 
 [<img src=../assets/nb3/491.jpg width=276>\
 由彩色线条构成的人物插画][g]\
@@ -6272,12 +6332,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/451.jpg width=276>\
 把骑马山景转为参考插画风格][g]\
 [@ttywisp](usecases/zh-CN/451.md)
-</td></tr><tr><td id=case-436>
+</td><td id=case-436>
 
 [<img src=../assets/nb3/436.jpg width=276>\
 把自画像转成仓鼠黑客形象][g]\
 [@aprilwright](usecases/zh-CN/436.md)
-</td><td id=case-435>
+</td></tr><tr><td id=case-435>
 
 [<img src=../assets/nb3/435.jpg width=276>\
 生成可复用的透明插画素材][g]\
@@ -6287,12 +6347,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/428.jpg width=276>\
 试作现代艺术风格的视觉构成][g]\
 [@TenTenBoh](usecases/zh-CN/428.md)
-</td></tr><tr><td id=case-405>
+</td><td id=case-405>
 
 [<img src=../assets/nb3/405.jpg width=276>\
 角色姿态与视角变体][g]\
 [@star_flow_ai](usecases/zh-CN/405.md)
-</td><td id=case-402>
+</td></tr><tr><td id=case-402>
 
 [<img src=../assets/nb3/402.jpg width=276>\
 制作冬日吉祥物套图与透明贴纸][g]\
@@ -6302,12 +6362,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/388.jpg width=276>\
 把个人头像改成 3D 风格][g]\
 [@u16tanaka](usecases/zh-CN/388.md)
-</td></tr><tr><td id=case-384>
+</td><td id=case-384>
 
 [<img src=../assets/nb3/384.jpg width=276>\
 用实拍与卡通风格重做《怪诞小镇》][g]\
 [@vovkasolovev](usecases/zh-CN/384.md)
-</td><td id=case-382>
+</td></tr><tr><td id=case-382>
 
 [<img src=../assets/nb3/382.jpg width=276>\
 按活动主理人的穿搭创作插画][g]\
@@ -6317,12 +6377,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/371.jpg width=276>\
 在课程练习图中呈现贴纸质感][g]\
 [@youmecosme](usecases/zh-CN/371.md)
-</td></tr><tr><td id=case-340>
+</td><td id=case-340>
 
 [<img src=../assets/nb3/340.jpg width=276>\
 给角色补上遗漏的猫尾][g]\
 [@ComikeMaster](usecases/zh-CN/340.md)
-</td><td id=case-319>
+</td></tr><tr><td id=case-319>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d8389cdabd.jpg width=276>\
 游戏角色跨作品场景构图][g]\
@@ -6332,12 +6392,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/310.jpg width=276>\
 白底青绿色玻璃箭毒蛙][g]\
 [@DylanBishopX](usecases/zh-CN/310.md)
-</td></tr><tr><td id=case-222>
+</td><td id=case-222>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fb3a0852.gif width=276>][g]\
 [拆分并重组角色插画][g]\
 [@HypedotStudio](usecases/zh-CN/222.md)
-</td><td id=case-218>
+</td></tr><tr><td id=case-218>
 
 [<img src=../assets/nb3/218.jpg width=276>\
 蝴蝶照片转彩铅涂鸦][g]\
@@ -6347,12 +6407,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/216.jpg width=276>\
 把现有图改成三十年代插画][g]\
 [@MSalimDin](usecases/zh-CN/216.md)
-</td></tr><tr><td id=case-206>
+</td><td id=case-206>
 
 [<img src=../assets/nb3/206.jpg width=276>\
 动漫角色贴纸合集][g]\
 [@798145343h](usecases/zh-CN/206.md)
-</td><td id=case-130>
+</td></tr><tr><td id=case-130>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cfd406de4c.jpg width=276>\
 将多张绘画整理在一张图中][g]\
@@ -6362,12 +6422,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9b299d3c40.jpg width=276>\
 生成一张藏着本人头像的寻人图][g]\
 [@alvarombt](usecases/zh-CN/124.md)
-</td></tr><tr><td id=case-122>
+</td><td id=case-122>
 
 [<img src=../assets/nb3/122.jpg width=276>\
 同一套角色连续制作 LINE 贴纸][g]\
 [@tetumemo](usecases/zh-CN/122.md)
-</td><td id=case-73>
+</td></tr><tr><td id=case-73>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/499c873bed.jpg width=276>\
 把有参考图的写实照片改成动画插画][g]\
@@ -6377,12 +6437,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/68.jpg width=276>\
 用参考图测试原画风保留][g]\
 [@studiomasakaki](usecases/zh-CN/68.md)
-</td></tr><tr><td id=case-59>
+</td><td id=case-59>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/145db184fa.gif width=276>][g]\
 [角色或插画的分层试用演示][g]\
 [@AI_masaou](usecases/zh-CN/59.md)
-</td><td id=case-50>
+</td></tr><tr><td id=case-50>
 
 [<img src=../assets/nb3/50.jpg width=276>\
 把原画中的元素拆开重组][g]\
@@ -6392,12 +6452,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/48.jpg width=276>\
 分层之后制作同一角色的表情差分][g]\
 [@vexsrol](usecases/zh-CN/48.md)
-</td></tr><tr><td id=case-46>
+</td><td id=case-46>
 
 [<img src=../assets/nb3/46.jpg width=276>\
 人物拆层时最难处理的发丝和耳朵][g]\
 [@88probs](usecases/zh-CN/46.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="photography"></a>
@@ -6405,27 +6465,37 @@ Weft 像素重构][g]\
 ### 摄影与精修
 
 <table><tbody valign=top>
-<tr><td id=case-2485 width=33%>
+<tr><td id=case-2500 width=33%>
+
+[<img src=../assets/nb3/2500.jpg width=276>\
+饮料瓶系列摄影][g]\
+[@Sachith-Rehan](usecases/zh-CN/nb3-2500.md)
+</td><td id=case-2505 width=33%>
+
+[<img src=../assets/nb3/2505.jpg width=276>\
+广告人物定妆照][g]\
+[@leviathan-devops](usecases/zh-CN/nb3-2505.md)
+</td><td id=case-2485 width=33%>
 
 [<img src=../assets/nb3/2485.jpg width=276>\
 同款产品横竖构图][g]\
 [@yakupselimucar](usecases/zh-CN/nb3-2485.md)
-</td><td id=case-2445 width=33%>
+</td></tr><tr><td id=case-2445>
 
 [<img src=../assets/nb3/2445.jpg width=276>\
 电梯镜面自拍][g]\
 [@pictsbyai](usecases/zh-CN/nb3-2445.md)
-</td><td id=case-71 width=33%>
+</td><td id=case-71>
 
 [<img src=../assets/nb3/71.jpg width=276>\
 改变暗光环境中的照明方向][g]\
 [@cfryant](usecases/zh-CN/71.md)
-</td></tr><tr><td id=case-67>
+</td><td id=case-67>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3d25fa51f.jpg width=276>\
 连续修改照片四次，人脸还能保持吗？][g]\
 [@DatBo0i\_](usecases/zh-CN/67.md)
-</td><td id=case-2412>
+</td></tr><tr><td id=case-2412>
 
 [<img src=../assets/nb3/2412.jpg width=276>\
 人像 · 12][g]\
@@ -6435,12 +6505,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2419.jpg width=276>\
 大衣人像 · 01][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-2419.md)
-</td></tr><tr><td id=case-2421>
+</td><td id=case-2421>
 
 [<img src=../assets/nb3/2421.jpg width=276>\
 人像 · 13][g]\
 [@createwithabs](usecases/zh-CN/nb3-2421.md)
-</td><td id=case-2427>
+</td></tr><tr><td id=case-2427>
 
 [<img src=../assets/nb3/2427.jpg width=276>\
 棚拍人像 · 08][g]\
@@ -6450,12 +6520,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2278.jpg width=276>\
 圣诞人像][g]\
 [@summertimeog](usecases/zh-CN/nb3-2278.md)
-</td></tr><tr><td id=case-2303>
+</td><td id=case-2303>
 
 [<img src=../assets/nb3/2303.jpg width=276>\
 镜头视角][g]\
 [@Faeiz4Ai](usecases/zh-CN/nb3-2303.md)
-</td><td id=case-2304>
+</td></tr><tr><td id=case-2304>
 
 [<img src=../assets/nb3/2304.jpg width=276>\
 户外时装][g]\
@@ -6465,12 +6535,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2310.jpg width=276>\
 黄铜太阳系仪][g]\
 [@createwithabs](usecases/zh-CN/nb3-2310.md)
-</td></tr><tr><td id=case-2146>
+</td><td id=case-2146>
 
 [<img src=../assets/nb3/2146.jpg width=276>\
 人像 · Wedding][g]\
 [@tabot1971-ux](usecases/zh-CN/nb3-2146.md)
-</td><td id=case-2176>
+</td></tr><tr><td id=case-2176>
 
 [<img src=../assets/nb3/2176.jpg width=276>\
 时装大片 · Navy][g]\
@@ -6480,12 +6550,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2178.jpg width=276>\
 面料细节 · 3:4][g]\
 [@createwithabs](usecases/zh-CN/nb3-2178.md)
-</td></tr><tr><td id=case-2181>
+</td><td id=case-2181>
 
 [<img src=../assets/nb3/2181.jpg width=276>\
 大衣人像 · ❄][g]\
 [@iamrealsnow](usecases/zh-CN/nb3-2181.md)
-</td><td id=case-2183>
+</td></tr><tr><td id=case-2183>
 
 [<img src=../assets/nb3/2183.jpg width=276>\
 大衣人像 · 🌲][g]\
@@ -6495,12 +6565,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2186.jpg width=276>\
 人像 · 85 mm][g]\
 [@nansolooo](usecases/zh-CN/nb3-2186.md)
-</td></tr><tr><td id=case-2197>
+</td><td id=case-2197>
 
 [<img src=../assets/nb3/2197.jpg width=276>\
 棚拍人像 · 🔵][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-2197.md)
-</td><td id=case-2211>
+</td></tr><tr><td id=case-2211>
 
 [<img src=../assets/nb3/2211.jpg width=276>\
 夜景人像 · 3:4][g]\
@@ -6510,12 +6580,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2221.jpg width=276>\
 人像 · CG][g]\
 [@John3hdx](usecases/zh-CN/nb3-2221.md)
-</td></tr><tr><td id=case-2232>
+</td><td id=case-2232>
 
 [<img src=../assets/nb3/2232.jpg width=276>\
 棚拍人像 · 🇸🇦][g]\
 [@Faeiz4Ai](usecases/zh-CN/nb3-2232.md)
-</td><td id=case-2240>
+</td></tr><tr><td id=case-2240>
 
 [<img src=../assets/nb3/2240.jpg width=276>\
 人像 · 3×1][g]\
@@ -6525,12 +6595,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a53cff0002.gif width=276>][g]\
 [人像 · 🖥][g]\
 [@rafaelcaricio](usecases/zh-CN/nb3-2243.md)
-</td></tr><tr><td id=case-2064>
+</td><td id=case-2064>
 
 [<img src=../assets/nb3/2064.jpg width=276>\
 人像 · Fan][g]\
 [@rocksun](usecases/zh-CN/nb3-2064.md)
-</td><td id=case-2065>
+</td></tr><tr><td id=case-2065>
 
 [<img src=../assets/nb3/2065.jpg width=276>\
 面料细节 · Café][g]\
@@ -6540,12 +6610,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2066.jpg width=276>\
 面料细节 · Satin][g]\
 [@rocksun](usecases/zh-CN/nb3-2066.md)
-</td></tr><tr><td id=case-2067>
+</td><td id=case-2067>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7dc7ab4cb4.jpg width=276>\
+[<img src=../assets/nb3/2067.jpg width=276>\
 黑白人像 · Bedford Falls][g]\
 [@heathergreen](usecases/zh-CN/nb3-2067.md)
-</td><td id=case-2068>
+</td></tr><tr><td id=case-2068>
 
 [<img src=../assets/nb3/2068.jpg width=276>\
 棚拍人像 · Ruby][g]\
@@ -6555,12 +6625,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2069.jpg width=276>\
 时装大片 · Srinagar][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-2069.md)
-</td></tr><tr><td id=case-2070>
+</td><td id=case-2070>
 
 [<img src=../assets/nb3/2070.jpg width=276>\
 商务肖像 · 4:5][g]\
 [@pictsbyai](usecases/zh-CN/nb3-2070.md)
-</td><td id=case-2071>
+</td></tr><tr><td id=case-2071>
 
 [<img src=../assets/nb3/2071.jpg width=276>\
 夜景人像 · 3:4][g]\
@@ -6570,12 +6640,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2072.jpg width=276>\
 人像 · 📚][g]\
 [@Ozayrr_irl](usecases/zh-CN/nb3-2072.md)
-</td></tr><tr><td id=case-2073>
+</td><td id=case-2073>
 
 [<img src=../assets/nb3/2073.jpg width=276>\
 大衣人像 · 9:16][g]\
 [@nansolooo](usecases/zh-CN/nb3-2073.md)
-</td><td id=case-2074>
+</td></tr><tr><td id=case-2074>
 
 [<img src=../assets/nb3/2074.jpg width=276>\
 时装大片 · Agbada][g]\
@@ -6585,12 +6655,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2075.jpg width=276>\
 时装大片 · Burgundy][g]\
 [@AaqibVx](usecases/zh-CN/nb3-2075.md)
-</td></tr><tr><td id=case-1968>
+</td><td id=case-1968>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7eb0ad2c93.gif width=276>][g]\
 [场景概念图 · Three.js][g]\
 [@rourke_heath](usecases/zh-CN/nb3-1968.md)
-</td><td id=case-1969>
+</td></tr><tr><td id=case-1969>
 
 [<img src=../assets/nb3/1969.jpg width=276>\
 人像][g]\
@@ -6600,12 +6670,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1970.jpg width=276>\
 对镜自拍][g]\
 [@kumo0x](usecases/zh-CN/nb3-1970.md)
-</td></tr><tr><td id=case-1972>
+</td><td id=case-1972>
 
 [<img src=../assets/nb3/1972.jpg width=276>\
 人像 · Magnific][g]\
 [@lugarzen](usecases/zh-CN/nb3-1972.md)
-</td><td id=case-1974>
+</td></tr><tr><td id=case-1974>
 
 [<img src=../assets/nb3/1974.jpg width=276>\
 插画][g]\
@@ -6615,12 +6685,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1975.jpg width=276>\
 商务肖像][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1975.md)
-</td></tr><tr><td id=case-1977>
+</td><td id=case-1977>
 
 [<img src=../assets/nb3/1977.jpg width=276>\
 时装大片 · 3:4][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1977.md)
-</td><td id=case-1979>
+</td></tr><tr><td id=case-1979>
 
 [<img src=../assets/nb3/1979.jpg width=276>\
 黑白人像][g]\
@@ -6630,12 +6700,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1981.jpg width=276>\
 夜景人像][g]\
 [@harboriis](usecases/zh-CN/nb3-1981.md)
-</td></tr><tr><td id=case-1983>
+</td><td id=case-1983>
 
 [<img src=../assets/nb3/1983.jpg width=276>\
 时装大片][g]\
 [@createwithabs](usecases/zh-CN/nb3-1983.md)
-</td><td id=case-1787>
+</td></tr><tr><td id=case-1787>
 
 [<img src=../assets/nb3/1787.jpg width=276>\
 姿势参考][g]\
@@ -6645,12 +6715,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1865.jpg width=276>\
 重新布光 · Athena][g]\
 [@ThePoseidan](usecases/zh-CN/nb3-1865.md)
-</td></tr><tr><td id=case-1871>
+</td><td id=case-1871>
 
 [<img src=../assets/nb3/1871.jpg width=276>\
 棚拍人像 · 8K][g]\
 [@Ziha_ai](usecases/zh-CN/nb3-1871.md)
-</td><td id=case-1872>
+</td></tr><tr><td id=case-1872>
 
 [<img src=../assets/nb3/1872.jpg width=276>\
 棚拍人像 · 3D][g]\
@@ -6660,12 +6730,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1873.jpg width=276>\
 人像 · JSON][g]\
 [@heyitskevinai](usecases/zh-CN/nb3-1873.md)
-</td></tr><tr><td id=case-1874>
+</td><td id=case-1874>
 
 [<img src=../assets/nb3/1874.jpg width=276>\
 大衣人像 · 3 × 4][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1874.md)
-</td><td id=case-1875>
+</td></tr><tr><td id=case-1875>
 
 [<img src=../assets/nb3/1875.jpg width=276>\
 人像 · Knit][g]\
@@ -6675,12 +6745,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1876.jpg width=276>\
 场景概念图 · JSON][g]\
 [@nullbytestack](usecases/zh-CN/nb3-1876.md)
-</td></tr><tr><td id=case-1877>
+</td><td id=case-1877>
 
 [<img src=../assets/nb3/1877.jpg width=276>\
 对镜自拍][g]\
 [@Airijinpei](usecases/zh-CN/nb3-1877.md)
-</td><td id=case-1878>
+</td></tr><tr><td id=case-1878>
 
 [<img src=../assets/nb3/1878.jpg width=276>\
 姿势参考 · 4 × 5][g]\
@@ -6690,12 +6760,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1879.jpg width=276>\
 车站人像 · Agbada][g]\
 [@createwithabs](usecases/zh-CN/nb3-1879.md)
-</td></tr><tr><td id=case-1880>
+</td><td id=case-1880>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84eee11ca0.gif width=276>][g]\
 [时装大片 · JSON][g]\
 [@summertimeog](usecases/zh-CN/nb3-1880.md)
-</td><td id=case-1882>
+</td></tr><tr><td id=case-1882>
 
 [<img src=../assets/nb3/1882.jpg width=276>\
 河岸光影][g]\
@@ -6705,12 +6775,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1883.jpg width=276>\
 绿色皮衣][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1883.md)
-</td></tr><tr><td id=case-1884>
+</td><td id=case-1884>
 
 [<img src=../assets/nb3/1884.jpg width=276>\
 时装大片 · Noël][g]\
 [@Ozayrr_irl](usecases/zh-CN/nb3-1884.md)
-</td><td id=case-1885>
+</td></tr><tr><td id=case-1885>
 
 [<img src=../assets/nb3/1885.jpg width=276>\
 大衣人像 · 45°][g]\
@@ -6720,12 +6790,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1886.jpg width=276>\
 时装大片 · 9 × 16][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1886.md)
-</td></tr><tr><td id=case-1887>
+</td><td id=case-1887>
 
 [<img src=../assets/nb3/1887.jpg width=276>\
 蓝调海岸][g]\
 [@nansolooo](usecases/zh-CN/nb3-1887.md)
-</td><td id=case-1888>
+</td></tr><tr><td id=case-1888>
 
 [<img src=../assets/nb3/1888.jpg width=276>\
 时装大片 · Emerald][g]\
@@ -6735,12 +6805,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1889.jpg width=276>\
 屋顶风筝][g]\
 [@createwithabs](usecases/zh-CN/nb3-1889.md)
-</td></tr><tr><td id=case-1890>
+</td><td id=case-1890>
 
 [<img src=../assets/nb3/1890.jpg width=276>\
 海滩抓拍 · Bondi][g]\
 [@jerrod_lew](usecases/zh-CN/nb3-1890.md)
-</td><td id=case-1891>
+</td></tr><tr><td id=case-1891>
 
 [<img src=../assets/nb3/1891.jpg width=276>\
 时装拼贴][g]\
@@ -6750,12 +6820,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1892.jpg width=276>\
 商务肖像][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1892.md)
-</td></tr><tr><td id=case-1893>
+</td><td id=case-1893>
 
 [<img src=../assets/nb3/1893.jpg width=276>\
 大远景][g]\
 [@lugarzen](usecases/zh-CN/nb3-1893.md)
-</td><td id=case-1894>
+</td></tr><tr><td id=case-1894>
 
 [<img src=../assets/nb3/1894.jpg width=276>\
 冬日晨光][g]\
@@ -6765,12 +6835,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1895.jpg width=276>\
 电车街景][g]\
 [@createwithabs](usecases/zh-CN/nb3-1895.md)
-</td></tr><tr><td id=case-1896>
+</td><td id=case-1896>
 
 [<img src=../assets/nb3/1896.jpg width=276>\
 黑白人像][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1896.md)
-</td><td id=case-1897>
+</td></tr><tr><td id=case-1897>
 
 [<img src=../assets/nb3/1897.jpg width=276>\
 雨后合影][g]\
@@ -6780,12 +6850,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1898.jpg width=276>\
 姿势参考 · Magnific][g]\
 [@lugarzen](usecases/zh-CN/nb3-1898.md)
-</td></tr><tr><td id=case-1899>
+</td><td id=case-1899>
 
 [<img src=../assets/nb3/1899.jpg width=276>\
 大衣人像 · 3 × 4 · 45°][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1899.md)
-</td><td id=case-1900>
+</td></tr><tr><td id=case-1900>
 
 [<img src=../assets/nb3/1900.jpg width=276>\
 街头摄影 · Paris][g]\
@@ -6795,14 +6865,14 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1901.jpg width=276>\
 时装大片 · Agbada][g]\
 [@createwithabs](usecases/zh-CN/nb3-1901.md)
-</td></tr><tr><td id=case-1902>
+</td><td id=case-1902>
 
 [<img src=../assets/nb3/1902.jpg width=276>\
 服装切换 · Satin][g]\
 [@MarioSchijf](usecases/zh-CN/nb3-1902.md)
-</td><td id=case-1727>
+</td></tr><tr><td id=case-1727>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5cbdaba8e7.jpg width=276>\
+[<img src=../assets/nb3/1727.jpg width=276>\
 藏在风景里的单词][g]\
 [@fofrAI](usecases/zh-CN/nb3-1727.md)
 </td><td id=case-1728>
@@ -6810,14 +6880,14 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1728.jpg width=276>\
 弧形楼梯上的皮衣人像][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1728.md)
-</td></tr><tr><td id=case-1710>
+</td><td id=case-1710>
 
 [<img src=../assets/nb3/1710.jpg width=276>\
 车内自拍的阳光与手机成像细节][g]\
 [@pixclipper](usecases/zh-CN/nb3-1710.md)
-</td><td id=case-1583>
+</td></tr><tr><td id=case-1583>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9421b69ba0.jpg width=276>\
+[<img src=../assets/nb3/1583.jpg width=276>\
 泳池边的反转片][g]\
 [@ChordRacer](usecases/zh-CN/nb3-1583.md)
 </td><td id=case-1601>
@@ -6825,12 +6895,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1601.jpg width=276>\
 大理石拱门下的橙色西装][g]\
 [@createwithabs](usecases/zh-CN/nb3-1601.md)
-</td></tr><tr><td id=case-1602>
+</td><td id=case-1602>
 
 [<img src=../assets/nb3/1602.jpg width=276>\
 晨光下的真丝][g]\
 [@Baizhou_AI](usecases/zh-CN/nb3-1602.md)
-</td><td id=case-1604>
+</td></tr><tr><td id=case-1604>
 
 [<img src=../assets/nb3/1604.jpg width=276>\
 炭黑背景肖像][g]\
@@ -6840,12 +6910,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1612.jpg width=276>\
 皇家紫时装大片][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1612.md)
-</td></tr><tr><td id=case-1613>
+</td><td id=case-1613>
 
 [<img src=../assets/nb3/1613.jpg width=276>\
 提琴工坊的两种窗光][g]\
 [@nansolooo](usecases/zh-CN/nb3-1613.md)
-</td><td id=case-1623>
+</td></tr><tr><td id=case-1623>
 
 [<img src=../assets/nb3/1623.jpg width=276>\
 琥珀色棚灯][g]\
@@ -6855,12 +6925,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1624.jpg width=276>\
 闪光灯下的美甲碎钻][g]\
 [@Rakel076](usecases/zh-CN/nb3-1624.md)
-</td></tr><tr><td id=case-1630>
+</td><td id=case-1630>
 
 [<img src=../assets/nb3/1630.jpg width=276>\
 后仰 45 度][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1630.md)
-</td><td id=case-1644>
+</td></tr><tr><td id=case-1644>
 
 [<img src=../assets/nb3/1644.jpg width=276>\
 格栅墙边人像][g]\
@@ -6870,12 +6940,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1650.jpg width=276>\
 粉色电竞耳机][g]\
 [@Just_sharon7](usecases/zh-CN/nb3-1650.md)
-</td></tr><tr><td id=case-1651>
+</td><td id=case-1651>
 
 [<img src=../assets/nb3/1651.jpg width=276>\
 海滩坐姿构图][g]\
 [@Just_sharon7](usecases/zh-CN/nb3-1651.md)
-</td><td id=case-1505>
+</td></tr><tr><td id=case-1505>
 
 [<img src=../assets/nb3/1505.jpg width=276>\
 针织衫八连拍][g]\
@@ -6885,12 +6955,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1515.jpg width=276>\
 窗光白衣人像][g]\
 [@krovsax](usecases/zh-CN/nb3-1515.md)
-</td></tr><tr><td id=case-1516>
+</td><td id=case-1516>
 
 [<img src=../assets/nb3/1516.jpg width=276>\
 户外粉裙人像][g]\
 [@krovsax](usecases/zh-CN/nb3-1516.md)
-</td><td id=case-1517>
+</td></tr><tr><td id=case-1517>
 
 [<img src=../assets/nb3/1517.jpg width=276>\
 黄色衣料近景][g]\
@@ -6900,12 +6970,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1519.jpg width=276>\
 黑白西装肖像][g]\
 [@iamsoulAI](usecases/zh-CN/nb3-1519.md)
-</td></tr><tr><td id=case-1520>
+</td><td id=case-1520>
 
 [<img src=../assets/nb3/1520.jpg width=276>\
 廊柱间的蓝色大衣][g]\
 [@createwithabs](usecases/zh-CN/nb3-1520.md)
-</td><td id=case-1521>
+</td></tr><tr><td id=case-1521>
 
 [<img src=../assets/nb3/1521.jpg width=276>\
 手机俯拍人像][g]\
@@ -6915,12 +6985,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1522.jpg width=276>\
 冬日人像三联画][g]\
 [@Ziha_ai](usecases/zh-CN/nb3-1522.md)
-</td></tr><tr><td id=case-1523>
+</td><td id=case-1523>
 
 [<img src=../assets/nb3/1523.jpg width=276>\
 高尔夫时装大片][g]\
 [@aniyaintel](usecases/zh-CN/nb3-1523.md)
-</td><td id=case-1524>
+</td></tr><tr><td id=case-1524>
 
 [<img src=../assets/nb3/1524.jpg width=276>\
 车内自拍角度][g]\
@@ -6930,12 +7000,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1525.jpg width=276>\
 浅墙前的深色衣装][g]\
 [@krovsax](usecases/zh-CN/nb3-1525.md)
-</td></tr><tr><td id=case-1546>
+</td><td id=case-1546>
 
 [<img src=../assets/nb3/1546.jpg width=276>\
 砖墙街头肖像][g]\
 [@pictsbyai](usecases/zh-CN/nb3-1546.md)
-</td><td id=case-1411>
+</td></tr><tr><td id=case-1411>
 
 [<img src=../assets/nb3/1411.jpg width=276>\
 楼梯间直闪人像][g]\
@@ -6945,12 +7015,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1412.jpg width=276>\
 海岸公路人像][g]\
 [@chrisonss](usecases/zh-CN/nb3-1412.md)
-</td></tr><tr><td id=case-1413>
+</td><td id=case-1413>
 
 [<img src=../assets/nb3/1413.jpg width=276>\
 霓虹雨夜透明伞][g]\
 [@createwithabs](usecases/zh-CN/nb3-1413.md)
-</td><td id=case-1414>
+</td></tr><tr><td id=case-1414>
 
 [<img src=../assets/nb3/1414.jpg width=276>\
 手机四格日记][g]\
@@ -6960,12 +7030,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1415.jpg width=276>\
 室内浅景深人像][g]\
 [@krovsax](usecases/zh-CN/nb3-1415.md)
-</td></tr><tr><td id=case-1416>
+</td><td id=case-1416>
 
 [<img src=../assets/nb3/1416.jpg width=276>\
 冬季户外穿搭][g]\
 [@Ziha_ai](usecases/zh-CN/nb3-1416.md)
-</td><td id=case-1417>
+</td></tr><tr><td id=case-1417>
 
 [<img src=../assets/nb3/1417.jpg width=276>\
 黑白末班车][g]\
@@ -6975,12 +7045,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1418.jpg width=276>\
 黑色亮面材质][g]\
 [@krovsax](usecases/zh-CN/nb3-1418.md)
-</td></tr><tr><td id=case-1419>
+</td><td id=case-1419>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/41022a4b89.jpg width=276>\
 乡野俯拍人像][g]\
 [@krovsax](usecases/zh-CN/nb3-1419.md)
-</td><td id=case-1420>
+</td></tr><tr><td id=case-1420>
 
 [<img src=../assets/nb3/1420.jpg width=276>\
 杉木浴池的薄雾][g]\
@@ -6990,12 +7060,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cf0c6822fa.jpg width=276>\
 复古咖啡馆人像][g]\
 [@dannywayli](usecases/zh-CN/nb3-1421.md)
-</td></tr><tr><td id=case-1311>
+</td><td id=case-1311>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d54db37922.jpg width=276>\
 生物微距四格][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1311.md)
-</td><td id=case-1312>
+</td></tr><tr><td id=case-1312>
 
 [<img src=../assets/nb3/1312.jpg width=276>\
 意式咖啡馆肖像][g]\
@@ -7005,12 +7075,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1313.jpg width=276>\
 极简时装布景][g]\
 [@AaqibVx](usecases/zh-CN/nb3-1313.md)
-</td></tr><tr><td id=case-1314>
+</td><td id=case-1314>
 
 [<img src=../assets/nb3/1314.jpg width=276>\
 祖母绿影棚][g]\
 [@AaqibVx](usecases/zh-CN/nb3-1314.md)
-</td><td id=case-1315>
+</td></tr><tr><td id=case-1315>
 
 [<img src=../assets/nb3/1315.jpg width=276>\
 白色街拍造型][g]\
@@ -7020,12 +7090,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1316.jpg width=276>\
 温室琥珀光][g]\
 [@createwithabs](usecases/zh-CN/nb3-1316.md)
-</td></tr><tr><td id=case-1318>
+</td><td id=case-1318>
 
 [<img src=../assets/nb3/1318.jpg width=276>\
 秋日公园人像][g]\
 [@leayaana](usecases/zh-CN/nb3-1318.md)
-</td><td id=case-1319>
+</td></tr><tr><td id=case-1319>
 
 [<img src=../assets/nb3/1319.jpg width=276>\
 车窗自拍][g]\
@@ -7035,12 +7105,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1320.jpg width=276>\
 俯拍构图][g]\
 [@chrisonss](usecases/zh-CN/nb3-1320.md)
-</td></tr><tr><td id=case-1321>
+</td><td id=case-1321>
 
 [<img src=../assets/nb3/1321.jpg width=276>\
 餐厅暗光人像][g]\
 [@chrisonss](usecases/zh-CN/nb3-1321.md)
-</td><td id=case-1322>
+</td></tr><tr><td id=case-1322>
 
 [<img src=../assets/nb3/1322.jpg width=276>\
 白衣与深色座椅][g]\
@@ -7050,12 +7120,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1323.jpg width=276>\
 咖啡馆胶片质感][g]\
 [@Baizhou_AI](usecases/zh-CN/nb3-1323.md)
-</td></tr><tr><td id=case-1324>
+</td><td id=case-1324>
 
 [<img src=../assets/nb3/1324.jpg width=276>\
 四张抓拍人像][g]\
 [@Jo_Buu0](usecases/zh-CN/nb3-1324.md)
-</td><td id=case-1151>
+</td></tr><tr><td id=case-1151>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/75c3abe3c3.jpg width=276>\
 悬浮四格摄影][g]\
@@ -7065,12 +7135,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1152.jpg width=276>\
 风中近景人像][g]\
 [@oye_samia](usecases/zh-CN/nb3-1152.md)
-</td></tr><tr><td id=case-1153>
+</td><td id=case-1153>
 
 [<img src=../assets/nb3/1153.jpg width=276>\
 客厅暖光自拍][g]\
 [@krovsax](usecases/zh-CN/nb3-1153.md)
-</td><td id=case-1154>
+</td></tr><tr><td id=case-1154>
 
 [<img src=../assets/nb3/1154.jpg width=276>\
 夜间直闪人像][g]\
@@ -7080,12 +7150,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1155.jpg width=276>\
 艺术咖啡馆人像][g]\
 [@Ziha_ai](usecases/zh-CN/nb3-1155.md)
-</td></tr><tr><td id=case-1156>
+</td><td id=case-1156>
 
 [<img src=../assets/nb3/1156.jpg width=276>\
 单椅时装姿态][g]\
 [@AaqibVx](usecases/zh-CN/nb3-1156.md)
-</td><td id=case-1157>
+</td></tr><tr><td id=case-1157>
 
 [<img src=../assets/nb3/1157.jpg width=276>\
 办公室冷光自拍][g]\
@@ -7095,12 +7165,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1158.jpg width=276>\
 绯红衬衫人像][g]\
 [@Fujimoto_hina](usecases/zh-CN/nb3-1158.md)
-</td></tr><tr><td id=case-1159>
+</td><td id=case-1159>
 
 [<img src=../assets/nb3/1159.jpg width=276>\
 四格穿搭拼图][g]\
 [@Naiknelofar788](usecases/zh-CN/nb3-1159.md)
-</td><td id=case-1160>
+</td></tr><tr><td id=case-1160>
 
 [<img src=../assets/nb3/1160.jpg width=276>\
 晚宴人像][g]\
@@ -7110,12 +7180,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1184.jpg width=276>\
 光照与材质组照][g]\
 [@TheCREAVIET](usecases/zh-CN/nb3-1184.md)
-</td></tr><tr><td id=case-1193>
+</td><td id=case-1193>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81ff5a9e35.gif width=276>][g]\
 [双幅纪实配图][g]\
 [@ToXMon](usecases/zh-CN/nb3-1193.md)
-</td><td id=case-1034>
+</td></tr><tr><td id=case-1034>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6dd03f95b.jpg width=276>\
 动物肖像模板][g]\
@@ -7125,12 +7195,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4198c21bf1.jpg width=276>\
 历史照片上色][g]\
 [@Stephwck](usecases/zh-CN/nb3-1081.md)
-</td></tr><tr><td id=case-1085>
+</td><td id=case-1085>
 
 [<img src=../assets/nb3/1085.jpg width=276>\
 秋日四格摄影][g]\
 [@Naiknelofar788](usecases/zh-CN/nb3-1085.md)
-</td><td id=case-1088>
+</td></tr><tr><td id=case-1088>
 
 [<img src=../assets/nb3/1088.jpg width=276>\
 俯角街拍][g]\
@@ -7140,12 +7210,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1089.jpg width=276>\
 海岸人像][g]\
 [@Aqsahere\_](usecases/zh-CN/nb3-1089.md)
-</td></tr><tr><td id=case-1091>
+</td><td id=case-1091>
 
 [<img src=../assets/nb3/1091.jpg width=276>\
 鱼眼滑雪照][g]\
 [@Goodmanprotocol](usecases/zh-CN/nb3-1091.md)
-</td><td id=case-1093>
+</td></tr><tr><td id=case-1093>
 
 [<img src=../assets/nb3/1093.jpg width=276>\
 同款穿搭四个地点][g]\
@@ -7155,12 +7225,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/928.jpg width=276>\
 雀斑人像摄影][g]\
 [@Goodmanprotocol](usecases/zh-CN/nb3-928.md)
-</td></tr><tr><td id=case-929>
+</td><td id=case-929>
 
 [<img src=../assets/nb3/929.jpg width=276>\
 河上木船人像][g]\
 [@Aqsahere\_](usecases/zh-CN/nb3-929.md)
-</td><td id=case-930>
+</td></tr><tr><td id=case-930>
 
 [<img src=../assets/nb3/930.jpg width=276>\
 结构化手机人像][g]\
@@ -7170,12 +7240,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/931.jpg width=276>\
 三图竖版拼贴][g]\
 [@Naiknelofar788](usecases/zh-CN/nb3-931.md)
-</td></tr><tr><td id=case-932>
+</td><td id=case-932>
 
 [<img src=../assets/nb3/932.jpg width=276>\
 皮肤水珠微距][g]\
 [@Ozayrr_irl](usecases/zh-CN/nb3-932.md)
-</td><td id=case-933>
+</td></tr><tr><td id=case-933>
 
 [<img src=../assets/nb3/933.jpg width=276>\
 祖母绿时装摄影][g]\
@@ -7185,12 +7255,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/934.jpg width=276>\
 夜街抓拍][g]\
 [@weiinberg](usecases/zh-CN/nb3-934.md)
-</td></tr><tr><td id=case-935>
+</td><td id=case-935>
 
 [<img src=../assets/nb3/935.jpg width=276>\
 唱针与黑胶微距][g]\
 [@AlexYuts](usecases/zh-CN/nb3-935.md)
-</td><td id=case-936>
+</td></tr><tr><td id=case-936>
 
 [<img src=../assets/nb3/936.jpg width=276>\
 虹膜纤维微距][g]\
@@ -7200,12 +7270,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8d80d93cce.gif width=276>][g]\
 [五次编辑保留人脸的西语实操教程][g]\
 [@jasp](usecases/zh-CN/81.md)
-</td></tr><tr><td id=case-133>
+</td><td id=case-133>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c626773f6.gif width=276>][g]\
 [服饰创作控制试跑][g]\
 [@thebuggeddev](usecases/zh-CN/133.md)
-</td><td id=case-54>
+</td></tr><tr><td id=case-54>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4888eb4662.gif width=276>][g]\
 [把大学橄榄球旧照片拆成透明图层][g]\
@@ -7215,12 +7285,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/838.jpg width=276>\
 口罩人像细节][g]\
 [@Live_life_style](usecases/zh-CN/nb3-838.md)
-</td></tr><tr><td id=case-835>
+</td><td id=case-835>
 
 [<img src=../assets/nb3/835.jpg width=276>\
 虚构活动合影][g]\
 [@lqiu03](usecases/zh-CN/nb3-835.md)
-</td><td id=case-831>
+</td></tr><tr><td id=case-831>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c9ad899d1.gif width=276>][g]\
 [移动主光源][g]\
@@ -7230,12 +7300,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/826.jpg width=276>\
 冬日街头人像][g]\
 [@nansolooo](usecases/zh-CN/nb3-826.md)
-</td></tr><tr><td id=case-823>
+</td><td id=case-823>
 
 [<img src=../assets/nb3/823.jpg width=276>\
 棚拍成片与幕后][g]\
 [@NimEshed](usecases/zh-CN/nb3-823.md)
-</td><td id=case-783>
+</td></tr><tr><td id=case-783>
 
 [<img src=../assets/nb3/783.jpg width=276>\
 只换前景人物][g]\
@@ -7245,12 +7315,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/782.jpg width=276>\
 移除前景藤椅][g]\
 [@coll70000](usecases/zh-CN/nb3-782.md)
-</td></tr><tr><td id=case-773>
+</td><td id=case-773>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/812adbabaa.gif width=276>][g]\
 [不同光源下的妆效][g]\
 [@fsm_shimizu](usecases/zh-CN/nb3-773.md)
-</td><td id=case-768>
+</td></tr><tr><td id=case-768>
 
 [<img src=../assets/nb3/768.jpg width=276>\
 冬季时装人像][g]\
@@ -7260,12 +7330,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bddb61184a.gif width=276>][g]\
 [虚拟试妆][g]\
 [@fsm_shimizu](usecases/zh-CN/nb3-766.md)
-</td></tr><tr><td id=case-763>
+</td><td id=case-763>
 
 [<img src=../assets/nb3/763.jpg width=276>\
 微调个人头像][g]\
 [@hoshimiya_shobo](usecases/zh-CN/nb3-763.md)
-</td><td id=case-742>
+</td></tr><tr><td id=case-742>
 
 [<img src=../assets/nb3/742.jpg width=276>\
 头像拍摄幕后][g]\
@@ -7275,12 +7345,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07169c7282.gif width=276>][g]\
 [从帽子改色开始的五次编辑][g]\
 [@talakoubali](usecases/zh-CN/nb3-736.md)
-</td></tr><tr><td id=case-727>
+</td><td id=case-727>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71092af4f6.gif width=276>][g]\
 [局部重新布光][g]\
 [@XmarxM81831](usecases/zh-CN/nb3-727.md)
-</td><td id=case-677>
+</td></tr><tr><td id=case-677>
 
 [<img src=../assets/nb3/677.jpg width=276>\
 在复杂逆光照片里局部换衣色][g]\
@@ -7290,12 +7360,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/485.jpg width=276>\
 室内双人试拍图][g]\
 [@NotjustRen00](usecases/zh-CN/485.md)
-</td></tr><tr><td id=case-484>
+</td><td id=case-484>
 
 [<img src=../assets/nb3/484.jpg width=276>\
 更新后的虚拟人物写真][g]\
 [@sumire_hanamura](usecases/zh-CN/484.md)
-</td><td id=case-400>
+</td></tr><tr><td id=case-400>
 
 [<img src=../assets/nb3/400.jpg width=276>\
 用人脸参考修复昏暗的屏幕截图][g]\
@@ -7305,12 +7375,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/367.jpg width=276>\
 用一张照片改出多种构图][g]\
 [@postzeebr](usecases/zh-CN/367.md)
-</td></tr><tr><td id=case-330>
+</td><td id=case-330>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8c43d7f376.gif width=276>][g]\
 [拆出气球并补全火山口湖背景][g]\
 [@nicdunz](usecases/zh-CN/330.md)
-</td><td id=case-318>
+</td></tr><tr><td id=case-318>
 
 [<img src=../assets/nb3/318.jpg width=276>\
 把肖像表情改为爱因斯坦式吐舌][g]\
@@ -7320,12 +7390,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e2af0dff3.gif width=276>][g]\
 [放大人像时仅要求改善皮肤][g]\
 [@juan_torralbo\_](usecases/zh-CN/293.md)
-</td></tr><tr><td id=case-283>
+</td><td id=case-283>
 
 [<img src=../assets/nb3/283.jpg width=276>\
 用三张画面测试 35 毫米电影感][g]\
 [@kaulabs](usecases/zh-CN/283.md)
-</td><td id=case-281>
+</td></tr><tr><td id=case-281>
 
 [<img src=../assets/nb3/281.jpg width=276>\
 保留脸部特征，只修改人物表情][g]\
@@ -7335,12 +7405,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/280.jpg width=276>\
 靛蓝光影中的碎片人物摄影][g]\
 [@RiiTiiTi](usecases/zh-CN/280.md)
-</td></tr><tr><td id=case-274>
+</td><td id=case-274>
 
 [<img src=../assets/nb3/274.jpg width=276>\
 把女性肖像中的人物改成男性][g]\
 [@marotyan1005](usecases/zh-CN/274.md)
-</td><td id=case-263>
+</td></tr><tr><td id=case-263>
 
 [<img src=../assets/nb3/263.jpg width=276>\
 用三代给一张 Seedream 图重构镜头][g]\
@@ -7350,12 +7420,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/126.jpg width=276>\
 用 4K 图展示面料纹理][g]\
 [@ayaboch](usecases/zh-CN/126.md)
-</td></tr><tr><td id=case-125>
+</td><td id=case-125>
 
 [<img src=../assets/nb3/125.jpg width=276>\
 用不同摄影机和胶片设定测试照片风格][g]\
 [@azed_ai](usecases/zh-CN/125.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="storyboards"></a>
@@ -7363,42 +7433,52 @@ Weft 像素重构][g]\
 ### 分镜与动态设计
 
 <table><tbody valign=top>
-<tr><td id=case-2446 width=33%>
+<tr><td id=case-2503 width=33%>
+
+[<img src=../assets/nb3/2503.jpg width=276>\
+烛光下的房间][g]\
+[@replay121678](usecases/zh-CN/nb3-2503.md)
+</td><td id=case-2504 width=33%>
+
+[<img src=../assets/nb3/2504.jpg width=276>\
+父亲的两幕回忆][g]\
+[@businesswalaravindraprajapat-del](usecases/zh-CN/nb3-2504.md)
+</td><td id=case-2446 width=33%>
 
 [<img src=../assets/nb3/2446.jpg width=276>\
 忍住眼泪的特写][g]\
 [@lugarzen](usecases/zh-CN/nb3-2446.md)
-</td><td id=case-120 width=33%>
+</td></tr><tr><td id=case-120>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a6becbc87f.gif width=276>][g]\
 [用 Figma Weave 完成新年主题拍摄][g]\
 [@gizakdag](usecases/zh-CN/120.md)
-</td><td id=case-118 width=33%>
+</td><td id=case-118>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/255bdc43cf.gif width=276>][g]\
 [查看作者如何把图像整理为动画 GIF][g]\
 [@nayuengin](usecases/zh-CN/118.md)
-</td></tr><tr><td id=case-2348 width=33%>
+</td><td id=case-2348>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56a0c1694b.gif width=276>][g]\
 [表情差分 · Muse][g]\
 [@sakatayasha](usecases/zh-CN/nb3-2348.md)
-</td><td id=case-2350 width=33%>
+</td></tr><tr><td id=case-2350>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/43ae0e7382.gif width=276>][g]\
 [分镜表 · Kök Teŋri][g]\
 [@GlobalPozitifAI](usecases/zh-CN/nb3-2350.md)
-</td><td id=case-2351 width=33%>
+</td><td id=case-2351>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6dc24efd2f.gif width=276>][g]\
 [音乐短片 · 02][g]\
 [@lopez_gillopez](usecases/zh-CN/nb3-2351.md)
-</td></tr><tr><td id=case-2360>
+</td><td id=case-2360>
 
 [<img src=../assets/nb3/2360.jpg width=276>\
 分镜表 · Three.js][g]\
 [@Foxybotyy](usecases/zh-CN/nb3-2360.md)
-</td><td id=case-2361>
+</td></tr><tr><td id=case-2361>
 
 [<img src=../assets/nb3/2361.jpg width=276>\
 多视图 · Omni][g]\
@@ -7408,12 +7488,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a1d94e2a3.gif width=276>][g]\
 [分镜表 · 44][g]\
 [@makevoid](usecases/zh-CN/nb3-2374.md)
-</td></tr><tr><td id=case-2377>
+</td><td id=case-2377>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d956d524e8.gif width=276>][g]\
 [分镜表 · Flow][g]\
 [@GlobalPozitifAI](usecases/zh-CN/nb3-2377.md)
-</td><td id=case-2397>
+</td></tr><tr><td id=case-2397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/51275b3ec5.gif width=276>][g]\
 [场景概念图 · FLUX][g]\
@@ -7423,12 +7503,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d46d994f16.gif width=276>][g]\
 [音乐短片 · 03][g]\
 [@resumerefiner](usecases/zh-CN/nb3-2399.md)
-</td></tr><tr><td id=case-2400>
+</td><td id=case-2400>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9793572900.gif width=276>][g]\
 [分镜表 · LTX][g]\
 [@Hoagie78Ai](usecases/zh-CN/nb3-2400.md)
-</td><td id=case-2408>
+</td></tr><tr><td id=case-2408>
 
 [<img src=../assets/nb3/2408.jpg width=276>\
 角色设定图 · 01][g]\
@@ -7438,12 +7518,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3213a987c6.gif width=276>][g]\
 [分镜表 · 2K][g]\
 [@AYi_AInotes](usecases/zh-CN/nb3-2418.md)
-</td></tr><tr><td id=case-2422>
+</td><td id=case-2422>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a32e81d26.gif width=276>][g]\
 [音乐短片 · 04][g]\
 [@VARD32r](usecases/zh-CN/nb3-2422.md)
-</td><td id=case-2424>
+</td></tr><tr><td id=case-2424>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d6cd7e7ef.gif width=276>][g]\
 [分镜表 · LTX 2.5][g]\
@@ -7453,12 +7533,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36cf9fd022.gif width=276>][g]\
 [角色设定图][g]\
 [@Nexustechai1](usecases/zh-CN/nb3-2277.md)
-</td></tr><tr><td id=case-2283>
+</td><td id=case-2283>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a7026aaa4d.gif width=276>][g]\
 [自拍构图][g]\
 [@omar_afonso](usecases/zh-CN/nb3-2283.md)
-</td><td id=case-2286>
+</td></tr><tr><td id=case-2286>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/82a2fd15a3.gif width=276>][g]\
 [三视图][g]\
@@ -7468,12 +7548,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60c205f2be.gif width=276>][g]\
 [分镜表][g]\
 [@Hoagie78Ai](usecases/zh-CN/nb3-2288.md)
-</td></tr><tr><td id=case-2289>
+</td><td id=case-2289>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/608e061b41.gif width=276>][g]\
 [音乐短片][g]\
 [@resumerefiner](usecases/zh-CN/nb3-2289.md)
-</td><td id=case-2290>
+</td></tr><tr><td id=case-2290>
 
 [<img src=../assets/nb3/2290.jpg width=276>\
 地铁灯光][g]\
@@ -7483,12 +7563,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2b63d44603.gif width=276>][g]\
 [双猫同框][g]\
 [@fanfanliu964-web](usecases/zh-CN/nb3-2294.md)
-</td></tr><tr><td id=case-2301>
+</td><td id=case-2301>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3740cc322e.gif width=276>][g]\
 [分镜表][g]\
 [@deenukhan](usecases/zh-CN/nb3-2301.md)
-</td><td id=case-2305>
+</td></tr><tr><td id=case-2305>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/617ecb934b.gif width=276>][g]\
 [逐帧绘制][g]\
@@ -7498,12 +7578,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2316.jpg width=276>\
 舞蹈首帧][g]\
 [@justinwtanner](usecases/zh-CN/nb3-2316.md)
-</td></tr><tr><td id=case-2148>
+</td><td id=case-2148>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c3c210e2d3.gif width=276>][g]\
 [纸艺模型 · Seedance][g]\
 [@deenukhan](usecases/zh-CN/nb3-2148.md)
-</td><td id=case-2154>
+</td></tr><tr><td id=case-2154>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63f2a9352a.gif width=276>][g]\
 [屋顶风筝 · Kathputli][g]\
@@ -7513,12 +7593,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6954a65ce8.gif width=276>][g]\
 [逐帧绘制 · 48][g]\
 [@resumerefiner](usecases/zh-CN/nb3-2155.md)
-</td></tr><tr><td id=case-2156>
+</td><td id=case-2156>
 
 [<img src=../assets/nb3/2156.jpg width=276>\
 角色设定图 · Gouache][g]\
 [@NateBautista](usecases/zh-CN/nb3-2156.md)
-</td><td id=case-2163>
+</td></tr><tr><td id=case-2163>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/87c78d0577.gif width=276>][g]\
 [逐帧绘制 · 🤖][g]\
@@ -7528,12 +7608,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fecce752f.gif width=276>][g]\
 [音乐短片 · LTX][g]\
 [@Hoagie78Ai](usecases/zh-CN/nb3-2165.md)
-</td></tr><tr><td id=case-2166>
+</td><td id=case-2166>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5921798fb1.gif width=276>][g]\
 [场景概念图 · Kling][g]\
 [@lopez_gillopez](usecases/zh-CN/nb3-2166.md)
-</td><td id=case-2167>
+</td></tr><tr><td id=case-2167>
 
 [<img src=../assets/nb3/2167.jpg width=276>\
 分镜表 · 📻][g]\
@@ -7543,12 +7623,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9d90a6250.gif width=276>][g]\
 [服装切换 · Muse][g]\
 [@asuka\_\_create](usecases/zh-CN/nb3-2169.md)
-</td></tr><tr><td id=case-2174>
+</td><td id=case-2174>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0bb8f02270.gif width=276>][g]\
 [分镜表 · Muse][g]\
 [@theanurag219](usecases/zh-CN/nb3-2174.md)
-</td><td id=case-2184>
+</td></tr><tr><td id=case-2184>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/031a71fe9d.gif width=276>][g]\
 [角色设定图 · Mikey][g]\
@@ -7558,12 +7638,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c783f88ad.gif width=276>][g]\
 [逐帧绘制 · Android][g]\
 [@Lynon_x](usecases/zh-CN/nb3-2199.md)
-</td></tr><tr><td id=case-2202>
+</td><td id=case-2202>
 
 [<img src=../assets/nb3/2202.jpg width=276>\
 音乐短片 · Veo][g]\
 [@AITRADELABO](usecases/zh-CN/nb3-2202.md)
-</td><td id=case-2205>
+</td></tr><tr><td id=case-2205>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/604a7d2980.gif width=276>][g]\
 [逐帧绘制 · 🌊][g]\
@@ -7573,12 +7653,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ca4134d34.gif width=276>][g]\
 [逐帧绘制 · 540][g]\
 [@Lynon_x](usecases/zh-CN/nb3-2206.md)
-</td></tr><tr><td id=case-2230>
+</td><td id=case-2230>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a93dfb12fd.gif width=276>][g]\
 [逐帧绘制 · Omni][g]\
 [@kristofcreative](usecases/zh-CN/nb3-2230.md)
-</td><td id=case-2244>
+</td></tr><tr><td id=case-2244>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2f1c5da6e.gif width=276>][g]\
 [逐帧绘制 · Opus][g]\
@@ -7588,12 +7668,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7033f6b94f.gif width=276>][g]\
 [音乐短片 · Three.js][g]\
 [@VARD32r](usecases/zh-CN/nb3-2248.md)
-</td></tr><tr><td id=case-2251>
+</td><td id=case-2251>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b6338afdda.gif width=276>][g]\
 [角色设定图 · Muse][g]\
 [@sakatayasha](usecases/zh-CN/nb3-2251.md)
-</td><td id=case-2259>
+</td></tr><tr><td id=case-2259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e893960b05.gif width=276>][g]\
 [场景概念图 · Muse][g]\
@@ -7603,12 +7683,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00f17eec87.gif width=276>][g]\
 [面料细节 · Veo][g]\
 [@RobinaMirbahar](usecases/zh-CN/nb3-2076.md)
-</td></tr><tr><td id=case-2077>
+</td><td id=case-2077>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1edd05baf5.gif width=276>][g]\
 [分镜表 · WWII][g]\
 [@MachinaEterna](usecases/zh-CN/nb3-2077.md)
-</td><td id=case-2078>
+</td></tr><tr><td id=case-2078>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b5de44feb1.gif width=276>][g]\
 [微缩景观 · ☕][g]\
@@ -7618,12 +7698,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2079.jpg width=276>\
 角色设定图 · Kling][g]\
 [@DeRonin\_](usecases/zh-CN/nb3-2079.md)
-</td></tr><tr><td id=case-2080>
+</td><td id=case-2080>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8811516ba6.gif width=276>][g]\
 [场景概念图 · Family Time][g]\
 [@R3TR0sync](usecases/zh-CN/nb3-2080.md)
-</td><td id=case-2081>
+</td></tr><tr><td id=case-2081>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca416eea19.gif width=276>][g]\
 [场景概念图 · Train Car][g]\
@@ -7633,29 +7713,29 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0808c142d5.gif width=276>][g]\
 [分镜表 · HappyWan][g]\
 [@Colorinmyspirit](usecases/zh-CN/nb3-2082.md)
-</td></tr><tr><td id=case-2083>
+</td><td id=case-2083>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e9875cb95.gif width=276>][g]\
 [角色设定图 · The Last Bowl][g]\
 [@pankajkumar_dev](usecases/zh-CN/nb3-2083.md)
-</td><td id=case-2084>
+</td></tr><tr><td id=case-2084>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/746b655f38.gif width=276>][g]\
 [分镜表 · 🚗][g]\
 [@OfficialEchoith](usecases/zh-CN/nb3-2084.md)
 </td><td id=case-2085>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483430ffd1.jpg width=276>\
+[<img src=../assets/nb3/2085.jpg width=276>\
 时装大片 · CapCut][g]\
 [@Just_sharon7](usecases/zh-CN/nb3-2085.md)
-</td></tr><tr><td id=case-2086>
+</td><td id=case-2086>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/27f18fd365.gif width=276>][g]\
 [匹配转场 · Tama][g]\
 [@takeyou_ai](usecases/zh-CN/nb3-2086.md)
-</td><td id=case-2087>
+</td></tr><tr><td id=case-2087>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e6b5e639c.jpg width=276>\
+[<img src=../assets/nb3/2087.jpg width=276>\
 角色设定图 · ❄][g]\
 [@Just_sharon7](usecases/zh-CN/nb3-2087.md)
 </td><td id=case-2088>
@@ -7663,12 +7743,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/2088.jpg width=276>\
 场景概念图 · Muse][g]\
 [@jeshxyz](usecases/zh-CN/nb3-2088.md)
-</td></tr><tr><td id=case-2089>
+</td><td id=case-2089>
 
 [<img src=../assets/nb3/2089.jpg width=276>\
 插画 · Velvet Chrome][g]\
 [@jey_jey_Japa](usecases/zh-CN/nb3-2089.md)
-</td><td id=case-2090>
+</td></tr><tr><td id=case-2090>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/00b2897ecf.gif width=276>][g]\
 [场景概念图 · Moon Harvest][g]\
@@ -7678,12 +7758,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed0c083b2a.gif width=276>][g]\
 [分镜表 · Kling][g]\
 [@husky\_\_create](usecases/zh-CN/nb3-2091.md)
-</td></tr><tr><td id=case-1946>
+</td><td id=case-1946>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0e7b052b80.gif width=276>][g]\
 [音乐短片 · 4:42][g]\
 [@Rnouveau2020](usecases/zh-CN/nb3-1946.md)
-</td><td id=case-1947>
+</td></tr><tr><td id=case-1947>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09687dad49.gif width=276>][g]\
 [音乐短片 · Version 3.0][g]\
@@ -7693,12 +7773,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1948.jpg width=276>\
 姿势参考 · Mumu][g]\
 [@BandProtocol](usecases/zh-CN/nb3-1948.md)
-</td></tr><tr><td id=case-1949>
+</td><td id=case-1949>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd2dcae300.jpg width=276>\
+[<img src=../assets/nb3/1949.jpg width=276>\
 缝补天空][g]\
 [@szounft](usecases/zh-CN/nb3-1949.md)
-</td><td id=case-1950>
+</td></tr><tr><td id=case-1950>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2aa87b5a37.gif width=276>][g]\
 [分镜表 · Winter Never Kneels][g]\
@@ -7708,12 +7788,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a9e87f6b2c.gif width=276>][g]\
 [分镜表 · Muse][g]\
 [@Tonysmile_1](usecases/zh-CN/nb3-1951.md)
-</td></tr><tr><td id=case-1952>
+</td><td id=case-1952>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1a7d63b35.gif width=276>][g]\
 [场景概念图 · Belarus][g]\
 [@Colorinmyspirit](usecases/zh-CN/nb3-1952.md)
-</td><td id=case-1953>
+</td></tr><tr><td id=case-1953>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/677fe2695d.gif width=276>][g]\
 [场景概念图 · Omni Flash][g]\
@@ -7723,12 +7803,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ac0e2db6d.gif width=276>][g]\
 [分镜表 · HappyWan][g]\
 [@indrawan_ape](usecases/zh-CN/nb3-1954.md)
-</td></tr><tr><td id=case-1955>
+</td><td id=case-1955>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c394c47c65.gif width=276>][g]\
 [场景概念图 · Kling 4.5][g]\
 [@ErenDurgunlu](usecases/zh-CN/nb3-1955.md)
-</td><td id=case-2005>
+</td></tr><tr><td id=case-2005>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b9e6cce5b4.gif width=276>][g]\
 [四格排版 · Seedance][g]\
@@ -7738,12 +7818,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1429e6ccc6.gif width=276>][g]\
 [剪纸动画 · LTX 2.5][g]\
 [@Hoagie78Ai](usecases/zh-CN/nb3-2010.md)
-</td></tr><tr><td id=case-1781>
+</td><td id=case-1781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4281dddf21.gif width=276>][g]\
 [逐帧绘制 · 671][g]\
 [@YukinoYura](usecases/zh-CN/nb3-1781.md)
-</td><td id=case-1813>
+</td></tr><tr><td id=case-1813>
 
 [<img src=../assets/nb3/1813.jpg width=276>\
 分镜表 · SADRE][g]\
@@ -7753,12 +7833,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a7a331ee5.gif width=276>][g]\
 [分镜表 · Seedance][g]\
 [@QiangBao86](usecases/zh-CN/nb3-1820.md)
-</td></tr><tr><td id=case-1821>
+</td><td id=case-1821>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07ecb2100c.gif width=276>][g]\
 [分镜表 · 4 × 4][g]\
 [@AIiswonder](usecases/zh-CN/nb3-1821.md)
-</td><td id=case-1822>
+</td></tr><tr><td id=case-1822>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a1abdd9f7.gif width=276>][g]\
 [角色设定图 · 360°][g]\
@@ -7768,12 +7848,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aebbe9aecf.gif width=276>][g]\
 [黏土角色 · MAGI-2][g]\
 [@jkcreator](usecases/zh-CN/nb3-1823.md)
-</td></tr><tr><td id=case-1824>
+</td><td id=case-1824>
 
 [<img src=../assets/nb3/1824.jpg width=276>\
 角色设定图 · Band][g]\
 [@wawasensei](usecases/zh-CN/nb3-1824.md)
-</td><td id=case-1825>
+</td></tr><tr><td id=case-1825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/59fbe16334.gif width=276>][g]\
 [角色设定图 · Muse][g]\
@@ -7783,12 +7863,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd53d22ee.gif width=276>][g]\
 [场景概念图 · HappyWan][g]\
 [@sharathknair](usecases/zh-CN/nb3-1826.md)
-</td></tr><tr><td id=case-1827>
+</td><td id=case-1827>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a864d88d60.gif width=276>][g]\
 [分镜表 · Omni][g]\
 [@FocusTony88](usecases/zh-CN/nb3-1827.md)
-</td><td id=case-1858>
+</td></tr><tr><td id=case-1858>
 
 [<img src=../assets/nb3/1858.jpg width=276>\
 分镜表 · 8][g]\
@@ -7798,12 +7878,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1859.jpg width=276>\
 多视图 · 3][g]\
 [@abxxai](usecases/zh-CN/nb3-1859.md)
-</td></tr><tr><td id=case-1860>
+</td><td id=case-1860>
 
 [<img src=../assets/nb3/1860.jpg width=276>\
 角色设定图 · JSON][g]\
 [@summertimeog](usecases/zh-CN/nb3-1860.md)
-</td><td id=case-1735>
+</td></tr><tr><td id=case-1735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1ee2978ad.gif width=276>][g]\
 [从人物设定表到出镜口播][g]\
@@ -7813,12 +7893,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7a5332187b.gif width=276>][g]\
 [Ruby 的角色手册与 MV 关键帧][g]\
 [@MBrezauckis](usecases/zh-CN/nb3-1736.md)
-</td></tr><tr><td id=case-1737>
+</td><td id=case-1737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3d514b0a0a.gif width=276>][g]\
 [从报春花静帧到动态片段][g]\
 [@kou2020](usecases/zh-CN/nb3-1737.md)
-</td><td id=case-1738>
+</td></tr><tr><td id=case-1738>
 
 [<img src=../assets/nb3/1738.jpg width=276>\
 科普短片的手部特写与关节剖面][g]\
@@ -7828,12 +7908,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/1739.jpg width=276>\
 沿武汉弧线做匹配剪辑][g]\
 [@reyno2012-sudo](usecases/zh-CN/nb3-1739.md)
-</td></tr><tr><td id=case-1740>
+</td><td id=case-1740>
 
 [<img src=../assets/nb3/1740.jpg width=276>\
 《时间胶囊》如何保持校园走廊一致][g]\
 [@yongmmin](usecases/zh-CN/nb3-1740.md)
-</td><td id=case-1696>
+</td></tr><tr><td id=case-1696>
 
 [<img src=../assets/nb3/1696.jpg width=276>\
 歌词视频的绘画分镜][g]\
@@ -7843,12 +7923,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53b63138e9.gif width=276>][g]\
 [一张木偶参考图串起三段镜头][g]\
 [@alexkoumpas](usecases/zh-CN/nb3-1703.md)
-</td></tr><tr><td id=case-1704>
+</td><td id=case-1704>
 
 [<img src=../assets/nb3/1704.jpg width=276>\
 沙漠战斗的起始帧][g]\
 [@mihomiho2025](usecases/zh-CN/nb3-1704.md)
-</td><td id=case-1585>
+</td></tr><tr><td id=case-1585>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ce71416bfe.gif width=276>][g]\
 [一帧拉伸的鼓点][g]\
@@ -7858,12 +7938,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/db97163e9e.gif width=276>][g]\
 [水墨机器人三镜头][g]\
 [@itsLilyexe](usecases/zh-CN/nb3-1587.md)
-</td></tr><tr><td id=case-1595>
+</td><td id=case-1595>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd5eee47d.gif width=276>][g]\
 [巨兽入城][g]\
 [@abacusai](usecases/zh-CN/nb3-1595.md)
-</td><td id=case-1596>
+</td></tr><tr><td id=case-1596>
 
 [<img src=../assets/nb3/1596.jpg width=276>\
 冰箱灯下的厨房][g]\
@@ -7873,12 +7953,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/39c75da49e.gif width=276>][g]\
 [套娃式特效妆][g]\
 [@RBLabQ](usecases/zh-CN/nb3-1598.md)
-</td></tr><tr><td id=case-1600>
+</td><td id=case-1600>
 
 [<img src=../assets/nb3/1600.jpg width=276>\
 空间与表情的取舍][g]\
 [@gensoFX](usecases/zh-CN/nb3-1600.md)
-</td><td id=case-1621>
+</td></tr><tr><td id=case-1621>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/29f5abd7be.gif width=276>][g]\
 [用 Flow 制作首部短片][g]\
@@ -7888,12 +7968,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d4c8e28f9e.gif width=276>][g]\
 [静帧转四镜头][g]\
 [@trezalabs](usecases/zh-CN/nb3-1633.md)
-</td></tr><tr><td id=case-1634>
+</td><td id=case-1634>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bc24e83559.gif width=276>][g]\
 [披萨盒不再变鞋盒][g]\
 [@denart_ai](usecases/zh-CN/nb3-1634.md)
-</td><td id=case-1648>
+</td></tr><tr><td id=case-1648>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7989084db2.gif width=276>][g]\
 [凯撒大帝三代片头对照][g]\
@@ -7903,12 +7983,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/377ef3b4e7.gif width=276>][g]\
 [走出沙地的狮身人面像][g]\
 [@blackbear_room](usecases/zh-CN/nb3-1654.md)
-</td></tr><tr><td id=case-1655>
+</td><td id=case-1655>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd4a25fece.gif width=276>][g]\
 [被丢弃的玩具兔][g]\
 [@Adele_AI_Studio](usecases/zh-CN/nb3-1655.md)
-</td><td id=case-1473>
+</td></tr><tr><td id=case-1473>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f71c6777bc.gif width=276>][g]\
 [代码驱动的可乐广告][g]\
@@ -7918,12 +7998,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ee26b95f0e.gif width=276>][g]\
 [Arc Film 宣传片分镜][g]\
 [@KeWai386772](usecases/zh-CN/nb3-1474.md)
-</td></tr><tr><td id=case-1478>
+</td><td id=case-1478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fdd445eb59.gif width=276>][g]\
 [角色设定转动画短片][g]\
 [@mikewty](usecases/zh-CN/nb3-1478.md)
-</td><td id=case-1490>
+</td></tr><tr><td id=case-1490>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38284f867c.gif width=276>][g]\
 [可灵多角色首帧][g]\
@@ -7933,12 +8013,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5ff007e1e5.gif width=276>][g]\
 [圣诞剪发反转][g]\
 [@AdventureGenAI](usecases/zh-CN/nb3-1491.md)
-</td></tr><tr><td id=case-1493>
+</td><td id=case-1493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/92cbd64592.gif width=276>][g]\
 [音乐短片关键帧][g]\
 [@shanghuang41971](usecases/zh-CN/nb3-1493.md)
-</td><td id=case-1495>
+</td></tr><tr><td id=case-1495>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1a7bba0b97.gif width=276>][g]\
 [节日广告对白角色][g]\
@@ -7948,12 +8028,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d34799cef7.gif width=276>][g]\
 [太空服动态分镜][g]\
 [@Isam_Abdullla](usecases/zh-CN/nb3-1497.md)
-</td></tr><tr><td id=case-1510>
+</td><td id=case-1510>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6af410253e.gif width=276>][g]\
 [小狗减重日记][g]\
 [@jongbeomi1](usecases/zh-CN/nb3-1510.md)
-</td><td id=case-1512>
+</td></tr><tr><td id=case-1512>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1f5b9f1ed.gif width=276>][g]\
 [九宫格转竖屏广告][g]\
@@ -7963,12 +8043,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9fa34476c9.gif width=276>][g]\
 [八种画风共用一套动画引擎][g]\
 [@claudenciaga](usecases/zh-CN/nb3-1377.md)
-</td></tr><tr><td id=case-1378>
+</td><td id=case-1378>
 
 [<img src=../assets/nb3/1378.jpg width=276>\
 追逐戏角色转面图][g]\
 [@EvaGlitchAI](usecases/zh-CN/nb3-1378.md)
-</td><td id=case-1379>
+</td></tr><tr><td id=case-1379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12074aaa44.gif width=276>][g]\
 [单帧落泪短片][g]\
@@ -7978,12 +8058,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd9acf3194.gif width=276>][g]\
 [篮球动画角色设定][g]\
 [@muku_sns](usecases/zh-CN/nb3-1380.md)
-</td></tr><tr><td id=case-1381>
+</td><td id=case-1381>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/44fb13dac6.gif width=276>][g]\
 [深圳主题音乐画面][g]\
 [@MannaAGI](usecases/zh-CN/nb3-1381.md)
-</td><td id=case-1384>
+</td></tr><tr><td id=case-1384>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ccc26a6831.gif width=276>][g]\
 [录音棚演唱动作测试][g]\
@@ -7993,12 +8073,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e2abc12efb.gif width=276>][g]\
 [水淹铁道分镜][g]\
 [@My_dar4m](usecases/zh-CN/nb3-1385.md)
-</td></tr><tr><td id=case-1386>
+</td><td id=case-1386>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62b595dab2.gif width=276>][g]\
 [鼓手的八个姿势][g]\
 [@LumiStageGame](usecases/zh-CN/nb3-1386.md)
-</td><td id=case-1265>
+</td></tr><tr><td id=case-1265>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/53dcf11750.gif width=276>][g]\
 [屋顶舞蹈逐帧稿][g]\
@@ -8008,12 +8088,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/60d5e46d6a.gif width=276>][g]\
 [天空鲸八帧分镜][g]\
 [@roughneckactual](usecases/zh-CN/nb3-1266.md)
-</td></tr><tr><td id=case-1267>
+</td><td id=case-1267>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c1b022851c.gif width=276>][g]\
 [一个角色三个场景][g]\
 [@trezalabs](usecases/zh-CN/nb3-1267.md)
-</td><td id=case-1268>
+</td></tr><tr><td id=case-1268>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f1522e85d1.gif width=276>][g]\
 [三角梅音乐短片][g]\
@@ -8023,12 +8103,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fe402b8bbf.gif width=276>][g]\
 [漫画动作参考][g]\
 [@DumbApe18](usecases/zh-CN/nb3-1269.md)
-</td></tr><tr><td id=case-1270>
+</td><td id=case-1270>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4408917dc4.jpg width=276>\
 史诗场景分镜][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1270.md)
-</td><td id=case-1271>
+</td></tr><tr><td id=case-1271>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aaa330b4fd.gif width=276>][g]\
 [歌唱口型双参考][g]\
@@ -8038,12 +8118,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3249b349ce.gif width=276>][g]\
 [预告片空间分层][g]\
 [@Rnouveau2020](usecases/zh-CN/nb3-1272.md)
-</td></tr><tr><td id=case-1149>
+</td><td id=case-1149>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/153c15ee7a.gif width=276>][g]\
 [双怪兽造型][g]\
 [@Cupang1997](usecases/zh-CN/nb3-1149.md)
-</td><td id=case-1195>
+</td></tr><tr><td id=case-1195>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5380897404.gif width=276>][g]\
 [同组静帧两种动法][g]\
@@ -8053,12 +8133,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c4ad4e9f3e.gif width=276>][g]\
 [视差广告分镜][g]\
 [@RNGLILO02](usecases/zh-CN/nb3-1199.md)
-</td></tr><tr><td id=case-1200>
+</td><td id=case-1200>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d01c6e80bc.gif width=276>][g]\
 [卡帕多奇亚短片][g]\
 [@avenoxai](usecases/zh-CN/nb3-1200.md)
-</td><td id=case-1100>
+</td></tr><tr><td id=case-1100>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ca1e4d94cd.gif width=276>][g]\
 [用姿势图集拍六部剪纸短片][g]\
@@ -8068,12 +8148,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3ba5fb0b62.gif width=276>][g]\
 [四张关键帧][g]\
 [@fastgridtrader](usecases/zh-CN/nb3-1042.md)
-</td></tr><tr><td id=case-1043>
+</td><td id=case-1043>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0b47f448f0.gif width=276>][g]\
 [MV 拆件36份][g]\
 [@k_matsumaru](usecases/zh-CN/nb3-1043.md)
-</td><td id=case-1044>
+</td></tr><tr><td id=case-1044>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/febf6eda57.gif width=276>][g]\
 [三维分镜转动画][g]\
@@ -8083,12 +8163,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c69fd563ac.gif width=276>][g]\
 [网格修帧][g]\
 [@AIWarper](usecases/zh-CN/nb3-1045.md)
-</td></tr><tr><td id=case-1046>
+</td><td id=case-1046>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63804db0af.gif width=276>][g]\
 [歌词视频素材][g]\
 [@kabumaru555](usecases/zh-CN/nb3-1046.md)
-</td><td id=case-1047>
+</td></tr><tr><td id=case-1047>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1285228ed1.gif width=276>][g]\
 [黑白画面留绿][g]\
@@ -8098,12 +8178,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/90dd2a248c.gif width=276>][g]\
 [群像音乐短片][g]\
 [@marulimoai](usecases/zh-CN/nb3-1048.md)
-</td></tr><tr><td id=case-1049>
+</td><td id=case-1049>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4664a9a83c.gif width=276>][g]\
 [毛毡圣诞短片][g]\
 [@neco1751662](usecases/zh-CN/nb3-1049.md)
-</td><td id=case-1050>
+</td></tr><tr><td id=case-1050>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/852a31c463.gif width=276>][g]\
 [冬日茶歇][g]\
@@ -8113,12 +8193,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6cd1b34e45.gif width=276>][g]\
 [静帧动起来][g]\
 [@opener_ai](usecases/zh-CN/nb3-1051.md)
-</td></tr><tr><td id=case-897>
+</td><td id=case-897>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5740403702.gif width=276>][g]\
 [道口信号灯反光][g]\
 [@hii_studio_jp](usecases/zh-CN/nb3-897.md)
-</td><td id=case-898>
+</td></tr><tr><td id=case-898>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/380855e15b.gif width=276>][g]\
 [分层音乐短片][g]\
@@ -8128,12 +8208,12 @@ Weft 像素重构][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dbabd53408.gif width=276>][g]\
 [单图延展七个镜头][g]\
 [@nikopo545](usecases/zh-CN/nb3-899.md)
-</td></tr><tr><td id=case-900>
+</td><td id=case-900>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/796d2cc159.gif width=276>][g]\
 [歌舞伎町运镜][g]\
 [@tetumemo](usecases/zh-CN/nb3-900.md)
-</td><td id=case-901>
+</td></tr><tr><td id=case-901>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be08ca51ad.gif width=276>][g]\
 [MV 角色原型][g]\
@@ -8143,12 +8223,12 @@ Weft 像素重构][g]\
 [<img src=../assets/nb3/902.jpg width=276>\
 AIReel 分镜][g]\
 [@AIReelofficial](usecases/zh-CN/nb3-902.md)
-</td></tr><tr><td id=case-903>
+</td><td id=case-903>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3442d4d753.gif width=276>][g]\
 [宣传 MV 原画][g]\
 [@Multi_Serio_Ai](usecases/zh-CN/nb3-903.md)
-</td><td id=case-904>
+</td></tr><tr><td id=case-904>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae5fb64e79.gif width=276>][g]\
 [片头批量出图][g]\
@@ -8158,12 +8238,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/faa704994d.gif width=276>][g]\
 [四镜头角色短片][g]\
 [@Phatlines\_](usecases/zh-CN/nb3-905.md)
-</td></tr><tr><td id=case-923>
+</td><td id=case-923>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/26d86dcf0b.gif width=276>][g]\
 [猫跳跃动作参考][g]\
 [@megyo9](usecases/zh-CN/nb3-923.md)
-</td><td id=case-472>
+</td></tr><tr><td id=case-472>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/71c5610a8e.gif width=276>][g]\
 [复刻短片时先对比两张人物定妆照][g]\
@@ -8173,12 +8253,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f4932b4c7.gif width=276>][g]\
 [用 HappyWan 做写实短片][g]\
 [@D_studioproject](usecases/zh-CN/466.md)
-</td></tr><tr><td id=case-494>
+</td><td id=case-494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/483168a95a.gif width=276>][g]\
 [用双模型生成电影场景短片][g]\
 [@YaseenK7212](usecases/zh-CN/494.md)
-</td><td id=case-839>
+</td></tr><tr><td id=case-839>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cb30501e4.gif width=276>][g]\
 [音乐视频合成][g]\
@@ -8188,12 +8268,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e74603c48c.gif width=276>][g]\
 [幻想生物短片][g]\
 [@blackright0](usecases/zh-CN/nb3-837.md)
-</td></tr><tr><td id=case-833>
+</td><td id=case-833>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1de93a44fd.gif width=276>][g]\
 [RoboHome 概念设计][g]\
 [@DustinRing](usecases/zh-CN/nb3-833.md)
-</td><td id=case-830>
+</td></tr><tr><td id=case-830>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65c611f179.gif width=276>][g]\
 [舞蹈姿势参考图][g]\
@@ -8203,12 +8283,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/821.jpg width=276>\
 三张参考图锁定场景][g]\
 [@HosseinBit88](usecases/zh-CN/nb3-821.md)
-</td></tr><tr><td id=case-806>
+</td><td id=case-806>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44655cdeb.gif width=276>][g]\
 [婚礼片尾分镜][g]\
 [@nesaivideo](usecases/zh-CN/nb3-806.md)
-</td><td id=case-802>
+</td></tr><tr><td id=case-802>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ad1ce33396.gif width=276>][g]\
 [让 GPT 静帧动起来][g]\
@@ -8218,12 +8298,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19fef880f0.gif width=276>][g]\
 [八臂咖啡师][g]\
 [@VincentShipsIt](usecases/zh-CN/nb3-796.md)
-</td></tr><tr><td id=case-791>
+</td><td id=case-791>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0aacd668a2.gif width=276>][g]\
 [从首帧制作舞蹈循环][g]\
 [@sep_is_heim](usecases/zh-CN/nb3-791.md)
-</td><td id=case-772>
+</td></tr><tr><td id=case-772>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a011bcdfdd.gif width=276>][g]\
 [物理模拟引导镜头][g]\
@@ -8233,12 +8313,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/09562fb654.gif width=276>][g]\
 [让道顿堀动起来][g]\
 [@HarutaGenAI](usecases/zh-CN/nb3-759.md)
-</td></tr><tr><td id=case-751>
+</td><td id=case-751>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e5affe4ac6.gif width=276>][g]\
 [瓦龙奇幻短片分镜][g]\
 [@blackbear_room](usecases/zh-CN/nb3-751.md)
-</td><td id=case-749>
+</td></tr><tr><td id=case-749>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/62ffa303ff.gif width=276>][g]\
 [可编辑调色预设][g]\
@@ -8248,12 +8328,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c3cb2ff0e.gif width=276>][g]\
 [把透明全息龙放进 Unreal 场景][g]\
 [@limingyanglove](usecases/zh-CN/688.md)
-</td></tr><tr><td id=case-625>
+</td><td id=case-625>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/632ee9d793.gif width=276>][g]\
 [把三段生成 GIF 拼成连续故事][g]\
 [@Jiro_Dev](usecases/zh-CN/625.md)
-</td><td id=case-597>
+</td></tr><tr><td id=case-597>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c02e11ba08.gif width=276>][g]\
 [把漫画做成分层动画场景][g]\
@@ -8263,12 +8343,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8fd3f0384b.gif width=276>][g]\
 [为动画短片制作五个背景][g]\
 [@cryptoninjanime](usecases/zh-CN/594.md)
-</td></tr><tr><td id=case-593>
+</td><td id=case-593>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8cb00b94.gif width=276>][g]\
 [用单个 SVG 制作对白动画][g]\
 [@Toshi_nyaruo_AI](usecases/zh-CN/593.md)
-</td><td id=case-493>
+</td></tr><tr><td id=case-493>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8cf2ec4d74.gif width=276>][g]\
 [混乱厨房里的生日蛋糕反转][g]\
@@ -8278,12 +8358,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46fa9b9d52.gif width=276>][g]\
 [双角色插画的 GIF 试作][g]\
 [@Luna11054](usecases/zh-CN/492.md)
-</td></tr><tr><td id=case-487>
+</td><td id=case-487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/556b2f99a7.gif width=276>][g]\
 [将生成的视觉素材与 Neon 组合展示][g]\
 [@eliza_huang](usecases/zh-CN/487.md)
-</td><td id=case-475>
+</td></tr><tr><td id=case-475>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e02b711f5.gif width=276>][g]\
 [武士遭遇梦魇的叙事短片][g]\
@@ -8293,12 +8373,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/222de7fe8e.gif width=276>][g]\
 [在 CapCut 制作科幻电影片段][g]\
 [@sophiaparkerr\_](usecases/zh-CN/469.md)
-</td></tr><tr><td id=case-438>
+</td><td id=case-438>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae63f216f2.gif width=276>][g]\
 [以简短流程制作舞蹈动画][g]\
 [@kodama_aiojisan](usecases/zh-CN/438.md)
-</td><td id=case-430>
+</td></tr><tr><td id=case-430>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/48c4d9bea0.gif width=276>][g]\
 [把模型生成的多部件组合成作品][g]\
@@ -8308,12 +8388,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b02b688c15.gif width=276>][g]\
 [只让拆出的角色层动起来再合成][g]\
 [@nakazakifam](usecases/zh-CN/423.md)
-</td></tr><tr><td id=case-398>
+</td><td id=case-398>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/81f03f1130.gif width=276>][g]\
 [用三代生成逐帧动漫打斗][g]\
 [@akartit](usecases/zh-CN/398.md)
-</td><td id=case-394>
+</td></tr><tr><td id=case-394>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/be804d9e55.gif width=276>][g]\
 [将拆分后的静图做成带配乐短片][g]\
@@ -8323,12 +8403,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7375f760ee.gif width=276>][g]\
 [用猫咪 GIF 展示动作][g]\
 [@megyo9](usecases/zh-CN/362.md)
-</td></tr><tr><td id=case-359>
+</td><td id=case-359>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2488aa9d0.gif width=276>][g]\
 [把斗牛女郎插画做成 GIF][g]\
 [@rodeojet](usecases/zh-CN/359.md)
-</td><td id=case-353>
+</td></tr><tr><td id=case-353>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b3abc992ff.gif width=276>][g]\
 [制作香蕉主题的迈阿密海滩短片][g]\
@@ -8338,12 +8418,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1c156d9b97.gif width=276>][g]\
 [为赛璐珞动画局部替换嘴型][g]\
 [@hii_studio_jp](usecases/zh-CN/335.md)
-</td></tr><tr><td id=case-321>
+</td><td id=case-321>
 
 [<img src=../assets/nb3/321.jpg width=276>\
 用单张电影画面生成另一机位][g]\
 [@HBCoop\_](usecases/zh-CN/321.md)
-</td><td id=case-275>
+</td></tr><tr><td id=case-275>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a6df7d7a3.gif width=276>][g]\
 [用 HappyWan 动画化一张三代首帧][g]\
@@ -8353,17 +8433,17 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/38a4c35370.gif width=276>][g]\
 [翻拍短片的七镜分镜首帧][g]\
 [@QloveDudu](usecases/zh-CN/272.md)
-</td></tr><tr><td id=case-259>
+</td><td id=case-259>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efe0cce543.gif width=276>][g]\
 [用拆层和 Python 制作动画短片][g]\
 [@a1254766624](usecases/zh-CN/259.md)
-</td><td id=case-221>
+</td></tr><tr><td id=case-221>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2c956ae84.gif width=276>][g]\
 [白底角色设定图衔接动作视频][g]\
 [@Saccc_c](usecases/zh-CN/221.md)
-</td><td></td></tr>
+</td><td></td><td></td></tr>
 </tbody></table>
 
 <a id="data-viz"></a>
@@ -8371,7 +8451,12 @@ AIReel 分镜][g]\
 ### 信息可视化
 
 <table><tbody valign=top>
-<tr><td id=case-2365 width=33%>
+<tr><td id=case-2509 width=33%>
+
+[<img src=../assets/nb3/2509.jpg width=276>\
+雨水收集编号图解][g]\
+[@zozero94](usecases/zh-CN/nb3-2509.md)
+</td><td id=case-2365 width=33%>
 
 [<img src=../assets/nb3/2365.jpg width=276>\
 课程插图 · 01][g]\
@@ -8381,12 +8466,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/2381.jpg width=276>\
 信息图 · 01][g]\
 [@createwithabs](usecases/zh-CN/nb3-2381.md)
-</td><td id=case-2409 width=33%>
+</td></tr><tr><td id=case-2409>
 
 [<img src=../assets/nb3/2409.jpg width=276>\
 信息图 · 05][g]\
 [@NeoJou](usecases/zh-CN/nb3-2409.md)
-</td></tr><tr><td id=case-2432>
+</td><td id=case-2432>
 
 [<img src=../assets/nb3/2432.jpg width=276>\
 信息图 · 02][g]\
@@ -8396,12 +8481,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/2331.jpg width=276>\
 祖源图表][g]\
 [@lloydhightower](usecases/zh-CN/nb3-2331.md)
-</td><td id=case-2337>
+</td></tr><tr><td id=case-2337>
 
 [<img src=../assets/nb3/2337.jpg width=276>\
 信息图][g]\
 [@akuls13y](usecases/zh-CN/nb3-2337.md)
-</td></tr><tr><td id=case-2142>
+</td><td id=case-2142>
 
 [<img src=../assets/nb3/2142.jpg width=276>\
 科学图解 · 4×][g]\
@@ -8411,12 +8496,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/2143.jpg width=276>\
 插画 · 4×4][g]\
 [@htoo-eain-lwin](usecases/zh-CN/nb3-2143.md)
-</td><td id=case-2212>
+</td></tr><tr><td id=case-2212>
 
 [<img src=../assets/nb3/2212.jpg width=276>\
 科学图解 · Watchdog][g]\
 [@negi](usecases/zh-CN/nb3-2212.md)
-</td></tr><tr><td id=case-1940>
+</td><td id=case-1940>
 
 [<img src=../assets/nb3/1940.jpg width=276>\
 画面对比 · bloodflow][g]\
@@ -8426,27 +8511,27 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/150607ebf1.gif width=276>][g]\
 [科学图解 · research-visuals][g]\
 [@\_philschmid](usecases/zh-CN/nb3-1962.md)
-</td><td id=case-1963>
+</td></tr><tr><td id=case-1963>
 
 [<img src=../assets/nb3/1963.jpg width=276>\
 科学图解][g]\
 [@8a2m](usecases/zh-CN/nb3-1963.md)
-</td></tr><tr><td id=case-1855>
+</td><td id=case-1855>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a223e4f3aa.jpg width=276>\
+[<img src=../assets/nb3/1855.jpg width=276>\
 四幅历史场景][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1855.md)
 </td><td id=case-1856>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0bcb704da.jpg width=276>\
+[<img src=../assets/nb3/1856.jpg width=276>\
 科学图解][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1856.md)
-</td><td id=case-1694>
+</td></tr><tr><td id=case-1694>
 
 [<img src=../assets/nb3/1694.jpg width=276>\
 四步流程幻灯片的灰模骨架][g]\
 [@yumi966](usecases/zh-CN/nb3-1694.md)
-</td></tr><tr><td id=case-1584>
+</td><td id=case-1584>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f574a81b6b.gif width=276>][g]\
 [牛只称重原理演示][g]\
@@ -8456,12 +8541,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/1608.jpg width=276>\
 图解后训练][g]\
 [@Suba_X1](usecases/zh-CN/nb3-1608.md)
-</td><td id=case-1447>
+</td></tr><tr><td id=case-1447>
 
 [<img src=../assets/nb3/1447.jpg width=276>\
 预言机基准图解][g]\
 [@amphibians-o](usecases/zh-CN/nb3-1447.md)
-</td></tr><tr><td id=case-1476>
+</td><td id=case-1476>
 
 [<img src=../assets/nb3/1476.jpg width=276>\
 大模型复习卡][g]\
@@ -8471,12 +8556,12 @@ AIReel 分镜][g]\
 [<img src=../assets/nb3/1548.jpg width=276>\
 四种机械拆解图][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1548.md)
-</td><td id=case-1334>
+</td></tr><tr><td id=case-1334>
 
 [<img src=../assets/nb3/1334.jpg width=276>\
 界面、接口与存储图解][g]\
 [@Yurii201811](usecases/zh-CN/nb3-1334.md)
-</td></tr><tr><td id=case-1408>
+</td><td id=case-1408>
 
 [<img src=../assets/nb3/1408.jpg width=276>\
 比尔猜想图解][g]\
@@ -8486,12 +8571,12 @@ AIReel 分镜][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1d235773bd.gif width=276>][g]\
 [题目讲解配图][g]\
 [@why42socratica](usecases/zh-CN/nb3-1260.md)
-</td><td id=case-1261>
+</td></tr><tr><td id=case-1261>
 
 [<img src=../assets/nb3/1261.jpg width=276>\
 Go 与 Rust 入门图][g]\
 [@neko3cs](usecases/zh-CN/nb3-1261.md)
-</td></tr><tr><td id=case-1148>
+</td><td id=case-1148>
 
 [<img src=../assets/nb3/1148.jpg width=276>\
 柱状图高亮核对][g]\
@@ -8501,12 +8586,12 @@ Go 与 Rust 入门图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9f8fb1e5c6.jpg width=276>\
 业务笔记转四类图表][g]\
 [@shota7180](usecases/zh-CN/nb3-924.md)
-</td><td id=case-925>
+</td></tr><tr><td id=case-925>
 
 [<img src=../assets/nb3/925.jpg width=276>\
 手机依赖说明图][g]\
 [@hainare_eng](usecases/zh-CN/nb3-925.md)
-</td></tr><tr><td id=case-926>
+</td><td id=case-926>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ab62076b0b.gif width=276>][g]\
 [带旁白的路线地图][g]\
@@ -8516,12 +8601,12 @@ Go 与 Rust 入门图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e434c9439b.gif width=276>][g]\
 [家谱解说动画][g]\
 [@KALAgm3](usecases/zh-CN/nb3-927.md)
-</td><td id=case-380>
+</td></tr><tr><td id=case-380>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/570489bc3d.gif width=276>][g]\
 [把徒步照片变成博物笔记][g]\
 [@nickfromlater](usecases/zh-CN/380.md)
-</td></tr><tr><td id=case-363>
+</td><td id=case-363>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9c9c78bebd.gif width=276>][g]\
 [把理科示意图改成填空题][g]\
@@ -8531,12 +8616,12 @@ Go 与 Rust 入门图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/164bc71b54.gif width=276>][g]\
 [用 Python 驱动拆解图的六个图层][g]\
 [@randy_epiccat](usecases/zh-CN/602.md)
-</td><td id=case-840>
+</td></tr><tr><td id=case-840>
 
 [<img src=../assets/nb3/840.jpg width=276>\
 六种生物档案海报][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-840.md)
-</td></tr><tr><td id=case-809>
+</td><td id=case-809>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b7d7dc94b.gif width=276>][g]\
 [铠甲部件导览][g]\
@@ -8546,12 +8631,12 @@ Go 与 Rust 入门图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/414a242847.jpg width=276>\
 高密度日文图解][g]\
 [@tetumemo](usecases/zh-CN/nb3-807.md)
-</td><td id=case-731>
+</td></tr><tr><td id=case-731>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/57a5db013e.jpg width=276>\
 四格美食图][g]\
 [@Gdgtify](usecases/zh-CN/nb3-731.md)
-</td></tr><tr><td id=case-659>
+</td><td id=case-659>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/600bbf3cca.jpg width=276>\
 测试结构化信息图指令][g]\
@@ -8561,12 +8646,12 @@ Go 与 Rust 入门图][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b4b9df953e.gif width=276>][g]\
 [制作逐间探索的城堡剖面][g]\
 [@KALAgm3](usecases/zh-CN/634.md)
-</td><td id=case-419>
+</td></tr><tr><td id=case-419>
 
 [<img src=../assets/nb3/419.jpg width=276>\
 制作日文标注的管家分解图][g]\
 [@billyfscd](usecases/zh-CN/419.md)
-</td></tr><tr><td id=case-411>
+</td><td id=case-411>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/69d71d857f.jpg width=276>\
 把抽象英文例句转成图像][g]\
@@ -8576,12 +8661,12 @@ Go 与 Rust 入门图][g]\
 [<img src=../assets/nb3/309.jpg width=276>\
 让模型绘制自己的信息图][g]\
 [@damiande](usecases/zh-CN/309.md)
-</td><td id=case-136>
+</td></tr><tr><td id=case-136>
 
 [<img src=../assets/nb3/136.jpg width=276>\
 作者把发布博文交给 Nano Banana 3 做视觉摘要][g]\
 [@fofrAI](usecases/zh-CN/136.md)
-</td></tr><tr><td id=case-121>
+</td><td id=case-121>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/96de930cde.jpg width=276>\
 密集文字说明图排版][g]\
@@ -8591,7 +8676,7 @@ Go 与 Rust 入门图][g]\
 [<img src=../assets/nb3/64.jpg width=276>\
 改图表时，指定区域之外会不会变？][g]\
 [@AdamHoltererer](usecases/zh-CN/64.md)
-</td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="architecture"></a>
@@ -9202,7 +9287,7 @@ Go 与 Rust 入门图][g]\
 
 ## 🛠️ 核心能力
 
-[视觉感知](#perception) (93) · [图层拆分](#layers) (61)
+[视觉感知](#perception) (93) · [图层拆分](#layers) (62)
 
 [可编辑矢量图（SVG）](#svg) (17) · [局部与多轮编辑](#editing) (116)
 
@@ -9684,7 +9769,12 @@ Google DeepMind 员工分享视觉感知示例][g]\
 ### 图层拆分
 
 <table><tbody valign=top>
-<tr><td id=case-2471 width=33%>
+<tr><td id=case-2507 width=33%>
+
+[<img src=../assets/nb3/2507.jpg width=276>\
+透明底羽毛球][g]\
+[@Cluas](usecases/zh-CN/nb3-2507.md)
+</td><td id=case-2471 width=33%>
 
 [<img src=../assets/nb3/2471.jpg width=276>\
 Polo 衫拆成 22 层][g]\
@@ -9694,12 +9784,12 @@ Polo 衫拆成 22 层][g]\
 [<img src=../assets/nb3/2463.jpg width=276>\
 贺卡背景分层][g]\
 [@sll_gametoai](usecases/zh-CN/nb3-2463.md)
-</td><td id=case-52 width=33%>
+</td></tr><tr><td id=case-52>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d726960d85.gif width=276>][g]\
 [已经生成的图再转图层][g]\
 [@kristofcreative](usecases/zh-CN/52.md)
-</td></tr><tr><td id=case-30>
+</td><td id=case-30>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fa279eb854.gif width=276>][g]\
 [把原图分成独立可用的四张图层][g]\
@@ -9709,12 +9799,12 @@ Polo 衫拆成 22 层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba8d62ae84.gif width=276>][g]\
 [图层拆分 · 🧴][g]\
 [@sairahul1](usecases/zh-CN/nb3-2194.md)
-</td><td id=case-2094>
+</td></tr><tr><td id=case-2094>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5a710ff0ab.gif width=276>][g]\
 [建筑设计研究][g]\
 [@typus_ai](usecases/zh-CN/nb3-2094.md)
-</td></tr><tr><td id=case-2095>
+</td><td id=case-2095>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b12eec6737.gif width=276>][g]\
 [字体设计][g]\
@@ -9724,12 +9814,12 @@ Polo 衫拆成 22 层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9e7fb2b14c.gif width=276>][g]\
 [图层拆分 · 199 → 168][g]\
 [@Pang26989586](usecases/zh-CN/nb3-1959.md)
-</td><td id=case-2007>
+</td></tr><tr><td id=case-2007>
 
 [<img src=../assets/nb3/2007.jpg width=276>\
 图层拆分 · 130][g]\
 [@Aki_LIG](usecases/zh-CN/nb3-2007.md)
-</td></tr><tr><td id=case-1797>
+</td><td id=case-1797>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/144d8dbb03.gif width=276>][g]\
 [图层拆分 · Android][g]\
@@ -9739,12 +9829,12 @@ Polo 衫拆成 22 层][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ae8207d3c2.gif width=276>][g]\
 [图层拆分 · Higgsfield][g]\
 [@jessperate](usecases/zh-CN/nb3-1798.md)
-</td><td id=case-1799>
+</td></tr><tr><td id=case-1799>
 
 [<img src=../assets/nb3/1799.jpg width=276>\
 图层拆分 · Skill][g]\
 [@LeiShifu79071](usecases/zh-CN/nb3-1799.md)
-</td></tr><tr><td id=case-1693>
+</td><td id=case-1693>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/814b784c84.gif width=276>][g]\
 [横竖屏扩版时保留原片][g]\
@@ -9754,12 +9844,12 @@ Polo 衫拆成 22 层][g]\
 [<img src=../assets/nb3/1578.jpg width=276>\
 提取与拆件的差别][g]\
 [@mimiyori_kobo](usecases/zh-CN/nb3-1578.md)
-</td><td id=case-1579>
+</td></tr><tr><td id=case-1579>
 
 [<img src=../assets/nb3/1579.jpg width=276>\
 BananaSeg 彩色蒙版][g]\
 [@Hirabayashi_Lab](usecases/zh-CN/nb3-1579.md)
-</td></tr><tr><td id=case-1580>
+</td><td id=case-1580>
 
 [<img src=../assets/nb3/1580.jpg width=276>\
 Tauri 图层工作台][g]\
@@ -9769,12 +9859,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f20bcb226d.gif width=276>][g]\
 [咖啡海报拆六层][g]\
 [@tailwind_8](usecases/zh-CN/nb3-1581.md)
-</td><td id=case-1431>
+</td></tr><tr><td id=case-1431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dc77ee52b.gif width=276>][g]\
 [面向 Spine 的 PSD 拆件][g]\
 [@SANYE37](usecases/zh-CN/nb3-1431.md)
-</td></tr><tr><td id=case-1477>
+</td><td id=case-1477>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7ff2c38669.gif width=276>][g]\
 [同底图多人拆层实验][g]\
@@ -9784,12 +9874,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a829f20870.gif width=276>][g]\
 [透明拆件与色值改色][g]\
 [@Pjourney92](usecases/zh-CN/nb3-1486.md)
-</td><td id=case-1368>
+</td></tr><tr><td id=case-1368>
 
 [<img src=../assets/nb3/1368.jpg width=276>\
 雪景书桌四层拆分][g]\
 [@coosyinc](usecases/zh-CN/nb3-1368.md)
-</td></tr><tr><td id=case-1369>
+</td><td id=case-1369>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b0e913388d.gif width=276>][g]\
 [骑士背后的城墙][g]\
@@ -9799,12 +9889,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8f96b1cc09.gif width=276>][g]\
 [隧道场景的 26 层合成][g]\
 [@ciaoalfi](usecases/zh-CN/nb3-1370.md)
-</td><td id=case-1405>
+</td></tr><tr><td id=case-1405>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9cf5b9c227.gif width=276>][g]\
 [角色换装教程][g]\
 [@fe_yukichi](usecases/zh-CN/nb3-1405.md)
-</td></tr><tr><td id=case-1250>
+</td><td id=case-1250>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dccabb579.gif width=276>][g]\
 [巴西球衣测试][g]\
@@ -9814,12 +9904,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/20761f63f8.gif width=276>][g]\
 [错位的龙虾][g]\
 [@gucci0915](usecases/zh-CN/nb3-1251.md)
-</td><td id=case-1254>
+</td></tr><tr><td id=case-1254>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/906ba8350c.gif width=276>][g]\
 [随音乐运动的图层][g]\
 [@mint_ai_lab](usecases/zh-CN/nb3-1254.md)
-</td></tr><tr><td id=case-1131>
+</td><td id=case-1131>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b1f3d6c7a.gif width=276>][g]\
 [店面五层复原][g]\
@@ -9829,12 +9919,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fd4b79b8b7.jpg width=276>\
 合成器线缆漂移][g]\
 [@muvi_ai](usecases/zh-CN/nb3-1133.md)
-</td><td id=case-1134>
+</td></tr><tr><td id=case-1134>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/710d10c54b.gif width=276>][g]\
 [街上空的鲸鱼][g]\
 [@rutinelabo](usecases/zh-CN/nb3-1134.md)
-</td></tr><tr><td id=case-1135>
+</td><td id=case-1135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/85d16148a7.gif width=276>][g]\
 [透明图层工作台][g]\
@@ -9844,12 +9934,12 @@ Tauri 图层工作台][g]\
 [<img src=../assets/nb3/1141.jpg width=276>\
 自绘立绘拆件][g]\
 [@ccc2024mad](usecases/zh-CN/nb3-1141.md)
-</td><td id=case-1194>
+</td></tr><tr><td id=case-1194>
 
 [<img src=../assets/nb3/1194.jpg width=276>\
 透明贴纸绘本][g]\
 [@FeeChain](usecases/zh-CN/nb3-1194.md)
-</td></tr><tr><td id=case-1206>
+</td><td id=case-1206>
 
 [<img src=../assets/nb3/1206.jpg width=276>\
 影棚素材抠图][g]\
@@ -9859,12 +9949,12 @@ Tauri 图层工作台][g]\
 [<img src=../assets/nb3/1022.jpg width=276>\
 瓶身与标签分离][g]\
 [@uyui_ai](usecases/zh-CN/nb3-1022.md)
-</td><td id=case-1023>
+</td></tr><tr><td id=case-1023>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/307f1317ad.gif width=276>][g]\
 [补出遮挡的双腿][g]\
 [@rickorphen](usecases/zh-CN/nb3-1023.md)
-</td></tr><tr><td id=case-1024>
+</td><td id=case-1024>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/65ffa54d07.gif width=276>][g]\
 [亚克力透明度][g]\
@@ -9874,12 +9964,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a08b0a6315.gif width=276>][g]\
 [透明 PNG 实测][g]\
 [@AIProdInsights](usecases/zh-CN/nb3-942.md)
-</td><td id=case-953>
+</td></tr><tr><td id=case-953>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4dde93146d.gif width=276>][g]\
 [按色块拆解画作][g]\
 [@xuanzhengtwit](usecases/zh-CN/nb3-953.md)
-</td></tr><tr><td id=case-954>
+</td><td id=case-954>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/94d3fddfb5.gif width=276>][g]\
 [人群拆层后的人脸][g]\
@@ -9889,12 +9979,12 @@ Tauri 图层工作台][g]\
 [<img src=../assets/nb3/955.jpg width=276>\
 演示文稿拆件][g]\
 [@ATPzGYU](usecases/zh-CN/nb3-955.md)
-</td><td id=case-49>
+</td></tr><tr><td id=case-49>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f9faba61f9.gif width=276>][g]\
 [把一张图拆为 16 层，再重排构图][g]\
 [@onofumi_AI](usecases/zh-CN/49.md)
-</td></tr><tr><td id=case-57>
+</td><td id=case-57>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/931fae0795.gif width=276>][g]\
 [分层后拖放图像元素的创作者演示][g]\
@@ -9904,12 +9994,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546e2691f9.gif width=276>][g]\
 [逐个隔离场景里的物体][g]\
 [@nikhilbhima](usecases/zh-CN/51.md)
-</td><td id=case-832>
+</td></tr><tr><td id=case-832>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b29daedd43.jpg width=276>\
 拆层与字体控制][g]\
 [@ynakayu](usecases/zh-CN/nb3-832.md)
-</td></tr><tr><td id=case-643>
+</td><td id=case-643>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8174eb3a00.gif width=276>][g]\
 [从扁平 JPG 中拆出可编辑图层][g]\
@@ -9919,12 +10009,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ed1e18fabd.gif width=276>][g]\
 [在 Lumenfix Layer Studio 编辑扁平海报][g]\
 [@ios_1261142602](usecases/zh-CN/603.md)
-</td><td id=case-421>
+</td></tr><tr><td id=case-421>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/07e24aa512.gif width=276>][g]\
 [原图与首次拆层结果对照][g]\
 [@Nerumamoru](usecases/zh-CN/421.md)
-</td></tr><tr><td id=case-403>
+</td><td id=case-403>
 
 [<img src=../assets/nb3/403.jpg width=276>\
 分出可复用的半透明蒸汽图层][g]\
@@ -9934,12 +10024,12 @@ Tauri 图层工作台][g]\
 [<img src=../assets/nb3/356.jpg width=276>\
 在 Geno 增加三代透明 PNG 输出][g]\
 [@GoranMitic](usecases/zh-CN/356.md)
-</td><td id=case-304>
+</td></tr><tr><td id=case-304>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8ab5aed116.gif width=276>][g]\
 [在 Acrylic 编辑器拆分一张图][g]\
 [@acrylic_so](usecases/zh-CN/304.md)
-</td></tr><tr><td id=case-244>
+</td><td id=case-244>
 
 [<img src=../assets/nb3/244.jpg width=276>\
 按参考物体分组输出场景图层][g]\
@@ -9949,12 +10039,12 @@ Tauri 图层工作台][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e979b3de1.jpg width=276>\
 核对生成 PNG 的真实透明通道][g]\
 [@kassadin_brad](usecases/zh-CN/230.md)
-</td><td id=case-229>
+</td></tr><tr><td id=case-229>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bd282ac1d3.gif width=276>][g]\
 [用一张照片实测扩图和 RGBA 拆层][g]\
 [@Jeffreyxysu](usecases/zh-CN/229.md)
-</td></tr><tr><td id=case-217>
+</td><td id=case-217>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/19f4f68f5e.gif width=276>][g]\
 [桌面物件拆成透明图层][g]\
@@ -9964,12 +10054,12 @@ Tauri 图层工作台][g]\
 [<img src=../assets/nb3/190.jpg width=276>\
 生成带透明背景的 PNG 素材][g]\
 [@GUNNSMART](usecases/zh-CN/190.md)
-</td><td id=case-135>
+</td></tr><tr><td id=case-135>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f05dcabed5.gif width=276>][g]\
 [Figma Weave 实际多层设计画布，检查公开画布入口][g]\
 [@figmaweave](usecases/zh-CN/135.md)
-</td></tr><tr><td id=case-111>
+</td><td id=case-111>
 
 [<img src=../assets/nb3/111.jpg width=276>\
 AI SDK 与 Nano Banana 3 透明背景的开发集成][g]\
@@ -9979,17 +10069,17 @@ AI SDK 与 Nano Banana 3 透明背景的开发集成][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efd3eb10e6.gif width=276>][g]\
 [作者用简短指令分解图层，源帖附实操和结果][g]\
 [@kazuya_bros](usecases/zh-CN/60.md)
-</td><td id=case-58>
+</td></tr><tr><td id=case-58>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5e42681090.gif width=276>][g]\
 [Firefly 中的分层、旋转实操][g]\
 [@icreatelife](usecases/zh-CN/58.md)
-</td></tr><tr><td id=case-56>
+</td><td id=case-56>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f44a669f81.gif width=276>][g]\
 [在编辑器里试用图层操作][g]\
 [@timourxyz](usecases/zh-CN/56.md)
-</td><td></td><td></td></tr>
+</td><td></td></tr>
 </tbody></table>
 
 <a id="svg"></a>
@@ -10252,7 +10342,7 @@ SVG 姓名独立层][g]\
 [@elle_elle_e](usecases/zh-CN/nb3-2096.md)
 </td><td id=case-2097>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/569f2b2df4.jpg width=276>\
+[<img src=../assets/nb3/2097.jpg width=276>\
 连续编辑 · 🍜][g]\
 [@android_nok](usecases/zh-CN/nb3-2097.md)
 </td></tr><tr><td id=case-2098>
@@ -10277,7 +10367,7 @@ SVG 姓名独立层][g]\
 [@design_Eff_labo](usecases/zh-CN/nb3-1965.md)
 </td><td id=case-1967>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/84c2e4f208.jpg width=276>\
+[<img src=../assets/nb3/1967.jpg width=276>\
 连续编辑][g]\
 [@haru_ai_numa](usecases/zh-CN/nb3-1967.md)
 </td><td id=case-1978>
@@ -10287,7 +10377,7 @@ SVG 姓名独立层][g]\
 [@hanaponodata](usecases/zh-CN/nb3-1978.md)
 </td></tr><tr><td id=case-1989>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/31d3ce646b.jpg width=276>\
+[<img src=../assets/nb3/1989.jpg width=276>\
 水晶球里的猫][g]\
 [@wakariayai](usecases/zh-CN/nb3-1989.md)
 </td><td id=case-1997>
@@ -10342,7 +10432,7 @@ SVG 姓名独立层][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1730.md)
 </td><td id=case-1731>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1ae36edb5e.jpg width=276>\
+[<img src=../assets/nb3/1731.jpg width=276>\
 六次试错让两边袖口花边一致][g]\
 [@ArcBlanc_Lab](usecases/zh-CN/nb3-1731.md)
 </td></tr><tr><td id=case-1700>
@@ -10678,27 +10768,37 @@ Gemini 三组局部编辑实测][g]\
 ## 🧪 对照与局限
 
 <table><tbody valign=top>
-<tr><td id=case-2472 width=33%>
+<tr><td id=case-2497 width=33%>
+
+[<img src=../assets/nb3/2497.jpg width=276>\
+瓶标连改 15 轮][g]\
+[@justianbuilds](usecases/zh-CN/nb3-2497.md)
+</td><td id=case-2498 width=33%>
+
+[<img src=../assets/nb3/2498.jpg width=276>\
+六模型黄昏调色][g]\
+[@hansai-art](usecases/zh-CN/nb3-2498.md)
+</td><td id=case-2472 width=33%>
 
 [<img src=../assets/nb3/2472.jpg width=276>\
 左右侧脸会重复吗][g]\
 [@iohaoyu](usecases/zh-CN/nb3-2472.md)
-</td><td id=case-2444 width=33%>
+</td></tr><tr><td id=case-2444>
 
 [<img src=../assets/nb3/2444.jpg width=276>\
 庭院烧烤对比][g]\
 [@burakeatsreal](usecases/zh-CN/nb3-2444.md)
-</td><td id=case-2447 width=33%>
+</td><td id=case-2447>
 
 [<img src=../assets/nb3/2447.jpg width=276>\
 明石商店街][g]\
 [@tama_goxx](usecases/zh-CN/nb3-2447.md)
-</td></tr><tr><td id=case-2458>
+</td><td id=case-2458>
 
 [<img src=../assets/nb3/2458.jpg width=276>\
 悬空姿势对比][g]\
 [@ikemen872](usecases/zh-CN/nb3-2458.md)
-</td><td id=case-2465>
+</td></tr><tr><td id=case-2465>
 
 [<img src=../assets/nb3/2465.jpg width=276>\
 游戏界面还原][g]\
@@ -10708,12 +10808,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cb872e2c07.gif width=276>][g]\
 [铁匠铺的五组物件生成][g]\
 [@Picsart](usecases/zh-CN/24.md)
-</td></tr><tr><td id=case-10>
+</td><td id=case-10>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f6787b61da.jpg width=276>\
 生成分析师做 Google 估值的电脑截图][g]\
 [@venturetwins](usecases/zh-CN/10.md)
-</td><td id=case-2352>
+</td></tr><tr><td id=case-2352>
 
 [<img src=../assets/nb3/2352.jpg width=276>\
 人像 · 01][g]\
@@ -10723,12 +10823,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2353.jpg width=276>\
 人像 · 02][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2353.md)
-</td></tr><tr><td id=case-2354>
+</td><td id=case-2354>
 
 [<img src=../assets/nb3/2354.jpg width=276>\
 人像 · 03][g]\
 [@jiraiyaai](usecases/zh-CN/nb3-2354.md)
-</td><td id=case-2366>
+</td></tr><tr><td id=case-2366>
 
 [<img src=../assets/nb3/2366.jpg width=276>\
 漫画分格 · 04][g]\
@@ -10738,12 +10838,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2370.jpg width=276>\
 人像 · 04][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2370.md)
-</td></tr><tr><td id=case-2375>
+</td><td id=case-2375>
 
 [<img src=../assets/nb3/2375.jpg width=276>\
 画面对比 · 04][g]\
 [@aiartalley](usecases/zh-CN/nb3-2375.md)
-</td><td id=case-2384>
+</td></tr><tr><td id=case-2384>
 
 [<img src=../assets/nb3/2384.jpg width=276>\
 角色设定图 · Kairo Vale][g]\
@@ -10753,12 +10853,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dc0b59f688.gif width=276>][g]\
 [室内改造 · 05][g]\
 [@KazeAI_official](usecases/zh-CN/nb3-2386.md)
-</td></tr><tr><td id=case-2387>
+</td><td id=case-2387>
 
 [<img src=../assets/nb3/2387.jpg width=276>\
 画面对比 · Abbey Road][g]\
 [@asheem01](usecases/zh-CN/nb3-2387.md)
-</td><td id=case-2388>
+</td></tr><tr><td id=case-2388>
 
 [<img src=../assets/nb3/2388.jpg width=276>\
 人像 · 05][g]\
@@ -10768,12 +10868,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2389.jpg width=276>\
 人像 · 06][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2389.md)
-</td></tr><tr><td id=case-2390>
+</td><td id=case-2390>
 
 [<img src=../assets/nb3/2390.jpg width=276>\
 人像 · 07][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2390.md)
-</td><td id=case-2391>
+</td></tr><tr><td id=case-2391>
 
 [<img src=../assets/nb3/2391.jpg width=276>\
 人像 · 08][g]\
@@ -10783,12 +10883,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2392.jpg width=276>\
 人像 · 09][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2392.md)
-</td></tr><tr><td id=case-2393>
+</td><td id=case-2393>
 
 [<img src=../assets/nb3/2393.jpg width=276>\
 人像 · 10][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2393.md)
-</td><td id=case-2394>
+</td></tr><tr><td id=case-2394>
 
 [<img src=../assets/nb3/2394.jpg width=276>\
 人像 · 11][g]\
@@ -10798,12 +10898,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2401.jpg width=276>\
 画面对比 · 03][g]\
 [@dthomasprice](usecases/zh-CN/nb3-2401.md)
-</td></tr><tr><td id=case-2410>
+</td><td id=case-2410>
 
 [<img src=../assets/nb3/2410.jpg width=276>\
 视线方向][g]\
 [@Watari_toppa](usecases/zh-CN/nb3-2410.md)
-</td><td id=case-2413>
+</td></tr><tr><td id=case-2413>
 
 [<img src=../assets/nb3/2413.jpg width=276>\
 时装大片 · 01][g]\
@@ -10813,12 +10913,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2415.jpg width=276>\
 街头摄影 · 01][g]\
 [@CandyTravelight](usecases/zh-CN/nb3-2415.md)
-</td></tr><tr><td id=case-2423>
+</td><td id=case-2423>
 
 [<img src=../assets/nb3/2423.jpg width=276>\
 人像 · 14][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2423.md)
-</td><td id=case-2425>
+</td></tr><tr><td id=case-2425>
 
 [<img src=../assets/nb3/2425.jpg width=276>\
 人像 · 15][g]\
@@ -10828,12 +10928,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2428.jpg width=276>\
 海报设计 · 02][g]\
 [@ksa8Turky](usecases/zh-CN/nb3-2428.md)
-</td></tr><tr><td id=case-2280>
+</td><td id=case-2280>
 
 [<img src=../assets/nb3/2280.jpg width=276>\
 街头摄影][g]\
 [@0xProspector](usecases/zh-CN/nb3-2280.md)
-</td><td id=case-2311>
+</td></tr><tr><td id=case-2311>
 
 [<img src=../assets/nb3/2311.jpg width=276>\
 社媒封面][g]\
@@ -10843,12 +10943,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2313.jpg width=276>\
 画面对比][g]\
 [@signedbywill](usecases/zh-CN/nb3-2313.md)
-</td></tr><tr><td id=case-2317>
+</td><td id=case-2317>
 
 [<img src=../assets/nb3/2317.jpg width=276>\
 画面对比][g]\
 [@DataSuperNerd](usecases/zh-CN/nb3-2317.md)
-</td><td id=case-2319>
+</td></tr><tr><td id=case-2319>
 
 [<img src=../assets/nb3/2319.jpg width=276>\
 卧室光线 · 1][g]\
@@ -10858,12 +10958,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2320.jpg width=276>\
 卧室光线 · 2][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2320.md)
-</td></tr><tr><td id=case-2321>
+</td><td id=case-2321>
 
 [<img src=../assets/nb3/2321.jpg width=276>\
 卧室光线 · 3][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2321.md)
-</td><td id=case-2322>
+</td></tr><tr><td id=case-2322>
 
 [<img src=../assets/nb3/2322.jpg width=276>\
 阳台人像][g]\
@@ -10873,12 +10973,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2323.jpg width=276>\
 圣诞人像 · 1][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2323.md)
-</td></tr><tr><td id=case-2324>
+</td><td id=case-2324>
 
 [<img src=../assets/nb3/2324.jpg width=276>\
 圣诞人像 · 2][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2324.md)
-</td><td id=case-2325>
+</td></tr><tr><td id=case-2325>
 
 [<img src=../assets/nb3/2325.jpg width=276>\
 海上人像][g]\
@@ -10888,12 +10988,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2326.jpg width=276>\
 水中衣料][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2326.md)
-</td></tr><tr><td id=case-2327>
+</td><td id=case-2327>
 
 [<img src=../assets/nb3/2327.jpg width=276>\
 礼物包装][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2327.md)
-</td><td id=case-2328>
+</td></tr><tr><td id=case-2328>
 
 [<img src=../assets/nb3/2328.jpg width=276>\
 晨光人像][g]\
@@ -10903,12 +11003,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2147.jpg width=276>\
 画面对比 · Sunburst][g]\
 [@weichenyangg](usecases/zh-CN/nb3-2147.md)
-</td></tr><tr><td id=case-2157>
+</td><td id=case-2157>
 
 [<img src=../assets/nb3/2157.jpg width=276>\
 画面对比 · 🕯][g]\
 [@ElevenCreative](usecases/zh-CN/nb3-2157.md)
-</td><td id=case-2158>
+</td></tr><tr><td id=case-2158>
 
 [<img src=../assets/nb3/2158.jpg width=276>\
 海滩抓拍 · Grok][g]\
@@ -10918,12 +11018,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2159.jpg width=276>\
 时装大片 · 🐈‍⬛][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2159.md)
-</td></tr><tr><td id=case-2160>
+</td><td id=case-2160>
 
 [<img src=../assets/nb3/2160.jpg width=276>\
 面料细节 · 🎄][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2160.md)
-</td><td id=case-2164>
+</td></tr><tr><td id=case-2164>
 
 [<img src=../assets/nb3/2164.jpg width=276>\
 人像 · GPT][g]\
@@ -10933,12 +11033,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2175.jpg width=276>\
 人像 · 2.1][g]\
 [@claire44](usecases/zh-CN/nb3-2175.md)
-</td></tr><tr><td id=case-2179>
+</td><td id=case-2179>
 
 [<img src=../assets/nb3/2179.jpg width=276>\
 局部编辑蒙版 · 5×6][g]\
 [@AlloyPress](usecases/zh-CN/nb3-2179.md)
-</td><td id=case-2180>
+</td></tr><tr><td id=case-2180>
 
 [<img src=../assets/nb3/2180.jpg width=276>\
 黑白人像 · 1→5][g]\
@@ -10948,12 +11048,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2187.jpg width=276>\
 画面对比 · 🎄][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2187.md)
-</td></tr><tr><td id=case-2188>
+</td><td id=case-2188>
 
 [<img src=../assets/nb3/2188.jpg width=276>\
 时装大片 · 🏊][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2188.md)
-</td><td id=case-2189>
+</td></tr><tr><td id=case-2189>
 
 [<img src=../assets/nb3/2189.jpg width=276>\
 时装大片 · 🪻][g]\
@@ -10963,12 +11063,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2190.jpg width=276>\
 人像 · 🎁][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2190.md)
-</td></tr><tr><td id=case-2191>
+</td><td id=case-2191>
 
 [<img src=../assets/nb3/2191.jpg width=276>\
 画面对比 · 🏇][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2191.md)
-</td><td id=case-2192>
+</td></tr><tr><td id=case-2192>
 
 [<img src=../assets/nb3/2192.jpg width=276>\
 海滩抓拍 · 🌊][g]\
@@ -10978,12 +11078,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2193.jpg width=276>\
 海滩抓拍 · 🕶][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2193.md)
-</td></tr><tr><td id=case-2217>
+</td><td id=case-2217>
 
 [<img src=../assets/nb3/2217.jpg width=276>\
 室内改造 · 16][g]\
 [@Everypixelcom](usecases/zh-CN/nb3-2217.md)
-</td><td id=case-2219>
+</td></tr><tr><td id=case-2219>
 
 [<img src=../assets/nb3/2219.jpg width=276>\
 海滩抓拍 · Muse][g]\
@@ -10993,12 +11093,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2222.jpg width=276>\
 人像 · 🎄][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2222.md)
-</td></tr><tr><td id=case-2223>
+</td><td id=case-2223>
 
 [<img src=../assets/nb3/2223.jpg width=276>\
 画面对比 · Nicki][g]\
 [@ccstars\_](usecases/zh-CN/nb3-2223.md)
-</td><td id=case-2225>
+</td></tr><tr><td id=case-2225>
 
 [<img src=../assets/nb3/2225.jpg width=276>\
 漫画分格 · 6][g]\
@@ -11008,12 +11108,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2226.jpg width=276>\
 夜景人像 · 🎅][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2226.md)
-</td></tr><tr><td id=case-2231>
+</td><td id=case-2231>
 
 [<img src=../assets/nb3/2231.jpg width=276>\
 画面对比 · 24·16·8][g]\
 [@koltregaskes](usecases/zh-CN/nb3-2231.md)
-</td><td id=case-2242>
+</td></tr><tr><td id=case-2242>
 
 [<img src=../assets/nb3/2242.jpg width=276>\
 图层拆分 · 6 vs 14][g]\
@@ -11023,12 +11123,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2246.jpg width=276>\
 插画 · 🌕][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-2246.md)
-</td></tr><tr><td id=case-2247>
+</td><td id=case-2247>
 
 [<img src=../assets/nb3/2247.jpg width=276>\
 四幅历史场景 · 2×2][g]\
 [@Gdgtify](usecases/zh-CN/nb3-2247.md)
-</td><td id=case-2255>
+</td></tr><tr><td id=case-2255>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0668df5a42.gif width=276>][g]\
 [图层拆分 · 🚲][g]\
@@ -11038,12 +11138,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2257.jpg width=276>\
 画面对比 · 🏖][g]\
 [@Officially_Dev\_](usecases/zh-CN/nb3-2257.md)
-</td></tr><tr><td id=case-2263>
+</td><td id=case-2263>
 
 [<img src=../assets/nb3/2263.jpg width=276>\
 插画 · Muse · Grok][g]\
 [@quadra_Sora](usecases/zh-CN/nb3-2263.md)
-</td><td id=case-2267>
+</td></tr><tr><td id=case-2267>
 
 [<img src=../assets/nb3/2267.jpg width=276>\
 棚拍人像 · 4×][g]\
@@ -11053,12 +11153,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2101.jpg width=276>\
 时装大片 · Gold][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2101.md)
-</td></tr><tr><td id=case-2102>
+</td><td id=case-2102>
 
 [<img src=../assets/nb3/2102.jpg width=276>\
 时装大片 · Ivy][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2102.md)
-</td><td id=case-2103>
+</td></tr><tr><td id=case-2103>
 
 [<img src=../assets/nb3/2103.jpg width=276>\
 时装大片 · Ivory][g]\
@@ -11068,12 +11168,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2104.jpg width=276>\
 时装大片 · Sunset][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2104.md)
-</td></tr><tr><td id=case-2105>
+</td><td id=case-2105>
 
 [<img src=../assets/nb3/2105.jpg width=276>\
 时装大片 · Amber][g]\
 [@punkhuri1](usecases/zh-CN/nb3-2105.md)
-</td><td id=case-2106>
+</td></tr><tr><td id=case-2106>
 
 [<img src=../assets/nb3/2106.jpg width=276>\
 画面对比 · CCTV][g]\
@@ -11083,12 +11183,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2107.jpg width=276>\
 画面对比 · 📚][g]\
 [@rocksun](usecases/zh-CN/nb3-2107.md)
-</td></tr><tr><td id=case-2108>
+</td><td id=case-2108>
 
 [<img src=../assets/nb3/2108.jpg width=276>\
 发量对比 · 4×][g]\
 [@NgelCreates](usecases/zh-CN/nb3-2108.md)
-</td><td id=case-2109>
+</td></tr><tr><td id=case-2109>
 
 [<img src=../assets/nb3/2109.jpg width=276>\
 夜景人像 · DJ][g]\
@@ -11098,12 +11198,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2110.jpg width=276>\
 画面对比 · 9:16][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-2110.md)
-</td></tr><tr><td id=case-1935>
+</td><td id=case-1935>
 
 [<img src=../assets/nb3/1935.jpg width=276>\
 画面对比 · 3D][g]\
 [@Hikari-A](usecases/zh-CN/nb3-1935.md)
-</td><td id=case-1966>
+</td></tr><tr><td id=case-1966>
 
 [<img src=../assets/nb3/1966.jpg width=276>\
 商品摄影 · 5 × 2][g]\
@@ -11113,12 +11213,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1971.jpg width=276>\
 角色设定图 · 4][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-1971.md)
-</td></tr><tr><td id=case-1973>
+</td><td id=case-1973>
 
 [<img src=../assets/nb3/1973.jpg width=276>\
 画面对比 · 4 + 3][g]\
 [@DeepBlueX0](usecases/zh-CN/nb3-1973.md)
-</td><td id=case-1976>
+</td></tr><tr><td id=case-1976>
 
 [<img src=../assets/nb3/1976.jpg width=276>\
 人像 · Flare][g]\
@@ -11128,12 +11228,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1980.jpg width=276>\
 画面对比 · Muse 2.0][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1980.md)
-</td></tr><tr><td id=case-1984>
+</td><td id=case-1984>
 
 [<img src=../assets/nb3/1984.jpg width=276>\
 画面对比 · GPT Image 2.6][g]\
 [@cyril5am](usecases/zh-CN/nb3-1984.md)
-</td><td id=case-1985>
+</td></tr><tr><td id=case-1985>
 
 [<img src=../assets/nb3/1985.jpg width=276>\
 画面对比 · Nano Banana 2][g]\
@@ -11143,14 +11243,14 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1992.jpg width=276>\
 应用图标 · WeChat][g]\
 [@panguan4](usecases/zh-CN/nb3-1992.md)
-</td></tr><tr><td id=case-1998>
+</td><td id=case-1998>
 
 [<img src=../assets/nb3/1998.jpg width=276>\
 面料细节 · Qwen][g]\
 [@rocksun](usecases/zh-CN/nb3-1998.md)
-</td><td id=case-1999>
+</td></tr><tr><td id=case-1999>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/fedae72cad.jpg width=276>\
+[<img src=../assets/nb3/1999.jpg width=276>\
 街头摄影 · Montmartre][g]\
 [@rocksun](usecases/zh-CN/nb3-1999.md)
 </td><td id=case-2000>
@@ -11158,12 +11258,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2000.jpg width=276>\
 商品摄影][g]\
 [@rocksun](usecases/zh-CN/nb3-2000.md)
-</td></tr><tr><td id=case-2001>
+</td><td id=case-2001>
 
 [<img src=../assets/nb3/2001.jpg width=276>\
 面料细节 · Krea 2][g]\
 [@rocksun](usecases/zh-CN/nb3-2001.md)
-</td><td id=case-2002>
+</td></tr><tr><td id=case-2002>
 
 [<img src=../assets/nb3/2002.jpg width=276>\
 画面对比 · FLUX.2][g]\
@@ -11173,12 +11273,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/2003.jpg width=276>\
 人像 · Qwen][g]\
 [@rocksun](usecases/zh-CN/nb3-2003.md)
-</td></tr><tr><td id=case-2004>
+</td><td id=case-2004>
 
 [<img src=../assets/nb3/2004.jpg width=276>\
 画面对比 · GPT][g]\
 [@Fuckin_G_2GB](usecases/zh-CN/nb3-2004.md)
-</td><td id=case-1779>
+</td></tr><tr><td id=case-1779>
 
 [<img src=../assets/nb3/1779.jpg width=276>\
 法线贴图][g]\
@@ -11188,27 +11288,27 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1789.jpg width=276>\
 彩绘玻璃][g]\
 [@endangered_ai](usecases/zh-CN/nb3-1789.md)
-</td></tr><tr><td id=case-1790>
+</td><td id=case-1790>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5da5b42924.jpg width=276>\
+[<img src=../assets/nb3/1790.jpg width=276>\
 画面对比 · 3 → 23][g]\
 [@learnwire](usecases/zh-CN/nb3-1790.md)
-</td><td id=case-1791>
+</td></tr><tr><td id=case-1791>
 
 [<img src=../assets/nb3/1791.jpg width=276>\
 画面对比 · 10][g]\
 [@BrandGen_AI](usecases/zh-CN/nb3-1791.md)
 </td><td id=case-1792>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/828df62666.jpg width=276>\
+[<img src=../assets/nb3/1792.jpg width=276>\
 角色设定图 · ChatGPT][g]\
 [@jhilemo](usecases/zh-CN/nb3-1792.md)
-</td></tr><tr><td id=case-1793>
+</td><td id=case-1793>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ddf9378c58.jpg width=276>\
+[<img src=../assets/nb3/1793.jpg width=276>\
 画面对比 · Grok Imagine][g]\
 [@rhedak1](usecases/zh-CN/nb3-1793.md)
-</td><td id=case-1794>
+</td></tr><tr><td id=case-1794>
 
 [<img src=../assets/nb3/1794.jpg width=276>\
 画面对比 · Galata][g]\
@@ -11218,12 +11318,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1795.jpg width=276>\
 商品摄影][g]\
 [@FluxoKit](usecases/zh-CN/nb3-1795.md)
-</td></tr><tr><td id=case-1838>
+</td><td id=case-1838>
 
 [<img src=../assets/nb3/1838.jpg width=276>\
 画面对比 · 2.1 × 3][g]\
 [@nansolooo](usecases/zh-CN/nb3-1838.md)
-</td><td id=case-1839>
+</td></tr><tr><td id=case-1839>
 
 [<img src=../assets/nb3/1839.jpg width=276>\
 画面对比 · GPT 2.6][g]\
@@ -11233,12 +11333,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1840.jpg width=276>\
 人像 · Grok × GPT][g]\
 [@SophieNavarrett](usecases/zh-CN/nb3-1840.md)
-</td></tr><tr><td id=case-1841>
+</td><td id=case-1841>
 
 [<img src=../assets/nb3/1841.jpg width=276>\
 满杯测试][g]\
 [@swiat_ai](usecases/zh-CN/nb3-1841.md)
-</td><td id=case-1842>
+</td></tr><tr><td id=case-1842>
 
 [<img src=../assets/nb3/1842.jpg width=276>\
 街头摄影 · 1990s][g]\
@@ -11248,12 +11348,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1843.jpg width=276>\
 四格排版 · GPT 2.6][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1843.md)
-</td></tr><tr><td id=case-1866>
+</td><td id=case-1866>
 
 [<img src=../assets/nb3/1866.jpg width=276>\
 画面对比 · UI][g]\
 [@cristinmilites](usecases/zh-CN/nb3-1866.md)
-</td><td id=case-1867>
+</td></tr><tr><td id=case-1867>
 
 [<img src=../assets/nb3/1867.jpg width=276>\
 角色设定图 · Mayjen Fuad][g]\
@@ -11263,27 +11363,27 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1868.jpg width=276>\
 画面对比 · Seblak][g]\
 [@nxrskyz](usecases/zh-CN/nb3-1868.md)
-</td></tr><tr><td id=case-1881>
+</td><td id=case-1881>
 
 [<img src=../assets/nb3/1881.jpg width=276>\
 画面对比 · Sunburst][g]\
 [@Alaryn_Heart](usecases/zh-CN/nb3-1881.md)
-</td><td id=case-1743>
+</td></tr><tr><td id=case-1743>
 
 [<img src=../assets/nb3/1743.jpg width=276>\
 两款模型绘制复古专利图][g]\
 [@Gen_Evg](usecases/zh-CN/nb3-1743.md)
 </td><td id=case-1744>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b73caceb4f.jpg width=276>\
+[<img src=../assets/nb3/1744.jpg width=276>\
 三款模型演绎法庭场景][g]\
 [@Gen_Evg](usecases/zh-CN/nb3-1744.md)
-</td></tr><tr><td id=case-1698>
+</td><td id=case-1698>
 
 [<img src=../assets/nb3/1698.jpg width=276>\
 四款模型如何读懂多格参考图][g]\
 [@zi_xun38721](usecases/zh-CN/nb3-1698.md)
-</td><td id=case-1699>
+</td></tr><tr><td id=case-1699>
 
 [<img src=../assets/nb3/1699.jpg width=276>\
 五张短视频画面的姿势保持对照][g]\
@@ -11293,12 +11393,12 @@ Gemini 三组局部编辑实测][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/70bc0f2a9a.gif width=276>][g]\
 [霓虹倒影放大三倍][g]\
 [@biznissmon](usecases/zh-CN/nb3-1589.md)
-</td></tr><tr><td id=case-1593>
+</td><td id=case-1593>
 
 [<img src=../assets/nb3/1593.jpg width=276>\
 闪光灯下的飞猫][g]\
 [@Hyunsuk](usecases/zh-CN/nb3-1593.md)
-</td><td id=case-1606>
+</td></tr><tr><td id=case-1606>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/123db9468e.gif width=276>][g]\
 [同首帧测 Flow 与 Muse][g]\
@@ -11308,42 +11408,42 @@ Gemini 三组局部编辑实测][g]\
 [<img src=../assets/nb3/1609.jpg width=276>\
 三种动漫画风][g]\
 [@iwashima202508](usecases/zh-CN/nb3-1609.md)
-</td></tr><tr><td id=case-1615>
+</td><td id=case-1615>
 
 [<img src=../assets/nb3/1615.jpg width=276>\
 轻微侧胯测试][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1615.md)
-</td><td id=case-1617>
+</td></tr><tr><td id=case-1617>
 
 [<img src=../assets/nb3/1617.jpg width=276>\
 脚趾细节对照][g]\
 [@Katze_lover](usecases/zh-CN/nb3-1617.md)
 </td><td id=case-1622>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/435da36625.jpg width=276>\
+[<img src=../assets/nb3/1622.jpg width=276>\
 两代模型还原奎托斯][g]\
 [@KentVigilante](usecases/zh-CN/nb3-1622.md)
-</td></tr><tr><td id=case-1625>
+</td><td id=case-1625>
 
 [<img src=../assets/nb3/1625.jpg width=276>\
 健身房光线对照][g]\
 [@CandyTravelight](usecases/zh-CN/nb3-1625.md)
-</td><td id=case-1628>
+</td></tr><tr><td id=case-1628>
 
 [<img src=../assets/nb3/1628.jpg width=276>\
 Skyline 格栅改装][g]\
 [@fratoko](usecases/zh-CN/nb3-1628.md)
 </td><td id=case-1629>
 
-[<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/04e69fcc5c.jpg width=276>\
+[<img src=../assets/nb3/1629.jpg width=276>\
 柴犬山伏与猫巫女][g]\
 [@okagedog7](usecases/zh-CN/nb3-1629.md)
-</td></tr><tr><td id=case-1636>
+</td><td id=case-1636>
 
 [<img src=../assets/nb3/1636.jpg width=276>\
 拼豆图纸][g]\
 [@Waver22Happy](usecases/zh-CN/nb3-1636.md)
-</td><td id=case-1637>
+</td></tr><tr><td id=case-1637>
 
 [<img src=../assets/nb3/1637.jpg width=276>\
 戒指与反光][g]\
@@ -11353,12 +11453,12 @@ Skyline 格栅改装][g]\
 [<img src=../assets/nb3/1639.jpg width=276>\
 套装正面站姿][g]\
 [@asheem01](usecases/zh-CN/nb3-1639.md)
-</td></tr><tr><td id=case-1646>
+</td><td id=case-1646>
 
 [<img src=../assets/nb3/1646.jpg width=276>\
 四版手机人像][g]\
 [@Live_life_style](usecases/zh-CN/nb3-1646.md)
-</td><td id=case-1658>
+</td></tr><tr><td id=case-1658>
 
 [<img src=../assets/nb3/1658.jpg width=276>\
 宫殿舞者][g]\
@@ -11368,12 +11468,12 @@ Skyline 格栅改装][g]\
 [<img src=../assets/nb3/1659.jpg width=276>\
 圣诞雪街][g]\
 [@punkhuri1](usecases/zh-CN/nb3-1659.md)
-</td></tr><tr><td id=case-1660>
+</td><td id=case-1660>
 
 [<img src=../assets/nb3/1660.jpg width=276>\
 暗影棚拍][g]\
 [@punkhuri1](usecases/zh-CN/nb3-1660.md)
-</td><td id=case-1661>
+</td></tr><tr><td id=case-1661>
 
 [<img src=../assets/nb3/1661.jpg width=276>\
 蓝调时刻的屋顶][g]\
@@ -11383,12 +11483,12 @@ Skyline 格栅改装][g]\
 [<img src=../assets/nb3/1662.jpg width=276>\
 日照下的象牙白床品][g]\
 [@punkhuri1](usecases/zh-CN/nb3-1662.md)
-</td></tr><tr><td id=case-1663>
+</td><td id=case-1663>
 
 [<img src=../assets/nb3/1663.jpg width=276>\
 烛光圣诞树][g]\
 [@punkhuri1](usecases/zh-CN/nb3-1663.md)
-</td><td id=case-1664>
+</td></tr><tr><td id=case-1664>
 
 [<img src=../assets/nb3/1664.jpg width=276>\
 别墅石墙人像][g]\
@@ -11398,12 +11498,12 @@ Skyline 格栅改装][g]\
 [<img src=../assets/nb3/1430.jpg width=276>\
 Zou 的四种绑定方案][g]\
 [@OwlEnglishLab](usecases/zh-CN/nb3-1430.md)
-</td></tr><tr><td id=case-1448>
+</td><td id=case-1448>
 
 [<img src=../assets/nb3/1448.jpg width=276>\
 对照 2.1 的 39 项测试][g]\
 [@tong0619453646-dev](usecases/zh-CN/nb3-1448.md)
-</td><td id=case-1469>
+</td></tr><tr><td id=case-1469>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/dd69bbe3b9.gif width=276>][g]\
 [转台看角色背面][g]\
@@ -11413,12 +11513,12 @@ Zou 的四种绑定方案][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ac46ae27e2.jpg width=276>\
 只给日期与坐标][g]\
 [@AurelienSacaze](usecases/zh-CN/nb3-1479.md)
-</td></tr><tr><td id=case-1480>
+</td><td id=case-1480>
 
 [<img src=../assets/nb3/1480.jpg width=276>\
 漫画封面票选][g]\
 [@brotherdannyboy](usecases/zh-CN/nb3-1480.md)
-</td><td id=case-1482>
+</td></tr><tr><td id=case-1482>
 
 [<img src=../assets/nb3/1482.jpg width=276>\
 日落单侧光][g]\
@@ -11428,12 +11528,12 @@ Zou 的四种绑定方案][g]\
 [<img src=../assets/nb3/1483.jpg width=276>\
 Muse 出图对照][g]\
 [@ImageGardener](usecases/zh-CN/nb3-1483.md)
-</td></tr><tr><td id=case-1487>
+</td><td id=case-1487>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f98cb3dd0e.gif width=276>][g]\
 [Timely 同词对照][g]\
 [@reallygood83](usecases/zh-CN/nb3-1487.md)
-</td><td id=case-1494>
+</td></tr><tr><td id=case-1494>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/36e0e68df3.gif width=276>][g]\
 [水母的两种画法][g]\
@@ -11443,12 +11543,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/46146e42be.gif width=276>][g]\
 [瓶身小字测试][g]\
 [@jbedu_cg](usecases/zh-CN/nb3-1500.md)
-</td></tr><tr><td id=case-1503>
+</td><td id=case-1503>
 
 [<img src=../assets/nb3/1503.jpg width=276>\
 餐厅人像对照][g]\
 [@Live_life_style](usecases/zh-CN/nb3-1503.md)
-</td><td id=case-1506>
+</td></tr><tr><td id=case-1506>
 
 [<img src=../assets/nb3/1506.jpg width=276>\
 同一 JSON 自拍对照][g]\
@@ -11458,12 +11558,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1508.jpg width=276>\
 早餐摊橘猫][g]\
 [@zzyran123](usecases/zh-CN/nb3-1508.md)
-</td></tr><tr><td id=case-1513>
+</td><td id=case-1513>
 
 [<img src=../assets/nb3/1513.jpg width=276>\
 雾化镜头测试][g]\
 [@asheem01](usecases/zh-CN/nb3-1513.md)
-</td><td id=case-1518>
+</td></tr><tr><td id=case-1518>
 
 [<img src=../assets/nb3/1518.jpg width=276>\
 旧屋芭蕾对照][g]\
@@ -11473,12 +11573,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1529.jpg width=276>\
 街拍自拍对照][g]\
 [@Live_life_style](usecases/zh-CN/nb3-1529.md)
-</td></tr><tr><td id=case-1530>
+</td><td id=case-1530>
 
 [<img src=../assets/nb3/1530.jpg width=276>\
 镜前人像对照][g]\
 [@Live_life_style](usecases/zh-CN/nb3-1530.md)
-</td><td id=case-1534>
+</td></tr><tr><td id=case-1534>
 
 [<img src=../assets/nb3/1534.jpg width=276>\
 胶片感盲测][g]\
@@ -11488,12 +11588,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f289f7fd55.jpg width=276>\
 乡间放学路][g]\
 [@qoo_kantoku](usecases/zh-CN/nb3-1539.md)
-</td></tr><tr><td id=case-1542>
+</td><td id=case-1542>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e510e2f741.jpg width=276>\
 旋转指令实测][g]\
 [@AetherWu](usecases/zh-CN/nb3-1542.md)
-</td><td id=case-1543>
+</td></tr><tr><td id=case-1543>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9a11dc6f55.jpg width=276>\
 拉面招牌与菜单价格][g]\
@@ -11503,12 +11603,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1545.jpg width=276>\
 新闻主题吉祥物][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1545.md)
-</td></tr><tr><td id=case-1547>
+</td><td id=case-1547>
 
 [<img src=../assets/nb3/1547.jpg width=276>\
 纯文字重绘凤凰][g]\
 [@chinagt1](usecases/zh-CN/nb3-1547.md)
-</td><td id=case-1391>
+</td></tr><tr><td id=case-1391>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2d3c3c0af7.jpg width=276>\
 匹克球品牌系统对照][g]\
@@ -11518,12 +11618,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1392.jpg width=276>\
 四款模型首轮对照][g]\
 [@gazspam55](usecases/zh-CN/nb3-1392.md)
-</td></tr><tr><td id=case-1393>
+</td><td id=case-1393>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5f20a0953f.jpg width=276>\
 新闻漫画同词测试][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1393.md)
-</td><td id=case-1394>
+</td></tr><tr><td id=case-1394>
 
 [<img src=../assets/nb3/1394.jpg width=276>\
 五款模型的缎面人像][g]\
@@ -11533,12 +11633,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1395.jpg width=276>\
 人像盲测与机器评分][g]\
 [@ianodad_dev](usecases/zh-CN/nb3-1395.md)
-</td></tr><tr><td id=case-1396>
+</td><td id=case-1396>
 
 [<img src=../assets/nb3/1396.jpg width=276>\
 九组建筑编辑对照][g]\
 [@formas_ai](usecases/zh-CN/nb3-1396.md)
-</td><td id=case-1397>
+</td></tr><tr><td id=case-1397>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/23a34da427.jpg width=276>\
 群像场景双模型对照][g]\
@@ -11548,12 +11648,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/efc05e2fd8.gif width=276>][g]\
 [吃饭动图对照][g]\
 [@HitPawJapan](usecases/zh-CN/nb3-1398.md)
-</td></tr><tr><td id=case-1399>
+</td><td id=case-1399>
 
 [<img src=../assets/nb3/1399.jpg width=276>\
 数字正确却多了文案][g]\
 [@pensercorp](usecases/zh-CN/nb3-1399.md)
-</td><td id=case-1400>
+</td></tr><tr><td id=case-1400>
 
 [<img src=../assets/nb3/1400.jpg width=276>\
 密集构图海报对照][g]\
@@ -11563,12 +11663,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/4de463864b.jpg width=276>\
 图解说明版式对照][g]\
 [@zero_sekoufuryo](usecases/zh-CN/nb3-1401.md)
-</td></tr><tr><td id=case-1402>
+</td><td id=case-1402>
 
 [<img src=../assets/nb3/1402.jpg width=276>\
 一代与三代同词重试][g]\
 [@corre1310](usecases/zh-CN/nb3-1402.md)
-</td><td id=case-1403>
+</td></tr><tr><td id=case-1403>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/32fadb1eb7.jpg width=276>\
 五款模型像素画对照][g]\
@@ -11578,12 +11678,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/aac0c21da0.jpg width=276>\
 厨房构图两代对照][g]\
 [@impossibuild\_](usecases/zh-CN/nb3-1404.md)
-</td></tr><tr><td id=case-1406>
+</td><td id=case-1406>
 
 [<img src=../assets/nb3/1406.jpg width=276>\
 海报提取角色对照][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-1406.md)
-</td><td id=case-1275>
+</td></tr><tr><td id=case-1275>
 
 [<img src=../assets/nb3/1275.jpg width=276>\
 重画旧角色][g]\
@@ -11593,12 +11693,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1289.jpg width=276>\
 五色色卡图][g]\
 [@RockGrokAI](usecases/zh-CN/nb3-1289.md)
-</td></tr><tr><td id=case-1290>
+</td><td id=case-1290>
 
 [<img src=../assets/nb3/1290.jpg width=276>\
 照片转生日海报][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1290.md)
-</td><td id=case-1291>
+</td></tr><tr><td id=case-1291>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b03a442b69.gif width=276>][g]\
 [海报比例测试][g]\
@@ -11608,12 +11708,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1292.jpg width=276>\
 科学家纪念像][g]\
 [@Gdgtify](usecases/zh-CN/nb3-1292.md)
-</td></tr><tr><td id=case-1293>
+</td><td id=case-1293>
 
 [<img src=../assets/nb3/1293.jpg width=276>\
 江户街景颗粒][g]\
 [@deweytn](usecases/zh-CN/nb3-1293.md)
-</td><td id=case-1294>
+</td></tr><tr><td id=case-1294>
 
 [<img src=../assets/nb3/1294.jpg width=276>\
 三模型写实对照][g]\
@@ -11623,12 +11723,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e54ea30d8f.gif width=276>][g]\
 [只改杯子][g]\
 [@aibiceps](usecases/zh-CN/nb3-1295.md)
-</td></tr><tr><td id=case-1296>
+</td><td id=case-1296>
 
 [<img src=../assets/nb3/1296.jpg width=276>\
 圣诞人猫自拍][g]\
 [@AmsterFlow](usecases/zh-CN/nb3-1296.md)
-</td><td id=case-1297>
+</td></tr><tr><td id=case-1297>
 
 [<img src=../assets/nb3/1297.jpg width=276>\
 黄色旗袍][g]\
@@ -11638,12 +11738,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b2e87f2099.gif width=276>][g]\
 [三代版本对照][g]\
 [@koh_terai](usecases/zh-CN/nb3-1298.md)
-</td></tr><tr><td id=case-1299>
+</td><td id=case-1299>
 
 [<img src=../assets/nb3/1299.jpg width=276>\
 剧情首帧对照][g]\
 [@\_GiftK](usecases/zh-CN/nb3-1299.md)
-</td><td id=case-1300>
+</td></tr><tr><td id=case-1300>
 
 [<img src=../assets/nb3/1300.jpg width=276>\
 饼干油画笔触][g]\
@@ -11653,12 +11753,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/73096007ca.gif width=276>][g]\
 [迷宫穿墙测试][g]\
 [@rutinelabo](usecases/zh-CN/nb3-1301.md)
-</td></tr><tr><td id=case-1302>
+</td><td id=case-1302>
 
 [<img src=../assets/nb3/1302.jpg width=276>\
 同图双模型][g]\
 [@abs_crea8or](usecases/zh-CN/nb3-1302.md)
-</td><td id=case-1303>
+</td></tr><tr><td id=case-1303>
 
 [<img src=../assets/nb3/1303.jpg width=276>\
 玫红人像肤质][g]\
@@ -11668,12 +11768,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2a2e610253.jpg width=276>\
 复古游戏与霓虹酒馆][g]\
 [@WuBistro2](usecases/zh-CN/nb3-1304.md)
-</td></tr><tr><td id=case-1305>
+</td><td id=case-1305>
 
 [<img src=../assets/nb3/1305.jpg width=276>\
 酒馆举杯][g]\
 [@wotanecopaw](usecases/zh-CN/nb3-1305.md)
-</td><td id=case-1306>
+</td></tr><tr><td id=case-1306>
 
 [<img src=../assets/nb3/1306.jpg width=276>\
 人像光线对照][g]\
@@ -11683,12 +11783,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1307.jpg width=276>\
 麦片广告变体][g]\
 [@SerhiyTo](usecases/zh-CN/nb3-1307.md)
-</td></tr><tr><td id=case-1162>
+</td><td id=case-1162>
 
 [<img src=../assets/nb3/1162.jpg width=276>\
 雨夜手写价签][g]\
 [@huemix777](usecases/zh-CN/nb3-1162.md)
-</td><td id=case-1163>
+</td></tr><tr><td id=case-1163>
 
 [<img src=../assets/nb3/1163.jpg width=276>\
 九轮接口实测][g]\
@@ -11698,12 +11798,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1164.jpg width=276>\
 商品标签对照][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1164.md)
-</td></tr><tr><td id=case-1165>
+</td><td id=case-1165>
 
 [<img src=../assets/nb3/1165.jpg width=276>\
 胶片雾感对照][g]\
 [@Juntaohello](usecases/zh-CN/nb3-1165.md)
-</td><td id=case-1166>
+</td></tr><tr><td id=case-1166>
 
 [<img src=../assets/nb3/1166.jpg width=276>\
 复古圣诞贺卡][g]\
@@ -11713,12 +11813,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1167.jpg width=276>\
 五款模型直闪对照][g]\
 [@Satori_btc](usecases/zh-CN/nb3-1167.md)
-</td></tr><tr><td id=case-1168>
+</td><td id=case-1168>
 
 [<img src=../assets/nb3/1168.jpg width=276>\
 六模型人像对照][g]\
 [@franknolanX](usecases/zh-CN/nb3-1168.md)
-</td><td id=case-1169>
+</td></tr><tr><td id=case-1169>
 
 [<img src=../assets/nb3/1169.jpg width=276>\
 猫爪造型对照][g]\
@@ -11728,12 +11828,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1170.jpg width=276>\
 鞋底投影对照][g]\
 [@grind_gurus](usecases/zh-CN/nb3-1170.md)
-</td></tr><tr><td id=case-1171>
+</td><td id=case-1171>
 
 [<img src=../assets/nb3/1171.jpg width=276>\
 无修饰人像对照][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1171.md)
-</td><td id=case-1172>
+</td></tr><tr><td id=case-1172>
 
 [<img src=../assets/nb3/1172.jpg width=276>\
 三款节日毛衣][g]\
@@ -11743,12 +11843,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1173.jpg width=276>\
 与 Recraft 同词对照][g]\
 [@recraftai](usecases/zh-CN/nb3-1173.md)
-</td></tr><tr><td id=case-1174>
+</td><td id=case-1174>
 
 [<img src=../assets/nb3/1174.jpg width=276>\
 拆层源文件核查][g]\
 [@Ivenshao123](usecases/zh-CN/nb3-1174.md)
-</td><td id=case-1179>
+</td></tr><tr><td id=case-1179>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/029c1ca1f2.gif width=276>][g]\
 [漫画与贴纸对照][g]\
@@ -11758,12 +11858,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1181.jpg width=276>\
 两代写实效果][g]\
 [@Njasi3](usecases/zh-CN/nb3-1181.md)
-</td></tr><tr><td id=case-1061>
+</td><td id=case-1061>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e0d2032ba3.gif width=276>][g]\
 [Astra 二次处理][g]\
 [@Vena_iart](usecases/zh-CN/nb3-1061.md)
-</td><td id=case-1064>
+</td></tr><tr><td id=case-1064>
 
 [<img src=../assets/nb3/1064.jpg width=276>\
 五模型街拍][g]\
@@ -11773,12 +11873,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f24515feb1.jpg width=276>\
 群像肤色差异][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1066.md)
-</td></tr><tr><td id=case-1067>
+</td><td id=case-1067>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/56b45a6200.jpg width=276>\
 三次编辑后的脸][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1067.md)
-</td><td id=case-1068>
+</td></tr><tr><td id=case-1068>
 
 [<img src=../assets/nb3/1068.jpg width=276>\
 发辫与印花][g]\
@@ -11788,12 +11888,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1069.jpg width=276>\
 皮肤微距][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1069.md)
-</td></tr><tr><td id=case-1070>
+</td><td id=case-1070>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2e4acc6ff3.jpg width=276>\
 双色布光偏差][g]\
 [@mentuur_x](usecases/zh-CN/nb3-1070.md)
-</td><td id=case-1071>
+</td></tr><tr><td id=case-1071>
 
 [<img src=../assets/nb3/1071.jpg width=276>\
 直闪飞猫对照][g]\
@@ -11803,12 +11903,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/63351aff8d.jpg width=276>\
 仪表盘细节修复][g]\
 [@hamachamps](usecases/zh-CN/nb3-1072.md)
-</td></tr><tr><td id=case-1073>
+</td><td id=case-1073>
 
 [<img src=../assets/nb3/1073.jpg width=276>\
 便利店直闪实测][g]\
 [@aCRRAV](usecases/zh-CN/nb3-1073.md)
-</td><td id=case-1074>
+</td></tr><tr><td id=case-1074>
 
 [<img src=../assets/nb3/1074.jpg width=276>\
 百年旧照上色][g]\
@@ -11818,12 +11918,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1075.jpg width=276>\
 香饭照片对照][g]\
 [@eiji_who](usecases/zh-CN/nb3-1075.md)
-</td></tr><tr><td id=case-1076>
+</td><td id=case-1076>
 
 [<img src=../assets/nb3/1076.jpg width=276>\
 真人试穿对照][g]\
 [@chinagt1](usecases/zh-CN/nb3-1076.md)
-</td><td id=case-1077>
+</td></tr><tr><td id=case-1077>
 
 [<img src=../assets/nb3/1077.jpg width=276>\
 本地 Ideogram 对比][g]\
@@ -11833,12 +11933,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/1082.jpg width=276>\
 软胶玩具材质][g]\
 [@doodlestein](usecases/zh-CN/nb3-1082.md)
-</td></tr><tr><td id=case-1086>
+</td><td id=case-1086>
 
 [<img src=../assets/nb3/1086.jpg width=276>\
 奇幻时装对照][g]\
 [@punkhuri1](usecases/zh-CN/nb3-1086.md)
-</td><td id=case-1087>
+</td></tr><tr><td id=case-1087>
 
 [<img src=../assets/nb3/1087.jpg width=276>\
 艺术时装对照][g]\
@@ -11848,12 +11948,12 @@ Muse 出图对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/cd8689bd37.jpg width=276>\
 风格海报对照][g]\
 [@KinoviAI](usecases/zh-CN/nb3-1094.md)
-</td></tr><tr><td id=case-956>
+</td><td id=case-956>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c11e6a9f78.jpg width=276>\
 墙面行走透视][g]\
 [@nobtan_x25](usecases/zh-CN/nb3-956.md)
-</td><td id=case-957>
+</td></tr><tr><td id=case-957>
 
 [<img src=../assets/nb3/957.jpg width=276>\
 街拍人像对比][g]\
@@ -11863,12 +11963,12 @@ Muse 出图对照][g]\
 [<img src=../assets/nb3/958.jpg width=276>\
 PixAI 光感对比][g]\
 [@Chillcy363725](usecases/zh-CN/nb3-958.md)
-</td></tr><tr><td id=case-959>
+</td><td id=case-959>
 
 [<img src=../assets/nb3/959.jpg width=276>\
 人像纹理局限][g]\
 [@yang3izc](usecases/zh-CN/nb3-959.md)
-</td><td id=case-960>
+</td></tr><tr><td id=case-960>
 
 [<img src=../assets/nb3/960.jpg width=276>\
 冬夜改图对比][g]\
@@ -11878,12 +11978,12 @@ PixAI 光感对比][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/397c095b17.jpg width=276>\
 GPT Image 同词对照][g]\
 [@pyzoman1](usecases/zh-CN/nb3-961.md)
-</td></tr><tr><td id=case-962>
+</td><td id=case-962>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/9138e98638.jpg width=276>\
 Midjourney 镜头感对照][g]\
 [@deweytn](usecases/zh-CN/nb3-962.md)
-</td><td id=case-963>
+</td></tr><tr><td id=case-963>
 
 [<img src=../assets/nb3/963.jpg width=276>\
 两组 Muse 对照][g]\
@@ -11893,12 +11993,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/964.jpg width=276>\
 收藏卡构图对比][g]\
 [@PochikoAIWorks](usecases/zh-CN/nb3-964.md)
-</td></tr><tr><td id=case-965>
+</td><td id=case-965>
 
 [<img src=../assets/nb3/965.jpg width=276>\
 歌剧院楼梯人像对比][g]\
 [@nansolooo](usecases/zh-CN/nb3-965.md)
-</td><td id=case-825>
+</td></tr><tr><td id=case-825>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8eae46cea5.jpg width=276>\
 用坐标测试历史联想][g]\
@@ -11908,12 +12008,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/af128a5033.gif width=276>][g]\
 [红桥改色失败][g]\
 [@RayFernando1337](usecases/zh-CN/nb3-814.md)
-</td></tr><tr><td id=case-812>
+</td><td id=case-812>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfe8bda47c.gif width=276>][g]\
 [同词双模型并排对照][g]\
 [@linusscales](usecases/zh-CN/nb3-812.md)
-</td><td id=case-810>
+</td></tr><tr><td id=case-810>
 
 [<img src=../assets/nb3/810.jpg width=276>\
 四种流程图布局][g]\
@@ -11923,12 +12023,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/864154f9a1.gif width=276>][g]\
 [动画的第十一版][g]\
 [@cryptoninjanime](usecases/zh-CN/nb3-805.md)
-</td></tr><tr><td id=case-800>
+</td><td id=case-800>
 
 [<img src=../assets/nb3/800.jpg width=276>\
 超跑旧图重绘对照][g]\
 [@wartech_ari](usecases/zh-CN/nb3-800.md)
-</td><td id=case-797>
+</td></tr><tr><td id=case-797>
 
 [<img src=../assets/nb3/797.jpg width=276>\
 眉毛细节一致性][g]\
@@ -11938,12 +12038,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/792.jpg width=276>\
 两套亮片裙人像对照][g]\
 [@asheem01](usecases/zh-CN/nb3-792.md)
-</td></tr><tr><td id=case-788>
+</td><td id=case-788>
 
 [<img src=../assets/nb3/788.jpg width=276>\
 26 个汉字逐字校对][g]\
 [@hanxuefei4848](usecases/zh-CN/nb3-788.md)
-</td><td id=case-781>
+</td></tr><tr><td id=case-781>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/76b5f3cd75.gif width=276>][g]\
 [连续十次人像测试][g]\
@@ -11953,12 +12053,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/14eab96ae4.jpg width=276>\
 三模型年度照片拼贴][g]\
 [@MrDasCreates](usecases/zh-CN/nb3-753.md)
-</td></tr><tr><td id=case-737>
+</td><td id=case-737>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba98ddcb66.gif width=276>][g]\
 [七项图像对照][g]\
 [@aibiceps](usecases/zh-CN/nb3-737.md)
-</td><td id=case-735>
+</td></tr><tr><td id=case-735>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5c19190fbb.gif width=276>][g]\
 [三种音符输入][g]\
@@ -11968,12 +12068,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/734.jpg width=276>\
 检查未编辑区域][g]\
 [@MayorKingAI](usecases/zh-CN/nb3-734.md)
-</td></tr><tr><td id=case-729>
+</td><td id=case-729>
 
 [<img src=../assets/nb3/729.jpg width=276>\
 旅行海报对照][g]\
 [@Goodmanprotocol](usecases/zh-CN/nb3-729.md)
-</td><td id=case-721>
+</td></tr><tr><td id=case-721>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/10de43d13f.gif width=276>][g]\
 [滚动歌词对照][g]\
@@ -11983,12 +12083,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/682.jpg width=276>\
 测试换场景和光照时的面部细节一致性][g]\
 [@Dlife2026](usecases/zh-CN/682.md)
-</td></tr><tr><td id=case-679>
+</td><td id=case-679>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/12aac73ced.gif width=276>][g]\
 [用五组同题实测比较两个模型][g]\
 [@chatx_ai](usecases/zh-CN/679.md)
-</td><td id=case-678>
+</td></tr><tr><td id=case-678>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/927f0640a8.gif width=276>][g]\
 [用摄影棚场景对比八次连续编辑][g]\
@@ -11998,12 +12098,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/654.jpg width=276>\
 对比故事板分镜中的角色连续性][g]\
 [@keitaro_aigc](usecases/zh-CN/654.md)
-</td></tr><tr><td id=case-652>
+</td><td id=case-652>
 
 [<img src=../assets/nb3/652.jpg width=276>\
 用同一角色对比两款同人卡片][g]\
 [@PochikoAIWorks](usecases/zh-CN/652.md)
-</td><td id=case-633>
+</td></tr><tr><td id=case-633>
 
 [<img src=../assets/nb3/633.jpg width=276>\
 实测 24 个生图难题][g]\
@@ -12013,12 +12113,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/613.jpg width=276>\
 实测去反光对细密蕾丝的影响][g]\
 [@tankaru](usecases/zh-CN/613.md)
-</td></tr><tr><td id=case-612>
+</td><td id=case-612>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ba63464e08.gif width=276>][g]\
 [盲测三款 Nano Banana 模型][g]\
 [@JonMacBiz](usecases/zh-CN/612.md)
-</td><td id=case-611>
+</td></tr><tr><td id=case-611>
 
 [<img src=../assets/nb3/611.jpg width=276>\
 用同一提示词对比四个图像模型][g]\
@@ -12028,12 +12128,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/995c428649.gif width=276>][g]\
 [对比四个模型的写实与编辑表现][g]\
 [@genel_ai](usecases/zh-CN/610.md)
-</td></tr><tr><td id=case-609>
+</td><td id=case-609>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/24461db37f.gif width=276>][g]\
 [用动画拉面场景对比两个模型][g]\
 [@HitPawJapan](usecases/zh-CN/609.md)
-</td><td id=case-608>
+</td></tr><tr><td id=case-608>
 
 [<img src=../assets/nb3/608.jpg width=276>\
 对比局部换色和图层分离][g]\
@@ -12043,12 +12143,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/607.jpg width=276>\
 对比定向修改时能否保持文字][g]\
 [@tetumemo](usecases/zh-CN/607.md)
-</td></tr><tr><td id=case-606>
+</td><td id=case-606>
 
 [<img src=../assets/nb3/606.jpg width=276>\
 用同一指令对比 Nano Banana 3 和 Pro][g]\
 [@kreavo_ai](usecases/zh-CN/606.md)
-</td><td id=case-605>
+</td></tr><tr><td id=case-605>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c892406fc2.gif width=276>][g]\
 [用实际项目需求测试图像模型][g]\
@@ -12058,12 +12158,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3a1fbd61bb.gif width=276>][g]\
 [用扁平海报对比模型拆层][g]\
 [@atlas_cloud_ai](usecases/zh-CN/604.md)
-</td></tr><tr><td id=case-577>
+</td><td id=case-577>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f84bc3afe.gif width=276>][g]\
 [测量三个生图模型的 2K 耗时][g]\
 [@PixelDojoAI](usecases/zh-CN/577.md)
-</td><td id=case-576>
+</td></tr><tr><td id=case-576>
 
 [<img src=../assets/nb3/576.jpg width=276>\
 对比云端和本地拆图层][g]\
@@ -12073,12 +12173,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7c8b53a20a.jpg width=276>\
 对比三个模型生成落地页首屏][g]\
 [@MengTo](usecases/zh-CN/575.md)
-</td></tr><tr><td id=case-574>
+</td><td id=case-574>
 
 [<img src=../assets/nb3/574.jpg width=276>\
 用中文设计任务对比三个模型][g]\
 [@lionman888888](usecases/zh-CN/574.md)
-</td><td id=case-573>
+</td></tr><tr><td id=case-573>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/985fb7453d.gif width=276>][g]\
 [用十五组提示词同题对比三个模型][g]\
@@ -12088,12 +12188,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/950c4634ea.gif width=276>][g]\
 [用 12 个难抠素材对比 SAM 3][g]\
 [@LearnOpenCV](usecases/zh-CN/572.md)
-</td></tr><tr><td id=case-478>
+</td><td id=case-478>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7361418a7c.gif width=276>][g]\
 [对照魔方本体与镜中反射][g]\
 [@TimJayas](usecases/zh-CN/478.md)
-</td><td id=case-489>
+</td></tr><tr><td id=case-489>
 
 [<img src=../assets/nb3/489.jpg width=276>\
 近景照片的人造噪点与皮肤质感][g]\
@@ -12103,12 +12203,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/490.jpg width=276>\
 两个图像模型做同样的六道土豆题][g]\
 [@argofowl](usecases/zh-CN/490.md)
-</td></tr><tr><td id=case-482>
+</td><td id=case-482>
 
 [<img src=../assets/nb3/482.jpg width=276>\
 同提示词双模型生成餐厅人物照][g]\
 [@maxxmalist](usecases/zh-CN/482.md)
-</td><td id=case-483>
+</td></tr><tr><td id=case-483>
 
 [<img src=../assets/nb3/483.jpg width=276>\
 人像和食物细节对照][g]\
@@ -12118,12 +12218,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7b2c4985eb.gif width=276>][g]\
 [用两个词生成奔跑的猫][g]\
 [@R2Cdev\_](usecases/zh-CN/458.md)
-</td></tr><tr><td id=case-456>
+</td><td id=case-456>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d2c1e693dd.jpg width=276>\
 对照简单旅行插画提示的结果][g]\
 [@gabugabu127](usecases/zh-CN/456.md)
-</td><td id=case-452>
+</td></tr><tr><td id=case-452>
 
 [<img src=../assets/nb3/452.jpg width=276>\
 对比电商图去字与换字能力][g]\
@@ -12133,12 +12233,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f930e40cde.jpg width=276>\
 菜市场折叠屏手机写实对照][g]\
 [@Kom_ccc](usecases/zh-CN/447.md)
-</td></tr><tr><td id=case-445>
+</td><td id=case-445>
 
 [<img src=../assets/nb3/445.jpg width=276>\
 街边市场的双模型出图对比][g]\
 [@Wangsj111924](usecases/zh-CN/445.md)
-</td><td id=case-443>
+</td></tr><tr><td id=case-443>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/546b7f5cfa.jpg width=276>\
 比较 Nano Banana Pro 与 Nano Banana 3][g]\
@@ -12148,12 +12248,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/440.jpg width=276>\
 对比 Grok Imagine 与三代的一次出图][g]\
 [@brianisupercool](usecases/zh-CN/440.md)
-</td></tr><tr><td id=case-439>
+</td><td id=case-439>
 
 [<img src=../assets/nb3/439.jpg width=276>\
 对照四模型对仰视构图的遵循][g]\
 [@PICARIN3739](usecases/zh-CN/439.md)
-</td><td id=case-434>
+</td></tr><tr><td id=case-434>
 
 [<img src=../assets/nb3/434.jpg width=276>\
 同提示词三模型结果][g]\
@@ -12163,12 +12263,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/432.jpg width=276>\
 三代与 GPT 并排出图][g]\
 [@aronhouyu](usecases/zh-CN/432.md)
-</td></tr><tr><td id=case-431>
+</td><td id=case-431>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3418126079.jpg width=276>\
 对照文章封面图的参考一致性][g]\
 [@sep_is_heim](usecases/zh-CN/431.md)
-</td><td id=case-426>
+</td></tr><tr><td id=case-426>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/99876b8f07.gif width=276>][g]\
 [比较两款模型的准确度与画面风格][g]\
@@ -12178,12 +12278,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1befe74c2d.gif width=276>][g]\
 [用七道同题测试对照两种图像模型][g]\
 [@masahirochaen](usecases/zh-CN/425.md)
-</td></tr><tr><td id=case-415>
+</td><td id=case-415>
 
 [<img src=../assets/nb3/415.jpg width=276>\
 对照三个模型的户外时装照片][g]\
 [@wheelchair_jap](usecases/zh-CN/415.md)
-</td><td id=case-413>
+</td></tr><tr><td id=case-413>
 
 [<img src=../assets/nb3/413.jpg width=276>\
 对比 Midjourney 9 与三代的电影画面][g]\
@@ -12193,12 +12293,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/409.jpg width=276>\
 火腿三明治与咖啡出图对照][g]\
 [@n7wb1l](usecases/zh-CN/409.md)
-</td></tr><tr><td id=case-407>
+</td><td id=case-407>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3c01fa61ae.jpg width=276>\
 记录作者遇到的 Flow 权限与导出限制][g]\
 [@yabaishimarisu](usecases/zh-CN/407.md)
-</td><td id=case-404>
+</td></tr><tr><td id=case-404>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a0eef502aa.jpg width=276>\
 测试二十人排布和透明背景的边界][g]\
@@ -12208,12 +12308,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/392.jpg width=276>\
 九项游戏素材与局部编辑实测][g]\
 [@qianshuixia2026](usecases/zh-CN/392.md)
-</td></tr><tr><td id=case-389>
+</td><td id=case-389>
 
 [<img src=../assets/nb3/389.jpg width=276>\
 对照三代与 GPT 的抓拍人像][g]\
 [@AdventureGenAI](usecases/zh-CN/389.md)
-</td><td id=case-379>
+</td></tr><tr><td id=case-379>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a1205941e4.jpg width=276>\
 对比有无自定义风格的同词结果][g]\
@@ -12223,12 +12323,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/377.jpg width=276>\
 用同词对照选择纹身图生成模型][g]\
 [@cesswhite\_](usecases/zh-CN/377.md)
-</td></tr><tr><td id=case-373>
+</td><td id=case-373>
 
 [<img src=../assets/nb3/373.jpg width=276>\
 对比四个 2K 三维坦克图标][g]\
 [@ahmetmertugrul](usecases/zh-CN/373.md)
-</td><td id=case-372>
+</td></tr><tr><td id=case-372>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/928a316a84.jpg width=276>\
 对照四模型生成铁路故事缩略图][g]\
@@ -12238,12 +12338,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8a8cd5b6d8.jpg width=276>\
 对照四模型对骸骨少女的演绎][g]\
 [@hone_sns](usecases/zh-CN/368.md)
-</td></tr><tr><td id=case-357>
+</td><td id=case-357>
 
 [<img src=../assets/nb3/357.jpg width=276>\
 对照日文传单排字和折扣局部修改][g]\
 [@\_Ta_tsu\_](usecases/zh-CN/357.md)
-</td><td id=case-355>
+</td></tr><tr><td id=case-355>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d30328a590.jpg width=276>\
 对比 Midjourney V9 与 Nano Banana 3][g]\
@@ -12253,12 +12353,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/346.jpg width=276>\
 对比五轮局部修改后的色彩稳定性][g]\
 [@yukky_lucky_3](usecases/zh-CN/346.md)
-</td></tr><tr><td id=case-343>
+</td><td id=case-343>
 
 [<img src=../assets/nb3/343.jpg width=276>\
 对比二代与三代的诉讼示意图][g]\
 [@pdavisjones](usecases/zh-CN/343.md)
-</td><td id=case-342>
+</td></tr><tr><td id=case-342>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7e2278659a.gif width=276>][g]\
 [查看 Artificial Analysis 的三代榜单对比][g]\
@@ -12268,12 +12368,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/c9a34f7c6e.jpg width=276>\
 对照人物头发的透明边缘][g]\
 [@hii_studio_jp](usecases/zh-CN/336.md)
-</td></tr><tr><td id=case-320>
+</td><td id=case-320>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d04708b002.gif width=276>][g]\
 [用连续二十六条编辑指令比较模型][g]\
 [@altryne](usecases/zh-CN/320.md)
-</td><td id=case-317>
+</td></tr><tr><td id=case-317>
 
 [<img src=../assets/nb3/317.jpg width=276>\
 对比相同提示下两款模型的首轮人像][g]\
@@ -12283,12 +12383,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/314.jpg width=276>\
 对比 GPT Image、Nano Banana 与 Qwen][g]\
 [@Earth_1729](usecases/zh-CN/314.md)
-</td></tr><tr><td id=case-305>
+</td><td id=case-305>
 
 [<img src=../assets/nb3/305.jpg width=276>\
 对比三代和 GPT 生图的同词效果][g]\
 [@hijustsilvia](usecases/zh-CN/305.md)
-</td><td id=case-303>
+</td></tr><tr><td id=case-303>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/da3bf49caf.jpg width=276>\
 同一原词对照重叠角色拆层][g]\
@@ -12298,12 +12398,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/291.jpg width=276>\
 用同题对照里约地标场景][g]\
 [@kairogen_ai](usecases/zh-CN/291.md)
-</td></tr><tr><td id=case-289>
+</td><td id=case-289>
 
 [<img src=../assets/nb3/289.jpg width=276>\
 对比 GPT 2.5 与三代的画面比例][g]\
 [@guidolac](usecases/zh-CN/289.md)
-</td><td id=case-286>
+</td></tr><tr><td id=case-286>
 
 [<img src=../assets/nb3/286.jpg width=276>\
 比较霓虹光老动画盔甲肖像][g]\
@@ -12313,12 +12413,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6b0b6c0e44.gif width=276>][g]\
 [香水场景局部替换与拆层对比][g]\
 [@Whiskyxmph](usecases/zh-CN/285.md)
-</td></tr><tr><td id=case-276>
+</td><td id=case-276>
 
 [<img src=../assets/nb3/276.jpg width=276>\
 对比 Wan 与 Nano Banana 3 的同词图像][g]\
 [@BigAbdulWeb3](usecases/zh-CN/276.md)
-</td><td id=case-260>
+</td></tr><tr><td id=case-260>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/eef03bf7e5.jpg width=276>\
 把早期 Midjourney 图转成写实照片][g]\
@@ -12328,12 +12428,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/044cd87d26.jpg width=276>\
 对比 Sunburst 和 Nano Banana 3 的同词结果][g]\
 [@cryptowithORO](usecases/zh-CN/258.md)
-</td></tr><tr><td id=case-256>
+</td><td id=case-256>
 
 [<img src=../assets/nb3/256.jpg width=276>\
 用交互滑块查看四十二项对比][g]\
 [@\_halshin](usecases/zh-CN/256.md)
-</td><td id=case-254>
+</td></tr><tr><td id=case-254>
 
 [<img src=../assets/nb3/254.jpg width=276>\
 双场景提示词四模型摄影横评][g]\
@@ -12343,12 +12443,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/253.jpg width=276>\
 用同词对比 Gemini 三代和 ChatGPT][g]\
 [@redataoualdzn](usecases/zh-CN/253.md)
-</td></tr><tr><td id=case-249>
+</td><td id=case-249>
 
 [<img src=../assets/nb3/249.jpg width=276>\
 比较手势、手表与镜面反射的生成准确度][g]\
 [@Solivagant7777](usecases/zh-CN/249.md)
-</td><td id=case-246>
+</td></tr><tr><td id=case-246>
 
 [<img src=../assets/nb3/246.jpg width=276>\
 隐藏单词立体图测试][g]\
@@ -12358,12 +12458,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/241.jpg width=276>\
 用三代重跑既有提示词][g]\
 [@alicehan_ai](usecases/zh-CN/241.md)
-</td></tr><tr><td id=case-239>
+</td><td id=case-239>
 
 [<img src=../assets/nb3/239.jpg width=276>\
 对比两款模型的麦当劳主题出图][g]\
 [@ciaoalfi](usecases/zh-CN/239.md)
-</td><td id=case-238>
+</td></tr><tr><td id=case-238>
 
 [<img src=../assets/nb3/238.jpg width=276>\
 对比 Krea 中的三种生图路线][g]\
@@ -12373,12 +12473,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/236.jpg width=276>\
 横评 Nano Banana 3、2 和 Pro][g]\
 [@heybrettbell](usecases/zh-CN/236.md)
-</td></tr><tr><td id=case-233>
+</td><td id=case-233>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/197ad6c669.gif width=276>][g]\
 [对比五种实用图像工作流][g]\
 [@figmaweave](usecases/zh-CN/233.md)
-</td><td id=case-231>
+</td></tr><tr><td id=case-231>
 
 [<img src=../assets/nb3/231.jpg width=276>\
 用同一提示对比七款图像模型][g]\
@@ -12388,12 +12488,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/225.jpg width=276>\
 在 Flow 对比三版 Nano Banana][g]\
 [@sion41754400](usecases/zh-CN/225.md)
-</td></tr><tr><td id=case-219>
+</td><td id=case-219>
 
 [<img src=../assets/nb3/219.jpg width=276>\
 冬日咖啡馆人像用光对比][g]\
 [@liyue_ai](usecases/zh-CN/219.md)
-</td><td id=case-213>
+</td></tr><tr><td id=case-213>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/3239606985.gif width=276>][g]\
 [比较单处编辑时的背景保留][g]\
@@ -12403,12 +12503,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/873ded5df6.jpg width=276>\
 对比三款模型的 LINE 贴纸制作][g]\
 [@CartonnageArt_Y](usecases/zh-CN/212.md)
-</td></tr><tr><td id=case-210>
+</td><td id=case-210>
 
 [<img src=../assets/nb3/210.jpg width=276>\
 对比三代和 GPT 的商品视觉][g]\
 [@rrmdp](usecases/zh-CN/210.md)
-</td><td id=case-12>
+</td></tr><tr><td id=case-12>
 
 [<img src=../assets/nb3/12.jpg width=276>\
 同一提示词对比六个图像模型][g]\
@@ -12418,12 +12518,12 @@ Midjourney 镜头感对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf1ae14c76.jpg width=276>\
 千禧年中国学生放学：两种模型的表情差异][g]\
 [@wanxubo](usecases/zh-CN/13.md)
-</td></tr><tr><td id=case-14>
+</td><td id=case-14>
 
 [<img src=../assets/nb3/14.jpg width=276>\
 逆光水面、多人场景与特写的并排测试][g]\
 [@ZondarkAI](usecases/zh-CN/14.md)
-</td><td id=case-15>
+</td></tr><tr><td id=case-15>
 
 [<img src=../assets/nb3/15.jpg width=276>\
 按相同单图费用比较两种模型][g]\
@@ -12433,12 +12533,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/16.jpg width=276>\
 游戏少女卧室人像：新版和二代谁更接近设定？][g]\
 [@Just_sharon7](usecases/zh-CN/16.md)
-</td></tr><tr><td id=case-17>
+</td><td id=case-17>
 
 [<img src=../assets/nb3/17.jpg width=276>\
 四种模型生成广告人物的写实感][g]\
 [@DavidRunsAds](usecases/zh-CN/17.md)
-</td><td id=case-18>
+</td></tr><tr><td id=case-18>
 
 [<img src=../assets/nb3/18.jpg width=276>\
 生成 Minecraft 截图：放大检查细节][g]\
@@ -12448,12 +12548,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/19.jpg width=276>\
 七杯土耳其咖啡的计数与位置测试][g]\
 [@ozansihay](usecases/zh-CN/19.md)
-</td></tr><tr><td id=case-20>
+</td><td id=case-20>
 
 [<img src=../assets/nb3/20.jpg width=276>\
 同一张人物参考照片的四模型对照][g]\
 [@ozansihay](usecases/zh-CN/20.md)
-</td><td id=case-21>
+</td></tr><tr><td id=case-21>
 
 [<img src=../assets/nb3/21.jpg width=276>\
 茶摊师傅的手能否同时拿杯和倒茶？][g]\
@@ -12463,12 +12563,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/22.jpg width=276>\
 同提示词按 21 项标准逐项比较][g]\
 [@Inmerson](usecases/zh-CN/22.md)
-</td></tr><tr><td id=case-26>
+</td><td id=case-26>
 
 [<img src=../assets/nb3/26.jpg width=276>\
 长椅街拍写实双模型对照][g]\
 [@sulfursz](usecases/zh-CN/26.md)
-</td><td id=case-27>
+</td></tr><tr><td id=case-27>
 
 [<img src=../assets/nb3/27.jpg width=276>\
 镂空腕表微距对照][g]\
@@ -12478,12 +12578,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/28.jpg width=276>\
 夜间后排自拍双模型对照][g]\
 [@Octoberry](usecases/zh-CN/28.md)
-</td></tr><tr><td id=case-29>
+</td><td id=case-29>
 
 [<img src=../assets/nb3/29.jpg width=276>\
 夜间餐厅抓拍双模型对照][g]\
 [@katedeyneka](usecases/zh-CN/29.md)
-</td><td id=case-32>
+</td></tr><tr><td id=case-32>
 
 [<img src=../assets/nb3/32.jpg width=276>\
 室内自拍双模型对照][g]\
@@ -12493,12 +12593,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/33.jpg width=276>\
 用微距图呈现怀表机芯里的微缩城市][g]\
 [@RezAIT00](usecases/zh-CN/33.md)
-</td></tr><tr><td id=case-34>
+</td><td id=case-34>
 
 [<img src=../assets/nb3/34.jpg width=276>\
 保持角色身份的 1970 年代造型对照][g]\
 [@SahilPanhotra](usecases/zh-CN/34.md)
-</td><td id=case-137>
+</td></tr><tr><td id=case-137>
 
 [<img src=../assets/nb3/137.jpg width=276>\
 魔方的镜中倒影能否成立？][g]\
@@ -12508,12 +12608,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/138.jpg width=276>\
 给两个模型同一张未解迷宫][g]\
 [@ishuagra02](usecases/zh-CN/138.md)
-</td></tr><tr><td id=case-139>
+</td><td id=case-139>
 
 [<img src=../assets/nb3/139.jpg width=276>\
 人像对比：眼镜、腕表和衣料能还原多少？][g]\
 [@masahirochaen](usecases/zh-CN/139.md)
-</td><td id=case-141>
+</td></tr><tr><td id=case-141>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/7d990733ae.gif width=276>][g]\
 [连续编辑对照：Sunburst 和 Nano Banana 3][g]\
@@ -12523,12 +12623,12 @@ Midjourney 镜头感对照][g]\
 [<img src=../assets/nb3/143.jpg width=276>\
 用 SDXL 参考图对照初音未来的画风][g]\
 [@funifuni365](usecases/zh-CN/143.md)
-</td></tr><tr><td id=case-144>
+</td><td id=case-144>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/5df0e0a839.jpg width=276>\
 给两种模型同一份设定画和提示词][g]\
 [@dokken92047824](usecases/zh-CN/144.md)
-</td><td id=case-145>
+</td></tr><tr><td id=case-145>
 
 [<img src=../assets/nb3/145.jpg width=276>\
 Nano Banana 两代与 Grok 的三图对照][g]\
@@ -12538,12 +12638,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/146.jpg width=276>\
 2 Lite、2.1 与第三代的插画对照][g]\
 [@tsukiakari_girl](usecases/zh-CN/146.md)
-</td></tr><tr><td id=case-147>
+</td><td id=case-147>
 
 [<img src=../assets/nb3/147.jpg width=276>\
 三个 Nano Banana 版本能否遵循同一风格？][g]\
 [@barz076](usecases/zh-CN/147.md)
-</td><td id=case-148>
+</td></tr><tr><td id=case-148>
 
 [<img src=../assets/nb3/148.jpg width=276>\
 从初代到第三代：固定提示词再生成][g]\
@@ -12553,12 +12653,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/150.jpg width=276>\
 用五道刻意设难的提示词横评图像模型][g]\
 [@leploutos](usecases/zh-CN/150.md)
-</td></tr><tr><td id=case-151>
+</td><td id=case-151>
 
 [<img src=../assets/nb3/151.jpg width=276>\
 都用 4K 和高推理设置再看画质][g]\
 [@notjazii](usecases/zh-CN/151.md)
-</td><td id=case-152>
+</td></tr><tr><td id=case-152>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/ffcf7a59f1.gif width=276>][g]\
 [100 个提示词的双模型比较][g]\
@@ -12568,12 +12668,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/154.jpg width=276>\
 按作者说明，用相同提示词比较 Nano Banana 3 与 GPT Image 2.6][g]\
 [@jasonugc](usecases/zh-CN/154.md)
-</td></tr><tr><td id=case-155>
+</td><td id=case-155>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/b09c4dd99c.jpg width=276>\
 两模型在写实与局部图像编辑上的差异][g]\
 [@xiangning0](usecases/zh-CN/155.md)
-</td><td id=case-156>
+</td></tr><tr><td id=case-156>
 
 [<img src=../assets/nb3/156.jpg width=276>\
 不同版本的纹理观感测试][g]\
@@ -12583,12 +12683,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/157.jpg width=276>\
 同提示词对照 Nano Banana 3 与 GPT Image 2.6][g]\
 [@sab8a](usecases/zh-CN/157.md)
-</td></tr><tr><td id=case-158>
+</td><td id=case-158>
 
 [<img src=../assets/nb3/158.jpg width=276>\
 同提示词对照 Nano Banana 3 与 GPT Image 2.6][g]\
 [@gingerpreneur1](usecases/zh-CN/158.md)
-</td><td id=case-159>
+</td></tr><tr><td id=case-159>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/214540e7cd.jpg width=276>\
 动物细胞标签及后续空间推理测试][g]\
@@ -12598,12 +12698,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/160.jpg width=276>\
 同类写实画面的模型对照与色调观察][g]\
 [@Octoberry](usecases/zh-CN/160.md)
-</td></tr><tr><td id=case-161>
+</td><td id=case-161>
 
 [<img src=../assets/nb3/161.jpg width=276>\
 写实输出的跨模型对照][g]\
 [@NovaXCode](usecases/zh-CN/161.md)
-</td><td id=case-162>
+</td></tr><tr><td id=case-162>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/6c592a12da.gif width=276>][g]\
 [伊斯坦布尔场景中的计数、土耳其文字与地理常识测试][g]\
@@ -12613,12 +12713,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/164.jpg width=276>\
 跨模型写实比较][g]\
 [@ash_twtz](usecases/zh-CN/164.md)
-</td></tr><tr><td id=case-165>
+</td><td id=case-165>
 
 [<img src=../assets/nb3/165.jpg width=276>\
 和旧版 2.1 输出并排看细节][g]\
 [@daveeyyy\_](usecases/zh-CN/165.md)
-</td><td id=case-166>
+</td></tr><tr><td id=case-166>
 
 [<img src=../assets/nb3/166.jpg width=276>\
 两种模型按同一提示词做风格对照][g]\
@@ -12628,12 +12728,12 @@ Nano Banana 两代与 Grok 的三图对照][g]\
 [<img src=../assets/nb3/167.jpg width=276>\
 标明两侧模型及同为 4K 的并排对照][g]\
 [@Angaisb\_](usecases/zh-CN/167.md)
-</td></tr><tr><td id=case-168>
+</td><td id=case-168>
 
 [<img src=../assets/nb3/168.jpg width=276>\
 Nano Banana 3 超分到 8K 与 GPT Image 2.6 Sunburst 的对照][g]\
 [@pankajkumar_dev](usecases/zh-CN/168.md)
-</td><td id=case-798>
+</td></tr><tr><td id=case-798>
 
 [<img src=../assets/nb3/798.jpg width=276>\
 四种 Gemini 风格][g]\
@@ -12643,12 +12743,12 @@ Nano Banana 3 超分到 8K 与 GPT Image 2.6 Sunburst 的对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/e94dc520d3.gif width=276>][g]\
 [用翻页闹钟实测 Gemini 的自定义风格][g]\
 [@yvchengshanren](usecases/zh-CN/648.md)
-</td></tr><tr><td id=case-486>
+</td><td id=case-486>
 
 [<img src=../assets/nb3/486.jpg width=276>\
 提前试用期间的多题材生成图][g]\
 [@IamEmily2050](usecases/zh-CN/486.md)
-</td><td id=case-455>
+</td></tr><tr><td id=case-455>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/396023eaf5.jpg width=276>\
 开放式提示生成香蕉芭菲][g]\
@@ -12658,12 +12758,12 @@ Nano Banana 3 超分到 8K 与 GPT Image 2.6 Sunburst 的对照][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2c6bd45673.jpg width=276>\
 用一句指令批量试跑不同画面][g]\
 [@Suzukiphill](usecases/zh-CN/446.md)
-</td></tr><tr><td id=case-444>
+</td><td id=case-444>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a05ea40b84.jpg width=276>\
 让菜地里的卷心菜更有自然变化][g]\
 [@ky0314](usecases/zh-CN/444.md)
-</td><td id=case-292>
+</td></tr><tr><td id=case-292>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1bc9617f3a.gif width=276>][g]\
 [用一张画布展示六种配色与场景][g]\
@@ -12673,12 +12773,12 @@ Nano Banana 3 超分到 8K 与 GPT Image 2.6 Sunburst 的对照][g]\
 [<img src=../assets/nb3/180.jpg width=276>\
 评看一张生成界面的视觉设计][g]\
 [@AdamHoltererer](usecases/zh-CN/180.md)
-</td></tr><tr><td id=case-132>
+</td><td id=case-132>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/d02468bcf1.jpg width=276>\
 同一模型的三种视觉风格试跑][g]\
 [@orcdev](usecases/zh-CN/132.md)
-</td><td id=case-131>
+</td></tr><tr><td id=case-131>
 
 [<img src=../assets/nb3/131.jpg width=276>\
 Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
@@ -12688,12 +12788,12 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 [<img src=../assets/nb3/86.jpg width=276>\
 日文、实写、插画、手部错误和参考图的 API 实测][g]\
 [@studio_yebisu](usecases/zh-CN/86.md)
-</td></tr><tr><td id=case-85>
+</td><td id=case-85>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/a5c5c67bc0.gif width=276>][g]\
 [早期体验录屏，展示遮罩、透明图层、SVG 与超分][g]\
 [@rpnickson](usecases/zh-CN/85.md)
-</td><td id=case-82>
+</td></tr><tr><td id=case-82>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bf3d119bc7.gif width=276>][g]\
 [官方文档功能配合视频示例的速览，录屏有部分指令][g]\
@@ -12703,20 +12803,20 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/f4b64aa208.gif width=276>][g]\
 [作者对常规生成任务的实测，和精选连续编辑测试共用素材须区分][g]\
 [@seiiiiiiiiiiru](usecases/zh-CN/76.md)
-</td></tr><tr><td id=case-36>
+</td><td id=case-36>
 
 [<img src=https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2805818574.jpg width=276>\
 让模型展示写实、风格切换与幽默][g]\
 [@chetaslua](usecases/zh-CN/36.md)
-</td><td></td><td></td></tr>
+</td></tr>
 </tbody></table>
 
 <a id="prompts"></a>
 
 <details>
-<summary>✍️ 有原始提示词的案例 (517)</summary>
+<summary>✍️ 有原始提示词的案例 (522)</summary>
 
-[2482](usecases/zh-CN/nb3-2482.md) [2480](usecases/zh-CN/nb3-2480.md) [2476](usecases/zh-CN/nb3-2476.md) [2475](usecases/zh-CN/nb3-2475.md) [2474](usecases/zh-CN/nb3-2474.md) [2470](usecases/zh-CN/nb3-2470.md) [2466](usecases/zh-CN/nb3-2466.md) [2458](usecases/zh-CN/nb3-2458.md) [2451](usecases/zh-CN/nb3-2451.md) [2445](usecases/zh-CN/nb3-2445.md) [2437](usecases/zh-CN/nb3-2437.md) [2425](usecases/zh-CN/nb3-2425.md) [2423](usecases/zh-CN/nb3-2423.md) [2421](usecases/zh-CN/nb3-2421.md) [2419](usecases/zh-CN/nb3-2419.md) [2413](usecases/zh-CN/nb3-2413.md) [2412](usecases/zh-CN/nb3-2412.md) [2402](usecases/zh-CN/nb3-2402.md) [2401](usecases/zh-CN/nb3-2401.md) [2395](usecases/zh-CN/nb3-2395.md) [2394](usecases/zh-CN/nb3-2394.md) [2393](usecases/zh-CN/nb3-2393.md) [2392](usecases/zh-CN/nb3-2392.md) [2391](usecases/zh-CN/nb3-2391.md) [2390](usecases/zh-CN/nb3-2390.md) [2389](usecases/zh-CN/nb3-2389.md) [2388](usecases/zh-CN/nb3-2388.md) [2387](usecases/zh-CN/nb3-2387.md) [2384](usecases/zh-CN/nb3-2384.md) [2383](usecases/zh-CN/nb3-2383.md) [2370](usecases/zh-CN/nb3-2370.md) [2354](usecases/zh-CN/nb3-2354.md) [2353](usecases/zh-CN/nb3-2353.md) [2352](usecases/zh-CN/nb3-2352.md) [2349](usecases/zh-CN/nb3-2349.md) [2329](usecases/zh-CN/nb3-2329.md) [2328](usecases/zh-CN/nb3-2328.md) [2327](usecases/zh-CN/nb3-2327.md) [2326](usecases/zh-CN/nb3-2326.md) [2325](usecases/zh-CN/nb3-2325.md) [2324](usecases/zh-CN/nb3-2324.md) [2323](usecases/zh-CN/nb3-2323.md) [2322](usecases/zh-CN/nb3-2322.md) [2321](usecases/zh-CN/nb3-2321.md) [2320](usecases/zh-CN/nb3-2320.md) [2319](usecases/zh-CN/nb3-2319.md) [2310](usecases/zh-CN/nb3-2310.md) [2309](usecases/zh-CN/nb3-2309.md) [2304](usecases/zh-CN/nb3-2304.md) [2301](usecases/zh-CN/nb3-2301.md) [2291](usecases/zh-CN/nb3-2291.md) [2284](usecases/zh-CN/nb3-2284.md) [2280](usecases/zh-CN/nb3-2280.md) [2278](usecases/zh-CN/nb3-2278.md) [2277](usecases/zh-CN/nb3-2277.md) [2247](usecases/zh-CN/nb3-2247.md) [2246](usecases/zh-CN/nb3-2246.md) [2241](usecases/zh-CN/nb3-2241.md) [2240](usecases/zh-CN/nb3-2240.md) [2232](usecases/zh-CN/nb3-2232.md) [2226](usecases/zh-CN/nb3-2226.md) [2222](usecases/zh-CN/nb3-2222.md) [2221](usecases/zh-CN/nb3-2221.md) [2220](usecases/zh-CN/nb3-2220.md) [2211](usecases/zh-CN/nb3-2211.md) [2201](usecases/zh-CN/nb3-2201.md) [2197](usecases/zh-CN/nb3-2197.md) [2195](usecases/zh-CN/nb3-2195.md) [2193](usecases/zh-CN/nb3-2193.md) [2192](usecases/zh-CN/nb3-2192.md) [2191](usecases/zh-CN/nb3-2191.md) [2190](usecases/zh-CN/nb3-2190.md) [2189](usecases/zh-CN/nb3-2189.md) [2188](usecases/zh-CN/nb3-2188.md) [2187](usecases/zh-CN/nb3-2187.md) [2186](usecases/zh-CN/nb3-2186.md) [2185](usecases/zh-CN/nb3-2185.md) [2183](usecases/zh-CN/nb3-2183.md) [2182](usecases/zh-CN/nb3-2182.md) [2181](usecases/zh-CN/nb3-2181.md) [2178](usecases/zh-CN/nb3-2178.md) [2177](usecases/zh-CN/nb3-2177.md) [2176](usecases/zh-CN/nb3-2176.md) [2175](usecases/zh-CN/nb3-2175.md) [2173](usecases/zh-CN/nb3-2173.md) [2160](usecases/zh-CN/nb3-2160.md) [2159](usecases/zh-CN/nb3-2159.md) [2158](usecases/zh-CN/nb3-2158.md) [2157](usecases/zh-CN/nb3-2157.md) [2138](usecases/zh-CN/nb3-2138.md) [2114](usecases/zh-CN/nb3-2114.md) [2111](usecases/zh-CN/nb3-2111.md) [2110](usecases/zh-CN/nb3-2110.md) [2109](usecases/zh-CN/nb3-2109.md) [2105](usecases/zh-CN/nb3-2105.md) [2104](usecases/zh-CN/nb3-2104.md) [2103](usecases/zh-CN/nb3-2103.md) [2102](usecases/zh-CN/nb3-2102.md) [2101](usecases/zh-CN/nb3-2101.md) [2096](usecases/zh-CN/nb3-2096.md) [2089](usecases/zh-CN/nb3-2089.md) [2075](usecases/zh-CN/nb3-2075.md) [2074](usecases/zh-CN/nb3-2074.md) [2073](usecases/zh-CN/nb3-2073.md) [2072](usecases/zh-CN/nb3-2072.md) [2071](usecases/zh-CN/nb3-2071.md) [2070](usecases/zh-CN/nb3-2070.md) [2069](usecases/zh-CN/nb3-2069.md) [2068](usecases/zh-CN/nb3-2068.md) [2067](usecases/zh-CN/nb3-2067.md) [2050](usecases/zh-CN/nb3-2050.md) [2047](usecases/zh-CN/nb3-2047.md) [2046](usecases/zh-CN/nb3-2046.md) [2022](usecases/zh-CN/nb3-2022.md) [2019](usecases/zh-CN/nb3-2019.md) [2015](usecases/zh-CN/nb3-2015.md) [2012](usecases/zh-CN/nb3-2012.md) [2007](usecases/zh-CN/nb3-2007.md) [2005](usecases/zh-CN/nb3-2005.md) [1989](usecases/zh-CN/nb3-1989.md) [1983](usecases/zh-CN/nb3-1983.md) [1982](usecases/zh-CN/nb3-1982.md) [1981](usecases/zh-CN/nb3-1981.md) [1980](usecases/zh-CN/nb3-1980.md) [1979](usecases/zh-CN/nb3-1979.md) [1978](usecases/zh-CN/nb3-1978.md) [1977](usecases/zh-CN/nb3-1977.md) [1976](usecases/zh-CN/nb3-1976.md) [1975](usecases/zh-CN/nb3-1975.md) [1974](usecases/zh-CN/nb3-1974.md) [1973](usecases/zh-CN/nb3-1973.md) [1972](usecases/zh-CN/nb3-1972.md) [1971](usecases/zh-CN/nb3-1971.md) [1970](usecases/zh-CN/nb3-1970.md) [1969](usecases/zh-CN/nb3-1969.md) [1966](usecases/zh-CN/nb3-1966.md) [1944](usecases/zh-CN/nb3-1944.md) [1923](usecases/zh-CN/nb3-1923.md) [1905](usecases/zh-CN/nb3-1905.md) [1902](usecases/zh-CN/nb3-1902.md) [1901](usecases/zh-CN/nb3-1901.md) [1900](usecases/zh-CN/nb3-1900.md) [1899](usecases/zh-CN/nb3-1899.md) [1898](usecases/zh-CN/nb3-1898.md) [1897](usecases/zh-CN/nb3-1897.md) [1896](usecases/zh-CN/nb3-1896.md) [1895](usecases/zh-CN/nb3-1895.md) [1894](usecases/zh-CN/nb3-1894.md) [1893](usecases/zh-CN/nb3-1893.md) [1892](usecases/zh-CN/nb3-1892.md) [1891](usecases/zh-CN/nb3-1891.md) [1890](usecases/zh-CN/nb3-1890.md) [1889](usecases/zh-CN/nb3-1889.md) [1888](usecases/zh-CN/nb3-1888.md) [1887](usecases/zh-CN/nb3-1887.md) [1886](usecases/zh-CN/nb3-1886.md) [1885](usecases/zh-CN/nb3-1885.md) [1884](usecases/zh-CN/nb3-1884.md) [1883](usecases/zh-CN/nb3-1883.md) [1882](usecases/zh-CN/nb3-1882.md) [1881](usecases/zh-CN/nb3-1881.md) [1880](usecases/zh-CN/nb3-1880.md) [1879](usecases/zh-CN/nb3-1879.md) [1878](usecases/zh-CN/nb3-1878.md) [1877](usecases/zh-CN/nb3-1877.md) [1876](usecases/zh-CN/nb3-1876.md) [1875](usecases/zh-CN/nb3-1875.md) [1874](usecases/zh-CN/nb3-1874.md) [1873](usecases/zh-CN/nb3-1873.md) [1872](usecases/zh-CN/nb3-1872.md) [1871](usecases/zh-CN/nb3-1871.md) [1870](usecases/zh-CN/nb3-1870.md) [1869](usecases/zh-CN/nb3-1869.md) [1860](usecases/zh-CN/nb3-1860.md) [1859](usecases/zh-CN/nb3-1859.md) [1858](usecases/zh-CN/nb3-1858.md) [1857](usecases/zh-CN/nb3-1857.md) [1856](usecases/zh-CN/nb3-1856.md) [1855](usecases/zh-CN/nb3-1855.md) [1854](usecases/zh-CN/nb3-1854.md) [1853](usecases/zh-CN/nb3-1853.md) [1852](usecases/zh-CN/nb3-1852.md) [1851](usecases/zh-CN/nb3-1851.md) [1850](usecases/zh-CN/nb3-1850.md) [1849](usecases/zh-CN/nb3-1849.md) [1848](usecases/zh-CN/nb3-1848.md) [1847](usecases/zh-CN/nb3-1847.md) [1846](usecases/zh-CN/nb3-1846.md) [1845](usecases/zh-CN/nb3-1845.md) [1844](usecases/zh-CN/nb3-1844.md) [1843](usecases/zh-CN/nb3-1843.md) [1842](usecases/zh-CN/nb3-1842.md) [1841](usecases/zh-CN/nb3-1841.md) [1840](usecases/zh-CN/nb3-1840.md) [1816](usecases/zh-CN/nb3-1816.md) [1813](usecases/zh-CN/nb3-1813.md) [1797](usecases/zh-CN/nb3-1797.md) [1794](usecases/zh-CN/nb3-1794.md) [1788](usecases/zh-CN/nb3-1788.md) [1787](usecases/zh-CN/nb3-1787.md) [1761](usecases/zh-CN/nb3-1761.md) [1760](usecases/zh-CN/nb3-1760.md) [1746](usecases/zh-CN/nb3-1746.md) [1742](usecases/zh-CN/nb3-1742.md) [1740](usecases/zh-CN/nb3-1740.md) [1739](usecases/zh-CN/nb3-1739.md) [1735](usecases/zh-CN/nb3-1735.md) [1733](usecases/zh-CN/nb3-1733.md) [1728](usecases/zh-CN/nb3-1728.md) [1727](usecases/zh-CN/nb3-1727.md) [1726](usecases/zh-CN/nb3-1726.md) [1720](usecases/zh-CN/nb3-1720.md) [1710](usecases/zh-CN/nb3-1710.md) [1709](usecases/zh-CN/nb3-1709.md) [1700](usecases/zh-CN/nb3-1700.md) [1698](usecases/zh-CN/nb3-1698.md) [1694](usecases/zh-CN/nb3-1694.md) [1693](usecases/zh-CN/nb3-1693.md) [1686](usecases/zh-CN/nb3-1686.md) [1685](usecases/zh-CN/nb3-1685.md) [1680](usecases/zh-CN/nb3-1680.md) [1675](usecases/zh-CN/nb3-1675.md) [1668](usecases/zh-CN/nb3-1668.md) [1664](usecases/zh-CN/nb3-1664.md) [1663](usecases/zh-CN/nb3-1663.md) [1662](usecases/zh-CN/nb3-1662.md) [1661](usecases/zh-CN/nb3-1661.md) [1660](usecases/zh-CN/nb3-1660.md) [1659](usecases/zh-CN/nb3-1659.md) [1658](usecases/zh-CN/nb3-1658.md) [1651](usecases/zh-CN/nb3-1651.md) [1650](usecases/zh-CN/nb3-1650.md) [1646](usecases/zh-CN/nb3-1646.md) [1645](usecases/zh-CN/nb3-1645.md) [1644](usecases/zh-CN/nb3-1644.md) [1639](usecases/zh-CN/nb3-1639.md) [1630](usecases/zh-CN/nb3-1630.md) [1624](usecases/zh-CN/nb3-1624.md) [1623](usecases/zh-CN/nb3-1623.md) [1616](usecases/zh-CN/nb3-1616.md) [1615](usecases/zh-CN/nb3-1615.md) [1612](usecases/zh-CN/nb3-1612.md) [1604](usecases/zh-CN/nb3-1604.md) [1601](usecases/zh-CN/nb3-1601.md) [1599](usecases/zh-CN/nb3-1599.md) [1594](usecases/zh-CN/nb3-1594.md) [1583](usecases/zh-CN/nb3-1583.md) [1581](usecases/zh-CN/nb3-1581.md) [1552](usecases/zh-CN/nb3-1552.md) [1548](usecases/zh-CN/nb3-1548.md) [1547](usecases/zh-CN/nb3-1547.md) [1546](usecases/zh-CN/nb3-1546.md) [1545](usecases/zh-CN/nb3-1545.md) [1539](usecases/zh-CN/nb3-1539.md) [1533](usecases/zh-CN/nb3-1533.md) [1530](usecases/zh-CN/nb3-1530.md) [1529](usecases/zh-CN/nb3-1529.md) [1528](usecases/zh-CN/nb3-1528.md) [1526](usecases/zh-CN/nb3-1526.md) [1525](usecases/zh-CN/nb3-1525.md) [1524](usecases/zh-CN/nb3-1524.md) [1523](usecases/zh-CN/nb3-1523.md) [1522](usecases/zh-CN/nb3-1522.md) [1521](usecases/zh-CN/nb3-1521.md) [1520](usecases/zh-CN/nb3-1520.md) [1519](usecases/zh-CN/nb3-1519.md) [1518](usecases/zh-CN/nb3-1518.md) [1517](usecases/zh-CN/nb3-1517.md) [1516](usecases/zh-CN/nb3-1516.md) [1515](usecases/zh-CN/nb3-1515.md) [1514](usecases/zh-CN/nb3-1514.md) [1513](usecases/zh-CN/nb3-1513.md) [1512](usecases/zh-CN/nb3-1512.md) [1506](usecases/zh-CN/nb3-1506.md) [1505](usecases/zh-CN/nb3-1505.md) [1503](usecases/zh-CN/nb3-1503.md) [1495](usecases/zh-CN/nb3-1495.md) [1491](usecases/zh-CN/nb3-1491.md) [1482](usecases/zh-CN/nb3-1482.md) [1481](usecases/zh-CN/nb3-1481.md) [1479](usecases/zh-CN/nb3-1479.md) [1438](usecases/zh-CN/nb3-1438.md) [1433](usecases/zh-CN/nb3-1433.md) [1420](usecases/zh-CN/nb3-1420.md) [1419](usecases/zh-CN/nb3-1419.md) [1418](usecases/zh-CN/nb3-1418.md) [1417](usecases/zh-CN/nb3-1417.md) [1416](usecases/zh-CN/nb3-1416.md) [1415](usecases/zh-CN/nb3-1415.md) [1414](usecases/zh-CN/nb3-1414.md) [1413](usecases/zh-CN/nb3-1413.md) [1412](usecases/zh-CN/nb3-1412.md) [1411](usecases/zh-CN/nb3-1411.md) [1410](usecases/zh-CN/nb3-1410.md) [1403](usecases/zh-CN/nb3-1403.md) [1394](usecases/zh-CN/nb3-1394.md) [1393](usecases/zh-CN/nb3-1393.md) [1390](usecases/zh-CN/nb3-1390.md) [1389](usecases/zh-CN/nb3-1389.md) [1383](usecases/zh-CN/nb3-1383.md) [1382](usecases/zh-CN/nb3-1382.md) [1375](usecases/zh-CN/nb3-1375.md) [1361](usecases/zh-CN/nb3-1361.md) [1331](usecases/zh-CN/nb3-1331.md) [1323](usecases/zh-CN/nb3-1323.md) [1322](usecases/zh-CN/nb3-1322.md) [1321](usecases/zh-CN/nb3-1321.md) [1320](usecases/zh-CN/nb3-1320.md) [1319](usecases/zh-CN/nb3-1319.md) [1318](usecases/zh-CN/nb3-1318.md) [1317](usecases/zh-CN/nb3-1317.md) [1316](usecases/zh-CN/nb3-1316.md) [1315](usecases/zh-CN/nb3-1315.md) [1314](usecases/zh-CN/nb3-1314.md) [1313](usecases/zh-CN/nb3-1313.md) [1312](usecases/zh-CN/nb3-1312.md) [1311](usecases/zh-CN/nb3-1311.md) [1310](usecases/zh-CN/nb3-1310.md) [1309](usecases/zh-CN/nb3-1309.md) [1308](usecases/zh-CN/nb3-1308.md) [1307](usecases/zh-CN/nb3-1307.md) [1305](usecases/zh-CN/nb3-1305.md) [1301](usecases/zh-CN/nb3-1301.md) [1297](usecases/zh-CN/nb3-1297.md) [1296](usecases/zh-CN/nb3-1296.md) [1293](usecases/zh-CN/nb3-1293.md) [1292](usecases/zh-CN/nb3-1292.md) [1289](usecases/zh-CN/nb3-1289.md) [1285](usecases/zh-CN/nb3-1285.md) [1274](usecases/zh-CN/nb3-1274.md) [1264](usecases/zh-CN/nb3-1264.md) [1253](usecases/zh-CN/nb3-1253.md) [1230](usecases/zh-CN/nb3-1230.md) [1207](usecases/zh-CN/nb3-1207.md) [1168](usecases/zh-CN/nb3-1168.md) [1167](usecases/zh-CN/nb3-1167.md) [1166](usecases/zh-CN/nb3-1166.md) [1165](usecases/zh-CN/nb3-1165.md) [1162](usecases/zh-CN/nb3-1162.md) [1160](usecases/zh-CN/nb3-1160.md) [1159](usecases/zh-CN/nb3-1159.md) [1158](usecases/zh-CN/nb3-1158.md) [1157](usecases/zh-CN/nb3-1157.md) [1156](usecases/zh-CN/nb3-1156.md) [1155](usecases/zh-CN/nb3-1155.md) [1154](usecases/zh-CN/nb3-1154.md) [1153](usecases/zh-CN/nb3-1153.md) [1152](usecases/zh-CN/nb3-1152.md) [1151](usecases/zh-CN/nb3-1151.md) [1150](usecases/zh-CN/nb3-1150.md) [1146](usecases/zh-CN/nb3-1146.md) [1139](usecases/zh-CN/nb3-1139.md) [1131](usecases/zh-CN/nb3-1131.md) [1127](usecases/zh-CN/nb3-1127.md) [1104](usecases/zh-CN/nb3-1104.md) [1101](usecases/zh-CN/nb3-1101.md) [1097](usecases/zh-CN/nb3-1097.md) [1096](usecases/zh-CN/nb3-1096.md) [1095](usecases/zh-CN/nb3-1095.md) [1091](usecases/zh-CN/nb3-1091.md) [1089](usecases/zh-CN/nb3-1089.md) [1088](usecases/zh-CN/nb3-1088.md) [1087](usecases/zh-CN/nb3-1087.md) [1086](usecases/zh-CN/nb3-1086.md) [1085](usecases/zh-CN/nb3-1085.md) [1083](usecases/zh-CN/nb3-1083.md) [1082](usecases/zh-CN/nb3-1082.md) [1078](usecases/zh-CN/nb3-1078.md) [1076](usecases/zh-CN/nb3-1076.md) [1074](usecases/zh-CN/nb3-1074.md) [1071](usecases/zh-CN/nb3-1071.md) [1064](usecases/zh-CN/nb3-1064.md) [1060](usecases/zh-CN/nb3-1060.md) [1055](usecases/zh-CN/nb3-1055.md) [1054](usecases/zh-CN/nb3-1054.md) [1053](usecases/zh-CN/nb3-1053.md) [1052](usecases/zh-CN/nb3-1052.md) [1038](usecases/zh-CN/nb3-1038.md) [1036](usecases/zh-CN/nb3-1036.md) [1034](usecases/zh-CN/nb3-1034.md) [1023](usecases/zh-CN/nb3-1023.md) [1022](usecases/zh-CN/nb3-1022.md) [988](usecases/zh-CN/nb3-988.md) [960](usecases/zh-CN/nb3-960.md) [957](usecases/zh-CN/nb3-957.md) [950](usecases/zh-CN/nb3-950.md) [949](usecases/zh-CN/nb3-949.md) [947](usecases/zh-CN/nb3-947.md) [945](usecases/zh-CN/nb3-945.md) [944](usecases/zh-CN/nb3-944.md) [943](usecases/zh-CN/nb3-943.md) [940](usecases/zh-CN/nb3-940.md) [938](usecases/zh-CN/nb3-938.md) [934](usecases/zh-CN/nb3-934.md) [933](usecases/zh-CN/nb3-933.md) [932](usecases/zh-CN/nb3-932.md) [931](usecases/zh-CN/nb3-931.md) [930](usecases/zh-CN/nb3-930.md) [929](usecases/zh-CN/nb3-929.md) [928](usecases/zh-CN/nb3-928.md) [924](usecases/zh-CN/nb3-924.md) [923](usecases/zh-CN/nb3-923.md) [920](usecases/zh-CN/nb3-920.md) [913](usecases/zh-CN/nb3-913.md) [899](usecases/zh-CN/nb3-899.md) [874](usecases/zh-CN/nb3-874.md) [860](usecases/zh-CN/nb3-860.md) [856](usecases/zh-CN/nb3-856.md) [840](usecases/zh-CN/nb3-840.md) [838](usecases/zh-CN/nb3-838.md) [826](usecases/zh-CN/nb3-826.md) [825](usecases/zh-CN/nb3-825.md) [817](usecases/zh-CN/nb3-817.md) [810](usecases/zh-CN/nb3-810.md) [807](usecases/zh-CN/nb3-807.md) [800](usecases/zh-CN/nb3-800.md) [794](usecases/zh-CN/nb3-794.md) [793](usecases/zh-CN/nb3-793.md) [792](usecases/zh-CN/nb3-792.md) [784](usecases/zh-CN/nb3-784.md) [771](usecases/zh-CN/nb3-771.md) [768](usecases/zh-CN/nb3-768.md) [767](usecases/zh-CN/nb3-767.md) [757](usecases/zh-CN/nb3-757.md) [755](usecases/zh-CN/nb3-755.md) [753](usecases/zh-CN/nb3-753.md) [748](usecases/zh-CN/nb3-748.md) [742](usecases/zh-CN/nb3-742.md) [738](usecases/zh-CN/nb3-738.md) [733](usecases/zh-CN/nb3-733.md) [731](usecases/zh-CN/nb3-731.md) [729](usecases/zh-CN/nb3-729.md) [710](usecases/zh-CN/nb3-710.md) [696](usecases/zh-CN/nb3-696.md) [691](usecases/zh-CN/nb3-691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
+[2504](usecases/zh-CN/nb3-2504.md) [2498](usecases/zh-CN/nb3-2498.md) [2497](usecases/zh-CN/nb3-2497.md) [2493](usecases/zh-CN/nb3-2493.md) [2491](usecases/zh-CN/nb3-2491.md) [2482](usecases/zh-CN/nb3-2482.md) [2480](usecases/zh-CN/nb3-2480.md) [2476](usecases/zh-CN/nb3-2476.md) [2475](usecases/zh-CN/nb3-2475.md) [2474](usecases/zh-CN/nb3-2474.md) [2470](usecases/zh-CN/nb3-2470.md) [2466](usecases/zh-CN/nb3-2466.md) [2458](usecases/zh-CN/nb3-2458.md) [2451](usecases/zh-CN/nb3-2451.md) [2445](usecases/zh-CN/nb3-2445.md) [2437](usecases/zh-CN/nb3-2437.md) [2425](usecases/zh-CN/nb3-2425.md) [2423](usecases/zh-CN/nb3-2423.md) [2421](usecases/zh-CN/nb3-2421.md) [2419](usecases/zh-CN/nb3-2419.md) [2413](usecases/zh-CN/nb3-2413.md) [2412](usecases/zh-CN/nb3-2412.md) [2402](usecases/zh-CN/nb3-2402.md) [2401](usecases/zh-CN/nb3-2401.md) [2395](usecases/zh-CN/nb3-2395.md) [2394](usecases/zh-CN/nb3-2394.md) [2393](usecases/zh-CN/nb3-2393.md) [2392](usecases/zh-CN/nb3-2392.md) [2391](usecases/zh-CN/nb3-2391.md) [2390](usecases/zh-CN/nb3-2390.md) [2389](usecases/zh-CN/nb3-2389.md) [2388](usecases/zh-CN/nb3-2388.md) [2387](usecases/zh-CN/nb3-2387.md) [2384](usecases/zh-CN/nb3-2384.md) [2383](usecases/zh-CN/nb3-2383.md) [2370](usecases/zh-CN/nb3-2370.md) [2354](usecases/zh-CN/nb3-2354.md) [2353](usecases/zh-CN/nb3-2353.md) [2352](usecases/zh-CN/nb3-2352.md) [2349](usecases/zh-CN/nb3-2349.md) [2329](usecases/zh-CN/nb3-2329.md) [2328](usecases/zh-CN/nb3-2328.md) [2327](usecases/zh-CN/nb3-2327.md) [2326](usecases/zh-CN/nb3-2326.md) [2325](usecases/zh-CN/nb3-2325.md) [2324](usecases/zh-CN/nb3-2324.md) [2323](usecases/zh-CN/nb3-2323.md) [2322](usecases/zh-CN/nb3-2322.md) [2321](usecases/zh-CN/nb3-2321.md) [2320](usecases/zh-CN/nb3-2320.md) [2319](usecases/zh-CN/nb3-2319.md) [2310](usecases/zh-CN/nb3-2310.md) [2309](usecases/zh-CN/nb3-2309.md) [2304](usecases/zh-CN/nb3-2304.md) [2301](usecases/zh-CN/nb3-2301.md) [2291](usecases/zh-CN/nb3-2291.md) [2284](usecases/zh-CN/nb3-2284.md) [2280](usecases/zh-CN/nb3-2280.md) [2278](usecases/zh-CN/nb3-2278.md) [2277](usecases/zh-CN/nb3-2277.md) [2247](usecases/zh-CN/nb3-2247.md) [2246](usecases/zh-CN/nb3-2246.md) [2241](usecases/zh-CN/nb3-2241.md) [2240](usecases/zh-CN/nb3-2240.md) [2232](usecases/zh-CN/nb3-2232.md) [2226](usecases/zh-CN/nb3-2226.md) [2222](usecases/zh-CN/nb3-2222.md) [2221](usecases/zh-CN/nb3-2221.md) [2220](usecases/zh-CN/nb3-2220.md) [2211](usecases/zh-CN/nb3-2211.md) [2201](usecases/zh-CN/nb3-2201.md) [2197](usecases/zh-CN/nb3-2197.md) [2195](usecases/zh-CN/nb3-2195.md) [2193](usecases/zh-CN/nb3-2193.md) [2192](usecases/zh-CN/nb3-2192.md) [2191](usecases/zh-CN/nb3-2191.md) [2190](usecases/zh-CN/nb3-2190.md) [2189](usecases/zh-CN/nb3-2189.md) [2188](usecases/zh-CN/nb3-2188.md) [2187](usecases/zh-CN/nb3-2187.md) [2186](usecases/zh-CN/nb3-2186.md) [2185](usecases/zh-CN/nb3-2185.md) [2183](usecases/zh-CN/nb3-2183.md) [2182](usecases/zh-CN/nb3-2182.md) [2181](usecases/zh-CN/nb3-2181.md) [2178](usecases/zh-CN/nb3-2178.md) [2177](usecases/zh-CN/nb3-2177.md) [2176](usecases/zh-CN/nb3-2176.md) [2175](usecases/zh-CN/nb3-2175.md) [2173](usecases/zh-CN/nb3-2173.md) [2160](usecases/zh-CN/nb3-2160.md) [2159](usecases/zh-CN/nb3-2159.md) [2158](usecases/zh-CN/nb3-2158.md) [2157](usecases/zh-CN/nb3-2157.md) [2138](usecases/zh-CN/nb3-2138.md) [2114](usecases/zh-CN/nb3-2114.md) [2111](usecases/zh-CN/nb3-2111.md) [2110](usecases/zh-CN/nb3-2110.md) [2109](usecases/zh-CN/nb3-2109.md) [2105](usecases/zh-CN/nb3-2105.md) [2104](usecases/zh-CN/nb3-2104.md) [2103](usecases/zh-CN/nb3-2103.md) [2102](usecases/zh-CN/nb3-2102.md) [2101](usecases/zh-CN/nb3-2101.md) [2096](usecases/zh-CN/nb3-2096.md) [2089](usecases/zh-CN/nb3-2089.md) [2075](usecases/zh-CN/nb3-2075.md) [2074](usecases/zh-CN/nb3-2074.md) [2073](usecases/zh-CN/nb3-2073.md) [2072](usecases/zh-CN/nb3-2072.md) [2071](usecases/zh-CN/nb3-2071.md) [2070](usecases/zh-CN/nb3-2070.md) [2069](usecases/zh-CN/nb3-2069.md) [2068](usecases/zh-CN/nb3-2068.md) [2067](usecases/zh-CN/nb3-2067.md) [2050](usecases/zh-CN/nb3-2050.md) [2047](usecases/zh-CN/nb3-2047.md) [2046](usecases/zh-CN/nb3-2046.md) [2022](usecases/zh-CN/nb3-2022.md) [2019](usecases/zh-CN/nb3-2019.md) [2015](usecases/zh-CN/nb3-2015.md) [2012](usecases/zh-CN/nb3-2012.md) [2007](usecases/zh-CN/nb3-2007.md) [2005](usecases/zh-CN/nb3-2005.md) [1989](usecases/zh-CN/nb3-1989.md) [1983](usecases/zh-CN/nb3-1983.md) [1982](usecases/zh-CN/nb3-1982.md) [1981](usecases/zh-CN/nb3-1981.md) [1980](usecases/zh-CN/nb3-1980.md) [1979](usecases/zh-CN/nb3-1979.md) [1978](usecases/zh-CN/nb3-1978.md) [1977](usecases/zh-CN/nb3-1977.md) [1976](usecases/zh-CN/nb3-1976.md) [1975](usecases/zh-CN/nb3-1975.md) [1974](usecases/zh-CN/nb3-1974.md) [1973](usecases/zh-CN/nb3-1973.md) [1972](usecases/zh-CN/nb3-1972.md) [1971](usecases/zh-CN/nb3-1971.md) [1970](usecases/zh-CN/nb3-1970.md) [1969](usecases/zh-CN/nb3-1969.md) [1966](usecases/zh-CN/nb3-1966.md) [1944](usecases/zh-CN/nb3-1944.md) [1923](usecases/zh-CN/nb3-1923.md) [1905](usecases/zh-CN/nb3-1905.md) [1902](usecases/zh-CN/nb3-1902.md) [1901](usecases/zh-CN/nb3-1901.md) [1900](usecases/zh-CN/nb3-1900.md) [1899](usecases/zh-CN/nb3-1899.md) [1898](usecases/zh-CN/nb3-1898.md) [1897](usecases/zh-CN/nb3-1897.md) [1896](usecases/zh-CN/nb3-1896.md) [1895](usecases/zh-CN/nb3-1895.md) [1894](usecases/zh-CN/nb3-1894.md) [1893](usecases/zh-CN/nb3-1893.md) [1892](usecases/zh-CN/nb3-1892.md) [1891](usecases/zh-CN/nb3-1891.md) [1890](usecases/zh-CN/nb3-1890.md) [1889](usecases/zh-CN/nb3-1889.md) [1888](usecases/zh-CN/nb3-1888.md) [1887](usecases/zh-CN/nb3-1887.md) [1886](usecases/zh-CN/nb3-1886.md) [1885](usecases/zh-CN/nb3-1885.md) [1884](usecases/zh-CN/nb3-1884.md) [1883](usecases/zh-CN/nb3-1883.md) [1882](usecases/zh-CN/nb3-1882.md) [1881](usecases/zh-CN/nb3-1881.md) [1880](usecases/zh-CN/nb3-1880.md) [1879](usecases/zh-CN/nb3-1879.md) [1878](usecases/zh-CN/nb3-1878.md) [1877](usecases/zh-CN/nb3-1877.md) [1876](usecases/zh-CN/nb3-1876.md) [1875](usecases/zh-CN/nb3-1875.md) [1874](usecases/zh-CN/nb3-1874.md) [1873](usecases/zh-CN/nb3-1873.md) [1872](usecases/zh-CN/nb3-1872.md) [1871](usecases/zh-CN/nb3-1871.md) [1870](usecases/zh-CN/nb3-1870.md) [1869](usecases/zh-CN/nb3-1869.md) [1860](usecases/zh-CN/nb3-1860.md) [1859](usecases/zh-CN/nb3-1859.md) [1858](usecases/zh-CN/nb3-1858.md) [1857](usecases/zh-CN/nb3-1857.md) [1856](usecases/zh-CN/nb3-1856.md) [1855](usecases/zh-CN/nb3-1855.md) [1854](usecases/zh-CN/nb3-1854.md) [1853](usecases/zh-CN/nb3-1853.md) [1852](usecases/zh-CN/nb3-1852.md) [1851](usecases/zh-CN/nb3-1851.md) [1850](usecases/zh-CN/nb3-1850.md) [1849](usecases/zh-CN/nb3-1849.md) [1848](usecases/zh-CN/nb3-1848.md) [1847](usecases/zh-CN/nb3-1847.md) [1846](usecases/zh-CN/nb3-1846.md) [1845](usecases/zh-CN/nb3-1845.md) [1844](usecases/zh-CN/nb3-1844.md) [1843](usecases/zh-CN/nb3-1843.md) [1842](usecases/zh-CN/nb3-1842.md) [1841](usecases/zh-CN/nb3-1841.md) [1840](usecases/zh-CN/nb3-1840.md) [1816](usecases/zh-CN/nb3-1816.md) [1813](usecases/zh-CN/nb3-1813.md) [1797](usecases/zh-CN/nb3-1797.md) [1794](usecases/zh-CN/nb3-1794.md) [1788](usecases/zh-CN/nb3-1788.md) [1787](usecases/zh-CN/nb3-1787.md) [1761](usecases/zh-CN/nb3-1761.md) [1760](usecases/zh-CN/nb3-1760.md) [1746](usecases/zh-CN/nb3-1746.md) [1742](usecases/zh-CN/nb3-1742.md) [1740](usecases/zh-CN/nb3-1740.md) [1739](usecases/zh-CN/nb3-1739.md) [1735](usecases/zh-CN/nb3-1735.md) [1733](usecases/zh-CN/nb3-1733.md) [1728](usecases/zh-CN/nb3-1728.md) [1727](usecases/zh-CN/nb3-1727.md) [1726](usecases/zh-CN/nb3-1726.md) [1720](usecases/zh-CN/nb3-1720.md) [1710](usecases/zh-CN/nb3-1710.md) [1709](usecases/zh-CN/nb3-1709.md) [1700](usecases/zh-CN/nb3-1700.md) [1698](usecases/zh-CN/nb3-1698.md) [1694](usecases/zh-CN/nb3-1694.md) [1693](usecases/zh-CN/nb3-1693.md) [1686](usecases/zh-CN/nb3-1686.md) [1685](usecases/zh-CN/nb3-1685.md) [1680](usecases/zh-CN/nb3-1680.md) [1675](usecases/zh-CN/nb3-1675.md) [1668](usecases/zh-CN/nb3-1668.md) [1664](usecases/zh-CN/nb3-1664.md) [1663](usecases/zh-CN/nb3-1663.md) [1662](usecases/zh-CN/nb3-1662.md) [1661](usecases/zh-CN/nb3-1661.md) [1660](usecases/zh-CN/nb3-1660.md) [1659](usecases/zh-CN/nb3-1659.md) [1658](usecases/zh-CN/nb3-1658.md) [1651](usecases/zh-CN/nb3-1651.md) [1650](usecases/zh-CN/nb3-1650.md) [1646](usecases/zh-CN/nb3-1646.md) [1645](usecases/zh-CN/nb3-1645.md) [1644](usecases/zh-CN/nb3-1644.md) [1639](usecases/zh-CN/nb3-1639.md) [1630](usecases/zh-CN/nb3-1630.md) [1624](usecases/zh-CN/nb3-1624.md) [1623](usecases/zh-CN/nb3-1623.md) [1616](usecases/zh-CN/nb3-1616.md) [1615](usecases/zh-CN/nb3-1615.md) [1612](usecases/zh-CN/nb3-1612.md) [1604](usecases/zh-CN/nb3-1604.md) [1601](usecases/zh-CN/nb3-1601.md) [1599](usecases/zh-CN/nb3-1599.md) [1594](usecases/zh-CN/nb3-1594.md) [1583](usecases/zh-CN/nb3-1583.md) [1581](usecases/zh-CN/nb3-1581.md) [1552](usecases/zh-CN/nb3-1552.md) [1548](usecases/zh-CN/nb3-1548.md) [1547](usecases/zh-CN/nb3-1547.md) [1546](usecases/zh-CN/nb3-1546.md) [1545](usecases/zh-CN/nb3-1545.md) [1539](usecases/zh-CN/nb3-1539.md) [1533](usecases/zh-CN/nb3-1533.md) [1530](usecases/zh-CN/nb3-1530.md) [1529](usecases/zh-CN/nb3-1529.md) [1528](usecases/zh-CN/nb3-1528.md) [1526](usecases/zh-CN/nb3-1526.md) [1525](usecases/zh-CN/nb3-1525.md) [1524](usecases/zh-CN/nb3-1524.md) [1523](usecases/zh-CN/nb3-1523.md) [1522](usecases/zh-CN/nb3-1522.md) [1521](usecases/zh-CN/nb3-1521.md) [1520](usecases/zh-CN/nb3-1520.md) [1519](usecases/zh-CN/nb3-1519.md) [1518](usecases/zh-CN/nb3-1518.md) [1517](usecases/zh-CN/nb3-1517.md) [1516](usecases/zh-CN/nb3-1516.md) [1515](usecases/zh-CN/nb3-1515.md) [1514](usecases/zh-CN/nb3-1514.md) [1513](usecases/zh-CN/nb3-1513.md) [1512](usecases/zh-CN/nb3-1512.md) [1506](usecases/zh-CN/nb3-1506.md) [1505](usecases/zh-CN/nb3-1505.md) [1503](usecases/zh-CN/nb3-1503.md) [1495](usecases/zh-CN/nb3-1495.md) [1491](usecases/zh-CN/nb3-1491.md) [1482](usecases/zh-CN/nb3-1482.md) [1481](usecases/zh-CN/nb3-1481.md) [1479](usecases/zh-CN/nb3-1479.md) [1438](usecases/zh-CN/nb3-1438.md) [1433](usecases/zh-CN/nb3-1433.md) [1420](usecases/zh-CN/nb3-1420.md) [1419](usecases/zh-CN/nb3-1419.md) [1418](usecases/zh-CN/nb3-1418.md) [1417](usecases/zh-CN/nb3-1417.md) [1416](usecases/zh-CN/nb3-1416.md) [1415](usecases/zh-CN/nb3-1415.md) [1414](usecases/zh-CN/nb3-1414.md) [1413](usecases/zh-CN/nb3-1413.md) [1412](usecases/zh-CN/nb3-1412.md) [1411](usecases/zh-CN/nb3-1411.md) [1410](usecases/zh-CN/nb3-1410.md) [1403](usecases/zh-CN/nb3-1403.md) [1394](usecases/zh-CN/nb3-1394.md) [1393](usecases/zh-CN/nb3-1393.md) [1390](usecases/zh-CN/nb3-1390.md) [1389](usecases/zh-CN/nb3-1389.md) [1383](usecases/zh-CN/nb3-1383.md) [1382](usecases/zh-CN/nb3-1382.md) [1375](usecases/zh-CN/nb3-1375.md) [1361](usecases/zh-CN/nb3-1361.md) [1331](usecases/zh-CN/nb3-1331.md) [1323](usecases/zh-CN/nb3-1323.md) [1322](usecases/zh-CN/nb3-1322.md) [1321](usecases/zh-CN/nb3-1321.md) [1320](usecases/zh-CN/nb3-1320.md) [1319](usecases/zh-CN/nb3-1319.md) [1318](usecases/zh-CN/nb3-1318.md) [1317](usecases/zh-CN/nb3-1317.md) [1316](usecases/zh-CN/nb3-1316.md) [1315](usecases/zh-CN/nb3-1315.md) [1314](usecases/zh-CN/nb3-1314.md) [1313](usecases/zh-CN/nb3-1313.md) [1312](usecases/zh-CN/nb3-1312.md) [1311](usecases/zh-CN/nb3-1311.md) [1310](usecases/zh-CN/nb3-1310.md) [1309](usecases/zh-CN/nb3-1309.md) [1308](usecases/zh-CN/nb3-1308.md) [1307](usecases/zh-CN/nb3-1307.md) [1305](usecases/zh-CN/nb3-1305.md) [1301](usecases/zh-CN/nb3-1301.md) [1297](usecases/zh-CN/nb3-1297.md) [1296](usecases/zh-CN/nb3-1296.md) [1293](usecases/zh-CN/nb3-1293.md) [1292](usecases/zh-CN/nb3-1292.md) [1289](usecases/zh-CN/nb3-1289.md) [1285](usecases/zh-CN/nb3-1285.md) [1274](usecases/zh-CN/nb3-1274.md) [1264](usecases/zh-CN/nb3-1264.md) [1253](usecases/zh-CN/nb3-1253.md) [1230](usecases/zh-CN/nb3-1230.md) [1207](usecases/zh-CN/nb3-1207.md) [1168](usecases/zh-CN/nb3-1168.md) [1167](usecases/zh-CN/nb3-1167.md) [1166](usecases/zh-CN/nb3-1166.md) [1165](usecases/zh-CN/nb3-1165.md) [1162](usecases/zh-CN/nb3-1162.md) [1160](usecases/zh-CN/nb3-1160.md) [1159](usecases/zh-CN/nb3-1159.md) [1158](usecases/zh-CN/nb3-1158.md) [1157](usecases/zh-CN/nb3-1157.md) [1156](usecases/zh-CN/nb3-1156.md) [1155](usecases/zh-CN/nb3-1155.md) [1154](usecases/zh-CN/nb3-1154.md) [1153](usecases/zh-CN/nb3-1153.md) [1152](usecases/zh-CN/nb3-1152.md) [1151](usecases/zh-CN/nb3-1151.md) [1150](usecases/zh-CN/nb3-1150.md) [1146](usecases/zh-CN/nb3-1146.md) [1139](usecases/zh-CN/nb3-1139.md) [1131](usecases/zh-CN/nb3-1131.md) [1127](usecases/zh-CN/nb3-1127.md) [1104](usecases/zh-CN/nb3-1104.md) [1101](usecases/zh-CN/nb3-1101.md) [1097](usecases/zh-CN/nb3-1097.md) [1096](usecases/zh-CN/nb3-1096.md) [1095](usecases/zh-CN/nb3-1095.md) [1091](usecases/zh-CN/nb3-1091.md) [1089](usecases/zh-CN/nb3-1089.md) [1088](usecases/zh-CN/nb3-1088.md) [1087](usecases/zh-CN/nb3-1087.md) [1086](usecases/zh-CN/nb3-1086.md) [1085](usecases/zh-CN/nb3-1085.md) [1083](usecases/zh-CN/nb3-1083.md) [1082](usecases/zh-CN/nb3-1082.md) [1078](usecases/zh-CN/nb3-1078.md) [1076](usecases/zh-CN/nb3-1076.md) [1074](usecases/zh-CN/nb3-1074.md) [1071](usecases/zh-CN/nb3-1071.md) [1064](usecases/zh-CN/nb3-1064.md) [1060](usecases/zh-CN/nb3-1060.md) [1055](usecases/zh-CN/nb3-1055.md) [1054](usecases/zh-CN/nb3-1054.md) [1053](usecases/zh-CN/nb3-1053.md) [1052](usecases/zh-CN/nb3-1052.md) [1038](usecases/zh-CN/nb3-1038.md) [1036](usecases/zh-CN/nb3-1036.md) [1034](usecases/zh-CN/nb3-1034.md) [1023](usecases/zh-CN/nb3-1023.md) [1022](usecases/zh-CN/nb3-1022.md) [988](usecases/zh-CN/nb3-988.md) [960](usecases/zh-CN/nb3-960.md) [957](usecases/zh-CN/nb3-957.md) [950](usecases/zh-CN/nb3-950.md) [949](usecases/zh-CN/nb3-949.md) [947](usecases/zh-CN/nb3-947.md) [945](usecases/zh-CN/nb3-945.md) [944](usecases/zh-CN/nb3-944.md) [943](usecases/zh-CN/nb3-943.md) [940](usecases/zh-CN/nb3-940.md) [938](usecases/zh-CN/nb3-938.md) [934](usecases/zh-CN/nb3-934.md) [933](usecases/zh-CN/nb3-933.md) [932](usecases/zh-CN/nb3-932.md) [931](usecases/zh-CN/nb3-931.md) [930](usecases/zh-CN/nb3-930.md) [929](usecases/zh-CN/nb3-929.md) [928](usecases/zh-CN/nb3-928.md) [924](usecases/zh-CN/nb3-924.md) [923](usecases/zh-CN/nb3-923.md) [920](usecases/zh-CN/nb3-920.md) [913](usecases/zh-CN/nb3-913.md) [899](usecases/zh-CN/nb3-899.md) [874](usecases/zh-CN/nb3-874.md) [860](usecases/zh-CN/nb3-860.md) [856](usecases/zh-CN/nb3-856.md) [840](usecases/zh-CN/nb3-840.md) [838](usecases/zh-CN/nb3-838.md) [826](usecases/zh-CN/nb3-826.md) [825](usecases/zh-CN/nb3-825.md) [817](usecases/zh-CN/nb3-817.md) [810](usecases/zh-CN/nb3-810.md) [807](usecases/zh-CN/nb3-807.md) [800](usecases/zh-CN/nb3-800.md) [794](usecases/zh-CN/nb3-794.md) [793](usecases/zh-CN/nb3-793.md) [792](usecases/zh-CN/nb3-792.md) [784](usecases/zh-CN/nb3-784.md) [771](usecases/zh-CN/nb3-771.md) [768](usecases/zh-CN/nb3-768.md) [767](usecases/zh-CN/nb3-767.md) [757](usecases/zh-CN/nb3-757.md) [755](usecases/zh-CN/nb3-755.md) [753](usecases/zh-CN/nb3-753.md) [748](usecases/zh-CN/nb3-748.md) [742](usecases/zh-CN/nb3-742.md) [738](usecases/zh-CN/nb3-738.md) [733](usecases/zh-CN/nb3-733.md) [731](usecases/zh-CN/nb3-731.md) [729](usecases/zh-CN/nb3-729.md) [710](usecases/zh-CN/nb3-710.md) [696](usecases/zh-CN/nb3-696.md) [691](usecases/zh-CN/nb3-691.md) [630](usecases/zh-CN/630.md) [629](usecases/zh-CN/629.md) [578](usecases/zh-CN/578.md) [550](usecases/zh-CN/550.md) [538](usecases/zh-CN/538.md) [535](usecases/zh-CN/535.md) [511](usecases/zh-CN/511.md) [509](usecases/zh-CN/509.md) [505](usecases/zh-CN/505.md) [458](usecases/zh-CN/458.md) [460](usecases/zh-CN/460.md) [471](usecases/zh-CN/471.md) [490](usecases/zh-CN/490.md) [456](usecases/zh-CN/456.md) [455](usecases/zh-CN/455.md) [451](usecases/zh-CN/451.md) [447](usecases/zh-CN/447.md) [446](usecases/zh-CN/446.md) [422](usecases/zh-CN/422.md) [420](usecases/zh-CN/420.md) [411](usecases/zh-CN/411.md) [397](usecases/zh-CN/397.md) [395](usecases/zh-CN/395.md) [390](usecases/zh-CN/390.md) [389](usecases/zh-CN/389.md) [385](usecases/zh-CN/385.md) [368](usecases/zh-CN/368.md) [365](usecases/zh-CN/365.md) [364](usecases/zh-CN/364.md) [318](usecases/zh-CN/318.md) [310](usecases/zh-CN/310.md) [303](usecases/zh-CN/303.md) [293](usecases/zh-CN/293.md) [286](usecases/zh-CN/286.md) [280](usecases/zh-CN/280.md) [261](usecases/zh-CN/261.md) [260](usecases/zh-CN/260.md) [254](usecases/zh-CN/254.md) [250](usecases/zh-CN/250.md) [249](usecases/zh-CN/249.md) [239](usecases/zh-CN/239.md) [235](usecases/zh-CN/235.md) [219](usecases/zh-CN/219.md) [218](usecases/zh-CN/218.md) [212](usecases/zh-CN/212.md) [1](usecases/zh-CN/1.md) [2](usecases/zh-CN/2.md) [3](usecases/zh-CN/3.md) [4](usecases/zh-CN/4.md) [5](usecases/zh-CN/5.md) [6](usecases/zh-CN/6.md) [7](usecases/zh-CN/7.md) [8](usecases/zh-CN/8.md) [9](usecases/zh-CN/9.md) [10](usecases/zh-CN/10.md) [11](usecases/zh-CN/11.md) [12](usecases/zh-CN/12.md) [13](usecases/zh-CN/13.md) [14](usecases/zh-CN/14.md) [15](usecases/zh-CN/15.md) [16](usecases/zh-CN/16.md) [17](usecases/zh-CN/17.md) [18](usecases/zh-CN/18.md) [19](usecases/zh-CN/19.md) [20](usecases/zh-CN/20.md) [21](usecases/zh-CN/21.md) [22](usecases/zh-CN/22.md) [23](usecases/zh-CN/23.md) [24](usecases/zh-CN/24.md) [25](usecases/zh-CN/25.md) [26](usecases/zh-CN/26.md) [27](usecases/zh-CN/27.md) [28](usecases/zh-CN/28.md) [29](usecases/zh-CN/29.md) [30](usecases/zh-CN/30.md) [31](usecases/zh-CN/31.md) [32](usecases/zh-CN/32.md) [33](usecases/zh-CN/33.md) [34](usecases/zh-CN/34.md) [35](usecases/zh-CN/35.md) [36](usecases/zh-CN/36.md) [182](usecases/zh-CN/182.md)
 
 </details>
 
@@ -12724,7 +12824,7 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 
 ## 🍌 简介
 
-**浏览 2466 个 Nano Banana 3 案例，涵盖图像生成、编辑、设计与模型对比，其中 517 个附有原作者公开的提示词。**
+**浏览 2486 个 Nano Banana 3 案例，涵盖图像生成、编辑、设计与模型对比，其中 522 个附有原作者公开的提示词。**
 
 画廊语言：[English](README.md) · [简体中文](README_zh-CN.md)
 
@@ -12732,7 +12832,7 @@ Magnific 工作流的 8K 展示，分清生成与超分辨率][g]\
 
 ## 📊 概览
 
-收录 2466 个案例，其中 517 个附作者公开的原始模型指令。工作流案例说明了图像模型与其他工具分别负责的步骤。
+收录 2486 个案例，其中 522 个附作者公开的原始模型指令。工作流案例说明了图像模型与其他工具分别负责的步骤。
 
 <a id="news"></a>
 
