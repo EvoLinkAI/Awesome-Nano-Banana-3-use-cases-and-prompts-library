@@ -46150,25 +46150,6 @@
       "subcategory": "architecture"
     },
     {
-      "number": 2297,
-      "category": "design",
-      "slug": "nb3-2297",
-      "source": "https://github.com/rollecode/remnants",
-      "author": "https://github.com/rollecode",
-      "handle": "rollecode",
-      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/0cac501461.jpg",
-      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-27/gh-rollecode/image-1.jpg",
-      "videos": [],
-      "images": [
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-27/gh-rollecode/image-1.jpg",
-        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/awesome-nano-banana-3-prompt-library/nano-banana-3/2026-12-27/gh-rollecode/image-2.jpg"
-      ],
-      "type": "Demo",
-      "date": "2026-12-27",
-      "prompt_sha256": null,
-      "subcategory": "branding"
-    },
-    {
       "number": 2298,
       "category": "web",
       "slug": "nb3-2298",
@@ -50408,6 +50389,225 @@
       "date": "2026-12-31",
       "prompt_sha256": null,
       "subcategory": "data-viz"
+    },
+    {
+      "number": 2510,
+      "category": "live2d",
+      "slug": "nb3-2510",
+      "source": "https://github.com/zeikar/iki",
+      "author": "https://github.com/zeikar",
+      "handle": "zeikar",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/998c904f0e1a.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/video1-c70684003d.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/poster3.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/video3-1a6506c91b.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/poster5.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/video5-bae6405818.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/image2-a8e99e3964.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bcc1f043d1505b3113ebc72f3abfaab858f9f360/image4-bd8e18fd78.png"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": null
+    },
+    {
+      "number": 2511,
+      "category": "game-assets",
+      "slug": "nb3-2511",
+      "source": "https://github.com/talmalek/Try_To_Find_Me_Game",
+      "author": "https://github.com/talmalek",
+      "handle": "talmalek",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/719e51152de2.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image1-01a689cdee.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image1-01a689cdee.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image2-471faf6278.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image3-d2a068ecda.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image4-71688736cd.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image5-228d294e2a.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image6-23e8a66f77.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image7-52fbfd4598.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/7022a19f4dd87aa2e07f8a3df164896744fe97af/image8-019b0f9950.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "game-playable"
+    },
+    {
+      "number": 2512,
+      "category": "design",
+      "slug": "nb3-2512",
+      "source": "https://github.com/sbailliez/geoprevis",
+      "author": "https://github.com/sbailliez",
+      "handle": "sbailliez",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/16bd77cd17d1.gif",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/poster1.jpg",
+      "videos": [
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/poster1.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/video1-47d2383255.mp4"
+        },
+        {
+          "poster_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/poster2.jpg",
+          "playable_video_url": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/video2-57d90edef4.mp4"
+        }
+      ],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/image3-8f23312541.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/image4-c44fb6fd80.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/image5-5eaf894aee.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/5e72ada57aad8b2a3b9dc6c4ae6b3851fe595e86/image6-831372f3e7.jpg"
+      ],
+      "type": "Demo",
+      "date": "2027-01-01",
+      "prompt_sha256": "dd5c31654dfe14d310acea654f56178010183bbbf4fd773ec946f012eb7fbff1",
+      "subcategory": "storyboards"
+    },
+    {
+      "number": 2513,
+      "category": "web",
+      "slug": "nb3-2513",
+      "source": "https://github.com/vickyymosafan/iamvicky-portfolio",
+      "author": "https://github.com/vickyymosafan",
+      "handle": "vickyymosafan",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/8485e86617c5.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ae5cb4b8752377ac75372f7a4be5a1949e45461f/image1-891eb483f9.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ae5cb4b8752377ac75372f7a4be5a1949e45461f/image1-891eb483f9.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ae5cb4b8752377ac75372f7a4be5a1949e45461f/image2-f405b04d97.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ae5cb4b8752377ac75372f7a4be5a1949e45461f/image3-6d41648cb7.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": "1dc89ac01ae0db36e55ec04b859dcd70116b741e6f05e12b3925f5aeb7f6a5d9",
+      "subcategory": "web-parallax"
+    },
+    {
+      "number": 2514,
+      "category": "design",
+      "slug": "nb3-2514",
+      "source": "https://github.com/damianleandro/astrolab",
+      "author": "https://github.com/damianleandro",
+      "handle": "damianleandro",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/1f3589ac39d8.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image1-861b846bcb.webp",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image1-861b846bcb.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image2-ba47ebef18.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image3-94410e1df7.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image4-2ce89a6fc4.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image5-f4ca8f204f.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image6-c56ae67322.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image7-ff1e31ed2c.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image8-652bc4e519.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image9-99d120cd18.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image10-8d3261440d.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/9b77f4fdd98fbaa5109281760d61ebbe007f741a/image11-18a59ebb18.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2515,
+      "category": "design",
+      "slug": "nb3-2515",
+      "source": "https://github.com/NexusVibe-Octet/CaptureBlood",
+      "author": "https://github.com/NexusVibe-Octet",
+      "handle": "NexusVibe-Octet",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/2fc1228d79dc.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image1-2f85887280.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image1-2f85887280.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image2-c2cd33fc15.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image3-706a21efec.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image4-596e139140.png",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/bef3cf06cfe9a413131fb2b42500bd8e813891ea/image5-90b3988e2a.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "illustration"
+    },
+    {
+      "number": 2516,
+      "category": "design",
+      "slug": "nb3-2516",
+      "source": "https://github.com/OpenBatch-App/openbatch-site",
+      "author": "https://github.com/OpenBatch-App",
+      "handle": "OpenBatch-App",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/428748935189.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image1-d64900d423.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image1-d64900d423.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image2-4dfdf49e1c.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image3-a0891471e1.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image4-71a99e2565.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image5-cbde706325.jpg",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image6-70e8a1cecc.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image7-41b48fd91e.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image8-da13f6dc70.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image9-378f1495b2.webp",
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/b9251980861062541e766ad4567e1969df3fa34f/image10-ea4710d6d4.webp"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "data-viz"
+    },
+    {
+      "number": 2517,
+      "category": "design",
+      "slug": "nb3-2517",
+      "source": "https://github.com/Ayo-faks/higgsfield-pipeline",
+      "author": "https://github.com/Ayo-faks",
+      "handle": "Ayo-faks",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/963e07e694b3.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ee3cc5d2239c65e307255d0a6dd3577514aff691/image1-83fa0cbc3c.png",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/ee3cc5d2239c65e307255d0a6dd3577514aff691/image1-83fa0cbc3c.png"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "branding"
+    },
+    {
+      "number": 2518,
+      "category": "design",
+      "slug": "nb3-2518",
+      "source": "https://github.com/kusesad-1122/macos-control-mcp",
+      "author": "https://github.com/kusesad-1122",
+      "handle": "kusesad-1122",
+      "preview": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/gallery-16x9/bfea1962a12a.jpg",
+      "preview_original": "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/49318969f831cecf8fd4de85f5c0de9265d9f117/image1-12fec6fefe.jpg",
+      "videos": [],
+      "images": [
+        "https://pub-62cf7640cd0f4066b60933bd2e9b85ef.r2.dev/github-repo-media/nb3/20270102/49318969f831cecf8fd4de85f5c0de9265d9f117/image1-12fec6fefe.jpg"
+      ],
+      "type": "Demo",
+      "date": "2027-01-02",
+      "prompt_sha256": null,
+      "subcategory": "branding"
     }
   ],
   "gallery_preview_frame": {
